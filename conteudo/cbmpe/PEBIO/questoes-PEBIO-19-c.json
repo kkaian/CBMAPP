@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-19-0041",
+  "topico": "PEBIO-19",
+  "enunciado": "A água própria para beber é chamada de",
+  "alternativas": {
+   "A": "potável.",
+   "B": "destilada.",
+   "C": "gelada e sem cheiro nenhum.",
+   "D": "salobra.",
+   "E": "transparente."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sem risco à saúde.\n\n- **B:** **Não** tem sais.\n- **C:** Pode estar **contaminada**.\n- **D:** Tem **sal**.\n- **E:** Pode estar **contaminada**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0042",
+  "topico": "PEBIO-19",
+  "enunciado": "O lugar em que o lixo é jogado a céu aberto, sem proteção do solo, é",
+  "alternativas": {
+   "A": "a estação de tratamento de esgoto.",
+   "B": "o lixão.",
+   "C": "o aterro sanitário.",
+   "D": "a usina de reciclagem.",
+   "E": "a composteira."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Contamina solo e água.\n\n- **A:** Trata o **esgoto**.\n- **C:** **Protege** o solo.\n- **D:** **Reaproveita**.\n- **E:** Faz **adubo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0043",
+  "topico": "PEBIO-19",
+  "enunciado": "Em uma emergência, sem água tratada, uma forma de torná-la mais segura é",
+  "alternativas": {
+   "A": "congelar por dez minutos.",
+   "B": "coar com pano e beber em seguida.",
+   "C": "deixar no escuro.",
+   "D": "pôr açúcar.",
+   "E": "ferver."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mata micróbios.\n\n- **A:** **Não** garante.\n- **B:** **Não** mata micróbios.\n- **C:** **Não** mata micróbios.\n- **D:** **Não** mata micróbios.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0044",
+  "topico": "PEBIO-19",
+  "enunciado": "O cano que leva o esgoto das casas até a estação faz parte da rede",
+  "alternativas": {
+   "A": "elétrica.",
+   "B": "coletora.",
+   "C": "de distribuição de água tratada.",
+   "D": "de gás.",
+   "E": "de drenagem."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Esgotamento sanitário.\n\n- **A:** Leva **energia**.\n- **C:** Leva água **potável**.\n- **D:** Leva **gás**.\n- **E:** Leva água da **chuva**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0045",
+  "topico": "PEBIO-19",
+  "enunciado": "O tratamento **preliminar** do esgoto usa grades e caixas de areia para",
+  "alternativas": {
+   "A": "eliminar os vírus com cloro.",
+   "B": "queimar o metano.",
+   "C": "retirar sólidos grosseiros.",
+   "D": "retirar nitrogênio e fósforo dissolvidos na água.",
+   "E": "produzir água potável."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Protege os equipamentos.\n\n- **A:** É a **desinfecção**.\n- **B:** **Não** é essa etapa.\n- **D:** É o **terciário**.\n- **E:** **Não** produz.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0046",
+  "topico": "PEBIO-19",
+  "enunciado": "O tratamento **terciário** do esgoto é importante antes do lançamento em lagoas porque",
+  "alternativas": {
+   "A": "aumenta a quantidade de matéria orgânica para os peixes.",
+   "B": "esfria a água da lagoa.",
+   "C": "separa o lixo reciclável das casas.",
+   "D": "retira nutrientes que causam eutrofização.",
+   "E": "transforma esgoto em energia nuclear."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Nitrogênio e fósforo.\n\n- **A:** **Reduz**.\n- **B:** **Não** é a função.\n- **C:** **Não** é a função.\n- **E:** **Não** é a função.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0047",
+  "topico": "PEBIO-19",
+  "enunciado": "O **aterro controlado** é uma solução intermediária porque",
+  "alternativas": {
+   "A": "cobre o lixo com terra, mas em geral não trata o chorume.",
+   "B": "transforma todo o lixo em adubo.",
+   "C": "deixa o lixo descoberto e com catadores.",
+   "D": "impermeabiliza o solo, coleta o gás e trata todo o chorume.",
+   "E": "só recebe lixo hospitalar."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Menos seguro que o sanitário.\n\n- **B:** É a **compostagem**.\n- **C:** É o **lixão**.\n- **D:** É o **sanitário**.\n- **E:** **Não** é a definição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0048",
+  "topico": "PEBIO-19",
+  "enunciado": "Os bombeiros têm dificuldade de apagar incêndio em lixões porque",
+  "alternativas": {
+   "A": "a água transforma o lixo em gasolina.",
+   "B": "o chorume é inflamável como o álcool puro e explode.",
+   "C": "o lixo não contém nenhum material que queime.",
+   "D": "falta oxigênio no ar da região.",
+   "E": "o metano alimenta o fogo dentro da massa de lixo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Queima subterrânea.\n\n- **A:** **Não** transforma.\n- **B:** O gás é o **metano**.\n- **C:** **Contém** muito.\n- **D:** **Não** falta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0049",
+  "topico": "PEBIO-19",
+  "enunciado": "As **embalagens vazias de agrotóxico** devem ser",
+  "alternativas": {
+   "A": "lavadas e devolvidas, pela logística reversa.",
+   "B": "enterradas perto do poço.",
+   "C": "usadas para guardar água de beber.",
+   "D": "queimadas na plantação ao fim do dia.",
+   "E": "doadas como brinquedo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Lei dos Resíduos Sólidos.\n\n- **B:** **Contamina** a água.\n- **C:** Causa **intoxicação**.\n- **D:** Libera gases **tóxicos**.\n- **E:** Causa **intoxicação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0050",
+  "topico": "PEBIO-19",
+  "enunciado": "Os **comitês de bacia**, previstos na Lei das Águas, reúnem",
+  "alternativas": {
+   "A": "apenas as empresas de água mineral.",
+   "B": "só os técnicos do governo federal.",
+   "C": "poder público, usuários e comunidades.",
+   "D": "somente os pescadores com licença da Marinha.",
+   "E": "os juízes da região."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Gestão participativa.\n\n- **A:** É **participativa**.\n- **B:** É **participativa**.\n- **D:** É **participativa**.\n- **E:** **Não** é a composição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0051",
+  "topico": "PEBIO-19",
+  "enunciado": "Uma Área de Proteção Ambiental (**APA**), como a da Chapada do Araripe,",
+  "alternativas": {
+   "A": "só existe no mar.",
+   "B": "é uma unidade de proteção integral.",
+   "C": "proíbe qualquer presença humana, até de pesquisadores.",
+   "D": "admite moradores e terras particulares.",
+   "E": "pertence só ao governo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Uso sustentável.\n\n- **A:** Existe em **terra** também.\n- **B:** É de uso **sustentável**.\n- **C:** **Não** proíbe.\n- **E:** Há terras **privadas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0052",
+  "topico": "PEBIO-19",
+  "enunciado": "A retirada de plantas e saberes tradicionais do País sem autorização nem repartição de benefícios é a",
+  "alternativas": {
+   "A": "biorremediação.",
+   "B": "biopirataria.",
+   "C": "biossegurança.",
+   "D": "biodiversidade genética das populações.",
+   "E": "bioacumulação."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Lei 13.123/2015.\n\n- **A:** Usa seres para **limpar** o ambiente.\n- **C:** Previne **riscos**.\n- **D:** É a **variedade** da vida.\n- **E:** É acúmulo no **corpo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0053",
+  "topico": "PEBIO-19",
+  "enunciado": "A licença ambiental que autoriza o **funcionamento** da empresa é a",
+  "alternativas": {
+   "A": "de casamento.",
+   "B": "de instalação.",
+   "C": "prévia.",
+   "D": "de importação de máquinas e insumos.",
+   "E": "de operação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Depois da prévia e da de instalação.\n\n- **A:** **Não** é ambiental.\n- **B:** Autoriza a **obra**.\n- **C:** Aprova a **viabilidade**.\n- **D:** **Não** é ambiental.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0054",
+  "topico": "PEBIO-19",
+  "enunciado": "Relacione as leis aos temas e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Lei 9.985/2000\n\n2. Lei 12.651/2012\n\n3. Lei 9.605/1998\n\n( ) Crimes ambientais.\n\n( ) Unidades de conservação.\n\n( ) Código Florestal.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A Lei **12.305/2010** trata dos resíduos sólidos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0055",
+  "topico": "PEBIO-19",
+  "enunciado": "Uma cidade de 40.000 habitantes produz 0,9 kg de lixo por pessoa ao dia, e 30% é reciclado. Vão para o aterro, por dia,",
+  "alternativas": {
+   "A": "36 t.",
+   "B": "28 t.",
+   "C": "25,2 t.",
+   "D": "10,8 t.",
+   "E": "2,52 t."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 36 t × 0,7.\n\n- **A:** **Não** descontou a reciclagem.\n- **B:** Usou **1 kg** por pessoa.\n- **D:** É a parte **reciclada**.\n- **E:** Errou a **vírgula**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0056",
+  "topico": "PEBIO-19",
+  "enunciado": "Um reservatório de 5.000 L deve receber cloro na dose de 2 mg por litro. A massa de cloro é de",
+  "alternativas": {
+   "A": "2,5 g.",
+   "B": "10 mg.",
+   "C": "1 kg.",
+   "D": "10 g.",
+   "E": "100 g."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 10.000 mg.\n\n- **A:** **Dividiu** 5.000 por 2.\n- **B:** Errou a **conversão**.\n- **C:** Errou a **conversão**.\n- **E:** Errou a **conversão**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0057",
+  "topico": "PEBIO-19",
+  "enunciado": "Um sítio na **Amazônia Legal**, em área de floresta, tem 200 ha. A Reserva Legal mínima, pela regra geral, é de",
+  "alternativas": {
+   "A": "40 ha.",
+   "B": "70 ha.",
+   "C": "200 ha.",
+   "D": "100 ha.",
+   "E": "160 ha."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 80%.\n\n- **A:** Usou **20%**, das demais regiões.\n- **B:** Usou **35%**, do cerrado.\n- **C:** Usou **100%**.\n- **D:** Usou **50%**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0058",
+  "topico": "PEBIO-19",
+  "enunciado": "Uma empresa polui um rio e diz: \"Já pagamos a multa; não precisamos recuperar a área\". A afirmação está errada porque",
+  "alternativas": {
+   "A": "o princípio do poluidor-pagador autoriza poluir.",
+   "B": "a multa não afasta o dever de reparar o dano.",
+   "C": "a multa ambiental substitui a reparação, segundo a Constituição.",
+   "D": "só pessoas físicas respondem por dano.",
+   "E": "a reparação só cabe quando há morte de peixes."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Esferas independentes.\n\n- **A:** **Não** autoriza.\n- **C:** **Não** substitui.\n- **D:** Empresas **também**.\n- **E:** Cabe por **qualquer** dano.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0059",
+  "topico": "PEBIO-19",
+  "enunciado": "Assinale a alternativa que associa corretamente a doença à medida de saneamento mais ligada à prevenção.",
+  "alternativas": {
+   "A": "Dengue – eliminação de recipientes com água parada.",
+   "B": "Leptospirose – fluoretação da água.",
+   "C": "Ascaridíase – poda de árvores.",
+   "D": "Hepatite A – uso de repelente ao entardecer nas áreas de mata.",
+   "E": "Cárie – coleta de lixo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Criadouros do mosquito.\n\n- **B:** É pela urina de **ratos** nas enchentes.\n- **C:** É **esgoto** e higiene.\n- **D:** É por **água** e alimentos.\n- **E:** É a **fluoretação**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0060",
+  "topico": "PEBIO-19",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O CAR comprova a propriedade do imóvel rural.\n\nII. A pessoa jurídica pode responder por crime ambiental.\n\nIII. A RPPN é criada em terra particular.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O CAR é **registro ambiental**, e não título de propriedade.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

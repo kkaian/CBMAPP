@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-22-0041",
+  "topico": "PEBIO-22",
+  "enunciado": "A camisinha pode ser obtida de graça",
+  "alternativas": {
+   "A": "nas unidades de saúde.",
+   "B": "só em farmácias, com receita médica.",
+   "C": "só por maiores de 21 anos.",
+   "D": "apenas no carnaval.",
+   "E": "somente por casais."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Distribuição pelo SUS.\n\n- **B:** O SUS **distribui**.\n- **C:** **Não** há essa regra.\n- **D:** O **ano** todo.\n- **E:** **Não** há essa regra.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0042",
+  "topico": "PEBIO-22",
+  "enunciado": "A vacina contra o HPV protege, principalmente, contra",
+  "alternativas": {
+   "A": "a aids.",
+   "B": "a cárie.",
+   "C": "o câncer do colo do útero.",
+   "D": "a sífilis e a gonorreia.",
+   "E": "a gravidez."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** E verrugas genitais.\n\n- **A:** **Não** há vacina disponível para HIV.\n- **B:** **Não** previne.\n- **D:** São **bacterianas**.\n- **E:** **Não** previne.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0043",
+  "topico": "PEBIO-22",
+  "enunciado": "A aids enfraquece",
+  "alternativas": {
+   "A": "só a visão.",
+   "B": "os ossos longos do esqueleto.",
+   "C": "a audição.",
+   "D": "apenas os músculos das pernas.",
+   "E": "o sistema imunológico."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Abre caminho para infecções.\n\n- **A:** **Não** é o alvo.\n- **B:** **Não** é o alvo.\n- **C:** **Não** é o alvo.\n- **D:** **Não** é o alvo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0044",
+  "topico": "PEBIO-22",
+  "enunciado": "Verrugas na região genital são sinal comum de infecção por",
+  "alternativas": {
+   "A": "sífilis primária.",
+   "B": "HPV.",
+   "C": "HIV.",
+   "D": "herpes simples do tipo 1 na boca.",
+   "E": "tétano."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Papilomavírus humano.\n\n- **A:** Causa **ferida** única.\n- **C:** Ataca as **defesas**.\n- **D:** Causa **bolhas**.\n- **E:** Causa **contrações**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0045",
+  "topico": "PEBIO-22",
+  "enunciado": "O **cancro mole** se diferencia da ferida da sífilis por ser",
+  "alternativas": {
+   "A": "hereditário.",
+   "B": "doloroso.",
+   "C": "causado por um vírus que não tem tratamento.",
+   "D": "sempre sem nenhuma dor.",
+   "E": "restrito à boca."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O cancro duro não dói.\n\n- **A:** É **infeccioso**.\n- **C:** É **bacteriano**.\n- **D:** É o cancro **duro**.\n- **E:** É **genital**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0046",
+  "topico": "PEBIO-22",
+  "enunciado": "A **sífilis terciária**, anos após a infecção sem tratamento, pode atingir",
+  "alternativas": {
+   "A": "o coração e o sistema nervoso.",
+   "B": "só os dentes.",
+   "C": "somente a pele das mãos, com mancha passageira.",
+   "D": "a cor dos olhos dos filhos.",
+   "E": "apenas os cabelos e as unhas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Danos graves.\n\n- **B:** **Não** é só isso.\n- **C:** É a **secundária**.\n- **D:** **Não** atinge.\n- **E:** É **mais** grave.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0047",
+  "topico": "PEBIO-22",
+  "enunciado": "A mãe que vive com HIV, no Brasil, é orientada a não amamentar porque",
+  "alternativas": {
+   "A": "o leite dela não tem nenhum nutriente.",
+   "B": "a amamentação cura a mãe.",
+   "C": "o remédio impede a produção de leite em todas as mulheres.",
+   "D": "o bebê fica alérgico ao vírus.",
+   "E": "o vírus pode passar pelo leite."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O SUS fornece fórmula infantil.\n\n- **A:** **Tem**.\n- **B:** **Não** cura.\n- **C:** **Não** é a razão.\n- **D:** **Não** é a razão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0048",
+  "topico": "PEBIO-22",
+  "enunciado": "O **preservativo interno** (feminino) tem como vantagem",
+  "alternativas": {
+   "A": "ser usado junto com o masculino para dobrar a proteção.",
+   "B": "servir para várias relações.",
+   "C": "poder ser colocado antes da relação.",
+   "D": "curar infecções.",
+   "E": "dispensar qualquer cuidado com a validade."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mais autonomia para a mulher.\n\n- **A:** O atrito pode **romper**.\n- **B:** É de uso **único**.\n- **D:** **Previne**.\n- **E:** Há **validade**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0049",
+  "topico": "PEBIO-22",
+  "enunciado": "A **clamídia** é perigosa porque, na maioria das vezes,",
+  "alternativas": {
+   "A": "só atinge idosos.",
+   "B": "não tem tratamento.",
+   "C": "mata em poucas horas após a relação.",
+   "D": "se cura com banho frio e repouso.",
+   "E": "não causa sintomas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Diagnóstico tardio.\n\n- **A:** É comum em **jovens**.\n- **B:** Tem **antibiótico**.\n- **C:** **Não** é o quadro.\n- **D:** Exige **antibiótico**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0050",
+  "topico": "PEBIO-22",
+  "enunciado": "A **hepatite C**, ao contrário da B, não tem vacina, mas tem",
+  "alternativas": {
+   "A": "cura espontânea em todos os casos, sem remédio.",
+   "B": "transmissão pelo ar.",
+   "C": "transmissão por alimentos.",
+   "D": "tratamento com altas chances de cura.",
+   "E": "causa bacteriana."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Antivirais oferecidos pelo SUS.\n\n- **A:** **Nem** sempre.\n- **B:** É pelo **sangue**.\n- **C:** É a **A**.\n- **E:** É **vírus**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0051",
+  "topico": "PEBIO-22",
+  "enunciado": "Compartilhar **alicates de unha e lâminas** é um risco para a transmissão de",
+  "alternativas": {
+   "A": "hepatites B e C.",
+   "B": "raquitismo.",
+   "C": "candidíase e micose do couro cabeludo dos animais.",
+   "D": "diabetes.",
+   "E": "dengue."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Contato com sangue.\n\n- **B:** **Não** é infecção.\n- **C:** **Não** é o principal risco.\n- **D:** **Não** é infecção.\n- **E:** É por **mosquito**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0052",
+  "topico": "PEBIO-22",
+  "enunciado": "O exame **Papanicolau** e o teste de DNA do HPV servem para",
+  "alternativas": {
+   "A": "diagnosticar gravidez nas primeiras horas.",
+   "B": "detectar risco de câncer do colo do útero.",
+   "C": "medir a carga viral do HIV.",
+   "D": "avaliar o coração antes de cirurgias.",
+   "E": "tratar a sífilis."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Rastreamento.\n\n- **A:** É o **hCG**.\n- **C:** É **outro** exame.\n- **D:** É o **eletrocardiograma**.\n- **E:** É a **penicilina**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0053",
+  "topico": "PEBIO-22",
+  "enunciado": "Após violência sexual, a vítima deve ser atendida com urgência porque a prevenção do HIV",
+  "alternativas": {
+   "A": "é feita com vacina contra o HIV.",
+   "B": "só funciona se feita depois de um mês.",
+   "C": "deve começar em até 72 horas.",
+   "D": "depende da prisão do agressor.",
+   "E": "exige boletim de ocorrência antes do atendimento."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** PEP; quanto antes, melhor.\n\n- **A:** São **antirretrovirais**.\n- **B:** Perde o **efeito**.\n- **D:** **Não** depende.\n- **E:** **Não** exige.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0054",
+  "topico": "PEBIO-22",
+  "enunciado": "Relacione as infecções aos tratamentos ou controles e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Sífilis\n\n2. HIV\n\n3. Candidíase\n\n( ) Antifúngico.\n\n( ) Penicilina.\n\n( ) Antirretrovirais.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O HIV é **controlado**, mas ainda não tem cura disponível para todos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0055",
+  "topico": "PEBIO-22",
+  "enunciado": "Uma cidade testou 800 gestantes e encontrou 24 com sífilis. A proporção de casos é de",
+  "alternativas": {
+   "A": "0,3%.",
+   "B": "33%.",
+   "C": "8%.",
+   "D": "24%.",
+   "E": "3%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 24 ÷ 800.\n\n- **A:** Errou a **vírgula**.\n- **B:** **Inverteu** a divisão.\n- **C:** **Não** corresponde.\n- **D:** **Repetiu** o número.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0056",
+  "topico": "PEBIO-22",
+  "enunciado": "O HIV tem RNA e usa três enzimas: transcriptase reversa, integrase e protease. Um remédio que bloqueia a **integrase** impede",
+  "alternativas": {
+   "A": "a união do DNA viral ao da célula.",
+   "B": "a montagem final das proteínas do vírus.",
+   "C": "a produção de hemácias.",
+   "D": "a entrada do ar nos pulmões.",
+   "E": "a cópia do RNA viral em DNA dentro do citoplasma."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Etapa essencial do ciclo.\n\n- **B:** É da **protease**.\n- **C:** **Não** há relação.\n- **D:** **Não** há relação.\n- **E:** É da **transcriptase** reversa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0057",
+  "topico": "PEBIO-22",
+  "enunciado": "Um homem com gonorreia toma parte do antibiótico e guarda o resto \"para a próxima vez\". Os dois erros são",
+  "alternativas": {
+   "A": "usar antibiótico em infecção bacteriana e procurar o médico.",
+   "B": "interromper o tratamento e se automedicar depois.",
+   "C": "fazer exame e repouso.",
+   "D": "tratar a parceira e usar camisinha.",
+   "E": "tomar o remédio com água e guardar longe do sol."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Favorece a resistência.\n\n- **A:** Estão **certos**.\n- **C:** **Não** são erros.\n- **D:** Estão **certos**.\n- **E:** **Não** são os erros.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0058",
+  "topico": "PEBIO-22",
+  "enunciado": "Um estudo mostra aumento de casos de HIV **diagnosticados** depois de uma campanha de testes. Isso pode indicar que",
+  "alternativas": {
+   "A": "a camisinha deixou de funcionar no País.",
+   "B": "os testes são falsos.",
+   "C": "o vírus passou a ser transmitido pelo ar.",
+   "D": "mais pessoas descobriram a infecção que já tinham.",
+   "E": "a campanha transmitiu o vírus às pessoas testadas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Maior detecção.\n\n- **A:** **Não** é a conclusão.\n- **B:** **Não** é a conclusão.\n- **C:** **Não** passou.\n- **E:** O teste **não** transmite.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0059",
+  "topico": "PEBIO-22",
+  "enunciado": "Assinale a alternativa que associa corretamente a infecção à possível complicação.",
+  "alternativas": {
+   "A": "Sífilis – aumento da imunidade.",
+   "B": "Tricomoníase – perda da audição.",
+   "C": "Hepatite B crônica – cirrose e câncer do fígado.",
+   "D": "Herpes genital – câncer do pulmão em fumantes.",
+   "E": "HPV – anemia por falta de ferro."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Prevenção por vacina.\n\n- **A:** **Não** aumenta.\n- **B:** **Não** é a complicação.\n- **D:** **Não** é a complicação.\n- **E:** É **câncer** do colo do útero.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0060",
+  "topico": "PEBIO-22",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A camisinha deve ser usada também no sexo oral para reduzir riscos.\n\nII. Pílula anticoncepcional protege contra infecções sexualmente transmissíveis.\n\nIII. A sífilis tem cura, mas a pessoa pode se infectar de novo.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A pílula só previne a **gravidez**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

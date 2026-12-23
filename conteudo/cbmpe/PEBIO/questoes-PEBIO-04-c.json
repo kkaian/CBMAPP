@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-04-0041",
+  "topico": "PEBIO-04",
+  "enunciado": "A molécula que guarda a informação genética é o",
+  "alternativas": {
+   "A": "DNA.",
+   "B": "colágeno.",
+   "C": "glicogênio.",
+   "D": "colesterol.",
+   "E": "ATP."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ácido desoxirribonucleico.\n\n- **B:** É **proteína**.\n- **C:** É **reserva** de açúcar.\n- **D:** É **lipídio**.\n- **E:** Fornece **energia**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0042",
+  "topico": "PEBIO-04",
+  "enunciado": "No RNA, a base que substitui a timina é a",
+  "alternativas": {
+   "A": "adenina.",
+   "B": "uracila.",
+   "C": "guanina.",
+   "D": "desoxirribose.",
+   "E": "citosina."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Liga-se à adenina.\n\n- **A:** Existe nos **dois**.\n- **C:** Existe nos **dois**.\n- **D:** É o **açúcar** do DNA.\n- **E:** Existe nos **dois**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0043",
+  "topico": "PEBIO-04",
+  "enunciado": "A forma tridimensional do DNA é descrita como",
+  "alternativas": {
+   "A": "cubo.",
+   "B": "anel de proteínas.",
+   "C": "fita simples em zigue-zague.",
+   "D": "esfera oca.",
+   "E": "dupla hélice."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Modelo de Watson e Crick.\n\n- **A:** **Não** é.\n- **B:** É de **nucleotídeos**.\n- **C:** Tem **duas** fitas.\n- **D:** **Não** é.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0044",
+  "topico": "PEBIO-04",
+  "enunciado": "Uma alteração na sequência do DNA é chamada de",
+  "alternativas": {
+   "A": "digestão.",
+   "B": "mitose.",
+   "C": "mutação.",
+   "D": "fermentação.",
+   "E": "tradução."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Pode ser neutra, útil ou prejudicial.\n\n- **A:** Quebra **alimentos**.\n- **B:** É divisão **celular**.\n- **D:** Produz **energia**.\n- **E:** É a síntese de **proteína**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0045",
+  "topico": "PEBIO-04",
+  "enunciado": "Um nucleotídeo é formado por",
+  "alternativas": {
+   "A": "glicerol e três ácidos graxos.",
+   "B": "aminoácido, glicose e fosfato.",
+   "C": "fosfato, açúcar e base nitrogenada.",
+   "D": "proteína, lipídio e base.",
+   "E": "duas glicoses."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Unidade do DNA e do RNA.\n\n- **A:** É um **triglicerídeo**.\n- **B:** Aminoácido é das **proteínas**.\n- **D:** **Não** é a composição.\n- **E:** É um **dissacarídeo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0046",
+  "topico": "PEBIO-04",
+  "enunciado": "O RNA **ribossômico** tem como função",
+  "alternativas": {
+   "A": "guardar os genes humanos.",
+   "B": "levar a mensagem do núcleo ao citoplasma.",
+   "C": "produzir ATP.",
+   "D": "transportar os aminoácidos da célula.",
+   "E": "formar os ribossomos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Junto com proteínas.\n\n- **A:** É o **DNA**.\n- **B:** É o **mensageiro**.\n- **C:** É da **mitocôndria**.\n- **D:** É o **transportador**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0047",
+  "topico": "PEBIO-04",
+  "enunciado": "O códon do RNA mensageiro é **GCA**. O anticódon correspondente no RNA transportador é",
+  "alternativas": {
+   "A": "CGU.",
+   "B": "CGA.",
+   "C": "GCA.",
+   "D": "ACG.",
+   "E": "CGT."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** G–C, C–G, A–U.\n\n- **B:** A última base deveria ser **U**.\n- **C:** **Repetiu** o códon.\n- **D:** **Inverteu** a ordem.\n- **E:** RNA **não** tem timina.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0048",
+  "topico": "PEBIO-04",
+  "enunciado": "O DNA de uma célula humana, com cerca de dois metros, cabe no núcleo porque",
+  "alternativas": {
+   "A": "perde metade das bases.",
+   "B": "se enrola em proteínas chamadas histonas.",
+   "C": "é cortado em pedaços e jogado no citoplasma.",
+   "D": "vira RNA durante o repouso da célula.",
+   "E": "fica fora da célula."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Cromatina compactada.\n\n- **A:** **Não** perde.\n- **C:** **Não** é.\n- **D:** **Não** vira.\n- **E:** Fica **dentro**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0049",
+  "topico": "PEBIO-04",
+  "enunciado": "Uma mutação **sem sentido** (*nonsense*) é aquela que",
+  "alternativas": {
+   "A": "não muda o aminoácido da proteína.",
+   "B": "cria um códon de parada antes da hora.",
+   "C": "só ocorre em vírus.",
+   "D": "duplica o cromossomo inteiro.",
+   "E": "troca um aminoácido por outro parecido."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Proteína incompleta.\n\n- **A:** É a **silenciosa**.\n- **C:** Ocorre em **todos**.\n- **D:** É alteração **cromossômica**.\n- **E:** É de **sentido trocado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0050",
+  "topico": "PEBIO-04",
+  "enunciado": "O tipo sanguíneo AB mostra os dois antígenos ao mesmo tempo. A relação entre os alelos A e B é de",
+  "alternativas": {
+   "A": "codominância.",
+   "B": "recessividade.",
+   "C": "dominância completa de A sobre B.",
+   "D": "herança ligada ao sexo.",
+   "E": "ausência de genes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Os dois se manifestam.\n\n- **B:** O **O** é recessivo.\n- **C:** Os **dois** aparecem.\n- **D:** O gene está em **autossomo**.\n- **E:** **Há** genes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0051",
+  "topico": "PEBIO-04",
+  "enunciado": "Um homem tem o gene de uma doença ligada ao **cromossomo Y**. Ele o transmitirá",
+  "alternativas": {
+   "A": "a todas as filhas e a nenhum filho homem.",
+   "B": "a todos os filhos e filhas.",
+   "C": "a ninguém.",
+   "D": "a todos os filhos homens e a nenhuma filha.",
+   "E": "à metade das filhas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Filhas recebem o X do pai.\n\n- **A:** É o caso do **X** do pai.\n- **B:** Só aos **homens**.\n- **C:** **Transmite**.\n- **E:** Filhas **não** recebem Y.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0052",
+  "topico": "PEBIO-04",
+  "enunciado": "A enzima **DNA polimerase** atua",
+  "alternativas": {
+   "A": "na quebra da gordura no intestino.",
+   "B": "na produção do RNA mensageiro.",
+   "C": "na adição de nucleotídeos à nova fita.",
+   "D": "no transporte de oxigênio.",
+   "E": "na ligação de aminoácidos no ribossomo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Replicação.\n\n- **A:** É a **lipase**.\n- **B:** É a **RNA** polimerase.\n- **D:** É a **hemoglobina**.\n- **E:** É da **tradução**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0053",
+  "topico": "PEBIO-04",
+  "enunciado": "O **operon lac** das bactérias é ligado quando há lactose no meio. O exemplo mostra",
+  "alternativas": {
+   "A": "a herança de caracteres adquiridos.",
+   "B": "a mutação dirigida.",
+   "C": "a perda de genes que não são usados pela bactéria.",
+   "D": "a morte da bactéria.",
+   "E": "a regulação da atividade dos genes."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Só produz a enzima quando é útil.\n\n- **A:** **Não** é o caso.\n- **B:** **Não** é o caso.\n- **C:** Os genes **continuam**.\n- **D:** **Não** é o caso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0054",
+  "topico": "PEBIO-04",
+  "enunciado": "Relacione os processos aos produtos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Replicação\n\n2. Transcrição\n\n3. Tradução\n\n( ) RNA.\n\n( ) Proteína.\n\n( ) DNA.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "2 – 3 – 1.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O fluxo comum da informação é **DNA → RNA → proteína**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0055",
+  "topico": "PEBIO-04",
+  "enunciado": "Um trecho de DNA de fita dupla tem 200 pares de bases, com 120 adeninas. O número de **citosinas** é",
+  "alternativas": {
+   "A": "80",
+   "B": "120",
+   "C": "40",
+   "D": "280",
+   "E": "160"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 400 bases: 240 são A e T; sobram 160 para C e G.\n\n- **B:** É o número de **timinas**.\n- **C:** É a **metade** do certo.\n- **D:** Subtraiu só as **adeninas**.\n- **E:** É a **soma** de C e G.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0056",
+  "topico": "PEBIO-04",
+  "enunciado": "Um casal, ambos portadores (Aa) de uma doença recessiva, quer saber a chance de ter uma criança **portadora sem a doença**. Ela é de",
+  "alternativas": {
+   "A": "1/8",
+   "B": "1",
+   "C": "1/2",
+   "D": "3/4",
+   "E": "1/4"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Aa em dois dos quatro casos.\n\n- **A:** **Não** corresponde.\n- **B:** Há **outros** resultados.\n- **D:** É a chance de **não** ter a doença.\n- **E:** É a chance de ter a **doença**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0057",
+  "topico": "PEBIO-04",
+  "enunciado": "Pai do grupo A (Ai) e mãe do grupo B (Bi) podem ter filhos dos grupos",
+  "alternativas": {
+   "A": "A e B, apenas.",
+   "B": "AB, apenas.",
+   "C": "O, apenas.",
+   "D": "A, B e AB, mas nunca O.",
+   "E": "A, B, AB e O."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Quatro combinações.\n\n- **A:** Faltam **AB** e **O**.\n- **B:** Faltam os **outros**.\n- **C:** Faltam os **outros**.\n- **D:** Os dois têm o alelo **i**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0058",
+  "topico": "PEBIO-04",
+  "enunciado": "A inserção de **três** bases em um gene costuma ser menos grave que a de uma ou duas porque",
+  "alternativas": {
+   "A": "só o RNA é alterado, e não o DNA.",
+   "B": "o ribossomo lê de quatro em quatro.",
+   "C": "três bases formam sempre códon de parada.",
+   "D": "acrescenta um aminoácido sem deslocar a leitura.",
+   "E": "a célula elimina sempre as três bases inseridas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A trinca é mantida.\n\n- **A:** O **DNA** foi alterado.\n- **B:** Lê de **três** em três.\n- **C:** **Nem** sempre.\n- **E:** **Não** elimina.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0059",
+  "topico": "PEBIO-04",
+  "enunciado": "Assinale a alternativa que relaciona corretamente a condição à sua causa genética.",
+  "alternativas": {
+   "A": "Síndrome de Down – falta do cromossomo 21.",
+   "B": "Síndrome de Turner – falta de um cromossomo sexual.",
+   "C": "Anemia falciforme – ausência do cromossomo Y.",
+   "D": "Albinismo – excesso de melanina.",
+   "E": "Daltonismo – cromossomo 21 a mais em todas as células."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 45, X.\n\n- **A:** É **excesso**.\n- **C:** É **troca** de um aminoácido.\n- **D:** É **falta**.\n- **E:** É gene no **X**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0060",
+  "topico": "PEBIO-04",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O código genético é praticamente o mesmo em todos os seres vivos.\n\nII. Um mesmo códon pode indicar vários aminoácidos diferentes.\n\nIII. Nas bactérias, transcrição e tradução podem ocorrer ao mesmo tempo.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Um aminoácido pode ter vários códons, mas cada códon indica **um** só.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

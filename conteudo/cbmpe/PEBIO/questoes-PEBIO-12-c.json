@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-12-0041",
+  "topico": "PEBIO-12",
+  "enunciado": "O maior órgão do corpo humano é",
+  "alternativas": {
+   "A": "o fígado.",
+   "B": "o coração.",
+   "C": "a pele.",
+   "D": "o estômago cheio, após a refeição.",
+   "E": "o cérebro."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cerca de 2 m² no adulto.\n\n- **A:** É o maior órgão **interno**.\n- **B:** Tem o tamanho de um **punho**.\n- **D:** É **menor**.\n- **E:** Pesa cerca de **1,4 kg**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0042",
+  "topico": "PEBIO-12",
+  "enunciado": "A insulina é produzida",
+  "alternativas": {
+   "A": "no pâncreas.",
+   "B": "na vesícula biliar.",
+   "C": "nos rins.",
+   "D": "no fígado.",
+   "E": "na tireoide."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Nas ilhotas.\n\n- **B:** Guarda a **bile**.\n- **C:** **Filtram** o sangue.\n- **D:** **Armazena** glicogênio.\n- **E:** Produz **T3 e T4**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0043",
+  "topico": "PEBIO-12",
+  "enunciado": "O hormônio do crescimento é liberado",
+  "alternativas": {
+   "A": "pela bexiga.",
+   "B": "pela hipófise.",
+   "C": "pelos pulmões.",
+   "D": "pelo estômago.",
+   "E": "pelas glândulas do suor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Na base do cérebro.\n\n- **A:** Guarda **urina**.\n- **C:** Trocam **gases**.\n- **D:** **Digere** proteínas.\n- **E:** Resfriam o **corpo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0044",
+  "topico": "PEBIO-12",
+  "enunciado": "O conjunto de órgãos que trabalham juntos forma",
+  "alternativas": {
+   "A": "um tecido.",
+   "B": "um folheto do embrião.",
+   "C": "uma molécula.",
+   "D": "uma organela.",
+   "E": "um sistema."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Como o digestório.\n\n- **A:** É conjunto de **células**.\n- **B:** É da **embriologia**.\n- **C:** É de **átomos**.\n- **D:** Fica **dentro** da célula.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0045",
+  "topico": "PEBIO-12",
+  "enunciado": "A **vasodilatação** na pele, durante o exercício no calor, serve para",
+  "alternativas": {
+   "A": "levar calor do interior à superfície.",
+   "B": "impedir a entrada de oxigênio nos músculos.",
+   "C": "aumentar a glicose.",
+   "D": "reduzir a produção de suor.",
+   "E": "guardar o calor dentro do corpo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pele avermelhada.\n\n- **B:** **Não** é o efeito.\n- **C:** **Não** é o efeito.\n- **D:** O suor **aumenta**.\n- **E:** É a **vasoconstrição**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0046",
+  "topico": "PEBIO-12",
+  "enunciado": "As glândulas **sebáceas** da pele produzem",
+  "alternativas": {
+   "A": "insulina.",
+   "B": "sebo, que lubrifica pele e pelos.",
+   "C": "saliva.",
+   "D": "suor, que resfria o corpo por evaporação.",
+   "E": "leite."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Oleosidade.\n\n- **A:** É do **pâncreas**.\n- **C:** São as **salivares**.\n- **D:** São as **sudoríparas**.\n- **E:** São as **mamárias**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0047",
+  "topico": "PEBIO-12",
+  "enunciado": "O tremor de frio ajuda a manter a temperatura porque",
+  "alternativas": {
+   "A": "os ossos se aquecem com o atrito.",
+   "B": "o sangue para de circular.",
+   "C": "a contração muscular gera calor.",
+   "D": "a pele produz mais suor.",
+   "E": "o movimento atrai o calor do ar para a pele."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Termogênese.\n\n- **A:** **Não** é a causa.\n- **B:** **Não** para.\n- **D:** Suor **resfria**.\n- **E:** **Não** atrai.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0048",
+  "topico": "PEBIO-12",
+  "enunciado": "A cavidade abdominal é separada da torácica",
+  "alternativas": {
+   "A": "pelo mediastino.",
+   "B": "pelo umbigo e pela pele da barriga.",
+   "C": "pela coluna lombar.",
+   "D": "pelo esterno.",
+   "E": "pelo diafragma."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Músculo da respiração.\n\n- **A:** Fica **no** tórax.\n- **B:** **Não** separam.\n- **C:** Fica **atrás**.\n- **D:** Fica na **frente** do tórax.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0049",
+  "topico": "PEBIO-12",
+  "enunciado": "O **fígado**, em relação às regiões do abdome, localiza-se, principalmente, no quadrante",
+  "alternativas": {
+   "A": "central, abaixo do umbigo.",
+   "B": "inferior esquerdo, junto ao intestino grosso.",
+   "C": "superior direito.",
+   "D": "superior esquerdo.",
+   "E": "inferior direito."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Protegido pelas costelas.\n\n- **A:** Fica a **bexiga**.\n- **B:** Fica o **sigmoide**.\n- **D:** Ficam **baço** e estômago.\n- **E:** Fica o **apêndice**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0050",
+  "topico": "PEBIO-12",
+  "enunciado": "Um golpe no lado **esquerdo**, nas últimas costelas, pode romper um órgão que sangra muito, que é",
+  "alternativas": {
+   "A": "a vesícula biliar.",
+   "B": "o baço.",
+   "C": "a laringe.",
+   "D": "o apêndice.",
+   "E": "a tireoide."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Hemorragia interna.\n\n- **A:** Fica à **direita**.\n- **C:** Fica no **pescoço**.\n- **D:** Fica à **direita**, embaixo.\n- **E:** Fica no **pescoço**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0051",
+  "topico": "PEBIO-12",
+  "enunciado": "O hormônio **melatonina** está ligado",
+  "alternativas": {
+   "A": "à coagulação.",
+   "B": "à contração do coração.",
+   "C": "ao crescimento dos ossos.",
+   "D": "ao sono, com aumento no escuro.",
+   "E": "à digestão das gorduras após o almoço."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Glândula pineal.\n\n- **A:** São os **fatores** de coagulação.\n- **B:** **Não** é a função.\n- **C:** É o **GH**.\n- **E:** É a **bile**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0052",
+  "topico": "PEBIO-12",
+  "enunciado": "O hipertireoidismo costuma causar",
+  "alternativas": {
+   "A": "pressão sempre baixa.",
+   "B": "parada do crescimento do cabelo só em idosos.",
+   "C": "ganho de peso, sono excessivo e pele seca e fria.",
+   "D": "excesso de glicose na urina.",
+   "E": "perda de peso, nervosismo e coração acelerado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Metabolismo alto.\n\n- **A:** Costuma **subir**.\n- **B:** **Não** é o quadro.\n- **C:** É o **hipo**tireoidismo.\n- **D:** É o **diabetes**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0053",
+  "topico": "PEBIO-12",
+  "enunciado": "O **posterior** (dorsal) e o **anterior** (ventral) do corpo correspondem, por exemplo,",
+  "alternativas": {
+   "A": "às costas e ao peito.",
+   "B": "à pele e ao osso.",
+   "C": "à cabeça e aos pés.",
+   "D": "ao ombro e à ponta dos dedos da mão.",
+   "E": "ao lado direito e ao esquerdo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Atrás e à frente.\n\n- **B:** São **superficial** e profundo.\n- **C:** São **superior** e inferior.\n- **D:** São **proximal** e distal.\n- **E:** São **laterais**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0054",
+  "topico": "PEBIO-12",
+  "enunciado": "Relacione as estruturas da pele às funções e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Melanócito\n\n2. Glândula sudorípara\n\n3. Hipoderme\n\n( ) Reserva de gordura e isolamento térmico.\n\n( ) Produção de pigmento.\n\n( ) Perda de calor por evaporação.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A **derme** tem colágeno, vasos e nervos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0055",
+  "topico": "PEBIO-12",
+  "enunciado": "Pela regra dos nove, um adulto queimou toda a parte da **frente do tronco** e uma perna inteira. A área queimada é de",
+  "alternativas": {
+   "A": "45%.",
+   "B": "54%.",
+   "C": "18%.",
+   "D": "36%.",
+   "E": "27%."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 18% + 18%.\n\n- **A:** Somou **outra** perna pela metade.\n- **B:** Contou a frente e as **costas**.\n- **C:** Contou só **uma** região.\n- **E:** Contou a perna como **9%**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0056",
+  "topico": "PEBIO-12",
+  "enunciado": "Para cada litro de suor evaporado, o corpo perde cerca de 580 kcal. Um bombeiro que evapora 1,5 L dissipa, aproximadamente,",
+  "alternativas": {
+   "A": "1.160 kcal.",
+   "B": "8.700 kcal.",
+   "C": "870 kcal.",
+   "D": "387 kcal.",
+   "E": "580 kcal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 580 × 1,5.\n\n- **A:** É para **2 L**.\n- **B:** Errou a **vírgula**.\n- **D:** **Dividiu** por 1,5.\n- **E:** É para **1 L**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0057",
+  "topico": "PEBIO-12",
+  "enunciado": "Uma pessoa sem tireoide toma o hormônio em comprimido. Quando a dose está alta, a hipófise",
+  "alternativas": {
+   "A": "não percebe a mudança.",
+   "B": "deixa de existir.",
+   "C": "passa a produzir insulina.",
+   "D": "aumenta o TSH, para acompanhar a dose tomada.",
+   "E": "reduz o TSH."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Realimentação negativa.\n\n- **A:** **Percebe**.\n- **B:** **Não** deixa.\n- **C:** É do **pâncreas**.\n- **D:** O efeito é **inverso**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0058",
+  "topico": "PEBIO-12",
+  "enunciado": "Uma vítima fica horas em água fria e, retirada, para de tremer e fica sonolenta. A parada do tremor significa que",
+  "alternativas": {
+   "A": "a água estava morna.",
+   "B": "a hipotermia se agravou.",
+   "C": "ela está com febre.",
+   "D": "houve insolação.",
+   "E": "ela já se aqueceu e pode andar sozinha até a ambulância."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O corpo já não consegue gerar calor.\n\n- **A:** Estava **fria**.\n- **C:** A temperatura **caiu**.\n- **D:** É o quadro **oposto**.\n- **E:** É sinal de **piora**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0059",
+  "topico": "PEBIO-12",
+  "enunciado": "Assinale a alternativa que associa corretamente a glândula, o hormônio e o efeito.",
+  "alternativas": {
+   "A": "Paratireoide – paratormônio – aumento do cálcio no sangue.",
+   "B": "Pâncreas – glucagon – queda da glicose no sangue depois da refeição.",
+   "C": "Suprarrenal – melatonina – sono.",
+   "D": "Tireoide – adrenalina – resposta ao susto.",
+   "E": "Hipófise – insulina – crescimento."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Retira cálcio do osso.\n\n- **B:** O glucagon **aumenta**.\n- **C:** É da **pineal**.\n- **D:** É da **suprarrenal**.\n- **E:** É o **GH**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0060",
+  "topico": "PEBIO-12",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A pele participa da produção de vitamina D com a luz do sol.\n\nII. A epiderme é nutrida por vasos próprios.\n\nIII. O cortisol é liberado em situações de estresse.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A epiderme é nutrida pela **derme**, por difusão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

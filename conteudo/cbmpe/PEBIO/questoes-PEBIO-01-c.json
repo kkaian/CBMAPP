@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-01-0041",
+  "topico": "PEBIO-01",
+  "enunciado": "A organela responsável pela fotossíntese nas plantas é o",
+  "alternativas": {
+   "A": "lisossomo.",
+   "B": "centríolo.",
+   "C": "ribossomo.",
+   "D": "complexo golgiense.",
+   "E": "cloroplasto."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Contém clorofila.\n\n- **A:** Faz a **digestão** celular.\n- **B:** Participa da **divisão** celular.\n- **C:** Produz **proteínas**.\n- **D:** **Empacota** substâncias.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0042",
+  "topico": "PEBIO-01",
+  "enunciado": "A parte da célula onde fica a maior parte do DNA dos eucariontes é",
+  "alternativas": {
+   "A": "o citoesqueleto.",
+   "B": "o vacúolo.",
+   "C": "o núcleo.",
+   "D": "a parede celular.",
+   "E": "a membrana plasmática."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Guarda os cromossomos.\n\n- **A:** Dá **forma**.\n- **B:** **Armazena** água e outras substâncias.\n- **D:** Dá **rigidez**.\n- **E:** **Controla** entradas e saídas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0043",
+  "topico": "PEBIO-01",
+  "enunciado": "A passagem de água por uma membrana semipermeável chama-se",
+  "alternativas": {
+   "A": "fagocitose.",
+   "B": "osmose.",
+   "C": "transcrição.",
+   "D": "fotossíntese.",
+   "E": "exocitose."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Do meio menos para o mais concentrado.\n\n- **A:** É o englobamento de **sólidos**.\n- **C:** Produz **RNA**.\n- **D:** Produz **açúcar**.\n- **E:** É a **saída** de material em vesículas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0044",
+  "topico": "PEBIO-01",
+  "enunciado": "Os ribossomos têm a função de",
+  "alternativas": {
+   "A": "produzir proteínas.",
+   "B": "gerar energia.",
+   "C": "digerir partículas englobadas pela célula.",
+   "D": "guardar água.",
+   "E": "controlar a divisão."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Tradução.\n\n- **B:** É da **mitocôndria**.\n- **C:** É do **lisossomo**.\n- **D:** É do **vacúolo**.\n- **E:** É do **núcleo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0045",
+  "topico": "PEBIO-01",
+  "enunciado": "Um gás como o oxigênio atravessa a membrana diretamente entre os lipídios, sem gastar energia. O transporte é a",
+  "alternativas": {
+   "A": "difusão simples.",
+   "B": "difusão facilitada, por canal de proteína.",
+   "C": "pinocitose.",
+   "D": "osmose.",
+   "E": "bomba de íons."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Molécula pequena e apolar.\n\n- **B:** Usa **proteína**.\n- **C:** Usa **vesículas**.\n- **D:** É a passagem de **água**.\n- **E:** Gasta **ATP**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0046",
+  "topico": "PEBIO-01",
+  "enunciado": "A **pinocitose** se diferencia da fagocitose por englobar",
+  "alternativas": {
+   "A": "bactérias inteiras e restos de células mortas.",
+   "B": "a parede celular.",
+   "C": "o núcleo de outra célula.",
+   "D": "apenas oxigênio.",
+   "E": "gotículas de líquido."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Vesículas pequenas.\n\n- **A:** É a **fagocitose**.\n- **B:** **Não** ocorre.\n- **C:** **Não** ocorre.\n- **D:** Ele passa por **difusão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0047",
+  "topico": "PEBIO-01",
+  "enunciado": "Os **centríolos**, presentes nas células animais, participam",
+  "alternativas": {
+   "A": "do armazenamento de amido.",
+   "B": "da formação de cílios e flagelos.",
+   "C": "da digestão de gorduras.",
+   "D": "da produção de clorofila nas folhas.",
+   "E": "da síntese de hormônios esteroides."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Também do fuso.\n\n- **A:** **Não** participam.\n- **C:** **Não** participam.\n- **D:** **Não** participam.\n- **E:** É do retículo **liso**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0048",
+  "topico": "PEBIO-01",
+  "enunciado": "O glicocálix, camada de açúcares ligada à face externa da membrana, atua",
+  "alternativas": {
+   "A": "na cópia do DNA.",
+   "B": "na produção de ATP durante o repouso da célula.",
+   "C": "no reconhecimento entre as células.",
+   "D": "na formação do fuso.",
+   "E": "na quebra da glicose."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Também na proteção.\n\n- **A:** Ocorre no **núcleo**.\n- **B:** É da **mitocôndria**.\n- **D:** É do **centrossomo**.\n- **E:** Ocorre no **citoplasma**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0049",
+  "topico": "PEBIO-01",
+  "enunciado": "Batatas cortadas foram postas em água com muito sal. Após uma hora, ficaram moles. As células",
+  "alternativas": {
+   "A": "fizeram divisão.",
+   "B": "absorveram todo o sal da solução.",
+   "C": "produziram mais amido.",
+   "D": "ganharam água e estouraram a parede celular.",
+   "E": "perderam água para o meio."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Meio hipertônico.\n\n- **A:** **Não** ocorreu.\n- **B:** O efeito principal é a saída de **água**.\n- **C:** **Não** ocorreu.\n- **D:** O meio é **hipertônico**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0050",
+  "topico": "PEBIO-01",
+  "enunciado": "O material genético das bactérias fica",
+  "alternativas": {
+   "A": "na parede celular.",
+   "B": "em mitocôndrias.",
+   "C": "no complexo golgiense.",
+   "D": "no citoplasma, em uma região chamada nucleoide.",
+   "E": "dentro de um núcleo com dupla membrana."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Sem carioteca.\n\n- **A:** **Não** fica.\n- **B:** Bactérias **não** têm.\n- **C:** Bactérias **não** têm.\n- **E:** É dos **eucariontes**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0051",
+  "topico": "PEBIO-01",
+  "enunciado": "Uma célula do músculo cardíaco tem milhares de mitocôndrias porque",
+  "alternativas": {
+   "A": "precisa de muito ATP.",
+   "B": "não usa oxigênio.",
+   "C": "armazena clorofila.",
+   "D": "secreta grande quantidade de muco e enzimas.",
+   "E": "faz fotossíntese."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Contrai sem parar.\n\n- **B:** **Usa** muito.\n- **C:** **Não** armazena.\n- **D:** É de células **secretoras**.\n- **E:** É das **plantas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0052",
+  "topico": "PEBIO-01",
+  "enunciado": "O **vacúolo central** da célula vegetal adulta tem como função",
+  "alternativas": {
+   "A": "guardar o DNA.",
+   "B": "armazenar água e manter a turgidez.",
+   "C": "produzir a energia usada na divisão celular.",
+   "D": "fabricar proteínas de exportação.",
+   "E": "realizar a fotossíntese no escuro."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Pode ocupar quase toda a célula.\n\n- **A:** É do **núcleo**.\n- **C:** É da **mitocôndria**.\n- **D:** É do retículo **rugoso**.\n- **E:** É do **cloroplasto**, com luz.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0053",
+  "topico": "PEBIO-01",
+  "enunciado": "A exocitose é o processo pelo qual uma célula do pâncreas",
+  "alternativas": {
+   "A": "quebra a glicose.",
+   "B": "duplica o seu DNA.",
+   "C": "libera enzimas para fora em vesículas.",
+   "D": "perde água por osmose.",
+   "E": "engloba bactérias presentes no sangue."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A vesícula se funde à membrana.\n\n- **A:** É a **respiração**.\n- **B:** É a **replicação**.\n- **D:** É outro **transporte**.\n- **E:** É a **fagocitose**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0054",
+  "topico": "PEBIO-01",
+  "enunciado": "Relacione os transportes às características e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Difusão simples\n\n2. Difusão facilitada\n\n3. Transporte ativo\n\n( ) Contra o gradiente, com gasto de ATP.\n\n( ) A favor do gradiente, direto pelos lipídios.\n\n( ) A favor do gradiente, por proteína.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os dois primeiros são **passivos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0055",
+  "topico": "PEBIO-01",
+  "enunciado": "Uma célula cúbica de aresta 1 passou a ter aresta 2. A relação superfície/volume",
+  "alternativas": {
+   "A": "caiu de 6 para 1,5.",
+   "B": "triplicou.",
+   "C": "ficou igual a 6.",
+   "D": "caiu pela metade, de 6 para 3.",
+   "E": "dobrou, de 6 para 12, porque a célula cresceu."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 6/1 e 24/8.\n\n- **A:** Seria com aresta **4**.\n- **B:** **Caiu**.\n- **C:** Passou a **3**.\n- **E:** O volume cresce **mais**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0056",
+  "topico": "PEBIO-01",
+  "enunciado": "Uma célula é tratada com um inibidor da bomba de sódio e potássio. Com o tempo, ela",
+  "alternativas": {
+   "A": "incha, pois acumula sódio e atrai água.",
+   "B": "forma parede celular.",
+   "C": "divide-se mais rápido.",
+   "D": "passa a produzir mais ATP.",
+   "E": "murcha, pois todo o sódio sai da célula sem gasto de energia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Osmose.\n\n- **B:** **Não** forma.\n- **C:** **Não** é o efeito.\n- **D:** **Não** é o efeito.\n- **E:** O sódio **entra**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0057",
+  "topico": "PEBIO-01",
+  "enunciado": "Aminoácidos marcados com substância radioativa são dados a uma célula secretora. Três minutos depois, a marca aparece no retículo rugoso; aos vinte, aparecerá",
+  "alternativas": {
+   "A": "na parede celular.",
+   "B": "nos centríolos.",
+   "C": "nos cloroplastos.",
+   "D": "no núcleo, para formar novos genes da célula.",
+   "E": "no complexo golgiense."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Próxima etapa da via de secreção.\n\n- **A:** Célula animal **não** tem.\n- **B:** **Não** fazem parte da via.\n- **C:** Célula animal **não** tem.\n- **D:** **Não** vai ao núcleo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0058",
+  "topico": "PEBIO-01",
+  "enunciado": "Um cientista observa célula com parede, ribossomos e DNA circular, sem mitocôndrias nem carioteca. Trata-se de célula",
+  "alternativas": {
+   "A": "de protozoário.",
+   "B": "bacteriana.",
+   "C": "vegetal.",
+   "D": "de um fungo unicelular, como a levedura.",
+   "E": "animal, em processo de divisão."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Procarionte.\n\n- **A:** É **eucarionte**.\n- **C:** Tem **mitocôndria** e núcleo.\n- **D:** É **eucarionte**.\n- **E:** Tem **carioteca** e mitocôndria.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0059",
+  "topico": "PEBIO-01",
+  "enunciado": "Assinale a alternativa que relaciona corretamente a falha à consequência.",
+  "alternativas": {
+   "A": "Falha dos ribossomos → excesso de proteínas.",
+   "B": "Falha dos lisossomos → excesso de fotossíntese nas folhas.",
+   "C": "Falha dos cílios das vias aéreas → acúmulo de muco.",
+   "D": "Falha das mitocôndrias → excesso de ATP.",
+   "E": "Falha da membrana → maior controle do que entra."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Infecções repetidas.\n\n- **A:** Haveria **falta**.\n- **B:** **Não** há relação.\n- **D:** Haveria **falta**.\n- **E:** Haveria **menor** controle.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0060",
+  "topico": "PEBIO-01",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O retículo liso participa da neutralização de álcool e remédios.\n\nII. A parede celular dos fungos é formada por celulose.\n\nIII. Mitocôndrias e cloroplastos têm DNA próprio.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A parede dos fungos é de **quitina**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-08-0041",
+  "topico": "PEBIO-08",
+  "enunciado": "Os animais pertencem ao reino",
+  "alternativas": {
+   "A": "Fungi.",
+   "B": "Animalia.",
+   "C": "Protista.",
+   "D": "Plantae.",
+   "E": "Monera."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ou Metazoa.\n\n- **A:** É o dos **fungos**.\n- **C:** É o dos **protozoários** e algas.\n- **D:** É o das **plantas**.\n- **E:** É o das **bactérias**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0042",
+  "topico": "PEBIO-08",
+  "enunciado": "O nome científico do cão doméstico é *Canis familiaris*. A palavra *familiaris* é o",
+  "alternativas": {
+   "A": "nome do filo.",
+   "B": "nome da família biológica.",
+   "C": "nome da classe.",
+   "D": "nome do reino.",
+   "E": "epíteto específico."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Completa o nome da espécie.\n\n- **A:** É **Chordata**.\n- **B:** É **Canidae**.\n- **C:** É **Mammalia**.\n- **D:** É **Animalia**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0043",
+  "topico": "PEBIO-08",
+  "enunciado": "O leite vira iogurte pela ação de",
+  "alternativas": {
+   "A": "bactérias.",
+   "B": "vermes.",
+   "C": "algas.",
+   "D": "vírus.",
+   "E": "protozoários do intestino."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Lactobacilos.\n\n- **B:** São **animais**.\n- **C:** **Não** fazem iogurte.\n- **D:** **Não** fazem iogurte.\n- **E:** **Não** fazem iogurte.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0044",
+  "topico": "PEBIO-08",
+  "enunciado": "Os seres formados por **uma** só célula são chamados de",
+  "alternativas": {
+   "A": "autótrofos.",
+   "B": "unicelulares.",
+   "C": "vertebrados.",
+   "D": "pluricelulares.",
+   "E": "vasculares."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Como as bactérias.\n\n- **A:** **Produzem** o alimento.\n- **C:** Têm **coluna**.\n- **D:** Têm **muitas** células.\n- **E:** Têm **vasos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0045",
+  "topico": "PEBIO-08",
+  "enunciado": "Os seres **eucariontes, heterótrofos e com parede de quitina** pertencem ao reino",
+  "alternativas": {
+   "A": "Protista, no grupo das amebas.",
+   "B": "Plantae.",
+   "C": "Monera.",
+   "D": "Animalia.",
+   "E": "Fungi."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Absorvem o alimento.\n\n- **A:** **Não** têm quitina.\n- **B:** Têm parede de **celulose** e são autótrofas.\n- **C:** São **procariontes**.\n- **D:** **Não** têm parede celular.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0046",
+  "topico": "PEBIO-08",
+  "enunciado": "As **micorrizas** são associações entre fungos e raízes. A planta ganha",
+  "alternativas": {
+   "A": "proteção total contra incêndios e secas.",
+   "B": "clorofila do fungo.",
+   "C": "oxigênio produzido pelo fungo.",
+   "D": "mais água e minerais.",
+   "E": "sementes prontas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O fungo recebe açúcares.\n\n- **A:** **Não** é o ganho.\n- **B:** Fungo **não** tem.\n- **C:** **Não** produz.\n- **E:** **Não** é o ganho.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0047",
+  "topico": "PEBIO-08",
+  "enunciado": "O **ciclo lisogênico** de um vírus se diferencia do lítico porque",
+  "alternativas": {
+   "A": "o DNA viral se integra ao da célula, sem destruí-la logo.",
+   "B": "o vírus se reproduz fora da célula.",
+   "C": "o vírus deixa de ter material genético.",
+   "D": "a célula explode em poucos minutos, com centenas de vírus.",
+   "E": "o vírus vira bactéria."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Fica latente.\n\n- **B:** **Não** se reproduz.\n- **C:** **Tem**.\n- **D:** É o **lítico**.\n- **E:** **Não** vira.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0048",
+  "topico": "PEBIO-08",
+  "enunciado": "As leveduras se reproduzem, em geral, por",
+  "alternativas": {
+   "A": "polinização.",
+   "B": "sementes.",
+   "C": "brotamento.",
+   "D": "esporos levados por insetos até a flor.",
+   "E": "ovos com casca."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Reprodução assexuada.\n\n- **A:** É das **plantas** com flor.\n- **B:** É das **plantas**.\n- **D:** **Não** é o caso.\n- **E:** É de **aves** e répteis.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0049",
+  "topico": "PEBIO-08",
+  "enunciado": "Uma bactéria **Gram-positiva** difere da Gram-negativa por ter",
+  "alternativas": {
+   "A": "flagelo de celulose.",
+   "B": "núcleo organizado e mitocôndrias.",
+   "C": "parede mais espessa de peptidoglicano.",
+   "D": "ausência de DNA.",
+   "E": "duas membranas externas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Retém o corante roxo.\n\n- **A:** **Não** é a diferença.\n- **B:** Nenhuma **tem**.\n- **D:** **Tem** DNA.\n- **E:** É a **negativa** que tem membrana externa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0050",
+  "topico": "PEBIO-08",
+  "enunciado": "O protozoário *Trypanosoma cruzi* se locomove por",
+  "alternativas": {
+   "A": "pernas articuladas.",
+   "B": "cílios em todo o corpo.",
+   "C": "pseudópodes.",
+   "D": "flagelo.",
+   "E": "nadadeiras."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Flagelado.\n\n- **A:** São de **artrópodes**.\n- **B:** Como o ***Paramecium***.\n- **C:** Como a **ameba**.\n- **E:** São de **peixes**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0051",
+  "topico": "PEBIO-08",
+  "enunciado": "As **arqueas** costumam ser lembradas por viverem",
+  "alternativas": {
+   "A": "em ambientes extremos, como fontes quentes.",
+   "B": "exclusivamente no ar.",
+   "C": "na copa das árvores da Mata Atlântica.",
+   "D": "apenas em rochas da Lua.",
+   "E": "só dentro do corpo humano, causando gripe."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Também em locais comuns.\n\n- **B:** **Não** é a marca.\n- **C:** **Não** é a marca.\n- **D:** **Não**.\n- **E:** **Não** causam gripe.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0052",
+  "topico": "PEBIO-08",
+  "enunciado": "O fungo que cresce entre os dedos dos pés gosta de locais",
+  "alternativas": {
+   "A": "com muita luz do sol direta e vento constante.",
+   "B": "quentes e úmidos.",
+   "C": "sem matéria orgânica.",
+   "D": "secos e gelados.",
+   "E": "com muito sal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Por isso, deve-se secar bem.\n\n- **A:** **Desfavorece** o fungo.\n- **C:** Ele se **alimenta** dela.\n- **D:** É o **oposto**.\n- **E:** **Desfavorece** o fungo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0053",
+  "topico": "PEBIO-08",
+  "enunciado": "Cobras-corais verdadeiras e falsas têm nomes populares iguais em várias regiões. O nome científico é útil porque",
+  "alternativas": {
+   "A": "é mais curto do que o nome popular.",
+   "B": "descreve o veneno.",
+   "C": "muda em cada país, conforme a língua local.",
+   "D": "é escolhido pelo povo.",
+   "E": "evita confusão entre espécies."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Padrão mundial.\n\n- **A:** **Nem** sempre.\n- **B:** **Nem** sempre.\n- **C:** É **universal**.\n- **D:** Segue **regras**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0054",
+  "topico": "PEBIO-08",
+  "enunciado": "Relacione os seres aos reinos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Monera\n\n2. Protista\n\n3. Fungi\n\n( ) Levedura do pão.\n\n( ) Cianobactéria.\n\n( ) *Giardia*.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Apesar do antigo nome \"alga azul\", a **cianobactéria** é procarionte.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0055",
+  "topico": "PEBIO-08",
+  "enunciado": "Uma colônia de bactérias dobra a cada 30 minutos. Para passar de 100 para 1.600 células, são necessárias",
+  "alternativas": {
+   "A": "3 horas e meia.",
+   "B": "2 horas.",
+   "C": "4 horas.",
+   "D": "8 horas.",
+   "E": "1 hora."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Quatro duplicações.\n\n- **A:** São **sete** duplicações.\n- **C:** Contou **1 hora** por duplicação.\n- **D:** **Contou** 16 meias horas.\n- **E:** São **duas** duplicações.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0056",
+  "topico": "PEBIO-08",
+  "enunciado": "Três animais têm as classificações: A (*Felis catus*), B (*Panthera onca*) e C (*Panthera leo*). Pode-se afirmar que",
+  "alternativas": {
+   "A": "B e C são mais próximos entre si que de A.",
+   "B": "os três são do mesmo gênero.",
+   "C": "B e C são da mesma espécie.",
+   "D": "A é de outro reino.",
+   "E": "A e B pertencem à mesma espécie, por serem felinos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mesmo gênero.\n\n- **B:** A é de **outro**.\n- **C:** Epítetos **diferentes**.\n- **D:** Todos são **animais**.\n- **E:** Gêneros **distintos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0057",
+  "topico": "PEBIO-08",
+  "enunciado": "Um hospital troca o antibiótico e a infecção continua. O exame revela um fungo. O tratamento falhava porque",
+  "alternativas": {
+   "A": "fungos não causam doença em seres humanos.",
+   "B": "o fungo se alimenta de antibiótico.",
+   "C": "o remédio foi dado com água.",
+   "D": "antibióticos agem em bactérias, e não em fungos.",
+   "E": "fungos são vírus disfarçados, imunes a qualquer remédio."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Usa-se antifúngico.\n\n- **A:** **Causam**.\n- **B:** **Não** é a causa.\n- **C:** **Não** é a causa.\n- **E:** **Não** são vírus.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0058",
+  "topico": "PEBIO-08",
+  "enunciado": "Uma característica é **exclusiva** de um grupo no cladograma e surgiu em seu ancestral. Os pelos dos mamíferos são exemplo de",
+  "alternativas": {
+   "A": "órgão vestigial.",
+   "B": "convergência com as aves.",
+   "C": "caráter sem valor na classificação.",
+   "D": "caráter presente em todos os vertebrados desde os peixes.",
+   "E": "novidade evolutiva do grupo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Caráter derivado compartilhado.\n\n- **A:** **Não** é o caso.\n- **B:** Aves têm **penas**.\n- **C:** Tem **valor**.\n- **D:** Só nos **mamíferos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0059",
+  "topico": "PEBIO-08",
+  "enunciado": "Assinale a alternativa que associa corretamente o ser vivo à sua importância.",
+  "alternativas": {
+   "A": "Protozoários – produção de antibióticos como a penicilina.",
+   "B": "Fungos – fotossíntese nas florestas.",
+   "C": "Algas unicelulares marinhas – base de cadeias alimentares.",
+   "D": "Bactérias do solo – produção de sementes nas flores.",
+   "E": "Vírus – fermentação do pão."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Fitoplâncton.\n\n- **A:** É de **fungo**.\n- **B:** São **decompositores**.\n- **D:** Atuam na **decomposição** e no nitrogênio.\n- **E:** É da **levedura**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0060",
+  "topico": "PEBIO-08",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Toda bactéria causa doença.\n\nII. Os príons são proteínas capazes de causar doença.\n\nIII. Quanto mais categorias em comum, maior o parentesco entre dois seres.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A maioria das bactérias é **inofensiva** ou útil.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

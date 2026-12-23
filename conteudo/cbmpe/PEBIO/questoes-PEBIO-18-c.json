@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-18-0041",
+  "topico": "PEBIO-18",
+  "enunciado": "O ciclo da água começa com a passagem do líquido para vapor, chamada de",
+  "alternativas": {
+   "A": "evaporação.",
+   "B": "solidificação.",
+   "C": "infiltração.",
+   "D": "condensação.",
+   "E": "precipitação."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pela ação do Sol.\n\n- **B:** É do líquido para o **sólido**.\n- **C:** É a entrada no **solo**.\n- **D:** É do **vapor** para o líquido.\n- **E:** É a **chuva**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0042",
+  "topico": "PEBIO-18",
+  "enunciado": "O lixo eletrônico deve ser",
+  "alternativas": {
+   "A": "misturado ao lixo orgânico da cozinha.",
+   "B": "queimado no quintal.",
+   "C": "entregue em pontos de coleta.",
+   "D": "jogado no rio.",
+   "E": "enterrado na horta."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Contém metais tóxicos.\n\n- **A:** Impede a **reciclagem**.\n- **B:** Libera **gases** tóxicos.\n- **D:** **Contamina** a água.\n- **E:** **Contamina** o solo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0043",
+  "topico": "PEBIO-18",
+  "enunciado": "A extinção de uma espécie significa que",
+  "alternativas": {
+   "A": "ela tem poucos filhotes por ano.",
+   "B": "ela está dormindo no inverno.",
+   "C": "ela vive só em zoológicos.",
+   "D": "ela mudou de país.",
+   "E": "não há mais nenhum indivíduo vivo dela."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Perda definitiva.\n\n- **A:** Pode estar **ameaçada**.\n- **B:** É **hibernação**.\n- **C:** É extinta na **natureza**.\n- **D:** É **migração**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0044",
+  "topico": "PEBIO-18",
+  "enunciado": "O gás de efeito estufa liberado na respiração dos seres vivos é",
+  "alternativas": {
+   "A": "o argônio, presente no ar em pequena parte.",
+   "B": "o gás carbônico.",
+   "C": "o oxigênio.",
+   "D": "o nitrogênio.",
+   "E": "o ozônio."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** CO₂.\n\n- **A:** **Não** participa.\n- **C:** É **consumido**.\n- **D:** **Não** é de efeito estufa.\n- **E:** **Não** é liberado.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0045",
+  "topico": "PEBIO-18",
+  "enunciado": "Os decompositores participam do ciclo do carbono ao",
+  "alternativas": {
+   "A": "devolver CO₂ pela respiração.",
+   "B": "criar carbono novo.",
+   "C": "fixar nitrogênio no petróleo.",
+   "D": "retirar CO₂ do ar pela fotossíntese.",
+   "E": "transformar carbono em oxigênio puro."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Degradam a matéria orgânica.\n\n- **B:** A matéria é **reciclada**.\n- **C:** **Não** é o processo.\n- **D:** São as **plantas**.\n- **E:** **Não** transformam.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0046",
+  "topico": "PEBIO-18",
+  "enunciado": "A **bioacumulação** é o aumento de uma substância",
+  "alternativas": {
+   "A": "no ar das cidades durante a madrugada.",
+   "B": "no corpo de um ser ao longo da vida.",
+   "C": "na chuva ácida.",
+   "D": "em cada nível da cadeia, do menor ao maior.",
+   "E": "nas rochas profundas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Entra mais do que sai.\n\n- **A:** É **poluição** do ar.\n- **C:** **Não** é.\n- **D:** É a **biomagnificação**.\n- **E:** **Não** é.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0047",
+  "topico": "PEBIO-18",
+  "enunciado": "A **inversão térmica**, comum no inverno em grandes cidades, agrava a poluição porque",
+  "alternativas": {
+   "A": "o ar quente do solo leva a fumaça para o espaço.",
+   "B": "a chuva aumenta demais.",
+   "C": "as fábricas dobram a produção.",
+   "D": "o vento sopra mais forte.",
+   "E": "o ar frio fica preso perto do solo com os poluentes."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sem circulação vertical.\n\n- **A:** É a situação **normal**.\n- **B:** Costuma haver **pouca** chuva.\n- **C:** **Não** é a causa.\n- **D:** O ar fica **parado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0048",
+  "topico": "PEBIO-18",
+  "enunciado": "As **ilhas de calor** nas cidades são causadas por",
+  "alternativas": {
+   "A": "ventos frios do mar.",
+   "B": "excesso de parques e lagos no centro.",
+   "C": "asfalto, concreto e falta de árvores.",
+   "D": "vulcões ativos.",
+   "E": "proximidade da linha do Equador apenas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Absorvem e guardam calor.\n\n- **A:** **Refrescam**.\n- **B:** **Reduzem** o calor.\n- **D:** **Não** é a causa.\n- **E:** Ocorrem em **várias** latitudes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0049",
+  "topico": "PEBIO-18",
+  "enunciado": "A queima da cana antes do corte, comum na Zona da Mata, prejudica a saúde porque",
+  "alternativas": {
+   "A": "contamina o sal marinho.",
+   "B": "aumenta o oxigênio disponível nas cidades.",
+   "C": "lança fuligem e gases no ar.",
+   "D": "mata os vírus da gripe.",
+   "E": "esfria a região."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Problemas respiratórios.\n\n- **A:** **Não** é o efeito.\n- **B:** **Consome** oxigênio.\n- **D:** **Não** é o efeito.\n- **E:** **Não** esfria.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0050",
+  "topico": "PEBIO-18",
+  "enunciado": "Uma espécie que só existe em uma determinada região é chamada de",
+  "alternativas": {
+   "A": "cosmopolita.",
+   "B": "endêmica.",
+   "C": "exótica.",
+   "D": "pioneira.",
+   "E": "invasora com rápida expansão."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Como várias da Caatinga.\n\n- **A:** Vive no mundo **todo**.\n- **C:** Vem de **fora**.\n- **D:** Inicia a **sucessão**.\n- **E:** É exótica que se **espalha**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0051",
+  "topico": "PEBIO-18",
+  "enunciado": "A **compostagem** doméstica aproveita",
+  "alternativas": {
+   "A": "remédios vencidos e seringas usadas.",
+   "B": "plásticos.",
+   "C": "vidros e latas.",
+   "D": "pilhas e baterias.",
+   "E": "restos de frutas, verduras e folhas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Vira adubo.\n\n- **A:** Têm descarte **próprio**.\n- **B:** **Não** se decompõem assim.\n- **C:** Vão para a **reciclagem**.\n- **D:** São **tóxicas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0052",
+  "topico": "PEBIO-18",
+  "enunciado": "A fixação **industrial** do nitrogênio, usada para fazer adubo, trouxe como problema ambiental",
+  "alternativas": {
+   "A": "o aumento da camada de ozônio.",
+   "B": "o fim do nitrogênio na atmosfera.",
+   "C": "a morte das plantas por falta de adubo.",
+   "D": "o excesso de nitrato em rios e lagos.",
+   "E": "a redução da produção de alimentos no mundo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Eutrofização.\n\n- **A:** **Não** é o efeito.\n- **B:** Continua com **78%**.\n- **C:** É o **contrário**.\n- **E:** **Aumentou**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0053",
+  "topico": "PEBIO-18",
+  "enunciado": "Espécies **guarda-chuva**, como a onça-pintada, são importantes para a conservação porque",
+  "alternativas": {
+   "A": "proteger sua grande área protege muitas outras.",
+   "B": "fazem sombra para as plantas.",
+   "C": "não dependem do ambiente.",
+   "D": "vivem só em árvores altas, longe dos rios.",
+   "E": "são as mais fáceis de criar em casa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Efeito indireto.\n\n- **B:** **Não** é a razão.\n- **C:** **Dependem**.\n- **D:** **Não** é a razão.\n- **E:** **Não** são.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0054",
+  "topico": "PEBIO-18",
+  "enunciado": "Relacione os poluentes aos efeitos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. CFC\n\n2. Dióxido de enxofre\n\n3. Monóxido de carbono\n\n( ) Impede o transporte de oxigênio no sangue.\n\n( ) Destrói o ozônio.\n\n( ) Forma chuva ácida.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O CO₂, por sua vez, intensifica o **efeito estufa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0055",
+  "topico": "PEBIO-18",
+  "enunciado": "Uma árvore retira cerca de 20 kg de CO₂ por ano. Um carro emite 2 t por ano. Para compensar um carro, são necessárias",
+  "alternativas": {
+   "A": "10 árvores.",
+   "B": "1.000 árvores.",
+   "C": "22 árvores.",
+   "D": "100 árvores.",
+   "E": "40 árvores."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 2.000 ÷ 20.\n\n- **A:** Errou a **conversão**.\n- **B:** Errou a **conversão**.\n- **C:** **Somou**.\n- **E:** **Multiplicou** 2 por 20.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0056",
+  "topico": "PEBIO-18",
+  "enunciado": "Em um rio, a concentração de oxigênio cai logo depois do esgoto e sobe quilômetros adiante. A recuperação ocorre porque",
+  "alternativas": {
+   "A": "o rio deixa de receber ar.",
+   "B": "as bactérias passam a produzir mais esgoto rio abaixo.",
+   "C": "o esgoto vira oxigênio.",
+   "D": "os peixes soltam oxigênio na água.",
+   "E": "a matéria orgânica diminui e a água volta a se oxigenar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Autodepuração.\n\n- **A:** **Recebe**.\n- **B:** **Consomem** a matéria.\n- **C:** **Não** vira.\n- **D:** Eles **consomem**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0057",
+  "topico": "PEBIO-18",
+  "enunciado": "O reflorestamento com uma só espécie exótica tem menos valor para a biodiversidade que o plantio de várias nativas porque",
+  "alternativas": {
+   "A": "cresce debaixo da terra.",
+   "B": "oferece poucos recursos à fauna local.",
+   "C": "impede qualquer chuva.",
+   "D": "retira mais espécies raras do solo e as espalha pela região.",
+   "E": "não faz fotossíntese."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Baixa diversidade.\n\n- **A:** **Não** cresce.\n- **C:** **Não** impede.\n- **D:** **Não** é a razão.\n- **E:** **Faz**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0058",
+  "topico": "PEBIO-18",
+  "enunciado": "A **pegada hídrica** de 1 kg de carne é de 15.000 L, e a de 1 kg de feijão, 5.000 L. Quem troca 200 g de carne por 200 g de feijão economiza",
+  "alternativas": {
+   "A": "2.000 L.",
+   "B": "4.000 L.",
+   "C": "1.000 L.",
+   "D": "3.000 L.",
+   "E": "10.000 L."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** (15.000 − 5.000) × 0,2.\n\n- **B:** **Somou** os dois.\n- **C:** É só o **feijão**.\n- **D:** É só a **carne**.\n- **E:** É a diferença por **quilo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0059",
+  "topico": "PEBIO-18",
+  "enunciado": "Assinale a alternativa que relaciona corretamente a causa ao problema.",
+  "alternativas": {
+   "A": "Reciclagem do alumínio – maior gasto de energia.",
+   "B": "Plantio de mata ciliar – assoreamento.",
+   "C": "Garimpo ilegal – mercúrio nos rios.",
+   "D": "Uso de bicicleta – aumento do efeito estufa nas cidades grandes.",
+   "E": "Tratamento de esgoto – eutrofização."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Contamina peixes e pessoas.\n\n- **A:** **Economiza**.\n- **B:** **Evita**.\n- **D:** **Reduz** emissões.\n- **E:** **Evita**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0060",
+  "topico": "PEBIO-18",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O raio transforma parte do nitrogênio do ar em formas aproveitáveis pelas plantas.\n\nII. O efeito estufa natural é prejudicial e deveria ser eliminado.\n\nIII. O calcário e os combustíveis fósseis são reservas de carbono.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Sem o efeito estufa **natural**, a Terra seria gelada.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

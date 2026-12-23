@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-17-0041",
+  "topico": "PEBIO-17",
+  "enunciado": "Na cadeia alimentar, a planta é",
+  "alternativas": {
+   "A": "consumidora de último nível.",
+   "B": "predadora.",
+   "C": "decompositora.",
+   "D": "consumidora primária.",
+   "E": "produtora."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Faz fotossíntese.\n\n- **A:** É o **topo**.\n- **B:** **Caça** outro animal.\n- **C:** São fungos e **bactérias**.\n- **D:** É o **herbívoro**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0042",
+  "topico": "PEBIO-17",
+  "enunciado": "O bioma da maior floresta do Brasil é",
+  "alternativas": {
+   "A": "o Pantanal, na região Centro-Oeste.",
+   "B": "a Caatinga.",
+   "C": "a Amazônia.",
+   "D": "o Pampa.",
+   "E": "o Cerrado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Região Norte.\n\n- **A:** É **planície** alagada.\n- **B:** É do **Nordeste**.\n- **D:** É do **Sul**.\n- **E:** É do Brasil **Central**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0043",
+  "topico": "PEBIO-17",
+  "enunciado": "A abelha que visita a flor e leva o pólen tem com ela uma relação de",
+  "alternativas": {
+   "A": "canibalismo entre indivíduos da mesma espécie.",
+   "B": "mutualismo.",
+   "C": "competição.",
+   "D": "parasitismo.",
+   "E": "predatismo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** As duas ganham.\n\n- **A:** **Não** é o caso.\n- **C:** As duas **perdem**.\n- **D:** Uma **perde**.\n- **E:** Uma **morre**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0044",
+  "topico": "PEBIO-17",
+  "enunciado": "O animal que come só vegetais é",
+  "alternativas": {
+   "A": "herbívoro.",
+   "B": "onívoro.",
+   "C": "autótrofo.",
+   "D": "carnívoro.",
+   "E": "decompositor."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Consumidor primário.\n\n- **B:** Come de **tudo**.\n- **C:** **Produz** o alimento.\n- **D:** Come **carne**.\n- **E:** Atua na matéria **morta**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0045",
+  "topico": "PEBIO-17",
+  "enunciado": "As formigas saúvas dividem tarefas entre operárias, soldados e rainha. Essa relação é",
+  "alternativas": {
+   "A": "inquilinismo.",
+   "B": "competição.",
+   "C": "uma sociedade.",
+   "D": "uma colônia, com indivíduos ligados entre si.",
+   "E": "parasitismo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mesma espécie, com divisão de trabalho.\n\n- **A:** É entre espécies **diferentes**.\n- **B:** Há **cooperação**.\n- **D:** Na colônia estão **unidos** no corpo.\n- **E:** São da **mesma** espécie.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0046",
+  "topico": "PEBIO-17",
+  "enunciado": "A caravela-portuguesa é formada por indivíduos unidos fisicamente, com funções distintas. É exemplo de",
+  "alternativas": {
+   "A": "comensalismo.",
+   "B": "sociedade.",
+   "C": "predatismo.",
+   "D": "população dispersa pelo oceano.",
+   "E": "colônia."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ligação anatômica.\n\n- **A:** É entre espécies **diferentes**.\n- **B:** Os indivíduos são **separados**.\n- **C:** **Não** é o caso.\n- **D:** Estão **unidos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0047",
+  "topico": "PEBIO-17",
+  "enunciado": "A rêmora se prende ao tubarão e come restos do alimento dele, sem prejudicá-lo. A relação é de",
+  "alternativas": {
+   "A": "competição.",
+   "B": "comensalismo.",
+   "C": "mutualismo obrigatório para os dois.",
+   "D": "parasitismo.",
+   "E": "predatismo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Um ganha, e o outro é indiferente.\n\n- **A:** **Não** disputam.\n- **C:** O tubarão **não** ganha.\n- **D:** Haveria **prejuízo**.\n- **E:** **Não** há morte.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0048",
+  "topico": "PEBIO-17",
+  "enunciado": "O eucalipto libera no solo substâncias que dificultam o crescimento de outras plantas. O fenômeno é",
+  "alternativas": {
+   "A": "o amensalismo.",
+   "B": "o mutualismo.",
+   "C": "o comensalismo.",
+   "D": "a sucessão primária.",
+   "E": "a eutrofização dos solos agrícolas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Também chamado de antibiose.\n\n- **B:** Os dois **ganhariam**.\n- **C:** O outro seria **indiferente**.\n- **D:** **Não** é o caso.\n- **E:** É na **água**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0049",
+  "topico": "PEBIO-17",
+  "enunciado": "O **ecótono** é",
+  "alternativas": {
+   "A": "o ninho de uma ave.",
+   "B": "o topo da cadeia alimentar.",
+   "C": "o conjunto de todos os biomas do planeta.",
+   "D": "a primeira espécie a colonizar uma rocha.",
+   "E": "a zona de transição entre dois ecossistemas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Costuma ter muita diversidade.\n\n- **A:** **Não** é.\n- **B:** É o último **nível**.\n- **C:** É a **biosfera**.\n- **D:** É a **pioneira**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0050",
+  "topico": "PEBIO-17",
+  "enunciado": "Uma rocha nua, após erupção vulcânica, é colonizada por liquens. A sucessão é",
+  "alternativas": {
+   "A": "primária.",
+   "B": "artificial.",
+   "C": "regressiva, com perda de espécies.",
+   "D": "secundária.",
+   "E": "clímax."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Não havia vida nem solo.\n\n- **B:** É **natural**.\n- **C:** Há **ganho**.\n- **D:** Havia **solo** e sementes.\n- **E:** É a fase **final**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0051",
+  "topico": "PEBIO-17",
+  "enunciado": "O caju e o maracujá são frutos típicos do Nordeste. A **restinga**, onde o cajueiro é comum, é vegetação",
+  "alternativas": {
+   "A": "de campo do Sul.",
+   "B": "de areia, próxima ao mar.",
+   "C": "subterrânea.",
+   "D": "de rio amazônico.",
+   "E": "de altitude, com neve no inverno."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Associada à Mata Atlântica.\n\n- **A:** É o **Pampa**.\n- **C:** **Não** é.\n- **D:** **Não** é.\n- **E:** **Não** há neve.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0052",
+  "topico": "PEBIO-17",
+  "enunciado": "A introdução de uma espécie **exótica** pode causar extinções porque ela",
+  "alternativas": {
+   "A": "aumenta o número de nichos.",
+   "B": "melhora o solo de todas as regiões invadidas.",
+   "C": "compete ou preda sem ter inimigos naturais.",
+   "D": "sempre morre nos primeiros dias no novo ambiente.",
+   "E": "só vive em zoológicos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Desequilíbrio.\n\n- **A:** **Não** é a razão.\n- **B:** **Não** é a razão.\n- **D:** Algumas se **adaptam**.\n- **E:** **Não**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0053",
+  "topico": "PEBIO-17",
+  "enunciado": "O **nível trófico** com a maior quantidade de energia em uma cadeia é o",
+  "alternativas": {
+   "A": "dos consumidores terciários.",
+   "B": "dos herbívoros.",
+   "C": "dos carnívoros de topo.",
+   "D": "dos produtores.",
+   "E": "dos parasitas dos animais do topo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Base da pirâmide.\n\n- **A:** Tem a **menor**.\n- **B:** Tem cerca de **10%** do anterior.\n- **C:** Tem a **menor**.\n- **E:** Têm **pouca**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0054",
+  "topico": "PEBIO-17",
+  "enunciado": "Relacione os biomas às características e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Caatinga\n\n2. Mata Atlântica\n\n3. Mangue\n\n( ) Solo lamacento, salgado e pobre em oxigênio.\n\n( ) Plantas que perdem folhas na seca.\n\n( ) Floresta úmida, com muitas epífitas.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O mangue é **ecossistema costeiro** associado à Mata Atlântica.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0055",
+  "topico": "PEBIO-17",
+  "enunciado": "Um gavião precisa de 200 kcal por dia e come cobras, que comem ratos, que comem milho. Com 10% de passagem por nível, a energia de milho necessária é de",
+  "alternativas": {
+   "A": "2.000 kcal.",
+   "B": "20.000 kcal.",
+   "C": "200.000 kcal.",
+   "D": "600 kcal.",
+   "E": "2.000.000 kcal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Três passagens: 200 × 10³.\n\n- **A:** É **uma** passagem.\n- **B:** São **duas** passagens.\n- **D:** **Multiplicou** por três.\n- **E:** São **quatro** passagens.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0056",
+  "topico": "PEBIO-17",
+  "enunciado": "Um predador e sua presa têm populações que oscilam. Quando a presa diminui, espera-se que o predador",
+  "alternativas": {
+   "A": "deixe de existir no mesmo dia.",
+   "B": "aumente de imediato, por ter menos concorrência com a presa.",
+   "C": "fique constante para sempre.",
+   "D": "diminua um pouco depois, por falta de alimento.",
+   "E": "vire herbívoro."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Atraso entre as curvas.\n\n- **A:** Há **atraso**.\n- **B:** **Falta** comida.\n- **C:** **Oscila**.\n- **E:** **Não** vira.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0057",
+  "topico": "PEBIO-17",
+  "enunciado": "A densidade de uma população é de 25 roedores por hectare. Em uma mata de 1,2 km², o número esperado é de",
+  "alternativas": {
+   "A": "3.000 roedores.",
+   "B": "30.000 roedores.",
+   "C": "30 roedores.",
+   "D": "480 roedores.",
+   "E": "300 roedores."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 1,2 km² = 120 ha.\n\n- **B:** Usou **1.000** ha por km².\n- **C:** **Não** converteu km² em ha.\n- **D:** **Dividiu**.\n- **E:** Usou **10** ha por km².",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0058",
+  "topico": "PEBIO-17",
+  "enunciado": "Um agricultor usa vespas que atacam a lagarta da cana. A técnica é chamada de controle",
+  "alternativas": {
+   "A": "mecânico, com armadilhas de metal.",
+   "B": "biológico, e reduz o uso de veneno.",
+   "C": "químico, e aumenta o número de lagartas resistentes no campo.",
+   "D": "genético, por clonagem da lagarta.",
+   "E": "térmico, com uso do fogo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Inimigo natural da praga.\n\n- **A:** **Não** é.\n- **C:** **Não** usa produto químico.\n- **D:** **Não** é.\n- **E:** **Não** é.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0059",
+  "topico": "PEBIO-17",
+  "enunciado": "Assinale a alternativa em que o exemplo e o conceito ecológico estão corretos.",
+  "alternativas": {
+   "A": "Açude com água, luz e seres vivos – população.",
+   "B": "Fundo do açude onde vive o bagre – nicho.",
+   "C": "Planeta Terra com vida – bioma.",
+   "D": "Todas as tilápias de um açude – ecossistema com fatores do meio.",
+   "E": "Todos os peixes, algas e bactérias de um açude – comunidade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Conjunto das populações.\n\n- **A:** É **ecossistema**.\n- **B:** É **habitat**.\n- **C:** É **biosfera**.\n- **D:** É **população**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0060",
+  "topico": "PEBIO-17",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A matéria circula no ecossistema, e a energia tem fluxo em um só sentido.\n\nII. A competição ocorre apenas entre espécies diferentes.\n\nIII. O parasita, em geral, é menor que o hospedeiro e não o mata de imediato.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Há competição também **dentro** da espécie.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -747,6 +747,7 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Biologia a 60 por tópico** (1.440 questões).
 - **23/12** — **Atualidades a 60 por tópico** (480 questões), só com fatos até 29/09/2026.
 - **23/12** — **História de Pernambuco a 60 por tópico** (480 questões).
 - **23/12** — **CBMPE rumo a 60 por tópico.** Meta de todas as matérias passou de 40 para 60. Direito Constitucional pronto (1.080 questões), artigos de ECA, Estatuto da Juventude, Maria da Penha e Constituição conferidos no Planalto.

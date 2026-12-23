@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-21-0041",
+  "topico": "PEBIO-21",
+  "enunciado": "A gripe e o sarampo são causados por",
+  "alternativas": {
+   "A": "vírus.",
+   "B": "protozoários transmitidos por mosquito.",
+   "C": "bactérias.",
+   "D": "fungos.",
+   "E": "vermes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Prevenção por vacina.\n\n- **B:** Causam **malária**.\n- **C:** Causam **tuberculose** e tétano.\n- **D:** Causam **micoses**.\n- **E:** Causam **ascaridíase**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0042",
+  "topico": "PEBIO-21",
+  "enunciado": "A tuberculose atinge principalmente",
+  "alternativas": {
+   "A": "as unhas.",
+   "B": "os dentes.",
+   "C": "os ossos do crânio do adulto.",
+   "D": "os olhos.",
+   "E": "os pulmões."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Tosse por três semanas ou mais.\n\n- **A:** **Não** é o principal.\n- **B:** **Não** é o principal.\n- **C:** **Não** é o principal.\n- **D:** **Não** é o principal.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0043",
+  "topico": "PEBIO-21",
+  "enunciado": "Lavar as mãos com água e sabão previne",
+  "alternativas": {
+   "A": "a miopia.",
+   "B": "várias infecções, como diarreias e gripes.",
+   "C": "a picada de mosquito.",
+   "D": "apenas doenças genéticas da família.",
+   "E": "a mordida de animais."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Remove micróbios.\n\n- **A:** **Não** previne.\n- **C:** Usa-se **repelente**.\n- **D:** **Não** previne.\n- **E:** **Não** previne.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0044",
+  "topico": "PEBIO-21",
+  "enunciado": "O verme que penetra na pele de quem anda descalço em solo com fezes é",
+  "alternativas": {
+   "A": "o esquistossomo.",
+   "B": "a tênia.",
+   "C": "o ancilóstomo.",
+   "D": "o plasmódio da malária.",
+   "E": "a lombriga."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Causa o amarelão.\n\n- **A:** Entra pela pele na **água**.\n- **B:** Vem da **carne** malcozida.\n- **D:** É **protozoário**, por mosquito.\n- **E:** Entra pela **boca**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0045",
+  "topico": "PEBIO-21",
+  "enunciado": "A **hanseníase** apresenta como sinal característico",
+  "alternativas": {
+   "A": "inchaço nas glândulas da bochecha.",
+   "B": "manchas na pele com perda de sensibilidade.",
+   "C": "bolhas dolorosas que aparecem e somem em um dia.",
+   "D": "olhos e pele amarelados.",
+   "E": "tosse com sangue."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Tem cura, com tratamento gratuito.\n\n- **A:** É a **caxumba**.\n- **C:** **Não** é o sinal.\n- **D:** É a **icterícia**.\n- **E:** Lembra a **tuberculose**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0046",
+  "topico": "PEBIO-21",
+  "enunciado": "A **cólera** mata, sobretudo, porque causa",
+  "alternativas": {
+   "A": "perda intensa de água e sais pela diarreia.",
+   "B": "queda dos cabelos.",
+   "C": "infarto por entupimento de artéria do coração.",
+   "D": "destruição dos pulmões.",
+   "E": "hemorragia dentro do cérebro."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reidratação salva vidas.\n\n- **B:** **Não** é o efeito.\n- **C:** **Não** é a causa.\n- **D:** **Não** é a causa.\n- **E:** **Não** é a causa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0047",
+  "topico": "PEBIO-21",
+  "enunciado": "A **toxoplasmose** preocupa na gravidez porque pode afetar o feto. A prevenção inclui",
+  "alternativas": {
+   "A": "evitar aperto de mão.",
+   "B": "beber só leite.",
+   "C": "usar mosquiteiro, já que é transmitida por mosquito.",
+   "D": "lavar verduras e evitar carne crua.",
+   "E": "tomar antibiótico todos os dias, sem receita."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** E cuidado com fezes de gato.\n\n- **A:** **Não** é a transmissão.\n- **B:** **Não** previne.\n- **C:** **Não** é.\n- **E:** **Não** se recomenda.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0048",
+  "topico": "PEBIO-21",
+  "enunciado": "A **febre tifoide** e a hepatite A têm em comum",
+  "alternativas": {
+   "A": "a origem genética.",
+   "B": "a transmissão pela picada de mosquitos do gênero *Aedes*.",
+   "C": "a causa por fungo.",
+   "D": "a cura por cirurgia.",
+   "E": "a transmissão por água e alimentos contaminados."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Via fecal-oral.\n\n- **A:** São **infecciosas**.\n- **B:** **Não** é por mosquito.\n- **C:** **Bactéria** e vírus.\n- **D:** **Não** é.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0049",
+  "topico": "PEBIO-21",
+  "enunciado": "O **zika** se diferencia da dengue por ter, além do mosquito,",
+  "alternativas": {
+   "A": "transmissão pelo solo.",
+   "B": "transmissão por alimentos enlatados.",
+   "C": "origem em bactéria resistente a antibióticos.",
+   "D": "cura por antibiótico.",
+   "E": "transmissão sexual e da mãe para o feto."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Risco de microcefalia.\n\n- **A:** **Não** tem.\n- **B:** **Não** tem.\n- **C:** É **vírus**.\n- **D:** É **vírus**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0050",
+  "topico": "PEBIO-21",
+  "enunciado": "A **sarna** (escabiose) é causada por",
+  "alternativas": {
+   "A": "uma bactéria do ar.",
+   "B": "um verme do intestino.",
+   "C": "um vírus que atinge os nervos.",
+   "D": "um ácaro que vive na pele.",
+   "E": "falta de banho, apenas, sem agente vivo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Coceira pior à noite.\n\n- **A:** **Não** é.\n- **B:** **Não** é.\n- **C:** **Não** é.\n- **E:** Há um **ácaro**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0051",
+  "topico": "PEBIO-21",
+  "enunciado": "A **caxumba** atinge, em geral,",
+  "alternativas": {
+   "A": "os cabelos.",
+   "B": "as glândulas salivares.",
+   "C": "os rins e a bexiga.",
+   "D": "as válvulas do coração do paciente idoso.",
+   "E": "a medula óssea."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Parótidas.\n\n- **A:** **Não** é o alvo.\n- **C:** **Não** é o alvo.\n- **D:** **Não** é o alvo.\n- **E:** **Não** é o alvo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0052",
+  "topico": "PEBIO-21",
+  "enunciado": "O mosquito da **filariose** (elefantíase), já registrada no Grande Recife, é o",
+  "alternativas": {
+   "A": "*Culex*.",
+   "B": "*Aedes*.",
+   "C": "barbeiro.",
+   "D": "mosquito-palha, também chamado de birigui.",
+   "E": "*Anopheles*."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A muriçoca comum.\n\n- **B:** Transmite a **dengue**.\n- **C:** Transmite **Chagas**.\n- **D:** Transmite a **leishmaniose**.\n- **E:** Transmite a **malária**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0053",
+  "topico": "PEBIO-21",
+  "enunciado": "Uma **zoonose** transmitida por gatos doentes, que causa feridas na pele e é provocada por fungo, é",
+  "alternativas": {
+   "A": "a esquistossomose, comum em Pernambuco.",
+   "B": "a caxumba.",
+   "C": "a esporotricose.",
+   "D": "a dengue.",
+   "E": "a hepatite B."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Comum em áreas urbanas.\n\n- **A:** É por **caramujo** e água.\n- **B:** É de pessoa a **pessoa**.\n- **D:** É por **mosquito**.\n- **E:** É por **sangue** e relação sexual.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0054",
+  "topico": "PEBIO-21",
+  "enunciado": "Relacione as doenças aos vetores e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Barbeiro\n\n2. Mosquito-palha\n\n3. Carrapato\n\n( ) Febre maculosa.\n\n( ) Doença de Chagas.\n\n( ) Leishmaniose.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A **peste** é transmitida pela pulga do rato.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0055",
+  "topico": "PEBIO-21",
+  "enunciado": "O sarampo tem número básico de reprodução perto de 15. Para interromper a transmissão, a parte imune da população deve ser de cerca de",
+  "alternativas": {
+   "A": "15%.",
+   "B": "50%.",
+   "C": "93%.",
+   "D": "75%.",
+   "E": "7%."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 1 − 1/15.\n\n- **A:** **Repetiu** o número.\n- **B:** Seria para número **2**.\n- **D:** Seria para número **4**.\n- **E:** É a parte que **sobra**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0056",
+  "topico": "PEBIO-21",
+  "enunciado": "Uma criança tem diarreia, olhos fundos e boca seca. Beber só água pura em grande quantidade não é o ideal porque",
+  "alternativas": {
+   "A": "a água pura contém micróbios em qualquer situação.",
+   "B": "a água aumenta a febre.",
+   "C": "a água interrompe a diarreia de repente.",
+   "D": "a criança não absorve água.",
+   "E": "faltam os sais perdidos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Usa-se soro de reidratação oral.\n\n- **A:** Se tratada, **não**.\n- **B:** **Não** aumenta.\n- **C:** **Não** interrompe.\n- **D:** **Absorve**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0057",
+  "topico": "PEBIO-21",
+  "enunciado": "Um paciente com malária tem febre a cada 48 horas. O intervalo corresponde",
+  "alternativas": {
+   "A": "ao horário em que o mosquito pica o doente dentro de casa.",
+   "B": "ao rompimento das hemácias com liberação do parasita.",
+   "C": "à digestão das refeições.",
+   "D": "à troca de turno do hospital.",
+   "E": "à produção de vírus no fígado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ciclo no sangue.\n\n- **A:** **Não** é a causa.\n- **C:** **Não** é a causa.\n- **D:** **Não** é a causa.\n- **E:** É **protozoário**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0058",
+  "topico": "PEBIO-21",
+  "enunciado": "Após uma enchente, uma equipe de resgate recebe orientação sobre doenças. A combinação correta de medida e doença é",
+  "alternativas": {
+   "A": "jejum contra dengue.",
+   "B": "protetor solar contra cólera.",
+   "C": "máscara contra esquistossomose.",
+   "D": "botas e luvas contra leptospirose.",
+   "E": "repelente contra tétano e hepatite A nos abrigos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Evita contato com a água suja.\n\n- **A:** É o **mosquito**.\n- **B:** É pela **água**.\n- **C:** É pela **pele**.\n- **E:** Usam-se **vacina** e higiene.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0059",
+  "topico": "PEBIO-21",
+  "enunciado": "Assinale a alternativa que associa corretamente a doença, o agente e a prevenção.",
+  "alternativas": {
+   "A": "Tétano – bactéria – vacina.",
+   "B": "Micose – vírus – repelente.",
+   "C": "Esquistossomose – vírus – vacina.",
+   "D": "Raiva – bactéria – antibiótico após os sintomas.",
+   "E": "Malária – bactéria – vacina oral obrigatória para viajantes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reforço a cada dez anos.\n\n- **B:** É **fungo**.\n- **C:** É **verme**.\n- **D:** É **vírus**, com vacina após a mordida.\n- **E:** É **protozoário**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0060",
+  "topico": "PEBIO-21",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A doença meningocócica pode ser prevenida por vacina.\n\nII. A raiva humana, depois dos sintomas, é quase sempre fatal.\n\nIII. O barbeiro transmite a doença de Chagas pela saliva, no momento da picada.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O parasita está nas **fezes** do inseto.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

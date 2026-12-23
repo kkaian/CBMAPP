@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-14-0041",
+  "topico": "PEBIO-14",
+  "enunciado": "O coração humano tem",
+  "alternativas": {
+   "A": "três cavidades.",
+   "B": "duas cavidades.",
+   "C": "cinco cavidades separadas por válvulas.",
+   "D": "uma cavidade.",
+   "E": "quatro cavidades."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Dois átrios e dois ventrículos.\n\n- **A:** É o dos **anfíbios**.\n- **B:** É o dos **peixes**.\n- **C:** São **quatro**.\n- **D:** São **quatro**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0042",
+  "topico": "PEBIO-14",
+  "enunciado": "Os vasos que levam o sangue de volta ao coração são",
+  "alternativas": {
+   "A": "os brônquios.",
+   "B": "os ureteres.",
+   "C": "as veias.",
+   "D": "os capilares linfáticos do pulmão.",
+   "E": "as artérias."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Com válvulas.\n\n- **A:** Levam **ar**.\n- **B:** Levam **urina**.\n- **D:** Recolhem **linfa**.\n- **E:** Levam do **coração** ao corpo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0043",
+  "topico": "PEBIO-14",
+  "enunciado": "O gás que passa dos alvéolos para o sangue é",
+  "alternativas": {
+   "A": "o oxigênio.",
+   "B": "o metano.",
+   "C": "o hélio.",
+   "D": "o gás carbônico.",
+   "E": "o vapor de água do sangue."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Liga-se à hemoglobina.\n\n- **B:** **Não** participa.\n- **C:** **Não** participa.\n- **D:** Faz o caminho **contrário**.\n- **E:** **Sai** na expiração.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0044",
+  "topico": "PEBIO-14",
+  "enunciado": "Fumar é a principal causa de",
+  "alternativas": {
+   "A": "câncer de pulmão.",
+   "B": "raquitismo.",
+   "C": "catarata congênita.",
+   "D": "daltonismo.",
+   "E": "dengue."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Também de enfisema.\n\n- **B:** É falta de vitamina **D**.\n- **C:** **Não** é.\n- **D:** É **genético**.\n- **E:** É causada por **vírus**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0045",
+  "topico": "PEBIO-14",
+  "enunciado": "Os vasos mais finos, onde ocorrem as trocas com os tecidos, são",
+  "alternativas": {
+   "A": "os brônquios.",
+   "B": "a aorta e seus ramos principais.",
+   "C": "as veias cavas.",
+   "D": "os capilares.",
+   "E": "as artérias coronárias."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Parede de uma só camada de células.\n\n- **A:** Levam **ar**.\n- **B:** São **grossos**.\n- **C:** São **grossas**.\n- **E:** Irrigam o **coração**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0046",
+  "topico": "PEBIO-14",
+  "enunciado": "O sangue rico em oxigênio volta do pulmão ao coração pelas",
+  "alternativas": {
+   "A": "artérias pulmonares.",
+   "B": "veias cavas.",
+   "C": "veias jugulares do pescoço.",
+   "D": "artérias coronárias.",
+   "E": "veias pulmonares."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Chegam ao átrio esquerdo.\n\n- **A:** Levam sangue **pobre** em O₂.\n- **B:** Trazem sangue **pobre** do corpo.\n- **C:** Trazem sangue da **cabeça**.\n- **D:** Irrigam o **coração**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0047",
+  "topico": "PEBIO-14",
+  "enunciado": "Na **expiração** em repouso, o diafragma",
+  "alternativas": {
+   "A": "empurra o coração para a barriga.",
+   "B": "fecha a traqueia.",
+   "C": "relaxa e sobe, e o ar sai.",
+   "D": "contrai e desce, e o ar entra nos pulmões.",
+   "E": "fica parado o tempo todo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Volume do tórax diminui.\n\n- **A:** **Não** empurra.\n- **B:** **Não** fecha.\n- **D:** É a **inspiração**.\n- **E:** **Move-se**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0048",
+  "topico": "PEBIO-14",
+  "enunciado": "O pulso sentido no punho corresponde",
+  "alternativas": {
+   "A": "ao retorno do sangue pelas veias do braço.",
+   "B": "à onda de pressão causada pelos batimentos.",
+   "C": "à passagem do impulso nervoso.",
+   "D": "ao movimento do ar nos pulmões.",
+   "E": "à contração do músculo da mão."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Artéria radial.\n\n- **A:** Pulso é **arterial**.\n- **C:** **Não** é.\n- **D:** É a **respiração**.\n- **E:** **Não** é.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0049",
+  "topico": "PEBIO-14",
+  "enunciado": "A **hipertensão** é chamada de \"assassina silenciosa\" porque",
+  "alternativas": {
+   "A": "costuma não dar sintomas até causar dano grave.",
+   "B": "só atinge pessoas mudas.",
+   "C": "é causada pelo silêncio.",
+   "D": "mata a pessoa durante o sono em todos os casos.",
+   "E": "some sem tratamento."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** AVC, infarto e lesão nos rins.\n\n- **B:** **Não** há relação.\n- **C:** **Não** há relação.\n- **D:** **Nem** sempre.\n- **E:** Exige **controle**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0050",
+  "topico": "PEBIO-14",
+  "enunciado": "As **plaquetas** agem no local de um corte",
+  "alternativas": {
+   "A": "carregando oxigênio para as células da pele.",
+   "B": "digerindo gordura.",
+   "C": "produzindo suor.",
+   "D": "formando um tampão e iniciando a coagulação.",
+   "E": "matando bactérias por fagocitose."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Com a fibrina.\n\n- **A:** São as **hemácias**.\n- **B:** **Não** é a função.\n- **C:** São as **glândulas**.\n- **E:** São os **leucócitos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0051",
+  "topico": "PEBIO-14",
+  "enunciado": "A **asma** dificulta a passagem do ar porque",
+  "alternativas": {
+   "A": "o diafragma se rompe.",
+   "B": "os bronquíolos se contraem e inflamam.",
+   "C": "falta hemoglobina.",
+   "D": "os alvéolos se enchem de sangue.",
+   "E": "a traqueia se separa do pulmão durante a crise."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Chiado ao expirar.\n\n- **A:** **Não** é a causa.\n- **C:** É **anemia**.\n- **D:** **Não** é a causa.\n- **E:** **Não** se separa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0052",
+  "topico": "PEBIO-14",
+  "enunciado": "O volume de ar que entra e sai em cada respiração normal, em repouso, é o volume",
+  "alternativas": {
+   "A": "total dos dois pulmões cheios.",
+   "B": "urinário.",
+   "C": "sistólico.",
+   "D": "residual.",
+   "E": "corrente."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cerca de 500 mL.\n\n- **A:** É a capacidade **total**.\n- **B:** É dos **rins**.\n- **C:** É do **coração**.\n- **D:** Fica **sempre** no pulmão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0053",
+  "topico": "PEBIO-14",
+  "enunciado": "A pneumonia bacteriana reduz a oxigenação porque",
+  "alternativas": {
+   "A": "o ar deixa de ter oxigênio.",
+   "B": "o coração passa a ter duas câmaras.",
+   "C": "os alvéolos se enchem de líquido e pus.",
+   "D": "as costelas ficam moles e param de se mover.",
+   "E": "a hemoglobina é destruída pelo antibiótico."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Dificulta a troca de gases.\n\n- **A:** O ar é o **mesmo**.\n- **B:** **Não** passa.\n- **D:** **Não** ficam.\n- **E:** **Não** é.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0054",
+  "topico": "PEBIO-14",
+  "enunciado": "Coloque em ordem o caminho do sangue e assinale a alternativa correta.\n\n1. Pulmões\n\n2. Ventrículo direito\n\n3. Aorta\n\n4. Átrio esquerdo",
+  "alternativas": {
+   "A": "2 – 4 – 1 – 3.",
+   "B": "2 – 1 – 4 – 3.",
+   "C": "1 – 2 – 4 – 3.",
+   "D": "4 – 2 – 1 – 3.",
+   "E": "2 – 1 – 3 – 4."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Entre o átrio esquerdo e a aorta, está o ventrículo **esquerdo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0055",
+  "topico": "PEBIO-14",
+  "enunciado": "Uma pessoa respira 12 vezes por minuto, com 500 mL de ar por vez. A ventilação por minuto é de",
+  "alternativas": {
+   "A": "6 L.",
+   "B": "12 L.",
+   "C": "0,6 L.",
+   "D": "60 L.",
+   "E": "5 L."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 12 × 0,5 L.\n\n- **B:** Usou **1 L** por vez.\n- **C:** Errou a **vírgula**.\n- **D:** Errou a **vírgula**.\n- **E:** **Não** corresponde.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0056",
+  "topico": "PEBIO-14",
+  "enunciado": "O espaço morto (vias em que não há troca) é de 150 mL. Com 500 mL por respiração e 12 por minuto, a ventilação que chega aos alvéolos é de",
+  "alternativas": {
+   "A": "6,0 L por minuto.",
+   "B": "7,8 L por minuto.",
+   "C": "4,2 L por minuto.",
+   "D": "1,8 L por minuto.",
+   "E": "0,42 L por minuto."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** (500 − 150) × 12.\n\n- **A:** **Não** descontou o espaço morto.\n- **B:** **Somou** o espaço morto.\n- **D:** É só o espaço **morto**.\n- **E:** Errou a **vírgula**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0057",
+  "topico": "PEBIO-14",
+  "enunciado": "Uma vítima perdeu muito sangue e recebe apenas soro. A pressão sobe, mas ela continua com pouco oxigênio nos tecidos porque",
+  "alternativas": {
+   "A": "o soro contém gás carbônico em excesso e envenena o sangue.",
+   "B": "o soro não tem hemoglobina.",
+   "C": "a pressão alta impede a respiração.",
+   "D": "o coração parou.",
+   "E": "o soro destrói os pulmões."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Repõe volume, e não transporte de O₂.\n\n- **A:** **Não** contém.\n- **C:** **Não** é a causa.\n- **D:** A pressão **subiu**.\n- **E:** **Não** destrói.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0058",
+  "topico": "PEBIO-14",
+  "enunciado": "O equipamento de respiração autônoma leva ar comprimido ao bombeiro em ambiente com fumaça. A máscara filtrante comum não serve ali porque",
+  "alternativas": {
+   "A": "pesa mais que o cilindro de ar comprimido.",
+   "B": "só funciona debaixo d'água.",
+   "C": "impede a visão noturna.",
+   "D": "não fornece oxigênio, que pode faltar no local.",
+   "E": "aumenta a temperatura da fumaça."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Só filtra partículas ou alguns gases.\n\n- **A:** É mais **leve**.\n- **B:** **Não**.\n- **C:** **Não** é a razão.\n- **E:** **Não** aumenta.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0059",
+  "topico": "PEBIO-14",
+  "enunciado": "Assinale a alternativa que associa corretamente o problema à alteração.",
+  "alternativas": {
+   "A": "Leucemia – falta de vitamina C na alimentação do doente.",
+   "B": "Bradicardia – coração acelerado.",
+   "C": "Aneurisma – estreitamento da traqueia.",
+   "D": "Trombose – excesso de ar no pulmão.",
+   "E": "Anemia – redução da hemoglobina."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Menos transporte de O₂.\n\n- **A:** É **câncer** das células do sangue.\n- **B:** É coração **lento**.\n- **C:** É **dilatação** da artéria.\n- **D:** É **coágulo** no vaso.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0060",
+  "topico": "PEBIO-14",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O ventrículo esquerdo tem parede mais espessa que o direito.\n\nII. Toda artéria transporta sangue rico em oxigênio.\n\nIII. O sangue do tipo O não tem os antígenos A e B.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A artéria **pulmonar** leva sangue pobre em oxigênio.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-24-0041",
+  "topico": "PEBIO-24",
+  "enunciado": "Beber e dirigir é perigoso porque o álcool",
+  "alternativas": {
+   "A": "reduz os reflexos e a atenção.",
+   "B": "não tem efeito em adultos.",
+   "C": "aumenta o equilíbrio.",
+   "D": "acelera as reações do motorista na pista.",
+   "E": "melhora a visão à noite."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Depressor do sistema nervoso.\n\n- **B:** **Tem**.\n- **C:** **Piora**.\n- **D:** **Atrasa**.\n- **E:** **Piora**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0042",
+  "topico": "PEBIO-24",
+  "enunciado": "Uma alimentação saudável é baseada em alimentos",
+  "alternativas": {
+   "A": "enlatados e congelados prontos.",
+   "B": "iguais em todas as refeições do mês.",
+   "C": "ricos em açúcar e sal.",
+   "D": "fritos.",
+   "E": "in natura e variados."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Frutas, verduras, feijão.\n\n- **A:** São **ultraprocessados**, em geral.\n- **B:** Deve ser **variada**.\n- **C:** Consumo **limitado**.\n- **D:** Consumo **limitado**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0043",
+  "topico": "PEBIO-24",
+  "enunciado": "A maconha tem como principal substância psicoativa",
+  "alternativas": {
+   "A": "a nicotina.",
+   "B": "o THC.",
+   "C": "a cocaína extraída da folha de coca.",
+   "D": "o etanol.",
+   "E": "a cafeína."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Tetraidrocanabinol.\n\n- **A:** É do **cigarro**.\n- **C:** É **outra** droga.\n- **D:** É do **álcool**.\n- **E:** É do **café**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0044",
+  "topico": "PEBIO-24",
+  "enunciado": "A prática regular de atividade física ajuda a prevenir",
+  "alternativas": {
+   "A": "doenças genéticas.",
+   "B": "a miopia de nascença.",
+   "C": "picadas de insetos.",
+   "D": "o nascimento de dentes do siso.",
+   "E": "hipertensão e diabetes tipo 2."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** E a ansiedade.\n\n- **A:** **Não** previne.\n- **B:** **Não** previne.\n- **C:** **Não** previne.\n- **D:** **Não** previne.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0045",
+  "topico": "PEBIO-24",
+  "enunciado": "O **narguilé** é tão ou mais prejudicial que o cigarro porque",
+  "alternativas": {
+   "A": "a água filtra e elimina todas as substâncias tóxicas.",
+   "B": "não contém nicotina.",
+   "C": "é usado apenas ao ar livre.",
+   "D": "a sessão é longa, com muita fumaça e monóxido de carbono.",
+   "E": "só faz mal à pele."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Além da nicotina.\n\n- **A:** **Não** elimina.\n- **B:** **Contém**.\n- **C:** **Não** é a razão.\n- **E:** Atinge **pulmões** e coração.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0046",
+  "topico": "PEBIO-24",
+  "enunciado": "O **cigarro eletrônico**, cuja venda é proibida no Brasil pela Anvisa, preocupa, entre jovens, por",
+  "alternativas": {
+   "A": "reduzir a frequência cardíaca.",
+   "B": "conter nicotina em altas doses e viciar.",
+   "C": "ser apenas vapor de água sem qualquer risco.",
+   "D": "emagrecer de forma saudável e definitiva.",
+   "E": "curar a dependência em um dia."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Também causar lesão pulmonar.\n\n- **A:** **Aumenta**.\n- **C:** **Há** risco.\n- **D:** **Não** é saudável.\n- **E:** **Não** cura.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0047",
+  "topico": "PEBIO-24",
+  "enunciado": "O uso de **anabolizantes** sem indicação médica pode causar",
+  "alternativas": {
+   "A": "lesão no fígado, infertilidade e problemas cardíacos.",
+   "B": "redução permanente da pressão arterial.",
+   "C": "melhora da visão.",
+   "D": "apenas aumento de músculos, sem efeitos ruins.",
+   "E": "cura da ansiedade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Riscos graves.\n\n- **B:** Costuma **subir**.\n- **C:** **Não** causa.\n- **D:** **Há** efeitos.\n- **E:** Pode **piorar**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0048",
+  "topico": "PEBIO-24",
+  "enunciado": "A **ansiedade** torna-se um transtorno quando",
+  "alternativas": {
+   "A": "ocorre uma vez na vida.",
+   "B": "dura alguns segundos no susto.",
+   "C": "é intensa, frequente e atrapalha a vida.",
+   "D": "faz a pessoa se preparar melhor para um compromisso importante.",
+   "E": "aparece antes de uma prova e passa depois."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Merece tratamento.\n\n- **A:** **Não** é critério.\n- **B:** É reação **normal**.\n- **D:** Pode ser **útil**.\n- **E:** É reação **normal**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0049",
+  "topico": "PEBIO-24",
+  "enunciado": "A **síndrome de burnout** está ligada",
+  "alternativas": {
+   "A": "a queimaduras de terceiro grau.",
+   "B": "à falta de vitamina D.",
+   "C": "à intoxicação por gás.",
+   "D": "ao esgotamento causado pelo trabalho.",
+   "E": "a uma infecção transmitida pelo ar em locais fechados."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Comum em profissões de emergência.\n\n- **A:** O nome engana: é esgotamento **mental**.\n- **B:** **Não** é a causa.\n- **C:** **Não** é a causa.\n- **E:** **Não** é infecção.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0050",
+  "topico": "PEBIO-24",
+  "enunciado": "Uma pessoa com dependência volta a usar a droga meses depois de parar. A **recaída** deve ser vista como",
+  "alternativas": {
+   "A": "falta de caráter.",
+   "B": "sinal de cura.",
+   "C": "parte possível do tratamento, que precisa ser retomado.",
+   "D": "prova de que o tratamento nunca funciona para ninguém.",
+   "E": "motivo para expulsá-la do serviço de saúde."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Doença crônica.\n\n- **A:** É **doença**.\n- **B:** **Não** é.\n- **D:** **Funciona**.\n- **E:** Deve ser **acolhida**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0051",
+  "topico": "PEBIO-24",
+  "enunciado": "A **gripe aviária** é acompanhada de perto por saúde, agricultura e ambiente porque o vírus",
+  "alternativas": {
+   "A": "é causado por agrotóxico.",
+   "B": "circula em aves e pode infectar pessoas.",
+   "C": "nasce nos rios e atinge só peixes de água doce.",
+   "D": "já foi eliminado do mundo.",
+   "E": "só atinge plantas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Exemplo de Saúde Única.\n\n- **A:** É um **vírus**.\n- **C:** Circula em **aves**.\n- **D:** **Não** foi.\n- **E:** Atinge **animais** e pessoas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0052",
+  "topico": "PEBIO-24",
+  "enunciado": "A prevenção **quaternária** busca evitar",
+  "alternativas": {
+   "A": "danos por excesso de exames e remédios.",
+   "B": "a descoberta cedo da doença.",
+   "C": "o contato com médicos.",
+   "D": "que a doença surja, com vacinas e hábitos saudáveis.",
+   "E": "sequelas após a doença."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Proteger do excesso de intervenção.\n\n- **B:** É a **secundária**, que a busca.\n- **C:** **Não** é isso.\n- **D:** É a **primária**.\n- **E:** É a **terciária**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0053",
+  "topico": "PEBIO-24",
+  "enunciado": "O **ecstasy** (MDMA), em festas quentes e com muita dança, traz risco de",
+  "alternativas": {
+   "A": "surdez causada pela substância em poucos minutos.",
+   "B": "ganho de peso em uma noite.",
+   "C": "congelamento das mãos e dos pés.",
+   "D": "sono profundo imediato.",
+   "E": "hipertermia e desidratação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Temperatura do corpo sobe demais.\n\n- **A:** **Não** é o risco.\n- **B:** **Não** é o risco.\n- **C:** A temperatura **sobe**.\n- **D:** É **estimulante**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0054",
+  "topico": "PEBIO-24",
+  "enunciado": "Relacione as situações aos termos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Tolerância\n\n2. Abstinência\n\n3. Fissura\n\n( ) Desejo intenso de usar a droga.\n\n( ) Precisar de doses maiores para o mesmo efeito.\n\n( ) Mal-estar ao parar de usar.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os três sinais podem aparecer na **dependência**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0055",
+  "topico": "PEBIO-24",
+  "enunciado": "Uma pessoa de 1,50 m pesa 81 kg. O IMC e a faixa são",
+  "alternativas": {
+   "A": "36 e obesidade.",
+   "B": "18 e baixo peso.",
+   "C": "54 e obesidade grave.",
+   "D": "27 e sobrepeso.",
+   "E": "24 e peso adequado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 81 ÷ 2,25.\n\n- **B:** Usou **metade** do valor.\n- **C:** Dividiu só pela **altura**.\n- **D:** Dividiu por **3**.\n- **E:** **Não** corresponde.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0056",
+  "topico": "PEBIO-24",
+  "enunciado": "O corpo elimina, em média, 0,15 g/L de álcool do sangue por hora. Quem está com 0,9 g/L precisa, para zerar, de cerca de",
+  "alternativas": {
+   "A": "9 horas.",
+   "B": "13 horas.",
+   "C": "3 horas.",
+   "D": "6 horas.",
+   "E": "1 hora."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 0,9 ÷ 0,15.\n\n- **A:** **Repetiu** o número.\n- **B:** **Multiplicou** em vez de dividir.\n- **C:** É a **metade**.\n- **E:** O fígado trabalha **devagar**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0057",
+  "topico": "PEBIO-24",
+  "enunciado": "Um lanche tem 900 kcal. Caminhar gasta cerca de 5 kcal por minuto. Para gastar essa energia, a pessoa teria de caminhar",
+  "alternativas": {
+   "A": "4 horas e 30 minutos.",
+   "B": "1 hora e 30 minutos.",
+   "C": "45 minutos.",
+   "D": "18 minutos.",
+   "E": "3 horas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 900 ÷ 5 = 180 min.\n\n- **A:** **Multiplicou** errado.\n- **B:** É a **metade**.\n- **C:** **Não** corresponde.\n- **D:** Errou a **vírgula**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0058",
+  "topico": "PEBIO-24",
+  "enunciado": "Um município tem surto de raiva em morcegos e cães. A resposta alinhada à Saúde Única é",
+  "alternativas": {
+   "A": "proibir a venda de carne.",
+   "B": "esperar a estação das chuvas passar.",
+   "C": "vacinar animais, orientar pessoas e vigiar o ambiente.",
+   "D": "tratar só as pessoas já doentes.",
+   "E": "exterminar todos os morcegos, até os que comem insetos e frutas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ação integrada.\n\n- **A:** **Não** é a medida.\n- **B:** **Atrasa** a resposta.\n- **D:** A raiva é quase sempre **fatal**.\n- **E:** Causa **desequilíbrio**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0059",
+  "topico": "PEBIO-24",
+  "enunciado": "Assinale a alternativa que associa corretamente a substância ao risco.",
+  "alternativas": {
+   "A": "Inalantes – efeito nulo no cérebro.",
+   "B": "Opioide – parada respiratória na overdose.",
+   "C": "Cafeína – cirrose do fígado após uma xícara.",
+   "D": "Nicotina – relaxamento sem dependência.",
+   "E": "Cocaína – queda do ritmo cardíaco e sono."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Depressor potente.\n\n- **A:** São **tóxicos** para ele.\n- **C:** É do **álcool**, com uso prolongado.\n- **D:** Causa forte **dependência**.\n- **E:** Ela **acelera**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0060",
+  "topico": "PEBIO-24",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A depressão é sinal de fraqueza e passa com força de vontade.\n\nII. O sono insuficiente aumenta o risco de acidentes e de doenças.\n\nIII. O apoio psicológico após ocorrências graves protege a saúde do bombeiro.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A depressão é **doença** e tem tratamento.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

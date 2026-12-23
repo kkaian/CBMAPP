@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-16-0041",
+  "topico": "PEBIO-16",
+  "enunciado": "O órgão que comanda o pensamento e a memória é",
+  "alternativas": {
+   "A": "o coração.",
+   "B": "o cérebro.",
+   "C": "o cerebelo.",
+   "D": "a medula óssea.",
+   "E": "a coluna vertebral."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Maior parte do encéfalo.\n\n- **A:** **Bombeia** sangue.\n- **C:** Cuida do **equilíbrio**.\n- **D:** Produz **sangue**.\n- **E:** **Protege** a medula espinal.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0042",
+  "topico": "PEBIO-16",
+  "enunciado": "A orelha é responsável pela audição e também",
+  "alternativas": {
+   "A": "pelo equilíbrio.",
+   "B": "pela produção de anticorpos.",
+   "C": "pela visão noturna.",
+   "D": "pelo paladar.",
+   "E": "pela digestão."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Orelha interna.\n\n- **B:** É dos **plasmócitos**.\n- **C:** É da **retina**.\n- **D:** É da **língua**.\n- **E:** **Não** participa.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0043",
+  "topico": "PEBIO-16",
+  "enunciado": "O soro antiofídico é usado em caso de",
+  "alternativas": {
+   "A": "gripe comum em crianças.",
+   "B": "miopia.",
+   "C": "picada de cobra.",
+   "D": "fratura.",
+   "E": "queda de cabelo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Anticorpos prontos.\n\n- **A:** **Não** é o uso.\n- **B:** Usam-se **lentes**.\n- **D:** Usa-se **imobilização**.\n- **E:** **Não** é o uso.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0044",
+  "topico": "PEBIO-16",
+  "enunciado": "A região de contato entre dois neurônios é a",
+  "alternativas": {
+   "A": "sinapse.",
+   "B": "simbiose.",
+   "C": "síntese.",
+   "D": "sutura.",
+   "E": "sístole."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Passagem por neurotransmissores.\n\n- **B:** É relação entre **seres vivos**.\n- **C:** É a **produção** de algo.\n- **D:** É do **crânio**.\n- **E:** É a **contração** do coração.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0045",
+  "topico": "PEBIO-16",
+  "enunciado": "O **hipotálamo** controla, entre outras funções,",
+  "alternativas": {
+   "A": "os movimentos finos dos dedos.",
+   "B": "a produção de hemácias.",
+   "C": "a contração do diafragma apenas na fala.",
+   "D": "a visão das cores e das formas.",
+   "E": "a temperatura, a fome e a sede."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** E comanda a hipófise.\n\n- **A:** É do **córtex** motor.\n- **B:** É da **medula** óssea.\n- **C:** **Não** é a função.\n- **D:** É do lobo **occipital**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0046",
+  "topico": "PEBIO-16",
+  "enunciado": "O lobo **occipital** do cérebro, atingido em uma pancada na nuca, processa",
+  "alternativas": {
+   "A": "o tato dos pés e das mãos.",
+   "B": "a visão.",
+   "C": "o olfato.",
+   "D": "o planejamento.",
+   "E": "a audição."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Pode causar \"ver estrelas\".\n\n- **A:** É do lobo **parietal**.\n- **C:** É de **outra** região.\n- **D:** É do lobo **frontal**.\n- **E:** É do lobo **temporal**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0047",
+  "topico": "PEBIO-16",
+  "enunciado": "A **miopia** é corrigida com lente divergente porque a imagem se forma",
+  "alternativas": {
+   "A": "exatamente sobre a retina, mas invertida.",
+   "B": "depois da retina.",
+   "C": "no nervo óptico.",
+   "D": "antes da retina.",
+   "E": "na pálpebra."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Olho mais longo.\n\n- **A:** Assim é a visão **normal**.\n- **B:** É a **hipermetropia**.\n- **C:** **Não** se forma ali.\n- **E:** **Não** se forma ali.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0048",
+  "topico": "PEBIO-16",
+  "enunciado": "Os linfócitos T **CD8**, ou citotóxicos, atuam",
+  "alternativas": {
+   "A": "produzindo anticorpos no sangue.",
+   "B": "carregando oxigênio.",
+   "C": "destruindo células infectadas por vírus.",
+   "D": "formando coágulos nas feridas abertas.",
+   "E": "liberando histamina na pele."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Imunidade celular.\n\n- **A:** São os **plasmócitos**.\n- **B:** São as **hemácias**.\n- **D:** São as **plaquetas**.\n- **E:** São os **mastócitos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0049",
+  "topico": "PEBIO-16",
+  "enunciado": "Uma doença **autoimune**, como o lúpus, ocorre quando",
+  "alternativas": {
+   "A": "a pessoa nasce sem glóbulos vermelhos.",
+   "B": "uma bactéria invade o sangue.",
+   "C": "o corpo não tem nenhuma defesa.",
+   "D": "as defesas atacam o próprio corpo.",
+   "E": "a vacina perde a validade."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Falha no reconhecimento.\n\n- **A:** **Não** é o caso.\n- **B:** É **infecção**.\n- **C:** É **imunodeficiência**.\n- **E:** **Não** há relação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0050",
+  "topico": "PEBIO-16",
+  "enunciado": "A **inflamação** de um corte deixa a pele quente e vermelha porque",
+  "alternativas": {
+   "A": "os neurônios se multiplicam.",
+   "B": "o osso esquenta por baixo do ferimento.",
+   "C": "os vasos se dilatam e trazem células de defesa.",
+   "D": "falta sangue no local.",
+   "E": "as hemácias queimam a pele ao redor."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Resposta inicial.\n\n- **A:** **Não** se multiplicam.\n- **B:** **Não** é a causa.\n- **D:** **Aumenta**.\n- **E:** **Não** queimam.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0051",
+  "topico": "PEBIO-16",
+  "enunciado": "O exame da **pupila** com lanterna, feito por socorristas, avalia",
+  "alternativas": {
+   "A": "a quantidade de açúcar no sangue.",
+   "B": "o funcionamento do encéfalo.",
+   "C": "o tipo sanguíneo.",
+   "D": "a força dos músculos da perna.",
+   "E": "a frequência com que a vítima usa óculos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Pupilas desiguais são sinal de alerta.\n\n- **A:** É a **glicemia**.\n- **C:** **Não** avalia.\n- **D:** **Não** avalia.\n- **E:** **Não** avalia.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0052",
+  "topico": "PEBIO-16",
+  "enunciado": "O sistema nervoso **autônomo** controla",
+  "alternativas": {
+   "A": "só a fala.",
+   "B": "a leitura e o cálculo matemático.",
+   "C": "movimentos voluntários, como andar.",
+   "D": "a formação dos ossos.",
+   "E": "funções involuntárias, como os batimentos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Simpático e parassimpático.\n\n- **A:** **Não**.\n- **B:** É do **córtex**.\n- **C:** É o **somático**.\n- **D:** **Não**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0053",
+  "topico": "PEBIO-16",
+  "enunciado": "A **epilepsia** está ligada a",
+  "alternativas": {
+   "A": "descargas elétricas anormais no cérebro.",
+   "B": "fraqueza de caráter.",
+   "C": "falta de vitaminas nos olhos.",
+   "D": "infecção contagiosa pela saliva.",
+   "E": "excesso de sono durante o dia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Podem gerar convulsões.\n\n- **B:** É **doença**.\n- **C:** **Não** é a causa.\n- **D:** **Não** é contagiosa.\n- **E:** **Não** é a causa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0054",
+  "topico": "PEBIO-16",
+  "enunciado": "Relacione os tipos de imunidade aos exemplos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Ativa natural\n\n2. Ativa artificial\n\n3. Passiva artificial\n\n( ) Vacina contra o sarampo.\n\n( ) Soro contra o tétano.\n\n( ) Ter tido catapora.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "1 – 3 – 2.",
+   "E": "2 – 3 – 1."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Os anticorpos do leite materno dão imunidade **passiva natural**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0055",
+  "topico": "PEBIO-16",
+  "enunciado": "Uma vacina tem eficácia de 80%. Em um grupo de 500 vacinados, todos expostos, espera-se que fiquem protegidos cerca de",
+  "alternativas": {
+   "A": "100",
+   "B": "420",
+   "C": "80",
+   "D": "400",
+   "E": "500"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 80% de 500.\n\n- **A:** São os **não** protegidos.\n- **B:** **Não** corresponde.\n- **C:** **Confundiu** a porcentagem.\n- **E:** A eficácia **não** é total.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0056",
+  "topico": "PEBIO-16",
+  "enunciado": "O tempo entre ver o perigo e pisar no freio é de 0,75 s. A 20 m/s, o carro percorre, antes de começar a frear,",
+  "alternativas": {
+   "A": "7,5 m.",
+   "B": "26,7 m.",
+   "C": "1,5 m.",
+   "D": "20 m.",
+   "E": "15 m."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 20 × 0,75.\n\n- **A:** Usou **metade** da velocidade.\n- **B:** **Dividiu** por 0,75.\n- **C:** Errou a **vírgula**.\n- **D:** Usou **1 s**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0057",
+  "topico": "PEBIO-16",
+  "enunciado": "Um anestésico local bloqueia os canais de sódio dos neurônios. O paciente não sente dor porque",
+  "alternativas": {
+   "A": "o cérebro é desligado durante a cirurgia.",
+   "B": "o impulso nervoso não se propaga.",
+   "C": "os ossos absorvem a dor.",
+   "D": "a pele perde todos os neurônios para sempre.",
+   "E": "o sangue deixa de circular no local."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sem despolarização.\n\n- **A:** É o que faz a anestesia **geral**.\n- **C:** **Não** absorvem.\n- **D:** O efeito é **temporário**.\n- **E:** **Circula**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0058",
+  "topico": "PEBIO-16",
+  "enunciado": "Um exame mostra **IgG** alta e IgM ausente para sarampo em pessoa que nunca adoeceu. A explicação mais provável é",
+  "alternativas": {
+   "A": "vacinação no passado.",
+   "B": "infecção iniciada na véspera do exame.",
+   "C": "ausência total de defesa.",
+   "D": "alergia ao vírus.",
+   "E": "doença autoimune transmitida pela mãe na infância."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Memória imunológica.\n\n- **B:** Teria **IgM**.\n- **C:** Há **IgG**.\n- **D:** **Não** é o sinal.\n- **E:** **Não** é o sinal.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0059",
+  "topico": "PEBIO-16",
+  "enunciado": "Assinale a alternativa que associa corretamente a estrutura à função sensorial.",
+  "alternativas": {
+   "A": "Bulbo olfatório – tato.",
+   "B": "Bastonetes – percepção das cores em ambiente claro.",
+   "C": "Cóclea – audição.",
+   "D": "Papilas da língua – olfato.",
+   "E": "Córnea – equilíbrio."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Orelha interna.\n\n- **A:** É o **olfato**.\n- **B:** Veem no **escuro**, sem cor.\n- **D:** É o **paladar**.\n- **E:** É da **visão**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0060",
+  "topico": "PEBIO-16",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Alzheimer é uma forma de demência com perda de memória.\n\nII. Antibióticos aumentam a produção de anticorpos contra vírus.\n\nIII. O timo participa do amadurecimento dos linfócitos T.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Antibióticos agem contra **bactérias**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

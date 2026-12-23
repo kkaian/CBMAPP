@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-10-0041",
+  "topico": "PEBIO-10",
+  "enunciado": "A baleia e o morcego pertencem à classe dos",
+  "alternativas": {
+   "A": "aves e peixes, nessa ordem.",
+   "B": "peixes.",
+   "C": "mamíferos.",
+   "D": "répteis.",
+   "E": "anfíbios."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Têm pelos e mamam.\n\n- **A:** Os dois são **mamíferos**.\n- **B:** A baleia respira por **pulmões**.\n- **D:** **Não** são.\n- **E:** **Não** são.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0042",
+  "topico": "PEBIO-10",
+  "enunciado": "Os insetos têm, no tórax,",
+  "alternativas": {
+   "A": "cinco pares de pernas.",
+   "B": "três pares de pernas.",
+   "C": "quatro pares de pernas.",
+   "D": "dois pares de pernas.",
+   "E": "um par de pernas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Seis no total.\n\n- **A:** São os **caranguejos** e camarões.\n- **C:** São as **aranhas**.\n- **D:** São **três**.\n- **E:** São **três**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0043",
+  "topico": "PEBIO-10",
+  "enunciado": "As serpentes, os lagartos e as tartarugas são",
+  "alternativas": {
+   "A": "répteis.",
+   "B": "crustáceos.",
+   "C": "moluscos.",
+   "D": "anelídeos.",
+   "E": "anfíbios de pele seca."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pele com escamas ou placas.\n\n- **B:** São como o **camarão**.\n- **C:** São como a **lesma**.\n- **D:** São como a **minhoca**.\n- **E:** Anfíbios têm pele **úmida**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0044",
+  "topico": "PEBIO-10",
+  "enunciado": "O verme achatado conhecido como solitária é",
+  "alternativas": {
+   "A": "a minhoca.",
+   "B": "o ancilóstomo.",
+   "C": "a lombriga.",
+   "D": "a sanguessuga.",
+   "E": "a tênia."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Platelminto.\n\n- **A:** É **anelídeo**.\n- **B:** É **nematelminto**.\n- **C:** É **nematelminto**, cilíndrico.\n- **D:** É **anelídeo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0045",
+  "topico": "PEBIO-10",
+  "enunciado": "Os **nematelmintos**, como a lombriga, diferem dos platelmintos por terem",
+  "alternativas": {
+   "A": "pernas articuladas.",
+   "B": "corpo cilíndrico e tubo digestório completo.",
+   "C": "concha calcária.",
+   "D": "corpo achatado e uma só abertura digestória.",
+   "E": "corpo dividido em anéis."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Boca e ânus.\n\n- **A:** São os **artrópodes**.\n- **C:** São os **moluscos**.\n- **D:** São os **platelmintos**.\n- **E:** São os **anelídeos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0046",
+  "topico": "PEBIO-10",
+  "enunciado": "A **linha lateral** dos peixes serve para",
+  "alternativas": {
+   "A": "respirar fora da água durante a seca.",
+   "B": "produzir ovos.",
+   "C": "eliminar o excesso de sal do sangue.",
+   "D": "controlar a temperatura do corpo.",
+   "E": "perceber vibrações na água."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Órgão sensorial.\n\n- **A:** **Não** é a função.\n- **B:** É dos **ovários**.\n- **C:** **Não** é a função.\n- **D:** **Não** controlam.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0047",
+  "topico": "PEBIO-10",
+  "enunciado": "Os peixes **cartilaginosos**, como a arraia, não têm",
+  "alternativas": {
+   "A": "brânquias para respirar.",
+   "B": "mandíbula.",
+   "C": "bexiga natatória.",
+   "D": "nadadeiras.",
+   "E": "olhos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Flutuam com o fígado rico em óleo.\n\n- **A:** **Têm**.\n- **B:** **Têm**.\n- **D:** **Têm**.\n- **E:** **Têm**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0048",
+  "topico": "PEBIO-10",
+  "enunciado": "A troca do girino para o sapo adulto é um exemplo de",
+  "alternativas": {
+   "A": "metamorfose.",
+   "B": "partenogênese.",
+   "C": "brotamento.",
+   "D": "hibernação durante o inverno.",
+   "E": "regeneração."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** De brânquias para pulmões e pele.\n\n- **B:** É desenvolvimento sem **fecundação**.\n- **C:** É reprodução **assexuada**.\n- **D:** É estado de **repouso**.\n- **E:** É refazer **partes** perdidas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0049",
+  "topico": "PEBIO-10",
+  "enunciado": "Escorpiões **amarelos** se multiplicam muito nas cidades porque as fêmeas",
+  "alternativas": {
+   "A": "voam longas distâncias à noite.",
+   "B": "são resistentes ao sol forte.",
+   "C": "podem se reproduzir sem macho.",
+   "D": "põem milhares de ovos na água parada.",
+   "E": "vivem mais de cem anos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Partenogênese.\n\n- **A:** **Não** voam.\n- **B:** Preferem o **escuro**.\n- **D:** **Não** põem ovos na água.\n- **E:** **Não** vivem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0050",
+  "topico": "PEBIO-10",
+  "enunciado": "A respiração dos **moluscos terrestres**, como o caracol, é",
+  "alternativas": {
+   "A": "pulmonar.",
+   "B": "branquial.",
+   "C": "traqueal.",
+   "D": "por difusão em cada célula do corpo.",
+   "E": "foliácea."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cavidade com vasos.\n\n- **B:** É dos **aquáticos**.\n- **C:** É dos **insetos**.\n- **D:** É de animais **simples**.\n- **E:** É das **aranhas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0051",
+  "topico": "PEBIO-10",
+  "enunciado": "Os mamíferos **marsupiais**, como o gambá, caracterizam-se por",
+  "alternativas": {
+   "A": "respiração por brânquias no início.",
+   "B": "filhote que termina de se formar no marsúpio.",
+   "C": "falta de glândulas mamárias.",
+   "D": "ausência de pelos em toda a vida.",
+   "E": "ovos com casca dura chocados pelo macho."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Placenta pouco desenvolvida.\n\n- **A:** **Não** têm.\n- **C:** **Têm**.\n- **D:** **Têm** pelos.\n- **E:** São **aves**; o ornitorrinco também põe ovos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0052",
+  "topico": "PEBIO-10",
+  "enunciado": "Animais **endotérmicos**, como as aves, precisam comer mais que os ectotérmicos do mesmo tamanho porque",
+  "alternativas": {
+   "A": "não têm reservas de gordura.",
+   "B": "não conseguem digerir proteína nem gordura.",
+   "C": "vivem menos tempo.",
+   "D": "gastam energia para manter o corpo aquecido.",
+   "E": "perdem todo o alimento no voo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Metabolismo alto.\n\n- **A:** **Têm**.\n- **B:** **Conseguem**.\n- **C:** **Não** é a razão.\n- **E:** **Não** perdem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0053",
+  "topico": "PEBIO-10",
+  "enunciado": "A minhoca é útil ao agricultor porque",
+  "alternativas": {
+   "A": "produz clorofila.",
+   "B": "aumenta a acidez do ar.",
+   "C": "come as sementes de plantas daninhas e de milho.",
+   "D": "mata bactérias fixadoras de nitrogênio.",
+   "E": "abre túneis que arejam o solo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Também gera húmus.\n\n- **A:** **Não** produz.\n- **B:** **Não** aumenta.\n- **C:** **Não** é o benefício.\n- **D:** **Não** mata.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0054",
+  "topico": "PEBIO-10",
+  "enunciado": "Relacione os animais aos tipos de simetria ou sustentação e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Exoesqueleto de quitina\n\n2. Endoesqueleto de osso\n\n3. Corpo mole, sem esqueleto rígido\n\n( ) Água-viva.\n\n( ) Besouro.\n\n( ) Sapo.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O tubarão tem endoesqueleto de **cartilagem**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0055",
+  "topico": "PEBIO-10",
+  "enunciado": "Em um viveiro, há aranhas e besouros, com 10 animais e 68 pernas ao todo. O número de aranhas é",
+  "alternativas": {
+   "A": "5",
+   "B": "6",
+   "C": "2",
+   "D": "4",
+   "E": "8"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 4 × 8 + 6 × 6 = 68.\n\n- **A:** Dariam **70** pernas.\n- **B:** É o número de **besouros**.\n- **C:** Dariam **64** pernas.\n- **E:** É o número de **pernas** da aranha.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0056",
+  "topico": "PEBIO-10",
+  "enunciado": "O coração do peixe tem duas câmaras, e o sangue passa uma vez por ele em cada volta. A circulação é",
+  "alternativas": {
+   "A": "simples e fechada.",
+   "B": "dupla e incompleta.",
+   "C": "dupla e completa, como a dos mamíferos.",
+   "D": "aberta, com o sangue fora dos vasos.",
+   "E": "ausente."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Coração → brânquias → corpo.\n\n- **B:** É a dos **anfíbios**.\n- **C:** Passa **uma** vez.\n- **D:** É **fechada**.\n- **E:** **Há** circulação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0057",
+  "topico": "PEBIO-10",
+  "enunciado": "O veneno da **coral-verdadeira** age no sistema nervoso. O sinal mais esperado, e grave, é",
+  "alternativas": {
+   "A": "sangramento intenso no local da picada, com necrose.",
+   "B": "dificuldade para respirar.",
+   "C": "queda de cabelo.",
+   "D": "aumento da força.",
+   "E": "pele amarelada em segundos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Paralisia muscular.\n\n- **A:** Lembra a **jararaca**.\n- **C:** **Não** é o sinal.\n- **D:** Ocorre **fraqueza**.\n- **E:** **Não** é o sinal.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0058",
+  "topico": "PEBIO-10",
+  "enunciado": "Mamíferos aquáticos, como o peixe-boi, sobem à superfície com frequência. A comparação com o tubarão mostra que",
+  "alternativas": {
+   "A": "o peixe-boi sobe para se aquecer ao sol.",
+   "B": "o tubarão é mamífero.",
+   "C": "o peixe-boi respira por pulmões, e o tubarão, por brânquias.",
+   "D": "os dois respiram por pulmões, mas o tubarão prende o ar por horas.",
+   "E": "o peixe-boi é peixe ósseo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Origem terrestre do mamífero.\n\n- **A:** Sobe para **respirar**.\n- **B:** É **peixe**.\n- **D:** Tubarão tem **brânquias**.\n- **E:** É **mamífero**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0059",
+  "topico": "PEBIO-10",
+  "enunciado": "Assinale a alternativa que associa corretamente o animal à sua excreção.",
+  "alternativas": {
+   "A": "Camarão – nefrídios em cada anel.",
+   "B": "Minhoca – túbulos de Malpighi ligados às traqueias.",
+   "C": "Ser humano – glândulas verdes.",
+   "D": "Planária – rins.",
+   "E": "Gafanhoto – túbulos de Malpighi."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ácido úrico.\n\n- **A:** Tem glândulas **verdes**.\n- **B:** Tem **nefrídios**.\n- **C:** São do **camarão**.\n- **D:** Tem **protonefrídios** (células-flama).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0060",
+  "topico": "PEBIO-10",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Lagartos podem soltar a cauda para escapar de predadores.\n\nII. Aranhas são insetos.\n\nIII. O pinguim é ave, embora não voe.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Aranhas são **aracnídeos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

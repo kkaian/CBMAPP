@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-02-0041",
+  "topico": "PEBIO-02",
+  "enunciado": "As células da pele se renovam por",
+  "alternativas": {
+   "A": "mitose.",
+   "B": "fecundação.",
+   "C": "osmose.",
+   "D": "meiose.",
+   "E": "fermentação."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Células iguais à original.\n\n- **B:** É a união dos **gametas**.\n- **C:** É passagem de **água**.\n- **D:** Forma **gametas**.\n- **E:** Produz **energia**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0042",
+  "topico": "PEBIO-02",
+  "enunciado": "O número de cromossomos de uma célula somática humana normal é",
+  "alternativas": {
+   "A": "47",
+   "B": "92",
+   "C": "44",
+   "D": "23",
+   "E": "46"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 23 pares.\n\n- **A:** É o da síndrome de **Down**.\n- **B:** É o dobro.\n- **C:** São os **autossomos**.\n- **D:** É o do **gameta**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0043",
+  "topico": "PEBIO-02",
+  "enunciado": "A fase em que a célula cresce e se prepara para a divisão é a",
+  "alternativas": {
+   "A": "anáfase.",
+   "B": "citocinese.",
+   "C": "metáfase.",
+   "D": "interfase.",
+   "E": "telófase."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** G1, S e G2.\n\n- **A:** As cromátides se **separam**.\n- **B:** O citoplasma se **divide**.\n- **C:** Os cromossomos se **alinham**.\n- **E:** Os núcleos se **refazem**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0044",
+  "topico": "PEBIO-02",
+  "enunciado": "Os gametas humanos são",
+  "alternativas": {
+   "A": "o óvulo e o espermatozoide.",
+   "B": "a hemácia e a plaqueta.",
+   "C": "o zigoto e o embrião.",
+   "D": "os linfócitos T e os linfócitos B do sangue.",
+   "E": "o neurônio e o músculo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Haploides.\n\n- **B:** São do **sangue**.\n- **C:** Vêm **depois** da fecundação.\n- **D:** São de **defesa**.\n- **E:** São células **somáticas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0045",
+  "topico": "PEBIO-02",
+  "enunciado": "A fase G2 da interfase serve para",
+  "alternativas": {
+   "A": "dividir o citoplasma.",
+   "B": "separar as cromátides-irmãs para os dois polos da célula.",
+   "C": "verificar o DNA copiado e preparar a mitose.",
+   "D": "reduzir os cromossomos à metade.",
+   "E": "alinhar os cromossomos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Depois da fase S.\n\n- **A:** É a **citocinese**.\n- **B:** É a **anáfase**.\n- **D:** É a **meiose I**.\n- **E:** É a **metáfase**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0046",
+  "topico": "PEBIO-02",
+  "enunciado": "Na **prófase** da mitose, observa-se",
+  "alternativas": {
+   "A": "a separação dos cromossomos homólogos.",
+   "B": "a chegada dos cromossomos aos polos.",
+   "C": "a duplicação do DNA.",
+   "D": "a condensação dos cromossomos.",
+   "E": "a divisão do citoplasma."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** E a formação do fuso.\n\n- **A:** É da **meiose I**.\n- **B:** É do fim da **anáfase**.\n- **C:** É da fase **S**.\n- **E:** É da **citocinese**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0047",
+  "topico": "PEBIO-02",
+  "enunciado": "O cariótipo **47, XX, +21** corresponde à síndrome de",
+  "alternativas": {
+   "A": "Turner.",
+   "B": "Down.",
+   "C": "Patau.",
+   "D": "Klinefelter.",
+   "E": "Edwards."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Trissomia do 21, em mulher.\n\n- **A:** É 45, **X**.\n- **C:** É a trissomia do **13**.\n- **D:** É 47, **XXY**.\n- **E:** É a trissomia do **18**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0048",
+  "topico": "PEBIO-02",
+  "enunciado": "O **quiasma**, visto em cromossomos homólogos pareados, indica",
+  "alternativas": {
+   "A": "o fim da mitose.",
+   "B": "a quebra do fuso.",
+   "C": "a perda de um cromossomo inteiro do par.",
+   "D": "a ligação do cromossomo à membrana do núcleo.",
+   "E": "o local em que houve troca de segmentos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Permutação.\n\n- **A:** Ocorre na **meiose**.\n- **B:** **Não** é isso.\n- **C:** **Não** é isso.\n- **D:** **Não** é isso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0049",
+  "topico": "PEBIO-02",
+  "enunciado": "Um corte na mão cicatrizou. As células novas têm, em relação às da pele em volta,",
+  "alternativas": {
+   "A": "cromossomos só do pai.",
+   "B": "o dobro de cromossomos em cada núcleo.",
+   "C": "os mesmos cromossomos.",
+   "D": "metade dos cromossomos.",
+   "E": "genes de outra pessoa."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Vieram de mitose.\n\n- **A:** Vêm dos **dois**.\n- **B:** O número é **mantido**.\n- **D:** Seria **meiose**.\n- **E:** **Não** têm.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0050",
+  "topico": "PEBIO-02",
+  "enunciado": "A **segregação independente** dos homólogos na meiose contribui para",
+  "alternativas": {
+   "A": "combinações diferentes nos gametas.",
+   "B": "a morte das células.",
+   "C": "a cicatrização da pele.",
+   "D": "o aumento do número de cromossomos da espécie.",
+   "E": "gametas todos iguais entre si e à célula-mãe."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Variabilidade.\n\n- **B:** É a **apoptose**.\n- **C:** É a **mitose**.\n- **D:** O número é **mantido**.\n- **E:** São **diferentes**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0051",
+  "topico": "PEBIO-02",
+  "enunciado": "O exame que organiza os cromossomos de uma pessoa por tamanho e forma é o",
+  "alternativas": {
+   "A": "eletrocardiograma.",
+   "B": "ultrassom do abdome.",
+   "C": "teste de glicemia.",
+   "D": "hemograma.",
+   "E": "cariótipo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Feito, em geral, em metáfase.\n\n- **A:** Avalia o **coração**.\n- **B:** Mostra **órgãos**.\n- **C:** Mede o **açúcar**.\n- **D:** Conta as células do **sangue**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0052",
+  "topico": "PEBIO-02",
+  "enunciado": "Bactérias se dividem por **fissão binária**. O resultado é",
+  "alternativas": {
+   "A": "uma célula com dois núcleos.",
+   "B": "um zigoto.",
+   "C": "um esporo haploide.",
+   "D": "duas células geneticamente iguais, sem fuso.",
+   "E": "quatro células com metade do material genético da original."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Processo simples e rápido.\n\n- **A:** Bactéria **não** tem núcleo.\n- **B:** Exige **fecundação**.\n- **C:** **Não** é o resultado.\n- **E:** É a **meiose**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0053",
+  "topico": "PEBIO-02",
+  "enunciado": "A meiose é importante para a manutenção da espécie porque",
+  "alternativas": {
+   "A": "dispensa a fecundação.",
+   "B": "evita que o número de cromossomos dobre a cada geração.",
+   "C": "impede qualquer mutação.",
+   "D": "produz as células que renovam a pele, o sangue e o intestino.",
+   "E": "aumenta o tamanho dos óvulos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Gametas haploides.\n\n- **A:** Prepara para **ela**.\n- **C:** **Não** impede.\n- **D:** É a **mitose**.\n- **E:** **Não** é a razão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0054",
+  "topico": "PEBIO-02",
+  "enunciado": "Coloque em ordem os eventos da mitose e assinale a alternativa correta.\n\n1. Separação das cromátides-irmãs\n\n2. Condensação dos cromossomos\n\n3. Reorganização dos núcleos\n\n4. Alinhamento no equador da célula",
+  "alternativas": {
+   "A": "2 – 1 – 4 – 3.",
+   "B": "2 – 4 – 1 – 3.",
+   "C": "4 – 2 – 1 – 3.",
+   "D": "1 – 2 – 4 – 3.",
+   "E": "2 – 4 – 3 – 1."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** **P**rófase, **m**etáfase, **a**náfase e **t**elófase.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0055",
+  "topico": "PEBIO-02",
+  "enunciado": "Uma célula se divide por mitose a cada 6 horas. Uma célula inicial, em 24 horas, dará origem a",
+  "alternativas": {
+   "A": "16 células.",
+   "B": "32 células.",
+   "C": "4 células.",
+   "D": "24 células.",
+   "E": "8 células."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Quatro divisões: 2⁴.\n\n- **B:** São **cinco** divisões.\n- **C:** **Contou** só o número de divisões.\n- **D:** Confundiu com as **horas**.\n- **E:** São **três** divisões.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0056",
+  "topico": "PEBIO-02",
+  "enunciado": "Uma célula com 2n = 20 está em anáfase da **mitose**. O total de cromossomos que se movem para os polos é",
+  "alternativas": {
+   "A": "20, todos para o mesmo lado da célula.",
+   "B": "40, com 20 para cada lado.",
+   "C": "10, todos para o mesmo lado.",
+   "D": "20, com 10 para cada lado.",
+   "E": "80, com 40 para cada lado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** As cromátides viram cromossomos-filhos.\n\n- **A:** Vão para os **dois**.\n- **C:** **Não** ocorre.\n- **D:** É o que ocorre na **meiose I**.\n- **E:** É o **dobro** do certo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0057",
+  "topico": "PEBIO-02",
+  "enunciado": "Uma mulher tem três filhos com a mesma pessoa, e nenhum é igual ao outro. O fator que **não** explica essa diferença é",
+  "alternativas": {
+   "A": "a segregação dos homólogos.",
+   "B": "a permutação na meiose dos gametas do pai.",
+   "C": "a fecundação ao acaso.",
+   "D": "a mitose das células da pele dos pais.",
+   "E": "a mutação nos gametas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Não forma gametas.\n\n- **A:** **Explica**.\n- **B:** **Explica**.\n- **C:** **Explica**.\n- **E:** **Pode** explicar.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0058",
+  "topico": "PEBIO-02",
+  "enunciado": "A radioterapia causa quebras no DNA. As células tumorais são mais atingidas porque",
+  "alternativas": {
+   "A": "estão sempre em repouso.",
+   "B": "são todas haploides.",
+   "C": "se dividem muito e consertam mal o dano.",
+   "D": "não usam energia.",
+   "E": "não possuem DNA no núcleo, apenas no citoplasma."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Freios do ciclo alterados.\n\n- **A:** Estão em **divisão**.\n- **B:** **Não** são.\n- **D:** **Usam** muita.\n- **E:** **Possuem**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0059",
+  "topico": "PEBIO-02",
+  "enunciado": "Assinale a alternativa que associa corretamente a fase ao evento da **meiose**.",
+  "alternativas": {
+   "A": "Prófase II – permutação.",
+   "B": "Metáfase I – cromossomos isolados, sem pares.",
+   "C": "Telófase II – duplicação do DNA.",
+   "D": "Anáfase II – pareamento dos cromossomos homólogos.",
+   "E": "Anáfase I – separação dos cromossomos homólogos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Etapa reducional.\n\n- **A:** É da prófase **I**.\n- **B:** Estão em **pares**.\n- **C:** **Não** há duplicação.\n- **D:** Separa **cromátides**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0060",
+  "topico": "PEBIO-02",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Entre a meiose I e a II, o DNA é duplicado outra vez.\n\nII. A célula vegetal divide o citoplasma do centro para fora.\n\nIII. Neurônios maduros, em geral, não se dividem.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **Não** há nova duplicação entre as duas meioses.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

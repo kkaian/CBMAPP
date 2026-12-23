@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-13-0041",
+  "topico": "PEBIO-13",
+  "enunciado": "O osso da coxa é o",
+  "alternativas": {
+   "A": "fêmur.",
+   "B": "rádio.",
+   "C": "esterno.",
+   "D": "crânio.",
+   "E": "úmero."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O mais longo.\n\n- **B:** É do **antebraço**.\n- **C:** É do **peito**.\n- **D:** É da **cabeça**.\n- **E:** É do **braço**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0042",
+  "topico": "PEBIO-13",
+  "enunciado": "Os músculos se prendem aos ossos por meio",
+  "alternativas": {
+   "A": "dos ligamentos.",
+   "B": "das cartilagens das articulações.",
+   "C": "dos tendões.",
+   "D": "das artérias.",
+   "E": "dos nervos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Tecido conjuntivo resistente.\n\n- **A:** Unem **ossos**.\n- **B:** **Revestem** os ossos.\n- **D:** Levam **sangue**.\n- **E:** Levam **impulsos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0043",
+  "topico": "PEBIO-13",
+  "enunciado": "A articulação do joelho é do tipo",
+  "alternativas": {
+   "A": "dentária.",
+   "B": "imóvel.",
+   "C": "soldada desde o nascimento.",
+   "D": "semimóvel.",
+   "E": "móvel."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Permite dobrar e esticar.\n\n- **A:** É a do **dente**.\n- **B:** É a do **crânio**.\n- **C:** **Move-se**.\n- **D:** É a das **vértebras**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0044",
+  "topico": "PEBIO-13",
+  "enunciado": "O osso conhecido como \"rótula\" é",
+  "alternativas": {
+   "A": "a tíbia.",
+   "B": "a patela.",
+   "C": "o tarso.",
+   "D": "a escápula.",
+   "E": "a vértebra."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Na frente do joelho.\n\n- **A:** É da **perna**.\n- **C:** É do **pé**.\n- **D:** É do **ombro**.\n- **E:** É da **coluna**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0045",
+  "topico": "PEBIO-13",
+  "enunciado": "A **ruptura** das fibras do músculo por esforço excessivo é chamada de",
+  "alternativas": {
+   "A": "artrose da articulação.",
+   "B": "luxação.",
+   "C": "distensão.",
+   "D": "fratura.",
+   "E": "entorse."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ou estiramento muscular.\n\n- **A:** É **desgaste** da cartilagem.\n- **B:** O osso **sai** do lugar.\n- **D:** O **osso** quebra.\n- **E:** Atinge **ligamentos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0046",
+  "topico": "PEBIO-13",
+  "enunciado": "A **entorse** de tornozelo atinge, principalmente,",
+  "alternativas": {
+   "A": "os ossos longos da coxa.",
+   "B": "os ligamentos.",
+   "C": "as artérias do coração.",
+   "D": "os nervos cranianos.",
+   "E": "a medula óssea."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Movimento além do limite.\n\n- **A:** É na **articulação** do tornozelo.\n- **C:** **Não** atinge.\n- **D:** **Não** atinge.\n- **E:** **Não** atinge.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0047",
+  "topico": "PEBIO-13",
+  "enunciado": "O osso da perna que recebe a maior parte do peso do corpo é",
+  "alternativas": {
+   "A": "a fíbula.",
+   "B": "o rádio.",
+   "C": "o metatarso do dedão.",
+   "D": "a clavícula.",
+   "E": "a tíbia."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mais grossa que a fíbula.\n\n- **A:** É **fina** e lateral.\n- **B:** É do **antebraço**.\n- **C:** É do **pé**.\n- **D:** É do **ombro**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0048",
+  "topico": "PEBIO-13",
+  "enunciado": "O **líquido sinovial** tem a função de",
+  "alternativas": {
+   "A": "lubrificar as articulações móveis.",
+   "B": "conduzir impulsos nervosos.",
+   "C": "produzir hemácias e plaquetas no adulto.",
+   "D": "endurecer os ossos.",
+   "E": "contrair os músculos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reduz o atrito.\n\n- **B:** É dos **neurônios**.\n- **C:** É da **medula** óssea.\n- **D:** É dos sais de **cálcio**.\n- **E:** É da **actina e miosina**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0049",
+  "topico": "PEBIO-13",
+  "enunciado": "As costelas **flutuantes** são assim chamadas porque",
+  "alternativas": {
+   "A": "se movem para dentro dos pulmões.",
+   "B": "não se ligam à coluna vertebral.",
+   "C": "só existem nas mulheres.",
+   "D": "não se ligam ao esterno.",
+   "E": "são feitas de músculo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os dois últimos pares.\n\n- **A:** **Não** se movem assim.\n- **B:** **Ligam-se**.\n- **C:** Existem em **todos**.\n- **E:** São **ossos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0050",
+  "topico": "PEBIO-13",
+  "enunciado": "Um músculo em contração **isométrica** ocorre quando o bombeiro",
+  "alternativas": {
+   "A": "desce agachando com peso.",
+   "B": "segura uma maca parada no ar.",
+   "C": "levanta o peso até o ombro.",
+   "D": "sobe correndo uma escada de dez andares.",
+   "E": "dorme profundamente."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Há força sem movimento.\n\n- **A:** É **excêntrica**.\n- **C:** É **concêntrica**.\n- **D:** O músculo **encurta**.\n- **E:** O músculo **relaxa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0051",
+  "topico": "PEBIO-13",
+  "enunciado": "Os discos entre as vértebras são de fibrocartilagem. A **hérnia de disco** causa dor porque o disco",
+  "alternativas": {
+   "A": "vira osso e impede a respiração.",
+   "B": "infecciona o sangue.",
+   "C": "aumenta a altura da pessoa em poucos dias.",
+   "D": "rompe o coração.",
+   "E": "comprime raízes nervosas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Dor que pode irradiar.\n\n- **A:** **Não** vira.\n- **B:** **Não** é infecção.\n- **C:** **Não** aumenta.\n- **D:** **Não** atinge.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0052",
+  "topico": "PEBIO-13",
+  "enunciado": "As fibras musculares **esqueléticas** têm muitos núcleos porque",
+  "alternativas": {
+   "A": "se formam pela fusão de várias células.",
+   "B": "se dividem o tempo todo na vida adulta.",
+   "C": "cada núcleo controla um osso.",
+   "D": "guardam o DNA de outras pessoas.",
+   "E": "não têm citoplasma."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mioblastos.\n\n- **B:** Quase **não** se dividem.\n- **C:** **Não** controla.\n- **D:** **Não** guardam.\n- **E:** **Têm**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0053",
+  "topico": "PEBIO-13",
+  "enunciado": "O gás carbônico e o ácido lático aumentam no músculo em esforço. Uma resposta local que ajuda o músculo é",
+  "alternativas": {
+   "A": "o fechamento de todas as artérias da região.",
+   "B": "a queda da respiração.",
+   "C": "a dilatação dos vasos que o irrigam.",
+   "D": "a troca do músculo por gordura.",
+   "E": "a parada do coração."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mais sangue e oxigênio.\n\n- **A:** **Pioraria**.\n- **B:** Ela **aumenta**.\n- **D:** **Não** ocorre.\n- **E:** Ele **acelera**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0054",
+  "topico": "PEBIO-13",
+  "enunciado": "Relacione os ossos às regiões e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Escápula\n\n2. Falange\n\n3. Ílio\n\n( ) Quadril.\n\n( ) Ombro.\n\n( ) Dedos.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O quadril é formado por **ílio, ísquio e púbis**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0055",
+  "topico": "PEBIO-13",
+  "enunciado": "O bíceps se prende a 4 cm do cotovelo. Para manter um peso de 50 N na mão, a 32 cm do cotovelo, desprezado o peso do braço, a força do bíceps é de",
+  "alternativas": {
+   "A": "400 N.",
+   "B": "1.600 N.",
+   "C": "200 N.",
+   "D": "50 N.",
+   "E": "6,25 N."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 50 × 32 = F × 4.\n\n- **B:** **Esqueceu** de dividir por 4.\n- **C:** Usou **metade** da distância.\n- **D:** **Ignorou** a alavanca.\n- **E:** **Inverteu** a razão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0056",
+  "topico": "PEBIO-13",
+  "enunciado": "O esqueleto adulto tem 206 ossos, e o do recém-nascido, cerca de 270. A diferença existe porque",
+  "alternativas": {
+   "A": "o bebê tem ossos de cartilagem que somem.",
+   "B": "o adulto perde ossos com a falta de cálcio na dieta.",
+   "C": "a contagem do bebê inclui os músculos.",
+   "D": "os ossos do bebê caem como os dentes de leite.",
+   "E": "vários ossos se unem durante o crescimento."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Crânio, sacro e outros.\n\n- **A:** Eles **ossificam**.\n- **B:** **Não** é a razão.\n- **C:** **Não** inclui.\n- **D:** **Não** caem.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0057",
+  "topico": "PEBIO-13",
+  "enunciado": "Um astronauta passa meses sem gravidade e volta com ossos mais frágeis. A causa é que",
+  "alternativas": {
+   "A": "os ossos viram cartilagem.",
+   "B": "o Sol destrói o fêmur.",
+   "C": "sem carga, a reabsorção supera a formação do osso.",
+   "D": "a medula óssea é congelada.",
+   "E": "o cálcio evapora no espaço por falta de oxigênio."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Osteoclastos predominam.\n\n- **A:** **Não** viram.\n- **B:** **Não** é a causa.\n- **D:** **Não** é.\n- **E:** **Não** evapora.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0058",
+  "topico": "PEBIO-13",
+  "enunciado": "Uma vítima caiu sentada de uma altura e tem dor na coluna, com formigamento nas pernas. A conduta certa se justifica porque o movimento pode",
+  "alternativas": {
+   "A": "impedir a produção de sangue.",
+   "B": "lesar a medula espinal.",
+   "C": "causar gripe.",
+   "D": "reduzir a dor de forma definitiva.",
+   "E": "aliviar a pressão sobre os nervos e curar a lesão."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Imobilizar e manter parada.\n\n- **A:** **Não** é o risco.\n- **C:** **Não** há relação.\n- **D:** Pode **piorar**.\n- **E:** Pode **piorar**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0059",
+  "topico": "PEBIO-13",
+  "enunciado": "Assinale a alternativa que associa corretamente a doença à causa.",
+  "alternativas": {
+   "A": "Osteoporose – excesso de cálcio nos ossos longos do corpo.",
+   "B": "Raquitismo – excesso de vitamina D.",
+   "C": "Escoliose – fratura do fêmur.",
+   "D": "Artrose – desgaste da cartilagem articular.",
+   "E": "Tendinite – inflamação do osso."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Comum em idosos.\n\n- **A:** É **perda** de massa.\n- **B:** É **falta**.\n- **C:** É desvio **lateral** da coluna.\n- **E:** É do **tendão**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0060",
+  "topico": "PEBIO-13",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O atlas é a primeira vértebra cervical.\n\nII. A contração muscular dispensa ATP.\n\nIII. Os ossos armazenam cálcio e fósforo.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O ATP é usado na contração **e** no relaxamento.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

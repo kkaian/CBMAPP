@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-07-0041",
+  "topico": "PEBIO-07",
+  "enunciado": "A teoria da seleção natural explica que, em um ambiente, sobrevivem e se reproduzem mais os indivíduos",
+  "alternativas": {
+   "A": "mais coloridos.",
+   "B": "que se esforçam mais.",
+   "C": "maiores, em qualquer situação ou lugar.",
+   "D": "mais velhos.",
+   "E": "mais adaptados."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Àquele ambiente.\n\n- **A:** Pode até **atrapalhar**.\n- **B:** Lembra **Lamarck**.\n- **C:** Tamanho **nem** sempre ajuda.\n- **D:** **Não** é o critério.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0042",
+  "topico": "PEBIO-07",
+  "enunciado": "A formação de novas espécies é chamada de",
+  "alternativas": {
+   "A": "domesticação.",
+   "B": "digestão.",
+   "C": "especiação.",
+   "D": "fossilização.",
+   "E": "extinção."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Exige isolamento reprodutivo.\n\n- **A:** É feita pelo **ser humano**.\n- **B:** **Não** é.\n- **D:** É a **preservação** em rocha.\n- **E:** É o **desaparecimento**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0043",
+  "topico": "PEBIO-07",
+  "enunciado": "O cientista que derrubou a geração espontânea com frascos de pescoço de cisne foi",
+  "alternativas": {
+   "A": "Louis Pasteur.",
+   "B": "Charles Darwin.",
+   "C": "Gregor Mendel.",
+   "D": "Alexander Fleming.",
+   "E": "Robert Hooke."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** No século XIX.\n\n- **B:** Propôs a **seleção** natural.\n- **C:** Estudou a **herança**.\n- **D:** Descobriu a **penicilina**.\n- **E:** Observou a **célula** na cortiça.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0044",
+  "topico": "PEBIO-07",
+  "enunciado": "A idade aproximada da Terra é de",
+  "alternativas": {
+   "A": "4,6 bilhões de anos.",
+   "B": "6 mil anos.",
+   "C": "65 milhões de anos.",
+   "D": "13,8 bilhões de anos.",
+   "E": "200 mil anos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Dado da geologia.\n\n- **B:** Está **longe** do valor.\n- **C:** Marca a extinção dos **dinossauros**.\n- **D:** É a idade do **Universo**.\n- **E:** Lembra a origem do ***Homo sapiens***.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0045",
+  "topico": "PEBIO-07",
+  "enunciado": "A **panspermia** é a hipótese segundo a qual a vida na Terra",
+  "alternativas": {
+   "A": "foi criada em laboratório por Miller.",
+   "B": "veio dos vulcões da Lua.",
+   "C": "começou com os mamíferos.",
+   "D": "surgiu da lama aquecida, por geração espontânea diária.",
+   "E": "teve origem em material vindo do espaço."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Trazido por meteoritos, por exemplo.\n\n- **A:** Ele obteve **moléculas**.\n- **B:** **Não** é a hipótese.\n- **C:** Surgiram **depois**.\n- **D:** É **outra** ideia, já derrubada.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0046",
+  "topico": "PEBIO-07",
+  "enunciado": "Lamarck acreditava na **lei do uso e desuso**. Um exemplo dessa ideia seria dizer que",
+  "alternativas": {
+   "A": "os predadores comeram as girafas menores.",
+   "B": "a girafa não muda com o tempo.",
+   "C": "a girafa esticou o pescoço de tanto alcançar folhas altas.",
+   "D": "a girafa sofreu mutação ao acaso.",
+   "E": "as girafas de pescoço longo já existiam e deixaram mais filhotes."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** E passou isso aos filhos.\n\n- **A:** É **seleção** natural.\n- **B:** É **fixismo**.\n- **D:** É **neodarwinismo**.\n- **E:** É **Darwin**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0047",
+  "topico": "PEBIO-07",
+  "enunciado": "Aves de espécies diferentes que comem néctar, em continentes distintos, têm bico fino e longo. A semelhança resulta de",
+  "alternativas": {
+   "A": "clonagem natural.",
+   "B": "convergência evolutiva.",
+   "C": "parentesco direto entre pai e filho.",
+   "D": "cruzamento entre continentes a cada geração.",
+   "E": "falta de seleção."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Mesma pressão do ambiente.\n\n- **A:** **Não** é.\n- **C:** São espécies **distintas**.\n- **D:** **Não** ocorre.\n- **E:** **Há** seleção.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0048",
+  "topico": "PEBIO-07",
+  "enunciado": "As brânquias que aparecem em fendas no embrião humano e de outros vertebrados são citadas como evidência",
+  "alternativas": {
+   "A": "de que o ser humano veio do tubarão atual.",
+   "B": "de que o embrião não muda.",
+   "C": "de que o feto respira água na gestação.",
+   "D": "de ancestralidade comum.",
+   "E": "de má-formação."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Embriologia comparada.\n\n- **A:** Há **ancestral** comum.\n- **B:** **Muda** muito.\n- **C:** Recebe O₂ pela **placenta**.\n- **E:** É **normal** no embrião.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0049",
+  "topico": "PEBIO-07",
+  "enunciado": "O **bipedalismo** foi marco na evolução humana porque",
+  "alternativas": {
+   "A": "aumentou o número de dentes.",
+   "B": "liberou as mãos para carregar e usar ferramentas.",
+   "C": "eliminou a necessidade de alimento.",
+   "D": "permitiu respirar embaixo d'água.",
+   "E": "surgiu depois da escrita e da agricultura."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Andar sobre dois pés.\n\n- **A:** **Não** aumentou.\n- **C:** **Não** eliminou.\n- **D:** **Não** permitiu.\n- **E:** Surgiu **milhões** de anos antes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0050",
+  "topico": "PEBIO-07",
+  "enunciado": "O isolamento reprodutivo **pré-zigótico** é ilustrado por",
+  "alternativas": {
+   "A": "embriões que morrem cedo.",
+   "B": "burros que nascem saudáveis, mas são estéreis.",
+   "C": "filhotes com malformações graves.",
+   "D": "sapos que se reproduzem em épocas diferentes.",
+   "E": "híbridos que vivem poucos dias."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Não chegam a cruzar.\n\n- **A:** É **pós**-zigótico.\n- **B:** É **pós**-zigótico.\n- **C:** É **pós**-zigótico.\n- **E:** É **pós**-zigótico.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0051",
+  "topico": "PEBIO-07",
+  "enunciado": "O surgimento dos seres **multicelulares** trouxe como vantagem",
+  "alternativas": {
+   "A": "a divisão de tarefas entre as células.",
+   "B": "a perda do DNA.",
+   "C": "a independência total de cada célula do corpo.",
+   "D": "a dispensa de energia.",
+   "E": "o fim da reprodução."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Especialização.\n\n- **B:** **Não** há perda.\n- **C:** Elas **dependem** umas das outras.\n- **D:** Precisam de **energia**.\n- **E:** **Continua**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0052",
+  "topico": "PEBIO-07",
+  "enunciado": "A teoria do **equilíbrio pontuado** afirma que as mudanças evolutivas",
+  "alternativas": {
+   "A": "são sempre lentas e no mesmo ritmo em todas as espécies.",
+   "B": "dependem da criação em cativeiro.",
+   "C": "ocorrem em surtos rápidos, entre longos períodos estáveis.",
+   "D": "terminaram com os dinossauros.",
+   "E": "só ocorrem por vontade do organismo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Contraste com o gradualismo.\n\n- **A:** É o **gradualismo**.\n- **B:** **Não** dependem.\n- **D:** **Continuam**.\n- **E:** **Não** é o que afirma.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0053",
+  "topico": "PEBIO-07",
+  "enunciado": "Um inseto inofensivo tem as cores de uma vespa e, por isso, é evitado pelos predadores. O fenômeno é o",
+  "alternativas": {
+   "A": "comensalismo.",
+   "B": "albinismo.",
+   "C": "parasitismo.",
+   "D": "canibalismo.",
+   "E": "mimetismo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Imitação de outra espécie.\n\n- **A:** É relação **alimentar**.\n- **B:** É falta de **pigmento**.\n- **C:** Um **prejudica** o outro.\n- **D:** É comer a **mesma** espécie.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0054",
+  "topico": "PEBIO-07",
+  "enunciado": "Coloque em ordem os eventos da história da vida e assinale a alternativa correta.\n\n1. Primeiros mamíferos\n\n2. Células eucarióticas\n\n3. Procariontes\n\n4. Conquista da terra pelas plantas",
+  "alternativas": {
+   "A": "2 – 3 – 4 – 1.",
+   "B": "3 – 2 – 4 – 1.",
+   "C": "3 – 4 – 2 – 1.",
+   "D": "4 – 3 – 2 – 1.",
+   "E": "3 – 2 – 1 – 4."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os **procariontes** surgiram há mais de 3,5 bilhões de anos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0055",
+  "topico": "PEBIO-07",
+  "enunciado": "Em uma população em equilíbrio, a frequência do alelo **a** é 0,2. A frequência esperada de indivíduos com fenótipo **dominante** é",
+  "alternativas": {
+   "A": "96%.",
+   "B": "80%.",
+   "C": "32%.",
+   "D": "64%.",
+   "E": "4%."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 1 − 0,2² = 0,96.\n\n- **B:** É a frequência do alelo **A**.\n- **C:** É a de **Aa**.\n- **D:** É a de **AA**.\n- **E:** É a de **aa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0056",
+  "topico": "PEBIO-07",
+  "enunciado": "Após quantas meias-vidas resta 12,5% do carbono-14 em um fóssil?",
+  "alternativas": {
+   "A": "Doze e meia.",
+   "B": "Três.",
+   "C": "Quatro.",
+   "D": "Duas.",
+   "E": "Oito."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 50%, 25% e 12,5%.\n\n- **A:** Repetiu a **porcentagem**.\n- **C:** Restam **6,25%**.\n- **D:** Restam **25%**.\n- **E:** É o **denominador** de 1/8.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0057",
+  "topico": "PEBIO-07",
+  "enunciado": "Uma população de peixes de caverna perdeu os olhos ao longo de gerações. A explicação darwinista é que",
+  "alternativas": {
+   "A": "os peixes deixaram de usar os olhos, e o desuso os fez sumir nos filhos.",
+   "B": "a água da caverna dissolveu os olhos.",
+   "C": "os peixes decidiram viver sem olhos.",
+   "D": "quem gastava menos energia com olhos inúteis teve vantagem.",
+   "E": "a escuridão destruiu os genes de propósito."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Seleção no escuro.\n\n- **A:** É **Lamarck**.\n- **B:** **Não** é a explicação.\n- **C:** **Não** há decisão.\n- **E:** A mutação é ao **acaso**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0058",
+  "topico": "PEBIO-07",
+  "enunciado": "Se o ambiente mudar de forma brusca, tem mais chance de sobreviver a população",
+  "alternativas": {
+   "A": "com o menor número de indivíduos.",
+   "B": "em que todos são parentes próximos.",
+   "C": "com maior variabilidade genética.",
+   "D": "que não sofre mutação.",
+   "E": "formada por clones muito bem adaptados ao clima antigo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Alguém pode ter a característica útil.\n\n- **A:** Sofre mais **deriva**.\n- **B:** Tem **pouca** variação.\n- **D:** Tem **pouca** variação.\n- **E:** **Faltam** alternativas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0059",
+  "topico": "PEBIO-07",
+  "enunciado": "Assinale a alternativa que relaciona corretamente a evidência ao exemplo.",
+  "alternativas": {
+   "A": "Órgãos análogos – braço humano e perna dianteira do cavalo.",
+   "B": "Fósseis – DNA de animais vivos comparado em laboratório.",
+   "C": "Embriologia – camadas de rochas.",
+   "D": "Órgão vestigial – coração humano.",
+   "E": "Órgãos homólogos – nadadeira da baleia e braço humano."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mesma origem.\n\n- **A:** São **homólogos**.\n- **B:** É evidência **molecular**.\n- **C:** É da **paleontologia**.\n- **D:** É **essencial**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0060",
+  "topico": "PEBIO-07",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A evolução age sobre populações, e não sobre um indivíduo isolado.\n\nII. A mutação ocorre porque o organismo precisa dela.\n\nIII. A migração de indivíduos pode mudar a frequência dos genes.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A mutação ocorre ao **acaso**; o ambiente seleciona.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

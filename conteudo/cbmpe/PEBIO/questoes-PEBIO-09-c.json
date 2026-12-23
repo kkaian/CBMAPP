@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEBIO-09-0041",
+  "topico": "PEBIO-09",
+  "enunciado": "As plantas fazem fotossíntese principalmente",
+  "alternativas": {
+   "A": "nas folhas.",
+   "B": "nas sementes maduras.",
+   "C": "na casca grossa do tronco.",
+   "D": "nos frutos secos.",
+   "E": "nas raízes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ricas em clorofila.\n\n- **B:** Guardam o **embrião**.\n- **C:** **Protege**.\n- **D:** **Protegem** a semente.\n- **E:** **Absorvem** água.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0042",
+  "topico": "PEBIO-09",
+  "enunciado": "O pinheiro-do-paraná é uma",
+  "alternativas": {
+   "A": "angiosperma.",
+   "B": "pteridófita.",
+   "C": "gimnosperma.",
+   "D": "alga verde de água doce.",
+   "E": "briófita."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sementes sem fruto.\n\n- **A:** Tem **fruto**.\n- **B:** É como a **samambaia**.\n- **D:** **Não** é.\n- **E:** É como o **musgo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0043",
+  "topico": "PEBIO-09",
+  "enunciado": "A parte masculina da flor, que produz o pólen, é",
+  "alternativas": {
+   "A": "o estigma.",
+   "B": "o estame.",
+   "C": "a pétala.",
+   "D": "a sépala.",
+   "E": "o ovário."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Com a antera.\n\n- **A:** **Recebe** o pólen.\n- **C:** **Atrai** polinizadores.\n- **D:** **Protege** o botão.\n- **E:** É parte **feminina**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0044",
+  "topico": "PEBIO-09",
+  "enunciado": "A planta retira do ar, para a fotossíntese, o gás",
+  "alternativas": {
+   "A": "nitrogênio.",
+   "B": "oxigênio, durante o dia inteiro.",
+   "C": "hélio.",
+   "D": "metano.",
+   "E": "carbônico."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** CO₂.\n\n- **A:** **Não** o usa direto do ar.\n- **B:** Ela o **libera** na fotossíntese.\n- **C:** **Não** usa.\n- **D:** **Não** usa.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0045",
+  "topico": "PEBIO-09",
+  "enunciado": "O **caju**, na verdade, tem como fruto verdadeiro",
+  "alternativas": {
+   "A": "a castanha.",
+   "B": "a flor.",
+   "C": "a semente do coco.",
+   "D": "a polpa suculenta e colorida.",
+   "E": "a folha."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A polpa é pseudofruto.\n\n- **B:** Origina o **fruto**.\n- **C:** **Não** é do caju.\n- **D:** É **pseudofruto**.\n- **E:** **Não** é fruto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0046",
+  "topico": "PEBIO-09",
+  "enunciado": "A cebola e o alho são exemplos de caule subterrâneo do tipo",
+  "alternativas": {
+   "A": "estolão que cresce sobre o solo.",
+   "B": "tubérculo.",
+   "C": "bulbo.",
+   "D": "rizoma.",
+   "E": "estipe."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Com folhas que guardam reserva.\n\n- **A:** É o **morangueiro**.\n- **B:** É a **batata-inglesa**.\n- **D:** É o **gengibre**.\n- **E:** É o **coqueiro**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0047",
+  "topico": "PEBIO-09",
+  "enunciado": "O **gengibre** e a bananeira têm caule subterrâneo do tipo",
+  "alternativas": {
+   "A": "tubérculo.",
+   "B": "rizoma.",
+   "C": "colmo.",
+   "D": "tronco lenhoso acima do solo.",
+   "E": "bulbo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Cresce na horizontal.\n\n- **A:** É a **batata**.\n- **C:** É o do **bambu** e da cana.\n- **D:** É das **árvores**.\n- **E:** É a **cebola**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0048",
+  "topico": "PEBIO-09",
+  "enunciado": "As **giberelinas** são hormônios vegetais que",
+  "alternativas": {
+   "A": "formam a madeira.",
+   "B": "amadurecem os frutos.",
+   "C": "dão cor às flores.",
+   "D": "estimulam o crescimento do caule e a germinação.",
+   "E": "fecham os estômatos quando falta água no solo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Alongamento.\n\n- **A:** **Não** é a função principal.\n- **B:** É o **etileno**.\n- **C:** São **pigmentos**.\n- **E:** É o ácido **abscísico**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0049",
+  "topico": "PEBIO-09",
+  "enunciado": "O ácido **abscísico** ajuda a planta na seca porque",
+  "alternativas": {
+   "A": "acelera a abertura das flores durante a noite.",
+   "B": "aumenta o crescimento do caule.",
+   "C": "provoca o fechamento dos estômatos.",
+   "D": "produz água dentro da raiz.",
+   "E": "atrai a chuva."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Reduz a perda de água.\n\n- **A:** **Não** é o efeito.\n- **B:** É a **giberelina**.\n- **D:** **Não** produz.\n- **E:** **Não** atrai.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0050",
+  "topico": "PEBIO-09",
+  "enunciado": "Nas samambaias, os pontinhos escuros na face de baixo das folhas são",
+  "alternativas": {
+   "A": "soros, que produzem esporos.",
+   "B": "ovos de insetos.",
+   "C": "frutos pequenos.",
+   "D": "flores fechadas.",
+   "E": "sementes prontas para germinar no solo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reprodução sem sementes.\n\n- **B:** São da **planta**.\n- **C:** **Não** têm frutos.\n- **D:** **Não** têm flores.\n- **E:** **Não** têm sementes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0051",
+  "topico": "PEBIO-09",
+  "enunciado": "Frutos com **ganchos**, como o carrapicho, são dispersos",
+  "alternativas": {
+   "A": "pela água do mar.",
+   "B": "pelo vento, por serem leves e com asas.",
+   "C": "por explosão.",
+   "D": "pela chuva ácida.",
+   "E": "pelos animais, presos ao pelo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Zoocoria.\n\n- **A:** É o caso do **coco**.\n- **B:** É a **anemocoria**.\n- **C:** É a **autocoria**.\n- **D:** **Não** é.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0052",
+  "topico": "PEBIO-09",
+  "enunciado": "Dentes-de-leão e sementes com \"asas\" têm dispersão",
+  "alternativas": {
+   "A": "pelo ser humano, apenas.",
+   "B": "por morcegos que comem a polpa.",
+   "C": "pela água.",
+   "D": "pelo vento.",
+   "E": "pelas formigas do solo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Anemocoria.\n\n- **A:** É **natural**.\n- **B:** **Não** têm polpa.\n- **C:** **Não** é a adaptação.\n- **E:** **Não** é a adaptação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0053",
+  "topico": "PEBIO-09",
+  "enunciado": "A luz importante para a fotossíntese é absorvida pela clorofila sobretudo nas cores",
+  "alternativas": {
+   "A": "verde, por isso a folha tem essa cor.",
+   "B": "azul e vermelha.",
+   "C": "branca e preta.",
+   "D": "infravermelha e micro-ondas.",
+   "E": "verde e amarela."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O verde é refletido.\n\n- **A:** É a cor **refletida**.\n- **C:** **Não** são cores do espectro.\n- **D:** **Não** são visíveis.\n- **E:** O verde é **refletido**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0054",
+  "topico": "PEBIO-09",
+  "enunciado": "Relacione os grupos às características e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Briófitas\n\n2. Pteridófitas\n\n3. Angiospermas\n\n( ) Têm vasos, mas não têm sementes.\n\n( ) Têm flores e frutos.\n\n( ) Não têm vasos condutores.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "1 – 3 – 2.",
+   "E": "2 – 3 – 1."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As **gimnospermas** têm sementes, mas não têm frutos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0055",
+  "topico": "PEBIO-09",
+  "enunciado": "Uma folha perde 5 g de água por hora por transpiração. Uma planta com 200 folhas iguais perde, em 12 horas de sol,",
+  "alternativas": {
+   "A": "120 kg de água.",
+   "B": "1,2 kg de água.",
+   "C": "1 kg de água.",
+   "D": "12 kg de água.",
+   "E": "60 g de água."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 5 × 200 × 12 = 12.000 g.\n\n- **A:** Errou a **conversão**.\n- **B:** Errou a **conversão**.\n- **C:** É a perda em **uma** hora.\n- **E:** É a perda de **uma** folha.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0056",
+  "topico": "PEBIO-09",
+  "enunciado": "Uma planta foi mantida com luz **verde** e outra com luz vermelha, de mesma intensidade. A primeira cresceu menos porque",
+  "alternativas": {
+   "A": "a clorofila absorve pouco a luz verde.",
+   "B": "a luz vermelha contém gás carbônico.",
+   "C": "a luz verde impede a chegada da água à folha.",
+   "D": "a planta só respira no vermelho.",
+   "E": "a luz verde queima as folhas e mata as raízes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reflete essa cor.\n\n- **B:** **Não** contém.\n- **C:** **Não** impede.\n- **D:** Respira **sempre**.\n- **E:** **Não** queima.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0057",
+  "topico": "PEBIO-09",
+  "enunciado": "Ao se cortar o caule de uma videira, escorre líquido do toco mesmo sem folhas. O fenômeno se deve",
+  "alternativas": {
+   "A": "à queda da temperatura do ar durante a noite.",
+   "B": "à pressão da raiz, que empurra a seiva.",
+   "C": "à fotossíntese do solo.",
+   "D": "ao floema, que traz açúcar das flores.",
+   "E": "à transpiração das folhas que foram cortadas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Pressão radicular.\n\n- **A:** **Não** é a causa.\n- **C:** Solo **não** faz.\n- **D:** **Não** é a causa.\n- **E:** **Não** há folhas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0058",
+  "topico": "PEBIO-09",
+  "enunciado": "Um agricultor planta só um tipo de **clone** de banana. O risco dessa escolha é que",
+  "alternativas": {
+   "A": "os frutos tenham sementes demais.",
+   "B": "a lavoura vire gimnosperma.",
+   "C": "as bananeiras cruzem e gerem frutos muito diferentes.",
+   "D": "as plantas deixem de precisar de água.",
+   "E": "uma mesma doença pode atingir toda a plantação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sem variabilidade.\n\n- **A:** **Não** têm.\n- **B:** **Não** vira.\n- **C:** São **iguais**.\n- **D:** **Precisam**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0059",
+  "topico": "PEBIO-09",
+  "enunciado": "Assinale a alternativa que associa corretamente a estrutura à adaptação.",
+  "alternativas": {
+   "A": "Caule suculento – produção de pólen.",
+   "B": "Folha larga da mata úmida – economia de água no deserto.",
+   "C": "Raiz escora do mangue – sustentação em solo mole.",
+   "D": "Raiz pneumatófora – absorção de luz.",
+   "E": "Espinho do cacto – aumento da transpiração nas horas quentes."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** *Rhizophora*.\n\n- **A:** **Armazena** água.\n- **B:** Capta **luz**.\n- **D:** Capta **oxigênio**.\n- **E:** **Reduz**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0060",
+  "topico": "PEBIO-09",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. As dicotiledôneas costumam ter flores com quatro ou cinco pétalas, ou múltiplos.\n\nII. A fecundação dos musgos independe da água.\n\nIII. O endosperma alimenta o embrião na germinação.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O gameta masculino do musgo **nada** até o feminino.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
