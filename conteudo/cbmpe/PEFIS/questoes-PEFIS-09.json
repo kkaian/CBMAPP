@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-09-0001",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma força de 50 N, paralela ao deslocamento, arrasta uma maca por 12 m. O trabalho realizado é",
+  "alternativas": {
+   "A": "300 J",
+   "B": "6.000 J",
+   "C": "600 J",
+   "D": "4,2 J",
+   "E": "62 J"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tau = F \\cdot d\\).\n\n- **A:** Usou cosseno de 60°, sem que haja ângulo.\n- **B:** Errou uma casa.\n- **D:** Dividiu.\n- **E:** Somou.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0002",
+  "topico": "PEFIS-09",
+  "enunciado": "Um bombeiro segura, parado, um equipamento de 20 kg a 1 m do chão, por 10 s. O trabalho da força que ele faz sobre o equipamento é",
+  "alternativas": {
+   "A": "20 W.",
+   "B": "200 J.",
+   "C": "2.000 J.",
+   "D": "20 J.",
+   "E": "zero."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Não há deslocamento.\n\n- **A:** O watt é unidade de potência.\n- **B:** Seria o trabalho para **erguer** o equipamento a 1 m.\n- **C:** Multiplicou pelo tempo, que não entra no cálculo.\n- **D:** Usou a massa no lugar do peso.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0003",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma bomba eleva 1.200 litros de água por minuto a 15 m de altura. Com \\(g = 10\\) m/s², a potência útil é",
+  "alternativas": {
+   "A": "200 W",
+   "B": "3.000 W",
+   "C": "180.000 W",
+   "D": "50 W",
+   "E": "300 W"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 1.200 L/min = 20 kg/s. \\(20 \\cdot 10 \\cdot 15\\).\n\n- **A:** Esqueceu a altura.\n- **C:** Não converteu minuto em segundos.\n- **D:** Dividiu 3.000 por 60 de novo.\n- **E:** Esqueceu de multiplicar por \\(g\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0004",
+  "topico": "PEFIS-09",
+  "enunciado": "Um motor tem rendimento de 75% e fornece potência útil de 1.500 W. A potência **total** que ele consome é",
+  "alternativas": {
+   "A": "2.000 W",
+   "B": "1.875 W",
+   "C": "1.500 W",
+   "D": "1.125 W",
+   "E": "500 W"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(P_t = \\tfrac{1.500}{0{,}75}\\).\n\n- **B:** Somou 25% de 1.500.\n- **C:** Seria com rendimento de 100%.\n- **D:** Multiplicou em vez de dividir: a total tem de ser maior que a útil.\n- **E:** É a potência dissipada.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0005",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma força de 80 N, inclinada de 60° em relação à horizontal, puxa um carrinho por 10 m na horizontal. O trabalho dessa força é",
+  "alternativas": {
+   "A": "400 J",
+   "B": "480 J",
+   "C": "0",
+   "D": "\\(400\\sqrt3\\) J",
+   "E": "800 J"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(80 \\cdot 10 \\cdot \\cos 60°\\).\n\n- **B:** Não corresponde ao cosseno de 60°.\n- **C:** Só seria nulo com 90°.\n- **D:** Usou o seno.\n- **E:** Esqueceu o ângulo.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0006",
+  "topico": "PEFIS-09",
+  "enunciado": "Dois bombeiros de mesma massa sobem a mesma escada. O primeiro leva 20 s, e o segundo, 40 s. É correto afirmar que",
+  "alternativas": {
+   "A": "o primeiro realiza o dobro do trabalho.",
+   "B": "têm a mesma potência.",
+   "C": "realizam o mesmo trabalho, com potências diferentes.",
+   "D": "o segundo tem o dobro da potência.",
+   "E": "o segundo realiza o dobro do trabalho."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O trabalho depende do peso e da altura. A potência depende do tempo.\n\n- **A:** O trabalho é o mesmo.\n- **B:** O primeiro tem o dobro.\n- **D:** Quem leva menos tempo tem mais potência.\n- **E:** O trabalho é o mesmo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0007",
+  "topico": "PEFIS-09",
+  "enunciado": "Um guincho puxa um veículo com velocidade constante de 1,5 m/s, contra resistência total de 4.000 N. A potência desenvolvida é de",
+  "alternativas": {
+   "A": "60 kW",
+   "B": "9 kW",
+   "C": "2,7 kW",
+   "D": "6 kW",
+   "E": "3 kW"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(P = F \\cdot v = 4.000 \\cdot 1{,}5\\).\n\n- **A:** Errou uma casa.\n- **B:** Elevou a velocidade ao quadrado.\n- **C:** Dividiu a força pela velocidade.\n- **E:** Dividiu por 2, como na energia cinética.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0008",
+  "topico": "PEFIS-09",
+  "enunciado": "O trabalho da força de atrito sobre um corpo que desliza até parar é",
+  "alternativas": {
+   "A": "nulo, pois o corpo termina parado.",
+   "B": "negativo, pois a força é contrária ao deslocamento.",
+   "C": "nulo, pois o atrito é perpendicular ao movimento.",
+   "D": "positivo, pois produz calor.",
+   "E": "positivo, pois a força existe durante o movimento."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ele retira energia mecânica do corpo.\n\n- **A:** A energia cinética diminuiu: houve trabalho.\n- **C:** O atrito é paralelo à superfície.\n- **D:** Produz calor justamente porque retira energia mecânica.\n- **E:** O sinal depende do sentido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0009",
+  "topico": "PEFIS-09",
+  "enunciado": "Um chuveiro de 4.400 W funciona 15 minutos por dia durante 30 dias. O consumo de energia no período é",
+  "alternativas": {
+   "A": "1,1 kWh",
+   "B": "66 kWh",
+   "C": "132 kWh",
+   "D": "1.980 kWh",
+   "E": "33 kWh"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(4{,}4 \\cdot 0{,}25 \\cdot 30\\).\n\n- **A:** É o consumo de um dia.\n- **B:** Considerou meia hora por dia.\n- **C:** Considerou uma hora por dia.\n- **D:** Usou minutos no lugar de horas.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0010",
+  "topico": "PEFIS-09",
+  "enunciado": "Um satélite descreve órbita circular em torno da Terra. O trabalho da força gravitacional sobre ele, em uma volta, é",
+  "alternativas": {
+   "A": "positivo, pois a força é de atração.",
+   "B": "máximo, pois a força age o tempo todo.",
+   "C": "igual ao peso multiplicado pelo comprimento da órbita.",
+   "D": "nulo, pois a força é perpendicular à velocidade.",
+   "E": "negativo, pois ele se afasta da Terra."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A centrípeta não realiza trabalho, e a rapidez não muda.\n\n- **A:** A atração não define o sinal.\n- **B:** A duração não importa.\n- **C:** Isso exigiria força paralela ao movimento.\n- **E:** Na órbita circular, a distância é constante.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0011",
+  "topico": "PEFIS-09",
+  "enunciado": "Um bloco de 5 kg é erguido, com velocidade constante, a 8 m de altura, por uma rampa sem atrito de 16 m de comprimento. Com \\(g = 10\\) m/s², é correto afirmar que",
+  "alternativas": {
+   "A": "o trabalho seria menor sem a rampa.",
+   "B": "o trabalho para erguer o bloco é de 800 J.",
+   "C": "a força paralela à rampa é de 25 N.",
+   "D": "a força paralela à rampa é de 50 N.",
+   "E": "o trabalho do peso é nulo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Trabalho: \\(50 \\cdot 8 = 400\\) J. \\(F = \\tfrac{400}{16}\\).\n\n- **A:** Seria o mesmo: 400 J. A rampa só diminui a força.\n- **B:** Multiplicou o peso pelo comprimento da rampa.\n- **D:** É o peso. A rampa reduz a força à metade.\n- **E:** É de −400 J.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0012",
+  "topico": "PEFIS-09",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O kWh é uma unidade de potência.\n\nII. O trabalho do peso não depende da trajetória.\n\nIII. Uma máquina real tem rendimento menor que 100%.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** está errada: kWh é potência × tempo, isto é, **energia**. **II**: depende só da diferença de altura. **III**: sempre há dissipação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-01-0001",
+  "topico": "PEFIS-01",
+  "enunciado": "Em relação ao Sistema Internacional de Unidades (SI), assinale a alternativa correta.",
+  "alternativas": {
+   "A": "A unidade de massa é o grama.",
+   "B": "A unidade de corrente elétrica é o miliampere-hora.",
+   "C": "A unidade de comprimento é o quilômetro.",
+   "D": "A unidade de força é o quilograma-força.",
+   "E": "A unidade de temperatura termodinâmica é o kelvin."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É uma das sete unidades de base do SI.\n\n- **A:** É o **quilograma**.\n- **B:** É o ampère. O mAh mede **carga**.\n- **C:** É o metro.\n- **D:** É o newton.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0002",
+  "topico": "PEFIS-01",
+  "enunciado": "Em notação científica, o número 0,00072 é escrito como",
+  "alternativas": {
+   "A": "\\(7{,}2 \\times 10^{-3}\\)",
+   "B": "\\(7{,}2 \\times 10^{-4}\\)",
+   "C": "\\(72 \\times 10^{-5}\\)",
+   "D": "\\(0{,}72 \\times 10^{-3}\\)",
+   "E": "\\(7{,}2 \\times 10^{4}\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A vírgula anda 4 casas para a direita, e o expoente é negativo.\n\n- **A:** Contou uma casa a menos.\n- **C:** O valor está certo, mas 72 não está entre 1 e 10.\n- **D:** O valor está certo, mas 0,72 é menor que 1.\n- **E:** Errou o sinal do expoente.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0003",
+  "topico": "PEFIS-01",
+  "enunciado": "Um hidrante fornece 20 litros por segundo. A ordem de grandeza do número de litros fornecidos em uma hora é",
+  "alternativas": {
+   "A": "\\(10^3\\)",
+   "B": "\\(10^4\\)",
+   "C": "\\(10^2\\)",
+   "D": "\\(10^5\\)",
+   "E": "\\(10^6\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(20 \\cdot 3.600 = 72.000 = 7{,}2 \\times 10^4\\). Como 7,2 passa de 3,16, sobe para \\(10^5\\).\n\n- **A:** Considerou só os segundos, sem multiplicar pela vazão.\n- **B:** Usou o expoente da notação científica, sem olhar o 7,2.\n- **C:** Não multiplicou pelo tempo.\n- **E:** Subiu duas potências.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0004",
+  "topico": "PEFIS-01",
+  "enunciado": "Assinale a alternativa em que todas as grandezas são **vetoriais**.",
+  "alternativas": {
+   "A": "Força, velocidade e impulso.",
+   "B": "Trabalho, potência e campo elétrico.",
+   "C": "Velocidade, tempo e aceleração.",
+   "D": "Pressão, força e deslocamento.",
+   "E": "Força, energia e massa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** As três precisam de direção e sentido.\n\n- **B:** Trabalho e potência são escalares.\n- **C:** Tempo é escalar.\n- **D:** Pressão é escalar.\n- **E:** Energia e massa são escalares.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0005",
+  "topico": "PEFIS-01",
+  "enunciado": "O valor de \\(\\dfrac{(6 \\times 10^{5}) \\cdot (4 \\times 10^{-2})}{3 \\times 10^{-3}}\\) é",
+  "alternativas": {
+   "A": "\\(8 \\times 10^{0}\\)",
+   "B": "\\(8 \\times 10^{10}\\)",
+   "C": "\\(8 \\times 10^{3}\\)",
+   "D": "\\(2 \\times 10^{6}\\)",
+   "E": "\\(8 \\times 10^{6}\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{24 \\times 10^3}{3 \\times 10^{-3}} = 8 \\times 10^{3 - (-3)}\\).\n\n- **A:** Somou −3 ao expoente em vez de subtrair.\n- **B:** Errou o sinal de \\(10^{-2}\\).\n- **C:** Ignorou a potência do denominador.\n- **D:** Não multiplicou por 4.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0006",
+  "topico": "PEFIS-01",
+  "enunciado": "O joule, unidade de energia, equivale, em unidades de base do SI, a",
+  "alternativas": {
+   "A": "kg/(m·s²)",
+   "B": "kg·m/s²",
+   "C": "kg·m/s",
+   "D": "kg·m²/s²",
+   "E": "kg·m²/s³"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Energia = força × distância: (kg·m/s²)·m.\n\n- **A:** É o pascal.\n- **B:** É o newton.\n- **C:** É a unidade da quantidade de movimento.\n- **E:** É o watt.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0007",
+  "topico": "PEFIS-01",
+  "enunciado": "Uma pessoa propõe a equação \\(d = \\tfrac{v^2}{k}\\), em que \\(d\\) é distância e \\(v\\), velocidade. Para que a equação seja dimensionalmente correta, \\(k\\) deve ter unidade de",
+  "alternativas": {
+   "A": "aceleração.",
+   "B": "tempo.",
+   "C": "força.",
+   "D": "velocidade.",
+   "E": "comprimento."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(k = \\tfrac{v^2}{d}\\): \\(\\tfrac{m^2/s^2}{m} = m/s^2\\).\n\n- **B:** \\(\\tfrac{v^2}{t}\\) não tem dimensão de comprimento.\n- **C:** Introduziria massa na equação.\n- **D:** Daria \\(\\tfrac{v^2}{v}\\), que é velocidade, e não distância.\n- **E:** \\(\\tfrac{v^2}{d}\\) não é comprimento.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0008",
+  "topico": "PEFIS-01",
+  "enunciado": "Uma frequência de 98 MHz, de uma rádio FM, corresponde, em hertz, a",
+  "alternativas": {
+   "A": "\\(9{,}8 \\times 10^{-2}\\)",
+   "B": "\\(9{,}8 \\times 10^{5}\\)",
+   "C": "\\(9{,}8 \\times 10^{7}\\)",
+   "D": "\\(9{,}8 \\times 10^{10}\\)",
+   "E": "\\(9{,}8 \\times 10^{4}\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mega é \\(10^6\\): \\(98 \\times 10^6\\).\n\n- **A:** Usou **mili** (m minúsculo).\n- **B:** Errou a posição da vírgula.\n- **D:** Usou giga.\n- **E:** Usou quilo no lugar de mega.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0009",
+  "topico": "PEFIS-01",
+  "enunciado": "A densidade de um óleo é 0,85 g/cm³. No SI, esse valor é",
+  "alternativas": {
+   "A": "85 kg/m³",
+   "B": "850 kg/m³",
+   "C": "0,00085 kg/m³",
+   "D": "8.500 kg/m³",
+   "E": "0,85 kg/m³"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Multiplica-se por 1.000.\n\n- **A:** Multiplicou por 100.\n- **C:** Dividiu por 1.000.\n- **D:** Multiplicou por 10.000.\n- **E:** Só trocou o nome da unidade.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0010",
+  "topico": "PEFIS-01",
+  "enunciado": "Assinale a alternativa que apresenta uma unidade que **não** pertence ao SI.",
+  "alternativas": {
+   "A": "mol",
+   "B": "watt",
+   "C": "coulomb",
+   "D": "caloria",
+   "E": "pascal"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É usada para calor, mas a unidade do SI é o joule.\n\n- **A:** É unidade de base do SI.\n- **B:** É a unidade de potência do SI.\n- **C:** É a unidade de carga do SI.\n- **E:** É a unidade de pressão do SI.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0011",
+  "topico": "PEFIS-01",
+  "enunciado": "A soma \\(5 \\times 10^{4} + 7 \\times 10^{3}\\), em notação científica, é",
+  "alternativas": {
+   "A": "\\(5{,}7 \\times 10^{4}\\)",
+   "B": "\\(12 \\times 10^{7}\\)",
+   "C": "\\(5{,}07 \\times 10^{4}\\)",
+   "D": "\\(35 \\times 10^{7}\\)",
+   "E": "\\(1{,}2 \\times 10^{5}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(7 \\times 10^3 = 0{,}7 \\times 10^4\\).\n\n- **B:** Somou os números e os expoentes.\n- **C:** Errou uma casa ao igualar.\n- **D:** Multiplicou em vez de somar.\n- **E:** Somou 5 e 7 sem igualar os expoentes.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0012",
+  "topico": "PEFIS-01",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O kWh é unidade de energia e vale \\(3{,}6 \\times 10^6\\) J.\n\nII. 1 cm² equivale a \\(10^{-2}\\) m².\n\nIII. O newton por metro quadrado recebe o nome de pascal.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: \\(1.000 \\text{ W} \\times 3.600 \\text{ s}\\). **II** está errada: \\((10^{-2})^2 = 10^{-4}\\) m². **III**: é a unidade de pressão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-13-0001",
+  "topico": "PEFIS-13",
+  "enunciado": "Um resistor de 40 Ω é ligado a 220 V. A corrente que o percorre é",
+  "alternativas": {
+   "A": "55 A",
+   "B": "8.800 A",
+   "C": "5,5 A",
+   "D": "0,18 A",
+   "E": "180 A"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(i = \\tfrac{U}{R}\\).\n\n- **A:** Errou uma casa.\n- **B:** Multiplicou.\n- **D:** Inverteu a divisão.\n- **E:** Subtraiu.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0002",
+  "topico": "PEFIS-13",
+  "enunciado": "Dois resistores, de 6 Ω e 12 Ω, são ligados em **paralelo**. A resistência equivalente é",
+  "alternativas": {
+   "A": "9 Ω",
+   "B": "4 Ω",
+   "C": "72 Ω",
+   "D": "0,25 Ω",
+   "E": "18 Ω"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac{6 \\cdot 12}{6 + 12} = \\tfrac{72}{18}\\).\n\n- **A:** Calculou a média.\n- **C:** Só multiplicou.\n- **D:** Esqueceu de inverter o resultado.\n- **E:** Somou: isso vale em **série**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0003",
+  "topico": "PEFIS-13",
+  "enunciado": "Em uma instalação residencial, as lâmpadas são ligadas em paralelo. Quando uma delas queima,",
+  "alternativas": {
+   "A": "as outras brilham menos, pois a tensão se divide.",
+   "B": "todas se apagam.",
+   "C": "as outras brilham mais, pois recebem a corrente dela.",
+   "D": "o disjuntor desarma.",
+   "E": "as outras continuam acesas, com o mesmo brilho."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cada uma recebe a tensão da rede de forma independente.\n\n- **A:** A tensão não se divide em paralelo.\n- **B:** Isso ocorre em série.\n- **C:** A tensão em cada uma não muda.\n- **D:** A corrente total diminui.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0004",
+  "topico": "PEFIS-13",
+  "enunciado": "Um aparelho de 1.100 W, feito para 220 V, é ligado em 110 V. Supondo resistência constante, a potência passa a ser",
+  "alternativas": {
+   "A": "275 W",
+   "B": "1.100 W",
+   "C": "4.400 W",
+   "D": "2.200 W",
+   "E": "550 W"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(P = \\tfrac{U^2}{R}\\): metade da tensão, um quarto da potência.\n\n- **B:** A potência depende da tensão.\n- **C:** Inverteu o efeito.\n- **D:** A potência diminui, e não aumenta.\n- **E:** Dividiu só por 2.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0005",
+  "topico": "PEFIS-13",
+  "enunciado": "Para medir a corrente que passa por um resistor e a tensão entre seus terminais, devem-se ligar",
+  "alternativas": {
+   "A": "os dois em paralelo.",
+   "B": "os dois em série.",
+   "C": "o amperímetro em série e o voltímetro em paralelo.",
+   "D": "só o voltímetro, que mede as duas grandezas.",
+   "E": "o amperímetro em paralelo e o voltímetro em série."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O amperímetro precisa ser atravessado pela corrente; o voltímetro compara dois pontos.\n\n- **A:** O amperímetro tem resistência muito baixa: haveria curto.\n- **B:** O voltímetro tem resistência alta e quase cortaria a corrente.\n- **D:** Ele mede tensão.\n- **E:** Estão trocados, e o amperímetro em paralelo pode causar curto-circuito.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0006",
+  "topico": "PEFIS-13",
+  "enunciado": "Uma tomada de 127 V tem disjuntor de 20 A. São ligados nela, ao mesmo tempo, um forno de 1.524 W, um secador de 1.270 W e uma cafeteira de 635 W. É correto afirmar que o disjuntor",
+  "alternativas": {
+   "A": "não desarma, pois a corrente total é de 9 A.",
+   "B": "desarma, pois a corrente total é de 27 A.",
+   "C": "não desarma, pois a corrente total é de 12 A.",
+   "D": "não desarma, pois nenhum aparelho passa de 20 A.",
+   "E": "desarma, pois a tensão total passa de 127 V."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(12 + 10 + 5 = 27\\) A, acima de 20 A.\n\n- **A:** Calculou a média.\n- **C:** É só a do forno.\n- **D:** O que conta é a **soma** das correntes.\n- **E:** Em paralelo, a tensão é a mesma.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0007",
+  "topico": "PEFIS-13",
+  "enunciado": "Um circuito em série tem uma fonte de 24 V e resistores de 3 Ω, 4 Ω e 5 Ω. A tensão no resistor de 4 Ω é",
+  "alternativas": {
+   "A": "10 V",
+   "B": "6 V",
+   "C": "2 V",
+   "D": "24 V",
+   "E": "8 V"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(i = \\tfrac{24}{12} = 2\\) A. \\(U = 4 \\cdot 2\\).\n\n- **A:** É a tensão no de 5 Ω.\n- **B:** É a tensão no de 3 Ω.\n- **C:** É a corrente, em ampères.\n- **D:** A tensão se divide em série.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0008",
+  "topico": "PEFIS-13",
+  "enunciado": "Um fio metálico tem resistência \\(R\\). Outro, do mesmo material, com o **dobro** do comprimento e o **dobro** do diâmetro, tem resistência",
+  "alternativas": {
+   "A": "\\(2R\\)",
+   "B": "\\(\\tfrac{R}{4}\\)",
+   "C": "\\(4R\\)",
+   "D": "\\(\\tfrac{R}{2}\\)",
+   "E": "\\(R\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(R = \\rho\\tfrac{L}{A}\\). O dobro do diâmetro dá área 4 vezes maior: \\(\\tfrac{2}{4}\\).\n\n- **A:** Considerou só o comprimento.\n- **B:** Considerou só o diâmetro.\n- **C:** Multiplicou os dois fatores.\n- **E:** Usou área 2 vezes maior.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0009",
+  "topico": "PEFIS-13",
+  "enunciado": "Uma bateria de força eletromotriz 12 V e resistência interna 0,5 Ω alimenta um resistor de 5,5 Ω. A tensão nos terminais da bateria é",
+  "alternativas": {
+   "A": "11 V",
+   "B": "1 V",
+   "C": "6 V",
+   "D": "2 V",
+   "E": "12 V"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(i = \\tfrac{12}{6} = 2\\) A. \\(U = 12 - 0{,}5 \\cdot 2\\).\n\n- **B:** É a queda na resistência interna.\n- **C:** Dividiu a tensão ao meio.\n- **D:** É a corrente, em ampères.\n- **E:** Só com o circuito aberto.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0010",
+  "topico": "PEFIS-13",
+  "enunciado": "A bateria de um celular traz a indicação \"5.000 mAh\". Essa grandeza é",
+  "alternativas": {
+   "A": "energia.",
+   "B": "corrente elétrica.",
+   "C": "resistência.",
+   "D": "potência.",
+   "E": "carga elétrica."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Corrente × tempo. \\(5\\) A·h = 18.000 C.\n\n- **A:** Seria em Wh, o que exige conhecer a tensão.\n- **B:** Seria só mA.\n- **C:** Seria em Ω.\n- **D:** Seria em W.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0011",
+  "topico": "PEFIS-13",
+  "enunciado": "Por uma seção de um fio passam 60 C de carga em 2 minutos. A corrente é",
+  "alternativas": {
+   "A": "2 A",
+   "B": "0,5 A",
+   "C": "7.200 A",
+   "D": "30 A",
+   "E": "120 A"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(i = \\tfrac{60}{120}\\).\n\n- **A:** Inverteu a divisão.\n- **C:** Multiplicou por 120.\n- **D:** Não converteu minutos em segundos.\n- **E:** Multiplicou.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0012",
+  "topico": "PEFIS-13",
+  "enunciado": "Sobre a prevenção de incêndios de origem elétrica, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Ligar muitos aparelhos em um só ponto aumenta a corrente no fio e o seu aquecimento.\n\nII. Trocar o disjuntor por um de corrente maior, sem trocar a fiação, aumenta a segurança.\n\nIII. Dobrar a corrente em um fio quadruplica a potência dissipada nele.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I**: as correntes se somam. **II** está errada: o disjuntor deixa de proteger, e o fio pode superaquecer. **III**: \\(P = R\\,i^2\\).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

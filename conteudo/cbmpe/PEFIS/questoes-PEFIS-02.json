@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-02-0001",
+  "topico": "PEFIS-02",
+  "enunciado": "Duas forças perpendiculares, de 9 N e 12 N, agem no mesmo ponto. A resultante tem módulo de",
+  "alternativas": {
+   "A": "225 N",
+   "B": "3 N",
+   "C": "21 N",
+   "D": "10,5 N",
+   "E": "15 N"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\sqrt{81 + 144} = \\sqrt{225}\\).\n\n- **A:** Esqueceu de tirar a raiz.\n- **B:** Subtraiu: só vale para sentidos opostos.\n- **C:** Somou os módulos: só vale para mesma direção e sentido.\n- **D:** Calculou a média.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0002",
+  "topico": "PEFIS-02",
+  "enunciado": "Um drone parte do ponto A e percorre 4 m para leste, 3 m para norte e 12 m para cima, sempre a 2 m/s, sem pausas. O módulo de sua **velocidade vetorial média** é",
+  "alternativas": {
+   "A": "\\(\\tfrac{26}{19}\\) m/s",
+   "B": "13 m/s",
+   "C": "\\(\\tfrac{19}{13}\\) m/s",
+   "D": "1,5 m/s",
+   "E": "2 m/s"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Deslocamento: \\(\\sqrt{16 + 9 + 144} = 13\\) m. Tempo: \\(19 \\div 2 = 9{,}5\\) s. \\(13 \\div 9{,}5\\).\n\n- **B:** É o módulo do deslocamento, em metros.\n- **C:** Inverteu as grandezas.\n- **D:** Não corresponde à razão entre deslocamento e tempo.\n- **E:** É a velocidade **escalar**.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0003",
+  "topico": "PEFIS-02",
+  "enunciado": "Duas forças têm módulos de 5 N e 8 N. A resultante entre elas **não** pode ter módulo de",
+  "alternativas": {
+   "A": "3 N.",
+   "B": "13 N.",
+   "C": "2 N.",
+   "D": "10 N.",
+   "E": "7 N."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O mínimo é \\(8 - 5 = 3\\) N.\n\n- **A:** Ocorre com sentidos opostos.\n- **B:** Ocorre com o mesmo sentido.\n- **D:** Está entre 3 e 13.\n- **E:** Está entre 3 e 13.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0004",
+  "topico": "PEFIS-02",
+  "enunciado": "Uma força de 40 N forma 60° com a horizontal. Sua componente **horizontal** é",
+  "alternativas": {
+   "A": "80 N",
+   "B": "20 N",
+   "C": "\\(20\\sqrt3\\) N",
+   "D": "40 N",
+   "E": "\\(20\\sqrt2\\) N"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(40 \\cdot \\cos 60° = 40 \\cdot 0{,}5\\).\n\n- **A:** Dividiu pelo cosseno.\n- **C:** É a componente **vertical**.\n- **D:** É o módulo da força.\n- **E:** Usou 45°.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0005",
+  "topico": "PEFIS-02",
+  "enunciado": "Uma viatura segue para o norte a 60 km/h e, depois de uma curva, passa a seguir para o leste a 80 km/h. O módulo da **variação** de sua velocidade vetorial é",
+  "alternativas": {
+   "A": "70 km/h",
+   "B": "20 km/h",
+   "C": "100 km/h",
+   "D": "0",
+   "E": "140 km/h"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\vec v_2 - \\vec v_1\\) é a hipotenusa de catetos 60 e 80.\n\n- **A:** Calculou a média.\n- **B:** Subtraiu os módulos, sem considerar a direção.\n- **D:** A direção e o módulo mudaram.\n- **E:** Somou os módulos.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0006",
+  "topico": "PEFIS-02",
+  "enunciado": "Dados \\(\\vec A = (6, 2)\\) e \\(\\vec B = (2, -1)\\), o módulo de \\(\\vec A - \\vec B\\) é",
+  "alternativas": {
+   "A": "\\(\\sqrt{65}\\)",
+   "B": "5",
+   "C": "\\(\\sqrt{17}\\)",
+   "D": "7",
+   "E": "25"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\vec A - \\vec B = (4, 3)\\).\n\n- **A:** Calculou \\(\\vec A + \\vec B = (8, 1)\\).\n- **C:** Fez \\(2 - 1 = 1\\) na segunda componente.\n- **D:** Somou as componentes.\n- **E:** Esqueceu de tirar a raiz.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0007",
+  "topico": "PEFIS-02",
+  "enunciado": "Um atleta dá uma volta completa em uma pista de 400 m. Ao final, a distância percorrida e o módulo do deslocamento são, respectivamente,",
+  "alternativas": {
+   "A": "zero e zero.",
+   "B": "200 m e 400 m.",
+   "C": "zero e 400 m.",
+   "D": "400 m e zero.",
+   "E": "400 m e 400 m."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ele andou 400 m e voltou ao ponto de partida.\n\n- **A:** Ele percorreu a pista.\n- **B:** Meia volta não descreve o movimento.\n- **C:** Os valores estão trocados.\n- **E:** O deslocamento liga o início ao fim: é nulo.",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0008",
+  "topico": "PEFIS-02",
+  "enunciado": "Duas forças de mesmo módulo \\(F\\) formam ângulo de 120°. O módulo da resultante é",
+  "alternativas": {
+   "A": "\\(F\\)",
+   "B": "\\(F\\sqrt3\\)",
+   "C": "\\(F\\sqrt2\\)",
+   "D": "zero",
+   "E": "\\(2F\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\sqrt{F^2 + F^2 + 2F^2 \\cdot (-\\tfrac12)} = \\sqrt{F^2}\\).\n\n- **B:** Ocorre com 60°.\n- **C:** Ocorre com 90°.\n- **D:** Ocorre com 180°.\n- **E:** Ocorre com 0°.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0009",
+  "topico": "PEFIS-02",
+  "enunciado": "Um barco atravessa um rio com velocidade própria de 4 m/s, perpendicular às margens. A correnteza é de 3 m/s, e o rio tem 80 m de largura. O tempo de travessia é de",
+  "alternativas": {
+   "A": "80 s",
+   "B": "11,4 s",
+   "C": "26,7 s",
+   "D": "16 s",
+   "E": "20 s"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Só a velocidade perpendicular às margens conta: \\(80 \\div 4\\).\n\n- **A:** Subtraiu as velocidades.\n- **B:** Somou as velocidades.\n- **C:** Usou a velocidade da correnteza.\n- **D:** Usou a velocidade resultante, de 5 m/s, com a largura do rio.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0010",
+  "topico": "PEFIS-02",
+  "enunciado": "Para que dois vetores sejam **iguais**, é necessário que tenham",
+  "alternativas": {
+   "A": "mesmo módulo e mesma direção, apenas.",
+   "B": "mesmo módulo, mesma direção e mesmo sentido.",
+   "C": "mesma direção e mesmo sentido, apenas.",
+   "D": "mesma origem e mesmo módulo.",
+   "E": "mesmo módulo, apenas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** As três características definem o vetor.\n\n- **A:** Sentidos contrários dariam vetores **opostos**.\n- **C:** Os módulos podem ser diferentes.\n- **D:** A origem não define o vetor.\n- **E:** Podem apontar para lados diferentes.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0011",
+  "topico": "PEFIS-02",
+  "enunciado": "Três forças agem em um ponto: 10 N para leste, 4 N para oeste e 8 N para norte. A resultante tem módulo de",
+  "alternativas": {
+   "A": "14 N",
+   "B": "22 N",
+   "C": "2 N",
+   "D": "\\(\\sqrt{260}\\) N",
+   "E": "10 N"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Horizontal: \\(10 - 4 = 6\\) N. Vertical: 8 N. \\(\\sqrt{36 + 64}\\).\n\n- **A:** Somou \\(6 + 8\\).\n- **B:** Somou os três módulos.\n- **C:** Subtraiu tudo de 10.\n- **D:** Somou 10 e 4, que têm sentidos opostos.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0012",
+  "topico": "PEFIS-02",
+  "enunciado": "Um corpo sofre três forças, e a resultante é nula. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A soma de duas delas é oposta à terceira.\n\nII. As três têm, obrigatoriamente, o mesmo módulo.\n\nIII. O corpo pode estar em movimento.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I**: \\(\\vec F_1 + \\vec F_2 = -\\vec F_3\\). **II** está errada: 3 N, 4 N e 5 N também podem se equilibrar. **III**: com resultante nula, pode haver MRU.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

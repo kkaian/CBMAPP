@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-08-0001",
+  "topico": "PEFIS-08",
+  "enunciado": "Um bloco de 2 kg ocupa 500 cm³. Sua densidade é de",
+  "alternativas": {
+   "A": "4 g/cm³",
+   "B": "1.000 g/cm³",
+   "C": "0,4 g/cm³",
+   "D": "0,25 g/cm³",
+   "E": "40 g/cm³"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(2.000 \\div 500\\).\n\n- **B:** Multiplicou os valores.\n- **C:** Errou uma casa.\n- **D:** Inverteu a divisão.\n- **E:** Errou uma casa.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0002",
+  "topico": "PEFIS-08",
+  "enunciado": "A pressão exercida **apenas pela água** a 15 m de profundidade, com \\(g = 10\\) m/s² e \\(d = 1.000\\) kg/m³, é",
+  "alternativas": {
+   "A": "\\(1{,}0 \\times 10^5\\) Pa",
+   "B": "\\(1{,}5 \\times 10^5\\) Pa",
+   "C": "\\(1{,}5 \\times 10^3\\) Pa",
+   "D": "\\(1{,}5 \\times 10^4\\) Pa",
+   "E": "\\(2{,}5 \\times 10^5\\) Pa"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(p = dgh\\).\n\n- **A:** É a pressão atmosférica.\n- **C:** Errou duas casas.\n- **D:** Esqueceu de multiplicar por \\(g\\).\n- **E:** É a pressão **total**, com a atmosférica.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0003",
+  "topico": "PEFIS-08",
+  "enunciado": "Em relação ao empuxo, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "O empuxo é igual ao peso em qualquer corpo submerso.",
+   "B": "O empuxo depende da massa do corpo mergulhado.",
+   "C": "Um balão de hélio sobe porque o empuxo do ar é maior que o peso do conjunto.",
+   "D": "Um corpo no fundo da piscina não sofre empuxo.",
+   "E": "Um navio flutua porque o aço é menos denso que a água."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O hélio é menos denso que o ar, e o ar deslocado pesa mais que o balão.\n\n- **A:** Só quando ele flutua ou fica parado sem apoio.\n- **B:** Depende do líquido e do volume submerso.\n- **D:** Sofre, mas menor que o peso.\n- **E:** O aço é mais denso. O que conta é a densidade **média**, com o ar dentro do casco.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0004",
+  "topico": "PEFIS-08",
+  "enunciado": "Um bloco de madeira de densidade 0,7 g/cm³ flutua na água (1,0 g/cm³). A fração do volume que fica **fora** da água é",
+  "alternativas": {
+   "A": "70%",
+   "B": "0%",
+   "C": "7%",
+   "D": "50%",
+   "E": "30%"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Submersa: \\(\\tfrac{0{,}7}{1{,}0} = 70\\%\\). Fora: o restante.\n\n- **A:** É a fração submersa.\n- **B:** Ele flutua: parte fica fora.\n- **C:** Errou uma casa.\n- **D:** Não corresponde à razão das densidades.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0005",
+  "topico": "PEFIS-08",
+  "enunciado": "Uma prensa hidráulica tem êmbolos de áreas 20 cm² e 800 cm². Para erguer um carro de 12.000 N no maior, a força no menor deve ser",
+  "alternativas": {
+   "A": "300 N",
+   "B": "480.000 N",
+   "C": "12.000 N",
+   "D": "40 N",
+   "E": "600 N"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac{F}{20} = \\tfrac{12.000}{800}\\).\n\n- **B:** Inverteu a proporção.\n- **C:** A pressão é igual, mas as forças são diferentes.\n- **D:** É a razão entre as áreas.\n- **E:** Usou área de 40 cm².",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0006",
+  "topico": "PEFIS-08",
+  "enunciado": "Um corpo pesa 50 N no ar e 30 N quando totalmente mergulhado na água. Com \\(g = 10\\) m/s² e \\(d_{água} = 1.000\\) kg/m³, o volume do corpo é",
+  "alternativas": {
+   "A": "3 litros.",
+   "B": "2 litros.",
+   "C": "5 litros.",
+   "D": "0,2 litro.",
+   "E": "8 litros."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Empuxo: \\(50 - 30 = 20\\) N. \\(V = \\tfrac{20}{10^4} = 0{,}002\\) m³.\n\n- **A:** Usou o peso aparente.\n- **C:** Usou o peso no lugar do empuxo.\n- **D:** Errou uma casa.\n- **E:** Somou os pesos.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0007",
+  "topico": "PEFIS-08",
+  "enunciado": "Três recipientes de formatos diferentes têm água até a mesma altura. A pressão no fundo é",
+  "alternativas": {
+   "A": "maior no que tem mais água.",
+   "B": "maior no mais largo.",
+   "C": "igual nos três.",
+   "D": "nula, se eles estiverem abertos.",
+   "E": "maior no mais estreito."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Depende da altura, da densidade e de \\(g\\), e não do formato.\n\n- **A:** A quantidade de água não influencia, só a altura.\n- **B:** A largura não influencia.\n- **D:** A coluna de água exerce pressão.\n- **E:** A largura não influencia.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0008",
+  "topico": "PEFIS-08",
+  "enunciado": "Um prédio tem o reservatório a 40 m de altura em relação ao hidrante do térreo. Com a água parada, a pressão da coluna no hidrante é, aproximadamente,",
+  "alternativas": {
+   "A": "0,4 atm",
+   "B": "5 atm",
+   "C": "1 atm",
+   "D": "4 atm",
+   "E": "40 atm"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Cada 10 m de água valem cerca de 1 atm.\n\n- **A:** Errou uma casa.\n- **B:** Somou a pressão atmosférica, que não foi pedida.\n- **C:** É só a pressão atmosférica.\n- **E:** Contou 1 atm por metro.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0009",
+  "topico": "PEFIS-08",
+  "enunciado": "Em um tubo em U com água (1,0 g/cm³), coloca-se óleo (0,8 g/cm³) em um dos lados, formando coluna de 25 cm. Em relação à superfície de separação, a coluna de água do outro lado tem",
+  "alternativas": {
+   "A": "25 cm",
+   "B": "5 cm",
+   "C": "31,25 cm",
+   "D": "45 cm",
+   "E": "20 cm"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(0{,}8 \\cdot 25 = 1{,}0 \\cdot h\\).\n\n- **A:** Só com líquidos de mesma densidade.\n- **B:** É a **diferença** entre os níveis.\n- **C:** Inverteu a proporção.\n- **D:** Somou as colunas.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0010",
+  "topico": "PEFIS-08",
+  "enunciado": "Uma bola presa por um fio ao fundo de um tanque com água está totalmente submersa e tende a subir. Em equilíbrio, as forças se relacionam por",
+  "alternativas": {
+   "A": "\\(P = E + T\\)",
+   "B": "\\(E = P + T\\)",
+   "C": "\\(E + P = T\\)",
+   "D": "\\(T = P\\)",
+   "E": "\\(E = P\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O empuxo, para cima, equilibra o peso e a tração do fio, que puxam para baixo.\n\n- **A:** Seria assim com um corpo **pendurado** por cima.\n- **C:** Empuxo e peso têm sentidos opostos.\n- **D:** Faltou o empuxo.\n- **E:** Faltou a tração: nesse caso, o fio estaria frouxo.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0011",
+  "topico": "PEFIS-08",
+  "enunciado": "Um navio sai do rio e entra no mar, onde a água é mais densa. Sem mudança de carga, ele",
+  "alternativas": {
+   "A": "passa a sofrer empuxo menor.",
+   "B": "afunda mais, pois a água do mar pesa mais.",
+   "C": "mantém a mesma parte submersa.",
+   "D": "passa a sofrer empuxo maior.",
+   "E": "passa a flutuar com menor parte submersa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O empuxo continua igual ao peso, e o líquido mais denso exige menos volume deslocado.\n\n- **A:** Flutuando, o empuxo é igual ao peso, que não mudou.\n- **B:** Líquido mais denso sustenta com menos volume.\n- **C:** Ela depende da densidade do líquido.\n- **D:** Flutuando, o empuxo é igual ao peso, que não mudou.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0012",
+  "topico": "PEFIS-08",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A prensa hidráulica multiplica a força, mas não o trabalho.\n\nII. A pressão atmosférica é maior no alto de uma montanha.\n\nIII. Um corpo de densidade igual à do líquido fica em equilíbrio em qualquer posição dentro dele.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I**: o êmbolo de maior força se desloca menos. **II** está errada: há menos ar acima, e a pressão é **menor**. **III**: o empuxo se iguala ao peso com o corpo todo submerso.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

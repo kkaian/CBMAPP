@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-11-0001",
+  "topico": "PEFIS-11",
+  "enunciado": "De acordo com a primeira lei de Kepler, os planetas descrevem órbitas",
+  "alternativas": {
+   "A": "elípticas, com o Sol em um dos focos.",
+   "B": "circulares, com a Terra no centro.",
+   "C": "elípticas, com o Sol no centro da elipse.",
+   "D": "circulares, com o Sol no centro.",
+   "E": "parabólicas, com o Sol no vértice."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o enunciado da lei das órbitas.\n\n- **B:** É o modelo geocêntrico.\n- **C:** O Sol fica em um **foco**.\n- **D:** Era o modelo de Copérnico.\n- **E:** Órbitas parabólicas não são fechadas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0002",
+  "topico": "PEFIS-11",
+  "enunciado": "Se a distância entre dois corpos triplica, a força gravitacional entre eles",
+  "alternativas": {
+   "A": "fica seis vezes menor.",
+   "B": "fica nove vezes menor.",
+   "C": "fica nove vezes maior.",
+   "D": "fica três vezes menor.",
+   "E": "não se altera."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A força é inversamente proporcional ao **quadrado** da distância.\n\n- **A:** Multiplicou 3 por 2.\n- **C:** Afastar diminui a força.\n- **D:** Esqueceu o quadrado.\n- **E:** A força depende da distância.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0003",
+  "topico": "PEFIS-11",
+  "enunciado": "Um planeta em torno do Sol tem maior velocidade de translação quando está no",
+  "alternativas": {
+   "A": "ponto médio, em que a força é constante.",
+   "B": "periélio, o ponto mais distante do Sol.",
+   "C": "afélio, o ponto mais distante do Sol.",
+   "D": "periélio, o ponto mais próximo do Sol.",
+   "E": "afélio, o ponto mais próximo do Sol."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Pela lei das áreas, perto do Sol ele percorre arco maior no mesmo tempo.\n\n- **A:** A força varia ao longo da órbita.\n- **B:** O periélio é o mais **próximo**.\n- **C:** No afélio, ele é mais **lento**.\n- **E:** O afélio é o mais **distante**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0004",
+  "topico": "PEFIS-11",
+  "enunciado": "As maiores marés altas ocorrem, em geral, nas fases de",
+  "alternativas": {
+   "A": "Lua nova e quarto crescente.",
+   "B": "quarto crescente e quarto minguante.",
+   "C": "Lua nova e Lua cheia.",
+   "D": "qualquer fase, pois só o Sol influencia.",
+   "E": "Lua cheia e quarto minguante."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sol, Terra e Lua ficam alinhados, e os efeitos se somam.\n\n- **A:** No quarto crescente, não há alinhamento.\n- **B:** Sol e Lua em direções perpendiculares: marés de menor diferença.\n- **D:** A Lua tem a maior influência.\n- **E:** No quarto minguante, não há alinhamento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0005",
+  "topico": "PEFIS-11",
+  "enunciado": "As estações do ano são causadas, principalmente,",
+  "alternativas": {
+   "A": "pela rotação da Terra em torno do próprio eixo.",
+   "B": "pelas fases da Lua.",
+   "C": "pela variação da distância entre a Terra e o Sol.",
+   "D": "pela inclinação do eixo de rotação da Terra.",
+   "E": "pela mudança de temperatura do Sol."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ela faz cada hemisfério receber luz mais direta em épocas diferentes.\n\n- **A:** A rotação causa o dia e a noite.\n- **B:** Não têm relação com as estações.\n- **C:** Os hemisférios têm estações opostas ao mesmo tempo: a distância não explica.\n- **E:** Ela não acompanha as estações.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0006",
+  "topico": "PEFIS-11",
+  "enunciado": "Uma das evidências da expansão do universo é",
+  "alternativas": {
+   "A": "o brilho constante do Sol.",
+   "B": "a órbita elíptica dos planetas.",
+   "C": "o desvio para o vermelho da luz de galáxias distantes.",
+   "D": "a existência das estações do ano.",
+   "E": "a presença de crateras na Lua."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Indica que se afastam: quanto mais longe, mais rápido (lei de Hubble).\n\n- **A:** Está ligado à fusão nuclear.\n- **B:** É explicada pela gravitação no Sistema Solar.\n- **D:** É efeito da inclinação da Terra.\n- **E:** Mostra impactos de corpos menores.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0007",
+  "topico": "PEFIS-11",
+  "enunciado": "Um planeta tem o dobro da massa da Terra e o dobro do raio. A gravidade em sua superfície, comparada à da Terra (\\(g\\)), é",
+  "alternativas": {
+   "A": "\\(g\\)",
+   "B": "\\(2g\\)",
+   "C": "\\(4g\\)",
+   "D": "\\(\\tfrac{g}{4}\\)",
+   "E": "\\(\\tfrac{g}{2}\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(g' = \\tfrac{G \\cdot 2M}{(2R)^2} = \\tfrac{2}{4}\\,g\\).\n\n- **A:** Os efeitos não se compensam: o raio pesa ao quadrado.\n- **B:** Considerou só a massa.\n- **C:** Multiplicou os fatores.\n- **D:** Considerou só o raio.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0008",
+  "topico": "PEFIS-11",
+  "enunciado": "Um satélite tem órbita de raio 4 vezes maior que o de outro, em torno do mesmo planeta. O período do mais distante, em relação ao do mais próximo, é",
+  "alternativas": {
+   "A": "4 vezes maior.",
+   "B": "8 vezes maior.",
+   "C": "16 vezes maior.",
+   "D": "64 vezes maior.",
+   "E": "8 vezes menor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 3ª lei: \\(T^2\\) é proporcional a \\(R^3\\). \\(4^3 = 64\\), e \\(\\sqrt{64} = 8\\).\n\n- **A:** Supôs proporção direta.\n- **C:** Usou \\(R^2\\).\n- **D:** Esqueceu de tirar a raiz.\n- **E:** Órbita maior tem período **maior**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0009",
+  "topico": "PEFIS-11",
+  "enunciado": "O ano-luz é uma unidade de",
+  "alternativas": {
+   "A": "distância.",
+   "B": "tempo.",
+   "C": "luminosidade.",
+   "D": "massa.",
+   "E": "velocidade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o quanto a luz percorre, no vácuo, em um ano.\n\n- **B:** O nome engana: \"ano\" entra só no cálculo da distância.\n- **C:** Não mede brilho.\n- **D:** Não tem relação com massa.\n- **E:** A velocidade da luz é uma constante, usada no cálculo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0010",
+  "topico": "PEFIS-11",
+  "enunciado": "Os astronautas flutuam na Estação Espacial Internacional porque",
+  "alternativas": {
+   "A": "a massa deles é nula em órbita.",
+   "B": "estão em queda livre permanente, junto com a estação.",
+   "C": "não há gravidade na altitude em que ela orbita.",
+   "D": "a falta de ar elimina o peso.",
+   "E": "a força da Lua equilibra a da Terra naquele ponto."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A estação e quem está nela caem em volta da Terra com a mesma aceleração.\n\n- **A:** A massa não muda.\n- **C:** A gravidade ali ainda é cerca de 90% da que há na superfície.\n- **D:** O peso não depende do ar.\n- **E:** Esse ponto fica muito mais longe, perto da Lua.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0011",
+  "topico": "PEFIS-11",
+  "enunciado": "Existe, entre a Terra e a Lua, um ponto em que as forças gravitacionais das duas sobre um corpo se equilibram. Esse ponto fica",
+  "alternativas": {
+   "A": "na superfície da Lua.",
+   "B": "na superfície da Terra.",
+   "C": "exatamente no meio do caminho.",
+   "D": "mais perto da Lua, que tem menor massa.",
+   "E": "mais perto da Terra, que tem maior massa."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Para compensar a massa menor, é preciso estar mais perto dela.\n\n- **A:** Ali, a atração da Lua vence.\n- **B:** Ali, a atração da Terra vence.\n- **C:** Só se as massas fossem iguais.\n- **E:** Ali, a atração da Terra seria muito maior.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0012",
+  "topico": "PEFIS-11",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O eclipse lunar ocorre quando a Terra fica entre o Sol e a Lua.\n\nII. A Terra atrai a Lua com força maior do que a Lua atrai a Terra.\n\nIII. O modelo do *Big Bang* descreve um universo que se expande a partir de um estado muito quente e denso.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I**: a sombra da Terra cobre a Lua. **II** está errada: ação e reação têm o mesmo módulo. **III**: é a ideia central do modelo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -747,6 +747,11 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Física do CBMPE: 21 tópicos e 252 questões** (12 por tópico; meta 40).
+  - **Conteúdo:** PEFIS-01 (SI e ordem de grandeza), PEFIS-06 (impulso e colisões) e PEFIS-20 (gases e termodinâmica) são novos. Os outros 18 mantêm a teoria do CBMAL com complemento; as lacunas do edital foram cobertas nele (referenciais não inerciais, centro de massa, marés e origem do universo, potencial e capacitores, espelhos esféricos e instrumentos, fenômenos ondulatórios, ciclo da água). Três figuras: espelho côncavo, onda e ciclo no gráfico p × V.
+  - **Conferência:** questões de conta conferidas por programa; as conceituais dependem de leitura.
+  - **Testado:** as 252 questões e os 21 tópicos na tela, em largura de celular. **Não testado:** conta real.
+  - **Próxima:** Biologia (24 tópicos, 10 sem teoria aproveitada), que fecha o Bloco II.
 - **23/12** — **Raciocínio Lógico do CBMPE: 7 tópicos e 84 questões** (12 por tópico; meta 50). Com ele, o Bloco I (30 questões da prova) tem conteúdo e questões em todas as matérias.
   - **Conteúdo:** PERLM-02 (quantificadores e diagramas) é novo, com duas figuras; os outros 6 mantêm a teoria do CBMAL com um complemento sobre a AOCP.
   - **Conferência:** tabelas-verdade, contagens e probabilidades conferidas por programa; `conferir-contas.py` ganhou `conclui()` e `equivale()`. Falácias, diagramas e definições não têm conta: dependem de leitura.

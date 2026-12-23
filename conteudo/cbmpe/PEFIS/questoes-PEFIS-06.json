@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-06-0001",
+  "topico": "PEFIS-06",
+  "enunciado": "A quantidade de movimento de uma viatura de 3.000 kg a 72 km/h é, em kg·m/s,",
+  "alternativas": {
+   "A": "\\(2{,}16 \\times 10^5\\)",
+   "B": "\\(6 \\times 10^4\\)",
+   "C": "\\(1{,}5 \\times 10^2\\)",
+   "D": "\\(6 \\times 10^5\\)",
+   "E": "\\(6 \\times 10^3\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 72 km/h = 20 m/s. \\(3.000 \\cdot 20\\).\n\n- **A:** Não converteu a velocidade.\n- **C:** Dividiu em vez de multiplicar.\n- **D:** É a energia cinética, em joules.\n- **E:** Errou uma casa.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0002",
+  "topico": "PEFIS-06",
+  "enunciado": "Uma pessoa cai sobre um colchão de salvamento, que aumenta o tempo da parada. Em comparação com a queda direta no solo, a partir da mesma altura, o colchão",
+  "alternativas": {
+   "A": "reduz a força média sobre a pessoa.",
+   "B": "aumenta o impulso recebido.",
+   "C": "reduz a velocidade de chegada.",
+   "D": "anula a força do peso.",
+   "E": "reduz a variação da quantidade de movimento."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A variação da quantidade de movimento é a mesma, em tempo maior: a força cai.\n\n- **B:** O impulso é igual à variação da quantidade de movimento: é o mesmo.\n- **C:** A velocidade depende da altura, e não de onde se cai.\n- **D:** O peso continua agindo.\n- **E:** A pessoa chega com a mesma velocidade e para, nos dois casos.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0003",
+  "topico": "PEFIS-06",
+  "enunciado": "Uma bola de 0,5 kg atinge uma parede a 12 m/s e volta, na mesma direção, a 8 m/s. O módulo do impulso recebido é",
+  "alternativas": {
+   "A": "4 N·s",
+   "B": "2 N·s",
+   "C": "20 N·s",
+   "D": "10 N·s",
+   "E": "6 N·s"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O sentido mudou: \\(\\Delta v = 12 + 8 = 20\\) m/s. \\(0{,}5 \\cdot 20\\).\n\n- **A:** Considerou só a volta.\n- **B:** Subtraiu as velocidades.\n- **C:** Esqueceu de multiplicar pela massa.\n- **E:** Considerou só a chegada.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0004",
+  "topico": "PEFIS-06",
+  "enunciado": "Um carro de 800 kg, a 15 m/s, bate em outro, parado, de 1.200 kg. Após a colisão, os dois seguem **juntos** com velocidade de",
+  "alternativas": {
+   "A": "7,5 m/s",
+   "B": "9 m/s",
+   "C": "6 m/s",
+   "D": "10 m/s",
+   "E": "15 m/s"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(800 \\cdot 15 = 2.000 \\cdot V\\).\n\n- **A:** Supôs massas iguais.\n- **B:** É quanto o primeiro carro perdeu de velocidade.\n- **D:** Dividiu só pela massa do segundo carro.\n- **E:** Ignorou a massa acrescentada.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0005",
+  "topico": "PEFIS-06",
+  "enunciado": "Em uma colisão perfeitamente **elástica**, conservam-se",
+  "alternativas": {
+   "A": "só a quantidade de movimento.",
+   "B": "a energia cinética de cada corpo, em separado.",
+   "C": "a velocidade de cada corpo.",
+   "D": "a quantidade de movimento e a energia cinética.",
+   "E": "só a energia cinética."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É o que define a colisão elástica.\n\n- **A:** Isso ocorre nas demais colisões.\n- **B:** Conserva-se a **soma**.\n- **C:** As velocidades mudam.\n- **E:** A quantidade de movimento também se conserva, sem força externa.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0006",
+  "topico": "PEFIS-06",
+  "enunciado": "Em uma colisão inelástica, um corpo de 2 kg a 6 m/s atinge outro, de 4 kg, em repouso, e os dois seguem unidos. A energia cinética **dissipada** é",
+  "alternativas": {
+   "A": "48 J",
+   "B": "36 J",
+   "C": "24 J",
+   "D": "0",
+   "E": "12 J"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Antes: 36 J. \\(V = \\tfrac{12}{6} = 2\\) m/s. Depois: \\(\\tfrac{6 \\cdot 4}{2} = 12\\) J.\n\n- **A:** Somou as energias.\n- **B:** É a energia inicial.\n- **D:** Só na colisão elástica.\n- **E:** É a energia que **restou**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0007",
+  "topico": "PEFIS-06",
+  "enunciado": "Uma mangueira lança 15 kg de água por segundo, que sai a 20 m/s. A força necessária para segurá-la contra o recuo é, aproximadamente,",
+  "alternativas": {
+   "A": "0,75 N",
+   "B": "300 N",
+   "C": "150 N",
+   "D": "3.000 N",
+   "E": "35 N"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(F = \\tfrac{\\Delta Q}{\\Delta t} = 15 \\cdot 20\\), com a água partindo praticamente do repouso.\n\n- **A:** Dividiu 15 por 20.\n- **C:** Dividiu por 2, como na energia cinética.\n- **D:** É a potência do jato: \\(\\tfrac{15 \\cdot 400}{2}\\).\n- **E:** Somou os valores.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0008",
+  "topico": "PEFIS-06",
+  "enunciado": "Um patinador de 60 kg e outro de 40 kg, parados sobre o gelo, empurram-se. O de 60 kg passa a se mover a 2 m/s. O outro se move a",
+  "alternativas": {
+   "A": "1,3 m/s, em sentido contrário.",
+   "B": "2 m/s, em sentido contrário.",
+   "C": "3 m/s, no mesmo sentido.",
+   "D": "5 m/s, em sentido contrário.",
+   "E": "3 m/s, em sentido contrário."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(60 \\cdot 2 = 40 \\cdot v\\). A soma continua zero.\n\n- **A:** Inverteu a razão das massas.\n- **B:** Só com massas iguais.\n- **C:** A quantidade de movimento total não seria zero.\n- **D:** Somou as velocidades.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0009",
+  "topico": "PEFIS-06",
+  "enunciado": "A unidade N·s é equivalente a",
+  "alternativas": {
+   "A": "kg·m/s",
+   "B": "J/s",
+   "C": "kg·m²/s²",
+   "D": "kg·m/s²",
+   "E": "N/m²"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\((kg·m/s^2) \\cdot s\\). Impulso e quantidade de movimento têm a mesma unidade.\n\n- **B:** É o watt.\n- **C:** É o joule.\n- **D:** É o newton.\n- **E:** É o pascal.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0010",
+  "topico": "PEFIS-06",
+  "enunciado": "O gráfico da força em função do tempo, em um impacto, é um triângulo de base 0,04 s e altura 2.000 N. Se o corpo tem 2 kg e estava parado, sua velocidade após o impacto é",
+  "alternativas": {
+   "A": "20 m/s",
+   "B": "40 m/s",
+   "C": "1.000 m/s",
+   "D": "10 m/s",
+   "E": "80 m/s"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Impulso = área: \\(\\tfrac{0{,}04 \\cdot 2.000}{2} = 40\\) N·s. \\(v = 40 \\div 2\\).\n\n- **B:** Esqueceu de dividir pela massa, ou a área por 2.\n- **C:** Dividiu a força pela massa.\n- **D:** Dividiu por 2 mais uma vez.\n- **E:** Usou o retângulo inteiro, sem dividir pela massa.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0011",
+  "topico": "PEFIS-06",
+  "enunciado": "Duas esferas idênticas colidem de frente, em choque perfeitamente elástico. A primeira vinha a 5 m/s, e a segunda estava parada. Depois do choque,",
+  "alternativas": {
+   "A": "a primeira volta a 5 m/s, e a segunda fica parada.",
+   "B": "as duas seguem a 5 m/s.",
+   "C": "a primeira para, e a segunda segue a 5 m/s.",
+   "D": "as duas param.",
+   "E": "as duas seguem juntas a 2,5 m/s."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Com massas iguais, em choque elástico frontal, as velocidades são trocadas.\n\n- **A:** A quantidade de movimento não se conservaria.\n- **B:** A quantidade de movimento dobraria.\n- **D:** A quantidade de movimento sumiria.\n- **E:** Isso ocorre no choque inelástico.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0012",
+  "topico": "PEFIS-06",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A quantidade de movimento é uma grandeza vetorial.\n\nII. Em uma colisão inelástica, a quantidade de movimento do sistema isolado não se conserva.\n\nIII. Dobrar a velocidade de um corpo dobra sua quantidade de movimento.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I**: tem a direção e o sentido da velocidade. **II** está errada: conserva-se em qualquer colisão de sistema isolado; o que se perde é energia cinética. **III**: \\(Q = mv\\).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

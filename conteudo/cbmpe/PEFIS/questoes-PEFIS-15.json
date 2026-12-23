@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-15-0001",
+  "topico": "PEFIS-15",
+  "enunciado": "Os espelhos convexos são usados em garagens e em retrovisores externos porque",
+  "alternativas": {
+   "A": "ampliam o campo de visão, com imagens menores.",
+   "B": "ampliam o tamanho dos objetos.",
+   "C": "formam imagens invertidas.",
+   "D": "mostram os objetos na distância exata.",
+   "E": "formam imagens reais, projetadas à frente do espelho."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A imagem é sempre virtual, direita e menor, e cabe mais cena no espelho.\n\n- **B:** Quem pode ampliar é o **côncavo**.\n- **C:** As imagens são direitas.\n- **D:** Parecem mais **longe** do que estão.\n- **E:** As imagens são virtuais.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0002",
+  "topico": "PEFIS-15",
+  "enunciado": "Um objeto está a 30 cm de um espelho côncavo de distância focal 10 cm. A imagem se forma a",
+  "alternativas": {
+   "A": "7,5 cm do espelho e é real.",
+   "B": "20 cm do espelho e é real.",
+   "C": "40 cm do espelho e é virtual.",
+   "D": "15 cm do espelho e é real.",
+   "E": "15 cm do espelho e é virtual."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{1}{p'} = \\tfrac{1}{10} - \\tfrac{1}{30} = \\tfrac{1}{15}\\). \\(p' > 0\\): real.\n\n- **A:** Somou os inversos.\n- **B:** Subtraiu as distâncias.\n- **C:** Somou as distâncias.\n- **E:** O sinal positivo indica imagem real.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0003",
+  "topico": "PEFIS-15",
+  "enunciado": "A luz se propaga em um cristal a \\(1{,}5 \\times 10^8\\) m/s. Com \\(c = 3 \\times 10^8\\) m/s, o índice de refração do cristal é",
+  "alternativas": {
+   "A": "4,5",
+   "B": "2,0",
+   "C": "1,5",
+   "D": "0,5",
+   "E": "\\(2{,}0 \\times 10^8\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(n = \\tfrac{c}{v}\\).\n\n- **A:** Somou os valores.\n- **C:** É o número da velocidade.\n- **D:** Inverteu a divisão. O índice não pode ser menor que 1.\n- **E:** O índice não tem unidade nem potência de 10.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0004",
+  "topico": "PEFIS-15",
+  "enunciado": "Quando a luz passa do ar para a água, **não** se altera",
+  "alternativas": {
+   "A": "a velocidade.",
+   "B": "nenhuma das grandezas da onda.",
+   "C": "a direção de propagação, em incidência oblíqua.",
+   "D": "o comprimento de onda.",
+   "E": "a frequência."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ela depende da fonte.\n\n- **A:** Diminui na água.\n- **B:** A velocidade e o comprimento de onda mudam.\n- **C:** Ela se aproxima da normal.\n- **D:** Diminui, com a velocidade.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0005",
+  "topico": "PEFIS-15",
+  "enunciado": "A correção da miopia e a da hipermetropia são feitas, respectivamente, com lentes",
+  "alternativas": {
+   "A": "divergentes e convergentes.",
+   "B": "cilíndricas e convergentes.",
+   "C": "convergentes, nos dois casos.",
+   "D": "divergentes e cilíndricas.",
+   "E": "convergentes e divergentes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** No míope, a imagem se forma antes da retina; no hipermetrope, depois.\n\n- **B:** A cilíndrica corrige astigmatismo.\n- **C:** A miopia exige divergente.\n- **D:** A cilíndrica corrige astigmatismo.\n- **E:** Estão trocadas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0006",
+  "topico": "PEFIS-15",
+  "enunciado": "Um observador fora da água vê um objeto no fundo de uma piscina. O objeto parece estar",
+  "alternativas": {
+   "A": "mais raso do que está, por causa da reflexão total.",
+   "B": "na posição real, pois a água é transparente.",
+   "C": "mais raso do que está, por causa da refração.",
+   "D": "mais fundo do que está, por causa da refração.",
+   "E": "mais raso do que está, por causa da difração."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Os raios se afastam da normal ao sair para o ar.\n\n- **A:** A luz sai da água: não há reflexão total.\n- **B:** A transparência não impede o desvio da luz.\n- **D:** O efeito é o contrário.\n- **E:** O fenômeno é a refração.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0007",
+  "topico": "PEFIS-15",
+  "enunciado": "Para que ocorra reflexão total, a luz deve",
+  "alternativas": {
+   "A": "incidir perpendicularmente à superfície.",
+   "B": "incidir em uma superfície metálica polida.",
+   "C": "ir do meio menos refringente para o mais, com ângulo maior que o limite.",
+   "D": "ir do meio mais refringente para o menos, com ângulo maior que o limite.",
+   "E": "ir do ar para o vidro, com qualquer ângulo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** São as duas condições. É o que ocorre na fibra óptica.\n\n- **A:** Ela atravessaria sem desviar.\n- **B:** Isso é reflexão comum, em espelho.\n- **C:** Nesse sentido, sempre há refração.\n- **E:** O vidro é mais refringente.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0008",
+  "topico": "PEFIS-15",
+  "enunciado": "Uma pessoa está a 2 m de um espelho plano. A distância entre ela e a sua imagem é",
+  "alternativas": {
+   "A": "1 m",
+   "B": "2 m",
+   "C": "0",
+   "D": "8 m",
+   "E": "4 m"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A imagem fica 2 m atrás do espelho.\n\n- **A:** Dividiu em vez de dobrar.\n- **B:** É a distância até o espelho.\n- **C:** A imagem não se forma sobre o espelho.\n- **D:** Dobrou duas vezes.",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0009",
+  "topico": "PEFIS-15",
+  "enunciado": "Um objeto de 6 cm está a 20 cm de uma lente convergente de distância focal 15 cm. A imagem tem tamanho de",
+  "alternativas": {
+   "A": "18 cm e é direita.",
+   "B": "18 cm e é invertida.",
+   "C": "60 cm e é invertida.",
+   "D": "8 cm e é direita.",
+   "E": "2 cm e é invertida."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac{1}{p'} = \\tfrac{1}{15} - \\tfrac{1}{20} = \\tfrac{1}{60}\\). \\(A = -\\tfrac{60}{20} = -3\\).\n\n- **A:** O aumento é negativo: invertida.\n- **C:** 60 cm é a **distância** da imagem.\n- **D:** Multiplicou por \\(\\tfrac{20}{15}\\).\n- **E:** Dividiu por 3 em vez de multiplicar.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0010",
+  "topico": "PEFIS-15",
+  "enunciado": "A lente dos óculos de uma pessoa tem distância focal de −50 cm. Sua vergência e o defeito que ela corrige são",
+  "alternativas": {
+   "A": "−2 dioptrias, e miopia.",
+   "B": "−2 dioptrias, e hipermetropia.",
+   "C": "−50 dioptrias, e miopia.",
+   "D": "+2 dioptrias, e hipermetropia.",
+   "E": "−0,02 dioptria, e miopia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(V = \\tfrac{1}{-0{,}5}\\). Negativa: divergente, para míopes.\n\n- **B:** A lente divergente corrige miopia.\n- **C:** Não calculou o inverso.\n- **D:** O sinal da distância focal é negativo.\n- **E:** Usou centímetros.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0011",
+  "topico": "PEFIS-15",
+  "enunciado": "A lupa é uma lente convergente. Para ampliar um texto, ele deve ficar",
+  "alternativas": {
+   "A": "entre o foco e o dobro da distância focal.",
+   "B": "entre a lente e o foco.",
+   "C": "a qualquer distância.",
+   "D": "exatamente no foco.",
+   "E": "além do dobro da distância focal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A imagem é virtual, direita e maior.\n\n- **A:** A imagem seria real e **invertida**.\n- **C:** A posição define o tipo de imagem.\n- **D:** Os raios saem paralelos, sem formar imagem a distância finita.\n- **E:** A imagem seria real, invertida e menor.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0012",
+  "topico": "PEFIS-15",
+  "enunciado": "Sobre um espelho côncavo, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Um raio paralelo ao eixo principal reflete-se passando pelo foco.\n\nII. A imagem é sempre real.\n\nIII. Um objeto sobre o centro de curvatura forma imagem de mesmo tamanho.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: é um dos raios notáveis. **II** está errada: entre o foco e o vértice, a imagem é virtual. **III**: é real, invertida e de mesmo tamanho.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

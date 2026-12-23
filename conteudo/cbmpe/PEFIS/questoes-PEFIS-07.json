@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-07-0001",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma chave de 0,3 m é usada para soltar um parafuso, com força de 80 N aplicada perpendicularmente à ponta. O torque é",
+  "alternativas": {
+   "A": "266,7 N·m",
+   "B": "24 N·m",
+   "C": "240 N·m",
+   "D": "2,4 N·m",
+   "E": "80,3 N·m"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(M = F \\cdot d = 80 \\cdot 0{,}3\\).\n\n- **A:** Dividiu em vez de multiplicar.\n- **C:** Errou uma casa.\n- **D:** Errou uma casa.\n- **E:** Somou.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0002",
+  "topico": "PEFIS-07",
+  "enunciado": "Em uma gangorra apoiada no centro, uma criança de 30 kg senta-se a 2 m do apoio. Para equilibrá-la, outra, de 40 kg, deve se sentar, do outro lado, a",
+  "alternativas": {
+   "A": "1,5 m do apoio.",
+   "B": "1 m do apoio.",
+   "C": "0,75 m do apoio.",
+   "D": "2 m do apoio.",
+   "E": "2,7 m do apoio."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(30 \\cdot 2 = 40 \\cdot d\\).\n\n- **B:** Daria torque de 40, contra 60.\n- **C:** Dividiu por 2 mais uma vez.\n- **D:** Só com massas iguais.\n- **E:** Inverteu a proporção: a mais pesada fica mais **perto**.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0003",
+  "topico": "PEFIS-07",
+  "enunciado": "Três massas estão sobre um eixo: 1 kg em \\(x = 0\\), 2 kg em \\(x = 3\\) m e 3 kg em \\(x = 6\\) m. O centro de massa está em",
+  "alternativas": {
+   "A": "3 m",
+   "B": "4,8 m",
+   "C": "6 m",
+   "D": "24 m",
+   "E": "4 m"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{0 + 6 + 18}{6}\\).\n\n- **A:** É a média simples das posições.\n- **B:** Dividiu por 5, sem contar a massa de 1 kg.\n- **C:** É a posição da maior massa.\n- **D:** Esqueceu de dividir pela massa total.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0004",
+  "topico": "PEFIS-07",
+  "enunciado": "Um caminhão com escada mecânica estende sapatas laterais antes de içar a escada. O objetivo é",
+  "alternativas": {
+   "A": "aumentar a pressão dos pneus no solo.",
+   "B": "elevar o centro de massa, para ganhar estabilidade.",
+   "C": "diminuir o peso do veículo.",
+   "D": "ampliar a base de apoio e dificultar o tombamento.",
+   "E": "anular o torque do peso da escada."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A vertical do centro de massa tem de cair dentro da base.\n\n- **A:** As sapatas aliviam os pneus.\n- **B:** Centro de massa mais alto **reduz** a estabilidade.\n- **C:** O peso não muda.\n- **E:** O torque existe. A base maior é que evita que ele tombe o veículo.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0005",
+  "topico": "PEFIS-07",
+  "enunciado": "Para que um corpo extenso esteja em equilíbrio, é necessário que",
+  "alternativas": {
+   "A": "a soma dos torques seja nula, apenas.",
+   "B": "todas as forças tenham o mesmo módulo.",
+   "C": "a resultante das forças e a soma dos torques sejam nulas.",
+   "D": "não haja forças sobre o corpo.",
+   "E": "a resultante das forças seja nula, apenas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A primeira evita a translação acelerada; a segunda, a rotação acelerada.\n\n- **A:** O corpo ainda poderia acelerar em linha reta.\n- **B:** Módulos iguais não garantem equilíbrio.\n- **D:** Pode haver, desde que se equilibrem.\n- **E:** Um binário tem resultante nula e faz girar.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0006",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma barra homogênea de 4 m e 20 kg está apoiada nas duas pontas. Um bloco de 60 kg é colocado a 1 m da ponta A. Com \\(g = 10\\) m/s², a força do apoio em A é",
+  "alternativas": {
+   "A": "800 N",
+   "B": "250 N",
+   "C": "400 N",
+   "D": "450 N",
+   "E": "550 N"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Torques em B: \\(N_A \\cdot 4 = 200 \\cdot 2 + 600 \\cdot 3\\).\n\n- **A:** É o peso total.\n- **B:** É a força do apoio em **B**.\n- **C:** Dividiu o peso total ao meio.\n- **D:** Esqueceu o peso da barra.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0007",
+  "topico": "PEFIS-07",
+  "enunciado": "Assinale a alternativa que traz um exemplo de alavanca **inter-resistente**, em que a carga fica entre o apoio e a força aplicada.",
+  "alternativas": {
+   "A": "Gangorra.",
+   "B": "Tesoura.",
+   "C": "Pinça.",
+   "D": "Carrinho de mão.",
+   "E": "Vara de pescar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Apoio na roda, carga no meio, força nos cabos.\n\n- **A:** É interfixa.\n- **B:** É interfixa: o apoio está no meio.\n- **C:** É interpotente: a força está no meio.\n- **E:** É interpotente.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0008",
+  "topico": "PEFIS-07",
+  "enunciado": "Um homem de 80 kg está na ponta de um barco de 120 kg, parado em água sem atrito. Ele anda 5 m, em relação ao barco, até a outra ponta. Nesse processo, o barco se desloca, em relação à água,",
+  "alternativas": {
+   "A": "2 m, em sentido contrário ao do homem.",
+   "B": "0, pois não há força externa.",
+   "C": "3 m, em sentido contrário ao do homem.",
+   "D": "2 m, no mesmo sentido do homem.",
+   "E": "5 m, em sentido contrário ao do homem."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O centro de massa não se move: \\(80(5 - x) = 120x\\), e \\(x = 2\\).\n\n- **B:** Por não haver força externa, quem fica parado é o **centro de massa**.\n- **C:** É o quanto o **homem** se desloca em relação à água.\n- **D:** O centro de massa se deslocaria.\n- **E:** Ignorou a massa do barco.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0009",
+  "topico": "PEFIS-07",
+  "enunciado": "Assinale a alternativa **incorreta** sobre o centro de massa.",
+  "alternativas": {
+   "A": "Ele fica mais perto das partes de maior massa.",
+   "B": "Ele está sempre dentro do corpo.",
+   "C": "Forças internas não alteram seu movimento.",
+   "D": "Baixá-lo aumenta a estabilidade de um veículo.",
+   "E": "Em uma esfera homogênea, ele coincide com o centro."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Em um anel, fica no espaço vazio do meio.\n\n- **A:** Correta: é uma média ponderada.\n- **C:** Correta: só as externas alteram.\n- **D:** Correta: dificulta o tombamento.\n- **E:** Correta, por simetria.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0010",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma força de 100 N é aplicada na ponta de uma haste de 2 m, formando 30° **com a haste**. O torque em relação à outra ponta é",
+  "alternativas": {
+   "A": "50 N·m",
+   "B": "200 N·m",
+   "C": "100 N·m",
+   "D": "\\(100\\sqrt3\\) N·m",
+   "E": "0"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(M = F \\cdot d \\cdot \\operatorname{sen} 30° = 100 \\cdot 2 \\cdot 0{,}5\\).\n\n- **A:** Usou haste de 1 m.\n- **B:** Seria com a força perpendicular à haste.\n- **D:** Usou o cosseno.\n- **E:** Só se a força estivesse na direção da haste.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0011",
+  "topico": "PEFIS-07",
+  "enunciado": "Para abrir uma porta com menos esforço, deve-se empurrá-la",
+  "alternativas": {
+   "A": "no meio, com qualquer inclinação.",
+   "B": "perto do chão, longe do trinco.",
+   "C": "perto das dobradiças, perpendicularmente à porta.",
+   "D": "longe das dobradiças, na direção das dobradiças.",
+   "E": "longe das dobradiças, perpendicularmente à porta."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Maior braço, menor força para o mesmo torque.\n\n- **A:** O braço é menor, e a inclinação reduz o torque.\n- **B:** A altura não muda a distância até o eixo.\n- **C:** Braço pequeno exige mais força.\n- **D:** A linha da força passaria pelo eixo: torque nulo.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0012",
+  "topico": "PEFIS-07",
+  "enunciado": "Um fogo de artifício é lançado obliquamente e explode no ar, em vários pedaços. Desprezando a resistência do ar, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Antes de qualquer pedaço tocar o solo, o centro de massa segue a mesma parábola.\n\nII. A explosão é causada por forças internas.\n\nIII. A quantidade de movimento total muda bruscamente com a explosão.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I** e **II**: forças internas não alteram o movimento do centro de massa. **III** está errada: na explosão, muito rápida, a quantidade de movimento total se mantém.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-14-0001",
+  "topico": "PEFIS-14",
+  "enunciado": "Ao se cortar um ímã em barra ao meio, obtêm-se",
+  "alternativas": {
+   "A": "dois pedaços sem magnetismo.",
+   "B": "um polo norte e um polo sul isolados.",
+   "C": "dois ímãs, cada um com polo norte e polo sul.",
+   "D": "um ímã e um pedaço de ferro comum.",
+   "E": "dois ímãs, ambos só com polo norte."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Os polos são inseparáveis.\n\n- **A:** O alinhamento interno se mantém.\n- **B:** Não se conhecem polos magnéticos isolados.\n- **D:** Os dois pedaços são ímãs.\n- **E:** Cada pedaço tem os dois polos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0002",
+  "topico": "PEFIS-14",
+  "enunciado": "Um elétron entra em um campo magnético uniforme, **paralelamente** às linhas de campo. Ele",
+  "alternativas": {
+   "A": "segue em linha reta, com velocidade constante.",
+   "B": "descreve uma circunferência.",
+   "C": "descreve uma hélice.",
+   "D": "é acelerado na direção do campo.",
+   "E": "é freado até parar."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(F = \\lvert q \\rvert vB \\operatorname{sen} 0° = 0\\).\n\n- **B:** Isso ocorre com entrada **perpendicular**.\n- **C:** Isso ocorre com entrada oblíqua.\n- **D:** Isso ocorreria com campo **elétrico**.\n- **E:** A força magnética não altera a rapidez.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0003",
+  "topico": "PEFIS-14",
+  "enunciado": "Dois fios longos e paralelos são percorridos por correntes de **mesmo sentido**. Entre eles há força de",
+  "alternativas": {
+   "A": "repulsão.",
+   "B": "atração.",
+   "C": "intensidade nula.",
+   "D": "torção, sem atração nem repulsão.",
+   "E": "atração, só se as correntes forem iguais."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Correntes paralelas de mesmo sentido se atraem.\n\n- **A:** Ocorre com sentidos opostos.\n- **C:** Cada fio está no campo do outro.\n- **D:** A força está no plano dos fios.\n- **E:** O sentido decide, e não a igualdade.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0004",
+  "topico": "PEFIS-14",
+  "enunciado": "Uma partícula de massa \\(4 \\times 10^{-26}\\) kg e carga \\(2 \\times 10^{-19}\\) C entra, a \\(10^5\\) m/s, perpendicularmente em um campo de 0,1 T. O raio da trajetória é",
+  "alternativas": {
+   "A": "2 m",
+   "B": "5 m",
+   "C": "0,4 m",
+   "D": "0,2 m",
+   "E": "0,02 m"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(R = \\tfrac{mv}{qB} = \\tfrac{4 \\times 10^{-21}}{2 \\times 10^{-20}}\\).\n\n- **A:** Errou uma casa.\n- **B:** Inverteu a fração.\n- **C:** É o diâmetro.\n- **E:** Errou uma casa.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0005",
+  "topico": "PEFIS-14",
+  "enunciado": "Uma partícula carregada descreve MCU de raio 0,5 m em um campo magnético uniforme. A distância percorrida em 4 voltas completas é",
+  "alternativas": {
+   "A": "\\(\\pi\\) m",
+   "B": "\\(8\\pi\\) m",
+   "C": "\\(2\\pi\\) m",
+   "D": "0",
+   "E": "\\(4\\pi\\) m"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cada volta: \\(2\\pi \\cdot 0{,}5 = \\pi\\) m.\n\n- **A:** É a distância de uma volta.\n- **B:** Usou raio de 1 m.\n- **C:** Usou \\(\\pi R\\) por volta.\n- **D:** É o **deslocamento**.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0006",
+  "topico": "PEFIS-14",
+  "enunciado": "A experiência de Oersted mostrou que",
+  "alternativas": {
+   "A": "os polos iguais se atraem.",
+   "B": "uma corrente elétrica cria um campo magnético ao seu redor.",
+   "C": "a Terra não tem campo magnético.",
+   "D": "um ímã parado cria corrente em uma espira.",
+   "E": "as cargas elétricas em repouso criam campo magnético."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A agulha da bússola desviou perto do fio com corrente.\n\n- **A:** Eles se repelem.\n- **C:** Ela tem, e a bússola se orienta por ele.\n- **D:** É preciso haver **variação** do fluxo.\n- **E:** Criam campo elétrico.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0007",
+  "topico": "PEFIS-14",
+  "enunciado": "Em qual das situações surge corrente elétrica induzida em uma espira metálica fechada?",
+  "alternativas": {
+   "A": "A espira e o ímã se movem juntos, com a mesma velocidade.",
+   "B": "Um ímã forte fica parado diante da espira.",
+   "C": "Um ímã é aproximado da espira.",
+   "D": "A espira é colocada em um campo uniforme e constante, em repouso.",
+   "E": "Uma carga elétrica parada é posta perto da espira."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O fluxo magnético **varia**: lei de Faraday.\n\n- **A:** Não há movimento relativo: o fluxo não varia.\n- **B:** O fluxo é constante.\n- **D:** O fluxo é constante.\n- **E:** Ela não cria campo magnético.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0008",
+  "topico": "PEFIS-14",
+  "enunciado": "Um transformador tem 200 espiras no primário e 1.000 no secundário. Ligado a uma rede alternada de 110 V, fornece, no secundário,",
+  "alternativas": {
+   "A": "910 V",
+   "B": "22 V",
+   "C": "110 V",
+   "D": "550 V",
+   "E": "5 V"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{110}{U_2} = \\tfrac{200}{1.000}\\).\n\n- **A:** Somou a diferença de espiras.\n- **B:** Inverteu a proporção.\n- **C:** Só com o mesmo número de espiras.\n- **E:** É a razão entre as espiras.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0009",
+  "topico": "PEFIS-14",
+  "enunciado": "O fluxo magnético em uma espira passa de 0,08 Wb para 0,02 Wb em 0,3 s. O módulo da força eletromotriz induzida média é",
+  "alternativas": {
+   "A": "0,2 V",
+   "B": "0,018 V",
+   "C": "0,33 V",
+   "D": "5 V",
+   "E": "0,06 V"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac{0{,}06}{0{,}3}\\).\n\n- **B:** Multiplicou em vez de dividir.\n- **C:** Somou os fluxos: \\(\\tfrac{0{,}10}{0{,}3}\\).\n- **D:** Inverteu a divisão.\n- **E:** É só a variação do fluxo.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0010",
+  "topico": "PEFIS-14",
+  "enunciado": "O campo magnético no centro de uma espira circular tem módulo \\(B\\). Se a corrente dobrar e o raio também dobrar, o campo no centro será",
+  "alternativas": {
+   "A": "\\(\\tfrac{B}{4}\\)",
+   "B": "\\(4B\\)",
+   "C": "\\(B\\)",
+   "D": "\\(\\tfrac{B}{2}\\)",
+   "E": "\\(2B\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(B = \\tfrac{\\mu_0 i}{2R}\\): os dois fatores se compensam.\n\n- **A:** Elevou o raio ao quadrado e ignorou a corrente.\n- **B:** Multiplicou os dois fatores.\n- **D:** Considerou só o raio.\n- **E:** Considerou só a corrente.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0011",
+  "topico": "PEFIS-14",
+  "enunciado": "O polo norte da agulha de uma bússola aponta, aproximadamente, para o norte geográfico porque, nessa região, há",
+  "alternativas": {
+   "A": "um polo sul magnético da Terra.",
+   "B": "maior gravidade.",
+   "C": "maior quantidade de ferro na superfície.",
+   "D": "a estrela Polar, que atrai a agulha.",
+   "E": "um polo norte magnético da Terra, que atrai outro norte."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Polos opostos se atraem.\n\n- **B:** A gravidade não orienta a bússola.\n- **C:** O campo vem do interior do planeta.\n- **D:** A estrela só indica a direção.\n- **E:** Polos iguais se repelem.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0012",
+  "topico": "PEFIS-14",
+  "enunciado": "Sobre uma carga que se move perpendicularmente a um campo magnético uniforme, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A força magnética não realiza trabalho.\n\nII. O período do movimento aumenta com a velocidade da carga.\n\nIII. O raio da trajetória aumenta com a velocidade da carga.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I**: a força é perpendicular à velocidade. **II** está errada: \\(T = \\tfrac{2\\pi m}{qB}\\) não depende de \\(v\\). **III**: \\(R = \\tfrac{mv}{qB}\\).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

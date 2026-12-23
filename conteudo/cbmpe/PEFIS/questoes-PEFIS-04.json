@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-04-0001",
+  "topico": "PEFIS-04",
+  "enunciado": "Um jato d'água sai de uma mangueira com \\(\\operatorname{sen}\\theta = 0{,}8\\) e \\(\\cos\\theta = 0{,}6\\). O alvo está a 45 m de distância horizontal e 15 m acima da saída. Com \\(g = 10\\) m/s² e sem resistência do ar, a velocidade de saída deve ser",
+  "alternativas": {
+   "A": "75 m/s",
+   "B": "30 m/s",
+   "C": "15 m/s",
+   "D": "20 m/s",
+   "E": "25 m/s"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(vt = 45 \\div 0{,}6 = 75\\). \\(15 = 0{,}8 \\cdot 75 - 5t^2\\), então \\(t = 3\\) s e \\(v = 25\\).\n\n- **A:** É o produto \\(vt\\), em metros.\n- **B:** Não satisfaz as duas equações.\n- **C:** É só a componente **horizontal**.\n- **D:** É só a componente **vertical**.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0002",
+  "topico": "PEFIS-04",
+  "enunciado": "No ponto mais alto de um lançamento oblíquo, sem resistência do ar,",
+  "alternativas": {
+   "A": "a aceleração é nula.",
+   "B": "a velocidade é horizontal e diferente de zero.",
+   "C": "a velocidade é vertical.",
+   "D": "a velocidade é nula.",
+   "E": "a força resultante é nula."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A componente vertical se anula, e a horizontal continua.\n\n- **A:** A aceleração é sempre \\(g\\), para baixo.\n- **C:** A parte vertical é que se anula.\n- **D:** Só a componente vertical é nula.\n- **E:** O peso continua agindo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0003",
+  "topico": "PEFIS-04",
+  "enunciado": "Uma bola é lançada horizontalmente a 12 m/s do alto de uma plataforma de 20 m. Com \\(g = 10\\) m/s², a distância horizontal até o ponto de queda é",
+  "alternativas": {
+   "A": "24 m",
+   "B": "12 m",
+   "C": "48 m",
+   "D": "240 m",
+   "E": "20 m"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Queda: \\(20 = 5t^2\\), \\(t = 2\\) s. \\(12 \\cdot 2\\).\n\n- **B:** Usou 1 s.\n- **C:** Usou 4 s, sem tirar a raiz.\n- **D:** Multiplicou 12 por 20.\n- **E:** É a altura.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0004",
+  "topico": "PEFIS-04",
+  "enunciado": "Do alto de um prédio, uma esfera é solta, e outra, idêntica, é lançada horizontalmente, no mesmo instante e da mesma altura. Sem resistência do ar,",
+  "alternativas": {
+   "A": "a solta chega com a maior velocidade.",
+   "B": "as duas chegam com a mesma velocidade.",
+   "C": "a lançada chega antes, porque é mais rápida.",
+   "D": "as duas chegam ao solo juntas.",
+   "E": "a lançada chega depois, porque percorre caminho maior."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O movimento vertical é igual: os dois começam com velocidade vertical nula.\n\n- **A:** A lançada tem também a componente horizontal.\n- **B:** Só as componentes **verticais** são iguais.\n- **C:** A velocidade horizontal não acelera a queda.\n- **E:** O tempo de queda depende só do movimento vertical.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0005",
+  "topico": "PEFIS-04",
+  "enunciado": "Uma roda gira a 300 rpm. Sua frequência, em hertz, é",
+  "alternativas": {
+   "A": "5",
+   "B": "0,2",
+   "C": "18.000",
+   "D": "50",
+   "E": "300"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(300 \\div 60\\).\n\n- **B:** É o **período**, em segundos.\n- **C:** Multiplicou por 60.\n- **D:** Dividiu por 6.\n- **E:** Não converteu minutos em segundos.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0006",
+  "topico": "PEFIS-04",
+  "enunciado": "Um ventilador tem pás de 0,5 m e faz 2 voltas por segundo. Com \\(\\pi = 3\\), a velocidade linear da ponta da pá é",
+  "alternativas": {
+   "A": "1 m/s",
+   "B": "12 m/s",
+   "C": "1,5 m/s",
+   "D": "3 m/s",
+   "E": "6 m/s"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(v = 2\\pi R f = 2 \\cdot 3 \\cdot 0{,}5 \\cdot 2\\).\n\n- **A:** Multiplicou só o raio pela frequência.\n- **B:** É a velocidade **angular**, em rad/s.\n- **C:** Dividiu pela frequência.\n- **D:** Esqueceu o 2 da fórmula ou a frequência.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0007",
+  "topico": "PEFIS-04",
+  "enunciado": "Um projétil é lançado do solo a 40 m/s, com ângulo de 30°. Com \\(g = 10\\) m/s², a altura máxima atingida é",
+  "alternativas": {
+   "A": "60 m",
+   "B": "40 m",
+   "C": "20 m",
+   "D": "2 m",
+   "E": "80 m"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(v_y = 40 \\cdot 0{,}5 = 20\\) m/s. \\(h = \\tfrac{400}{20}\\).\n\n- **A:** Usou o cosseno no lugar do seno.\n- **B:** Esqueceu o 2 da fórmula.\n- **D:** É o tempo de subida, em segundos.\n- **E:** Usou a velocidade total, como em lançamento vertical.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0008",
+  "topico": "PEFIS-04",
+  "enunciado": "Dois jatos saem do mesmo ponto, com a mesma velocidade, um a 25° e outro a 65° com a horizontal. Desprezando a resistência do ar e considerando o retorno ao mesmo nível, é correto afirmar que",
+  "alternativas": {
+   "A": "o de 25° tem a maior altura.",
+   "B": "o de 25° tem o maior alcance possível.",
+   "C": "o de 65° tem o maior alcance.",
+   "D": "têm o mesmo alcance.",
+   "E": "ficam o mesmo tempo no ar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os ângulos são complementares: \\(\\operatorname{sen} 50° = \\operatorname{sen} 130°\\).\n\n- **A:** O de 65° tem maior componente vertical.\n- **B:** O alcance máximo é com 45°.\n- **C:** Ele sobe mais e fica mais tempo no ar, mas anda mais devagar na horizontal.\n- **E:** O de 65° fica mais.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0009",
+  "topico": "PEFIS-04",
+  "enunciado": "No movimento circular uniforme, é correto afirmar que",
+  "alternativas": {
+   "A": "a aceleração é tangente à trajetória.",
+   "B": "há aceleração, dirigida para o centro.",
+   "C": "não há aceleração, pois a velocidade é constante.",
+   "D": "a velocidade aponta para o centro.",
+   "E": "a força resultante é nula."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O módulo da velocidade é constante, mas a direção muda: aceleração centrípeta.\n\n- **A:** Isso mudaria a rapidez: não seria uniforme.\n- **C:** Só o **módulo** é constante.\n- **D:** A velocidade é tangente à trajetória.\n- **E:** Há força centrípeta.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0010",
+  "topico": "PEFIS-04",
+  "enunciado": "Duas polias, de raios 10 cm e 30 cm, estão ligadas por uma correia que não desliza. Se a menor gira a 90 rpm, a maior gira a",
+  "alternativas": {
+   "A": "270 rpm",
+   "B": "30 rpm",
+   "C": "60 rpm",
+   "D": "45 rpm",
+   "E": "90 rpm"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A correia iguala as velocidades lineares: \\(R_1f_1 = R_2f_2\\).\n\n- **A:** Inverteu a proporção.\n- **C:** Subtraiu 30 de 90.\n- **D:** Dividiu por 2.\n- **E:** Seria assim se estivessem no mesmo **eixo**.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0011",
+  "topico": "PEFIS-04",
+  "enunciado": "Um corpo em MCU descreve círculo de raio 2 m com velocidade de 6 m/s. Sua aceleração centrípeta é",
+  "alternativas": {
+   "A": "3 m/s²",
+   "B": "9 m/s²",
+   "C": "12 m/s²",
+   "D": "72 m/s²",
+   "E": "18 m/s²"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{v^2}{R} = \\tfrac{36}{2}\\).\n\n- **A:** Não elevou a velocidade ao quadrado. É o valor da velocidade angular, em rad/s.\n- **B:** Elevou o raio ao quadrado.\n- **C:** Multiplicou \\(v\\) por \\(R\\).\n- **D:** Multiplicou pelo raio.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0012",
+  "topico": "PEFIS-04",
+  "enunciado": "Em relação a um projétil lançado obliquamente, sem resistência do ar, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O movimento horizontal é uniforme.\n\nII. O movimento vertical é uniformemente variado.\n\nIII. O tempo de subida é maior que o de descida até o mesmo nível.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: não há força na horizontal. **II**: na vertical, age só o peso. **III** está errada: os dois tempos são iguais.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

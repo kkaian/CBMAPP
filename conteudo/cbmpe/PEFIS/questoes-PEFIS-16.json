@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-16-0001",
+  "topico": "PEFIS-16",
+  "enunciado": "Uma onda transporta",
+  "alternativas": {
+   "A": "só a forma da perturbação, sem energia.",
+   "B": "apenas calor.",
+   "C": "matéria e energia.",
+   "D": "matéria, sem transportar energia.",
+   "E": "energia, sem transportar matéria."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As partículas do meio só oscilam em torno de suas posições.\n\n- **A:** A energia é o que ela leva.\n- **B:** Há ondas que transportam outros tipos de energia.\n- **C:** O meio não acompanha a onda.\n- **D:** É o contrário.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0002",
+  "topico": "PEFIS-16",
+  "enunciado": "Uma onda tem frequência de 50 Hz e comprimento de onda de 4 m. Sua velocidade é",
+  "alternativas": {
+   "A": "54 m/s",
+   "B": "12,5 m/s",
+   "C": "200 m/s",
+   "D": "100 m/s",
+   "E": "0,08 m/s"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(v = \\lambda f\\).\n\n- **A:** Somou.\n- **B:** Dividiu.\n- **D:** Usou metade do comprimento de onda.\n- **E:** Inverteu e dividiu.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0003",
+  "topico": "PEFIS-16",
+  "enunciado": "Sobre as ondas, assinale a alternativa **incorreta**.",
+  "alternativas": {
+   "A": "O som se propaga mais rápido no ar do que no aço.",
+   "B": "Na refração, a frequência da onda não muda.",
+   "C": "A luz se propaga no vácuo.",
+   "D": "Na reflexão, a onda permanece no mesmo meio.",
+   "E": "O comprimento de onda pode ser medido entre duas cristas consecutivas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o contrário: nos sólidos, o som é mais rápido.\n\n- **B:** Correta: ela depende da fonte.\n- **C:** Correta: é onda eletromagnética.\n- **D:** Correta.\n- **E:** Correta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0004",
+  "topico": "PEFIS-16",
+  "enunciado": "Ouve-se uma pessoa que está atrás de um muro, mas não se consegue vê-la. O fenômeno que explica o som chegar é",
+  "alternativas": {
+   "A": "a polarização, que só ocorre com o som.",
+   "B": "a difração, favorecida pelo comprimento de onda do som.",
+   "C": "o efeito Doppler, por causa da distância.",
+   "D": "a refração, pois o som atravessa o ar.",
+   "E": "a ressonância entre o muro e a voz."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ele tem centímetros a metros e contorna o obstáculo. O da luz é muito menor.\n\n- **A:** O som no ar não se polariza.\n- **C:** Doppler exige movimento relativo.\n- **D:** Refração é mudança de meio.\n- **E:** Não é necessária para contornar o muro.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0005",
+  "topico": "PEFIS-16",
+  "enunciado": "Uma ambulância com a sirene ligada se **afasta** de um observador parado. O som que ele ouve, em relação ao emitido, é",
+  "alternativas": {
+   "A": "mais agudo.",
+   "B": "mais rápido.",
+   "C": "mais grave.",
+   "D": "mais agudo e mais fraco.",
+   "E": "de mesma frequência."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ao se afastar, as frentes de onda chegam mais espaçadas: menor frequência.\n\n- **A:** Ocorre na **aproximação**.\n- **B:** A velocidade do som depende do ar.\n- **D:** O som fica mais fraco, mas também mais **grave**.\n- **E:** Só sem movimento relativo.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0006",
+  "topico": "PEFIS-16",
+  "enunciado": "Assinale a alternativa que traz apenas ondas eletromagnéticas.",
+  "alternativas": {
+   "A": "Ondas sísmicas, micro-ondas e luz.",
+   "B": "Ondas do mar, luz e rádio.",
+   "C": "Luz visível, som e raios X.",
+   "D": "Luz visível, raios X e micro-ondas.",
+   "E": "Ultrassom, rádio e infravermelho."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Todas se propagam no vácuo.\n\n- **A:** As ondas sísmicas são mecânicas.\n- **B:** As ondas do mar são mecânicas.\n- **C:** O som é onda mecânica.\n- **E:** O ultrassom é mecânico.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0007",
+  "topico": "PEFIS-16",
+  "enunciado": "A distância entre uma crista e o **vale** vizinho de uma onda é de 0,6 m, e a onda se propaga a 24 m/s. Sua frequência é",
+  "alternativas": {
+   "A": "28,8 Hz",
+   "B": "0,05 Hz",
+   "C": "40 Hz",
+   "D": "14,4 Hz",
+   "E": "20 Hz"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\lambda = 2 \\cdot 0{,}6 = 1{,}2\\) m. \\(f = \\tfrac{24}{1{,}2}\\).\n\n- **A:** Multiplicou pelo comprimento de onda.\n- **B:** É o período, em segundos.\n- **C:** Usou 0,6 m como comprimento de onda.\n- **D:** Multiplicou em vez de dividir.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0008",
+  "topico": "PEFIS-16",
+  "enunciado": "No vácuo, comparando a luz violeta com a vermelha, a violeta tem",
+  "alternativas": {
+   "A": "maior frequência e mesma velocidade.",
+   "B": "menor frequência e mesma velocidade.",
+   "C": "maior frequência e maior velocidade.",
+   "D": "maior comprimento de onda e mesma velocidade.",
+   "E": "mesma frequência e maior velocidade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** No vácuo, todas as cores têm velocidade \\(c\\).\n\n- **B:** O violeta tem a maior frequência da luz visível.\n- **C:** A velocidade no vácuo é a mesma.\n- **D:** Maior frequência, **menor** comprimento de onda.\n- **E:** Cores diferentes têm frequências diferentes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0009",
+  "topico": "PEFIS-16",
+  "enunciado": "Uma corda de 1,2 m, presa nas duas pontas, vibra em seu **terceiro** harmônico. O comprimento de onda é",
+  "alternativas": {
+   "A": "1,2 m",
+   "B": "0,8 m",
+   "C": "3,6 m",
+   "D": "0,4 m",
+   "E": "2,4 m"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(L = 3 \\cdot \\tfrac{\\lambda}{2}\\): \\(\\lambda = \\tfrac{2 \\cdot 1{,}2}{3}\\).\n\n- **A:** É o do segundo harmônico.\n- **C:** Multiplicou por 3.\n- **D:** É a distância entre dois nós vizinhos.\n- **E:** É o do primeiro harmônico.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0010",
+  "topico": "PEFIS-16",
+  "enunciado": "Um cantor atinge uma nota e faz uma taça de cristal vibrar com amplitude crescente, até se quebrar. O fenômeno é",
+  "alternativas": {
+   "A": "a difração.",
+   "B": "a dispersão.",
+   "C": "a ressonância.",
+   "D": "a refração.",
+   "E": "a polarização."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A frequência da voz coincide com a natural da taça.\n\n- **A:** Não se trata de contornar obstáculo.\n- **B:** Não há separação de frequências.\n- **D:** Não há mudança de meio que explique a quebra.\n- **E:** O som no ar é longitudinal.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0011",
+  "topico": "PEFIS-16",
+  "enunciado": "Duas caixas de som, em fase, emitem o mesmo tom, de comprimento de onda 0,8 m. Um ouvinte está a 5,2 m de uma e a 4,0 m da outra. Nesse ponto, ocorre interferência",
+  "alternativas": {
+   "A": "destrutiva, pois a diferença de caminho vale 1,5 comprimento de onda.",
+   "B": "construtiva, pois a diferença de caminho vale 1,5 comprimento de onda.",
+   "C": "nenhuma, pois o som não sofre interferência.",
+   "D": "construtiva, pois as caixas estão em fase.",
+   "E": "destrutiva, pois as distâncias são diferentes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(5{,}2 - 4{,}0 = 1{,}2\\) m \\(= 1{,}5\\lambda\\): crista encontra vale.\n\n- **B:** Construtiva exige número **inteiro** de comprimentos.\n- **C:** Toda onda pode sofrer.\n- **D:** O caminho de cada onda também importa.\n- **E:** Distâncias diferentes também podem dar construtiva.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0012",
+  "topico": "PEFIS-16",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A câmera térmica detecta radiação infravermelha.\n\nII. O som pode ser polarizado no ar.\n\nIII. A altura de um som está ligada à frequência.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I**: corpos quentes emitem infravermelho. **II** está errada: só ondas transversais se polarizam, e o som no ar é longitudinal. **III**: som alto é agudo; som baixo é grave.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

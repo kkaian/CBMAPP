@@ -108,6 +108,16 @@
     "CBMAL começando por C: \\(4! = 24\\).",
     "NOITE começando por N: \\(4! = 24\\)."
    ]
+  ],
+  "FIS-01": [
+   [
+    "Se o item disser 15 N, está errado sem fazer conta.",
+    "Uma alternativa com 15 N está errada, sem fazer conta."
+   ],
+   [
+    "elimina muito item errado",
+    "elimina muita alternativa errada"
+   ]
   ]
  },
  "materias": [
@@ -522,8 +532,7 @@
      "nome": "Leis de Newton, atrito e força centrípeta",
      "reaproveita": [
       "FIS-05"
-     ],
-     "falta": "referenciais inerciais e não inerciais"
+     ]
     },
     {
      "codigo": "PEFIS-06",
@@ -534,8 +543,7 @@
      "nome": "Torque, centro de massa e equilíbrio",
      "reaproveita": [
       "FIS-01"
-     ],
-     "falta": "centro de massa"
+     ]
     },
     {
      "codigo": "PEFIS-08",
@@ -564,16 +572,14 @@
      "nome": "Gravitação, Kepler e universo",
      "reaproveita": [
       "FIS-06"
-     ],
-     "falta": "marés e origem do universo"
+     ]
     },
     {
      "codigo": "PEFIS-12",
      "nome": "Eletrostática: carga, Coulomb, campo e potencial",
      "reaproveita": [
       "FIS-17"
-     ],
-     "falta": "potencial elétrico, superfícies equipotenciais, blindagem, poder das pontas e capacitores"
+     ]
     },
     {
      "codigo": "PEFIS-13",
@@ -594,16 +600,14 @@
      "nome": "Óptica geométrica: espelhos, lentes e refração",
      "reaproveita": [
       "FIS-15"
-     ],
-     "falta": "espelhos esféricos, índice de refração em detalhe e instrumentos ópticos"
+     ]
     },
     {
      "codigo": "PEFIS-16",
      "nome": "Ondas e fenômenos ondulatórios",
      "reaproveita": [
       "FIS-16"
-     ],
-     "falta": "ondas além do som: reflexão, refração, difração e interferência"
+     ]
     },
     {
      "codigo": "PEFIS-17",
@@ -636,8 +640,7 @@
      "nome": "Fenômenos climáticos e térmicos do cotidiano",
      "reaproveita": [
       "FIS-21"
-     ],
-     "falta": "a relação com o ciclo da água"
+     ]
     }
    ]
   },

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-18-0001",
+  "topico": "PEFIS-18",
+  "enunciado": "O ar frio que sai do freezer aberto desce em direção ao chão. O fenômeno é um exemplo de",
+  "alternativas": {
+   "A": "sublimação.",
+   "B": "convecção.",
+   "C": "condução.",
+   "D": "irradiação.",
+   "E": "dilatação."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O ar frio, mais denso, desce, e o quente sobe: há transporte de matéria.\n\n- **A:** É mudança de estado.\n- **C:** Na condução, a energia passa sem que a matéria se desloque.\n- **D:** Não se trata de ondas eletromagnéticas.\n- **E:** É variação de tamanho.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0002",
+  "topico": "PEFIS-18",
+  "enunciado": "O calor do Sol chega à Terra por",
+  "alternativas": {
+   "A": "condução e convecção, em partes iguais.",
+   "B": "convecção, por correntes de ar.",
+   "C": "condução, através do espaço.",
+   "D": "irradiação, que exige a presença de ar.",
+   "E": "irradiação, que se propaga no vácuo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É a única forma que dispensa meio material.\n\n- **A:** As duas exigem meio material.\n- **B:** Não há ar entre o Sol e a Terra.\n- **C:** No vácuo, não há partículas para conduzir.\n- **D:** A irradiação não exige meio.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0003",
+  "topico": "PEFIS-18",
+  "enunciado": "Em um cômodo a 22 °C, uma maçaneta de metal parece mais fria que a porta de madeira. Isso ocorre porque o metal",
+  "alternativas": {
+   "A": "conduz melhor o calor da mão.",
+   "B": "tem menor massa que a porta.",
+   "C": "é melhor isolante térmico que a madeira.",
+   "D": "está a uma temperatura menor que a madeira.",
+   "E": "irradia frio para a mão."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A mão perde calor mais rápido e sente frio. As temperaturas são iguais.\n\n- **B:** A massa não explica a sensação.\n- **C:** É melhor **condutor**.\n- **D:** Os dois estão a 22 °C.\n- **E:** \"Frio\" não se propaga: o que se move é o calor.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0004",
+  "topico": "PEFIS-18",
+  "enunciado": "Uma parede conduz calor a uma taxa de 600 W. Se a espessura dobrar, mantidos o material, a área e a diferença de temperatura, a taxa será",
+  "alternativas": {
+   "A": "150 W",
+   "B": "600 W",
+   "C": "1.200 W",
+   "D": "300 W",
+   "E": "0"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O fluxo é inversamente proporcional à espessura.\n\n- **A:** Dividiu pelo quadrado.\n- **B:** A espessura altera o fluxo.\n- **C:** Tratou como proporção direta.\n- **E:** Paredes mais grossas reduzem, mas não anulam o fluxo.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0005",
+  "topico": "PEFIS-18",
+  "enunciado": "Em um prédio em chamas, a fumaça quente ocupa primeiro a parte de **cima** dos cômodos. Por isso, recomenda-se que a pessoa",
+  "alternativas": {
+   "A": "se encoste nas paredes de metal.",
+   "B": "se desloque agachada, onde o ar é mais frio e respirável.",
+   "C": "abra todas as portas, para o calor sair.",
+   "D": "fique em pé, onde o ar é mais puro.",
+   "E": "suba para o cômodo mais alto."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O ar quente, menos denso, sobe por convecção.\n\n- **A:** O metal conduz calor e pode queimar.\n- **C:** Isso alimenta o fogo com oxigênio e espalha a fumaça.\n- **D:** Em cima estão a fumaça e o calor.\n- **E:** A fumaça também sobe.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0006",
+  "topico": "PEFIS-18",
+  "enunciado": "A lã de um agasalho mantém o corpo aquecido porque",
+  "alternativas": {
+   "A": "retém ar, que é mau condutor de calor.",
+   "B": "produz calor em contato com a pele.",
+   "C": "impede a entrada do frio.",
+   "D": "é boa condutora de calor.",
+   "E": "conduz o calor do ambiente para o corpo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O ar parado entre as fibras dificulta a perda de calor.\n\n- **B:** O agasalho não gera calor.\n- **C:** O que ela dificulta é a **saída do calor**.\n- **D:** É isolante.\n- **E:** Em dia frio, o ambiente está mais frio que o corpo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0007",
+  "topico": "PEFIS-18",
+  "enunciado": "Na garrafa térmica, as paredes espelhadas e o vácuo entre elas reduzem, respectivamente, a troca de calor por",
+  "alternativas": {
+   "A": "irradiação e, no vácuo, irradiação.",
+   "B": "condução e, no vácuo, condução e convecção.",
+   "C": "condução e, no vácuo, irradiação.",
+   "D": "irradiação e, no vácuo, condução e convecção.",
+   "E": "convecção e, no vácuo, irradiação."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O espelho reflete a radiação. Sem matéria, não há condução nem convecção.\n\n- **A:** O vácuo não barra a irradiação.\n- **B:** O espelhamento age na irradiação.\n- **C:** A irradiação atravessa o vácuo.\n- **E:** O espelhamento age na irradiação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0008",
+  "topico": "PEFIS-18",
+  "enunciado": "O aparelho de ar-condicionado costuma ser instalado na parte **alta** da parede porque",
+  "alternativas": {
+   "A": "o ar do alto é sempre mais frio.",
+   "B": "o calor se propaga só por condução no ar.",
+   "C": "o ar frio desce, e o quente sobe, o que faz o ar circular.",
+   "D": "a irradiação só ocorre de cima para baixo.",
+   "E": "o ar frio sobe, e o quente desce."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Formam-se correntes de convecção em todo o cômodo.\n\n- **A:** O ar do alto é mais quente.\n- **B:** O ar é mau condutor.\n- **D:** Ela ocorre em todas as direções.\n- **E:** É o contrário.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0009",
+  "topico": "PEFIS-18",
+  "enunciado": "A temperatura absoluta de um corpo dobra. A potência que ele irradia fica multiplicada por",
+  "alternativas": {
+   "A": "4",
+   "B": "32",
+   "C": "2",
+   "D": "8",
+   "E": "16"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É proporcional à quarta potência da temperatura em kelvins.\n\n- **A:** Usou o quadrado.\n- **B:** Usou a quinta potência.\n- **C:** Tratou como proporção direta.\n- **D:** Usou o cubo.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0010",
+  "topico": "PEFIS-18",
+  "enunciado": "Uma janela de vidro de 2 m² e 4 mm de espessura separa um ambiente a 25 °C de outro a 5 °C. Com condutividade de 0,8 W/(m·°C), o fluxo de calor é",
+  "alternativas": {
+   "A": "4.000 W",
+   "B": "10.000 W",
+   "C": "0,128 W",
+   "D": "8 W",
+   "E": "8.000 W"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{0{,}8 \\cdot 2 \\cdot 20}{0{,}004}\\).\n\n- **A:** Esqueceu a área.\n- **B:** Usou 25 °C no lugar da diferença.\n- **C:** Multiplicou pela espessura.\n- **D:** Usou a espessura em milímetros.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0011",
+  "topico": "PEFIS-18",
+  "enunciado": "A roupa de aproximação dos bombeiros tem superfície aluminizada para",
+  "alternativas": {
+   "A": "conduzir o calor para dentro da roupa.",
+   "B": "absorver melhor a radiação.",
+   "C": "refletir a radiação térmica das chamas.",
+   "D": "aumentar a convecção junto à pele.",
+   "E": "impedir a passagem de luz visível, apenas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Superfícies claras e polidas absorvem menos.\n\n- **A:** Isso causaria queimaduras.\n- **B:** Superfícies **escuras** absorvem mais.\n- **D:** Não é o objetivo.\n- **E:** O alvo é, sobretudo, o infravermelho.",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0012",
+  "topico": "PEFIS-18",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A convecção ocorre em líquidos e gases, mas não em sólidos.\n\nII. O calor sentido ao lado de uma fogueira chega, sobretudo, por irradiação.\n\nIII. Na condução, a matéria se desloca do ponto quente para o frio.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: é preciso que a matéria escoe. **II**: o ar quente da fogueira sobe; para o lado, vem a radiação. **III** está errada: na condução, passa só a energia, de partícula em partícula.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

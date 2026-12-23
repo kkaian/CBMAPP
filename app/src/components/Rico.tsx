@@ -7,7 +7,7 @@ import { marked } from 'marked'
 function renderizar(texto: string, emLinha: boolean): string {
   const formulas: string[] = []
   const marcado = texto.replace(/\\\[([\s\S]+?)\\\]|\\\(([\s\S]+?)\\\)/g, (_, bloco: string | undefined, linha: string | undefined) => {
-    const html = katex.renderToString((bloco ?? linha ?? '').trim(), { displayMode: !!bloco, throwOnError: false, output: 'html' })
+    const html = katex.renderToString((bloco ?? linha ?? '').trim(), { displayMode: !!bloco, throwOnError: false, strict: false, output: 'html' })
     formulas.push(html)
     return `@@F${formulas.length - 1}@@`
   })

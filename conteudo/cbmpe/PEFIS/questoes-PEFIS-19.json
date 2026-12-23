@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-19-0001",
+  "topico": "PEFIS-19",
+  "enunciado": "Uma barra de aço de 20 m, com \\(\\alpha = 1{,}2 \\times 10^{-5}\\) °C⁻¹, é aquecida em 50 °C. Seu comprimento aumenta",
+  "alternativas": {
+   "A": "3,6 cm",
+   "B": "2,4 cm",
+   "C": "12 cm",
+   "D": "1,2 cm",
+   "E": "0,12 cm"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(20 \\cdot 1{,}2 \\times 10^{-5} \\cdot 50 = 0{,}012\\) m.\n\n- **A:** Usou \\(3\\alpha\\), que é para volume.\n- **B:** Usou \\(2\\alpha\\), que é para área.\n- **C:** Errou uma casa.\n- **E:** Errou uma casa.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0002",
+  "topico": "PEFIS-19",
+  "enunciado": "Uma chapa metálica com um furo circular no centro é aquecida por igual. O furo",
+  "alternativas": {
+   "A": "não muda, pois é um espaço vazio.",
+   "B": "desaparece.",
+   "C": "aumenta só se for menor que a chapa.",
+   "D": "diminui, pois o metal avança para dentro.",
+   "E": "aumenta."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Dilata como se fosse feito do próprio material.\n\n- **A:** As bordas do furo se afastam.\n- **B:** Ele cresce.\n- **C:** Todo furo é menor que a chapa: a condição não faz sentido.\n- **D:** A chapa inteira cresce na mesma proporção.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0003",
+  "topico": "PEFIS-19",
+  "enunciado": "Os coeficientes de dilatação linear (\\(\\alpha\\)), superficial (\\(\\beta\\)) e volumétrica (\\(\\gamma\\)) de um sólido se relacionam por",
+  "alternativas": {
+   "A": "\\(\\beta = 2\\alpha\\) e \\(\\gamma = 3\\alpha\\)",
+   "B": "\\(\\beta = 3\\alpha\\) e \\(\\gamma = 2\\alpha\\)",
+   "C": "\\(\\beta = \\tfrac{\\alpha}{2}\\) e \\(\\gamma = \\tfrac{\\alpha}{3}\\)",
+   "D": "\\(\\beta = \\alpha^2\\) e \\(\\gamma = \\alpha^3\\)",
+   "E": "\\(\\alpha = \\beta = \\gamma\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Duas dimensões, duas vezes; três dimensões, três vezes.\n\n- **B:** Estão trocados.\n- **C:** O linear é o menor dos três.\n- **D:** Não são potências.\n- **E:** São diferentes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0004",
+  "topico": "PEFIS-19",
+  "enunciado": "Para soltar uma tampa metálica presa em um pote de vidro, uma solução é",
+  "alternativas": {
+   "A": "despejar água gelada sobre a tampa.",
+   "B": "despejar água quente sobre a tampa.",
+   "C": "aquecer só o vidro.",
+   "D": "aquecer o conteúdo do pote, sem tocar na tampa.",
+   "E": "congelar o pote inteiro."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O metal dilata mais que o vidro, e a tampa afrouxa.\n\n- **A:** Ela contrai e aperta mais.\n- **C:** O vidro dilata e aperta mais.\n- **D:** A dilatação do vidro e do ar dificulta a abertura.\n- **E:** O metal contrai mais que o vidro e aperta.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0005",
+  "topico": "PEFIS-19",
+  "enunciado": "Nos lagos de regiões frias, a água congela primeiro na superfície porque",
+  "alternativas": {
+   "A": "o fundo do lago é aquecido pelo Sol.",
+   "B": "a água a 0 °C é mais densa e vai para o fundo.",
+   "C": "o gelo é mais denso que a água líquida.",
+   "D": "a pressão na superfície é maior.",
+   "E": "a água a 4 °C é mais densa e vai para o fundo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Abaixo de 4 °C, a água se expande e fica em cima, onde congela.\n\n- **A:** A luz chega primeiro à superfície.\n- **B:** A 0 °C, ela é **menos** densa que a 4 °C.\n- **C:** O gelo é menos denso: por isso, flutua.\n- **D:** A pressão é maior no fundo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0006",
+  "topico": "PEFIS-19",
+  "enunciado": "Um tanque de aço está completamente cheio com 1.000 L de gasolina. A temperatura sobe 20 °C. Com \\(\\gamma_{gasolina} = 11 \\times 10^{-4}\\) e \\(\\gamma_{aço} = 0{,}4 \\times 10^{-4}\\) °C⁻¹, o volume que transborda é",
+  "alternativas": {
+   "A": "22,8 L",
+   "B": "0,8 L",
+   "C": "2,12 L",
+   "D": "21,2 L",
+   "E": "22 L"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(1.000 \\cdot (11 - 0{,}4) \\times 10^{-4} \\cdot 20\\).\n\n- **A:** Somou os coeficientes.\n- **B:** É a dilatação só do tanque.\n- **C:** Errou uma casa.\n- **E:** Ignorou a dilatação do tanque.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0007",
+  "topico": "PEFIS-19",
+  "enunciado": "Os espaços deixados entre os trechos de uma ponte ou de um trilho servem para",
+  "alternativas": {
+   "A": "permitir a dilatação em dias quentes.",
+   "B": "facilitar a condução de calor.",
+   "C": "escoar a água da chuva.",
+   "D": "evitar a contração em dias frios.",
+   "E": "diminuir o peso da estrutura."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sem folga, o material se deformaria.\n\n- **B:** A folga não tem esse papel.\n- **C:** Não é a finalidade.\n- **D:** A contração ocorre, e a folga aumenta.\n- **E:** O efeito no peso é mínimo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0008",
+  "topico": "PEFIS-19",
+  "enunciado": "Uma lâmina bimetálica é formada por duas tiras coladas, de latão e de aço. O latão dilata mais. Quando a lâmina é **aquecida**, ela se curva para o lado do",
+  "alternativas": {
+   "A": "latão, pois ele se dilata mais.",
+   "B": "aço, pois o latão fica mais comprido, na parte de fora da curva.",
+   "C": "latão, pois o aço fica mais comprido.",
+   "D": "nenhum, pois as tiras estão coladas.",
+   "E": "aço, pois o aço fica mais comprido."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Quem mais cresce ocupa o lado externo.\n\n- **A:** O lado de quem mais cresce é o de fora.\n- **C:** O aço dilata menos.\n- **D:** Por estarem coladas é que ela se curva.\n- **E:** A direção está certa, mas o motivo, errado.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0009",
+  "topico": "PEFIS-19",
+  "enunciado": "Em um incêndio, uma viga de aço de 8 m, com \\(\\alpha = 1{,}2 \\times 10^{-5}\\) °C⁻¹, passa de 25 °C para 525 °C. Seu aumento de comprimento é",
+  "alternativas": {
+   "A": "48 cm",
+   "B": "14,4 cm",
+   "C": "4,8 cm",
+   "D": "5,04 cm",
+   "E": "0,48 cm"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(8 \\cdot 1{,}2 \\times 10^{-5} \\cdot 500 = 0{,}048\\) m. Presa nas pontas, a viga empurra as paredes.\n\n- **A:** Errou uma casa.\n- **B:** Usou \\(3\\alpha\\).\n- **D:** Usou 525 °C no lugar da variação.\n- **E:** Errou uma casa.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0010",
+  "topico": "PEFIS-19",
+  "enunciado": "Uma placa metálica de 2 m² tem \\(\\alpha = 2 \\times 10^{-5}\\) °C⁻¹. Aquecida em 100 °C, sua área aumenta",
+  "alternativas": {
+   "A": "0,8 cm²",
+   "B": "120 cm²",
+   "C": "8 cm²",
+   "D": "80 cm²",
+   "E": "40 cm²"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\beta = 4 \\times 10^{-5}\\). \\(2 \\cdot 4 \\times 10^{-5} \\cdot 100 = 0{,}008\\) m².\n\n- **A:** Converteu m² em cm² como se fosse m em cm.\n- **B:** Usou \\(3\\alpha\\).\n- **C:** Errou uma casa.\n- **E:** Usou \\(\\alpha\\) no lugar de \\(\\beta\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0011",
+  "topico": "PEFIS-19",
+  "enunciado": "Ao ser aquecido, um bloco metálico tem",
+  "alternativas": {
+   "A": "o volume aumentado e a densidade aumentada.",
+   "B": "a massa diminuída e o volume mantido.",
+   "C": "o volume aumentado e a densidade diminuída.",
+   "D": "todas as grandezas mantidas.",
+   "E": "o volume e a massa aumentados."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A massa é a mesma em volume maior.\n\n- **A:** Volume maior, densidade **menor**.\n- **B:** A massa não muda.\n- **D:** O volume e a densidade mudam.\n- **E:** A massa não muda.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0012",
+  "topico": "PEFIS-19",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Entre 0 °C e 4 °C, a água diminui de volume ao ser aquecida.\n\nII. Um copo de vidro grosso pode trincar com água fervente porque suas partes dilatam de forma desigual.\n\nIII. Dois materiais diferentes, de mesmo tamanho, dilatam sempre o mesmo com a mesma variação de temperatura.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: é a dilatação anômala. **II**: a parte interna esquenta antes da externa. **III** está errada: depende do coeficiente de cada material.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

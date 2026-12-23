@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-12-0001",
+  "topico": "PEFIS-12",
+  "enunciado": "Três esferas condutoras idênticas, A, B e C, estão isoladas. A tem carga \\(+12Q\\), e as outras são neutras. A toca B e é separada; depois, A toca C e é separada. As cargas finais de A, B e C são, respectivamente,",
+  "alternativas": {
+   "A": "\\(+3Q\\), \\(-6Q\\) e \\(-3Q\\)",
+   "B": "\\(+4Q\\), \\(+4Q\\) e \\(+4Q\\)",
+   "C": "\\(+6Q\\), \\(+6Q\\) e \\(0\\)",
+   "D": "\\(+6Q\\), \\(+3Q\\) e \\(+3Q\\)",
+   "E": "\\(+3Q\\), \\(+6Q\\) e \\(+3Q\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A e B ficam com 6; depois, A e C dividem 6.\n\n- **A:** No contato, as cargas ficam com o **mesmo** sinal.\n- **B:** Só se as três se tocassem ao mesmo tempo.\n- **C:** Parou no primeiro contato.\n- **D:** Trocou A e B.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0002",
+  "topico": "PEFIS-12",
+  "enunciado": "Um corpo neutro fica eletrizado positivamente quando",
+  "alternativas": {
+   "A": "perde elétrons.",
+   "B": "perde prótons.",
+   "C": "ganha prótons.",
+   "D": "ganha elétrons.",
+   "E": "perde nêutrons."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Só os elétrons se movem. Sem parte deles, sobram prótons.\n\n- **B:** Os prótons não saem na eletrização.\n- **C:** Os prótons estão presos nos núcleos.\n- **D:** Ficaria **negativo**.\n- **E:** Nêutrons não têm carga.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0003",
+  "topico": "PEFIS-12",
+  "enunciado": "Duas cargas puntiformes se repelem com força \\(F\\). Se a distância entre elas cair à metade, a força passará a ser",
+  "alternativas": {
+   "A": "\\(\\tfrac{F}{4}\\)",
+   "B": "\\(4F\\)",
+   "C": "\\(\\tfrac{F}{2}\\)",
+   "D": "\\(F\\)",
+   "E": "\\(2F\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A força é inversamente proporcional ao quadrado da distância.\n\n- **A:** Aproximar **aumenta** a força.\n- **C:** Tratou como proporção direta.\n- **D:** A distância altera a força.\n- **E:** Esqueceu o quadrado.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0004",
+  "topico": "PEFIS-12",
+  "enunciado": "Duas cargas de \\(2\\,\\mu C\\) e \\(5\\,\\mu C\\) estão a 30 cm no vácuo, com \\(k = 9 \\times 10^9\\) N·m²/C². A força entre elas é",
+  "alternativas": {
+   "A": "10 N",
+   "B": "0,09 N",
+   "C": "0,3 N",
+   "D": "1 N",
+   "E": "0,1 N"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{9 \\times 10^9 \\cdot 10 \\times 10^{-12}}{0{,}09} = \\tfrac{0{,}09}{0{,}09}\\).\n\n- **A:** Errou uma casa.\n- **B:** Esqueceu de dividir pela distância.\n- **C:** Não elevou a distância ao quadrado.\n- **E:** Errou uma casa.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0005",
+  "topico": "PEFIS-12",
+  "enunciado": "Durante uma tempestade com raios, o interior de um carro fechado é um local relativamente seguro porque",
+  "alternativas": {
+   "A": "os vidros são condutores.",
+   "B": "os pneus de borracha impedem que o raio atinja o carro.",
+   "C": "o carro não tem contato com a terra.",
+   "D": "a carcaça metálica blinda o interior do campo elétrico.",
+   "E": "o metal repele as cargas elétricas do ar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É a gaiola de Faraday: a carga fica na superfície externa.\n\n- **A:** O vidro é isolante.\n- **B:** O raio atravessa quilômetros de ar: a borracha não o detém.\n- **C:** Isso não evita a descarga.\n- **E:** O metal pode ser atingido. O que importa é o interior.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0006",
+  "topico": "PEFIS-12",
+  "enunciado": "Sobre as superfícies equipotenciais, é correto afirmar que",
+  "alternativas": {
+   "A": "em torno de uma carga puntiforme, são planas.",
+   "B": "são perpendiculares às linhas de campo elétrico.",
+   "C": "são paralelas às linhas de campo elétrico.",
+   "D": "existem só no interior dos condutores.",
+   "E": "uma carga realiza trabalho máximo ao se mover sobre elas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Se não fossem, haveria trabalho ao longo delas.\n\n- **A:** São esféricas.\n- **C:** Ao longo da linha de campo, o potencial **varia**.\n- **D:** Existem em qualquer região com campo.\n- **E:** O trabalho é nulo, pois não há diferença de potencial.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0007",
+  "topico": "PEFIS-12",
+  "enunciado": "O potencial elétrico a 0,3 m de uma carga de \\(+4\\,\\mu C\\), com \\(k = 9 \\times 10^9\\) N·m²/C², é",
+  "alternativas": {
+   "A": "\\(1{,}08 \\times 10^4\\) V",
+   "B": "\\(1{,}2 \\times 10^3\\) V",
+   "C": "\\(1{,}2 \\times 10^5\\) V",
+   "D": "\\(3{,}6 \\times 10^4\\) V",
+   "E": "\\(4{,}0 \\times 10^5\\) V"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(V = \\tfrac{kQ}{d} = \\tfrac{36 \\times 10^3}{0{,}3}\\).\n\n- **A:** Multiplicou pela distância.\n- **B:** Errou duas casas.\n- **D:** Esqueceu de dividir pela distância.\n- **E:** Dividiu por \\(d^2\\): é o valor do **campo**, em V/m.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0008",
+  "topico": "PEFIS-12",
+  "enunciado": "Entre duas placas paralelas a 5 cm uma da outra, há campo elétrico uniforme de 2.000 V/m. A diferença de potencial entre as placas é",
+  "alternativas": {
+   "A": "100 V",
+   "B": "400 V",
+   "C": "40.000 V",
+   "D": "10.000 V",
+   "E": "1.000 V"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(U = E \\cdot d = 2.000 \\cdot 0{,}05\\).\n\n- **B:** Dividiu por 5.\n- **C:** Dividiu em vez de multiplicar.\n- **D:** Usou a distância em centímetros.\n- **E:** Errou uma casa.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0009",
+  "topico": "PEFIS-12",
+  "enunciado": "Um desfibrilador tem capacitor de \\(50\\,\\mu F\\) carregado a 4.000 V. A energia armazenada é",
+  "alternativas": {
+   "A": "200 J",
+   "B": "0,2 J",
+   "C": "0,1 J",
+   "D": "800 J",
+   "E": "400 J"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{CU^2}{2} = \\tfrac{50 \\times 10^{-6} \\cdot 16 \\times 10^6}{2}\\).\n\n- **A:** Dividiu por 2 duas vezes.\n- **B:** É a carga, em coulombs.\n- **C:** Não elevou a tensão ao quadrado.\n- **D:** Esqueceu de dividir por 2.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0010",
+  "topico": "PEFIS-12",
+  "enunciado": "O funcionamento do para-raios baseia-se no",
+  "alternativas": {
+   "A": "magnetismo da haste, que atrai os raios.",
+   "B": "atrito da haste com o vento, que neutraliza a nuvem.",
+   "C": "efeito Joule, que aquece o ar e o afasta da casa.",
+   "D": "poder das pontas, que concentra cargas e facilita a descarga por ele.",
+   "E": "isolamento da haste, que bloqueia a corrente."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O campo é mais intenso perto da ponta, o que favorece um caminho seguro até o solo.\n\n- **A:** Não se trata de atração magnética.\n- **B:** O atrito não é o princípio.\n- **C:** O efeito Joule é o aquecimento do condutor.\n- **E:** A haste é **condutora** e ligada ao solo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0011",
+  "topico": "PEFIS-12",
+  "enunciado": "Um bastão carregado negativamente é aproximado, sem tocar, de uma esfera metálica neutra e isolada. A esfera",
+  "alternativas": {
+   "A": "não sofre força, pois é neutra.",
+   "B": "fica com carga total negativa.",
+   "C": "é repelida, pois recebe elétrons do bastão.",
+   "D": "fica com carga total positiva.",
+   "E": "é atraída, pois suas cargas se separam."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O lado próximo fica positivo, e a atração vence a repulsão do lado distante (polarização por indução).\n\n- **A:** Corpos neutros podem ser atraídos por indução.\n- **B:** A carga total continua zero.\n- **C:** Não há contato.\n- **D:** Seria preciso ligá-la à terra.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0012",
+  "topico": "PEFIS-12",
+  "enunciado": "Sobre um condutor metálico carregado, em equilíbrio eletrostático, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O campo elétrico em seu interior é nulo.\n\nII. O excesso de carga fica na superfície externa.\n\nIII. O potencial elétrico em seu interior é, necessariamente, nulo.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I** e **II** estão certas. **III** está errada: o potencial interno é **constante** e igual ao da superfície, e não necessariamente zero.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

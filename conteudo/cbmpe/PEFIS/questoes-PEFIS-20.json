@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-20-0001",
+  "topico": "PEFIS-20",
+  "enunciado": "Um gás ocupa 6 L a 2 atm. Com a temperatura constante, ele é comprimido até 3 L. A nova pressão é",
+  "alternativas": {
+   "A": "9 atm",
+   "B": "2 atm",
+   "C": "4 atm",
+   "D": "1 atm",
+   "E": "36 atm"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Isotérmica: \\(2 \\cdot 6 = p \\cdot 3\\).\n\n- **A:** Somou os volumes.\n- **B:** A pressão muda com o volume.\n- **D:** Tratou como proporção direta.\n- **E:** Multiplicou os três valores.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0002",
+  "topico": "PEFIS-20",
+  "enunciado": "Um cilindro rígido tem gás a 27 °C e 100 atm. Em um incêndio, chega a 327 °C. A pressão do gás passa a ser",
+  "alternativas": {
+   "A": "200 atm",
+   "B": "100 atm",
+   "C": "1.211 atm",
+   "D": "400 atm",
+   "E": "50 atm"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 300 K → 600 K: a temperatura absoluta dobra, e a pressão também.\n\n- **B:** A volume constante, a pressão sobe.\n- **C:** Usou as temperaturas em Celsius.\n- **D:** Somou 300 à pressão.\n- **E:** Inverteu a proporção.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0003",
+  "topico": "PEFIS-20",
+  "enunciado": "Na expansão **adiabática** de um gás ideal,",
+  "alternativas": {
+   "A": "a pressão fica constante.",
+   "B": "a temperatura diminui, sem troca de calor.",
+   "C": "o trabalho realizado é nulo.",
+   "D": "a temperatura aumenta, sem troca de calor.",
+   "E": "a temperatura fica constante, com troca de calor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ele realiza trabalho com a própria energia interna. É o que esfria o CO₂ do extintor.\n\n- **A:** Isso é isobárica.\n- **C:** Há expansão: há trabalho.\n- **D:** Isso ocorre na **compressão** adiabática.\n- **E:** Isso é isotérmica.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0004",
+  "topico": "PEFIS-20",
+  "enunciado": "Um gás recebe 800 J de calor e realiza 300 J de trabalho. A variação de sua energia interna é",
+  "alternativas": {
+   "A": "−500 J",
+   "B": "+1.100 J",
+   "C": "0",
+   "D": "+300 J",
+   "E": "+500 J"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\Delta U = Q - \\tau\\).\n\n- **A:** Errou o sinal: recebeu mais do que gastou.\n- **B:** Somou.\n- **C:** Só em transformação isotérmica ou em ciclo.\n- **D:** É o trabalho.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0005",
+  "topico": "PEFIS-20",
+  "enunciado": "De acordo com a segunda lei da termodinâmica,",
+  "alternativas": {
+   "A": "nenhuma máquina térmica transforma todo o calor recebido em trabalho.",
+   "B": "a energia pode ser destruída em um ciclo.",
+   "C": "o rendimento de uma máquina ideal é de 100%.",
+   "D": "toda máquina térmica funciona com uma só fonte de calor.",
+   "E": "o calor passa espontaneamente do frio para o quente."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sempre há calor rejeitado para a fonte fria.\n\n- **B:** Contraria a **primeira** lei.\n- **C:** Até a de Carnot tem rendimento menor.\n- **D:** São necessárias duas fontes.\n- **E:** É o contrário.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0006",
+  "topico": "PEFIS-20",
+  "enunciado": "Uma máquina térmica recebe 2.000 J da fonte quente e rejeita 1.500 J para a fonte fria, a cada ciclo. Seu rendimento é",
+  "alternativas": {
+   "A": "33%",
+   "B": "50%",
+   "C": "75%",
+   "D": "25%",
+   "E": "133%"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Trabalho: 500 J. \\(\\tfrac{500}{2.000}\\).\n\n- **A:** Dividiu pelo calor rejeitado.\n- **B:** Confundiu 500 J com porcentagem.\n- **C:** É a parte rejeitada.\n- **E:** Inverteu a divisão. O rendimento não passa de 100%.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0007",
+  "topico": "PEFIS-20",
+  "enunciado": "Um fabricante diz que sua máquina térmica, entre 500 K e 300 K, tem rendimento de 45%. É correto afirmar que isso é",
+  "alternativas": {
+   "A": "possível, pois o rendimento máximo entre essas temperaturas é 60%.",
+   "B": "impossível, pois o rendimento máximo entre essas temperaturas é 40%.",
+   "C": "possível, pois é menor que 100%.",
+   "D": "impossível, pois nenhuma máquina passa de 25%.",
+   "E": "possível, desde que ela não rejeite calor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Carnot: \\(1 - \\tfrac{300}{500}\\).\n\n- **A:** 60% é a razão \\(\\tfrac{300}{500}\\), e não o rendimento.\n- **C:** O limite é o de Carnot, e não 100%.\n- **D:** O limite depende das temperaturas.\n- **E:** Toda máquina térmica rejeita calor.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0008",
+  "topico": "PEFIS-20",
+  "enunciado": "Um gás, a pressão constante de \\(1{,}5 \\times 10^5\\) Pa, expande-se de 0,02 m³ para 0,06 m³. O trabalho realizado é",
+  "alternativas": {
+   "A": "9.000 J",
+   "B": "−6.000 J",
+   "C": "6.000 J",
+   "D": "3.000 J",
+   "E": "12.000 J"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tau = p \\cdot \\Delta V = 1{,}5 \\times 10^5 \\cdot 0{,}04\\).\n\n- **A:** Usou o volume final.\n- **B:** Na expansão, o trabalho do gás é positivo.\n- **D:** Usou o volume inicial.\n- **E:** Somou os volumes.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0009",
+  "topico": "PEFIS-20",
+  "enunciado": "Para usar a equação geral dos gases, a temperatura deve estar em",
+  "alternativas": {
+   "A": "grau Celsius, sempre.",
+   "B": "kelvin, só quando a pressão é constante.",
+   "C": "qualquer escala, desde que a mesma dos dois lados.",
+   "D": "grau Fahrenheit, sempre.",
+   "E": "kelvin, sempre."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As proporções valem para a temperatura **absoluta**.\n\n- **A:** Daria proporções erradas.\n- **B:** Vale em todos os casos.\n- **C:** Isso vale para pressão e volume, e não para temperatura.\n- **D:** Daria proporções erradas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0010",
+  "topico": "PEFIS-20",
+  "enunciado": "Um recipiente de 41 L contém 5 mol de gás ideal a 27 °C. Com \\(R = 0{,}082\\) atm·L/(mol·K), a pressão é",
+  "alternativas": {
+   "A": "0,27 atm",
+   "B": "123 atm",
+   "C": "15 atm",
+   "D": "3 atm",
+   "E": "0,6 atm"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(p = \\tfrac{5 \\cdot 0{,}082 \\cdot 300}{41} = \\tfrac{123}{41}\\).\n\n- **A:** Usou 27 no lugar de 300 K.\n- **B:** Esqueceu de dividir pelo volume.\n- **C:** Multiplicou por 5 mais uma vez.\n- **E:** Usou 1 mol.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0011",
+  "topico": "PEFIS-20",
+  "enunciado": "Uma lata de aerossol vazia não deve ser jogada no fogo porque",
+  "alternativas": {
+   "A": "o gás que resta esfria e implode a lata.",
+   "B": "o gás que resta aquece a volume constante, e a pressão aumenta.",
+   "C": "a pressão diminui, e o ar entra na lata.",
+   "D": "o metal funde antes que o gás aqueça.",
+   "E": "o volume da lata diminui com o calor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A lata pode explodir.\n\n- **A:** O fogo aquece.\n- **C:** A pressão aumenta.\n- **D:** O perigo é a pressão.\n- **E:** O metal dilata.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0012",
+  "topico": "PEFIS-20",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Em uma transformação isotérmica de gás ideal, a energia interna não varia.\n\nII. Deixar a porta da geladeira aberta esfria a cozinha.\n\nIII. Em um ciclo completo, a variação da energia interna é nula.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I**: a energia interna do gás ideal depende só da temperatura. **II** está errada: ela rejeita atrás mais calor do que retira de dentro. **III**: o gás volta ao estado inicial.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

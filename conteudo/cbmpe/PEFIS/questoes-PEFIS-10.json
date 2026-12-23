@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-10-0001",
+  "topico": "PEFIS-10",
+  "enunciado": "A energia cinética de um corpo de 4 kg a 5 m/s é",
+  "alternativas": {
+   "A": "50 J",
+   "B": "20 J",
+   "C": "100 J",
+   "D": "10 J",
+   "E": "40 J"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac{4 \\cdot 25}{2}\\).\n\n- **B:** É a quantidade de movimento, em kg·m/s.\n- **C:** Esqueceu de dividir por 2.\n- **D:** Não elevou a velocidade ao quadrado.\n- **E:** Elevou ao quadrado a massa, em vez da velocidade.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0002",
+  "topico": "PEFIS-10",
+  "enunciado": "Se a velocidade de um caminhão triplica, sua energia cinética fica multiplicada por",
+  "alternativas": {
+   "A": "1,5",
+   "B": "3",
+   "C": "9",
+   "D": "27",
+   "E": "6"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A energia varia com o quadrado da velocidade.\n\n- **A:** Dividiu 3 por 2.\n- **B:** Seria a quantidade de movimento.\n- **D:** Usou o cubo.\n- **E:** Multiplicou 3 por 2.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0003",
+  "topico": "PEFIS-10",
+  "enunciado": "Um carrinho parte do repouso de uma altura de 3,2 m e desce uma rampa sem atrito. Com \\(g = 10\\) m/s², sua velocidade na base é",
+  "alternativas": {
+   "A": "depende da massa",
+   "B": "32 m/s",
+   "C": "64 m/s",
+   "D": "5,7 m/s",
+   "E": "8 m/s"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(v = \\sqrt{2gh} = \\sqrt{64}\\).\n\n- **A:** A massa se cancela.\n- **B:** Usou \\(g \\cdot h\\).\n- **C:** Esqueceu de tirar a raiz.\n- **D:** Esqueceu o 2: \\(\\sqrt{32}\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0004",
+  "topico": "PEFIS-10",
+  "enunciado": "Um corpo de 3 kg é solto de 10 m de altura e chega ao solo a 12 m/s. A energia dissipada pela resistência do ar, com \\(g = 10\\) m/s², foi de",
+  "alternativas": {
+   "A": "300 J",
+   "B": "516 J",
+   "C": "0",
+   "D": "84 J",
+   "E": "216 J"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Inicial: 300 J. Final: \\(\\tfrac{3 \\cdot 144}{2} = 216\\) J.\n\n- **A:** É a energia inicial.\n- **B:** Somou as energias.\n- **C:** Só sem resistência do ar.\n- **E:** É a energia cinética final.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0005",
+  "topico": "PEFIS-10",
+  "enunciado": "Uma mola de constante 800 N/m é comprimida em 10 cm. A energia armazenada é",
+  "alternativas": {
+   "A": "40.000 J",
+   "B": "4 J",
+   "C": "40 J",
+   "D": "80 J",
+   "E": "8 J"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac{800 \\cdot 0{,}1^2}{2}\\).\n\n- **A:** Usou 10 no lugar de 0,1 m.\n- **C:** Não elevou a deformação ao quadrado.\n- **D:** É a força, em newtons.\n- **E:** Esqueceu de dividir por 2.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0006",
+  "topico": "PEFIS-10",
+  "enunciado": "Em um sistema com atrito, é correto afirmar que",
+  "alternativas": {
+   "A": "a energia mecânica e a energia total se conservam.",
+   "B": "a energia potencial não muda durante a descida.",
+   "C": "a energia mecânica diminui, e a energia total se conserva.",
+   "D": "a energia mecânica aumenta por causa do calor.",
+   "E": "a energia total diminui, pois parte dela é destruída."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Parte da mecânica vira calor.\n\n- **A:** O atrito dissipa energia mecânica.\n- **B:** Ela diminui com a altura.\n- **D:** O calor vem **da** energia mecânica.\n- **E:** Energia não é destruída.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0007",
+  "topico": "PEFIS-10",
+  "enunciado": "Um bloco de 2 kg, a 6 m/s, atinge uma mola de constante 200 N/m em piso sem atrito. A compressão máxima da mola é",
+  "alternativas": {
+   "A": "0,36 m",
+   "B": "6 m",
+   "C": "0,42 m",
+   "D": "0,06 m",
+   "E": "0,6 m"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{2 \\cdot 36}{2} = \\tfrac{200x^2}{2}\\), então \\(x^2 = 0{,}36\\).\n\n- **A:** Esqueceu de tirar a raiz.\n- **B:** Errou uma casa.\n- **C:** Esqueceu um dos fatores \\(\\tfrac12\\).\n- **D:** Igualou \\(mv\\) a \\(kx\\), grandezas diferentes.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0008",
+  "topico": "PEFIS-10",
+  "enunciado": "Uma pedra de 1 kg é lançada para cima com 20 m/s. Com \\(g = 10\\) m/s² e sem resistência do ar, na altura de 15 m, sua velocidade é",
+  "alternativas": {
+   "A": "5 m/s",
+   "B": "50 m/s",
+   "C": "0",
+   "D": "10 m/s",
+   "E": "20 m/s"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(200 = 150 + \\tfrac{v^2}{2}\\), e \\(v^2 = 100\\).\n\n- **A:** Subtraiu 15 de 20.\n- **B:** É a energia cinética, em joules, nesse ponto.\n- **C:** Só na altura máxima, 20 m.\n- **E:** É a velocidade inicial.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0009",
+  "topico": "PEFIS-10",
+  "enunciado": "Em um pêndulo que oscila sem atrito, no ponto mais **baixo** da trajetória,",
+  "alternativas": {
+   "A": "a energia cinética é máxima, e a potencial é mínima.",
+   "B": "a energia cinética é mínima, e a potencial é máxima.",
+   "C": "a energia mecânica é máxima.",
+   "D": "as energias cinética e potencial são nulas.",
+   "E": "a velocidade é nula."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Toda a diferença de altura virou velocidade.\n\n- **B:** Isso ocorre nos extremos.\n- **C:** A energia mecânica é a mesma em todos os pontos.\n- **D:** A velocidade é máxima.\n- **E:** É nula nos extremos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0010",
+  "topico": "PEFIS-10",
+  "enunciado": "Na usina hidrelétrica, a sequência principal de transformações de energia é",
+  "alternativas": {
+   "A": "térmica → cinética → elétrica.",
+   "B": "potencial gravitacional → cinética → elétrica.",
+   "C": "elétrica → cinética → potencial gravitacional.",
+   "D": "cinética → potencial gravitacional → elétrica.",
+   "E": "química → térmica → elétrica."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A água cai, move a turbina, e o gerador produz eletricidade.\n\n- **A:** É o caso da termelétrica.\n- **C:** É o caso da bomba d'água.\n- **D:** A água parte da altura.\n- **E:** Começa pela queima de combustível.",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0011",
+  "topico": "PEFIS-10",
+  "enunciado": "Um esquiador de 60 kg parte do repouso, desce 20 m de altura e chega à base com energia cinética de 9.000 J. Com \\(g = 10\\) m/s², a porcentagem da energia inicial que foi dissipada é",
+  "alternativas": {
+   "A": "33%",
+   "B": "0%",
+   "C": "25%",
+   "D": "30%",
+   "E": "75%"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Inicial: 12.000 J. Dissipados: 3.000 J.\n\n- **A:** Dividiu 3.000 por 9.000.\n- **B:** Houve perda de 3.000 J.\n- **D:** Confundiu 3.000 J com porcentagem.\n- **E:** É a parte que restou.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0012",
+  "topico": "PEFIS-10",
+  "enunciado": "Um corpo desce uma montanha-russa sem atrito. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A velocidade na base depende da massa do corpo.\n\nII. A velocidade na base depende da altura inicial.\n\nIII. A velocidade na base depende do formato do trilho.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(v = \\sqrt{2gh}\\): só a altura (e \\(g\\)) importa. A massa se cancela, e o peso é força conservativa: o caminho não influencia. O formato muda o **tempo** de descida.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

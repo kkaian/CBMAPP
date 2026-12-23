@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-05-0001",
+  "topico": "PEFIS-05",
+  "enunciado": "Uma força resultante de 60 N age sobre um corpo de 15 kg. A aceleração é",
+  "alternativas": {
+   "A": "0,25 m/s²",
+   "B": "6 m/s²",
+   "C": "45 m/s²",
+   "D": "900 m/s²",
+   "E": "4 m/s²"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(a = \\tfrac{F}{m}\\).\n\n- **A:** Inverteu a divisão.\n- **B:** Usou massa de 10 kg.\n- **C:** Subtraiu.\n- **D:** Multiplicou em vez de dividir.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0002",
+  "topico": "PEFIS-05",
+  "enunciado": "Um caminhão se desloca em linha reta com velocidade constante. A força resultante sobre ele é",
+  "alternativas": {
+   "A": "nula.",
+   "B": "igual à força do motor.",
+   "C": "contrária ao movimento.",
+   "D": "dirigida para a frente, com valor constante.",
+   "E": "igual ao peso."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sem aceleração, a resultante é zero: 1ª e 2ª leis de Newton.\n\n- **B:** A força do motor é equilibrada pelas resistências.\n- **C:** O caminhão estaria freando.\n- **D:** Resultante constante produziria aceleração.\n- **E:** O peso é equilibrado pela normal.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0003",
+  "topico": "PEFIS-05",
+  "enunciado": "Um livro está em repouso sobre uma mesa. A **reação** ao peso do livro, segundo a 3ª lei de Newton, é a força que",
+  "alternativas": {
+   "A": "o livro exerce sobre a mesa.",
+   "B": "a mesa exerce sobre o livro.",
+   "C": "o livro exerce sobre a Terra.",
+   "D": "a Terra exerce sobre a mesa.",
+   "E": "o ar exerce sobre o livro."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O peso é a atração da Terra sobre o livro. A reação age na Terra.\n\n- **A:** É a reação da normal.\n- **B:** É a normal. Age no mesmo corpo que o peso: não formam um par.\n- **D:** É o peso da mesa.\n- **E:** Não tem relação com o peso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0004",
+  "topico": "PEFIS-05",
+  "enunciado": "Um bloco de 10 kg é puxado na horizontal com 50 N. O coeficiente de atrito cinético é 0,3, e \\(g = 10\\) m/s². A aceleração do bloco é",
+  "alternativas": {
+   "A": "8 m/s²",
+   "B": "2 m/s²",
+   "C": "4,7 m/s²",
+   "D": "3 m/s²",
+   "E": "5 m/s²"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Atrito: \\(0{,}3 \\cdot 100 = 30\\) N. \\(\\tfrac{50 - 30}{10}\\).\n\n- **A:** Somou o atrito.\n- **C:** Calculou o atrito com a massa, em vez do peso.\n- **D:** Dividiu o atrito pela massa.\n- **E:** Esqueceu o atrito.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0005",
+  "topico": "PEFIS-05",
+  "enunciado": "Uma pessoa de 70 kg está sobre uma balança em um elevador que **sobe acelerando** a 2 m/s². Com \\(g = 10\\) m/s², a força indicada pela balança é",
+  "alternativas": {
+   "A": "560 N",
+   "B": "700 N",
+   "C": "840 N",
+   "D": "72 N",
+   "E": "140 N"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(N - P = ma\\): \\(N = 70 \\cdot (10 + 2)\\).\n\n- **A:** Seria com aceleração para baixo.\n- **B:** É o peso, indicado com elevador parado ou em MRU.\n- **D:** Somou a aceleração à massa.\n- **E:** É só o produto \\(ma\\).",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0006",
+  "topico": "PEFIS-05",
+  "enunciado": "Um carro faz uma curva plana de raio 40 m. O coeficiente de atrito entre os pneus e a pista é 0,4, e \\(g = 10\\) m/s². A maior velocidade para não derrapar é",
+  "alternativas": {
+   "A": "\\(4\\sqrt{10}\\) m/s",
+   "B": "16 m/s",
+   "C": "160 m/s",
+   "D": "4 m/s",
+   "E": "20 m/s"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\mu g = \\tfrac{v^2}{R}\\): \\(v = \\sqrt{0{,}4 \\cdot 10 \\cdot 40} = \\sqrt{160}\\).\n\n- **B:** Multiplicou só 0,4 por 40.\n- **C:** Esqueceu de tirar a raiz.\n- **D:** Usou só \\(\\mu g\\).\n- **E:** Ignorou o coeficiente de atrito: \\(\\sqrt{400}\\).",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0007",
+  "topico": "PEFIS-05",
+  "enunciado": "Um ônibus freia bruscamente, e os passageiros em pé são lançados para a frente. Para um observador **parado na calçada**,",
+  "alternativas": {
+   "A": "a força centrífuga age sobre os passageiros.",
+   "B": "a reação do freio age sobre os passageiros.",
+   "C": "uma força real empurra os passageiros para a frente.",
+   "D": "os passageiros aceleram mais que o ônibus.",
+   "E": "os passageiros tendem a manter a velocidade que tinham."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É a inércia. Nenhuma força os empurra para a frente.\n\n- **A:** Não há curva, e a centrífuga também é fictícia.\n- **B:** O freio age nas rodas.\n- **C:** Essa \"força\" é fictícia: só aparece no referencial do ônibus.\n- **D:** Quem muda de velocidade é o ônibus.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0008",
+  "topico": "PEFIS-05",
+  "enunciado": "Dois blocos, A de 4 kg e B de 6 kg, ligados por um fio, são puxados sobre um piso sem atrito por uma força horizontal de 40 N aplicada em B. A tração no fio é",
+  "alternativas": {
+   "A": "20 N",
+   "B": "10 N",
+   "C": "24 N",
+   "D": "16 N",
+   "E": "40 N"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(a = \\tfrac{40}{10} = 4\\) m/s². O fio puxa só A: \\(4 \\cdot 4\\).\n\n- **A:** Dividiu a força ao meio.\n- **B:** Dividiu 40 por 4.\n- **C:** É a resultante sobre B.\n- **E:** É a força aplicada no conjunto.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0009",
+  "topico": "PEFIS-05",
+  "enunciado": "A massa e o peso de um astronauta, ao ir da Terra para a Lua,",
+  "alternativas": {
+   "A": "os dois diminuem.",
+   "B": "a massa não muda, e o peso diminui.",
+   "C": "a massa diminui, e o peso não muda.",
+   "D": "os dois permanecem iguais.",
+   "E": "a massa não muda, e o peso aumenta."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A massa é do corpo. O peso depende da gravidade, menor na Lua.\n\n- **A:** A massa não depende do lugar.\n- **C:** Está invertido.\n- **D:** O peso muda com \\(g\\).\n- **E:** A gravidade da Lua é menor.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0010",
+  "topico": "PEFIS-05",
+  "enunciado": "Um bloco desce um plano inclinado de 30°, sem atrito. Com \\(g = 10\\) m/s², sua aceleração é",
+  "alternativas": {
+   "A": "5 m/s²",
+   "B": "\\(5\\sqrt3\\) m/s²",
+   "C": "depende da massa do bloco",
+   "D": "3 m/s²",
+   "E": "10 m/s²"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(a = g \\operatorname{sen} 30°\\), qualquer que seja a massa.\n\n- **B:** Usou o cosseno.\n- **C:** A massa se cancela.\n- **D:** Dividiu 30 por 10.\n- **E:** Seria em queda livre.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0011",
+  "topico": "PEFIS-05",
+  "enunciado": "Um carro de 1.200 kg passa pelo ponto mais **alto** de uma lombada de raio 20 m, a 10 m/s. Com \\(g = 10\\) m/s², a força normal sobre ele é",
+  "alternativas": {
+   "A": "12.000 N",
+   "B": "6.000 N",
+   "C": "0",
+   "D": "18.000 N",
+   "E": "600 N"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(P - N = \\tfrac{mv^2}{R}\\): \\(12.000 - 6.000\\).\n\n- **A:** É o peso, sem descontar a centrípeta.\n- **C:** O carro só perderia o contato a \\(\\sqrt{200} \\approx 14\\) m/s.\n- **D:** Somou: seria no fundo de um **vale**.\n- **E:** Errou uma casa.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0012",
+  "topico": "PEFIS-05",
+  "enunciado": "Sobre a força de atrito, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Ao caminhar, o atrito do chão sobre o pé aponta para a frente.\n\nII. O atrito estático tem sempre o valor máximo \\(\\mu_e N\\).\n\nIII. O coeficiente de atrito não tem unidade.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I**: o pé empurra o chão para trás, e o chão empurra o pé para a frente. **II** está errada: ele varia de zero até o máximo, conforme a força aplicada. **III**: é a razão entre duas forças.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

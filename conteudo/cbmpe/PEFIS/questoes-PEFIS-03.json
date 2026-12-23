@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-03-0001",
+  "topico": "PEFIS-03",
+  "enunciado": "Uma viatura percorre 24 km em 20 minutos. Sua velocidade média é de",
+  "alternativas": {
+   "A": "48 km/h",
+   "B": "120 km/h",
+   "C": "72 km/h",
+   "D": "1,2 km/h",
+   "E": "80 km/h"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 20 min = \\(\\tfrac13\\) h. \\(24 \\div \\tfrac13 = 72\\).\n\n- **A:** Usou meia hora.\n- **B:** Usou 0,2 h.\n- **D:** Dividiu por 20 e trocou a unidade: seria 1,2 km por **minuto**.\n- **E:** Usou 18 minutos.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0002",
+  "topico": "PEFIS-03",
+  "enunciado": "Um caminhão a 72 km/h freia com desaceleração constante de 4 m/s². A distância percorrida até parar é",
+  "alternativas": {
+   "A": "648 m",
+   "B": "50 m",
+   "C": "25 m",
+   "D": "5 m",
+   "E": "100 m"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 72 km/h = 20 m/s. \\(0 = 400 - 8d\\).\n\n- **A:** Não converteu a velocidade para m/s.\n- **C:** Dividiu por 2 mais uma vez.\n- **D:** É o **tempo** de frenagem, em segundos.\n- **E:** Esqueceu o 2 da equação de Torricelli.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0003",
+  "topico": "PEFIS-03",
+  "enunciado": "A 90 km/h, um motorista leva 0,8 s para reagir e, depois, freia com 5 m/s². A distância total até parar é",
+  "alternativas": {
+   "A": "82,5 m",
+   "B": "62,5 m",
+   "C": "20 m",
+   "D": "145 m",
+   "E": "42,5 m"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reação: \\(25 \\cdot 0{,}8 = 20\\) m. Frenagem: \\(\\tfrac{625}{10} = 62{,}5\\) m.\n\n- **B:** Esqueceu a reação.\n- **C:** É só a distância da reação.\n- **D:** Esqueceu o 2 da equação de Torricelli.\n- **E:** Subtraiu as distâncias.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0004",
+  "topico": "PEFIS-03",
+  "enunciado": "Uma pedra é solta do alto de um prédio e leva 3 s para chegar ao chão. Com \\(g = 10\\) m/s² e sem resistência do ar, a altura do prédio é",
+  "alternativas": {
+   "A": "15 m",
+   "B": "60 m",
+   "C": "90 m",
+   "D": "45 m",
+   "E": "30 m"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(h = \\tfrac{10 \\cdot 3^2}{2}\\).\n\n- **A:** Não elevou o tempo ao quadrado.\n- **B:** Multiplicou por 20.\n- **C:** Esqueceu de dividir por 2.\n- **E:** É a velocidade final, em m/s.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0005",
+  "topico": "PEFIS-03",
+  "enunciado": "Um objeto é lançado verticalmente para cima. No ponto mais alto da trajetória, desprezando a resistência do ar,",
+  "alternativas": {
+   "A": "a velocidade é máxima, e a aceleração é nula.",
+   "B": "a velocidade é nula, e a aceleração vale \\(g\\).",
+   "C": "a velocidade é nula, e a aceleração aponta para cima.",
+   "D": "a força peso é nula.",
+   "E": "a velocidade e a aceleração são nulas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A gravidade age o tempo todo: por isso ele volta.\n\n- **A:** A velocidade é máxima no lançamento e na volta ao solo.\n- **C:** A aceleração aponta sempre para baixo.\n- **D:** O peso não muda durante o movimento.\n- **E:** Se a aceleração fosse nula, ele ficaria parado no ar.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0006",
+  "topico": "PEFIS-03",
+  "enunciado": "Uma ambulância percorre a primeira metade de um trajeto a 60 km/h e a segunda metade a 90 km/h. A velocidade média no trajeto todo é",
+  "alternativas": {
+   "A": "70 km/h",
+   "B": "150 km/h",
+   "C": "75 km/h",
+   "D": "80 km/h",
+   "E": "72 km/h"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Distâncias iguais: \\(\\tfrac{2 \\cdot 60 \\cdot 90}{60 + 90}\\).\n\n- **A:** Não corresponde à razão entre a distância e o tempo.\n- **B:** Somou as velocidades.\n- **C:** É a média aritmética, que só vale para **tempos** iguais.\n- **D:** Deu peso maior ao trecho rápido.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0007",
+  "topico": "PEFIS-03",
+  "enunciado": "A posição de um móvel, em metros, é \\(s = 10 + 6t - t^2\\), com \\(t\\) em segundos. Ele inverte o sentido do movimento no instante",
+  "alternativas": {
+   "A": "2 s",
+   "B": "19 s",
+   "C": "3 s",
+   "D": "6 s",
+   "E": "10 s"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(v = 6 - 2t = 0\\).\n\n- **A:** É o módulo da aceleração.\n- **B:** É a posição, em metros, no instante da inversão.\n- **D:** Usou aceleração de 1 m/s².\n- **E:** É a posição inicial.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0008",
+  "topico": "PEFIS-03",
+  "enunciado": "No gráfico da velocidade em função do tempo, a área sob a linha representa",
+  "alternativas": {
+   "A": "a força.",
+   "B": "a velocidade média.",
+   "C": "a posição inicial.",
+   "D": "o deslocamento.",
+   "E": "a aceleração."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Velocidade × tempo.\n\n- **A:** O gráfico não envolve massa.\n- **B:** É o deslocamento dividido pelo tempo.\n- **C:** O gráfico não informa a posição inicial.\n- **E:** É a **inclinação** da linha.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0009",
+  "topico": "PEFIS-03",
+  "enunciado": "Dois carros partem ao mesmo tempo, um ao encontro do outro, de cidades a 210 km de distância, com velocidades constantes de 60 km/h e 80 km/h. É correto afirmar que",
+  "alternativas": {
+   "A": "o mais lento percorre 90 km até o encontro.",
+   "B": "o encontro ocorre a 100 km do ponto de partida do mais rápido.",
+   "C": "o mais rápido percorre 90 km até o encontro.",
+   "D": "eles se encontram após 3,5 horas.",
+   "E": "eles se encontram após 2 horas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Velocidade relativa: 140 km/h. Tempo: 1,5 h. \\(60 \\cdot 1{,}5 = 90\\).\n\n- **B:** Ocorre a 120 km.\n- **C:** Percorre \\(80 \\cdot 1{,}5 = 120\\) km.\n- **D:** Seria o tempo do mais lento para fazer todo o caminho.\n- **E:** O tempo é \\(210 \\div 140 = 1{,}5\\) h.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0010",
+  "topico": "PEFIS-03",
+  "enunciado": "Uma bola é lançada para cima a 30 m/s. Com \\(g = 10\\) m/s², a altura que ela atinge e o tempo total até voltar ao ponto de lançamento são, respectivamente,",
+  "alternativas": {
+   "A": "45 m e 3 s.",
+   "B": "45 m e 6 s.",
+   "C": "90 m e 6 s.",
+   "D": "90 m e 3 s.",
+   "E": "30 m e 6 s."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(h = \\tfrac{30^2}{20}\\). Subida: 3 s; ida e volta: 6 s.\n\n- **A:** 3 s é só a subida.\n- **C:** Esqueceu o 2 na altura.\n- **D:** Errou a altura e o tempo.\n- **E:** Confundiu a velocidade com a altura.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0011",
+  "topico": "PEFIS-03",
+  "enunciado": "Um trem de 150 m, a 20 m/s constantes, leva 30 s para atravessar completamente uma ponte. O comprimento da ponte é",
+  "alternativas": {
+   "A": "300 m",
+   "B": "600 m",
+   "C": "750 m",
+   "D": "150 m",
+   "E": "450 m"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O trem anda \\(20 \\cdot 30 = 600\\) m, que é a ponte mais o próprio trem.\n\n- **A:** Descontou o trem duas vezes.\n- **B:** Esqueceu de descontar o trem.\n- **C:** Somou o comprimento do trem.\n- **D:** É o comprimento do trem.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0012",
+  "topico": "PEFIS-03",
+  "enunciado": "Duas esferas, uma de 1 kg e outra de 5 kg, são soltas juntas da mesma altura, sem resistência do ar. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Chegam ao solo ao mesmo tempo.\n\nII. Têm a mesma velocidade ao chegar ao solo.\n\nIII. A mais pesada tem maior aceleração.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas II e III.",
+   "D": "I, II e III.",
+   "E": "Apenas I e II."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A aceleração é \\(g\\) para as duas, qualquer que seja a massa: **I** e **II** estão certas, e **III**, errada. A força é maior na mais pesada, mas a massa também é.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

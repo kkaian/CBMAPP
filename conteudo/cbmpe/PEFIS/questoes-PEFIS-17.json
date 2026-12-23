@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-17-0001",
+  "topico": "PEFIS-17",
+  "enunciado": "Em relação aos conceitos de calor e temperatura, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Temperatura e calor são nomes da mesma grandeza.",
+   "B": "Calor é a quantidade de energia que um corpo possui.",
+   "C": "Dois corpos em equilíbrio térmico têm a mesma energia térmica.",
+   "D": "Calor é energia em trânsito, por causa de uma diferença de temperatura.",
+   "E": "O calor passa espontaneamente do corpo frio para o quente."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Só se fala em calor enquanto a energia passa de um corpo a outro.\n\n- **A:** Temperatura mede a agitação média; calor é energia transferida.\n- **B:** O corpo possui energia **térmica** (interna).\n- **C:** Têm a mesma **temperatura**.\n- **E:** Passa do quente para o frio.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0002",
+  "topico": "PEFIS-17",
+  "enunciado": "A temperatura de 95 °F corresponde, em graus Celsius, a",
+  "alternativas": {
+   "A": "52,8 °C",
+   "B": "31,5 °C",
+   "C": "35 °C",
+   "D": "63 °C",
+   "E": "203 °C"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tfrac{5 \\cdot (95 - 32)}{9} = 5 \\cdot 7\\).\n\n- **A:** Multiplicou por \\(\\tfrac59\\) sem subtrair 32.\n- **B:** Dividiu 63 por 2.\n- **D:** Só subtraiu 32.\n- **E:** Fez a conversão inversa.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0003",
+  "topico": "PEFIS-17",
+  "enunciado": "A quantidade de calor necessária para aquecer 500 g de água de 20 °C a 60 °C, com \\(c = 1\\) cal/(g·°C), é",
+  "alternativas": {
+   "A": "10 kcal",
+   "B": "20 kcal",
+   "C": "2 kcal",
+   "D": "30 kcal",
+   "E": "40 kcal"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(500 \\cdot 1 \\cdot 40 = 20.000\\) cal.\n\n- **A:** Usou 20 °C.\n- **C:** Errou uma casa.\n- **D:** Usou 60 °C no lugar da variação.\n- **E:** Usou 1.000 g.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0004",
+  "topico": "PEFIS-17",
+  "enunciado": "Misturam-se 200 g de água a 80 °C com 300 g de água a 20 °C, em recipiente que não troca calor. A temperatura final é",
+  "alternativas": {
+   "A": "44 °C",
+   "B": "56 °C",
+   "C": "60 °C",
+   "D": "50 °C",
+   "E": "40 °C"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac{16.000 + 6.000}{500}\\).\n\n- **B:** Trocou as massas.\n- **C:** É a diferença entre as temperaturas.\n- **D:** É a média simples: só com massas iguais.\n- **E:** Não corresponde à média ponderada.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0005",
+  "topico": "PEFIS-17",
+  "enunciado": "Para transformar 100 g de gelo a 0 °C em água a 30 °C, com \\(L_f = 80\\) cal/g e \\(c = 1\\) cal/(g·°C), são necessárias",
+  "alternativas": {
+   "A": "5.000 cal",
+   "B": "11.000 cal",
+   "C": "24.000 cal",
+   "D": "8.000 cal",
+   "E": "3.000 cal"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Fusão: 8.000. Aquecimento: 3.000.\n\n- **A:** Subtraiu as parcelas.\n- **C:** Multiplicou \\(80 \\cdot 30 \\cdot 10\\).\n- **D:** Só a fusão.\n- **E:** Só o aquecimento.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0006",
+  "topico": "PEFIS-17",
+  "enunciado": "Em uma panela de pressão, os alimentos cozinham mais rápido porque a água",
+  "alternativas": {
+   "A": "tem calor específico menor.",
+   "B": "ferve a uma temperatura menor que 100 °C.",
+   "C": "ferve a uma temperatura maior que 100 °C.",
+   "D": "recebe mais calor do fogão.",
+   "E": "não ferve, pois a panela é fechada."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A pressão maior eleva o ponto de ebulição.\n\n- **A:** O calor específico não é o que muda.\n- **B:** Isso ocorre em grandes altitudes.\n- **D:** O fogão é o mesmo.\n- **E:** Ferve, mas a temperatura maior.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0007",
+  "topico": "PEFIS-17",
+  "enunciado": "Durante a ebulição da água pura, ao nível do mar e com pressão constante, a temperatura",
+  "alternativas": {
+   "A": "permanece constante, embora ela continue recebendo calor.",
+   "B": "aumenta, pois ela continua recebendo calor.",
+   "C": "aumenta até 212 °C.",
+   "D": "permanece constante, pois ela deixa de receber calor.",
+   "E": "diminui, pois o vapor leva energia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O calor é usado na mudança de estado (calor latente).\n\n- **B:** Só volta a aumentar quando toda a água vira vapor.\n- **C:** 212 é o valor em graus **Fahrenheit**.\n- **D:** Ela continua recebendo.\n- **E:** Mantém-se em 100 °C.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0008",
+  "topico": "PEFIS-17",
+  "enunciado": "Um jato lança 10 kg de água a 20 °C sobre um incêndio, e toda ela vira vapor a 100 °C. Com \\(c = 1\\) cal/(g·°C) e \\(L_v = 540\\) cal/g, o calor retirado do fogo é",
+  "alternativas": {
+   "A": "5.400 kcal",
+   "B": "620 kcal",
+   "C": "800 kcal",
+   "D": "6.400 kcal",
+   "E": "6.200 kcal"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Aquecimento: 800 kcal. Vaporização: 5.400 kcal.\n\n- **A:** Só a vaporização.\n- **B:** Errou uma casa.\n- **C:** Só o aquecimento.\n- **D:** Usou 100 °C no lugar da variação de 80 °C.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0009",
+  "topico": "PEFIS-17",
+  "enunciado": "Um corpo de 400 g recebe 2.000 cal e aquece de 25 °C a 75 °C, sem mudar de estado. Seu calor específico é",
+  "alternativas": {
+   "A": "10 cal/(g·°C)",
+   "B": "0,067 cal/(g·°C)",
+   "C": "5 cal/(g·°C)",
+   "D": "0,1 cal/(g·°C)",
+   "E": "40 cal/°C"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(c = \\tfrac{2.000}{400 \\cdot 50}\\).\n\n- **A:** Inverteu a divisão.\n- **B:** Usou 75 °C no lugar da variação.\n- **C:** Esqueceu a variação de temperatura.\n- **E:** É a **capacidade térmica** do corpo.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0010",
+  "topico": "PEFIS-17",
+  "enunciado": "A passagem direta do estado sólido para o gasoso, como a da naftalina, chama-se",
+  "alternativas": {
+   "A": "sublimação.",
+   "B": "solidificação.",
+   "C": "fusão.",
+   "D": "condensação.",
+   "E": "evaporação."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Não passa pelo líquido.\n\n- **B:** É líquido → sólido.\n- **C:** É sólido → líquido.\n- **D:** É gás → líquido.\n- **E:** É líquido → gás.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0011",
+  "topico": "PEFIS-17",
+  "enunciado": "O suor ajuda a resfriar o corpo principalmente porque",
+  "alternativas": {
+   "A": "é mais frio que o sangue.",
+   "B": "conduz o calor do ar para dentro do corpo.",
+   "C": "libera calor na pele ao evaporar.",
+   "D": "reflete a radiação do Sol.",
+   "E": "absorve calor da pele ao evaporar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A vaporização consome calor latente.\n\n- **A:** O que resfria é a evaporação.\n- **B:** Isso aqueceria.\n- **C:** A evaporação **absorve** calor.\n- **D:** Não é o efeito principal.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0012",
+  "topico": "PEFIS-17",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Uma variação de 20 °C equivale a uma variação de 20 K.\n\nII. Uma piscina e um copo, ambos com água a 25 °C, têm a mesma energia térmica.\n\nIII. Entre massas iguais, a substância de maior calor específico precisa de mais calor para a mesma variação de temperatura.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas II e III.",
+   "D": "I, II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I**: as duas escalas têm o mesmo \"tamanho\" de grau. **II** está errada: a temperatura é igual, mas a piscina tem muito mais partículas e mais energia. **III**: \\(Q = mc\\Delta T\\).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

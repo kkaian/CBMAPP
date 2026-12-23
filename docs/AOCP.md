@@ -26,5 +26,11 @@ Lido em quatro provas de 2023 enviadas pelo usuário: CBMPE Soldado, CBMPE 2º T
 - **Também caem aqui:** probabilidade com tabela de dupla entrada, urna com quantidade desconhecida, anagramas em porcentagem, taxa de juros com entrada e até reta perpendicular.
 - **Alternativas erradas:** recíproca e inversa juntas, "nenhum" no lugar de "algum não", conclusão possível tratada como certa, soma no lugar do produto.
 
+## Física
+- **"Assinale a alternativa correta"** com cinco conceitos vizinhos, um por alternativa (unidades do SI; empuxo, densidade e convecção juntos; calor e temperatura; ondas e óptica; Kepler e gravitação). É o formato mais comum.
+- **Contas em cenário da corporação:** drone por comandos (velocidade vetorial em três eixos), jato d'água com seno e cosseno dados e alvo mais alto que a saída, esferas que se tocam, campo de fio e espira, partícula em campo magnético por \(n\) voltas.
+- **Alternativas erradas:** nome trocado do fenômeno (condução × convecção), relação invertida (periélio × afélio, distância e força), unidade de uso comum no lugar da do SI, etapa intermediária da conta.
+- Há resposta literal (\(\mu_0\), \(i\), \(\pi\)) e com raiz: não aproximar.
+
 ## Outras matérias
 A preencher quando cada uma for produzida (as mesmas quatro provas trazem as demais matérias).

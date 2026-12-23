@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEFIS-21-0001",
+  "topico": "PEFIS-21",
+  "enunciado": "No ciclo da água, a formação das nuvens ocorre quando o vapor",
+  "alternativas": {
+   "A": "se condensa e absorve calor.",
+   "B": "sublima e absorve calor.",
+   "C": "evapora e libera calor.",
+   "D": "se condensa e libera calor.",
+   "E": "se funde e absorve calor."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Passa de gás a gotículas líquidas, liberando calor latente.\n\n- **A:** A condensação **libera** calor.\n- **B:** Sublimação é entre sólido e gás.\n- **C:** A evaporação é a etapa anterior e absorve calor.\n- **E:** Fusão é sólido → líquido.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0002",
+  "topico": "PEFIS-21",
+  "enunciado": "As nuvens são formadas por",
+  "alternativas": {
+   "A": "fumaça das cidades.",
+   "B": "vapor d'água, apenas.",
+   "C": "ar quente e seco.",
+   "D": "oxigênio e hidrogênio separados.",
+   "E": "gotículas de água líquida ou cristais de gelo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O vapor d'água é invisível.\n\n- **A:** Partículas ajudam a formar as gotas, mas não são a nuvem.\n- **B:** O vapor não é visível.\n- **C:** É preciso umidade.\n- **D:** A água não se decompõe no ciclo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0003",
+  "topico": "PEFIS-21",
+  "enunciado": "Durante o **dia**, na praia, a brisa sopra do mar para a terra porque",
+  "alternativas": {
+   "A": "a terra se aquece mais rápido, e o ar sobre ela sobe.",
+   "B": "o mar se aquece mais rápido, e o ar sobre ele sobe.",
+   "C": "o ar frio sobe, e o quente desce.",
+   "D": "a pressão sobre a terra é maior que sobre o mar.",
+   "E": "a terra tem calor específico maior que o da água."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A água tem calor específico maior e esquenta devagar. O ar do mar ocupa o lugar do que subiu.\n\n- **B:** Durante o dia, a terra é que está mais quente.\n- **C:** O quente sobe.\n- **D:** Sobre a terra quente, a pressão é menor.\n- **E:** O da água é maior.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0004",
+  "topico": "PEFIS-21",
+  "enunciado": "Em relação ao efeito estufa, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Ocorre porque os gases retêm a radiação ultravioleta.",
+   "B": "É um fenômeno natural, que mantém a Terra em temperatura adequada à vida.",
+   "C": "É provocado pelo buraco na camada de ozônio.",
+   "D": "É causado só pela ação humana.",
+   "E": "Deixaria de existir sem a queima de combustíveis."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O problema é a sua **intensificação** por emissões humanas.\n\n- **A:** Retêm, sobretudo, **infravermelho** emitido pela superfície.\n- **C:** São problemas diferentes.\n- **D:** Existe naturalmente. As emissões o intensificam.\n- **E:** O vapor d'água e o CO₂ naturais o manteriam.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0005",
+  "topico": "PEFIS-21",
+  "enunciado": "Um copo com água gelada fica molhado por fora em dia úmido. A água na parte externa vem",
+  "alternativas": {
+   "A": "do gelo, que evapora e volta.",
+   "B": "do vapor do ar, que se condensa no copo frio.",
+   "C": "da transpiração do vidro.",
+   "D": "do interior, que atravessa o vidro.",
+   "E": "da fusão do vidro."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É o mesmo processo do orvalho.\n\n- **A:** A quantidade viria do ar, e não do gelo.\n- **C:** O vidro não transpira.\n- **D:** O vidro não é poroso.\n- **E:** O vidro não se funde.",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0006",
+  "topico": "PEFIS-21",
+  "enunciado": "Um observador vê um relâmpago e ouve o trovão 6 s depois. Com a velocidade do som de 340 m/s, a descarga ocorreu a, aproximadamente,",
+  "alternativas": {
+   "A": "57 m",
+   "B": "6 km",
+   "C": "1 km",
+   "D": "1.800.000 km",
+   "E": "2 km"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(340 \\cdot 6 = 2.040\\) m. A luz chega quase no mesmo instante.\n\n- **A:** Dividiu a velocidade pelo tempo.\n- **B:** Usou 1 km por segundo.\n- **C:** Dividiu por 2, como no eco.\n- **D:** Usou a velocidade da luz.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0007",
+  "topico": "PEFIS-21",
+  "enunciado": "A geada se forma quando",
+  "alternativas": {
+   "A": "a chuva congela dentro da nuvem.",
+   "B": "a neve cai da nuvem e se deposita no solo.",
+   "C": "o vapor vira líquido sobre superfícies quentes.",
+   "D": "o vapor do ar vira gelo diretamente sobre superfícies abaixo de 0 °C.",
+   "E": "o orvalho evapora ao nascer do Sol."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É a passagem de gás a sólido.\n\n- **A:** Isso é granizo.\n- **B:** Isso é queda de neve.\n- **C:** O orvalho se forma em superfícies **frias**.\n- **E:** Isso é evaporação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0008",
+  "topico": "PEFIS-21",
+  "enunciado": "Cidades do litoral têm, em geral, menor diferença entre as temperaturas do dia e da noite do que cidades do interior. Isso se deve, principalmente,",
+  "alternativas": {
+   "A": "ao alto calor específico da água.",
+   "B": "ao baixo calor específico da água.",
+   "C": "à menor pressão atmosférica do litoral.",
+   "D": "à cor clara da areia.",
+   "E": "ao sal da água, que produz calor."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O mar esquenta e esfria devagar e regula a temperatura do entorno.\n\n- **B:** O da água é alto.\n- **C:** No nível do mar, a pressão é maior.\n- **D:** O efeito principal é o da água.\n- **E:** O sal não gera calor.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0009",
+  "topico": "PEFIS-21",
+  "enunciado": "Na inversão térmica, a poluição fica concentrada perto do solo porque",
+  "alternativas": {
+   "A": "uma camada de ar frio fica sobre a de ar quente e impede a convecção.",
+   "B": "o ar quente do solo sobe muito rápido.",
+   "C": "uma camada de ar quente fica sobre a de ar frio e impede a convecção.",
+   "D": "o vento forte prende os poluentes.",
+   "E": "a chuva empurra os poluentes para baixo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O ar frio, mais denso, não sobe.\n\n- **A:** Essa é a situação normal, em que o ar circula.\n- **B:** Isso dispersaria os poluentes.\n- **D:** O vento os dispersa.\n- **E:** A chuva limpa o ar.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0010",
+  "topico": "PEFIS-21",
+  "enunciado": "A luz solar que atinge uma placa fotovoltaica produz corrente elétrica. Para que um metal emita elétrons ao ser iluminado (efeito fotoelétrico), é necessário que a luz tenha",
+  "alternativas": {
+   "A": "intensidade mínima, qualquer que seja a frequência.",
+   "B": "frequência mínima, própria do metal.",
+   "C": "velocidade maior que a da luz comum.",
+   "D": "comprimento de onda maior que o da luz vermelha.",
+   "E": "temperatura maior que a do metal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A energia de cada fóton depende da frequência: abaixo do mínimo, não há emissão.\n\n- **A:** Luz intensa de baixa frequência não arranca elétrons.\n- **C:** Toda luz tem a mesma velocidade no vácuo.\n- **D:** Comprimento maior é frequência **menor**.\n- **E:** A luz não precisa aquecer o metal.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0011",
+  "topico": "PEFIS-21",
+  "enunciado": "Em dias de umidade relativa muito baixa, aumenta o risco de queimadas porque",
+  "alternativas": {
+   "A": "o ar seco tem mais oxigênio.",
+   "B": "a água do solo entra em combustão.",
+   "C": "o ar seco é inflamável.",
+   "D": "a temperatura cai muito.",
+   "E": "a vegetação perde água e fica mais fácil de queimar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O material seco precisa de menos calor para pegar fogo.\n\n- **A:** A proporção de oxigênio praticamente não muda.\n- **B:** A água não queima.\n- **C:** O ar não é combustível.\n- **D:** Baixa umidade costuma vir com calor durante o dia.",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0012",
+  "topico": "PEFIS-21",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A evaporação da água dos rios e mares absorve energia do Sol.\n\nII. A diminuição da camada de ozônio aumenta a chegada de radiação ultravioleta à superfície.\n\nIII. O trovão é causado pelo choque entre duas nuvens.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: é a etapa que move o ciclo da água. **II**: o ozônio filtra o ultravioleta. **III** está errada: o trovão vem da expansão brusca do ar aquecido pela descarga elétrica.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
