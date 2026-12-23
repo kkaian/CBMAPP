@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-03-0001",
+  "topico": "PEDCO-03",
+  "enunciado": "O remédio constitucional que protege a liberdade de locomoção é o",
+  "alternativas": {
+   "A": "habeas data.",
+   "B": "mandado de injunção.",
+   "C": "mandado de segurança.",
+   "D": "direito de certidão.",
+   "E": "habeas corpus."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cabe contra violência ou ameaça ao direito de ir e vir.\n\n- **A:** Protege informações sobre a própria pessoa.\n- **B:** Supre falta de norma.\n- **C:** É residual.\n- **D:** Serve para obter documentos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0002",
+  "topico": "PEDCO-03",
+  "enunciado": "Um candidato foi eliminado do concurso por critério não previsto no edital e tem todos os documentos que provam isso. A ação adequada é",
+  "alternativas": {
+   "A": "o habeas corpus.",
+   "B": "a ação popular.",
+   "C": "o mandado de segurança.",
+   "D": "o habeas data.",
+   "E": "o mandado de injunção."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Há direito líquido e certo contra ato de autoridade pública.\n\n- **A:** Não há ameaça à locomoção.\n- **B:** O interesse é individual.\n- **D:** Ele não busca informação sobre si.\n- **E:** Não falta norma.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0003",
+  "topico": "PEDCO-03",
+  "enunciado": "Uma pessoa pediu a um órgão público a correção de dados errados sobre ela em um cadastro oficial, e o pedido foi negado. Cabe",
+  "alternativas": {
+   "A": "mandado de injunção.",
+   "B": "mandado de segurança.",
+   "C": "ação popular.",
+   "D": "habeas data.",
+   "E": "habeas corpus."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Serve para conhecer **e retificar** dados da própria pessoa.\n\n- **A:** Não falta norma.\n- **B:** Só caberia se não coubesse habeas data.\n- **C:** Não há lesão ao patrimônio público.\n- **E:** Não há restrição à liberdade.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0004",
+  "topico": "PEDCO-03",
+  "enunciado": "Tem legitimidade para propor ação popular",
+  "alternativas": {
+   "A": "apenas partido político com representação no Congresso.",
+   "B": "qualquer pessoa, inclusive estrangeira.",
+   "C": "qualquer pessoa jurídica com sede no Brasil.",
+   "D": "qualquer cidadão.",
+   "E": "o Ministério Público, com exclusividade."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Exige-se a condição de eleitor.\n\n- **A:** Isso se refere ao MS coletivo.\n- **B:** É preciso ser **cidadão**.\n- **C:** Pessoa jurídica não é cidadã.\n- **E:** Ele propõe a ação civil pública.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0005",
+  "topico": "PEDCO-03",
+  "enunciado": "Quando a falta de norma regulamentadora torna inviável o exercício de um direito constitucional, cabe",
+  "alternativas": {
+   "A": "habeas data.",
+   "B": "mandado de injunção.",
+   "C": "mandado de segurança coletivo.",
+   "D": "ação popular.",
+   "E": "reclamação administrativa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Foi usado, por exemplo, no direito de greve do servidor.\n\n- **A:** Trata de informações.\n- **C:** Pressupõe direito líquido e certo.\n- **D:** Trata de ato lesivo.\n- **E:** Não é o remédio previsto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0006",
+  "topico": "PEDCO-03",
+  "enunciado": "Podem impetrar mandado de segurança coletivo",
+  "alternativas": {
+   "A": "os cidadãos, em grupo de no mínimo cem pessoas.",
+   "B": "as associações em funcionamento há pelo menos seis meses.",
+   "C": "os partidos políticos com registro apenas em âmbito municipal.",
+   "D": "os Prefeitos, em nome da população do Município.",
+   "E": "os partidos políticos com representação no Congresso Nacional."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Também sindicatos, entidades de classe e associações com um ano.\n\n- **A:** Não há essa previsão.\n- **B:** O prazo é de **um ano**.\n- **C:** É necessária a representação no **Congresso**.\n- **D:** Não estão na lista.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0007",
+  "topico": "PEDCO-03",
+  "enunciado": "Um soldado do Corpo de Bombeiros recebeu punição disciplinar de detenção e quer discutir se a pena foi justa. Pela Constituição, o habeas corpus",
+  "alternativas": {
+   "A": "não cabe em relação ao mérito da punição disciplinar militar.",
+   "B": "não cabe, ainda que a autoridade seja incompetente.",
+   "C": "cabe, mas só depois de cumprida a punição.",
+   "D": "cabe, desde que impetrado pelo comandante.",
+   "E": "cabe, pois toda detenção pode ser revista no mérito."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 142, § 2º, aplicado aos Estados pelo art. 42. A **legalidade** pode ser examinada.\n\n- **B:** A **legalidade** pode ser discutida.\n- **C:** Não é a regra.\n- **D:** Não muda a vedação.\n- **E:** Há vedação expressa.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0008",
+  "topico": "PEDCO-03",
+  "enunciado": "São gratuitas, conforme a Constituição, as ações de",
+  "alternativas": {
+   "A": "mandado de segurança e mandado de injunção.",
+   "B": "habeas corpus e mandado de segurança.",
+   "C": "habeas corpus e habeas data.",
+   "D": "mandado de segurança e ação popular.",
+   "E": "habeas data e mandado de injunção."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 5º, LXXVII.\n\n- **A:** Os dois têm custas.\n- **B:** O MS tem custas.\n- **D:** O MS tem custas; a ação popular é isenta, salvo má-fé.\n- **E:** A injunção tem custas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0009",
+  "topico": "PEDCO-03",
+  "enunciado": "O habeas corpus preventivo é cabível quando a pessoa",
+  "alternativas": {
+   "A": "foi condenada apenas ao pagamento de multa.",
+   "B": "já cumpriu integralmente a pena imposta.",
+   "C": "teve um bem apreendido pela polícia.",
+   "D": "deseja obter informações de um banco de dados.",
+   "E": "está ameaçada de sofrer coação ilegal em sua liberdade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Nesse caso, expede-se salvo-conduto.\n\n- **A:** A multa não atinge a locomoção.\n- **B:** Não há mais ameaça.\n- **C:** Não envolve a liberdade de ir e vir.\n- **D:** É caso de habeas data.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0010",
+  "topico": "PEDCO-03",
+  "enunciado": "Um servidor pediu certidão de tempo de serviço para se aposentar, e o órgão recusou sem motivo. O remédio adequado é",
+  "alternativas": {
+   "A": "o habeas corpus.",
+   "B": "o mandado de segurança.",
+   "C": "a ação popular.",
+   "D": "o habeas data.",
+   "E": "o mandado de injunção."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O direito à certidão é líquido e certo; não é caso de habeas data.\n\n- **A:** Não há ameaça à liberdade.\n- **C:** O interesse é individual.\n- **D:** É a pegadinha: negar **certidão** enseja mandado de segurança.\n- **E:** Não falta norma.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0011",
+  "topico": "PEDCO-03",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre os remédios constitucionais.",
+  "alternativas": {
+   "A": "O habeas corpus só pode ser impetrado por advogado.",
+   "B": "O mandado de segurança protege direito líquido e certo.",
+   "C": "A ação popular pode visar à proteção do meio ambiente.",
+   "D": "O autor da ação popular é isento de custas, salvo comprovada má-fé.",
+   "E": "O habeas data serve para obter informações sobre a pessoa do impetrante."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O **habeas corpus** pode ser impetrado por **qualquer pessoa**, sem advogado. As demais afirmações estão corretas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0012",
+  "topico": "PEDCO-03",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O mandado de segurança só cabe quando não couber habeas corpus ou habeas data.\n\nII. A ação popular pode anular ato lesivo à moralidade administrativa.\n\nIII. O habeas data pode ser usado para obter informações de terceiros.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** **I** (LXIX) e **II** (LXXIII) estão corretas. **III** está errada: o habeas data trata da **pessoa do impetrante**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

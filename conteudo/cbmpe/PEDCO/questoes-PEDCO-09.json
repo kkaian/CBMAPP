@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-09-0001",
+  "topico": "PEDCO-09",
+  "enunciado": "Os membros dos Corpos de Bombeiros Militares são, de acordo com a Constituição,",
+  "alternativas": {
+   "A": "militares das Forças Armadas.",
+   "B": "servidores públicos civis dos Estados.",
+   "C": "agentes de segurança dos Municípios.",
+   "D": "militares dos Estados, do Distrito Federal e dos Territórios.",
+   "E": "empregados públicos regidos pela CLT."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 42, caput.\n\n- **A:** Esses são os da Marinha, do Exército e da Aeronáutica.\n- **B:** São **militares**.\n- **C:** São dos **Estados**.\n- **E:** Têm regime próprio.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-09-0002",
+  "topico": "PEDCO-09",
+  "enunciado": "As Polícias Militares e os Corpos de Bombeiros Militares são instituições organizadas com base na",
+  "alternativas": {
+   "A": "hierarquia e na disciplina.",
+   "B": "hierarquia e na eficiência.",
+   "C": "igualdade e na disciplina.",
+   "D": "autonomia e na independência.",
+   "E": "disciplina e na economia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o texto do art. 42.\n\n- **B:** Eficiência é princípio da administração, mas não é a base citada.\n- **C:** O texto fala em **hierarquia**.\n- **D:** Não são os termos.\n- **E:** Economia não está no texto.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-09-0003",
+  "topico": "PEDCO-09",
+  "enunciado": "As patentes dos oficiais do Corpo de Bombeiros Militar de um Estado são conferidas",
+  "alternativas": {
+   "A": "pelo Comandante do Exército.",
+   "B": "pela Assembleia Legislativa.",
+   "C": "pelo Governador.",
+   "D": "pelo Comandante-Geral da corporação.",
+   "E": "pelo Presidente da República."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 42, § 1º.\n\n- **A:** Não tem essa competência.\n- **B:** Não tem essa competência.\n- **D:** A Constituição atribui ao **Governador**.\n- **E:** É para as **Forças Armadas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-09-0004",
+  "topico": "PEDCO-09",
+  "enunciado": "Um soldado do CBMPE, com horários compatíveis, foi aprovado para professor da rede municipal. A acumulação é",
+  "alternativas": {
+   "A": "permitida apenas para oficiais.",
+   "B": "permitida, com prevalência da atividade militar.",
+   "C": "proibida, em qualquer hipótese.",
+   "D": "permitida, com prevalência da atividade civil.",
+   "E": "permitida apenas na inatividade."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 42, § 3º, incluído pela Emenda 101/2019.\n\n- **A:** Não há essa distinção.\n- **C:** Era a visão anterior a 2019.\n- **D:** Prevalece a **militar**.\n- **E:** Vale para a ativa.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-09-0005",
+  "topico": "PEDCO-09",
+  "enunciado": "Aos corpos de bombeiros militares, além das atribuições definidas em lei, incumbe",
+  "alternativas": {
+   "A": "a polícia ostensiva.",
+   "B": "a apuração de infrações penais.",
+   "C": "a execução de atividades de defesa civil.",
+   "D": "a segurança dos estabelecimentos penais.",
+   "E": "o patrulhamento das rodovias federais."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 144, § 5º.\n\n- **A:** É das **polícias militares**.\n- **B:** É das **polícias civis**.\n- **D:** É das **polícias penais**.\n- **E:** É da **PRF**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-09-0006",
+  "topico": "PEDCO-09",
+  "enunciado": "Os corpos de bombeiros militares são forças auxiliares e reserva do Exército e subordinam-se",
+  "alternativas": {
+   "A": "ao Ministro da Defesa.",
+   "B": "ao Comandante do Exército.",
+   "C": "aos Prefeitos das capitais.",
+   "D": "aos Governadores.",
+   "E": "ao Ministro da Justiça."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A reserva é do Exército, mas o comando é estadual.\n\n- **A:** Não há essa subordinação.\n- **B:** Não há essa subordinação.\n- **C:** São órgãos estaduais.\n- **E:** Não há essa subordinação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-09-0007",
+  "topico": "PEDCO-09",
+  "enunciado": "O oficial só perderá o posto e a patente, em tempo de paz, se for julgado indigno do oficialato por decisão",
+  "alternativas": {
+   "A": "de comissão formada por oficiais superiores.",
+   "B": "do Comandante-Geral da corporação.",
+   "C": "do Governador do Estado.",
+   "D": "da Assembleia Legislativa, por maioria absoluta.",
+   "E": "de tribunal competente."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Nos Estados, o Tribunal de Justiça Militar, onde houver, ou o Tribunal de Justiça.\n\n- **A:** Depende de tribunal.\n- **B:** Depende de tribunal.\n- **C:** Ele confere a patente, mas não a retira sozinho.\n- **D:** Depende de tribunal.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-09-0008",
+  "topico": "PEDCO-09",
+  "enunciado": "Um bombeiro militar em serviço, em tese, praticou homicídio doloso contra um civil. O julgamento cabe",
+  "alternativas": {
+   "A": "ao Tribunal do Júri.",
+   "B": "ao Conselho de Justiça da Justiça Militar.",
+   "C": "ao Superior Tribunal Militar.",
+   "D": "ao juiz de direito do juízo militar, sozinho.",
+   "E": "ao Tribunal de Justiça, de forma originária."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O art. 125, § 4º, ressalva a competência do júri quando a vítima é civil.\n\n- **B:** Há a ressalva do júri.\n- **C:** Ele é da Justiça Militar da **União**.\n- **D:** Ele julga outros crimes militares contra civis.\n- **E:** Não há foro especial nesse caso.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-09-0009",
+  "topico": "PEDCO-09",
+  "enunciado": "Ao militar dos Estados em serviço ativo é proibido",
+  "alternativas": {
+   "A": "integrar associação de fins recreativos.",
+   "B": "votar nas eleições.",
+   "C": "gozar férias anuais remuneradas.",
+   "D": "receber décimo terceiro salário.",
+   "E": "filiar-se a partido político."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 142, § 3º, V. Na inatividade, pode.\n\n- **A:** O que se proíbe é o **sindicato**.\n- **B:** Pode e deve votar. A proibição é do **conscrito**.\n- **C:** É direito.\n- **D:** É direito.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-09-0010",
+  "topico": "PEDCO-09",
+  "enunciado": "O militar da ativa que tomar posse em cargo público civil **temporário**, não eletivo, ficará agregado e, depois de afastado por mais de",
+  "alternativas": {
+   "A": "um ano, contínuo, será transferido para a reserva.",
+   "B": "seis meses, contínuos, será transferido para a reserva.",
+   "C": "dois anos, contínuos ou não, será transferido para a reserva.",
+   "D": "dois anos, contínuos ou não, será demitido.",
+   "E": "cinco anos, contínuos ou não, será transferido para a reserva."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 142, § 3º, III.\n\n- **A:** São **dois** anos, contínuos ou não.\n- **B:** São **dois** anos.\n- **D:** Vai para a **reserva**.\n- **E:** São **dois** anos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-09-0011",
+  "topico": "PEDCO-09",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre os militares dos Estados.",
+  "alternativas": {
+   "A": "São proibidas a sindicalização e a greve.",
+   "B": "A lei estadual dispõe sobre o ingresso e os limites de idade.",
+   "C": "Não cabe habeas corpus em relação ao mérito de punições disciplinares.",
+   "D": "Têm direito à licença-paternidade.",
+   "E": "A greve é permitida, nos limites definidos em lei específica."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A **greve** é **proibida** aos militares (art. 142, § 3º, IV). O direito nos limites de lei específica é do servidor **civil** (art. 37, VII).",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-09-0012",
+  "topico": "PEDCO-09",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Compete à União legislar sobre normas gerais de inatividades e pensões dos corpos de bombeiros militares.\n\nII. A Justiça Militar estadual julga civis que pratiquem crimes contra militares.\n\nIII. As ações judiciais contra atos disciplinares militares são julgadas pela Justiça Militar estadual.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e III.",
+   "C": "Apenas II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** **I**: art. 22, XXI. **III**: art. 125, § 4º. **II** está errada: a Justiça Militar **estadual** julga apenas os **militares dos Estados**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-13-0001",
+  "topico": "PEDCO-13",
+  "enunciado": "São princípios institucionais do Ministério Público",
+  "alternativas": {
+   "A": "a indivisibilidade, a vitaliciedade e a imparcialidade.",
+   "B": "a unidade, a indivisibilidade e a independência funcional.",
+   "C": "a legalidade, a oralidade e a gratuidade.",
+   "D": "a unidade, a hierarquia e a disciplina.",
+   "E": "a autonomia, a soberania e a cidadania."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os mesmos valem para a Defensoria.\n\n- **A:** Vitaliciedade é garantia do membro.\n- **C:** Não são os institucionais.\n- **D:** Hierarquia e disciplina são das instituições **militares**.\n- **E:** Soberania e cidadania são fundamentos da República.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0002",
+  "topico": "PEDCO-13",
+  "enunciado": "É função institucional privativa do Ministério Público",
+  "alternativas": {
+   "A": "presidir o inquérito policial.",
+   "B": "promover a ação civil pública.",
+   "C": "representar a União em juízo.",
+   "D": "defender os necessitados em juízo.",
+   "E": "promover a ação penal pública."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 129, I.\n\n- **A:** É do **delegado**.\n- **B:** Há **outros** legitimados.\n- **C:** É da **AGU**.\n- **D:** É da **Defensoria**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0003",
+  "topico": "PEDCO-13",
+  "enunciado": "A instituição que representa a União, judicial e extrajudicialmente, é",
+  "alternativas": {
+   "A": "a Advocacia-Geral da União.",
+   "B": "a Ordem dos Advogados do Brasil.",
+   "C": "o Ministério Público Federal.",
+   "D": "a Defensoria Pública da União.",
+   "E": "a Procuradoria-Geral do Estado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Também presta consultoria ao Executivo.\n\n- **B:** É entidade da advocacia.\n- **C:** É-lhe **vedada** essa representação.\n- **D:** Defende os necessitados.\n- **E:** Representa o **Estado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0004",
+  "topico": "PEDCO-13",
+  "enunciado": "A Defensoria Pública presta assistência",
+  "alternativas": {
+   "A": "integral e gratuita aos necessitados.",
+   "B": "gratuita, apenas em processos criminais.",
+   "C": "integral, mediante pagamento reduzido.",
+   "D": "gratuita, apenas em primeiro grau.",
+   "E": "gratuita a qualquer pessoa que a procure."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Em todos os graus, judicial e extrajudicial.\n\n- **B:** Vale para todas as áreas.\n- **C:** É **gratuita**.\n- **D:** Vale para **todos os graus**.\n- **E:** É para os **necessitados**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0005",
+  "topico": "PEDCO-13",
+  "enunciado": "O Procurador-Geral da República é nomeado pelo Presidente, após aprovação da maioria absoluta do Senado, para mandato de",
+  "alternativas": {
+   "A": "dois anos, permitida uma única recondução.",
+   "B": "quatro anos, permitida uma recondução.",
+   "C": "dois anos, permitida a recondução.",
+   "D": "dois anos, vedada a recondução.",
+   "E": "cinco anos, vedada a recondução."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O texto não limita o número de reconduções.\n\n- **A:** Esse limite é do Procurador-Geral de **Justiça**.\n- **B:** São **dois** anos.\n- **D:** Ela é **permitida**.\n- **E:** São **dois** anos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0006",
+  "topico": "PEDCO-13",
+  "enunciado": "O controle externo da atividade policial é exercido",
+  "alternativas": {
+   "A": "pela Defensoria Pública.",
+   "B": "pela Corregedoria da própria polícia.",
+   "C": "pelo Conselho Nacional de Justiça.",
+   "D": "pela Ordem dos Advogados do Brasil.",
+   "E": "pelo Ministério Público."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 129, VII.\n\n- **A:** Não tem essa função.\n- **B:** Isso é controle **interno**.\n- **C:** Controla o Judiciário.\n- **D:** Não tem essa função.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0007",
+  "topico": "PEDCO-13",
+  "enunciado": "O Procurador-Geral de Justiça de um Estado é escolhido",
+  "alternativas": {
+   "A": "pelo Governador, livremente, entre advogados.",
+   "B": "pelo Governador, a partir de lista tríplice de integrantes da carreira.",
+   "C": "pela Assembleia Legislativa, por eleição direta.",
+   "D": "pelo Presidente da República, após aprovação do Senado.",
+   "E": "pelo Tribunal de Justiça, entre seus desembargadores."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Mandato de dois anos, com uma recondução.\n\n- **A:** Deve ser da **carreira**.\n- **C:** Ela pode **destituir**.\n- **D:** É o caso do **PGR**.\n- **E:** Não é da magistratura.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0008",
+  "topico": "PEDCO-13",
+  "enunciado": "Ao membro do Ministério Público é **permitido**",
+  "alternativas": {
+   "A": "exercer atividade político-partidária.",
+   "B": "exercer a advocacia.",
+   "C": "receber honorários.",
+   "D": "exercer uma função de magistério.",
+   "E": "participar de sociedade comercial, sem restrição."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É a exceção à vedação de outra função pública.\n\n- **A:** É vedado.\n- **B:** É vedado.\n- **C:** É vedado.\n- **E:** Só na forma da lei.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0009",
+  "topico": "PEDCO-13",
+  "enunciado": "De acordo com a Constituição, o advogado é",
+  "alternativas": {
+   "A": "inviolável por qualquer ato, mesmo fora da profissão.",
+   "B": "dispensável em todos os processos.",
+   "C": "servidor público do Poder Judiciário.",
+   "D": "indispensável à administração da justiça.",
+   "E": "subordinado ao juiz da causa."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 133.\n\n- **A:** A proteção é no exercício **profissional**, nos limites da lei.\n- **B:** Há exceções, mas a regra é a presença.\n- **C:** Não é.\n- **E:** Não há hierarquia.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0010",
+  "topico": "PEDCO-13",
+  "enunciado": "A Constituição assegura aos Procuradores dos Estados, após três anos de efetivo exercício e avaliação,",
+  "alternativas": {
+   "A": "a vitaliciedade.",
+   "B": "a aposentadoria integral.",
+   "C": "a estabilidade.",
+   "D": "a inamovibilidade.",
+   "E": "o foro no Supremo Tribunal Federal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Eles não têm vitaliciedade.\n\n- **A:** É dos **juízes** e membros do **MP**, após dois anos.\n- **B:** Não há.\n- **D:** A Constituição a garante a juízes, MP e defensores.\n- **E:** Não há.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0011",
+  "topico": "PEDCO-13",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre as funções essenciais à Justiça.",
+  "alternativas": {
+   "A": "O Ministério Público defende o regime democrático.",
+   "B": "A Defensoria Pública é instituição permanente.",
+   "C": "O Ministério Público pode prestar consultoria jurídica a entidades públicas.",
+   "D": "O Advogado-Geral da União deve ter mais de trinta e cinco anos.",
+   "E": "O ingresso na carreira do Ministério Público ocorre por concurso."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É **vedada** ao Ministério Público a representação judicial e a consultoria jurídica de entidades públicas (art. 129, IX).",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0012",
+  "topico": "PEDCO-13",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Ministério Público da União abrange o Ministério Público Militar.\n\nII. O defensor público pode exercer a advocacia particular fora do expediente.\n\nIII. O Ministério Público pode promover inquérito civil para proteger o meio ambiente.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I**: art. 128, I, \"c\". **III**: art. 129, III. **II** está errada: é vedado advogar fora das atribuições institucionais (art. 134, § 1º).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

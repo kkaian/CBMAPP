@@ -14,6 +14,18 @@ Base para produzir **LEG** (Legislação pertinente ao CBMAL). Cada `.pdf`/`.htm
 
 Todos os textos do edital estão aqui.
 
+## CBMPE: leis lidas direto no Planalto
+Consultadas em **23/12/2026** pelo navegador (o shell não acessa o Planalto; o texto não foi salvo aqui). Trechos riscados foram descartados. Antes de editar PEDCO, reabrir a página e reler o artigo.
+
+| Norma | Página | O que foi lido |
+|---|---|---|
+| Constituição | https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm | arts. 1º a 144-A, menos orçamento e precatórios |
+| ECA (8.069/1990) | https://www.planalto.gov.br/ccivil_03/leis/l8069.htm | arts. 1º a 85 (principais), 98 a 143, 171 a 178, 225 a 250 |
+| Estatuto da Juventude (12.852/2013) | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12852.htm | íntegra, menos o fim do art. 45 em diante |
+| Maria da Penha (11.340/2006) | https://planalto.gov.br/ccivil_03/_Ato2004-2006/2006/Lei/L11340.htm | íntegra |
+
+**Data de corte:** o edital do CBMPE é de **29/09/2026** e não diz se cobra lei posterior. A teoria avisa o que mudou depois ("Mudou depois do edital"), e **nenhuma questão cobra esses pontos**: Emendas 141 (16/10/2026, jornada), 142 (3/12/2026, segurança pública) e 143 (11/12/2026, fiscal), e Leis 15.555 e 15.556 (nov/2026, ECA).
+
 ## Mudanças que derrubam o material antigo do Drive
 - **Critérios de promoção** (6.514, art. 5º): hoje só **merecimento e antiguidade**. A "escolha" foi revogada pela Lei 9.392/2024.
 - **Datas no CBM** (6.514, art. 31): promoções em **26/05 e 29/11**; **26/02 e 29/09** são a data-limite para lançar pontuações nos Quadros de Acesso.

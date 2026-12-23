@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-06-0001",
+  "topico": "PEDCO-06",
+  "enunciado": "A consulta feita ao povo **antes** de um ato legislativo ou administrativo, para aprová-lo ou rejeitá-lo, é",
+  "alternativas": {
+   "A": "o referendo.",
+   "B": "o voto de legenda.",
+   "C": "a ação popular.",
+   "D": "a iniciativa popular.",
+   "E": "o plebiscito."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Se a consulta vem **depois**, é referendo.\n\n- **A:** É posterior ao ato.\n- **B:** É uma forma de votar em partido.\n- **C:** É um remédio constitucional.\n- **D:** O povo propõe projeto de lei.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0002",
+  "topico": "PEDCO-06",
+  "enunciado": "O alistamento eleitoral e o voto são facultativos para",
+  "alternativas": {
+   "A": "os estrangeiros residentes.",
+   "B": "os analfabetos.",
+   "C": "os conscritos.",
+   "D": "os militares de carreira.",
+   "E": "os maiores de sessenta anos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Também para maiores de 70 anos e para quem tem 16 ou 17.\n\n- **A:** **Não podem** se alistar.\n- **C:** Durante o serviço obrigatório, **não podem** se alistar.\n- **D:** Votam **obrigatoriamente**.\n- **E:** A idade é **setenta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0003",
+  "topico": "PEDCO-06",
+  "enunciado": "A idade mínima exigida para os cargos de Senador e de Prefeito é, respectivamente, de",
+  "alternativas": {
+   "A": "35 e 21 anos.",
+   "B": "30 e 21 anos.",
+   "C": "30 e 18 anos.",
+   "D": "21 e 35 anos.",
+   "E": "35 e 18 anos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Memória: 3530-2118.\n\n- **B:** Trinta é para **Governador**.\n- **C:** As duas estão erradas.\n- **D:** Está invertido.\n- **E:** Dezoito é para **Vereador**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0004",
+  "topico": "PEDCO-06",
+  "enunciado": "Um cabo do Corpo de Bombeiros, com 14 anos de serviço, registrou candidatura a vereador. De acordo com a Constituição, ele",
+  "alternativas": {
+   "A": "não poderá concorrer, por ser militar.",
+   "B": "será agregado e, se eleito, passará à inatividade na diplomação.",
+   "C": "deverá afastar-se definitivamente da atividade.",
+   "D": "passará à inatividade no registro da candidatura.",
+   "E": "continuará em serviço, mesmo depois de eleito."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É a regra para mais de **10 anos** de serviço.\n\n- **A:** O militar alistável é **elegível**.\n- **C:** É a regra para **menos** de 10 anos.\n- **D:** Só **se eleito**, na diplomação.\n- **E:** Se eleito, vai para a inatividade.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0005",
+  "topico": "PEDCO-06",
+  "enunciado": "Quanto aos direitos políticos, a Constituição",
+  "alternativas": {
+   "A": "permite a cassação, em caso de condenação criminal.",
+   "B": "permite a cassação, por decisão judicial.",
+   "C": "permite a suspensão apenas em estado de sítio.",
+   "D": "veda a perda e a suspensão, em qualquer caso.",
+   "E": "veda a sua cassação, admitindo perda ou suspensão."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 15.\n\n- **A:** Há **suspensão**.\n- **B:** A cassação é **vedada**.\n- **C:** Os casos estão no art. 15.\n- **D:** Elas são admitidas nos casos do art. 15.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0006",
+  "topico": "PEDCO-06",
+  "enunciado": "Os analfabetos, conforme a Constituição,",
+  "alternativas": {
+   "A": "podem votar, mas são inelegíveis.",
+   "B": "são obrigados a votar, mas são inelegíveis.",
+   "C": "podem ser votados, mas não votar.",
+   "D": "podem votar e ser votados para vereador.",
+   "E": "não podem votar nem ser votados."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Voto facultativo (§ 1º) e inelegibilidade (§ 4º).\n\n- **B:** O voto é **facultativo**.\n- **C:** Está invertido.\n- **D:** São inelegíveis para qualquer cargo.\n- **E:** Podem **votar**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0007",
+  "topico": "PEDCO-06",
+  "enunciado": "O Governador de um Estado deseja concorrer à reeleição, e seu irmão, que nunca teve mandato, quer disputar vaga de deputado estadual no mesmo Estado. Nesse caso,",
+  "alternativas": {
+   "A": "o Governador deve renunciar seis meses antes, e o irmão é inelegível.",
+   "B": "o Governador deve renunciar seis meses antes, e o irmão é elegível.",
+   "C": "o Governador pode concorrer sem renunciar, e o irmão é elegível.",
+   "D": "o Governador pode concorrer sem renunciar, e o irmão é inelegível.",
+   "E": "os dois são inelegíveis."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Irmão é parente de 2º grau; a renúncia só é exigida para **outros** cargos.\n\n- **A:** Para a reeleição, não há renúncia.\n- **B:** As duas partes estão erradas.\n- **C:** O irmão é alcançado pela inelegibilidade reflexa.\n- **E:** A reeleição é permitida para um único período.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0008",
+  "topico": "PEDCO-06",
+  "enunciado": "A lei que alterar o processo eleitoral não se aplica à eleição que ocorra até",
+  "alternativas": {
+   "A": "seis meses da data de sua vigência.",
+   "B": "dois anos da data de sua vigência.",
+   "C": "um ano da data de sua vigência.",
+   "D": "quatro anos da data de sua vigência.",
+   "E": "noventa dias da data de sua vigência."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É o princípio da anualidade (art. 16).\n\n- **A:** É o prazo de **desincompatibilização**.\n- **B:** Não é o prazo.\n- **D:** Não é o prazo.\n- **E:** Não é o prazo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0009",
+  "topico": "PEDCO-06",
+  "enunciado": "É condição de elegibilidade, na forma da lei,",
+  "alternativas": {
+   "A": "a renda mínima comprovada.",
+   "B": "a filiação partidária.",
+   "C": "o diploma de curso superior.",
+   "D": "a experiência em cargo público.",
+   "E": "a residência no País por dez anos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Também nacionalidade, alistamento, domicílio e idade.\n\n- **A:** Não é exigida.\n- **C:** Não é exigido.\n- **D:** Não é exigida.\n- **E:** Exige-se domicílio eleitoral.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0010",
+  "topico": "PEDCO-06",
+  "enunciado": "A improbidade administrativa acarreta, quanto aos direitos políticos, a sua",
+  "alternativas": {
+   "A": "manutenção, pois só há multa.",
+   "B": "cassação.",
+   "C": "transferência ao suplente.",
+   "D": "suspensão.",
+   "E": "perda definitiva."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 15, V, combinado com o art. 37, § 4º.\n\n- **A:** Há suspensão.\n- **B:** É vedada.\n- **C:** Não faz sentido jurídico.\n- **E:** A Constituição fala em **suspensão**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0011",
+  "topico": "PEDCO-06",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre os partidos políticos.",
+  "alternativas": {
+   "A": "Devem ter caráter nacional.",
+   "B": "Devem prestar contas à Justiça Eleitoral.",
+   "C": "É vedada a utilização de organização paramilitar.",
+   "D": "Podem receber recursos de governo estrangeiro.",
+   "E": "Registram seus estatutos no Tribunal Superior Eleitoral."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É **proibido** receber recursos de entidade ou governo **estrangeiros** (art. 17, II).",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0012",
+  "topico": "PEDCO-06",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O militar em serviço ativo não pode estar filiado a partido político.\n\nII. O voto obrigatório é cláusula pétrea.\n\nIII. O mandato eletivo pode ser impugnado na Justiça Eleitoral em até quinze dias da diplomação.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: art. 142, § 3º, V. **III**: art. 14, § 10. **II** está errada: é pétreo o voto **direto, secreto, universal e periódico**, não a obrigatoriedade.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

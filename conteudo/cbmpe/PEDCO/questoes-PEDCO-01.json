@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-01-0001",
+  "topico": "PEDCO-01",
+  "enunciado": "De acordo com a Constituição Federal, é um dos fundamentos da República Federativa do Brasil",
+  "alternativas": {
+   "A": "a erradicação da pobreza.",
+   "B": "a independência nacional.",
+   "C": "a garantia do desenvolvimento nacional.",
+   "D": "o pluralismo político.",
+   "E": "a defesa da paz."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Está no art. 1º, V. Os outros são soberania, cidadania, dignidade e valores sociais do trabalho e da livre iniciativa.\n\n- **A:** É **objetivo** (art. 3º).\n- **B:** É princípio das **relações internacionais** (art. 4º).\n- **C:** É **objetivo**.\n- **E:** É princípio das relações internacionais.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0002",
+  "topico": "PEDCO-01",
+  "enunciado": "Constitui objetivo fundamental da República Federativa do Brasil",
+  "alternativas": {
+   "A": "construir uma sociedade livre, justa e solidária.",
+   "B": "a não-intervenção.",
+   "C": "os valores sociais do trabalho e da livre iniciativa.",
+   "D": "a dignidade da pessoa humana.",
+   "E": "a soberania."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 3º, I. Os objetivos começam com verbo.\n\n- **B:** É princípio das relações internacionais.\n- **C:** São **fundamento**.\n- **D:** É **fundamento**.\n- **E:** É **fundamento**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0003",
+  "topico": "PEDCO-01",
+  "enunciado": "Nas suas relações internacionais, a República Federativa do Brasil rege-se, entre outros, pelo princípio",
+  "alternativas": {
+   "A": "da redução das desigualdades regionais.",
+   "B": "da concessão de asilo político.",
+   "C": "da intervenção nos conflitos entre países vizinhos.",
+   "D": "da cidadania.",
+   "E": "do pluralismo político."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 4º, X.\n\n- **A:** É objetivo.\n- **C:** O princípio é o da **não-intervenção**.\n- **D:** É fundamento.\n- **E:** É fundamento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0004",
+  "topico": "PEDCO-01",
+  "enunciado": "Conforme o parágrafo único do art. 1º da Constituição, o poder emana do povo, que o exerce",
+  "alternativas": {
+   "A": "somente por plebiscito e referendo.",
+   "B": "por meio das Forças Armadas, em caso de crise.",
+   "C": "por meio dos três Poderes, sem participação direta.",
+   "D": "somente por meio de representantes eleitos.",
+   "E": "por meio de representantes eleitos ou diretamente."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É a democracia semidireta.\n\n- **A:** Há também a representação.\n- **B:** Não há essa previsão.\n- **C:** O texto prevê a participação direta.\n- **D:** Também há exercício **direto**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0005",
+  "topico": "PEDCO-01",
+  "enunciado": "Segundo o art. 2º da Constituição, os Poderes da União são",
+  "alternativas": {
+   "A": "independentes e harmônicos entre si.",
+   "B": "autônomos, sem controle de um sobre o outro.",
+   "C": "independentes e hierarquizados entre si.",
+   "D": "harmônicos e subordinados ao Executivo.",
+   "E": "quatro, incluído o Ministério Público."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cada um atua sem subordinação, com controles recíprocos.\n\n- **B:** Existem **freios e contrapesos**.\n- **C:** Não há hierarquia entre eles.\n- **D:** Não há subordinação.\n- **E:** São **três**; o Ministério Público não é Poder.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0006",
+  "topico": "PEDCO-01",
+  "enunciado": "Relacione as colunas e assinale a alternativa com a sequência correta.\n\nI. Fundamento.\n\nII. Objetivo fundamental.\n\nIII. Princípio das relações internacionais.\n\n( ) Promover o bem de todos.\n\n( ) Autodeterminação dos povos.\n\n( ) Cidadania.\n\n( ) Repúdio ao terrorismo e ao racismo.",
+  "alternativas": {
+   "A": "III – III – I – II.",
+   "B": "II – III – I – III.",
+   "C": "II – III – III – I.",
+   "D": "II – I – III – II.",
+   "E": "I – III – II – III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Verbo indica objetivo; povos e terrorismo são temas do art. 4º; cidadania é do art. 1º.\n\n- **A:** O bem de todos é objetivo.\n- **C:** Cidadania é fundamento.\n- **D:** Trocou fundamento e princípio internacional.\n- **E:** Trocou fundamento e objetivo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0007",
+  "topico": "PEDCO-01",
+  "enunciado": "A Constituição estabelece que o Brasil buscará a integração econômica, política, social e cultural",
+  "alternativas": {
+   "A": "de todos os povos do mundo.",
+   "B": "dos países do Mercosul.",
+   "C": "dos países de língua portuguesa.",
+   "D": "dos povos da América Latina.",
+   "E": "dos povos da América do Sul."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O objetivo é formar uma comunidade latino-americana de nações.\n\n- **A:** Há a cooperação entre os povos, mas a integração é latino-americana.\n- **B:** O bloco não é citado.\n- **C:** Não é o que diz o parágrafo único do art. 4º.\n- **E:** O texto é mais amplo: América **Latina**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0008",
+  "topico": "PEDCO-01",
+  "enunciado": "A respeito da pobreza e das desigualdades, a Constituição define como objetivo",
+  "alternativas": {
+   "A": "erradicar a pobreza e as desigualdades sociais e regionais.",
+   "B": "combater a pobreza e manter as diferenças regionais.",
+   "C": "reduzir a pobreza e as desigualdades sociais e regionais.",
+   "D": "reduzir a pobreza e erradicar as desigualdades sociais e regionais.",
+   "E": "erradicar a pobreza e reduzir as desigualdades sociais e regionais."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O detalhe está nos verbos.\n\n- **A:** As desigualdades devem ser **reduzidas**.\n- **B:** As desigualdades devem diminuir.\n- **C:** A pobreza deve ser **erradicada**.\n- **D:** Os verbos estão trocados.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0009",
+  "topico": "PEDCO-01",
+  "enunciado": "A forma de Estado e a forma de governo adotadas pelo Brasil são, respectivamente,",
+  "alternativas": {
+   "A": "democracia e república.",
+   "B": "Estado unitário e república.",
+   "C": "república e federação.",
+   "D": "federação e república.",
+   "E": "federação e presidencialismo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O sistema é presidencialista, e o regime, democrático.\n\n- **A:** Democracia é **regime** político.\n- **B:** O Brasil é uma federação.\n- **C:** Está invertido.\n- **E:** Presidencialismo é **sistema** de governo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0010",
+  "topico": "PEDCO-01",
+  "enunciado": "Um Estado da Federação aprovou lei para realizar consulta popular sobre a sua separação do Brasil. Essa iniciativa é",
+  "alternativas": {
+   "A": "constitucional, se aprovada em plebiscito nacional.",
+   "B": "constitucional, por ser exercício da autonomia estadual.",
+   "C": "inconstitucional, pois a união dos entes é indissolúvel.",
+   "D": "inconstitucional, pois só os Municípios podem se separar.",
+   "E": "constitucional, com autorização do Congresso."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O art. 1º não admite o direito de secessão.\n\n- **A:** Nem o plebiscito autoriza a separação.\n- **B:** Autonomia não é soberania.\n- **D:** Nenhum ente pode.\n- **E:** O Congresso não pode autorizar.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0011",
+  "topico": "PEDCO-01",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre os princípios fundamentais.",
+  "alternativas": {
+   "A": "A dignidade da pessoa humana é fundamento da República.",
+   "B": "A República é formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal.",
+   "C": "A igualdade entre os Estados é um dos fundamentos da República.",
+   "D": "O Brasil constitui-se em Estado Democrático de Direito.",
+   "E": "A solução pacífica dos conflitos rege as relações internacionais do Brasil."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A **igualdade entre os Estados** é princípio das **relações internacionais** (art. 4º, V), e não fundamento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0012",
+  "topico": "PEDCO-01",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Senado Federal exerce função atípica ao julgar o Presidente da República por crime de responsabilidade.\n\nII. O pluralismo político significa apenas a existência de vários partidos.\n\nIII. A livre iniciativa aparece, na Constituição, ao lado dos valores sociais do trabalho.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: julgar é típico do Judiciário. **II** está errada: pluralismo político é a convivência de **ideias** diferentes, mais amplo que o pluripartidarismo. **III**: art. 1º, IV.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

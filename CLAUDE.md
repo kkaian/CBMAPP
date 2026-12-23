@@ -46,7 +46,7 @@ Tudo em **português do Brasil**: conversa, conteúdo, comentários de questão 
 - **Questões:** não reaproveitar as do CBMAL. Mesmo formato, com `alternativas: { "A": …, "E": … }` e `gabarito` de `"A"` a `"E"` (maiúsculas no arquivo; o build passa para minúsculas). Gabarito distribuído entre as cinco letras. Escrever em rascunho e converter com `scripts/montar-multipla.mjs` (embaralha, equilibra as letras e monta o comentário com o motivo de cada alternativa). A certa não pode ser sempre a mais longa. O enunciado e as justificativas não citam letras. Em questões de conta, pôr no rascunho uma linha `% expressão Python` e rodar `scripts/conferir-contas.py`. Padrão da banca por matéria: `docs/AOCP.md`.
 - **Português:** as sessões da matéria e os simulados abrem com um texto-base (`blocoComTexto`, em `selecao.ts`); por isso, manter questões com `grupo` em volume.
 - **Títulos `###` da teoria viram partes que abrem e fecham** no app (`Secoes.tsx`), nos dois concursos: dar a cada um nome que se entenda sozinho.
-- **Direito Constitucional, ECA, Estatuto da Juventude e Lei Maria da Penha:** só com o texto oficial em mãos, como em LEG.
+- **Direito Constitucional, ECA, Estatuto da Juventude e Lei Maria da Penha:** só com o texto vigente do Planalto aberto (páginas em `conteudo/_fontes/leis/LEIAME.md`). O edital é de 29/09/2026: mudança posterior vai em "Mudou depois do edital", sem questão.
 - **Figuras:** SVG em uma linha só, dentro de `<div class="figura">`, com `currentColor` nas linhas.
 - **Matemática do CBMPE tem geometria, funções e trigonometria**, ao contrário da do CBMAL.
 - **Redação:** 15 a 20 linhas, 40 pontos (4 critérios de 10), mínimo 12. Sem comandos e sem NPD.

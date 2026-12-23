@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-17-0001",
+  "topico": "PEDCO-17",
+  "enunciado": "Para o Estatuto da Juventude, são consideradas jovens as pessoas com idade entre",
+  "alternativas": {
+   "A": "18 e 29 anos.",
+   "B": "15 e 29 anos.",
+   "C": "15 e 24 anos.",
+   "D": "12 e 18 anos.",
+   "E": "16 e 30 anos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 1º, § 1º.\n\n- **A:** Começa aos **15**.\n- **C:** Não é o limite da lei brasileira.\n- **D:** É a adolescência, no **ECA**.\n- **E:** Não são os limites.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0002",
+  "topico": "PEDCO-17",
+  "enunciado": "Aos adolescentes com idade entre 15 e 18 anos aplica-se",
+  "alternativas": {
+   "A": "o ECA e, excepcionalmente, o Estatuto da Juventude.",
+   "B": "o Código Civil, com exclusão das demais leis.",
+   "C": "somente o ECA, sem exceção.",
+   "D": "o Estatuto da Juventude e, excepcionalmente, o ECA.",
+   "E": "somente o Estatuto da Juventude."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Desde que não conflite com a proteção integral.\n\n- **B:** Não é a regra.\n- **C:** O Estatuto da Juventude se aplica de forma excepcional.\n- **D:** Está invertido.\n- **E:** O **ECA** é a regra.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0003",
+  "topico": "PEDCO-17",
+  "enunciado": "A concessão da meia-entrada prevista no Estatuto da Juventude é limitada a",
+  "alternativas": {
+   "A": "100% dos ingressos, sem limite.",
+   "B": "50% do total de ingressos disponíveis para cada evento.",
+   "C": "30% do total de ingressos disponíveis para cada evento.",
+   "D": "20% do total de ingressos disponíveis para cada evento.",
+   "E": "40% do total de ingressos disponíveis para cada evento."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 23, § 10.\n\n- **A:** Há limite.\n- **B:** Cinquenta por cento é o **desconto**.\n- **C:** São **40%**.\n- **D:** São **40%**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0004",
+  "topico": "PEDCO-17",
+  "enunciado": "No transporte coletivo interestadual, o Estatuto da Juventude prevê, por veículo, para jovens de baixa renda,",
+  "alternativas": {
+   "A": "duas vagas gratuitas e duas com desconto mínimo de 50%.",
+   "B": "duas vagas gratuitas e duas com desconto de 30%.",
+   "C": "quatro vagas gratuitas.",
+   "D": "duas vagas com desconto de 50%, apenas.",
+   "E": "uma vaga gratuita e uma com desconto de 50%."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** As de desconto são usadas depois de esgotadas as gratuitas.\n\n- **B:** O desconto mínimo é de **50%**.\n- **C:** São **duas** gratuitas.\n- **D:** Há também as gratuitas.\n- **E:** São **duas** de cada.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0005",
+  "topico": "PEDCO-17",
+  "enunciado": "Para fins de meia-entrada, considera-se de baixa renda a família inscrita no CadÚnico com renda mensal de até",
+  "alternativas": {
+   "A": "um salário mínimo.",
+   "B": "três salários mínimos.",
+   "C": "cinco salários mínimos.",
+   "D": "dois salários mínimos.",
+   "E": "meio salário mínimo por pessoa."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 23, § 9º.\n\n- **A:** São **dois**.\n- **B:** São **dois**.\n- **C:** São **dois**.\n- **E:** É critério de outros programas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0006",
+  "topico": "PEDCO-17",
+  "enunciado": "A emancipação dos jovens, como princípio do Estatuto da Juventude, refere-se",
+  "alternativas": {
+   "A": "à antecipação da maioridade civil por escritura.",
+   "B": "à inclusão, à liberdade e à participação na vida em sociedade.",
+   "C": "à autorização para o trabalho noturno.",
+   "D": "ao fim da aplicação do ECA.",
+   "E": "à saída obrigatória da casa dos pais."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Não é o instituto do Código Civil.\n\n- **A:** É a emancipação do **Código Civil**.\n- **C:** Não é o sentido.\n- **D:** Não é o sentido.\n- **E:** Não há essa ideia.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0007",
+  "topico": "PEDCO-17",
+  "enunciado": "Um jovem de 25 anos, de família de baixa renda, não estuda e deseja pagar meia-entrada em um show. De acordo com o Estatuto da Juventude, ele",
+  "alternativas": {
+   "A": "não tem direito, por não ser estudante.",
+   "B": "não tem direito, por ter mais de 24 anos.",
+   "C": "só tem direito no Município em que mora.",
+   "D": "só tem direito em eventos públicos.",
+   "E": "tem direito, por ser jovem de baixa renda."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O benefício não é só para estudantes.\n\n- **A:** Jovens de baixa renda até 29 anos também têm.\n- **B:** O limite é **29**.\n- **C:** Vale em todo o território nacional.\n- **D:** Vale também em estabelecimento particular.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0008",
+  "topico": "PEDCO-17",
+  "enunciado": "Os conselhos de juventude são órgãos",
+  "alternativas": {
+   "A": "formados apenas por servidores públicos.",
+   "B": "temporários, criados a cada conferência.",
+   "C": "permanentes e autônomos, não jurisdicionais.",
+   "D": "jurisdicionais, com poder de julgar jovens.",
+   "E": "subordinados ao Conselho Tutelar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 45.\n\n- **A:** Não é a característica.\n- **B:** São **permanentes**.\n- **D:** **Não** julgam.\n- **E:** São distintos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0009",
+  "topico": "PEDCO-17",
+  "enunciado": "O Estatuto da Juventude proíbe propagandas de bebidas alcoólicas",
+  "alternativas": {
+   "A": "com a participação de pessoa com menos de 18 anos.",
+   "B": "com teor alcoólico inferior a 5%.",
+   "C": "com a participação de pessoa com menos de 29 anos.",
+   "D": "com a participação de atletas profissionais.",
+   "E": "em qualquer horário da televisão."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 20, IX.\n\n- **B:** A regra alcança **qualquer** teor.\n- **C:** O limite é **18**.\n- **D:** Não é o que diz essa lei.\n- **E:** Não é o que diz essa lei.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0010",
+  "topico": "PEDCO-17",
+  "enunciado": "As Conferências Nacionais de Juventude devem ser convocadas pela União com intervalo máximo de",
+  "alternativas": {
+   "A": "três anos.",
+   "B": "um ano.",
+   "C": "quatro anos.",
+   "D": "dois anos.",
+   "E": "cinco anos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 41, V.\n\n- **A:** Não é o intervalo.\n- **B:** Não é o intervalo.\n- **D:** Não é o intervalo.\n- **E:** Passa do limite.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0011",
+  "topico": "PEDCO-17",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o Estatuto da Juventude.",
+  "alternativas": {
+   "A": "Assegura aos jovens com surdez o ensino da Libras em todas as etapas da educação.",
+   "B": "Prevê direito ao território e à mobilidade.",
+   "C": "A Carteira de Identificação Estudantil tem validade de dois anos.",
+   "D": "As competências dos Estados e dos Municípios são atribuídas ao Distrito Federal.",
+   "E": "Garante ao jovem o direito à sustentabilidade e ao meio ambiente equilibrado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A carteira vale até **31 de março do ano seguinte** ao da emissão (art. 23, § 5º).",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0012",
+  "topico": "PEDCO-17",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A participação juvenil inclui o direito a voz e voto nos espaços públicos de decisão.\n\nII. A União coordena o Sistema Nacional de Juventude.\n\nIII. O trabalho do adolescente entre 15 e 18 anos é regido pelo Estatuto da Juventude.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e II.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I**: art. 4º. **II**: art. 41. **III** está errada: nessa idade, o trabalho é regido pelo **ECA** e por leis específicas (art. 16).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

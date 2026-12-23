@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-11-0001",
+  "topico": "PEDCO-11",
+  "enunciado": "Em caso de impedimento do Presidente e do Vice-Presidente da República, será chamado, em primeiro lugar, ao exercício da Presidência o Presidente",
+  "alternativas": {
+   "A": "do Supremo Tribunal Federal.",
+   "B": "do Tribunal Superior Eleitoral.",
+   "C": "do Tribunal de Contas da União.",
+   "D": "do Senado Federal.",
+   "E": "da Câmara dos Deputados."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Depois vêm o do Senado e o do STF.\n\n- **A:** É o **terceiro**.\n- **B:** Não está na linha.\n- **C:** Não está na linha.\n- **D:** É o **segundo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0002",
+  "topico": "PEDCO-11",
+  "enunciado": "Nas infrações penais comuns, admitida a acusação pela Câmara dos Deputados, o Presidente da República será julgado",
+  "alternativas": {
+   "A": "pelo Tribunal Superior Eleitoral.",
+   "B": "pela própria Câmara dos Deputados.",
+   "C": "pelo Senado Federal.",
+   "D": "pelo Supremo Tribunal Federal.",
+   "E": "pelo Superior Tribunal de Justiça."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Nos crimes de responsabilidade, pelo Senado.\n\n- **A:** Não tem essa competência.\n- **B:** Ela só autoriza.\n- **C:** É para crime de **responsabilidade**.\n- **E:** Julga **governadores**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0003",
+  "topico": "PEDCO-11",
+  "enunciado": "O Presidente da República não poderá, sem licença do Congresso Nacional, ausentar-se do País por período superior a",
+  "alternativas": {
+   "A": "quinze dias.",
+   "B": "vinte dias.",
+   "C": "quarenta e cinco dias.",
+   "D": "trinta dias.",
+   "E": "dez dias."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sob pena de perda do cargo (art. 83).\n\n- **B:** Não é o prazo.\n- **C:** Não é o prazo.\n- **D:** Não é o prazo.\n- **E:** Não é o prazo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0004",
+  "topico": "PEDCO-11",
+  "enunciado": "Os cargos de Presidente e Vice-Presidente ficaram vagos no terceiro ano do mandato. A nova eleição será feita",
+  "alternativas": {
+   "A": "pelo povo, trinta dias depois da última vaga.",
+   "B": "pelo Congresso Nacional, trinta dias depois da última vaga.",
+   "C": "pelo Congresso Nacional, noventa dias depois da última vaga.",
+   "D": "pelo povo, noventa dias depois da última vaga.",
+   "E": "pelo Supremo Tribunal Federal, em sessão pública."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É a eleição indireta dos **dois últimos anos**.\n\n- **A:** Nesse período, a eleição é indireta.\n- **C:** O prazo é de **trinta** dias.\n- **D:** Vale para os **dois primeiros** anos.\n- **E:** Não tem essa função.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0005",
+  "topico": "PEDCO-11",
+  "enunciado": "Será considerado eleito Presidente da República o candidato que obtiver a maioria",
+  "alternativas": {
+   "A": "absoluta dos votos, não computados os brancos e os nulos.",
+   "B": "absoluta dos eleitores inscritos.",
+   "C": "simples dos votos, em turno único.",
+   "D": "absoluta dos votos, computados os brancos e os nulos.",
+   "E": "de dois terços dos votos válidos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Se ninguém alcançar, há segundo turno.\n\n- **B:** Conta-se entre os votos **válidos**.\n- **C:** É a regra do Senado e de Municípios menores.\n- **D:** Eles **não** contam.\n- **E:** Não é o quórum.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0006",
+  "topico": "PEDCO-11",
+  "enunciado": "Compete privativamente ao Presidente da República",
+  "alternativas": {
+   "A": "aprovar o estado de defesa.",
+   "B": "julgar anualmente as contas dos administradores.",
+   "C": "conceder indulto e comutar penas.",
+   "D": "autorizar referendo e convocar plebiscito.",
+   "E": "suspender a execução de lei declarada inconstitucional."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 84, XII. Pode ser delegado.\n\n- **A:** É do **Congresso**; o Presidente decreta.\n- **B:** É do TCU.\n- **D:** É do Congresso.\n- **E:** É do **Senado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0007",
+  "topico": "PEDCO-11",
+  "enunciado": "Mediante decreto, o Presidente da República pode",
+  "alternativas": {
+   "A": "criar cargos públicos, se houver urgência.",
+   "B": "criar órgãos públicos, sem aumento de despesa.",
+   "C": "aumentar a remuneração de servidores.",
+   "D": "extinguir cargos públicos ocupados.",
+   "E": "extinguir cargos públicos, quando vagos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É o decreto autônomo (art. 84, VI, \"b\").\n\n- **A:** Exige lei.\n- **B:** Criar ou extinguir **órgão** exige lei.\n- **C:** Exige lei.\n- **D:** Só os **vagos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0008",
+  "topico": "PEDCO-11",
+  "enunciado": "Instaurado o processo por crime de responsabilidade no Senado, o Presidente fica suspenso de suas funções. Se o julgamento não terminar em",
+  "alternativas": {
+   "A": "noventa dias, ele retorna, e o processo prossegue.",
+   "B": "cento e oitenta dias, ele perde o cargo.",
+   "C": "um ano, ele retorna, e o processo prossegue.",
+   "D": "cento e oitenta dias, ele retorna, e o processo prossegue.",
+   "E": "cento e oitenta dias, ele retorna, e o processo é arquivado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 86, § 2º.\n\n- **A:** O prazo é de **180** dias.\n- **B:** Ele **retorna**.\n- **C:** O prazo é de **180** dias.\n- **E:** O processo **continua**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0009",
+  "topico": "PEDCO-11",
+  "enunciado": "Os Ministros de Estado serão escolhidos entre brasileiros no exercício dos direitos políticos e maiores de",
+  "alternativas": {
+   "A": "vinte e cinco anos.",
+   "B": "trinta e cinco anos.",
+   "C": "trinta anos.",
+   "D": "vinte e um anos.",
+   "E": "dezoito anos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 87.\n\n- **A:** Não é a idade.\n- **B:** É a do Presidente e a do senador.\n- **C:** É a idade do governador.\n- **E:** É a idade do vereador.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0010",
+  "topico": "PEDCO-11",
+  "enunciado": "O Conselho da República é órgão",
+  "alternativas": {
+   "A": "que autoriza o estado de sítio.",
+   "B": "que pode anular decretos do Presidente.",
+   "C": "de controle das contas do Presidente.",
+   "D": "de julgamento dos Ministros de Estado.",
+   "E": "de consulta do Presidente, sem poder de decisão."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Opina sobre intervenção, estado de defesa e de sítio.\n\n- **A:** Quem autoriza é o **Congresso**.\n- **B:** Não tem esse poder.\n- **C:** É função do Congresso, com o TCU.\n- **D:** Não julga.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0011",
+  "topico": "PEDCO-11",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o Poder Executivo.",
+  "alternativas": {
+   "A": "O Presidente exerce o comando supremo das Forças Armadas.",
+   "B": "A nomeação do Advogado-Geral da União depende de aprovação do Senado.",
+   "C": "Cabe ao Presidente sancionar, promulgar e fazer publicar as leis.",
+   "D": "O Vice-Presidente sucede o Presidente em caso de vaga.",
+   "E": "São crimes de responsabilidade os atos do Presidente que atentem contra a lei orçamentária."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O **AGU** é de **livre nomeação** (art. 131, § 1º). Dependem do Senado, por exemplo, Ministros do STF e o PGR.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0012",
+  "topico": "PEDCO-11",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Presidente da República, durante o mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções.\n\nII. A acusação contra o Presidente deve ser admitida por dois terços da Câmara dos Deputados.\n\nIII. O Presidente da República pode editar medida provisória sem submetê-la ao Congresso.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: art. 86, § 4º. **II**: art. 86, caput. **III** está errada: a medida provisória é submetida **de imediato** ao Congresso (art. 62).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-12-0001",
+  "topico": "PEDCO-12",
+  "enunciado": "A guarda da Constituição compete, precipuamente,",
+  "alternativas": {
+   "A": "ao Conselho Nacional de Justiça.",
+   "B": "ao Tribunal de Contas da União.",
+   "C": "ao Supremo Tribunal Federal.",
+   "D": "ao Superior Tribunal de Justiça.",
+   "E": "ao Senado Federal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 102.\n\n- **A:** Faz controle administrativo.\n- **B:** Não é do Judiciário.\n- **D:** Uniformiza a interpretação da **lei federal**.\n- **E:** É do Legislativo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0002",
+  "topico": "PEDCO-12",
+  "enunciado": "O Supremo Tribunal Federal e o Superior Tribunal de Justiça compõem-se, respectivamente, de",
+  "alternativas": {
+   "A": "onze e, no mínimo, trinta e três Ministros.",
+   "B": "onze e, no máximo, trinta e três Ministros.",
+   "C": "quinze e, no mínimo, trinta e três Ministros.",
+   "D": "trinta e três e onze Ministros.",
+   "E": "nove e vinte e sete Ministros."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Arts. 101 e 104.\n\n- **B:** No STJ, o número é **mínimo**.\n- **C:** Quinze são os do STM e os membros do CNJ.\n- **D:** Está invertido.\n- **E:** São os do TCU e do TST.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0003",
+  "topico": "PEDCO-12",
+  "enunciado": "A vitaliciedade do juiz, no primeiro grau, será adquirida após",
+  "alternativas": {
+   "A": "cinco anos de exercício.",
+   "B": "dez anos de exercício.",
+   "C": "três anos de exercício.",
+   "D": "a posse no cargo.",
+   "E": "dois anos de exercício."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 95, I.\n\n- **A:** Não é o prazo.\n- **B:** Não é o prazo.\n- **C:** É a **estabilidade** do servidor.\n- **D:** Isso ocorre nos **tribunais**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0004",
+  "topico": "PEDCO-12",
+  "enunciado": "Aos juízes é vedado",
+  "alternativas": {
+   "A": "exercer uma função de magistério.",
+   "B": "participar de cursos de aperfeiçoamento.",
+   "C": "receber subsídio fixado em lei.",
+   "D": "dedicar-se à atividade político-partidária.",
+   "E": "residir na comarca em que atua."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 95, parágrafo único, III.\n\n- **A:** É **permitido** exercer uma.\n- **B:** É incentivado.\n- **C:** É a forma de remuneração.\n- **E:** É **dever**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0005",
+  "topico": "PEDCO-12",
+  "enunciado": "A súmula com efeito vinculante é aprovada",
+  "alternativas": {
+   "A": "pelo Superior Tribunal de Justiça, por dois terços de seus membros.",
+   "B": "pelo Supremo Tribunal Federal, por dois terços de seus membros.",
+   "C": "por qualquer tribunal, por maioria absoluta.",
+   "D": "pelo Supremo Tribunal Federal, por maioria simples.",
+   "E": "pelo Congresso Nacional, a pedido do Supremo Tribunal Federal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Depois de reiteradas decisões sobre matéria constitucional.\n\n- **A:** Só o **STF**.\n- **C:** Só o **STF**.\n- **D:** São **dois terços**.\n- **E:** O Congresso não participa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0006",
+  "topico": "PEDCO-12",
+  "enunciado": "A súmula vinculante **não** obriga",
+  "alternativas": {
+   "A": "os juízes de primeiro grau.",
+   "B": "a administração pública indireta.",
+   "C": "o Poder Legislativo, na função de legislar.",
+   "D": "a administração pública municipal.",
+   "E": "os Tribunais de Justiça."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O Congresso pode fazer lei em sentido contrário.\n\n- **A:** Estão obrigados.\n- **B:** Está obrigada.\n- **D:** Está obrigada.\n- **E:** Estão obrigados.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0007",
+  "topico": "PEDCO-12",
+  "enunciado": "Tem legitimidade para propor ação direta de inconstitucionalidade",
+  "alternativas": {
+   "A": "o Governador de Estado.",
+   "B": "o Advogado-Geral da União.",
+   "C": "a Mesa do Congresso Nacional.",
+   "D": "o Prefeito de capital.",
+   "E": "a federação sindical de âmbito estadual."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 103, V.\n\n- **B:** Ele **defende** a lei.\n- **C:** São a da Câmara e a do Senado.\n- **D:** Prefeito não está na lista.\n- **E:** Exige **confederação** ou entidade **nacional**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0008",
+  "topico": "PEDCO-12",
+  "enunciado": "Nos crimes comuns, os Governadores são processados e julgados, originariamente,",
+  "alternativas": {
+   "A": "pelo Tribunal de Justiça do Estado.",
+   "B": "pelo Supremo Tribunal Federal.",
+   "C": "pela Assembleia Legislativa.",
+   "D": "pelo Tribunal Regional Federal.",
+   "E": "pelo Superior Tribunal de Justiça."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 105, I, \"a\".\n\n- **A:** Julga **prefeitos** e juízes estaduais.\n- **B:** Julga Presidente e parlamentares federais.\n- **C:** Não julga crime comum.\n- **D:** Não tem essa competência.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0009",
+  "topico": "PEDCO-12",
+  "enunciado": "O Conselho Nacional de Justiça",
+  "alternativas": {
+   "A": "revê as sentenças proferidas pelos juízes estaduais.",
+   "B": "controla a atuação administrativa e financeira do Poder Judiciário.",
+   "C": "compõe-se de onze membros vitalícios.",
+   "D": "integra o Poder Executivo.",
+   "E": "é presidido pelo Procurador-Geral da República."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Também os deveres funcionais dos juízes.\n\n- **A:** Não tem função **jurisdicional**.\n- **C:** São **quinze**, com mandato de dois anos.\n- **D:** Integra o **Judiciário**.\n- **E:** Preside o Presidente do **STF**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0010",
+  "topico": "PEDCO-12",
+  "enunciado": "É órgão do Poder Judiciário",
+  "alternativas": {
+   "A": "o Tribunal de Justiça Desportiva.",
+   "B": "o Tribunal de Contas do Estado.",
+   "C": "a Defensoria Pública da União.",
+   "D": "o Ministério Público do Trabalho.",
+   "E": "o Tribunal Regional Eleitoral."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Os tribunais e juízes eleitorais estão no art. 92.\n\n- **A:** É órgão privado.\n- **B:** Auxilia o Legislativo.\n- **C:** É função essencial à Justiça.\n- **D:** É função essencial à Justiça.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0011",
+  "topico": "PEDCO-12",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o Poder Judiciário.",
+  "alternativas": {
+   "A": "O cargo de Ministro do Supremo Tribunal Federal é privativo de brasileiro nato.",
+   "B": "Um quinto dos lugares dos Tribunais de Justiça cabe a membros do Ministério Público e a advogados.",
+   "C": "Os tribunais só podem declarar a inconstitucionalidade de lei pela maioria absoluta de seus membros ou do órgão especial.",
+   "D": "A Justiça Militar estadual julga civis nos crimes militares.",
+   "E": "O juiz não pode exercer a advocacia no juízo do qual se afastou antes de três anos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A Justiça Militar **estadual** julga só os **militares dos Estados** (art. 125, § 4º).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0012",
+  "topico": "PEDCO-12",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A homologação de sentença estrangeira compete ao Superior Tribunal de Justiça.\n\nII. A extradição solicitada por Estado estrangeiro compete ao Superior Tribunal de Justiça.\n\nIII. O ingresso na magistratura exige três anos de atividade jurídica.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e III.",
+   "C": "Apenas II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** **I**: art. 105, I, \"i\". **III**: art. 93, I. **II** está errada: a extradição é do **STF** (art. 102, I, \"g\").",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

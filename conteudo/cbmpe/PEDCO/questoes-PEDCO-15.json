@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-15-0001",
+  "topico": "PEDCO-15",
+  "enunciado": "De acordo com súmula vinculante do STF, o uso de algemas é lícito em caso de",
+  "alternativas": {
+   "A": "crime hediondo, independentemente da conduta do preso.",
+   "B": "transporte em viatura, com justificativa verbal.",
+   "C": "resistência, fundado receio de fuga ou perigo à integridade física.",
+   "D": "autorização do Ministério Público, somente.",
+   "E": "qualquer prisão em flagrante, por segurança."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A excepcionalidade deve ser justificada **por escrito** (SV 11).\n\n- **A:** Depende da situação concreta.\n- **B:** A justificativa é **escrita**.\n- **D:** Não é o critério.\n- **E:** O uso é **excepcional**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0002",
+  "topico": "PEDCO-15",
+  "enunciado": "A nomeação de parentes para cargos em comissão, vedada pela Súmula Vinculante 13, alcança o parentesco até o",
+  "alternativas": {
+   "A": "primeiro grau.",
+   "B": "terceiro grau.",
+   "C": "quinto grau.",
+   "D": "quarto grau.",
+   "E": "segundo grau."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Inclui cônjuge, companheiro e afins, e o nepotismo **cruzado**.\n\n- **A:** Alcança mais.\n- **C:** Vai até o **terceiro**.\n- **D:** Vai até o **terceiro**.\n- **E:** É o limite da **inelegibilidade** reflexa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0003",
+  "topico": "PEDCO-15",
+  "enunciado": "Um bombeiro respondeu a processo administrativo disciplinar e apresentou a própria defesa, sem advogado. Conforme o STF, a falta de advogado",
+  "alternativas": {
+   "A": "torna a punição nula, se houver recurso.",
+   "B": "dispensa a administração de ouvir o acusado.",
+   "C": "anula o processo em qualquer caso.",
+   "D": "não ofende, por si só, a Constituição.",
+   "E": "só é aceita se a punição for de demissão."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É a Súmula Vinculante 5. A **oportunidade** de defesa continua obrigatória.\n\n- **A:** Não há essa regra.\n- **B:** A defesa é **obrigatória**.\n- **C:** Contraria a SV 5.\n- **E:** Não há essa distinção.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0004",
+  "topico": "PEDCO-15",
+  "enunciado": "Um candidato foi reprovado em exame psicotécnico previsto apenas no edital do concurso. Segundo o STF, a exigência é",
+  "alternativas": {
+   "A": "válida, se a banca for especializada.",
+   "B": "inválida, pois esse exame é sempre proibido.",
+   "C": "válida, pois o edital é a lei do concurso.",
+   "D": "inválida, pois só lei pode prever o exame.",
+   "E": "válida, se houver decreto do Governador."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Súmula Vinculante 44.\n\n- **A:** Falta a **lei**.\n- **B:** É permitido, com previsão em **lei**.\n- **C:** O edital precisa de base legal.\n- **E:** Exige **lei**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0005",
+  "topico": "PEDCO-15",
+  "enunciado": "Um advogado pede acesso ao inquérito, e a polícia nega. As provas já foram documentadas, mas há uma interceptação em andamento. O defensor tem direito de acessar",
+  "alternativas": {
+   "A": "os elementos que o delegado escolher.",
+   "B": "apenas os elementos já documentados.",
+   "C": "nenhum elemento, até o fim do inquérito.",
+   "D": "os elementos, somente com autorização do Ministério Público.",
+   "E": "todos os elementos, inclusive a interceptação em andamento."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É o limite da Súmula Vinculante 14.\n\n- **A:** O acesso ao documentado é **amplo**.\n- **C:** Contraria a SV 14.\n- **D:** Não há essa exigência.\n- **E:** Diligência em curso fica de fora.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0006",
+  "topico": "PEDCO-15",
+  "enunciado": "Conforme súmula do STJ, para configurar a violência doméstica prevista na Lei Maria da Penha,",
+  "alternativas": {
+   "A": "exige-se filho em comum.",
+   "B": "exige-se condenação anterior do agressor.",
+   "C": "não se exige a coabitação entre autor e vítima.",
+   "D": "exige-se a coabitação há pelo menos um ano.",
+   "E": "exige-se casamento civil."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Súmula 600.\n\n- **A:** Não se exige.\n- **B:** Não se exige.\n- **D:** Não se exige.\n- **E:** Não se exige.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0007",
+  "topico": "PEDCO-15",
+  "enunciado": "Conforme súmula do STJ, o ato infracional análogo ao tráfico de drogas",
+  "alternativas": {
+   "A": "não conduz, por si só, à internação do adolescente.",
+   "B": "afasta a aplicação do ECA.",
+   "C": "permite a prisão em presídio comum.",
+   "D": "impede qualquer medida socioeducativa.",
+   "E": "obriga à internação por três anos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Súmula 492. É preciso caber em um dos casos do art. 122 do ECA.\n\n- **B:** O ECA é aplicado.\n- **C:** O adolescente não vai para presídio.\n- **D:** Outras medidas são possíveis.\n- **E:** Não há internação automática.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0008",
+  "topico": "PEDCO-15",
+  "enunciado": "Segundo a Súmula Vinculante 25, a prisão civil do depositário infiel é",
+  "alternativas": {
+   "A": "lícita, se houver ordem judicial.",
+   "B": "lícita, apenas no depósito judicial.",
+   "C": "lícita, por até noventa dias.",
+   "D": "ilícita, apenas para réus primários.",
+   "E": "ilícita, qualquer que seja a modalidade do depósito."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A única prisão civil por dívida é a de **alimentos**.\n\n- **A:** É ilícita em qualquer modalidade.\n- **B:** Também é ilícita.\n- **C:** É ilícita.\n- **D:** Vale para todos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0009",
+  "topico": "PEDCO-15",
+  "enunciado": "A decisão administrativa que contrariar súmula vinculante pode ser atacada, no STF, por meio de",
+  "alternativas": {
+   "A": "habeas data.",
+   "B": "recurso especial.",
+   "C": "reclamação.",
+   "D": "ação popular.",
+   "E": "plebiscito."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 103-A, § 3º.\n\n- **A:** Trata de informações.\n- **B:** É do **STJ**.\n- **D:** Trata de ato lesivo.\n- **E:** É consulta popular.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0010",
+  "topico": "PEDCO-15",
+  "enunciado": "Uma candidata grávida não pode fazer o teste de aptidão física na data marcada, e o edital nada diz sobre isso. Conforme o STF, ela",
+  "alternativas": {
+   "A": "será eliminada, pelo princípio da igualdade.",
+   "B": "fará o teste no mesmo dia, com índices menores.",
+   "C": "será aprovada no teste, sem realizá-lo.",
+   "D": "só terá direito se o edital permitir.",
+   "E": "tem direito à remarcação do teste."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É entendimento em repercussão geral, mesmo sem previsão no edital.\n\n- **A:** O STF protege a gestante.\n- **B:** Não é a solução adotada.\n- **C:** O teste é **remarcado**, não dispensado.\n- **D:** Independe do edital.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0011",
+  "topico": "PEDCO-15",
+  "enunciado": "Assinale a alternativa **INCORRETA** conforme o entendimento dos Tribunais Superiores.",
+  "alternativas": {
+   "A": "O princípio da insignificância se aplica às agressões leves em ambiente doméstico contra a mulher.",
+   "B": "O candidato aprovado dentro do número de vagas tem direito à nomeação.",
+   "C": "O limite de idade em concurso deve ser justificado pela natureza do cargo.",
+   "D": "A greve é vedada aos policiais militares.",
+   "E": "É inconstitucional exigir depósito prévio para recurso administrativo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A **Súmula 589 do STJ** afasta a insignificância nos crimes e contravenções contra a mulher no âmbito das relações domésticas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0012",
+  "topico": "PEDCO-15",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O servidor não pode ser investido, sem concurso, em cargo de carreira diferente da sua.\n\nII. O Poder Judiciário pode aumentar vencimentos de servidores com base na isonomia.\n\nIII. A maioridade não encerra, por si só, a medida socioeducativa em curso.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas II e III.",
+   "D": "I, II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I**: SV 43. **III**: Súmula 605 do STJ, até os 21 anos. **II** está errada: a **SV 37** proíbe.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

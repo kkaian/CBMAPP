@@ -38,5 +38,12 @@ Lido em quatro provas de 2023 enviadas pelo usuário: CBMPE Soldado, CBMPE 2º T
 - Cobra detalhe de nível superior em prova de oficial (solução-tampão, receptores tônicos e fásicos); na de soldado, o nível é de ensino médio.
 - **Conteúdo que envelhece:** desengasgo (AHA mudou em outubro de 2025), IDH (relatório todo ano), licenciamento ambiental (Lei 15.190/2025, em vigor desde fevereiro de 2026 e questionada no STF). Conferir antes da prova.
 
+## Direito Constitucional
+- **"Assinale a correta" (ou INCORRETA)** com cinco dispositivos **de assuntos diferentes**, uma alternativa por tema, quase sempre com o texto literal da Constituição e uma palavra trocada. É o formato dominante.
+- **Caso com bombeiro ou policial:** incêndio em prédio (casa, requisição, gratuidade de certidão), militar que explica por que não faz greve, parente que pergunta sobre cargos de brasileiro nato, entrada em casa por suspeita de tráfico (STF).
+- **Trocas:** "três anos" no lugar de dois, "paramilitar" incluído, crimes culposos no júri, racismo misturado com tortura, estado de sítio com a definição do estado de defesa, comissão × confiança.
+- **Na prova de soldado**, competência sobre bombeiros militares e art. 144 já caíram juntas.
+- **Ao povoar:** o primeiro lote tem mais questões de um tema só; criar as de cinco temas e os casos longos.
+
 ## Outras matérias
 A preencher quando cada uma for produzida (as mesmas quatro provas trazem as demais matérias).

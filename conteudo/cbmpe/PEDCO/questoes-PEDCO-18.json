@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-18-0001",
+  "topico": "PEDCO-18",
+  "enunciado": "A Lei Maria da Penha foi criada para",
+  "alternativas": {
+   "A": "coibir e prevenir a violência doméstica e familiar contra a mulher.",
+   "B": "regular o divórcio e a guarda de filhos.",
+   "C": "punir toda violência ocorrida em via pública.",
+   "D": "proteger homens e mulheres da violência urbana.",
+   "E": "criar o crime de homicídio qualificado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 1º.\n\n- **B:** Ela trata desses temas só de forma acessória.\n- **C:** O foco é doméstico, familiar ou de afeto.\n- **D:** Protege a **mulher**, nas relações definidas.\n- **E:** Não é o objeto.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0002",
+  "topico": "PEDCO-18",
+  "enunciado": "Durante uma discussão, o companheiro rasgou os documentos pessoais e quebrou o celular da mulher. Trata-se de violência",
+  "alternativas": {
+   "A": "sexual.",
+   "B": "vicária.",
+   "C": "moral.",
+   "D": "patrimonial.",
+   "E": "física."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Destruir objetos, documentos e bens (art. 7º, IV).\n\n- **A:** Envolve a liberdade sexual.\n- **B:** Atinge a mulher por meio de outra pessoa.\n- **C:** É calúnia, difamação ou injúria.\n- **E:** Atinge o corpo.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0003",
+  "topico": "PEDCO-18",
+  "enunciado": "A calúnia, a difamação e a injúria contra a mulher, no âmbito doméstico, configuram violência",
+  "alternativas": {
+   "A": "institucional.",
+   "B": "patrimonial.",
+   "C": "física.",
+   "D": "psicológica.",
+   "E": "moral."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 7º, V.\n\n- **A:** Não está nessa lista.\n- **B:** Envolve bens e documentos.\n- **C:** Envolve a integridade corporal.\n- **D:** Envolve controle, ameaça, isolamento, humilhação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0004",
+  "topico": "PEDCO-18",
+  "enunciado": "Para fazer a ex-esposa sofrer, um homem agride o filho do casal. De acordo com a redação atual da lei, essa forma de violência contra a mulher é chamada de",
+  "alternativas": {
+   "A": "sexual.",
+   "B": "patrimonial.",
+   "C": "vicária.",
+   "D": "moral.",
+   "E": "simbólica."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Incluída em 2026: atinge a mulher por meio de filho, parente ou pessoa de sua rede de apoio.\n\n- **A:** Não envolve liberdade sexual.\n- **B:** Não envolve bens.\n- **D:** Não envolve honra.\n- **E:** Não está na lei.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0005",
+  "topico": "PEDCO-18",
+  "enunciado": "Uma mulher é ameaçada pelo ex-namorado, com quem nunca morou. A Lei Maria da Penha",
+  "alternativas": {
+   "A": "é aplicável, pois a coabitação não é exigida.",
+   "B": "não é aplicável, pois o namoro terminou.",
+   "C": "não é aplicável, pois eles nunca moraram juntos.",
+   "D": "só é aplicável se houver filho em comum.",
+   "E": "só é aplicável se houver lesão corporal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Basta a relação íntima de afeto, atual ou **passada** (art. 5º, III).\n\n- **B:** Alcança quem **tenha convivido**.\n- **C:** Não se exige.\n- **D:** Não se exige.\n- **E:** Ameaça também é violência.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0006",
+  "topico": "PEDCO-18",
+  "enunciado": "As medidas protetivas de urgência podem ser concedidas",
+  "alternativas": {
+   "A": "somente após a condenação do agressor.",
+   "B": "pelo prazo fixo de seis meses.",
+   "C": "somente após ouvir as duas partes em audiência.",
+   "D": "somente após o registro de boletim de ocorrência.",
+   "E": "sem boletim de ocorrência e sem ouvir antes o agressor."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 19, §§ 1º e 5º.\n\n- **A:** São **urgentes**.\n- **B:** Duram enquanto houver **risco**.\n- **C:** Pode ser sem audiência.\n- **D:** Não é exigido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0007",
+  "topico": "PEDCO-18",
+  "enunciado": "Em um Município que não é sede de comarca, sem delegado disponível, há risco iminente à vida de uma mulher. O afastamento imediato do agressor do lar pode ser determinado",
+  "alternativas": {
+   "A": "pelo Conselho Tutelar, em até 24 horas.",
+   "B": "pelo policial, com comunicação ao juiz em até 24 horas.",
+   "C": "pelo policial, sem necessidade de comunicação ao juiz.",
+   "D": "somente pelo juiz, no prazo de 48 horas.",
+   "E": "pelo Prefeito, com comunicação ao Ministério Público."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 12-C, III e § 1º.\n\n- **A:** Não está na lista.\n- **C:** O juiz deve ser comunicado.\n- **D:** Nesse caso, a lei permite ao policial.\n- **E:** Não está na lista.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0008",
+  "topico": "PEDCO-18",
+  "enunciado": "O descumprimento de decisão judicial que defere medida protetiva de urgência é crime punido com",
+  "alternativas": {
+   "A": "detenção, de 15 dias a 3 meses.",
+   "B": "prestação de serviços à comunidade.",
+   "C": "detenção, de 3 meses a 2 anos.",
+   "D": "reclusão, de 2 a 5 anos, e multa.",
+   "E": "multa, apenas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Pena aumentada pela Lei 14.994/2024.\n\n- **A:** Não é a pena.\n- **B:** Não é a pena.\n- **C:** Era a pena **anterior** a 2024.\n- **E:** Há reclusão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0009",
+  "topico": "PEDCO-18",
+  "enunciado": "Nos casos de violência doméstica e familiar contra a mulher, é vedada a aplicação de pena de",
+  "alternativas": {
+   "A": "prisão preventiva.",
+   "B": "comparecimento a programa de reeducação.",
+   "C": "reclusão em regime fechado.",
+   "D": "cesta básica.",
+   "E": "detenção cumulada com multa."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Também de outras prestações pecuniárias e de multa isolada (art. 17).\n\n- **A:** É cabível e não é pena.\n- **B:** É **medida** possível.\n- **C:** Não é vedada.\n- **E:** Vedada é a multa **isolada**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0010",
+  "topico": "PEDCO-18",
+  "enunciado": "Na prisão em flagrante pelo crime de descumprimento de medida protetiva, a fiança pode ser concedida",
+  "alternativas": {
+   "A": "apenas pelo delegado de polícia.",
+   "B": "pelo Ministério Público.",
+   "C": "apenas pela autoridade judicial.",
+   "D": "pelo delegado, se o réu for primário.",
+   "E": "por ninguém, pois o crime é inafiançável."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 24-A, § 2º.\n\n- **A:** O delegado **não** pode.\n- **B:** Ele opina, mas não concede.\n- **D:** Só o **juiz**.\n- **E:** Cabe fiança, pelo juiz.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0011",
+  "topico": "PEDCO-18",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre a Lei Maria da Penha.",
+  "alternativas": {
+   "A": "A lei prevê a capacitação permanente do Corpo de Bombeiros quanto às questões de gênero e de raça ou etnia.",
+   "B": "A ofendida pode renunciar à representação perante o delegado de polícia.",
+   "C": "As relações pessoais protegidas pela lei independem de orientação sexual.",
+   "D": "A mulher tem direito a atendimento policial especializado e ininterrupto.",
+   "E": "O juiz pode assegurar a manutenção do vínculo trabalhista por até seis meses."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A renúncia à representação só é admitida **perante o juiz**, em audiência própria, antes do recebimento da denúncia (art. 16).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0012",
+  "topico": "PEDCO-18",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A Lei 9.099/1995 não se aplica aos crimes praticados com violência doméstica e familiar contra a mulher.\n\nII. A ofendida pode ser encarregada de entregar a intimação ao agressor.\n\nIII. O juiz pode suspender a posse de arma do agressor.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: art. 41. **III**: art. 22, I. **II** está errada: a ofendida **não poderá** entregar intimação ou notificação ao agressor (art. 21, parágrafo único).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

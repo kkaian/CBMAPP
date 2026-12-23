@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-10-0001",
+  "topico": "PEDCO-10",
+  "enunciado": "O Poder Legislativo da União é exercido pelo Congresso Nacional, que se compõe",
+  "alternativas": {
+   "A": "da Câmara dos Deputados e do Senado Federal.",
+   "B": "da Câmara dos Deputados, apenas.",
+   "C": "do Senado Federal e do Conselho da República.",
+   "D": "do Senado Federal e das Assembleias Legislativas.",
+   "E": "da Câmara dos Deputados e do Tribunal de Contas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o sistema bicameral.\n\n- **B:** Falta o Senado.\n- **C:** O Conselho é órgão de consulta.\n- **D:** As Assembleias são dos Estados.\n- **E:** O TCU auxilia, mas não compõe.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0002",
+  "topico": "PEDCO-10",
+  "enunciado": "Os Senadores representam",
+  "alternativas": {
+   "A": "os partidos, pelo sistema proporcional.",
+   "B": "o povo, com mandato de quatro anos.",
+   "C": "os Estados e o Distrito Federal, com mandato de oito anos.",
+   "D": "os Municípios, com mandato de oito anos.",
+   "E": "os Estados e o Distrito Federal, com mandato de quatro anos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** São três por unidade, pelo princípio majoritário.\n\n- **A:** O sistema é **majoritário**.\n- **B:** São os **deputados federais**.\n- **D:** Não representam Municípios.\n- **E:** O mandato é de **oito**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0003",
+  "topico": "PEDCO-10",
+  "enunciado": "No processo contra o Presidente da República por crime de responsabilidade,",
+  "alternativas": {
+   "A": "o Congresso autoriza e julga, em sessão conjunta.",
+   "B": "o Senado autoriza, e o Supremo Tribunal Federal julga.",
+   "C": "a Câmara autoriza, e o Supremo Tribunal Federal julga.",
+   "D": "o Senado autoriza, e a Câmara julga.",
+   "E": "a Câmara autoriza, e o Senado julga."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A autorização exige dois terços.\n\n- **A:** As Casas têm papéis distintos.\n- **B:** Quem autoriza é a Câmara.\n- **C:** É a regra do crime **comum**.\n- **D:** Está invertido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0004",
+  "topico": "PEDCO-10",
+  "enunciado": "As comissões parlamentares de inquérito serão criadas mediante requerimento de",
+  "alternativas": {
+   "A": "partido político com representação no Congresso.",
+   "B": "um terço dos membros da Casa, para apurar fato determinado e por prazo certo.",
+   "C": "um terço dos membros da Casa, para apurar qualquer tema, sem prazo.",
+   "D": "dois terços dos membros da Casa, por prazo certo.",
+   "E": "maioria absoluta da Casa, para apurar fato determinado e por prazo certo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 58, § 3º.\n\n- **A:** O requerimento é de **parlamentares**.\n- **C:** Exige fato determinado e prazo certo.\n- **D:** Basta **um terço**.\n- **E:** Basta **um terço**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0005",
+  "topico": "PEDCO-10",
+  "enunciado": "Uma comissão parlamentar de inquérito **não** pode determinar",
+  "alternativas": {
+   "A": "a interceptação de conversas telefônicas.",
+   "B": "a requisição de documentos a órgãos públicos.",
+   "C": "a oitiva de Ministro de Estado.",
+   "D": "a quebra do sigilo bancário do investigado.",
+   "E": "a convocação de testemunhas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É reservada ao juiz. A CPI pode obter os **registros** das ligações.\n\n- **B:** Pode.\n- **C:** Pode.\n- **D:** Pode, com fundamentação.\n- **E:** Pode.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0006",
+  "topico": "PEDCO-10",
+  "enunciado": "A proposta de emenda à Constituição será aprovada se obtiver, em cada Casa do Congresso Nacional,",
+  "alternativas": {
+   "A": "maioria absoluta dos votos, em dois turnos.",
+   "B": "dois terços dos votos, em dois turnos.",
+   "C": "três quintos dos votos, em dois turnos.",
+   "D": "três quintos dos votos, em turno único.",
+   "E": "maioria simples dos votos, em turno único."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 60, § 2º.\n\n- **A:** É o quórum da lei complementar, e em turno único.\n- **B:** O quórum é de **três quintos**.\n- **D:** São **dois** turnos.\n- **E:** É o quórum da lei ordinária.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0007",
+  "topico": "PEDCO-10",
+  "enunciado": "Não será objeto de deliberação a proposta de emenda tendente a abolir",
+  "alternativas": {
+   "A": "a medida provisória.",
+   "B": "a sede do Governo em Brasília.",
+   "C": "o voto obrigatório.",
+   "D": "o sistema presidencialista.",
+   "E": "a forma federativa de Estado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É cláusula pétrea (art. 60, § 4º).\n\n- **A:** Não está na lista.\n- **B:** Não está na lista.\n- **C:** O que se protege é o voto direto, secreto, universal e periódico.\n- **D:** Não está na lista.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0008",
+  "topico": "PEDCO-10",
+  "enunciado": "A medida provisória perderá eficácia, desde a edição, se não for convertida em lei no prazo de",
+  "alternativas": {
+   "A": "trinta dias, prorrogável uma vez por igual período.",
+   "B": "sessenta dias, prorrogável uma vez por igual período.",
+   "C": "sessenta dias, sem prorrogação.",
+   "D": "noventa dias, prorrogável uma vez por igual período.",
+   "E": "cento e vinte dias, prorrogável uma vez por igual período."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O prazo para durante o recesso.\n\n- **A:** Era a regra antes de 2001.\n- **C:** Cabe **uma** prorrogação.\n- **D:** São **sessenta**.\n- **E:** Cento e vinte é o total máximo, fora o recesso.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0009",
+  "topico": "PEDCO-10",
+  "enunciado": "O Presidente da República deixou passar o prazo de quinze dias úteis sem se manifestar sobre um projeto de lei. O silêncio",
+  "alternativas": {
+   "A": "importa arquivamento do projeto.",
+   "B": "transfere a decisão ao Supremo Tribunal Federal.",
+   "C": "importa veto total.",
+   "D": "obriga nova votação no Congresso.",
+   "E": "importa sanção."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 66, § 3º.\n\n- **A:** Há sanção tácita.\n- **B:** O STF não participa.\n- **C:** O veto deve ser **expresso** e motivado.\n- **D:** Não há nova votação.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0010",
+  "topico": "PEDCO-10",
+  "enunciado": "As leis complementares serão aprovadas por",
+  "alternativas": {
+   "A": "maioria absoluta.",
+   "B": "maioria simples.",
+   "C": "dois terços.",
+   "D": "três quintos.",
+   "E": "unanimidade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 69.\n\n- **B:** É a regra da lei **ordinária**.\n- **C:** Não é o quórum.\n- **D:** É o da emenda.\n- **E:** Não existe essa exigência.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0011",
+  "topico": "PEDCO-10",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o Poder Legislativo.",
+  "alternativas": {
+   "A": "É da competência exclusiva do Congresso autorizar referendo e convocar plebiscito.",
+   "B": "Os Deputados e Senadores são invioláveis por suas opiniões, palavras e votos.",
+   "C": "Cada legislatura tem a duração de quatro anos.",
+   "D": "A emenda à Constituição depende de sanção do Presidente da República.",
+   "E": "O veto pode ser rejeitado pela maioria absoluta dos Deputados e Senadores."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A emenda é **promulgada pelas Mesas** da Câmara e do Senado (art. 60, § 3º). Não há sanção nem veto.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0012",
+  "topico": "PEDCO-10",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Tribunal de Contas da União julga as contas anuais do Presidente da República.\n\nII. É vedada medida provisória sobre direito penal.\n\nIII. A Constituição não pode ser emendada durante o estado de sítio.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** está errada: o TCU **aprecia** e emite parecer; quem **julga** é o Congresso (art. 49, IX). **II**: art. 62, § 1º. **III**: art. 60, § 1º.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

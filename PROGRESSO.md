@@ -747,6 +747,13 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Direito Constitucional do CBMPE: 18 tópicos e 216 questões** (12 por tópico; meta 40), incluindo ECA, Estatuto da Juventude e Maria da Penha.
+  - **Fonte:** texto vigente lido direto no Planalto pelo navegador em 23/12 (páginas, artigos e data em `conteudo/_fontes/leis/LEIAME.md`). O usuário não precisa mais enviar as leis.
+  - **Data de corte:** o edital é de 29/09/2026 e não trata de lei posterior. As Emendas 141, 142 e 143 e as Leis 15.555 e 15.556 vieram depois: a teoria avisa ("Mudou depois do edital") e nenhuma questão cobra. Se sair retificação do edital, rever.
+  - **Súmulas (PEDCO-15):** conferidas em fonte: vinculantes 5, 11, 13, 14, 18, 21, 25, 37, 43 e 55; STJ 500, 536, 542, 588, 589, 600 e 605. As outras e os julgados do STF foram escritos sem abrir o tribunal: conferir ao povoar.
+  - **CDH-04 deixou de ser reaproveitado** em PEDCO-08, que agora tem teoria própria.
+  - **Testado:** as 216 questões e os 18 tópicos na tela, em largura de celular. **Não testado:** conta real.
+  - **Próxima:** História de Pernambuco (8 tópicos) e Atualidades (8). Com elas, o banco cobre a prova e o simulado completo abre.
 - **23/12** — **CBMPE: status por tópico a partir de 20 respostas e meta diária de 20** (pedido do usuário; o CBMAL segue com 10 e 40). Valores em `concurso.ts` (`minRespostas`, `metaPadrao`). Cada concurso guarda a sua meta no aparelho (`chaveMeta`), então mudar uma não mexe na outra; as questões contadas seguem somando os dois. Com 12 questões por tópico, chegar a 20 ainda exige repetir; ao povoar, deixa de exigir. A missão de foco do dia passou de 25 para 20 no CBMPE, para não passar da meta. **Parado aqui: esperando o usuário enviar as leis.**
 - **23/12** — **Biologia do CBMPE: 24 tópicos e 288 questões** (12 por tópico; meta 40). **Fecha o Bloco II.**
   - **Conteúdo:** 10 tópicos escritos do zero (02 a 05, 11, 19, 20, 22, 23 e 24); os outros 14 mantêm a teoria do CBMAL com complemento.

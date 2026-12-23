@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-04-0001",
+  "topico": "PEDCO-04",
+  "enunciado": "Assinale a alternativa que apresenta apenas direitos sociais previstos no caput do art. 6º da Constituição.",
+  "alternativas": {
+   "A": "Educação, saúde, moradia e transporte.",
+   "B": "Cultura, alimentação, trabalho e lazer.",
+   "C": "Igualdade, moradia, saúde e transporte.",
+   "D": "Educação, liberdade, moradia e lazer.",
+   "E": "Saúde, propriedade, trabalho e segurança."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Todos estão no caput.\n\n- **B:** **Cultura** não está no art. 6º.\n- **C:** Igualdade é do art. 5º.\n- **D:** Liberdade é do art. 5º.\n- **E:** Propriedade é do art. 5º.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0002",
+  "topico": "PEDCO-04",
+  "enunciado": "A remuneração do serviço extraordinário deve ser superior à do normal em, no mínimo,",
+  "alternativas": {
+   "A": "20%.",
+   "B": "50%.",
+   "C": "30%.",
+   "D": "100%.",
+   "E": "25%."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 7º, XVI.\n\n- **A:** É o adicional noturno urbano da CLT.\n- **C:** É o adicional de periculosidade da CLT.\n- **D:** Não é o mínimo da Constituição.\n- **E:** Não é o percentual constitucional.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0003",
+  "topico": "PEDCO-04",
+  "enunciado": "Um adolescente de 15 anos foi convidado para trabalhar em uma oficina. De acordo com a Constituição, ele",
+  "alternativas": {
+   "A": "pode trabalhar, com autorização dos pais.",
+   "B": "pode trabalhar à noite, se for aprendiz.",
+   "C": "pode trabalhar normalmente, durante o dia.",
+   "D": "não pode exercer nenhum trabalho.",
+   "E": "só pode trabalhar na condição de aprendiz."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O trabalho comum começa aos **16**; o de aprendiz, aos 14.\n\n- **A:** A autorização não supre a idade.\n- **B:** Trabalho noturno exige **18**.\n- **C:** Exige 16 anos.\n- **D:** Pode ser aprendiz.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0004",
+  "topico": "PEDCO-04",
+  "enunciado": "Quanto à associação sindical, a Constituição estabelece que",
+  "alternativas": {
+   "A": "o aposentado filiado não pode ser votado.",
+   "B": "podem existir dois sindicatos da mesma categoria no Município.",
+   "C": "ninguém será obrigado a filiar-se ou a manter-se filiado a sindicato.",
+   "D": "a fundação de sindicato depende de autorização do Estado.",
+   "E": "a participação do sindicato na negociação coletiva é facultativa."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 8º, V.\n\n- **A:** Pode votar **e** ser votado.\n- **B:** Vale a **unicidade** na mesma base.\n- **D:** Só exige registro no órgão competente.\n- **E:** É **obrigatória**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0005",
+  "topico": "PEDCO-04",
+  "enunciado": "Um empregado foi dispensado e quer cobrar horas extras não pagas durante 8 anos de contrato. Se ajuizar a ação um ano depois da dispensa, poderá cobrar os créditos",
+  "alternativas": {
+   "A": "de nenhum período, pois o prazo acabou.",
+   "B": "dos oito anos de contrato.",
+   "C": "dos dois últimos anos de contrato.",
+   "D": "dos cinco anos anteriores ao ajuizamento.",
+   "E": "do último ano de contrato."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O prazo é de 5 anos, respeitado o limite de 2 anos após o fim do contrato.\n\n- **A:** Ele tem **2 anos** após a dispensa.\n- **B:** A prescrição limita a **5** anos.\n- **C:** Dois anos é o prazo para **entrar** com a ação.\n- **E:** Não há esse limite.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0006",
+  "topico": "PEDCO-04",
+  "enunciado": "O salário é irredutível, salvo o disposto em",
+  "alternativas": {
+   "A": "decisão unilateral do empregador.",
+   "B": "convenção ou acordo coletivo.",
+   "C": "regulamento interno da empresa.",
+   "D": "portaria do Ministério do Trabalho.",
+   "E": "contrato individual de trabalho."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 7º, VI. Exige negociação com o sindicato.\n\n- **A:** Não autoriza a redução.\n- **C:** Não autoriza a redução.\n- **D:** Não autoriza a redução.\n- **E:** Não autoriza a redução.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0007",
+  "topico": "PEDCO-04",
+  "enunciado": "A licença à gestante, sem prejuízo do emprego e do salário, tem duração constitucional de",
+  "alternativas": {
+   "A": "150 dias.",
+   "B": "100 dias.",
+   "C": "90 dias.",
+   "D": "180 dias.",
+   "E": "120 dias."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 7º, XVIII.\n\n- **A:** Não é o prazo.\n- **B:** Não é o prazo.\n- **C:** É menos que o previsto.\n- **D:** Existe em programas e leis específicas, mas não é o prazo do art. 7º.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0008",
+  "topico": "PEDCO-04",
+  "enunciado": "De acordo com a Constituição, é vedado aos militares dos Estados",
+  "alternativas": {
+   "A": "o direito de greve e o de sindicalização.",
+   "B": "o décimo terceiro salário.",
+   "C": "as férias com um terço a mais.",
+   "D": "o salário-família do dependente.",
+   "E": "a licença-gestante e a licença-paternidade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 142, § 3º, IV, aplicado pelo art. 42.\n\n- **B:** É **assegurado**.\n- **C:** São **asseguradas**.\n- **D:** É **assegurado**.\n- **E:** São **asseguradas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0009",
+  "topico": "PEDCO-04",
+  "enunciado": "O salário mínimo, segundo a Constituição, deve ser",
+  "alternativas": {
+   "A": "fixado por lei estadual, conforme o custo de vida.",
+   "B": "fixado em convenção coletiva por categoria.",
+   "C": "fixado em decreto e diferente em cada região.",
+   "D": "fixado em lei e nacionalmente unificado.",
+   "E": "fixado em lei e usado como índice de reajuste de contratos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** E não pode ser vinculado para qualquer fim.\n\n- **A:** O mínimo é nacional.\n- **B:** Isso é o **piso** salarial.\n- **C:** É em **lei** e **unificado**.\n- **E:** A vinculação é **vedada**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0010",
+  "topico": "PEDCO-04",
+  "enunciado": "Quanto ao dirigente sindical, é vedada a sua dispensa, salvo falta grave, desde",
+  "alternativas": {
+   "A": "a posse até o último dia do mandato.",
+   "B": "a eleição até seis meses após o fim do mandato.",
+   "C": "a filiação ao sindicato até a aposentadoria.",
+   "D": "o registro da candidatura até dois anos após o mandato.",
+   "E": "o registro da candidatura até um ano após o fim do mandato."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Vale também para o suplente eleito.\n\n- **A:** Começa antes e termina depois.\n- **B:** O início é o **registro**; o fim, **um ano**.\n- **C:** A filiação não gera estabilidade.\n- **D:** É **um** ano.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0011",
+  "topico": "PEDCO-04",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre os direitos dos trabalhadores.",
+  "alternativas": {
+   "A": "O aviso prévio é de, no mínimo, trinta dias.",
+   "B": "As férias são remuneradas com pelo menos um terço a mais.",
+   "C": "É permitida a diferença de salários por motivo de estado civil.",
+   "D": "O décimo terceiro salário tem por base a remuneração integral ou a aposentadoria.",
+   "E": "O trabalho noturno tem remuneração superior à do diurno."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É **proibida** diferença de salário, função ou admissão por **sexo, idade, cor ou estado civil** (art. 7º, XXX).",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0012",
+  "topico": "PEDCO-04",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A alimentação é direito social previsto na Constituição.\n\nII. O trabalhador avulso tem os mesmos direitos do trabalhador com vínculo permanente.\n\nIII. O seguro contra acidentes de trabalho fica a cargo do empregado.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e II.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** (art. 6º) e **II** (art. 7º, XXXIV) estão corretas. **III** está errada: o seguro fica a cargo do **empregador**, sem excluir a indenização por dolo ou culpa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

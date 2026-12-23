@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-08-0001",
+  "topico": "PEDCO-08",
+  "enunciado": "São princípios da administração pública expressos no caput do art. 37 da Constituição",
+  "alternativas": {
+   "A": "legalidade, igualdade, moralidade, publicidade e economia.",
+   "B": "legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+   "C": "legalidade, impessoalidade, modernidade, publicidade e eficácia.",
+   "D": "lealdade, impessoalidade, moralidade, produtividade e eficiência.",
+   "E": "liberdade, impessoalidade, moralidade, probidade e eficiência."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Formam a palavra LIMPE.\n\n- **A:** Igualdade e economia não estão no caput.\n- **C:** Modernidade e eficácia não estão.\n- **D:** Lealdade e produtividade não estão.\n- **E:** Liberdade e probidade não estão no caput.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0002",
+  "topico": "PEDCO-08",
+  "enunciado": "Um edital fixou em um ano a validade do concurso. Quanto à prorrogação, a administração poderá fazê-la",
+  "alternativas": {
+   "A": "uma vez, por mais dois anos.",
+   "B": "em nenhuma hipótese.",
+   "C": "uma vez, por mais um ano.",
+   "D": "duas vezes, por mais um ano cada.",
+   "E": "quantas vezes forem necessárias."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Prorroga-se **uma vez**, por **igual período**.\n\n- **A:** O período é **igual** ao inicial.\n- **B:** A prorrogação é permitida.\n- **D:** Só **uma** vez.\n- **E:** Só **uma** vez.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0003",
+  "topico": "PEDCO-08",
+  "enunciado": "As funções de confiança, de acordo com a Constituição,",
+  "alternativas": {
+   "A": "são exercidas exclusivamente por servidores de cargo efetivo.",
+   "B": "destinam-se a atividades técnicas de rotina.",
+   "C": "são exercidas apenas por aposentados.",
+   "D": "podem ser exercidas por qualquer cidadão.",
+   "E": "exigem novo concurso público."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Já o cargo em comissão admite pessoa de fora.\n\n- **B:** São para direção, chefia e assessoramento.\n- **C:** Não há essa regra.\n- **D:** São só para **efetivos**.\n- **E:** Não exigem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0004",
+  "topico": "PEDCO-08",
+  "enunciado": "Durante um deslocamento de emergência, uma viatura do Corpo de Bombeiros bate em um carro estacionado. Quanto ao dano, o Estado",
+  "alternativas": {
+   "A": "não responde, pois a ocorrência era urgente.",
+   "B": "só responde se for provada a culpa do motorista.",
+   "C": "não responde, pois o motorista deve pagar diretamente.",
+   "D": "responde, sem que o dono do carro precise provar culpa.",
+   "E": "só responde se houver condenação criminal."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A responsabilidade é **objetiva** (art. 37, § 6º).\n\n- **A:** A urgência não afasta, por si, o dever de indenizar.\n- **B:** A culpa importa no **regresso**.\n- **C:** A vítima aciona o Estado.\n- **E:** Não é exigida.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0005",
+  "topico": "PEDCO-08",
+  "enunciado": "Os atos de improbidade administrativa importarão, na forma da lei,",
+  "alternativas": {
+   "A": "a suspensão dos direitos políticos e a perda da função pública.",
+   "B": "a cassação dos direitos políticos e a prisão imediata.",
+   "C": "a perda dos direitos políticos e a suspensão da função pública.",
+   "D": "a suspensão da função pública, apenas.",
+   "E": "a perda da nacionalidade e a multa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Além da indisponibilidade dos bens e do ressarcimento.\n\n- **B:** A cassação é vedada.\n- **C:** Os termos estão trocados.\n- **D:** Há **perda** da função e outras sanções.\n- **E:** Não há essa previsão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0006",
+  "topico": "PEDCO-08",
+  "enunciado": "Uma servidora estadual foi eleita vereadora, e há compatibilidade de horários. Ela",
+  "alternativas": {
+   "A": "não poderá assumir o mandato.",
+   "B": "manterá o cargo e receberá as duas remunerações.",
+   "C": "manterá o cargo, mas só receberá como vereadora.",
+   "D": "será exonerada do cargo.",
+   "E": "será afastada do cargo e escolherá a remuneração."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 38, III.\n\n- **A:** Pode.\n- **C:** Recebe **as duas**.\n- **D:** Não há exoneração.\n- **E:** Isso vale para **Prefeito** ou quando não há compatibilidade.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0007",
+  "topico": "PEDCO-08",
+  "enunciado": "O servidor nomeado para cargo efetivo, em virtude de concurso, adquire estabilidade após",
+  "alternativas": {
+   "A": "um ano de efetivo exercício.",
+   "B": "cinco anos de efetivo exercício.",
+   "C": "três anos de efetivo exercício.",
+   "D": "dois anos de efetivo exercício.",
+   "E": "a posse no cargo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** E aprovação em avaliação especial de desempenho.\n\n- **A:** Não é o prazo.\n- **B:** Não é o prazo.\n- **D:** É o prazo da **vitaliciedade** do juiz.\n- **E:** Depende de tempo e avaliação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0008",
+  "topico": "PEDCO-08",
+  "enunciado": "De acordo com a redação atual da Constituição, havendo compatibilidade de horários, é permitida a acumulação remunerada de",
+  "alternativas": {
+   "A": "dois cargos administrativos de nível médio.",
+   "B": "um cargo da saúde com outro de qualquer natureza.",
+   "C": "dois cargos técnicos ou científicos.",
+   "D": "três cargos de professor.",
+   "E": "um cargo de professor com outro de qualquer natureza."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Redação da Emenda 138/2025. Antes, o outro tinha de ser técnico ou científico.\n\n- **A:** Não está entre as exceções.\n- **B:** Para a saúde, os **dois** devem ser da área.\n- **C:** Não está entre as exceções.\n- **D:** São no máximo **dois**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0009",
+  "topico": "PEDCO-08",
+  "enunciado": "O retorno do servidor estável ao cargo, quando sua demissão é invalidada por sentença judicial, chama-se",
+  "alternativas": {
+   "A": "recondução.",
+   "B": "reintegração.",
+   "C": "disponibilidade.",
+   "D": "aproveitamento.",
+   "E": "readaptação."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O ocupante da vaga, se estável, é **reconduzido**.\n\n- **A:** É a volta de quem ocupava a vaga ao cargo de origem.\n- **C:** É o afastamento por extinção do cargo.\n- **D:** É a volta de quem estava em disponibilidade.\n- **E:** É por limitação física ou mental.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0010",
+  "topico": "PEDCO-08",
+  "enunciado": "Um Prefeito mandou pintar seu nome e sua foto na fachada de uma escola pública. A conduta viola, principalmente, o princípio da",
+  "alternativas": {
+   "A": "impessoalidade.",
+   "B": "eficiência.",
+   "C": "hierarquia.",
+   "D": "continuidade.",
+   "E": "publicidade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A publicidade oficial não pode conter promoção pessoal (art. 37, § 1º).\n\n- **B:** O problema é a promoção pessoal.\n- **C:** Não está em jogo.\n- **D:** Não está em jogo.\n- **E:** A publicidade é permitida, desde que educativa e sem promoção.",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0011",
+  "topico": "PEDCO-08",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre a administração pública.",
+  "alternativas": {
+   "A": "A autarquia é criada por lei específica.",
+   "B": "A administração pode contratar por tempo determinado, nos casos da lei.",
+   "C": "O servidor civil tem direito à livre associação sindical.",
+   "D": "O servidor estável só pode perder o cargo por sentença judicial.",
+   "E": "A lei reservará percentual de cargos para pessoas com deficiência."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Há outras hipóteses: **processo administrativo** com ampla defesa e **avaliação periódica** de desempenho, na forma de lei complementar (art. 41, § 1º).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0012",
+  "topico": "PEDCO-08",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Estado tem direito de regresso contra o agente que causou o dano, nos casos de dolo ou culpa.\n\nII. A nomeação para cargo em comissão depende de concurso público.\n\nIII. O servidor em disponibilidade recebe remuneração proporcional ao tempo de serviço.",
+  "alternativas": {
+   "A": "Apenas II.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "I, II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I**: art. 37, § 6º. **III**: art. 41, § 3º. **II** está errada: o cargo em comissão é de **livre nomeação e exoneração**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

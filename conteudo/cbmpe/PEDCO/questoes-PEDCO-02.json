@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-02-0001",
+  "topico": "PEDCO-02",
+  "enunciado": "Durante a madrugada, uma guarnição do Corpo de Bombeiros arromba a porta de uma casa em chamas para retirar um idoso. Essa entrada é",
+  "alternativas": {
+   "A": "lícita, por se tratar de desastre e de prestação de socorro.",
+   "B": "ilícita, pois ocorreu durante a noite.",
+   "C": "ilícita, pois não havia ordem judicial.",
+   "D": "lícita, desde que o morador autorize depois.",
+   "E": "lícita, somente se houver flagrante de crime."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 5º, XI: nesses casos, não importa a hora nem se exige mandado.\n\n- **B:** O limite do horário vale para a **ordem judicial**.\n- **C:** Ela é dispensada em desastre e socorro.\n- **D:** A autorização não é necessária.\n- **E:** O flagrante é **outra** hipótese.",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0002",
+  "topico": "PEDCO-02",
+  "enunciado": "A entrada em domicílio, sem consentimento do morador, para cumprir ordem judicial, é permitida",
+  "alternativas": {
+   "A": "a qualquer hora, se houver urgência.",
+   "B": "apenas durante o dia.",
+   "C": "apenas durante a noite.",
+   "D": "em nenhuma hipótese.",
+   "E": "a qualquer hora, com a presença de testemunhas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É a única hipótese do inciso XI com limite de horário.\n\n- **A:** A Constituição limita ao dia.\n- **C:** É o contrário.\n- **D:** Durante o dia, é possível.\n- **E:** Testemunhas não afastam o limite.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0003",
+  "topico": "PEDCO-02",
+  "enunciado": "Sobre o direito de reunião, a Constituição estabelece que",
+  "alternativas": {
+   "A": "só pode ser exercido por associações registradas.",
+   "B": "permite o porte de armas, se houver licença.",
+   "C": "independe de autorização, sendo exigido apenas aviso prévio.",
+   "D": "depende de autorização da Polícia Militar.",
+   "E": "independe de aviso, ainda que em local público."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Deve ser pacífica, sem armas, em local aberto ao público.\n\n- **A:** Qualquer pessoa pode se reunir.\n- **B:** Reunião deve ser **sem armas**.\n- **D:** Não há autorização.\n- **E:** O aviso é exigido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0004",
+  "topico": "PEDCO-02",
+  "enunciado": "São crimes inafiançáveis **e** imprescritíveis, de acordo com a Constituição,",
+  "alternativas": {
+   "A": "o racismo e o homicídio simples.",
+   "B": "a tortura e a ação de grupos armados contra o Estado Democrático.",
+   "C": "o tráfico de drogas e os crimes hediondos.",
+   "D": "a tortura e o terrorismo.",
+   "E": "o racismo e a ação de grupos armados contra o Estado Democrático."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** São os únicos imprescritíveis no texto.\n\n- **A:** O homicídio prescreve.\n- **B:** A tortura prescreve.\n- **C:** Também prescrevem.\n- **D:** São inafiançáveis e sem graça ou anistia, mas prescrevem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0005",
+  "topico": "PEDCO-02",
+  "enunciado": "As associações só poderão ser compulsoriamente dissolvidas por",
+  "alternativas": {
+   "A": "lei aprovada pelo Congresso Nacional.",
+   "B": "ato do Chefe do Poder Executivo.",
+   "C": "decisão do Ministério Público.",
+   "D": "decisão judicial transitada em julgado.",
+   "E": "decisão judicial, ainda que caiba recurso."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Para apenas **suspender** as atividades, basta decisão judicial.\n\n- **A:** Não é a via prevista.\n- **B:** A dissolução depende do Judiciário.\n- **C:** Ele pode pedir, mas não decidir.\n- **E:** Isso basta para **suspender**, não para dissolver.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0006",
+  "topico": "PEDCO-02",
+  "enunciado": "Em um incêndio de grandes proporções, os bombeiros usam a água da piscina de um particular. Segundo a Constituição, o proprietário terá direito a",
+  "alternativas": {
+   "A": "indenização posterior, ainda que não haja dano.",
+   "B": "indenização prévia e em dinheiro.",
+   "C": "indenização posterior, se houver dano.",
+   "D": "nenhuma indenização, mesmo com dano.",
+   "E": "impedir o uso, por causa do direito de propriedade."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É a requisição administrativa (art. 5º, XXV).\n\n- **A:** Depende de **dano**.\n- **B:** É a regra da **desapropriação**.\n- **D:** O dano deve ser reparado.\n- **E:** O iminente perigo público autoriza.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0007",
+  "topico": "PEDCO-02",
+  "enunciado": "Quanto à extradição, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "O estrangeiro pode ser extraditado por crime de opinião.",
+   "B": "O brasileiro nato nunca pode ser extraditado.",
+   "C": "O naturalizado não pode ser extraditado em nenhum caso.",
+   "D": "O brasileiro nato pode ser extraditado por tráfico de drogas.",
+   "E": "O estrangeiro pode ser extraditado por crime político."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O naturalizado pode, em dois casos.\n\n- **A:** É **vedado**.\n- **C:** Pode, por crime comum anterior ou tráfico.\n- **D:** Isso vale para o **naturalizado**.\n- **E:** É **vedado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0008",
+  "topico": "PEDCO-02",
+  "enunciado": "Nenhuma pena passará da pessoa do condenado. Entretanto, a obrigação de reparar o dano pode ser estendida",
+  "alternativas": {
+   "A": "aos sucessores, até o limite do patrimônio transferido.",
+   "B": "aos parentes até o terceiro grau, em partes iguais.",
+   "C": "aos sucessores, sem limite de valor.",
+   "D": "ao cônjuge, em qualquer caso.",
+   "E": "aos sucessores, junto com a pena de prisão."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O herdeiro não paga com bens próprios.\n\n- **B:** O critério é a sucessão.\n- **C:** Há o limite da **herança**.\n- **D:** Só como sucessor e no limite da herança.\n- **E:** A prisão nunca se transmite.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0009",
+  "topico": "PEDCO-02",
+  "enunciado": "A Constituição proíbe a pena de morte, salvo em caso de",
+  "alternativas": {
+   "A": "crime hediondo.",
+   "B": "guerra declarada.",
+   "C": "terrorismo.",
+   "D": "estado de sítio decretado por comoção grave.",
+   "E": "calamidade pública nacional."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 5º, XLVII, \"a\".\n\n- **A:** Não há essa exceção.\n- **C:** Não há essa exceção.\n- **D:** A exceção é só a **guerra declarada**.\n- **E:** Não há essa exceção.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0010",
+  "topico": "PEDCO-02",
+  "enunciado": "Os tratados internacionais sobre direitos humanos terão valor de emenda constitucional se forem aprovados",
+  "alternativas": {
+   "A": "em sessão conjunta, em turno único, por maioria absoluta.",
+   "B": "em cada Casa do Congresso, em turno único, por maioria simples.",
+   "C": "pelo Senado Federal, em turno único, por três quintos dos votos.",
+   "D": "em cada Casa do Congresso, em dois turnos, por três quintos dos votos.",
+   "E": "em cada Casa do Congresso, em dois turnos, por dois terços dos votos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É o mesmo rito das emendas.\n\n- **A:** A votação é em **cada Casa**, em dois turnos.\n- **B:** Assim, não têm valor de emenda.\n- **C:** As **duas** Casas votam.\n- **E:** O quórum é de **três quintos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0011",
+  "topico": "PEDCO-02",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre os direitos do preso.",
+  "alternativas": {
+   "A": "O preso tem direito de permanecer calado.",
+   "B": "A prisão será comunicada imediatamente ao juiz e à família.",
+   "C": "A prisão ilegal será relaxada pela autoridade judiciária.",
+   "D": "O preso tem direito à identificação dos responsáveis por sua prisão.",
+   "E": "O militar só pode ser preso em flagrante ou por ordem judicial, inclusive por transgressão disciplinar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A Constituição **ressalva** a **transgressão militar** e o crime propriamente militar (art. 5º, LXI): neles, a prisão não depende de flagrante nem de ordem do juiz.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0012",
+  "topico": "PEDCO-02",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. É livre a manifestação do pensamento, sendo vedado o anonimato.\n\nII. A interceptação telefônica pode ser autorizada em processo de natureza civil.\n\nIII. O direito de petição independe do pagamento de taxas.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** (IV) e **III** (XXXIV) estão corretas. **II** está errada: a exceção é para **investigação criminal ou instrução processual penal**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

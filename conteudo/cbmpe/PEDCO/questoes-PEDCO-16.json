@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-16-0001",
+  "topico": "PEDCO-16",
+  "enunciado": "Para o Estatuto da Criança e do Adolescente, considera-se criança a pessoa",
+  "alternativas": {
+   "A": "até doze anos de idade incompletos.",
+   "B": "até dez anos de idade completos.",
+   "C": "até doze anos de idade completos.",
+   "D": "até dezoito anos de idade incompletos.",
+   "E": "até quatorze anos de idade incompletos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Adolescente é quem tem entre doze e dezoito.\n\n- **B:** Não é o limite.\n- **C:** Aos 12 completos, já é **adolescente**.\n- **D:** Inclui o adolescente.\n- **E:** Não é o limite.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0002",
+  "topico": "PEDCO-16",
+  "enunciado": "Uma criança de 11 anos praticou conduta descrita como furto. De acordo com o ECA, a ela podem ser aplicadas",
+  "alternativas": {
+   "A": "medidas socioeducativas, inclusive internação.",
+   "B": "penas reduzidas pela metade.",
+   "C": "sanções administrativas, como multa.",
+   "D": "medidas socioeducativas em meio aberto, apenas.",
+   "E": "medidas de proteção."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 105. Medida socioeducativa é para **adolescente**.\n\n- **A:** Não se aplicam a criança.\n- **B:** Menor de 18 não recebe **pena**.\n- **C:** Não se aplicam a ela.\n- **D:** Não se aplicam a criança.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0003",
+  "topico": "PEDCO-16",
+  "enunciado": "A internação do adolescente, em nenhuma hipótese, excederá o período máximo de",
+  "alternativas": {
+   "A": "quarenta e cinco dias.",
+   "B": "três anos.",
+   "C": "seis meses.",
+   "D": "dois anos.",
+   "E": "cinco anos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** E a liberação é compulsória aos 21 anos.\n\n- **A:** É o limite da internação **provisória**.\n- **C:** É o intervalo máximo de **reavaliação**.\n- **D:** Não é o limite.\n- **E:** Não é o limite.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0004",
+  "topico": "PEDCO-16",
+  "enunciado": "O Conselho Tutelar é órgão",
+  "alternativas": {
+   "A": "autônomo, ligado ao Ministério Público.",
+   "B": "permanente e jurisdicional.",
+   "C": "permanente e autônomo, não jurisdicional.",
+   "D": "temporário e subordinado ao juiz.",
+   "E": "consultivo, ligado à Câmara Municipal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 131.\n\n- **A:** Integra a administração **local**.\n- **B:** Não julga.\n- **D:** É **permanente** e autônomo.\n- **E:** Ele aplica medidas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0005",
+  "topico": "PEDCO-16",
+  "enunciado": "Em uma ocorrência, um bombeiro percebe marcas que levantam suspeita de maus-tratos contra uma criança, sem confirmação. De acordo com o ECA, o caso",
+  "alternativas": {
+   "A": "não precisa ser comunicado por quem não é da saúde.",
+   "B": "só deve ser comunicado se houver confirmação.",
+   "C": "deve aguardar decisão judicial para ser comunicado.",
+   "D": "deve ser comunicado apenas aos pais.",
+   "E": "deve ser comunicado ao Conselho Tutelar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Basta a **suspeita** (art. 13).\n\n- **A:** Prevenir a violação é dever de **todos** (art. 70).\n- **B:** O texto diz suspeita **ou** confirmação.\n- **C:** A comunicação é imediata.\n- **D:** Eles podem ser os autores.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0006",
+  "topico": "PEDCO-16",
+  "enunciado": "A medida de internação pode ser aplicada quando",
+  "alternativas": {
+   "A": "não houver vaga na escola.",
+   "B": "o ato for cometido mediante grave ameaça ou violência a pessoa.",
+   "C": "o ato causar repercussão na imprensa.",
+   "D": "os pais do adolescente assim pedirem.",
+   "E": "o adolescente praticar qualquer ato contra o patrimônio."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 122, I.\n\n- **A:** Não é hipótese.\n- **C:** Não é hipótese.\n- **D:** Não é hipótese.\n- **E:** Sem violência, não basta.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0007",
+  "topico": "PEDCO-16",
+  "enunciado": "Quanto aos prazos, a prestação de serviços à comunidade e a liberdade assistida têm, respectivamente,",
+  "alternativas": {
+   "A": "máximo de seis meses e mínimo de seis meses.",
+   "B": "máximo de três meses e máximo de seis meses.",
+   "C": "mínimo de seis meses e máximo de seis meses.",
+   "D": "mínimo de seis meses e mínimo de três anos.",
+   "E": "máximo de três anos e mínimo de um ano."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Arts. 117 e 118.\n\n- **B:** Não são os prazos.\n- **C:** Está invertido.\n- **D:** Não são os prazos.\n- **E:** Não são os prazos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0008",
+  "topico": "PEDCO-16",
+  "enunciado": "Sobre a adoção, é correto afirmar que",
+  "alternativas": {
+   "A": "o adotante deve ser dez anos mais velho que o adotando.",
+   "B": "só podem adotar as pessoas casadas.",
+   "C": "não podem adotar os ascendentes e os irmãos do adotando.",
+   "D": "pode ser revogada, se houver conflito.",
+   "E": "pode ser realizada por procuração."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 42, § 1º.\n\n- **A:** São **dezesseis**.\n- **B:** Independe do **estado civil**.\n- **D:** É **irrevogável**.\n- **E:** É **vedada**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0009",
+  "topico": "PEDCO-16",
+  "enunciado": "Um adolescente de 15 anos vai viajar sozinho de ônibus do Recife a Petrolina, a centenas de quilômetros. De acordo com o ECA, ele",
+  "alternativas": {
+   "A": "precisa apenas de autorização do Conselho Tutelar.",
+   "B": "não precisa de autorização, por ser no mesmo Estado.",
+   "C": "não pode viajar, em nenhuma hipótese.",
+   "D": "precisa de autorização judicial.",
+   "E": "não precisa de autorização, por ser adolescente."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Menor de **16** desacompanhado, para fora da comarca (art. 83).\n\n- **A:** A autorização é **judicial**.\n- **B:** A exceção é para comarca **vizinha** ou região metropolitana.\n- **C:** Pode, com autorização.\n- **E:** A regra alcança o menor de 16.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0010",
+  "topico": "PEDCO-16",
+  "enunciado": "É proibida a venda à criança ou ao adolescente de",
+  "alternativas": {
+   "A": "instrumentos musicais.",
+   "B": "fogos de potencial incapaz de causar dano.",
+   "C": "livros didáticos usados.",
+   "D": "aparelhos celulares.",
+   "E": "bilhetes lotéricos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 81, VI.\n\n- **A:** Não há proibição.\n- **B:** São a **exceção** do inciso IV.\n- **C:** Não há proibição.\n- **D:** Não há proibição no art. 81.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0011",
+  "topico": "PEDCO-16",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o Estatuto da Criança e do Adolescente.",
+  "alternativas": {
+   "A": "A carência de recursos materiais não é motivo suficiente para a perda do poder familiar.",
+   "B": "Nenhum adolescente será privado de liberdade senão em flagrante ou por ordem judicial fundamentada.",
+   "C": "A criança tem primazia de receber proteção e socorro em quaisquer circunstâncias.",
+   "D": "O Conselho Tutelar pode decretar a perda do poder familiar.",
+   "E": "O adolescente privado de liberdade tem direito a receber visitas ao menos semanalmente."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A **perda** do poder familiar é decidida pela **Justiça**. O Conselho Tutelar pode representar ao Ministério Público para esse fim (art. 136, XI).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0012",
+  "topico": "PEDCO-16",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O adolescente não pode ser transportado em compartimento fechado de viatura, em condições atentatórias à sua dignidade.\n\nII. A remissão implica o reconhecimento da responsabilidade do adolescente.\n\nIII. O castigo físico como forma de educação é vedado pelo ECA.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I**: art. 178. **III**: art. 18-A. **II** está errada: a remissão **não** implica reconhecimento de responsabilidade nem vale como antecedente (art. 127).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

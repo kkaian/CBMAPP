@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEDCO-05-0001",
+  "topico": "PEDCO-05",
+  "enunciado": "Um casal de turistas italianos estava de férias no Recife quando nasceu sua filha. De acordo com a Constituição, a criança é",
+  "alternativas": {
+   "A": "apátrida, até o registro no consulado.",
+   "B": "italiana, apenas.",
+   "C": "brasileira nata.",
+   "D": "brasileira naturalizada.",
+   "E": "estrangeira, até completar a maioridade."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Nasceu no Brasil, e os pais não estavam a serviço de seu país.\n\n- **A:** Ela já é brasileira.\n- **B:** Também é brasileira, pelo critério do território.\n- **D:** A naturalização exige pedido.\n- **E:** A nacionalidade vem do nascimento.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-05-0002",
+  "topico": "PEDCO-05",
+  "enunciado": "É cargo privativo de brasileiro nato o de",
+  "alternativas": {
+   "A": "Ministro do Superior Tribunal de Justiça.",
+   "B": "Procurador-Geral da República.",
+   "C": "Governador de Estado.",
+   "D": "Ministro do Supremo Tribunal Federal.",
+   "E": "Senador da República."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Está no art. 12, § 3º, IV.\n\n- **A:** Basta ser brasileiro.\n- **B:** Não está na lista.\n- **C:** Pode ser naturalizado.\n- **E:** Só o **Presidente** do Senado precisa ser nato.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-05-0003",
+  "topico": "PEDCO-05",
+  "enunciado": "Uma brasileira nata mudou-se para o Canadá e, por vontade própria, adquiriu a nacionalidade canadense. Pela regra atual da Constituição, ela",
+  "alternativas": {
+   "A": "mantém a nacionalidade brasileira.",
+   "B": "passa a ser brasileira naturalizada.",
+   "C": "perde automaticamente a nacionalidade brasileira.",
+   "D": "precisa pedir autorização para manter a brasileira.",
+   "E": "perde os direitos políticos no Brasil."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Desde a Emenda 131/2023, adquirir outra não causa a perda.\n\n- **B:** Continua nata.\n- **C:** Era o risco na regra **anterior** a 2023.\n- **D:** Não precisa.\n- **E:** Não há essa consequência.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-05-0004",
+  "topico": "PEDCO-05",
+  "enunciado": "Os originários de países de língua portuguesa podem adquirir a nacionalidade brasileira se comprovarem idoneidade moral e residência por",
+  "alternativas": {
+   "A": "dois anos ininterruptos.",
+   "B": "um ano, com interrupções.",
+   "C": "quinze anos ininterruptos.",
+   "D": "um ano ininterrupto.",
+   "E": "quatro anos ininterruptos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 12, II, \"a\".\n\n- **A:** Não é o prazo.\n- **B:** Deve ser **ininterrupto**.\n- **C:** É a naturalização **extraordinária**.\n- **E:** É o prazo geral da lei de migração.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-05-0005",
+  "topico": "PEDCO-05",
+  "enunciado": "A naturalização extraordinária é concedida ao estrangeiro de qualquer nacionalidade que a requeira e que resida no Brasil há mais de",
+  "alternativas": {
+   "A": "cinco anos ininterruptos, com idoneidade moral.",
+   "B": "quinze anos, com ou sem interrupção.",
+   "C": "dez anos ininterruptos, sem condenação penal.",
+   "D": "quinze anos ininterruptos, ainda que com condenação penal.",
+   "E": "quinze anos ininterruptos, sem condenação penal."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 12, II, \"b\".\n\n- **A:** São **quinze**.\n- **B:** Deve ser ininterrupta.\n- **C:** São **quinze**.\n- **D:** Não pode haver condenação **penal**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-05-0006",
+  "topico": "PEDCO-05",
+  "enunciado": "Nasceu na França o filho de uma diplomata brasileira em missão oficial e de um francês. A criança é",
+  "alternativas": {
+   "A": "brasileira nata, pois a mãe estava a serviço do Brasil.",
+   "B": "brasileira nata, somente se vier morar no Brasil.",
+   "C": "brasileira nata, somente se os dois pais fossem brasileiros.",
+   "D": "brasileira naturalizada, com o registro no consulado.",
+   "E": "estrangeira, pois o pai é francês."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Basta **um** dos pais.\n\n- **B:** Essa condição é para pais que **não** estão a serviço.\n- **C:** Basta **um**.\n- **D:** É nata.\n- **E:** Basta um dos pais ser brasileiro.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-05-0007",
+  "topico": "PEDCO-05",
+  "enunciado": "Quanto à perda da nacionalidade brasileira, a Constituição prevê que ela pode ocorrer",
+  "alternativas": {
+   "A": "pela aquisição de outra nacionalidade.",
+   "B": "por pedido expresso da pessoa, salvo se resultar em apatridia.",
+   "C": "pela condenação por qualquer crime.",
+   "D": "por decisão administrativa do Ministro da Justiça.",
+   "E": "pela residência no exterior por mais de dez anos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A outra hipótese é o cancelamento da naturalização por sentença.\n\n- **A:** Deixou de ser causa em 2023.\n- **C:** Não há essa previsão.\n- **D:** O cancelamento exige **sentença judicial**.\n- **E:** Não há essa previsão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-05-0008",
+  "topico": "PEDCO-05",
+  "enunciado": "A respeito da distinção entre brasileiros natos e naturalizados, é correto afirmar que",
+  "alternativas": {
+   "A": "ela não existe em nenhuma situação.",
+   "B": "a lei ordinária pode estabelecê-la.",
+   "C": "só a Constituição pode estabelecê-la.",
+   "D": "ela depende de decreto do Presidente.",
+   "E": "os Estados podem estabelecê-la em suas Constituições."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 12, § 2º.\n\n- **A:** Existe nos casos da Constituição.\n- **B:** É vedado.\n- **D:** Decreto não pode.\n- **E:** Só a Constituição **Federal**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-05-0009",
+  "topico": "PEDCO-05",
+  "enunciado": "São símbolos da República Federativa do Brasil",
+  "alternativas": {
+   "A": "a bandeira, o hino, as armas e o selo nacionais.",
+   "B": "a bandeira, o hino, as armas e o idioma.",
+   "C": "a bandeira, o brasão, a faixa presidencial e o hino.",
+   "D": "a bandeira, o hino, a Constituição e as armas.",
+   "E": "a bandeira, o hino, a moeda e o selo nacionais."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 13, § 1º.\n\n- **B:** O idioma é oficial, mas não é símbolo.\n- **C:** A faixa não está na lista.\n- **D:** A Constituição não é símbolo.\n- **E:** A **moeda** não é símbolo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-05-0010",
+  "topico": "PEDCO-05",
+  "enunciado": "Um naturalizado foi aprovado em todas as etapas de um concurso. Pela Constituição, ele **não** poderia assumir o cargo de",
+  "alternativas": {
+   "A": "delegado da Polícia Federal.",
+   "B": "diplomata.",
+   "C": "promotor de justiça.",
+   "D": "soldado do Corpo de Bombeiros.",
+   "E": "juiz federal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A carreira diplomática é privativa de nato.\n\n- **A:** Não é privativo de nato.\n- **C:** Não é privativo de nato.\n- **D:** Não é privativo de nato.\n- **E:** Não é privativo de nato.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-05-0011",
+  "topico": "PEDCO-05",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre a nacionalidade.",
+  "alternativas": {
+   "A": "O filho de estrangeiros a serviço de seu país, nascido no Brasil, não é brasileiro nato.",
+   "B": "O cargo de Ministro da Justiça é privativo de brasileiro nato.",
+   "C": "Os Municípios podem ter símbolos próprios.",
+   "D": "O brasileiro que renunciou à nacionalidade pode readquiri-la, nos termos da lei.",
+   "E": "O cargo de Ministro de Estado da Defesa é privativo de brasileiro nato."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Entre os Ministros de Estado, só o da **Defesa** precisa ser nato.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-05-0012",
+  "topico": "PEDCO-05",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Presidente da Câmara dos Deputados deve ser brasileiro nato.\n\nII. O filho de brasileiro nascido no exterior e registrado em consulado é brasileiro nato.\n\nIII. A naturalização pode ser cancelada por sentença judicial, em caso de fraude no processo.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I**: art. 12, § 3º, II. **II**: art. 12, I, \"c\". **III**: art. 12, § 4º, I.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
