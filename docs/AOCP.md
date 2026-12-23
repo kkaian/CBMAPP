@@ -8,5 +8,11 @@ Lido em quatro provas de 2023 enviadas pelo usuário: CBMPE Soldado, CBMPE 2º T
 - **Alternativas erradas:** termo técnico certo com justificativa falsa; sujeito trocado por adjunto ou objeto; conectivo com valor trocado; antônimo no meio de sinônimos; interpretação que exagera, inverte causa e consequência ou traz informação de fora.
 - **Duas afirmações na mesma alternativa**, das quais uma é falsa.
 
+## Informática
+- **Cenário da corporação** ("o CBMPE precisa…") e a pergunta sobre qual tecnologia ou medida é a mais adequada. A resposta está na limitação citada no enunciado.
+- **"INCORRETA" / "NÃO":** quatro recursos que existem e um que é negado ou inventado (Windows, PowerPoint, Impress, Calc).
+- **Alternativas erradas:** palavras absolutas ("exclusivamente", "elimina"), medida única de segurança, funções trocadas (IDS × IPS, RAID 0 × RAID 5).
+- Nomes que ela usa: NGFW, IDS, segmentação de rede, VPN, NAS, RAID, SSD. As provas de 2023 cobravam Windows 10; o edital de 2026 pede o 11.
+
 ## Outras matérias
 A preencher quando cada uma for produzida (as mesmas quatro provas trazem as demais matérias).

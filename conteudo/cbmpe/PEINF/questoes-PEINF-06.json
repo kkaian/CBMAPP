@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEINF-06-0001",
+  "topico": "PEINF-06",
+  "enunciado": "Um setor tem milhares de documentos salvos sem ordem, e ninguém encontra o que procura. A melhor abordagem para organizar é",
+  "alternativas": {
+   "A": "imprimir os arquivos e apagar as versões digitais.",
+   "B": "criar pastas por assunto e ano, com padrão de nomes e permissões por função.",
+   "C": "salvar cada arquivo com nome aleatório, por sigilo.",
+   "D": "guardar tudo em uma única pasta e usar só a pesquisa.",
+   "E": "dar a todos acesso total, para que cada um arrume do seu jeito."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Junta localização rápida, uniformidade e segurança.\n\n- **A:** Perde-se a pesquisa e a edição.\n- **C:** O sigilo se faz com permissões e criptografia.\n- **D:** Sem padrão de nomes, a pesquisa falha com frequência.\n- **E:** Sem regra comum e sem controle, a desordem continua.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0002",
+  "topico": "PEINF-06",
+  "enunciado": "Assinale a alternativa em que todas as extensões são de arquivos de **imagem**.",
+  "alternativas": {
+   "A": ".mp4, .png e .gif",
+   "B": ".bmp, .zip e .jpg",
+   "C": ".png, .gif e .xlsx",
+   "D": ".jpg, .png e .bmp",
+   "E": ".jpg, .mp3 e .png"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os três são formatos de imagem.\n\n- **A:** .mp4 é vídeo.\n- **B:** .zip é arquivo compactado.\n- **C:** .xlsx é planilha.\n- **E:** .mp3 é áudio.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0003",
+  "topico": "PEINF-06",
+  "enunciado": "Ao renomear o arquivo \"foto.png\" para \"foto.pdf\", o usuário",
+  "alternativas": {
+   "A": "altera só o nome, sem converter o conteúdo.",
+   "B": "transforma o arquivo em um atalho.",
+   "C": "apaga a imagem e cria um PDF em branco.",
+   "D": "compacta a imagem com perda de qualidade.",
+   "E": "converte a imagem em um documento PDF válido."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O conteúdo continua sendo PNG. O leitor de PDF tende a não conseguir abrir.\n\n- **B:** Atalho é outro tipo de arquivo (.lnk).\n- **C:** O conteúdo não é apagado.\n- **D:** Renomear não mexe nos dados.\n- **E:** A conversão exige um programa que exporte em PDF.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0004",
+  "topico": "PEINF-06",
+  "enunciado": "No Windows, o caractere que **não** pode ser usado em nome de arquivo é",
+  "alternativas": {
+   "A": "o hífen (-)",
+   "B": "a arroba (@)",
+   "C": "o sublinhado (_)",
+   "D": "a cerquilha (#)",
+   "E": "a interrogação (?)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** São proibidos: `\\ / : * ? \" < > |`\n\n- **A:** O hífen é permitido.\n- **B:** É permitido.\n- **C:** O sublinhado é permitido.\n- **D:** É permitido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0005",
+  "topico": "PEINF-06",
+  "enunciado": "Um arquivo foi selecionado, recortado com Ctrl+X e colado em outra pasta com Ctrl+V. Ao final, ele estará",
+  "alternativas": {
+   "A": "na Lixeira, até ser restaurado.",
+   "B": "apenas na pasta de destino.",
+   "C": "apenas na pasta de origem.",
+   "D": "nas duas pastas, com o mesmo conteúdo.",
+   "E": "na área de transferência, sem pasta definida."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Recortar e colar **move** o arquivo.\n\n- **A:** Recortar não envia à Lixeira.\n- **C:** O arquivo foi movido.\n- **D:** Isso ocorreria com Ctrl+C.\n- **E:** Ao colar, ele ganhou destino.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0006",
+  "topico": "PEINF-06",
+  "enunciado": "O atalho de um programa foi excluído da área de trabalho. Como consequência,",
+  "alternativas": {
+   "A": "os documentos criados pelo programa são apagados.",
+   "B": "o programa só volta a abrir depois de reinstalado.",
+   "C": "o programa é desinstalado do computador.",
+   "D": "o Windows bloqueia a criação de outro atalho para ele.",
+   "E": "o programa continua instalado e pode ser aberto por outros meios."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O atalho só aponta para o programa.\n\n- **A:** Os documentos não dependem do atalho.\n- **B:** Ele pode ser aberto pelo menu Iniciar ou por novo atalho.\n- **C:** Desinstalar exige outro procedimento.\n- **D:** É possível criar quantos forem necessários.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0007",
+  "topico": "PEINF-06",
+  "enunciado": "Para reunir vários arquivos em um só e reduzir o espaço ocupado, sem perda de conteúdo, o usuário deve",
+  "alternativas": {
+   "A": "compactá-los no formato ZIP.",
+   "B": "criar atalhos para eles.",
+   "C": "mudar o atributo para \"Somente leitura\".",
+   "D": "convertê-los para o formato MP3.",
+   "E": "movê-los para a Lixeira."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A compactação ZIP é sem perda: ao extrair, os arquivos voltam idênticos.\n\n- **B:** O atalho não reúne nem reduz os originais.\n- **C:** Só dificulta a alteração.\n- **D:** MP3 é formato de áudio, com perda.\n- **E:** Não compacta e prepara para a exclusão.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0008",
+  "topico": "PEINF-06",
+  "enunciado": "Uma seção salva relatórios diários com a data no nome. Para que a ordem alfabética coincida com a ordem cronológica, o padrão indicado é",
+  "alternativas": {
+   "A": "relatorio_23dez2026",
+   "B": "23.12.26_relatorio",
+   "C": "2026-12-23_relatorio",
+   "D": "12-23-2026_relatorio",
+   "E": "23-12-2026_relatorio"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ano, mês e dia, nessa ordem, com dois dígitos: a ordem alfabética vira ordem de datas.\n\n- **A:** Ordena pelo dia, e o nome do mês não segue a ordem do calendário.\n- **B:** Também começa pelo dia.\n- **D:** Agrupa por mês, mas mistura os anos.\n- **E:** Agrupa pelo **dia**: 01 de janeiro ficaria ao lado de 01 de fevereiro.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0009",
+  "topico": "PEINF-06",
+  "enunciado": "A forma recomendada de remover um programa no Windows 11 é",
+  "alternativas": {
+   "A": "excluir o ícone da área de trabalho.",
+   "B": "esvaziar a Lixeira depois de fechar o programa.",
+   "C": "apagar a pasta do programa em \"Arquivos de Programas\".",
+   "D": "usar a lista de aplicativos instalados, em Configurações.",
+   "E": "encerrar o processo no Gerenciador de Tarefas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ela aciona o desinstalador, que remove os arquivos e os registros do programa.\n\n- **A:** Remove só o atalho.\n- **B:** Não tem efeito sobre programas instalados.\n- **C:** Deixa restos no sistema e pode causar erros.\n- **E:** Só fecha o programa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0010",
+  "topico": "PEINF-06",
+  "enunciado": "Um arquivo de 60 MB foi compactado e passou a ocupar 45 MB. A redução de tamanho foi de",
+  "alternativas": {
+   "A": "33%",
+   "B": "25%",
+   "C": "15%",
+   "D": "75%",
+   "E": "45%"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Reduziu 15 MB: \\(15 \\div 60 = 0{,}25 = 25\\%\\).\n\n- **A:** Compara 15 com 45, o tamanho **final**. A base correta é o tamanho inicial.\n- **C:** 15 é a redução em MB, e não em porcentagem.\n- **D:** É a parte que **restou**: \\(45 \\div 60\\).\n- **E:** 45 é o tamanho final em MB.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0011",
+  "topico": "PEINF-06",
+  "enunciado": "Arrastar um arquivo, com o botão esquerdo, de uma pasta do disco C: para um pen drive resulta, por padrão, em",
+  "alternativas": {
+   "A": "cópia do arquivo.",
+   "B": "compactação do arquivo.",
+   "C": "movimentação do arquivo.",
+   "D": "exclusão do original.",
+   "E": "criação de atalho."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Entre unidades **diferentes**, arrastar copia. O original continua em C:.\n\n- **B:** Arrastar não compacta.\n- **C:** Isso ocorre na **mesma** unidade.\n- **D:** O original permanece.\n- **E:** Exige arrastar com Alt ou com o botão direito.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0012",
+  "topico": "PEINF-06",
+  "enunciado": "Sobre programas de computador, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Software livre pode ter o código estudado e modificado, conforme sua licença.\n\nII. Freeware é sempre software livre, pois é gratuito.\n\nIII. Um programa portátil pode ser executado sem instalação.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I** e **III** estão certas. **II** está errada: gratuito não é o mesmo que livre. O freeware pode ter código fechado.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

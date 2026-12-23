@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEINF-05-0001",
+  "topico": "PEINF-05",
+  "enunciado": "Em comparação com os HDs, os SSDs",
+  "alternativas": {
+   "A": "perdem os dados quando o computador é desligado.",
+   "B": "são mais rápidos e não têm partes móveis.",
+   "C": "só podem ser usados fora do computador, por USB.",
+   "D": "são mais lentos, porque não têm discos giratórios.",
+   "E": "precisam de desfragmentação frequente."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Guardam os dados em chips, o que também reduz o risco de falha mecânica.\n\n- **A:** São memória não volátil.\n- **C:** Há SSDs internos (SATA e NVMe) e externos.\n- **D:** A falta de discos é justamente o que os torna mais rápidos.\n- **E:** Não devem ser desfragmentados. O Windows aplica o TRIM.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0002",
+  "topico": "PEINF-05",
+  "enunciado": "Um servidor usa RAID 5 com quatro discos. É correto afirmar que ele",
+  "alternativas": {
+   "A": "perde todos os dados se qualquer um dos discos falhar.",
+   "B": "continua funcionando se dois discos falharem ao mesmo tempo.",
+   "C": "continua funcionando se um dos discos falhar.",
+   "D": "dispensa o backup, pois guarda versões antigas dos arquivos.",
+   "E": "mantém uma cópia idêntica de cada disco em outro."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A paridade distribuída permite recalcular os dados de **um** disco perdido.\n\n- **A:** Isso ocorre no RAID 0.\n- **B:** O RAID 5 tolera um. Dois, só o RAID 6.\n- **D:** RAID não guarda versões e não substitui o backup.\n- **E:** Isso é espelhamento: RAID 1.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0003",
+  "topico": "PEINF-05",
+  "enunciado": "Um backup completo é feito aos domingos, e backups **incrementais**, de segunda a sábado, à noite. Se o disco falhar na quinta-feira de manhã, a restauração exigirá",
+  "alternativas": {
+   "A": "o completo de domingo e os incrementais de segunda, terça e quarta.",
+   "B": "o completo de domingo e os incrementais de segunda a quinta.",
+   "C": "apenas os incrementais de segunda, terça e quarta.",
+   "D": "o completo de domingo e apenas o incremental de quarta.",
+   "E": "apenas o completo de domingo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cada incremental guarda só o que mudou desde a cópia anterior. Por isso, todos são necessários, na ordem.\n\n- **B:** O de quinta ainda não foi feito.\n- **C:** Falta a base, que é o completo.\n- **D:** Seria suficiente se os backups fossem **diferenciais**.\n- **E:** Perderia as alterações de segunda a quarta.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0004",
+  "topico": "PEINF-05",
+  "enunciado": "O tipo de backup que copia tudo o que mudou desde o último backup **completo** é o",
+  "alternativas": {
+   "A": "espelhado.",
+   "B": "incremental.",
+   "C": "completo.",
+   "D": "sincronizado.",
+   "E": "diferencial."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cada novo diferencial acumula tudo desde o completo. Para restaurar, bastam o completo e o último diferencial.\n\n- **A:** É cópia idêntica e contínua.\n- **B:** Copia o que mudou desde o último backup de **qualquer** tipo.\n- **C:** Copia tudo, tenha mudado ou não.\n- **D:** Repete as mudanças entre dois locais.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0005",
+  "topico": "PEINF-05",
+  "enunciado": "Um quartel precisa de um equipamento de armazenamento ligado à rede, com pastas compartilhadas e permissões diferentes por usuário. O mais adequado é",
+  "alternativas": {
+   "A": "um pen drive em cada mesa.",
+   "B": "um NAS.",
+   "C": "um DVD regravável.",
+   "D": "mais memória RAM no servidor.",
+   "E": "um HD externo ligado por USB a um só computador, usado por todos em rodízio."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É o servidor de arquivos ligado à rede, com controle de acesso por usuário.\n\n- **A:** Não fica na rede nem controla permissões.\n- **C:** Tem pouca capacidade e não fica na rede.\n- **D:** RAM não guarda arquivos de forma permanente.\n- **E:** É armazenamento direto (DAS), sem acesso em rede.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0006",
+  "topico": "PEINF-05",
+  "enunciado": "Um setor guarda o backup em um HD externo na gaveta ao lado do computador. A principal falha dessa prática é que",
+  "alternativas": {
+   "A": "um incêndio ou furto na sala pode destruir o original e a cópia.",
+   "B": "HDs externos não aceitam arquivos de backup.",
+   "C": "o backup só é válido quando feito em nuvem.",
+   "D": "a proximidade dos aparelhos apaga os dados do HD.",
+   "E": "o HD externo só guarda arquivos de texto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A cópia precisa ficar também em outro local, como manda a regra 3-2-1.\n\n- **B:** Aceitam e são muito usados.\n- **C:** A nuvem é uma opção, e não a única.\n- **D:** Não há esse efeito.\n- **E:** Guarda qualquer tipo de arquivo.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0007",
+  "topico": "PEINF-05",
+  "enunciado": "A regra 3-2-1 de backup recomenda manter",
+  "alternativas": {
+   "A": "três cópias, em duas pastas, com uma delas compactada.",
+   "B": "três backups por dia, dois por semana e um por mês.",
+   "C": "três cópias, em dois tipos de mídia, com uma delas fora do local.",
+   "D": "três discos, dois usuários e uma senha.",
+   "E": "três cópias no mesmo servidor, em duas partições e com um só administrador."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Conta o original entre as três. A cópia externa protege contra desastres.\n\n- **A:** Pastas do mesmo disco não protegem contra falha do disco.\n- **B:** A regra não define a frequência.\n- **D:** A regra não trata de usuários.\n- **E:** Se o servidor falhar, perdem-se todas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0008",
+  "topico": "PEINF-05",
+  "enunciado": "Quantos arquivos de 5 MB cabem, no máximo, em um pen drive com 2 GB livres? Considere 1 GB = 1.000 MB.",
+  "alternativas": {
+   "A": "10.000",
+   "B": "200",
+   "C": "1.000",
+   "D": "400",
+   "E": "250"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(2 \\times 1.000 = 2.000\\) MB. Depois, \\(2.000 \\div 5 = 400\\).\n\n- **A:** Multiplicou 2.000 por 5 em vez de dividir.\n- **B:** Corresponde a 1 GB livre.\n- **C:** Corresponde a arquivos de 2 MB.\n- **E:** Corresponde a dividir 2.000 por 8.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0009",
+  "topico": "PEINF-05",
+  "enunciado": "São exemplos de armazenamento **não volátil**, EXCETO:",
+  "alternativas": {
+   "A": "SSD.",
+   "B": "HD.",
+   "C": "pen drive.",
+   "D": "cartão SD.",
+   "E": "memória RAM."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Perde o conteúdo sem energia: é volátil.\n\n- **A:** Mantém os dados sem energia.\n- **B:** Mantém os dados sem energia.\n- **C:** Mantém os dados sem energia.\n- **D:** Mantém os dados sem energia.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0010",
+  "topico": "PEINF-05",
+  "enunciado": "Uma seção quer usar uma solução **do próprio Windows** para manter cópias de versões anteriores dos documentos pessoais em um HD externo. O recurso indicado é o",
+  "alternativas": {
+   "A": "Google Drive.",
+   "B": "Desfragmentador de disco.",
+   "C": "Histórico de Arquivos.",
+   "D": "Visualizador de Eventos.",
+   "E": "Gerenciador de Tarefas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Guarda versões dos arquivos das pastas do usuário em outra unidade.\n\n- **A:** É serviço de outra empresa, e não um recurso do Windows.\n- **B:** Reorganiza os arquivos no HD.\n- **D:** Mostra registros do sistema.\n- **E:** Mostra e encerra processos.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0011",
+  "topico": "PEINF-05",
+  "enunciado": "Sobre o uso de pen drives, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Apagam os arquivos quando são retirados do computador.",
+   "B": "Não transmitem vírus, por não terem sistema operacional.",
+   "C": "São indicados para guardar dados críticos por décadas, por causa da durabilidade ilimitada.",
+   "D": "São práticos para transportar arquivos, mas pouco indicados como única cópia de dados importantes.",
+   "E": "Funcionam apenas no computador em que foram formatados."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** As células se desgastam, e o aparelho pode ser perdido ou infectado.\n\n- **A:** São memória não volátil.\n- **B:** Podem carregar arquivos infectados.\n- **C:** A memória flash tem número limitado de gravações e retenção finita.\n- **E:** Funcionam em qualquer equipamento compatível.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0012",
+  "topico": "PEINF-05",
+  "enunciado": "Analise as assertivas sobre backup e assinale a alternativa que aponta a(s) correta(s).\n\nI. O incremental costuma ser mais rápido de fazer que o diferencial, ao longo da semana.\n\nII. O diferencial costuma exigir menos conjuntos na restauração que o incremental.\n\nIII. Testar a restauração é desnecessário quando o programa informa que a cópia foi concluída.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e II.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** está certa: o incremental copia só o que mudou desde a última cópia. **II** está certa: bastam o completo e o último diferencial. **III** está errada: só o teste mostra se os dados podem mesmo ser recuperados.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

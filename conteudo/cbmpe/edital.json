@@ -92,6 +92,12 @@
     "O Cebraspe dá as pistas",
     "A banca dá as pistas"
    ]
+  ],
+  "INF-06": [
+   [
+    "portal interno do CBMAL",
+    "portal interno da corporação"
+   ]
   ]
  },
  "materias": [
@@ -450,8 +456,7 @@
      "nome": "Windows 11, Painel de Controle e Prompt de Comando",
      "reaproveita": [
       "INF-01"
-     ],
-     "falta": "comandos do Prompt e detalhes do Windows 11"
+     ]
     },
     {
      "codigo": "PEINF-09",

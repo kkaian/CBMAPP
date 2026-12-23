@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEINF-09-0001",
+  "topico": "PEINF-09",
+  "enunciado": "No Word 2019 em português, os atalhos para **negrito** e para **salvar** são, respectivamente,",
+  "alternativas": {
+   "A": "Ctrl+B e Ctrl+N.",
+   "B": "Ctrl+S e Ctrl+B.",
+   "C": "Ctrl+N e Ctrl+S.",
+   "D": "Ctrl+N e Ctrl+B.",
+   "E": "Ctrl+B e Ctrl+S."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** No Word em português, N é negrito, e B salva.\n\n- **A:** Estão invertidos.\n- **B:** Ctrl+S é sublinhado.\n- **C:** Ctrl+S, no Word em português, é sublinhado.\n- **E:** São os atalhos do **Writer**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0002",
+  "topico": "PEINF-09",
+  "enunciado": "Uma seção precisa enviar o mesmo convite a 150 pessoas, com o nome e o cargo de cada uma. No Word 2019, o recurso adequado é",
+  "alternativas": {
+   "A": "a função Localizar e Substituir, feita 150 vezes.",
+   "B": "o controle de alterações.",
+   "C": "a inserção de notas de rodapé.",
+   "D": "o Pincel de Formatação.",
+   "E": "a mala direta."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Junta um documento-modelo a uma lista de dados e gera uma cópia personalizada por pessoa.\n\n- **A:** Seria trabalhoso e sujeito a erro. A mala direta existe para isso.\n- **B:** Registra as mudanças feitas no texto.\n- **C:** Acrescenta explicações no fim da página.\n- **D:** Copia formatação.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0003",
+  "topico": "PEINF-09",
+  "enunciado": "Um documento do Word 2019 tem dez páginas em pé, e só a página 5 deve ficar deitada. Para isso, é necessário inserir",
+  "alternativas": {
+   "A": "quebras de seção antes e depois dela.",
+   "B": "um cabeçalho diferente nessa página.",
+   "C": "uma tabela com o texto da página inteira.",
+   "D": "quebras de página antes e depois dela.",
+   "E": "quebras de coluna antes e depois dela."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A orientação é definida por **seção**. Isolada a página, só ela muda.\n\n- **B:** O cabeçalho não altera a orientação.\n- **C:** Não muda a orientação do papel.\n- **D:** A quebra de página não separa a configuração. O documento todo mudaria.\n- **E:** Só passam o texto para a próxima coluna.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0004",
+  "topico": "PEINF-09",
+  "enunciado": "O formato padrão dos documentos de texto do LibreOffice Writer 7 é",
+  "alternativas": {
+   "A": ".docx",
+   "B": ".odp",
+   "C": ".odt",
+   "D": ".txt",
+   "E": ".ods"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** *OpenDocument Text*.\n\n- **A:** É o padrão do Word.\n- **B:** É o padrão do Impress.\n- **D:** É texto puro, sem formatação.\n- **E:** É o padrão do Calc.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0005",
+  "topico": "PEINF-09",
+  "enunciado": "Para que o sumário automático seja criado e atualizado corretamente, os títulos do documento devem receber",
+  "alternativas": {
+   "A": "estilos de título.",
+   "B": "cor diferente do restante do texto.",
+   "C": "numeração digitada à mão.",
+   "D": "hiperlinks para a primeira página.",
+   "E": "negrito e letra maior, aplicados manualmente."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O sumário é montado a partir deles (Título 1, Título 2…).\n\n- **B:** A cor não identifica título.\n- **C:** O número digitado não cria nível de título.\n- **D:** Links não definem títulos.\n- **E:** O programa não reconhece como título a formatação manual.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0006",
+  "topico": "PEINF-09",
+  "enunciado": "Quando a revisão está ativada em \"Controlar Alterações\", o Word",
+  "alternativas": {
+   "A": "impede qualquer mudança no texto até que uma senha seja digitada.",
+   "B": "registra inserções e exclusões, que depois podem ser aceitas ou rejeitadas.",
+   "C": "corrige sozinho os erros de português.",
+   "D": "apaga as versões anteriores do documento.",
+   "E": "envia o documento por e-mail ao autor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Permite ver quem mudou e decidir sobre cada mudança.\n\n- **A:** Isso é restrição de edição.\n- **C:** Quem aponta erros é o corretor ortográfico.\n- **D:** Ele preserva a informação do que mudou.\n- **E:** Não há envio automático.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0007",
+  "topico": "PEINF-09",
+  "enunciado": "Em um editor de texto, Ctrl+Enter serve para",
+  "alternativas": {
+   "A": "imprimir o documento.",
+   "B": "inserir quebra de linha no mesmo parágrafo.",
+   "C": "salvar o documento.",
+   "D": "iniciar um novo parágrafo.",
+   "E": "inserir uma quebra de página."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O texto seguinte começa em nova página. Funciona no Word e no Writer.\n\n- **A:** É Ctrl+P.\n- **B:** É Shift+Enter.\n- **C:** É Ctrl+B no Word em português e Ctrl+S no Writer.\n- **D:** É Enter.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0008",
+  "topico": "PEINF-09",
+  "enunciado": "Sobre o Writer do LibreOffice 7, assinale a alternativa **incorreta**.",
+  "alternativas": {
+   "A": "Permite registrar as alterações feitas no texto.",
+   "B": "Permite inserir tabelas e imagens no texto.",
+   "C": "Não permite exportar o documento em PDF sem um programa adicional.",
+   "D": "Permite usar estilos de parágrafo e de página.",
+   "E": "Permite salvar documentos no formato .docx."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A exportação em PDF é recurso nativo do Writer.\n\n- **A:** Correto: Editar › Gravar alterações.\n- **B:** Correto.\n- **D:** Correto.\n- **E:** Correto: grava e abre arquivos do Word.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0009",
+  "topico": "PEINF-09",
+  "enunciado": "Um parágrafo em que as linhas ficam alinhadas às margens esquerda **e** direita está",
+  "alternativas": {
+   "A": "centralizado.",
+   "B": "com recuo deslocado.",
+   "C": "com espaçamento duplo.",
+   "D": "justificado.",
+   "E": "alinhado à esquerda."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O programa ajusta os espaços entre as palavras. Atalho: Ctrl+J.\n\n- **A:** Fica no meio, com as duas bordas irregulares.\n- **B:** Recuo é a distância da margem, e não alinhamento.\n- **C:** É a distância entre linhas.\n- **E:** A borda direita fica irregular.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0010",
+  "topico": "PEINF-09",
+  "enunciado": "Um relatório tem capa e índice sem número, e a numeração deve começar em 1 na introdução. No Word 2019, o procedimento é",
+  "alternativas": {
+   "A": "separar as partes em seções e desvincular o rodapé da introdução do anterior.",
+   "B": "mudar a cor do número da capa para branco.",
+   "C": "salvar a capa em .pdf e o restante em .docx.",
+   "D": "apagar o número da capa e do índice, o que não afeta as demais páginas.",
+   "E": "digitar o número à mão no fim de cada página."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sem o vínculo, cada seção tem seu rodapé, e a numeração pode ser reiniciada em 1.\n\n- **B:** Só esconde o número. A introdução não começaria em 1.\n- **C:** Divide o arquivo e não configura a numeração.\n- **D:** Na mesma seção, apagar o número o remove de **todas**.\n- **E:** Qualquer alteração no texto desordenaria os números.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0011",
+  "topico": "PEINF-09",
+  "enunciado": "O usuário copiou um texto de um site e quer colá-lo no Word 2019 sem trazer cores e fontes de lá. Deve escolher a opção",
+  "alternativas": {
+   "A": "Manter Formatação Original.",
+   "B": "Pincel de Formatação.",
+   "C": "Manter Somente Texto.",
+   "D": "Imagem.",
+   "E": "Mesclar Células."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cola o conteúdo sem a formatação de origem.\n\n- **A:** Traz as cores e fontes do site.\n- **B:** Copia formatação, que é o oposto do desejado.\n- **D:** Cola uma figura, que não pode ser editada como texto.\n- **E:** É recurso de tabela.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0012",
+  "topico": "PEINF-09",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. No Writer, Ctrl+B aplica negrito.\n\nII. No Word 2019 em português, Ctrl+T seleciona todo o texto.\n\nIII. No Writer, Ctrl+N aplica negrito.",
+  "alternativas": {
+   "A": "Apenas III.",
+   "B": "Apenas I e II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** **I** e **II** estão certas. **III** está errada: no Writer, Ctrl+N abre um **novo** documento. O negrito com N é do Word em português.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

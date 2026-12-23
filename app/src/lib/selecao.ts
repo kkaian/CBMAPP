@@ -40,7 +40,24 @@ export async function itensDoTopico(topico: string, n: number): Promise<Questao[
 
 export async function itensDaMateria(materia: string, n: number): Promise<Questao[]> {
   const dados = await carregarMateria(materia)
+  if (materia === MATERIA_COM_TEXTO && n >= 2) {
+    const bloco = await blocoComTexto(dados.questoes, Math.ceil(n / 2))
+    return [...bloco, ...await priorizar(dados.questoes.filter((q) => !q.grupo), n - bloco.length)]
+  }
   return priorizar(dados.questoes, n)
+}
+
+// Na AOCP, a prova de Português parte de um texto. As sessões da matéria e os simulados abrem com um texto-base
+// e até metade das questões sobre ele; o sorteio puro muitas vezes não trazia texto algum.
+export const MATERIA_COM_TEXTO = 'PEPT'
+
+export async function blocoComTexto(questoes: Questao[], max: number): Promise<Questao[]> {
+  const feitas = new Set((await db.respostas.where('itemId').anyOf(questoes.filter((q) => q.grupo).map((q) => q.id)).toArray()).map((r) => r.itemId))
+  const grupos = new Map<string, Questao[]>()
+  for (const q of questoes) if (q.grupo) grupos.set(q.grupo, [...(grupos.get(q.grupo) ?? []), q])
+  const ineditas = (g: Questao[]) => Math.min(max, g.filter((q) => !feitas.has(q.id)).length)
+  const melhor = embaralhar([...grupos.values()]).sort((a, b) => ineditas(b) - ineditas(a))[0]
+  return melhor ? priorizar(melhor, max) : []
 }
 
 export async function itensDeRevisao(n: number): Promise<Questao[]> {
@@ -86,5 +103,12 @@ export async function itensRelampago(n = 5): Promise<Questao[]> {
   const fracos = new Set(Object.entries(diag).filter(([, d]) => d.status === 'critico' || d.status === 'construcao').map(([t]) => t))
   const dosFracos = embaralhar(todas.filter((q) => fracos.has(q.topico))).slice(0, Math.ceil(n / 2))
   const outros = embaralhar(todas.filter((q) => !dosFracos.includes(q))).slice(0, n - dosFracos.length)
-  return embaralhar([...dosFracos, ...outros])
+  const saida = embaralhar([...dosFracos, ...outros])
+  // com 2 ou mais de Português do CBMPE, uma delas traz texto para interpretar
+  const semTexto = saida.filter((q) => materiaDoTopico(q.topico) === MATERIA_COM_TEXTO)
+  if (semTexto.length >= 2 && !semTexto.some((q) => q.grupo)) {
+    const nova = embaralhar(todas.filter((q) => q.grupo && materiaDoTopico(q.topico) === MATERIA_COM_TEXTO))[0]
+    if (nova) saida[saida.indexOf(semTexto[0])] = nova
+  }
+  return saida
 }

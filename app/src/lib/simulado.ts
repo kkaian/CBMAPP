@@ -3,6 +3,7 @@ import { concurso, doConcurso } from './concurso'
 import { db } from './db'
 import { registrarResposta } from './estudo'
 import { diagnosticoPorTopico } from './stats'
+import { blocoComTexto, MATERIA_COM_TEXTO } from './selecao'
 import { agendarSincronizacao } from './sync'
 import type { Edital, Questao, RegistroResposta, RegistroSimulado, TipoSimulado } from './types'
 
@@ -38,6 +39,9 @@ async function sortear(questoes: Questao[], n: number): Promise<Questao[]> {
   const ordem = await porPrioridade(questoes.filter((q) => q.status === 'ok'))
   const usados = new Set<string>()
   const saida: Questao[] = []
+  if (n >= 2 && ordem.length && materiaDoTopico(ordem[0].topico) === MATERIA_COM_TEXTO) {
+    for (const x of await blocoComTexto(ordem, Math.ceil(n / 2))) { usados.add(x.id); saida.push(x) }
+  }
   for (const q of ordem) {
     if (saida.length >= n) break
     if (usados.has(q.id)) continue

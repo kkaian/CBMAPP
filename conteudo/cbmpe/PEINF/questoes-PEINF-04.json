@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEINF-04-0001",
+  "topico": "PEINF-04",
+  "enunciado": "O golpe em que o criminoso envia mensagem que imita um banco para obter a senha da vítima chama-se",
+  "alternativas": {
+   "A": "ransomware.",
+   "B": "keylogger.",
+   "C": "phishing.",
+   "D": "spam.",
+   "E": "backdoor."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A mensagem é a \"isca\": leva a vítima a entregar os dados.\n\n- **A:** É programa que sequestra os dados e pede resgate.\n- **B:** É programa que registra o que se digita.\n- **D:** É mensagem não solicitada, em massa. Pode carregar phishing, mas o nome do golpe é outro.\n- **E:** É uma porta de acesso escondida no sistema.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0002",
+  "topico": "PEINF-04",
+  "enunciado": "Quanto às ferramentas de proteção de redes, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "O IDS detecta atividades suspeitas e emite alertas, enquanto o IPS também pode bloqueá-las.",
+   "B": "O IDS bloqueia o ataque, enquanto o IPS apenas registra o que aconteceu.",
+   "C": "O firewall remove os vírus que já estão instalados nas máquinas da rede e recupera os arquivos danificados.",
+   "D": "O antivírus impede qualquer ataque de engenharia social.",
+   "E": "A VPN é um antivírus que funciona em rede."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O \"D\" é de detecção, e o \"P\", de prevenção.\n\n- **B:** As funções estão invertidas.\n- **C:** Ele filtra tráfego. Quem remove é o antivírus.\n- **D:** Engenharia social engana a pessoa.\n- **E:** É um túnel criptografado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0003",
+  "topico": "PEINF-04",
+  "enunciado": "Para reduzir o risco de phishing e de engenharia social em um quartel, a estratégia mais eficaz é",
+  "alternativas": {
+   "A": "instalar um antivírus gratuito e dispensar orientações à equipe.",
+   "B": "exigir senha longa como única medida de proteção.",
+   "C": "instalar câmeras de vigilância nas salas em que há computadores.",
+   "D": "combinar treinamento periódico, política de segurança e ferramentas técnicas.",
+   "E": "proibir o uso de qualquer computador ligado à rede."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O alvo do golpe é a pessoa. Por isso, a tecnologia sozinha não basta.\n\n- **A:** O antivírus não impede que a pessoa seja enganada.\n- **B:** A vítima do golpe entrega até a senha mais forte.\n- **C:** Protege o ambiente físico, e não contra mensagens falsas.\n- **E:** Inviabiliza o serviço e não é estratégia de segurança razoável.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0004",
+  "topico": "PEINF-04",
+  "enunciado": "Garantir que a informação só seja vista por pessoas autorizadas corresponde ao princípio da",
+  "alternativas": {
+   "A": "irretratabilidade.",
+   "B": "confidencialidade.",
+   "C": "disponibilidade.",
+   "D": "autenticidade.",
+   "E": "integridade."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Trata do sigilo. A criptografia e as permissões ajudam a garanti-la.\n\n- **A:** Impede que o autor negue o que fez.\n- **C:** Garante o acesso quando necessário.\n- **D:** Garante a identidade do autor ou da origem.\n- **E:** Garante que a informação não foi alterada indevidamente.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0005",
+  "topico": "PEINF-04",
+  "enunciado": "Um funcionário abriu um anexo e, minutos depois, todos os arquivos ficaram ilegíveis, com um aviso que exigia pagamento em criptomoeda. O programa responsável é um",
+  "alternativas": {
+   "A": "ransomware.",
+   "B": "spyware.",
+   "C": "worm.",
+   "D": "rootkit.",
+   "E": "adware."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Criptografa os dados e cobra resgate. A melhor defesa é ter backup fora da máquina.\n\n- **B:** Espiona e envia informações, sem bloquear os arquivos.\n- **C:** Espalha-se sozinho pela rede. O sinal descrito é o sequestro dos dados.\n- **D:** Esconde a presença do invasor no sistema.\n- **E:** Exibe propaganda.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0006",
+  "topico": "PEINF-04",
+  "enunciado": "Assinale a alternativa que **não** apresenta autenticação de dois fatores.",
+  "alternativas": {
+   "A": "PIN e chave física de segurança.",
+   "B": "Senha e código gerado no celular.",
+   "C": "Senha e resposta a uma pergunta secreta.",
+   "D": "Cartão e impressão digital.",
+   "E": "Senha e reconhecimento facial."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** As duas são algo que a pessoa **sabe**: é um só tipo de fator.\n\n- **A:** Algo que sabe + algo que tem.\n- **B:** Algo que sabe + algo que tem.\n- **D:** Algo que tem + algo que é.\n- **E:** Algo que sabe + algo que é.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0007",
+  "topico": "PEINF-04",
+  "enunciado": "Na criptografia assimétrica, para enviar uma mensagem que só Ana consiga ler, o remetente deve cifrá-la com",
+  "alternativas": {
+   "A": "a chave privada do remetente.",
+   "B": "a chave pública de Ana.",
+   "C": "a senha do e-mail de Ana.",
+   "D": "a chave privada de Ana.",
+   "E": "a chave pública do remetente."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Só a chave **privada** de Ana, que está com ela, decifra.\n\n- **A:** Qualquer pessoa com a chave pública dele leria. Serve para **assinar**, e não para dar sigilo.\n- **C:** Senha de e-mail não é chave criptográfica da mensagem.\n- **D:** A chave privada é secreta e não deve ser conhecida pelo remetente.\n- **E:** Só o próprio remetente conseguiria decifrar.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0008",
+  "topico": "PEINF-04",
+  "enunciado": "A divisão da rede de uma corporação em sub-redes, de modo que o setor de visitantes não alcance os servidores de dados sigilosos, é chamada de",
+  "alternativas": {
+   "A": "desfragmentação.",
+   "B": "compactação.",
+   "C": "espelhamento.",
+   "D": "segmentação de rede.",
+   "E": "criptografia de ponta a ponta."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Limita o alcance de um invasor e o acesso a recursos críticos.\n\n- **A:** Organiza arquivos no HD.\n- **B:** Reduz o tamanho de arquivos.\n- **C:** É a cópia idêntica em outro disco.\n- **E:** Protege o conteúdo da comunicação entre dois extremos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0009",
+  "topico": "PEINF-04",
+  "enunciado": "Assinale a alternativa que apresenta a prática mais segura em relação a senhas.",
+  "alternativas": {
+   "A": "Usar a mesma senha forte em todos os serviços, para não correr o risco de esquecê-la.",
+   "B": "Enviar a senha a um colega, por segurança.",
+   "C": "Anotar a senha em um papel colado no monitor.",
+   "D": "Usar o nome do filho com o ano de nascimento.",
+   "E": "Usar senha longa e diferente para cada serviço, guardada em um gerenciador de senhas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Se um serviço vazar, os outros continuam protegidos.\n\n- **A:** Um vazamento abriria todas as contas.\n- **B:** Senha é pessoal.\n- **C:** Qualquer pessoa que passe vê a senha.\n- **D:** É fácil de descobrir.",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0010",
+  "topico": "PEINF-04",
+  "enunciado": "A respeito dos firewalls de próxima geração (NGFW), é correto afirmar que",
+  "alternativas": {
+   "A": "são programas que registram as teclas digitadas.",
+   "B": "são incapazes de examinar qualquer tráfego criptografado que passe pela rede da organização.",
+   "C": "servem apenas para acelerar a conexão com a internet.",
+   "D": "tornam desnecessários o antivírus, o backup e o treinamento das equipes.",
+   "E": "reúnem o filtro de tráfego e recursos como controle de aplicativos e prevenção de intrusão."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É o que os distingue do firewall tradicional, limitado a portas e endereços.\n\n- **A:** Isso é keylogger.\n- **B:** Quando configurados para isso, podem inspecionar esse tráfego.\n- **C:** A função é de segurança.\n- **D:** Nenhuma ferramenta substitui as demais camadas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0011",
+  "topico": "PEINF-04",
+  "enunciado": "Relacione os programas maliciosos às descrições e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Vírus\n2. Worm\n3. Cavalo de Troia\n\n( ) Espalha-se sozinho pela rede, explorando falhas.\n\n( ) Finge ser um programa útil e executa ações escondidas.\n\n( ) Precisa de um arquivo hospedeiro que seja executado.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "1 – 3 – 2.",
+   "C": "2 – 1 – 3.",
+   "D": "3 – 2 – 1.",
+   "E": "2 – 3 – 1."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O **worm (2)** não precisa de hospedeiro. O **cavalo de Troia (3)** se disfarça. O **vírus (1)** se anexa a um arquivo e age quando ele é executado.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0012",
+  "topico": "PEINF-04",
+  "enunciado": "A assinatura digital de um documento eletrônico permite verificar",
+  "alternativas": {
+   "A": "quem assinou e se o conteúdo foi alterado depois.",
+   "B": "se o texto está de acordo com a norma-padrão.",
+   "C": "se o documento foi impresso em papel oficial.",
+   "D": "se o conteúdo está em sigilo para terceiros.",
+   "E": "quantas vezes o documento foi lido."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Garante autenticidade e integridade.\n\n- **B:** Não avalia o conteúdo.\n- **C:** Ela existe só no meio eletrônico.\n- **D:** Assinar não esconde o texto. Para isso, é preciso cifrar.\n- **E:** Não conta leituras.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

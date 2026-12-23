@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useParams } from 'react-router-dom'
 import { Rico } from '../components/Rico'
+import { Secoes } from '../components/Secoes'
 import { EscolherQuantidade, useQuantidade } from '../components/Quantidade'
 import { Botao, Cabecalho, Card, Carregando, Pill, StatusPill } from '../components/ui'
 import { acharTopico, carregarMateria, materiaDoTopico, useAsync, useIndice } from '../lib/conteudo'
@@ -75,7 +76,7 @@ export default function Topico() {
           )}
           <Card>
             {conteudo[abaAtual]
-              ? <Rico texto={conteudo[abaAtual]!} />
+              ? abaAtual === 'teoria' ? <Secoes key={cod} texto={conteudo.teoria!} /> : <Rico texto={conteudo[abaAtual]!} />
               : <div className="text-suave text-sm">Conteúdo deste tópico ainda não foi produzido. Ele entra conforme a produção avança.</div>}
           </Card>
           {(abaAtual === 'resumo' || abaAtual === 'teoria') && conteudo[abaAtual] && (

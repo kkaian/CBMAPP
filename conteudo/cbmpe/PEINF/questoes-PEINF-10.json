@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEINF-10-0001",
+  "topico": "PEINF-10",
+  "enunciado": "No Excel 2019, as células A1, A2 e A3 contêm 10, 20 e 30. A fórmula =SOMA(A1;A3) resulta em",
+  "alternativas": {
+   "A": "30",
+   "B": "40",
+   "C": "20",
+   "D": "50",
+   "E": "60"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O ponto e vírgula soma **só** A1 e A3: \\(10 + 30 = 40\\).\n\n- **A:** Somaria apenas A1 e A2, ou traria só A3.\n- **C:** É a média do intervalo.\n- **D:** Seria A2 + A3.\n- **E:** Seria o resultado de =SOMA(A1:A3).",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0002",
+  "topico": "PEINF-10",
+  "enunciado": "Em uma planilha, B1 = 8, B2 está vazia e B3 = 4. A fórmula =MÉDIA(B1:B3) resulta em",
+  "alternativas": {
+   "A": "6",
+   "B": "4",
+   "C": "12",
+   "D": "#DIV/0!",
+   "E": "8"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Célula vazia é ignorada: \\((8 + 4) \\div 2 = 6\\).\n\n- **B:** Dividiu 12 por 3, como se a vazia valesse zero.\n- **C:** É a soma.\n- **D:** O erro só aparece se não houver nenhum número.\n- **E:** É o maior valor.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0003",
+  "topico": "PEINF-10",
+  "enunciado": "Com A1 = 7 e B1 = 5, a fórmula =SE(A1+B1>12;\"Alto\";SE(A1>B1;\"Médio\";\"Baixo\")) resulta em",
+  "alternativas": {
+   "A": "VERDADEIRO",
+   "B": "Baixo",
+   "C": "Médio",
+   "D": "12",
+   "E": "Alto"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(7 + 5 = 12\\), que **não é maior** que 12. Vai para o segundo SE: \\(7 > 5\\) é verdadeiro.\n\n- **A:** A função devolve os textos indicados.\n- **B:** Exigiria A1 menor ou igual a B1.\n- **D:** A função não devolve a soma.\n- **E:** Exigiria soma maior que 12. Ela é igual.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0004",
+  "topico": "PEINF-10",
+  "enunciado": "A célula C1 contém =$A1*B$1. Ao ser copiada para D3, a fórmula passa a ser",
+  "alternativas": {
+   "A": "=$B3*C$1",
+   "B": "=A3*C1",
+   "C": "=$A3*C$3",
+   "D": "=$A1*B$1",
+   "E": "=$A3*C$1"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Uma coluna para a direita e duas linhas para baixo: A está travada e a linha 1 vira 3; B vira C e a linha 1 está travada.\n\n- **A:** A coluna A está travada pelo cifrão.\n- **B:** Os cifrões permanecem ao copiar.\n- **C:** A linha de B$1 está travada.\n- **D:** Só ficaria igual se tudo estivesse travado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0005",
+  "topico": "PEINF-10",
+  "enunciado": "A função que conta quantas células de um intervalo **não estão vazias** é",
+  "alternativas": {
+   "A": "CONT.VALORES",
+   "B": "CONTAR.VAZIO",
+   "C": "CONT.SE",
+   "D": "SOMA",
+   "E": "CONT.NÚM"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Conta números, textos e datas.\n\n- **B:** Conta as vazias.\n- **C:** Conta as que atendem a um critério.\n- **D:** Soma os números.\n- **E:** Conta só as que têm número.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0006",
+  "topico": "PEINF-10",
+  "enunciado": "Uma planilha tem o município na coluna A e o número de ocorrências na coluna B. Para somar só as ocorrências de Olinda, a fórmula correta é",
+  "alternativas": {
+   "A": "=SOMASE(B2:B50;\"Olinda\";A2:A50)",
+   "B": "=SE(A2:A50;\"Olinda\";B2:B50)",
+   "C": "=SOMA(A2:A50;\"Olinda\")",
+   "D": "=SOMASE(A2:A50;\"Olinda\";B2:B50)",
+   "E": "=CONT.SE(A2:A50;\"Olinda\")"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ordem: onde procurar, o critério e o que somar.\n\n- **A:** Procura o nome na coluna de números.\n- **B:** SE testa uma condição. Não soma por critério.\n- **C:** SOMA não aceita critério.\n- **E:** Conta as linhas de Olinda, sem somar as ocorrências.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0007",
+  "topico": "PEINF-10",
+  "enunciado": "O formato padrão das planilhas do LibreOffice Calc 7 é",
+  "alternativas": {
+   "A": ".odp",
+   "B": ".csv",
+   "C": ".odt",
+   "D": ".xlsx",
+   "E": ".ods"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** *OpenDocument Spreadsheet*.\n\n- **A:** É o padrão do Impress.\n- **B:** É texto separado por vírgulas ou ponto e vírgula.\n- **C:** É o padrão do Writer.\n- **D:** É o padrão do Excel.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0008",
+  "topico": "PEINF-10",
+  "enunciado": "A tabela A2:C4 traz: linha 2 – 101, Ana, 30; linha 3 – 102, Bruno, 25; linha 4 – 103, Carla, 28. A fórmula =PROCV(102;A2:C4;3;FALSO) resulta em",
+  "alternativas": {
+   "A": "28",
+   "B": "25",
+   "C": "Bruno",
+   "D": "#N/D",
+   "E": "102"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Procura 102 na primeira coluna e devolve a **3ª** coluna da mesma linha.\n\n- **A:** Está na linha do 103.\n- **C:** Seria a 2ª coluna.\n- **D:** O valor 102 existe na primeira coluna.\n- **E:** Seria a 1ª coluna.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0009",
+  "topico": "PEINF-10",
+  "enunciado": "Uma fórmula do Excel mostra o erro #REF!. A causa mais provável é",
+  "alternativas": {
+   "A": "a divisão de um número por zero.",
+   "B": "a falta do valor procurado na tabela.",
+   "C": "a exclusão de uma célula usada na fórmula.",
+   "D": "o nome da função escrito errado.",
+   "E": "a coluna estreita demais para o número."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A referência deixou de existir.\n\n- **A:** Gera #DIV/0!.\n- **B:** Gera #N/D.\n- **D:** Gera #NOME?.\n- **E:** Mostra #####.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0010",
+  "topico": "PEINF-10",
+  "enunciado": "Para resumir milhares de linhas de ocorrências por mês e por tipo, arrastando campos para linhas, colunas e valores, o recurso indicado é",
+  "alternativas": {
+   "A": "a tabela dinâmica.",
+   "B": "a formatação condicional.",
+   "C": "a validação de dados.",
+   "D": "a mesclagem de células.",
+   "E": "o congelamento de painéis."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Agrupa e resume grandes volumes sem fórmulas. Existe no Excel e no Calc.\n\n- **B:** Muda a aparência das células conforme regras.\n- **C:** Limita o que pode ser digitado.\n- **D:** Une células vizinhas.\n- **E:** Mantém linhas ou colunas visíveis na rolagem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0011",
+  "topico": "PEINF-10",
+  "enunciado": "Sobre o Calc do LibreOffice 7, assinale a alternativa **incorreta**.",
+  "alternativas": {
+   "A": "Permite referência a células de outra planilha do arquivo.",
+   "B": "Não oferece recurso para ordenar ou filtrar os dados.",
+   "C": "Permite criar gráficos a partir dos dados.",
+   "D": "Permite abrir arquivos do Excel.",
+   "E": "Permite usar macros para automatizar tarefas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Classificar e filtrar (AutoFiltro) são recursos básicos do Calc.\n\n- **A:** Correto: por exemplo, $Planilha2.A1.\n- **C:** Correto.\n- **D:** Correto.\n- **E:** Correto.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0012",
+  "topico": "PEINF-10",
+  "enunciado": "Considere A1 = 2, A2 = 3 e A3 = 4. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. =A1+A2*A3 resulta em 20.\n\nII. =(A1+A2)*A3 resulta em 20.\n\nIII. =A1^A2 resulta em 8.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** está errada: a multiplicação vem antes: \\(2 + 3 \\times 4 = 14\\). **II** está certa: \\(5 \\times 4 = 20\\). **III** está certa: \"^\" é potência, e \\(2^3 = 8\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

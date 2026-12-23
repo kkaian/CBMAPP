@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEINF-03-0001",
+  "topico": "PEINF-03",
+  "enunciado": "O modelo de nuvem em que o usuário utiliza um programa pronto pelo navegador, sem instalar nem administrar servidores, é o",
+  "alternativas": {
+   "A": "on-premises.",
+   "B": "DaaS, na forma de discos físicos alugados.",
+   "C": "PaaS.",
+   "D": "SaaS.",
+   "E": "IaaS."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** *Software as a Service*: o serviço entregue é o programa, como um webmail.\n\n- **A:** É o oposto: a estrutura fica na própria organização.\n- **B:** O modelo não trata de discos físicos entregues ao cliente.\n- **C:** Entrega um ambiente para desenvolver e publicar sistemas.\n- **E:** Entrega infraestrutura: servidores virtuais, disco e rede.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0002",
+  "topico": "PEINF-03",
+  "enunciado": "Uma equipe de programadores quer publicar um aplicativo sem cuidar de servidor, sistema operacional e atualizações, mas quer controlar o código. O modelo adequado é o",
+  "alternativas": {
+   "A": "SaaS.",
+   "B": "backup em nuvem.",
+   "C": "PaaS.",
+   "D": "nuvem privada.",
+   "E": "IaaS."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A plataforma já vem pronta e mantida pelo provedor. A equipe cuida só do aplicativo e dos dados.\n\n- **A:** Nele o aplicativo já vem pronto, e a equipe não controlaria o código.\n- **B:** Guarda cópias. Não executa o aplicativo.\n- **D:** É modelo de **implantação**, e não de serviço.\n- **E:** Nele a equipe teria de cuidar do sistema operacional e das atualizações.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0003",
+  "topico": "PEINF-03",
+  "enunciado": "A capacidade da nuvem de aumentar e reduzir recursos conforme a demanda é chamada de",
+  "alternativas": {
+   "A": "elasticidade.",
+   "B": "redundância.",
+   "C": "criptografia.",
+   "D": "portabilidade.",
+   "E": "virtualização."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Exemplo: mais servidores no dia da inscrição e menos no dia seguinte.\n\n- **B:** É ter cópias ou componentes de reserva.\n- **C:** Protege o conteúdo dos dados.\n- **D:** É poder levar dados ou sistemas de um lugar a outro.\n- **E:** É criar máquinas virtuais. Ajuda a ter elasticidade, mas não é o mesmo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0004",
+  "topico": "PEINF-03",
+  "enunciado": "Um órgão mantém os dados sigilosos em servidores próprios e hospeda o portal de notícias em um provedor externo, com integração entre os dois ambientes. Trata-se de nuvem",
+  "alternativas": {
+   "A": "privada.",
+   "B": "comunitária.",
+   "C": "pública.",
+   "D": "local.",
+   "E": "híbrida."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Combina a privada (dados sigilosos) com a pública (portal).\n\n- **A:** Só parte da estrutura é exclusiva do órgão.\n- **B:** É dividida por organizações com interesses comuns.\n- **C:** Só parte da estrutura está no provedor externo.\n- **D:** Não é o nome de um modelo de nuvem com provedor externo.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0005",
+  "topico": "PEINF-03",
+  "enunciado": "Sobre o armazenamento em nuvem, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Os arquivos não podem ser acessados pelo celular.",
+   "B": "Os arquivos ficam em centros de dados do provedor ou de empresas contratadas por ele.",
+   "C": "Os arquivos dispensam senha, pois a nuvem reconhece o usuário.",
+   "D": "Os arquivos ficam visíveis a todos os clientes da nuvem pública.",
+   "E": "Os arquivos ficam apenas no computador do usuário e são exibidos pelo site do serviço."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O provedor pode usar estrutura própria ou de terceiros.\n\n- **A:** O acesso por vários aparelhos é uma das vantagens.\n- **C:** O acesso exige autenticação.\n- **D:** \"Pública\" é a infraestrutura. Os dados continuam restritos ao dono.\n- **E:** Eles são enviados aos servidores do serviço.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0006",
+  "topico": "PEINF-03",
+  "enunciado": "Um servidor apagou, por engano, um arquivo da pasta sincronizada do OneDrive em seu notebook. É correto afirmar que",
+  "alternativas": {
+   "A": "a exclusão só ocorre na nuvem se for feita pelo navegador.",
+   "B": "o arquivo não pode ser recuperado por nenhum meio.",
+   "C": "a exclusão tende a se repetir na nuvem, mas o arquivo pode ser buscado na lixeira do serviço.",
+   "D": "o arquivo só é apagado da nuvem se o notebook for formatado.",
+   "E": "a nuvem mantém o arquivo na pasta para sempre, pois sincronizar é o mesmo que fazer backup."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A sincronização repete as ações. A lixeira do serviço guarda o item por um período.\n\n- **A:** A pasta local e a nuvem são sincronizadas nos dois sentidos.\n- **B:** A lixeira do serviço e o backup são caminhos possíveis.\n- **D:** A formatação não tem relação com a sincronização.\n- **E:** Sincronizar é espelhar: a exclusão também é espelhada.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0007",
+  "topico": "PEINF-03",
+  "enunciado": "São vantagens normalmente associadas à computação em nuvem, EXCETO:",
+  "alternativas": {
+   "A": "funcionamento completo sem nenhuma conexão.",
+   "B": "facilidade para compartilhar arquivos.",
+   "C": "pagamento conforme o uso.",
+   "D": "acesso por aparelhos diferentes.",
+   "E": "atualização feita pelo provedor."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O acesso à nuvem depende da rede. Só parte dos arquivos pode ficar disponível off-line.\n\n- **B:** É vantagem: basta enviar um link com permissão.\n- **C:** É vantagem: evita comprar equipamento que ficaria parado.\n- **D:** É vantagem: basta conexão e login.\n- **E:** É vantagem, sobretudo em SaaS.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0008",
+  "topico": "PEINF-03",
+  "enunciado": "No modelo IaaS, a responsabilidade por instalar e atualizar o sistema operacional da máquina virtual é, em regra,",
+  "alternativas": {
+   "A": "da operadora de internet do cliente.",
+   "B": "de ninguém, pois máquinas virtuais não têm sistema operacional.",
+   "C": "do fabricante do computador usado para o acesso.",
+   "D": "do provedor, como no SaaS.",
+   "E": "do cliente."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O provedor cuida do hardware e da virtualização. Do sistema operacional para cima, cuida o cliente.\n\n- **A:** Ela só fornece a conexão.\n- **B:** Elas têm sistema operacional próprio.\n- **C:** O aparelho do usuário não interfere na máquina virtual.\n- **D:** No SaaS, sim. No IaaS, o cliente recebe a infraestrutura \"crua\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0009",
+  "topico": "PEINF-03",
+  "enunciado": "Uma prefeitura avalia levar seus sistemas para a nuvem. Entre os cuidados a tomar, o mais adequado é",
+  "alternativas": {
+   "A": "escolher o serviço que dispensa conexão com a internet.",
+   "B": "dispensar senhas fortes, já que a proteção passa a ser do provedor.",
+   "C": "eliminar todas as cópias de segurança, já que a nuvem não apresenta falhas.",
+   "D": "definir no contrato quem responde pela segurança, pela disponibilidade e pela devolução dos dados.",
+   "E": "usar uma só senha para toda a equipe, a fim de facilitar o suporte."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A segurança é dividida entre as partes, e o contrato evita surpresas, inclusive na troca de fornecedor.\n\n- **A:** A nuvem depende de conexão.\n- **B:** O cliente continua responsável pelos acessos.\n- **C:** Provedores também falham, e pessoas também apagam dados.\n- **E:** Impede saber quem fez o quê e aumenta o risco.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0010",
+  "topico": "PEINF-03",
+  "enunciado": "Assinale a alternativa que associa corretamente o serviço ao modelo de nuvem.",
+  "alternativas": {
+   "A": "Webmail acessado pelo navegador – SaaS.",
+   "B": "Aluguel de servidor virtual – SaaS.",
+   "C": "Ambiente para publicar aplicativos – IaaS.",
+   "D": "Planilha on-line – PaaS.",
+   "E": "Editor de textos on-line – IaaS."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É um programa pronto, usado pela internet.\n\n- **B:** É IaaS.\n- **C:** É PaaS.\n- **D:** É SaaS.\n- **E:** É SaaS.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0011",
+  "topico": "PEINF-03",
+  "enunciado": "Analise as assertivas sobre computação em nuvem e assinale a alternativa que aponta a(s) correta(s).\n\nI. Na nuvem privada, a infraestrutura é usada por uma única organização.\n\nII. Na nuvem pública, a infraestrutura é compartilhada entre vários clientes, com dados separados.\n\nIII. A nuvem privada tem de ficar, obrigatoriamente, no prédio da organização.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** **I** e **II** estão certas. **III** está errada: a nuvem privada pode ser hospedada por um terceiro. O que a define é o uso **exclusivo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0012",
+  "topico": "PEINF-03",
+  "enunciado": "Assinale a alternativa que traz apenas serviços de armazenamento em nuvem.",
+  "alternativas": {
+   "A": "Dropbox, Linux e OneDrive.",
+   "B": "OneDrive, Firefox e Dropbox.",
+   "C": "Google Drive, OneDrive e Excel.",
+   "D": "Google Drive, Windows e Dropbox.",
+   "E": "Google Drive, OneDrive e Dropbox."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Os três guardam e sincronizam arquivos pela internet.\n\n- **A:** Linux é sistema operacional.\n- **B:** Firefox é navegador.\n- **C:** Excel é programa de planilhas.\n- **D:** Windows é sistema operacional.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

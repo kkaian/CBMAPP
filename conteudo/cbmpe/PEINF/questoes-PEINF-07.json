@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEINF-07-0001",
+  "topico": "PEINF-07",
+  "enunciado": "A memória RAM caracteriza-se por",
+  "alternativas": {
+   "A": "guardar os arquivos de forma permanente.",
+   "B": "fazer os cálculos do processador.",
+   "C": "perder o conteúdo quando falta energia.",
+   "D": "conter o programa que inicia o computador.",
+   "E": "ser mais lenta que o disco rígido."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É volátil: guarda programas e dados só enquanto estão em uso.\n\n- **A:** Isso é papel do HD e do SSD.\n- **B:** Quem calcula é a ULA.\n- **D:** O firmware fica em memória ROM/flash.\n- **E:** É muito mais rápida.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0002",
+  "topico": "PEINF-07",
+  "enunciado": "Assinale a alternativa que traz apenas dispositivos de **entrada e saída**.",
+  "alternativas": {
+   "A": "Tela sensível ao toque, multifuncional e headset.",
+   "B": "Projetor, monitor comum e impressora comum.",
+   "C": "Webcam, microfone e tela sensível ao toque.",
+   "D": "Multifuncional, teclado e caixa de som.",
+   "E": "Teclado, mouse e scanner."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A tela mostra e recebe toque; a multifuncional imprime e digitaliza; o headset tem fone e microfone.\n\n- **B:** São só de saída.\n- **C:** Webcam e microfone são só de entrada.\n- **D:** Teclado é entrada, e caixa de som é saída.\n- **E:** São só de entrada.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0003",
+  "topico": "PEINF-07",
+  "enunciado": "No processador, a parte que realiza operações aritméticas e comparações lógicas é",
+  "alternativas": {
+   "A": "o registrador.",
+   "B": "a ULA.",
+   "C": "o barramento.",
+   "D": "a memória cache.",
+   "E": "a UC."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Unidade Lógica e Aritmética.\n\n- **A:** Guarda os dados da operação em andamento.\n- **C:** É o caminho por onde os dados passam.\n- **D:** Guarda dados usados com frequência.\n- **E:** A Unidade de Controle coordena a execução das instruções.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0004",
+  "topico": "PEINF-07",
+  "enunciado": "Assinale a alternativa que ordena as memórias da mais rápida para a mais lenta.",
+  "alternativas": {
+   "A": "RAM, cache, registrador, HD, SSD.",
+   "B": "HD, SSD, RAM, cache, registrador.",
+   "C": "Cache, registrador, SSD, RAM, HD.",
+   "D": "Registrador, cache, RAM, SSD, HD.",
+   "E": "Registrador, RAM, cache, SSD, HD."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Quanto mais perto da CPU, mais rápida, menor e mais cara por byte.\n\n- **A:** Registrador e cache são mais rápidos que a RAM.\n- **B:** É a ordem inversa.\n- **C:** O registrador é o mais rápido, e a RAM supera o SSD.\n- **E:** A cache é mais rápida que a RAM.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0005",
+  "topico": "PEINF-07",
+  "enunciado": "Um computador tem 16 GB de RAM, quase sempre com metade livre, e um HD antigo. Ele demora a ligar e a abrir arquivos. A troca que mais tende a resolver o problema é",
+  "alternativas": {
+   "A": "a do monitor por um maior.",
+   "B": "a do HD por um SSD.",
+   "C": "a da fonte por uma de maior potência e com certificação.",
+   "D": "a da RAM por 32 GB.",
+   "E": "a do teclado por um sem fio."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A lentidão está na leitura do disco, e o SSD lê muito mais rápido.\n\n- **A:** Não interfere no tempo de leitura.\n- **C:** Só ajudaria se faltasse energia aos componentes.\n- **D:** Metade da RAM já está livre. Ela não é o gargalo.\n- **E:** Não interfere no desempenho.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0006",
+  "topico": "PEINF-07",
+  "enunciado": "A impressora que usa agulhas e fita e consegue imprimir formulários de várias vias com carbono é a",
+  "alternativas": {
+   "A": "matricial.",
+   "B": "laser.",
+   "C": "térmica.",
+   "D": "3D.",
+   "E": "jato de tinta."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O impacto das agulhas atravessa as vias.\n\n- **B:** Usa toner e calor, sem impacto.\n- **C:** Usa calor em papel especial.\n- **D:** Produz objetos em camadas.\n- **E:** Lança gotas de tinta, sem impacto.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0007",
+  "topico": "PEINF-07",
+  "enunciado": "Em uma conexão que baixa dados a 40 Mbps, o tempo mínimo teórico para baixar um arquivo de 100 MB é de",
+  "alternativas": {
+   "A": "4 segundos.",
+   "B": "2,5 segundos.",
+   "C": "20 segundos.",
+   "D": "40 segundos.",
+   "E": "160 segundos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(40 \\div 8 = 5\\) MB/s. Depois, \\(100 \\div 5 = 20\\) s.\n\n- **A:** Não corresponde à divisão correta de 100 por 5.\n- **B:** Dividiu 100 por 40 sem converter bits em bytes.\n- **D:** Seria o tempo a 20 Mbps.\n- **E:** Seria o tempo a 5 Mbps.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0008",
+  "topico": "PEINF-07",
+  "enunciado": "Quanto às conexões de vídeo, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "O VGA transmite imagem e som digitais em alta definição.",
+   "B": "O conector RJ-45 é usado para ligar o monitor.",
+   "C": "O DisplayPort só transmite áudio.",
+   "D": "O USB-C serve apenas para carregar a bateria.",
+   "E": "O HDMI transmite imagem e som digitais no mesmo cabo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Por isso, a TV ligada por HDMI também reproduz o áudio.\n\n- **A:** O VGA é analógico e só leva imagem.\n- **B:** RJ-45 é de rede.\n- **C:** Transmite vídeo e áudio.\n- **D:** Transmite energia, dados e, em muitos aparelhos, vídeo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0009",
+  "topico": "PEINF-07",
+  "enunciado": "O programa gravado na placa-mãe que testa os componentes e inicia o carregamento do sistema operacional é",
+  "alternativas": {
+   "A": "o driver de vídeo.",
+   "B": "o Painel de Controle.",
+   "C": "o navegador.",
+   "D": "a BIOS ou a UEFI.",
+   "E": "o antivírus."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É o firmware que faz o teste inicial (POST) e entrega o comando ao sistema.\n\n- **A:** Permite ao sistema usar a placa de vídeo.\n- **B:** É ferramenta do Windows.\n- **C:** É aplicativo.\n- **E:** Só funciona com o sistema já carregado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0010",
+  "topico": "PEINF-07",
+  "enunciado": "O CBMPE vai instalar câmeras de monitoramento contínuo em um depósito. Entre as opções, a que oferece transmissão mais estável é",
+  "alternativas": {
+   "A": "câmeras que só gravam em cartão de memória.",
+   "B": "câmeras Bluetooth pareadas com um celular no portão.",
+   "C": "webcams USB ligadas a notebooks movidos a bateria.",
+   "D": "câmeras Wi-Fi ligadas à mesma rede dos visitantes.",
+   "E": "câmeras IP com cabeamento de rede dedicado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O cabo exclusivo evita interferência e disputa de banda.\n\n- **A:** Não transmitem para o monitoramento.\n- **B:** O alcance é curto, e o celular teria de ficar por perto.\n- **C:** Dependem do notebook e da bateria.\n- **D:** Há interferência e disputa de banda.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0011",
+  "topico": "PEINF-07",
+  "enunciado": "Sobre o desempenho dos processadores, é correto afirmar que",
+  "alternativas": {
+   "A": "a quantidade de núcleos não influencia a execução de várias tarefas.",
+   "B": "o de maior frequência em GHz é sempre o mais rápido, qualquer que seja o modelo ou a geração.",
+   "C": "os de 32 bits usam mais memória RAM que os de 64 bits.",
+   "D": "a frequência é só um dos fatores, ao lado de núcleos, cache e arquitetura.",
+   "E": "a cache torna o processador mais lento, por ocupar espaço."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Um processador novo de menor clock pode superar um antigo de clock maior.\n\n- **A:** Mais núcleos ajudam na multitarefa.\n- **B:** Ignora núcleos, cache e arquitetura.\n- **C:** Os de 32 bits endereçam, em regra, até 4 GB.\n- **E:** A cache acelera o acesso aos dados.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0012",
+  "topico": "PEINF-07",
+  "enunciado": "Analise as assertivas sobre equipamentos de energia e assinale a alternativa que aponta a(s) correta(s).\n\nI. O nobreak mantém o computador ligado por algum tempo quando falta luz.\n\nII. O estabilizador tem bateria interna para substituir a rede elétrica.\n\nIII. A fonte do computador converte corrente alternada em contínua.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I** está certa: o nobreak tem bateria. **II** está errada: o estabilizador só corrige variações de tensão. **III** está certa: os componentes internos usam corrente contínua.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

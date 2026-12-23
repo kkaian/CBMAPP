@@ -747,6 +747,14 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Informática do CBMPE e três ajustes pedidos pelo usuário.**
+  - **Informática:** 11 tópicos com conteúdo e 132 questões inéditas (12 por tópico; meta 35). PEINF-07 (hardware e periféricos) é novo; Windows 11, Painel de Controle e Prompt entraram como complemento do PEINF-08; os outros 9 mantêm a teoria do CBMAL com um complemento sobre a AOCP.
+  - **Teoria em partes:** cada título abre e fecha ao toque, com "Expandir tudo". Vale para o CBMAL também.
+  - **Cadeado:** antes de marcar a segurança, as respostas ficam legíveis, com 🔒; tocar nelas mostra o que falta marcar. Vale para os dois concursos.
+  - **Textos de Português:** existiam 41 questões com texto em 216, então 5 ao acaso muitas vezes vinham sem nenhum. Agora a sessão da matéria e os simulados abrem com um texto e até metade das questões sobre ele; no relâmpago, com 2 ou mais de Português, uma traz texto.
+  - **Tabelas:** não partem mais palavras no celular; as largas rolam para o lado.
+  - **Testado:** as 132 questões e os 11 tópicos na tela, em largura de celular. **Não testado:** conta real.
+  - **Decisão do usuário:** primeiro passar por todas as matérias no volume de 12 por tópico; depois aumentar cada tópico. **Próxima:** Matemática (20 tópicos, 12 sem teoria), na ordem do caderno.
 - **23/12** — **Português do CBMPE: conteúdo nos 18 tópicos e primeiro lote de questões.**
   - **Banca:** padrão da AOCP tirado de quatro provas de 2023 (CBMPE e PMPE, soldado e 2º tenente), em `docs/AOCP.md`. Os cadernos não têm gabarito, então só o estilo foi usado.
   - **Conteúdo:** 8 tópicos com texto próprio completo (PEPT-01, 03, 04, 05, 06, 10, 16 e 18); os outros 10 mantêm resumo e teoria do CBMAL e ganharam um complemento sobre a AOCP. Os 18 têm "Manias da banca".

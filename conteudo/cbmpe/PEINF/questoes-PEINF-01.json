@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEINF-01-0001",
+  "topico": "PEINF-01",
+  "enunciado": "Uma equipe de bombeiros atua em uma área isolada do Sertão, sem sinal de telefonia móvel e sem rede cabeada. Para que ela acesse a internet no local, a solução mais adequada é",
+  "alternativas": {
+   "A": "o Bluetooth dos celulares, em modo de pareamento.",
+   "B": "a conexão por fibra óptica instalada no acampamento.",
+   "C": "a conexão 5G de uma operadora comercial.",
+   "D": "uma rede local (LAN) entre os notebooks da equipe.",
+   "E": "a conexão via satélite."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O sinal vem do espaço e alcança lugares sem antenas de celular nem cabos.\n\n- **A:** Tem alcance de poucos metros e não substitui a conexão externa.\n- **B:** Depende de rede cabeada, que não existe no local.\n- **C:** O enunciado diz que não há sinal de telefonia móvel.\n- **D:** Liga os aparelhos entre si, mas não dá acesso à internet.",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0002",
+  "topico": "PEINF-01",
+  "enunciado": "Assinale a alternativa que apresenta corretamente o conceito de internet.",
+  "alternativas": {
+   "A": "Rede mundial que liga exclusivamente computadores de mesa por linhas telefônicas.",
+   "B": "Conjunto mundial de redes interligadas que se comunicam por protocolos padronizados.",
+   "C": "Sistema fechado, controlado por um único governo, que autoriza cada acesso.",
+   "D": "Programa usado para abrir páginas e baixar arquivos em qualquer aparelho.",
+   "E": "Rede interna de uma organização, com acesso restrito aos funcionários."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É uma \"rede de redes\", e a linguagem comum é a família TCP/IP.\n\n- **A:** Liga celulares, câmeras, servidores e outros aparelhos, por vários meios.\n- **C:** A internet é descentralizada: nenhum governo a controla sozinho.\n- **D:** Isso descreve o navegador.\n- **E:** Isso é intranet.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0003",
+  "topico": "PEINF-01",
+  "enunciado": "A diferença entre internet e intranet está, principalmente,",
+  "alternativas": {
+   "A": "em quem pode acessar cada uma.",
+   "B": "no tamanho dos arquivos, limitado na internet.",
+   "C": "nos protocolos, já que a intranet não utiliza o TCP/IP.",
+   "D": "no tipo de cabo, já que a intranet só funciona com fibra óptica.",
+   "E": "no navegador, já que a intranet exige um programa próprio."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A internet é pública; a intranet é restrita à organização. A tecnologia é a mesma.\n\n- **B:** Não há essa diferença.\n- **C:** A intranet usa os mesmos protocolos da internet.\n- **D:** Funciona por qualquer meio de rede.\n- **E:** Usa-se o navegador comum.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0004",
+  "topico": "PEINF-01",
+  "enunciado": "O CBMPE quer que os oficiais em viagem acessem a intranet da corporação pela internet do hotel, com os dados protegidos no caminho. O recurso indicado é",
+  "alternativas": {
+   "A": "a publicação da intranet em um site aberto, sem senha.",
+   "B": "a navegação anônima.",
+   "C": "um site de busca.",
+   "D": "uma VPN.",
+   "E": "um endereço de e-mail gratuito para cada oficial."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Cria um túnel criptografado sobre a rede pública e coloca o oficial \"dentro\" da rede da corporação.\n\n- **A:** Exporia dados internos a qualquer pessoa.\n- **B:** Só evita guardar histórico no aparelho. Não protege o caminho nem dá acesso à rede.\n- **C:** Localiza páginas públicas. Não dá acesso à rede interna.\n- **E:** O e-mail não dá acesso à intranet.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0005",
+  "topico": "PEINF-01",
+  "enunciado": "O serviço que traduz um nome, como \"www.exemplo.com.br\", para o endereço IP do servidor é o",
+  "alternativas": {
+   "A": "FTP.",
+   "B": "SMTP.",
+   "C": "DNS.",
+   "D": "DHCP.",
+   "E": "HTTP."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** *Domain Name System*: funciona como a agenda de nomes da internet.\n\n- **A:** Transfere arquivos.\n- **B:** Envia e-mails.\n- **D:** Distribui endereços IP automaticamente aos aparelhos da rede.\n- **E:** Transfere páginas da web.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0006",
+  "topico": "PEINF-01",
+  "enunciado": "Uma empresa permite que seus fornecedores acessem, com senha, uma parte limitada de seu sistema interno para acompanhar pedidos. Essa parte aberta a parceiros é chamada de",
+  "alternativas": {
+   "A": "extranet.",
+   "B": "deep web.",
+   "C": "intranet.",
+   "D": "rede social.",
+   "E": "ethernet."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É a extensão controlada da intranet a pessoas de fora, como fornecedores e clientes.\n\n- **B:** É a parte da web não indexada pelos buscadores.\n- **C:** Seria restrita aos próprios funcionários.\n- **D:** É um serviço de relacionamento entre usuários.\n- **E:** É a tecnologia de rede local cabeada.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0007",
+  "topico": "PEINF-01",
+  "enunciado": "Sobre os meios de conexão à internet, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "A conexão discada é mais rápida que a banda larga por cabo.",
+   "B": "A conexão por satélite só funciona em cidades com antenas de celular.",
+   "C": "O 5G é uma conexão com fio que usa a rede elétrica.",
+   "D": "A fibra óptica transmite dados por luz e não sofre interferência eletromagnética.",
+   "E": "O ADSL impede o uso do telefone enquanto o computador está conectado à internet."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Como o sinal é luz em um fio de vidro, motores e raios não o perturbam.\n\n- **A:** A discada é muito mais lenta.\n- **B:** O satélite é justamente opção onde não há antenas.\n- **C:** É conexão móvel, sem fio.\n- **E:** Isso ocorria na conexão **discada**. O ADSL usa outra faixa de frequência.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0008",
+  "topico": "PEINF-01",
+  "enunciado": "Um drone sobrevoa uma mata para localizar focos de incêndio. Para que a central decida enquanto a operação acontece, é indispensável que o drone",
+  "alternativas": {
+   "A": "tenha armazenamento interno maior que o dos computadores da central.",
+   "B": "transmita as imagens e os dados em tempo real.",
+   "C": "publique as imagens em redes sociais abertas ao público.",
+   "D": "use uma intranet sem conexão com o aparelho em voo.",
+   "E": "grave as imagens em cartão de memória, em alta definição."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A decisão \"enquanto acontece\" depende de receber a informação na hora.\n\n- **A:** Guardar mais não faz a informação chegar antes.\n- **C:** Além de expor a operação, não garante a chegada organizada dos dados.\n- **D:** Sem ligação com o drone, a rede não recebe nada.\n- **E:** A central só veria as imagens depois do pouso.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0009",
+  "topico": "PEINF-01",
+  "enunciado": "O roteador doméstico tem a função de",
+  "alternativas": {
+   "A": "armazenar as páginas mais visitadas por todos os moradores.",
+   "B": "remover os vírus dos computadores conectados.",
+   "C": "aumentar a velocidade contratada com a operadora.",
+   "D": "traduzir os textos das páginas para o português.",
+   "E": "encaminhar os dados entre a rede da casa e a internet."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ele liga redes diferentes e escolhe para onde mandar cada pacote.\n\n- **A:** Quem guarda páginas é o cache do navegador.\n- **B:** É função do antivírus.\n- **C:** Ele distribui a velocidade contratada. Não a aumenta.\n- **D:** É função de serviço de tradução.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0010",
+  "topico": "PEINF-01",
+  "enunciado": "Quanto aos endereços IP, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "O endereço 300.10.5.1 é um IPv4 válido.",
+   "B": "O IPv4 usa 128 bits e letras, enquanto o IPv6 usa 32 bits e só números.",
+   "C": "O IP é gravado de fábrica na placa de rede e nunca muda.",
+   "D": "Dois aparelhos da mesma rede local devem ter o mesmo IP para se comunicarem.",
+   "E": "O IPv6 foi criado porque os endereços do IPv4 se tornaram insuficientes."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O IPv4 tem 32 bits (cerca de 4,3 bilhões de endereços); o IPv6 tem 128 bits.\n\n- **A:** Cada parte vai de 0 a 255.\n- **B:** Os tamanhos estão invertidos.\n- **C:** Isso descreve o endereço **MAC**.\n- **D:** IP repetido na mesma rede gera conflito.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0011",
+  "topico": "PEINF-01",
+  "enunciado": "Sobre intranet, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Pode funcionar mesmo que a organização esteja sem acesso à internet.\n\nII. Pode exigir autenticação com usuário e senha.\n\nIII. Só pode ser instalada em organizações com sede em um único prédio.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I** está certa: os servidores são internos. **II** está certa: a restrição de acesso costuma ser feita por login. **III** está errada: unidades distantes podem ser ligadas, por exemplo, por VPN.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0012",
+  "topico": "PEINF-01",
+  "enunciado": "A expressão \"Internet das Coisas\" (IoT) refere-se",
+  "alternativas": {
+   "A": "à conexão de objetos do dia a dia, com sensores, à internet.",
+   "B": "à venda de produtos usados em sites especializados.",
+   "C": "à troca de mensagens entre pessoas por aplicativos.",
+   "D": "ao uso de robôs para escrever textos na internet.",
+   "E": "ao conjunto de páginas que não aparecem nos buscadores."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Exemplos: câmeras, lâmpadas e medidores que enviam dados e recebem comandos.\n\n- **B:** Isso é comércio eletrônico.\n- **C:** Na IoT, quem se comunica são os objetos.\n- **D:** Isso se liga à inteligência artificial.\n- **E:** Isso é a deep web.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

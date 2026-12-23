@@ -32,6 +32,7 @@ export default function Quiz() {
   const [xpItem, setXpItem] = useState<ReturnType<typeof xpDaRespostaNova> | null>(null)
   const [xpSessao, setXpSessao] = useState(0)
   const [avisoCaderno, setAvisoCaderno] = useState<string | null>(null)
+  const [pedeConfianca, setPedeConfianca] = useState(false) // tocou na resposta antes de dizer a segurança
   const inicio = useRef(Date.now())
   const [segundos, setSegundos] = useState(0)
 
@@ -91,6 +92,7 @@ export default function Quiz() {
     setXpItem(null)
     setAvisoCaderno(null)
     setConfianca(null)
+    setPedeConfianca(false)
     setI((x) => x + 1)
     setSegundos(0)
     inicio.current = Date.now()
@@ -167,7 +169,7 @@ export default function Quiz() {
 
       {!registro && (
         <>
-          <div className="text-suave text-[13px] mt-3 mb-1.5">1. Quão seguro você está?</div>
+          <div className={`text-[13px] mt-3 mb-1.5 ${pedeConfianca && !confianca ? 'text-amarelo font-semibold' : 'text-suave'}`}>1. Quão seguro você está?{pedeConfianca && !confianca && ' Marque aqui para liberar a resposta.'}</div>
           <div className="grid grid-cols-3 gap-2 mb-3">
             {CONFIANCAS.map((c) => (
               <button key={c.id} onClick={() => setConfianca(c.id)}
@@ -176,16 +178,16 @@ export default function Quiz() {
               </button>
             ))}
           </div>
-          <div className="text-suave text-[13px] mb-1.5">2. Sua resposta{!confianca && <span> (escolha a confiança primeiro)</span>}</div>
+          <div className="text-suave text-[13px] mb-1.5">2. Sua resposta{!confianca && <span> (🔒 libera depois do passo 1)</span>}</div>
           {q.alternativas ? (
             <>
-              <Alternativas q={q} marcada={null} desativado={!confianca} onMarcar={(l) => void responder(l)} />
+              <Alternativas q={q} marcada={null} bloqueio={confianca ? undefined : () => setPedeConfianca(true)} onMarcar={(l) => void responder(l)} />
               <button onClick={() => responder('B')} className="w-full mt-2 py-3 rounded-xl border-2 border-linha bg-card font-bold">Deixar em branco</button>
             </>
           ) : (
             <div className="grid grid-cols-3 gap-2">
-              <button disabled={!confianca} onClick={() => responder('C')} className="py-3.5 rounded-xl border-2 border-verde bg-card font-bold disabled:opacity-35">CERTO</button>
-              <button disabled={!confianca} onClick={() => responder('E')} className="py-3.5 rounded-xl border-2 border-destaque bg-card font-bold disabled:opacity-35">ERRADO</button>
+              <button aria-disabled={!confianca} onClick={() => (confianca ? void responder('C') : setPedeConfianca(true))} className="py-3.5 rounded-xl border-2 border-verde bg-card font-bold">{!confianca && '🔒 '}CERTO</button>
+              <button aria-disabled={!confianca} onClick={() => (confianca ? void responder('E') : setPedeConfianca(true))} className="py-3.5 rounded-xl border-2 border-destaque bg-card font-bold">{!confianca && '🔒 '}ERRADO</button>
               <button onClick={() => responder('B')} className="py-3.5 rounded-xl border-2 border-linha bg-card font-bold">Branco</button>
             </div>
           )}

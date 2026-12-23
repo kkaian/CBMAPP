@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEINF-11-0001",
+  "topico": "PEINF-11",
+  "enunciado": "No PowerPoint 2019, o efeito aplicado à passagem de um slide para o outro chama-se",
+  "alternativas": {
+   "A": "layout.",
+   "B": "animação.",
+   "C": "transição.",
+   "D": "tema.",
+   "E": "slide mestre."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Atua **entre** slides. Fica na guia Transições.\n\n- **A:** Define a posição dos espaços de conteúdo.\n- **B:** Atua nos **objetos** de um slide.\n- **D:** Define cores, fontes e fundo.\n- **E:** Guarda o padrão de todos os slides.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0002",
+  "topico": "PEINF-11",
+  "enunciado": "Para iniciar a apresentação a partir do slide **atual**, no PowerPoint 2019, usa-se",
+  "alternativas": {
+   "A": "Shift+F5",
+   "B": "Esc",
+   "C": "Ctrl+P",
+   "D": "F5",
+   "E": "Ctrl+M"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Começa do slide em que se está.\n\n- **B:** Encerra a exibição.\n- **C:** Imprime.\n- **D:** Começa do primeiro slide.\n- **E:** Insere um novo slide.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0003",
+  "topico": "PEINF-11",
+  "enunciado": "O brasão da corporação deve aparecer no mesmo lugar em todos os slides de uma apresentação de 40 telas. O modo mais eficiente é",
+  "alternativas": {
+   "A": "inserir o brasão nas anotações do orador.",
+   "B": "usar o brasão como transição entre os slides.",
+   "C": "colar o brasão em cada um dos slides.",
+   "D": "inserir o brasão no slide mestre.",
+   "E": "salvar a apresentação com o nome do brasão."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O que está no mestre aparece em todos os slides que o usam.\n\n- **A:** As anotações não aparecem para o público.\n- **B:** Transição é efeito, e não imagem fixa.\n- **C:** Dá trabalho, e a posição pode variar.\n- **E:** O nome do arquivo não muda os slides.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0004",
+  "topico": "PEINF-11",
+  "enunciado": "O formato padrão das apresentações do LibreOffice Impress 7 é",
+  "alternativas": {
+   "A": ".ods",
+   "B": ".odp",
+   "C": ".pptx",
+   "D": ".odt",
+   "E": ".ppsx"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** *OpenDocument Presentation*.\n\n- **A:** É o padrão do Calc.\n- **C:** É o padrão do PowerPoint.\n- **D:** É o padrão do Writer.\n- **E:** É a apresentação do PowerPoint que abre em exibição.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0005",
+  "topico": "PEINF-11",
+  "enunciado": "Um instrutor quer que, ao abrir o arquivo com duplo clique, a apresentação do PowerPoint comece direto em tela cheia. Ele deve salvá-la no formato",
+  "alternativas": {
+   "A": ".pdf",
+   "B": ".pptx",
+   "C": ".jpg",
+   "D": ".potx",
+   "E": ".ppsx"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Apresentação de slides: abre em modo de exibição.\n\n- **A:** Abre no leitor de PDF, sem animações.\n- **B:** Abre no modo de edição.\n- **C:** Salva os slides como imagens.\n- **D:** É modelo.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0006",
+  "topico": "PEINF-11",
+  "enunciado": "O modo de exibição do PowerPoint 2019 que mostra todos os slides em miniatura e facilita mudar a ordem deles é",
+  "alternativas": {
+   "A": "Anotações.",
+   "B": "Modo de Exibição de Leitura.",
+   "C": "Classificação de Slides.",
+   "D": "Estrutura de Tópicos.",
+   "E": "Slide Mestre."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mostra o conjunto, e basta arrastar para reordenar.\n\n- **A:** Mostra o slide e o espaço para notas.\n- **B:** Mostra a apresentação na janela, sem editar.\n- **D:** Mostra o **texto** dos slides em tópicos, e não as miniaturas lado a lado.\n- **E:** Edita o padrão dos slides.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0007",
+  "topico": "PEINF-11",
+  "enunciado": "Sobre o PowerPoint 2019, assinale a afirmação que **não** é verdadeira.",
+  "alternativas": {
+   "A": "A apresentação só pode ser exportada como imagem, e não como vídeo.",
+   "B": "É possível aplicar mais de uma animação ao mesmo objeto.",
+   "C": "É possível ocultar um slide sem excluí-lo.",
+   "D": "É possível inserir vídeos do computador nos slides.",
+   "E": "É possível gravar narração e tempos dos slides."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Há a opção Arquivo › Exportar › Criar Vídeo (MP4 ou WMV).\n\n- **B:** Verdadeira.\n- **C:** Verdadeira.\n- **D:** Verdadeira.\n- **E:** Verdadeira.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0008",
+  "topico": "PEINF-11",
+  "enunciado": "No PowerPoint 2019, a transição **Transformar** serve para",
+  "alternativas": {
+   "A": "traduzir os slides para outro idioma.",
+   "B": "mover e modificar objetos suavemente de um slide para o seguinte.",
+   "C": "transformar o texto dos slides em áudio gravado.",
+   "D": "mudar o tema de todos os slides ao mesmo tempo.",
+   "E": "converter a apresentação para o formato do Impress."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ela compara os dois slides e anima a mudança dos objetos comuns.\n\n- **A:** É recurso de tradução, e não transição.\n- **C:** Não é essa a função.\n- **D:** Isso é feito na guia Design.\n- **E:** A conversão é feita em Salvar como.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0009",
+  "topico": "PEINF-11",
+  "enunciado": "O modo de exibição do apresentador permite que",
+  "alternativas": {
+   "A": "os slides sejam impressos com três por folha.",
+   "B": "o público escreva comentários nos slides em tempo real, sem interromper o orador.",
+   "C": "a apresentação seja editada por várias pessoas ao mesmo tempo.",
+   "D": "o orador veja as anotações e o próximo slide, enquanto o público vê só o slide atual.",
+   "E": "os slides passem sem a presença do orador."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Usa duas telas: uma para o orador e outra para o público.\n\n- **A:** Isso é opção de impressão (folhetos).\n- **B:** Não é essa a função.\n- **C:** Isso é coautoria.\n- **E:** Isso se configura com tempos automáticos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0010",
+  "topico": "PEINF-11",
+  "enunciado": "No Impress 7, para fazer um texto surgir depois de uma imagem, no mesmo slide, usa-se",
+  "alternativas": {
+   "A": "a transição de slides.",
+   "B": "o layout.",
+   "C": "o zoom da tela.",
+   "D": "o slide mestre.",
+   "E": "a animação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ela controla a entrada e a ordem dos objetos do slide.\n\n- **A:** Age na passagem entre slides.\n- **B:** Só posiciona os espaços de conteúdo.\n- **C:** Só muda a visualização durante a edição.\n- **D:** Padroniza a aparência.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0011",
+  "topico": "PEINF-11",
+  "enunciado": "Um arquivo .pptx com animações foi aberto no Impress 7. O resultado esperado é que",
+  "alternativas": {
+   "A": "o arquivo abra e possa ser editado, com possíveis diferenças na aparência.",
+   "B": "o arquivo abra só para leitura, sem possibilidade de alteração.",
+   "C": "o arquivo seja convertido em planilha.",
+   "D": "o arquivo não abra, pois os programas são de empresas diferentes.",
+   "E": "todas as imagens sejam apagadas na abertura."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O Impress lê .pptx, mas fontes e efeitos podem mudar.\n\n- **B:** Pode ser editado e salvo.\n- **C:** Continua sendo apresentação.\n- **D:** A compatibilidade existe.\n- **E:** As imagens são mantidas.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0012",
+  "topico": "PEINF-11",
+  "enunciado": "Analise as assertivas sobre apresentações e assinale a alternativa que aponta a(s) correta(s).\n\nI. Durante a exibição, a tecla B deixa a tela preta, e pressioná-la de novo volta ao slide.\n\nII. As anotações do orador aparecem para o público na tela principal, por padrão.\n\nIII. Folhetos permitem imprimir mais de um slide por página.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I** e **III** estão certas. **II** está errada: as anotações servem ao orador e não aparecem na tela do público.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEINF-08-0001",
+  "topico": "PEINF-08",
+  "enunciado": "No Windows 11, a combinação de teclas que abre os layouts de ajuste, para dividir a tela entre janelas, é",
+  "alternativas": {
+   "A": "Win+E.",
+   "B": "Win+Z.",
+   "C": "Win+L.",
+   "D": "Win+D.",
+   "E": "Win+N."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Mostra as opções de divisão. Também aparecem ao passar o mouse no botão maximizar.\n\n- **A:** Abre o Explorador de Arquivos.\n- **C:** Bloqueia a sessão.\n- **D:** Mostra a área de trabalho.\n- **E:** Abre as notificações e o calendário.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0002",
+  "topico": "PEINF-08",
+  "enunciado": "Sobre o Windows 11, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Não permite mover o menu Iniciar do centro para a esquerda da barra.",
+   "B": "Está disponível em edições de 32 e de 64 bits para computadores antigos.",
+   "C": "Traz o Internet Explorer como navegador padrão.",
+   "D": "Impede a instalação de programas de fora da Microsoft Store em todas as edições.",
+   "E": "Permite criar várias áreas de trabalho virtuais para separar atividades."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O recurso fica na Visão de Tarefas (Win+Tab).\n\n- **A:** O alinhamento pode ser mudado em Personalização.\n- **B:** Só existe em 64 bits.\n- **C:** O navegador é o Edge.\n- **D:** Essa limitação é do Modo S, e não de todas as edições.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0003",
+  "topico": "PEINF-08",
+  "enunciado": "Está entre os requisitos mínimos do Windows 11",
+  "alternativas": {
+   "A": "uma placa de vídeo com 8 GB dedicados.",
+   "B": "uma impressora instalada.",
+   "C": "o TPM 2.0.",
+   "D": "32 GB de memória RAM.",
+   "E": "um leitor de DVD."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É o componente de segurança que protege chaves criptográficas.\n\n- **A:** Não há essa exigência.\n- **B:** Periférico de impressão não é requisito.\n- **D:** O mínimo é 4 GB.\n- **E:** A instalação pode ser feita por USB ou pela internet.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0004",
+  "topico": "PEINF-08",
+  "enunciado": "No Prompt de Comando do Windows, o comando que lista os arquivos e as pastas do local atual é",
+  "alternativas": {
+   "A": "dir",
+   "B": "cd",
+   "C": "md",
+   "D": "ren",
+   "E": "cls"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mostra o conteúdo da pasta.\n\n- **B:** Muda de pasta.\n- **C:** Cria pasta.\n- **D:** Renomeia.\n- **E:** Limpa a tela.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0005",
+  "topico": "PEINF-08",
+  "enunciado": "No Prompt, o usuário está em \"C:\\Escalas\\2026\" e quer ir para \"C:\\Escalas\". O comando adequado é",
+  "alternativas": {
+   "A": "rd ..",
+   "B": "cd ..",
+   "C": "cd 2026",
+   "D": "dir ..",
+   "E": "cd \\"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os dois pontos indicam a pasta **acima**.\n\n- **A:** \"rd\" serve para remover pastas.\n- **C:** Tentaria entrar em outra pasta chamada 2026.\n- **D:** Lista a pasta acima, mas não muda para ela.\n- **E:** Leva à raiz, `C:\\`.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0006",
+  "topico": "PEINF-08",
+  "enunciado": "Um computador do quartel não abre nenhum site. O técnico quer saber se ele alcança o roteador, de endereço 192.168.0.1. O comando apropriado é",
+  "alternativas": {
+   "A": "ipconfig 192.168.0.1",
+   "B": "format 192.168.0.1",
+   "C": "tasklist 192.168.0.1",
+   "D": "ping 192.168.0.1",
+   "E": "type 192.168.0.1"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Envia pacotes e mostra se há resposta e em quanto tempo.\n\n- **A:** O `ipconfig` mostra a configuração da própria máquina.\n- **B:** O `format` prepara unidades de disco e apaga dados.\n- **C:** Lista os processos em execução.\n- **E:** Mostra o conteúdo de um arquivo de texto.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0007",
+  "topico": "PEINF-08",
+  "enunciado": "No Painel de Controle, a categoria usada para desinstalar um programa é",
+  "alternativas": {
+   "A": "Contas de Usuário.",
+   "B": "Facilidade de Acesso.",
+   "C": "Programas.",
+   "D": "Relógio e Região.",
+   "E": "Rede e Internet."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É onde está \"Desinstalar um programa\" (Programas e Recursos).\n\n- **A:** Trata de contas e credenciais.\n- **B:** Trata de acessibilidade.\n- **D:** Trata de data, hora e formatos.\n- **E:** Trata de conexões.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0008",
+  "topico": "PEINF-08",
+  "enunciado": "No Prompt, o comando \"del rel?.txt\" apagará, entre os arquivos abaixo,",
+  "alternativas": {
+   "A": "rel1.txt e relA.txt",
+   "B": "todos os arquivos .txt da pasta",
+   "C": "rel1.docx e relA.docx",
+   "D": "rel10.txt e relatorio.txt",
+   "E": "rel1.txt e rel10.txt"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O \"?\" vale por **um** caractere qualquer.\n\n- **B:** Isso ocorreria com `del *.txt`.\n- **C:** A extensão precisa ser .txt.\n- **D:** Os dois têm mais de um caractere no lugar do \"?\".\n- **E:** \"rel10\" tem dois caracteres no lugar do \"?\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0009",
+  "topico": "PEINF-08",
+  "enunciado": "Um arquivo foi apagado com o comando \"del\" no Prompt. É correto afirmar que ele",
+  "alternativas": {
+   "A": "vai para a Lixeira e pode ser restaurado com um clique.",
+   "B": "só é apagado depois que o Prompt é fechado.",
+   "C": "é movido para a pasta Documentos.",
+   "D": "pode ser trazido de volta com o comando \"cls\".",
+   "E": "não vai para a Lixeira do Windows."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O comando exclui direto. A recuperação dependeria de backup ou de programa especializado.\n\n- **A:** Isso ocorre com a tecla Delete no Explorador.\n- **B:** A exclusão é imediata.\n- **C:** O comando não move arquivos.\n- **D:** O `cls` só limpa a tela.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0010",
+  "topico": "PEINF-08",
+  "enunciado": "Assinale a alternativa que relaciona corretamente o atalho do Windows 11 à sua função.",
+  "alternativas": {
+   "A": "Win+A – abre os widgets.",
+   "B": "Win+L – abre a lupa.",
+   "C": "Win+I – abre as Configurações.",
+   "D": "Win+Tab – fecha a janela atual.",
+   "E": "Win+R – reinicia o computador."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É o atalho da interface atual de ajustes.\n\n- **A:** Abre as configurações rápidas. Widgets: Win+W.\n- **B:** Bloqueia a sessão. Lupa: Win e o sinal de mais.\n- **D:** Abre a Visão de Tarefas. Fechar: Alt+F4.\n- **E:** Abre a caixa **Executar**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0011",
+  "topico": "PEINF-08",
+  "enunciado": "Depois de uma queda de energia, o Windows passou a apresentar falhas, e o técnico suspeita de arquivos do sistema corrompidos. O comando indicado para verificá-los e repará-los é",
+  "alternativas": {
+   "A": "ipconfig /all",
+   "B": "shutdown /r",
+   "C": "tree",
+   "D": "chkdsk",
+   "E": "sfc /scannow"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O verificador de arquivos do sistema compara e repõe os que estão danificados.\n\n- **A:** Mostra a configuração de rede.\n- **B:** Reinicia o computador.\n- **C:** Mostra a árvore de pastas.\n- **D:** Verifica o **disco** e o sistema de arquivos, e não a versão dos arquivos do Windows.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0012",
+  "topico": "PEINF-08",
+  "enunciado": "Analise as assertivas sobre o Windows 11 e assinale a alternativa que aponta a(s) correta(s).\n\nI. O menu de contexto traz a opção \"Mostrar mais opções\", que exibe o menu clássico.\n\nII. Os comandos do Prompt diferenciam letras maiúsculas de minúsculas.\n\nIII. O Painel de Controle pode ser aberto digitando \"control\" na caixa Executar.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** e **III** estão certas. **II** está errada: `DIR` e `dir` têm o mesmo efeito. A diferença entre maiúsculas e minúsculas é própria do Linux.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

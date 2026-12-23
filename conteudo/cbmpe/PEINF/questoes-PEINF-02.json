@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEINF-02-0001",
+  "topico": "PEINF-02",
+  "enunciado": "Assinale a alternativa que traz, respectivamente, um navegador e um site de busca.",
+  "alternativas": {
+   "A": "Microsoft Edge e Mozilla Firefox.",
+   "B": "Google e Google Chrome.",
+   "C": "Mozilla Firefox e Bing.",
+   "D": "Bing e Google.",
+   "E": "Outlook e Microsoft Edge."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O Firefox abre páginas; o Bing procura páginas.\n\n- **A:** Os dois são navegadores.\n- **B:** A ordem está invertida: Google é buscador, e Chrome é navegador.\n- **D:** Os dois são buscadores.\n- **E:** Outlook é programa de e-mail, e Edge é navegador.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0002",
+  "topico": "PEINF-02",
+  "enunciado": "Ao enviar um e-mail, o remetente deseja que uma pessoa receba a cópia sem que os outros destinatários saibam. O endereço dela deve ser colocado no campo",
+  "alternativas": {
+   "A": "Cc.",
+   "B": "Assunto.",
+   "C": "Para.",
+   "D": "Anexo.",
+   "E": "Cco."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cópia **oculta**: os demais destinatários não veem o endereço.\n\n- **A:** Cópia visível a todos.\n- **B:** Traz o tema da mensagem.\n- **C:** É o campo do destinatário principal, visível a todos.\n- **D:** Serve para enviar arquivos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0003",
+  "topico": "PEINF-02",
+  "enunciado": "Sobre a navegação anônima (privativa), assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Ao fechar a janela, o histórico da sessão não fica guardado no navegador.",
+   "B": "Ela protege o computador contra vírus em sites perigosos.",
+   "C": "Ela só funciona quando o computador está sem internet.",
+   "D": "Ela torna o usuário invisível ao provedor de internet e aos sites.",
+   "E": "Ela impede que arquivos baixados fiquem salvos no computador."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o que ela faz: não guarda histórico, cookies e dados de formulário daquela sessão no aparelho.\n\n- **B:** Não substitui o antivírus.\n- **C:** Sem internet não há navegação on-line em modo algum.\n- **D:** O provedor e os sites continuam enxergando o acesso.\n- **E:** Os downloads permanecem na pasta de destino.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0004",
+  "topico": "PEINF-02",
+  "enunciado": "O cadeado ou o \"https\" no endereço de um site indica que",
+  "alternativas": {
+   "A": "o site pertence a um órgão público.",
+   "B": "a comunicação entre o navegador e o site é criptografada.",
+   "C": "o site está livre de vírus e pode ser usado sem cuidado.",
+   "D": "o dono do site é honesto e o conteúdo é verdadeiro.",
+   "E": "o acesso ao site é gratuito para todos os visitantes."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O \"s\" vem de *secure*: os dados viajam cifrados.\n\n- **A:** Isso é sugerido pelo domínio \".gov.br\", e não pelo cadeado.\n- **C:** O cadeado não examina o conteúdo.\n- **D:** Site golpista também pode ter HTTPS.\n- **E:** Não há relação com preço.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0005",
+  "topico": "PEINF-02",
+  "enunciado": "Quanto aos protocolos de e-mail, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "O SMTP é usado para receber mensagens e organizá-las em pastas.",
+   "B": "O IMAP apaga do servidor toda mensagem que é aberta em qualquer aparelho.",
+   "C": "O HTTP é o único protocolo capaz de enviar anexos.",
+   "D": "O POP3 é o protocolo que envia as mensagens ao destinatário.",
+   "E": "O IMAP mantém as mensagens no servidor e sincroniza vários aparelhos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ler no celular aparece como lido também no computador.\n\n- **A:** SMTP é o protocolo de **envio**.\n- **B:** Ele mantém as mensagens no servidor.\n- **C:** Anexos seguem pelo SMTP.\n- **D:** POP3 é de **recebimento**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0006",
+  "topico": "PEINF-02",
+  "enunciado": "Um candidato quer encontrar, no Google, somente arquivos PDF que tenham a expressão exata \"edital soldado\". A pesquisa adequada é",
+  "alternativas": {
+   "A": "\"edital soldado\" filetype:pdf",
+   "B": "edital OR soldado filetype:doc",
+   "C": "edital soldado site:pdf",
+   "D": "\"edital soldado\" -pdf",
+   "E": "edital -soldado filetype:pdf"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** As aspas pedem a expressão exata, e \"filetype:\" filtra o tipo de arquivo.\n\n- **B:** \"OR\" aceita uma ou outra palavra, e o tipo está errado.\n- **C:** \"site:\" filtra por endereço de site, e não por tipo de arquivo.\n- **D:** Exclui páginas com \"pdf\".\n- **E:** O sinal de menos **exclui** a palavra \"soldado\".",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0007",
+  "topico": "PEINF-02",
+  "enunciado": "Os cookies são",
+  "alternativas": {
+   "A": "programas maliciosos que se copiam de um computador para outro sem ajuda do usuário.",
+   "B": "janelas de propaganda que se abrem sozinhas.",
+   "C": "cópias de páginas guardadas para abrir mais rápido.",
+   "D": "pequenos arquivos gravados pelo site no navegador, com dados da visita.",
+   "E": "extensões que acrescentam funções ao navegador."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Guardam, por exemplo, o login e os itens do carrinho.\n\n- **A:** Isso descreve um worm.\n- **B:** Isso é pop-up.\n- **C:** Isso é o cache.\n- **E:** Extensão é um complemento instalado pelo usuário.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0008",
+  "topico": "PEINF-02",
+  "enunciado": "No navegador, a combinação Ctrl+Shift+T serve para",
+  "alternativas": {
+   "A": "abrir uma nova guia em branco.",
+   "B": "reabrir a última guia fechada.",
+   "C": "fechar a guia atual.",
+   "D": "abrir uma janela anônima.",
+   "E": "atualizar a página, ignorando o cache."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É útil quando se fecha uma guia sem querer.\n\n- **A:** É Ctrl+T.\n- **C:** É Ctrl+W.\n- **D:** É Ctrl+Shift+N, no Chrome e no Edge.\n- **E:** É Ctrl+F5 ou Ctrl+Shift+R.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0009",
+  "topico": "PEINF-02",
+  "enunciado": "Um setor precisa que três pessoas, em cidades diferentes, escrevam o mesmo relatório ao mesmo tempo, vendo as alterações umas das outras. O serviço mais adequado é",
+  "alternativas": {
+   "A": "um site de busca com filtro por data.",
+   "B": "um grupo de mensagens com fotos das páginas.",
+   "C": "um editor de texto on-line com compartilhamento.",
+   "D": "o envio do arquivo por e-mail, um de cada vez.",
+   "E": "um servidor FTP com o arquivo para baixar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Permite edição simultânea, com alterações visíveis na hora.\n\n- **A:** Localiza páginas. Não edita documentos.\n- **B:** As fotos não são editáveis.\n- **D:** Gera várias versões e não permite a edição simultânea.\n- **E:** Transfere o arquivo, mas não permite escrever juntos.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0010",
+  "topico": "PEINF-02",
+  "enunciado": "Na URL \"https://www.portal.pe.gov.br/concursos/edital.pdf\", o trecho \"/concursos/\" indica",
+  "alternativas": {
+   "A": "o nome do usuário conectado.",
+   "B": "o tipo de arquivo que será aberto.",
+   "C": "o protocolo de comunicação.",
+   "D": "o caminho da pasta em que está o arquivo.",
+   "E": "o domínio do servidor."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Vem depois do domínio e antes do nome do arquivo.\n\n- **A:** A URL não traz usuário.\n- **B:** O tipo aparece na extensão \".pdf\".\n- **C:** O protocolo é \"https\".\n- **E:** O domínio é \"www.portal.pe.gov.br\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0011",
+  "topico": "PEINF-02",
+  "enunciado": "Sobre correio eletrônico, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. \"Responder a todos\" envia a resposta ao remetente e aos demais destinatários visíveis.\n\nII. \"Encaminhar\" envia a mensagem recebida a outra pessoa e mantém os anexos.\n\nIII. Uma mensagem na pasta Rascunhos já foi enviada, mas ainda não foi lida.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e II.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** e **II** estão certas. **III** está errada: Rascunhos guarda mensagens **não enviadas**. As enviadas ficam em \"Enviados\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0012",
+  "topico": "PEINF-02",
+  "enunciado": "Um usuário apagou o histórico do navegador, mas o site de uma loja ainda o reconheceu e mostrou seu carrinho de compras. A explicação mais provável é que",
+  "alternativas": {
+   "A": "o navegador estava em modo anônimo.",
+   "B": "o endereço do site começa com \"https\".",
+   "C": "o site lê o histórico guardado pelo provedor do usuário.",
+   "D": "o histórico só é apagado depois que o computador é reiniciado.",
+   "E": "os cookies do site não foram apagados."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Histórico e cookies são dados diferentes. O carrinho e o login costumam depender dos cookies.\n\n- **A:** No modo anônimo, os cookies somem ao fechar a janela.\n- **B:** A criptografia não faz o site lembrar do usuário.\n- **C:** Sites não têm acesso aos registros do provedor.\n- **D:** O efeito é imediato.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
