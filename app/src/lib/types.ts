@@ -73,6 +73,7 @@ export interface TemaRedacao {
   titulo: string
   ganchos: string[]
   comandos: string[]
+  caiu?: string // prova em que o tema já foi pedido
   motivadores?: { texto: string; fonte: string }[]
 }
 

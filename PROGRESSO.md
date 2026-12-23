@@ -747,6 +747,12 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Atualidades do CBMPE (8 tópicos, 96 questões) e revisão da redação.** Todas as matérias objetivas têm questões: **1.620** no CBMPE. O **simulado completo e o mini abriram**; testado do início ao resultado.
+  - **Atualidades:** fatos pesquisados em 23/12/2026. O que é posterior ao edital fica em "De olho: depois do edital", sem questão. **Revisar perto da prova (28/02/2027).** PEATU-03 e 04 deixaram de reaproveitar RED-06 e RED-07.
+  - **Redação, diagnóstico:** a estrutura já era a certa (tese, dois argumentos, conclusão, sem comandos), mas o app não tinha modelo próprio, os temas estavam no formato de Alagoas e parágrafos de exemplo abriam como resposta a comando.
+  - **Redação, mudanças:** PERED-01 e 02 reescritos (Alagoas × Pernambuco, passo a passo pela palavra-chave); 34 temas no formato da AOCP, 4 deles reais; 4 redações-modelo de 18 a 19 linhas; checklist; corretor por IA e prompt manual cobram tese compatível com o tema.
+  - **Não testado:** correção por IA real no formato da AOCP (precisa do login do usuário).
+  - **Próxima:** povoar. Hoje são 12 questões por tópico; metas no `edital.json`. `cobraMetas` do CBMPE segue desligado até haver volume.
 - **23/12** — **História de Pernambuco do CBMPE: 8 tópicos e 96 questões** (12 por tópico; meta 30). Banco do CBMPE: **1.524 questões**.
   - **Teoria:** PEHIS-05 abre com linha do tempo desenhada das revoltas, com o período de cada uma, e traz quadro comparativo. PEHIS-04 separa as três fases holandesas; PEHIS-07 separa o que é do Iphan e o que é da UNESCO.
   - **Depois do edital:** o Maracatu Nação entrou na UNESCO em 02/12/2026, e a governadora foi reeleita em 10/2026. Estão na teoria, sem questão.

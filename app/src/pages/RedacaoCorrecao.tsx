@@ -121,7 +121,7 @@ export function RedacaoEscrever() {
         <label className="text-suave text-[12px]">Tema</label>
         <select value={outroTema ? 'outro' : String(r.temaId ?? '')} onChange={(e) => escolherTema(e.target.value)}
           className="w-full mt-1 p-2 rounded-lg bg-card2 text-[14px]">
-          {temas.map((t) => <option key={t.id} value={t.id}>{t.id}. {t.titulo}</option>)}
+          {temas.map((t, i) => <option key={t.id} value={t.id}>{RED.porCriterio ? i + 1 : t.id}. {t.titulo}</option>)}
           <option value="outro">Outro tema (digitar)</option>
         </select>
         {outroTema ? (

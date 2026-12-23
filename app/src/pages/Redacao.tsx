@@ -14,9 +14,11 @@ const br = (n: number) => n.toFixed(1).replace('.', ',')
 const RED = concurso.redacao
 
 const CHECKLIST = RED.porCriterio ? [
-  'A introdução termina com a tese?',
-  'Cada parágrafo de desenvolvimento traz um argumento explicado?',
-  'Está em 3ª pessoa, sem opinião pessoal declarada?',
+  'A palavra-chave do tema (impactos, desafios, obstáculos…) está na minha tese?',
+  'A introdução termina com a tese, que defende um ponto de vista?',
+  'Cada parágrafo de desenvolvimento traz um argumento, com o porquê?',
+  'A opinião aparece como afirmação, sem “eu acho”?',
+  'Usei os textos de apoio com as minhas palavras, sem copiar?',
   'Os conectivos têm o sentido certo e ligam os parágrafos?',
   'A conclusão retoma a tese e fecha o texto?',
   'Nenhum dado, número ou citação inventada?',
@@ -85,7 +87,8 @@ export default function Redacao() {
       {RED.porCriterio ? <Card className="text-sm">
         <div className="font-semibold mb-1">Como a AOCP dá a nota</div>
         {['Tema, informatividade e argumentação', 'Coesão e coerência', 'Estrutura do texto e dos parágrafos', 'Gramática'].map((c) => <div key={c} className="flex justify-between py-0.5"><span>{c}</span><b>10</b></div>)}
-        <div className="text-suave text-[13px] mt-1">Total 40. Com menos de 12, elimina. Diferente do CBMAL, não há comandos nem fórmula de desconto por erro.</div>
+        <div className="text-suave text-[13px] mt-1">Total 40. Com menos de 12, elimina. Diferente do CBMAL, não há perguntas a responder nem desconto por erro: a banca dá o tema, e você defende uma tese.</div>
+        <button onClick={() => nav('/t/PERED-02')} className="mt-2 w-full py-2 rounded-xl bg-card2 text-[13px]">🧭 Como montar o texto, passo a passo</button>
       </Card> : <Card>
         <div className="font-semibold mb-1">Calculadora da nota (fórmula do edital)</div>
         <div className="text-suave text-[13px] mb-2">NPD = NC − 6 × NE ÷ TL</div>
@@ -107,7 +110,7 @@ export default function Redacao() {
 
       {modelos.length > 0 && <>
       <Secao>Redações-modelo · {modelos.length}</Secao>
-      <div className="text-suave text-[13px] mb-2">Textos completos, em 2 desenvolvimentos e um parágrafo final com o comando 3, com o comentário de cada parágrafo: qual comando responde, como o repertório foi amarrado e por que pontua.</div>
+      <div className="text-suave text-[13px] mb-2">{RED.porCriterio ? 'Textos completos de até 20 linhas, com tese, dois argumentos e conclusão, e o comentário de cada parágrafo: o que ele defende, como o repertório foi amarrado e por que pontua.' : 'Textos completos, em 2 desenvolvimentos e um parágrafo final com o comando 3, com o comentário de cada parágrafo: qual comando responde, como o repertório foi amarrado e por que pontua.'}</div>
       {modelos.map((m) => (
         <Card key={m.id} onClick={() => nav(`/redacao/modelo/${m.id}`)} className="flex items-center gap-3">
           <span className="text-2xl">📄</span>
@@ -147,8 +150,8 @@ export default function Redacao() {
 
       <Secao>Temas · {temas.length}</Secao>
       <Botao onClick={sortear} className="mb-2.5">🎲 Sortear um tema para escrever</Botao>
-      {temas.map((tema) => (
-        <Tema key={tema.id} tema={tema} aberto={aberto === tema.id} onToggle={() => setAberto(aberto === tema.id ? null : tema.id)}
+      {temas.map((tema, i) => (
+        <Tema key={tema.id} tema={tema} numero={RED.porCriterio ? i + 1 : tema.id} aberto={aberto === tema.id} onToggle={() => setAberto(aberto === tema.id ? null : tema.id)}
           modelo={modelos.find((m) => m.tema === tema.id)?.id} onAbrir={(para) => nav(para)} />
       ))}
 
@@ -171,20 +174,21 @@ function Campo({ rotulo, valor, onChange }: { rotulo: string; valor: string; onC
   )
 }
 
-function Tema({ tema, aberto, onToggle, modelo, onAbrir }: {
-  tema: TemaRedacao; aberto: boolean; onToggle: () => void; modelo?: number; onAbrir: (para: string) => void
+function Tema({ tema, numero, aberto, onToggle, modelo, onAbrir }: {
+  tema: TemaRedacao; numero: number; aberto: boolean; onToggle: () => void; modelo?: number; onAbrir: (para: string) => void
 }) {
   return (
     <div id={`tema-${tema.id}`}>
       <Card onClick={onToggle}>
         <div className="flex gap-2 items-start">
-          <span className="text-suave text-sm w-6 shrink-0">{tema.id}.</span>
-          <div className="flex-1 font-semibold leading-snug">{tema.titulo}</div>
+          <span className="text-suave text-sm w-6 shrink-0">{numero}.</span>
+          <div className="flex-1 font-semibold leading-snug">{tema.titulo}{tema.caiu && <div className="mt-1"><Pill cor="yellow">já caiu: {tema.caiu}</Pill></div>}</div>
           <span className="text-suave">{aberto ? '▾' : '▸'}</span>
         </div>
         {aberto && (
           <div className="mt-3 text-[14px]" onClick={(e) => e.stopPropagation()}>
             <TextosMotivadores textos={tema.motivadores} />
+            {RED.porCriterio && <div className="mb-3"><b>Pedido:</b> escreva um texto dissertativo-argumentativo, de 15 a 20 linhas, sobre o tema acima, defendendo o seu ponto de vista.</div>}
             {tema.comandos.length > 0 && <>
             <div className="text-suave text-xs uppercase tracking-wide mb-1">Comandos</div>
             <ol className="list-decimal pl-5 space-y-1 mb-3">{tema.comandos.map((c) => <li key={c}>{c}</li>)}</ol>

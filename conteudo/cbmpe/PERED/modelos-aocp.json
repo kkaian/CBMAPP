@@ -1,0 +1,151 @@
+[
+ {
+  "id": 1,
+  "tema": 31,
+  "titulo": "Os impactos do calor extremo na sociedade brasileira",
+  "repertorio": [
+   "Constituição Federal (art. 196)",
+   "Milton Santos, O espaço do cidadão"
+  ],
+  "paragrafos": [
+   {
+    "papel": "Introdução",
+    "texto": "As ondas de calor deixaram de ser um incômodo passageiro e passaram a alterar a rotina das cidades brasileiras. Mais do que um problema do clima, o calor extremo afeta a sociedade ao comprometer a saúde da população e ao aprofundar desigualdades já existentes.",
+    "nota": "Uma frase de contexto e uma de tese. O tema pede IMPACTOS, e a tese anuncia dois: saúde e desigualdade. O examinador já sabe o caminho do texto."
+   },
+   {
+    "papel": "Argumento 1",
+    "texto": "A saúde é a área atingida de forma mais imediata. Temperaturas muito altas provocam desidratação e agravam doenças do coração e dos rins, sobretudo em idosos e crianças. Como consequência, cresce a procura por atendimento, e hospitais que já operam no limite ficam sobrecarregados. Assim, o direito à saúde, previsto no artigo 196 da Constituição Federal, torna-se mais difícil de garantir justamente quando é mais necessário.",
+    "nota": "Tópico frasal, explicação em cadeia (calor, doença, sobrecarga) e repertório legal que fecha o raciocínio. A Constituição não está solta: explica por que o efeito é grave."
+   },
+   {
+    "papel": "Argumento 2",
+    "texto": "Além disso, o calor não atinge todos da mesma maneira. Quem mora em casas mal ventiladas, em bairros sem árvores, ou trabalha ao ar livre fica mais exposto do que quem dispõe de ambientes climatizados. Essa diferença confirma a análise do geógrafo Milton Santos, para quem o lugar onde se vive define o acesso aos direitos. O termômetro, portanto, também mede a desigualdade.",
+    "nota": "'Além disso' liga os argumentos. O autor aparece em uma frase, a serviço da ideia. A última frase é curta e marca a posição do texto."
+   },
+   {
+    "papel": "Conclusão",
+    "texto": "Fica claro, dessa forma, que o calor extremo é uma questão de saúde pública e de justiça social. Tratá-lo apenas como fenômeno natural é aceitar que os mais vulneráveis paguem a maior conta.",
+    "nota": "Retoma os dois argumentos com outras palavras (saúde pública, justiça social) e fecha com firmeza. Não há proposta, porque o edital não exige."
+   }
+  ],
+  "destaques": [
+   "A palavra IMPACTOS do tema virou duas consequências, anunciadas na tese",
+   "Um repertório por parágrafo, sempre ligado ao argumento",
+   "Opinião clara, sem 'eu acho'",
+   "Nenhum número arriscado"
+  ]
+ },
+ {
+  "id": 2,
+  "tema": 32,
+  "titulo": "Desafios para o trabalho dos bombeiros em ocorrências de eventos climáticos extremos",
+  "repertorio": [
+   "Enchentes no Rio Grande do Sul (2024)",
+   "Constituição Federal (art. 144)",
+   "Lei 12.608/2012 (Política Nacional de Proteção e Defesa Civil)"
+  ],
+  "paragrafos": [
+   {
+    "papel": "Introdução",
+    "texto": "Enchentes, deslizamentos e incêndios florestais têm exigido cada vez mais dos corpos de bombeiros, aos quais a Constituição atribui as atividades de defesa civil. Nessas ocorrências, porém, o trabalho desses profissionais esbarra na falta de estrutura e no despreparo das cidades para prevenir tragédias.",
+    "nota": "O contexto já traz a missão constitucional. O 'porém' abre a tese, que responde a DESAFIOS com duas barreiras."
+   },
+   {
+    "papel": "Argumento 1",
+    "texto": "O primeiro desafio é a estrutura disponível. Em um evento extremo, muitos pedidos de socorro chegam juntos, enquanto ruas alagadas e falhas de comunicação atrasam as equipes. Foi o que se viu nas enchentes do Rio Grande do Sul, em 2024, quando militares precisaram do apoio de outros estados e de voluntários em barcos. Sem efetivo e equipamentos, até a equipe mais dedicada chega tarde.",
+    "nota": "Afirma, explica e comprova com um fato real, sem estatística. A última frase volta ao argumento."
+   },
+   {
+    "papel": "Argumento 2",
+    "texto": "Soma-se a isso a pouca prevenção. Quando a cidade permite moradias em encostas e não prepara os moradores, o bombeiro atua apenas depois do desastre, sob maior perigo. A Lei nº 12.608, de 2012, já determina que o poder público priorize a redução de riscos, mas essa orientação pouco sai do papel. Socorre-se, então, o que poderia ter sido evitado.",
+    "nota": "Segundo desafio, diferente do primeiro. A lei entra para mostrar a distância entre a regra e a prática, o que é argumento, e não enfeite."
+   },
+   {
+    "papel": "Conclusão",
+    "texto": "Portanto, os desafios desses profissionais começam muito antes do chamado de emergência. Valorizar o bombeiro é garantir estrutura para o resgate e, sobretudo, reduzir os riscos que o tornam necessário.",
+    "nota": "Retoma estrutura e prevenção, na mesma ordem. A frase final serve de fecho e de posição."
+   }
+  ],
+  "destaques": [
+   "DESAFIOS virou duas barreiras distintas: estrutura e prevenção",
+   "Fato real sem número arriscado",
+   "A lei é usada para criticar a distância entre norma e realidade",
+   "Tema da missão do bombeiro sem virar texto técnico"
+  ]
+ },
+ {
+  "id": 3,
+  "tema": 14,
+  "titulo": "A importância do ensino de primeiros socorros à população",
+  "repertorio": [
+   "Lei 13.722/2018 (Lei Lucas)",
+   "Constituição Federal (art. 144)"
+  ],
+  "paragrafos": [
+   {
+    "papel": "Introdução",
+    "texto": "Em um engasgo ou em uma parada cardíaca, a primeira ajuda quase sempre vem de quem está perto da vítima. Por isso, ensinar primeiros socorros à população é essencial: ganha-se tempo e evita-se que a ajuda errada agrave o quadro.",
+    "nota": "Abre com uma cena concreta, em uma linha. IMPORTÂNCIA pede razões, e a tese dá duas."
+   },
+   {
+    "papel": "Argumento 1",
+    "texto": "A principal razão é o tempo. Na parada cardíaca, a chance de sobrevivência diminui a cada minuto sem atendimento, enquanto o socorro especializado depende de distância e trânsito. Uma pessoa treinada, capaz de acionar o 193 ou o 192 e iniciar as compressões no peito, preenche esse intervalo. O cidadão comum torna-se, assim, o primeiro elo do resgate.",
+    "nota": "Causa e efeito em sequência. Os telefones mostram informação própria. A imagem final resume o argumento."
+   },
+   {
+    "papel": "Argumento 2",
+    "texto": "Além de agir depressa, é preciso agir bem. Sem orientação, muitos movem vítimas de queda ou dão água a quem está inconsciente, o que pode agravar o estado delas. A morte de um estudante por engasgo levou à Lei nº 13.722, de 2018, a Lei Lucas, que exige capacitação nas escolas. A norma reconhece que boa vontade não basta.",
+    "nota": "O conectivo retoma o argumento anterior e anuncia o novo. A lei aparece com a sua história e termina ligada à ideia."
+   },
+   {
+    "papel": "Conclusão",
+    "texto": "Diante disso, os primeiros socorros devem fazer parte da educação de todo cidadão. A segurança é responsabilidade de todos, como lembra o artigo 144 da Constituição, e quem sabe socorrer protege a coletividade.",
+    "nota": "Amplia a ideia sem criar argumento novo. O artigo 144 fala em 'direito e responsabilidade de todos', e isso reforça o fecho."
+   }
+  ],
+  "destaques": [
+   "IMPORTÂNCIA virou duas razões: rapidez e correção",
+   "Conectivos variados e com o sentido certo",
+   "A Lei Lucas explica o argumento",
+   "Tema com grande chance em prova de bombeiro"
+  ]
+ },
+ {
+  "id": 4,
+  "tema": 29,
+  "titulo": "Desafios para o enfrentamento da violência contra a mulher no Brasil",
+  "repertorio": [
+   "Lei 11.340/2006 (Lei Maria da Penha)",
+   "Anuário Brasileiro de Segurança Pública"
+  ],
+  "paragrafos": [
+   {
+    "papel": "Introdução",
+    "texto": "O Brasil possui uma lei avançada de proteção à mulher e, ainda assim, registra números altos de feminicídio. Essa contradição revela dois grandes desafios: o machismo enraizado na cultura e a dificuldade de fazer a proteção chegar a tempo.",
+    "nota": "O contraste entre a lei e a realidade gera a tese. Os dois-pontos anunciam os dois desafios com clareza."
+   },
+   {
+    "papel": "Argumento 1",
+    "texto": "O primeiro obstáculo é cultural. Ainda é comum tratar a agressão como assunto do casal e culpar a vítima pelo que sofreu. Esse pensamento silencia mulheres, afasta testemunhas e dá ao agressor a sensação de impunidade. Não por acaso, a maioria dos feminicídios é cometida por parceiros ou ex-parceiros, como mostra o Anuário Brasileiro de Segurança Pública. A violência cresce, portanto, onde o silêncio a protege.",
+    "nota": "Explica como o machismo produz violência. O dado é qualitativo ('a maioria') e tem fonte. O fecho é uma frase de efeito com sentido."
+   },
+   {
+    "papel": "Argumento 2",
+    "texto": "Outro desafio está na aplicação da lei. A Lei Maria da Penha prevê medidas protetivas em poucos dias, mas muitas cidades não têm delegacia especializada nem abrigo. Entre a denúncia e a proteção real, a mulher fica mais vulnerável. Sem estrutura, o direito existe no papel e falha na porta de casa.",
+    "nota": "Segundo desafio, de outra natureza: institucional. O texto mostra o perigo do intervalo 'entre a denúncia e a proteção real'."
+   },
+   {
+    "papel": "Conclusão",
+    "texto": "Assim, enfrentar essa violência exige mudar mentalidades e fazer a lei funcionar em todo o país. O passo decisivo será dado quando nenhuma mulher precisar escolher entre o silêncio e o risco.",
+    "nota": "Retoma cultura e aplicação, na ordem. Termina com posição clara, sem proposta detalhada."
+   }
+  ],
+  "destaques": [
+   "A tese nasce de uma contradição, o que dá força ao texto",
+   "Um desafio cultural e um institucional: não se repetem",
+   "Dado qualitativo com fonte, sem número decorado",
+   "Tom firme, sem exagero"
+  ]
+ }
+]

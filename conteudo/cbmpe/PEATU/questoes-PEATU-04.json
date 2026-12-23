@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEATU-04-0001",
+  "topico": "PEATU-04",
+  "enunciado": "Assinale a alternativa que apresenta apenas fontes renováveis de energia.",
+  "alternativas": {
+   "A": "Solar, nuclear e gás natural",
+   "B": "Solar, eólica e biomassa",
+   "C": "Hídrica, urânio e biomassa",
+   "D": "Carvão mineral, biomassa e solar",
+   "E": "Petróleo, eólica e hídrica"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São repostas pela natureza em curto prazo.\n\n- **A:** Nuclear e gás **não** são renováveis.\n- **C:** O **urânio** não é renovável.\n- **D:** O **carvão mineral** não é renovável.\n- **E:** O **petróleo** não é renovável.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0002",
+  "topico": "PEATU-04",
+  "enunciado": "A maior parte da eletricidade produzida no Brasil vem de fontes renováveis, com destaque para a",
+  "alternativas": {
+   "A": "hidrelétrica.",
+   "B": "nuclear.",
+   "C": "termelétrica a carvão.",
+   "D": "das marés.",
+   "E": "geotérmica."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Depende dos rios e do nível dos reservatórios.\n\n- **B:** Tem participação **pequena**, com as usinas de Angra.\n- **C:** Tem participação **pequena** e é poluente.\n- **D:** Está em fase de **experiência**.\n- **E:** Não é usada em escala no País.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0003",
+  "topico": "PEATU-04",
+  "enunciado": "Quanto às bandeiras tarifárias da conta de luz, é correto afirmar que a bandeira",
+  "alternativas": {
+   "A": "verde indica geração mais cara, com acréscimo na conta.",
+   "B": "amarela indica falta de energia e corte programado.",
+   "C": "vermelha é uma multa aplicada a quem consome demais.",
+   "D": "verde é um desconto dado apenas às indústrias.",
+   "E": "vermelha indica geração mais cara, com acréscimo na conta."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Costuma ocorrer na falta de chuva, com o uso de termelétricas.\n\n- **A:** A verde indica condição **favorável**, sem acréscimo.\n- **B:** Indica condição **menos favorável**, com acréscimo.\n- **C:** **Não** é multa.\n- **D:** Significa apenas **sem acréscimo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0004",
+  "topico": "PEATU-04",
+  "enunciado": "Considere o trecho a seguir:\n\n\"Em 2026, a guerra envolvendo o Irã restringiu a passagem de navios pelo Estreito de Ormuz. Mesmo sendo produtor e exportador de petróleo, o Brasil sentiu os efeitos da crise nos postos e nos alimentos.\"\n\nO impacto descrito se explica porque",
+  "alternativas": {
+   "A": "o Brasil deixou de produzir petróleo no início da guerra.",
+   "B": "o Estreito de Ormuz fica no litoral brasileiro.",
+   "C": "o preço do petróleo é internacional e afeta o frete.",
+   "D": "os alimentos brasileiros são produzidos no golfo Pérsico.",
+   "E": "o Brasil compra do Irã todo o petróleo que consome."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O País também importa parte do diesel que consome.\n\n- **A:** A produção **continuou**.\n- **B:** Fica entre o **Irã** e **Omã**.\n- **D:** A ligação é pelo **custo do transporte**.\n- **E:** O Brasil **produz** a maior parte do que usa.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0005",
+  "topico": "PEATU-04",
+  "enunciado": "Segundo a Lei nº 9.433/1997, a Lei das Águas, em situação de escassez, o uso prioritário da água é",
+  "alternativas": {
+   "A": "a pesca e o lazer.",
+   "B": "o consumo humano e o dos animais.",
+   "C": "a navegação e o turismo.",
+   "D": "a irrigação e a indústria.",
+   "E": "a geração de energia."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A lei fala em consumo humano e **dessedentação** de animais.\n\n- **A:** **Não** são prioridade.\n- **C:** **Não** são prioridade.\n- **D:** Cedem lugar às **pessoas** e aos **animais**.\n- **E:** **Não** é a prioridade na escassez.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0006",
+  "topico": "PEATU-04",
+  "enunciado": "No Brasil, a atividade que mais consome água é",
+  "alternativas": {
+   "A": "a mineração.",
+   "B": "a construção civil.",
+   "C": "a geração de energia eólica.",
+   "D": "o uso doméstico.",
+   "E": "a irrigação agrícola."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Supera o abastecimento das cidades e a indústria.\n\n- **A:** Representa parcela **pequena**.\n- **B:** Representa parcela **pequena**.\n- **C:** Praticamente **não usa** água.\n- **D:** Fica **atrás** da irrigação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0007",
+  "topico": "PEATU-04",
+  "enunciado": "O projeto de integração do rio São Francisco, conhecido como transposição, leva água a Estados do Semiárido por meio de dois eixos. Os Estados beneficiados são",
+  "alternativas": {
+   "A": "Pernambuco, Paraíba, Ceará e Rio Grande do Norte.",
+   "B": "Bahia, Minas Gerais, Goiás e Piauí.",
+   "C": "Rio Grande do Norte, Alagoas, Maranhão e Bahia.",
+   "D": "Pernambuco, Alagoas, Sergipe e Bahia.",
+   "E": "Maranhão, Piauí, Ceará e Pará."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Os eixos são o **Norte** e o **Leste**.\n\n- **B:** Não são os receptores do projeto.\n- **C:** Só o **Rio Grande do Norte** está entre os beneficiados.\n- **D:** Alagoas, Sergipe e Bahia já são **banhados** pelo rio.\n- **E:** Só o **Ceará** está entre os beneficiados.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0008",
+  "topico": "PEATU-04",
+  "enunciado": "O Marco Legal do Saneamento (Lei nº 14.026/2020) fixou, para o fim de 2033, a meta de atender com água potável e com coleta e tratamento de esgoto, respectivamente,",
+  "alternativas": {
+   "A": "90% e 99% da população.",
+   "B": "100% e 100% da população.",
+   "C": "99% e 90% da população.",
+   "D": "80% e 60% da população.",
+   "E": "75% e 50% da população."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A água tem a meta mais alta.\n\n- **A:** Está **invertido**.\n- **B:** As metas são de **99%** e **90%**.\n- **D:** São valores **menores** que os da lei.\n- **E:** São valores **menores** que os da lei.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0009",
+  "topico": "PEATU-04",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre energia.",
+  "alternativas": {
+   "A": "A energia eólica depende da força dos ventos.",
+   "B": "As termelétricas costumam ser acionadas quando os reservatórios estão baixos.",
+   "C": "A construção de hidrelétricas pode alagar áreas e deslocar moradores.",
+   "D": "A energia nuclear é renovável, porque emite pouco gás carbônico.",
+   "E": "O Nordeste é destaque nacional na geração eólica."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A energia nuclear tem **baixa emissão**, mas usa **urânio**, recurso **não renovável**. As demais estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0010",
+  "topico": "PEATU-04",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma sobre a crise hídrica e assinale a alternativa com a sequência correta.\n\n( ) O Brasil tem grande volume de água doce, distribuído de forma desigual entre as regiões.\n\n( ) A crise hídrica decorre apenas da falta de chuva.\n\n( ) O desperdício na rede de distribuição agrava a escassez nas cidades.\n\n( ) A cisterna é uma tecnologia de convivência com o Semiárido.",
+  "alternativas": {
+   "A": "V – V – V – F.",
+   "B": "F – F – V – V.",
+   "C": "V – F – F – V.",
+   "D": "V – F – V – V.",
+   "E": "F – V – F – F."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A segunda é falsa: também pesam **desmatamento, poluição, perdas e má gestão**. As demais são verdadeiras.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0011",
+  "topico": "PEATU-04",
+  "enunciado": "A expressão \"indústria da seca\", usada para criticar problemas do Semiárido nordestino, refere-se",
+  "alternativas": {
+   "A": "à produção de frutas irrigadas no vale do São Francisco.",
+   "B": "ao conjunto de usinas de energia solar da região.",
+   "C": "ao programa de construção de cisternas nas casas.",
+   "D": "às fábricas instaladas no Sertão para produzir água mineral.",
+   "E": "ao uso da escassez de água para obter vantagem política e econômica."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Critica quem lucra com a permanência do problema.\n\n- **A:** É atividade **agrícola** real, sem relação com a crítica.\n- **B:** Não tem relação com energia.\n- **C:** É política de **convivência** com o Semiárido.\n- **D:** O sentido é **figurado**.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0012",
+  "topico": "PEATU-04",
+  "enunciado": "A diferença entre matriz energética e matriz elétrica está no fato de que",
+  "alternativas": {
+   "A": "as duas expressões têm o mesmo sentido e podem ser trocadas.",
+   "B": "a elétrica reúne todas as fontes de energia, e a energética, só as da eletricidade.",
+   "C": "a energética reúne todas as fontes de energia, e a elétrica, só as da eletricidade.",
+   "D": "a energética é medida pelos Estados, e a elétrica, pelos Municípios.",
+   "E": "a energética trata das fontes limpas, e a elétrica, das fontes poluentes."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Combustíveis de veículos entram na energética, por exemplo.\n\n- **A:** São conceitos **diferentes**.\n- **B:** Está **invertido**.\n- **D:** Não é esse o critério.\n- **E:** As duas podem ter fontes **limpas e poluentes**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

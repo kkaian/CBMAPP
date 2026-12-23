@@ -49,8 +49,8 @@
     "### Por que conectivo importa na AOCP\nCoesão e coerência valem **10 dos 40 pontos**."
    ],
    [
-    "Abrir parágrafo (comando)",
-    "Abrir parágrafo"
+    "| Abrir parágrafo (comando) | no que se refere a, quanto a, acerca de, no tocante a |",
+    "| Abrir parágrafo | em primeiro lugar, o principal obstáculo é, além disso, outro efeito relevante é |"
    ]
   ],
   "RED-05": [
@@ -61,6 +61,10 @@
    [
     "**servir ao comando**",
     "**servir ao argumento**"
+   ],
+   [
+    "Quanto aos fatores que agravam os impactos das enchentes, destaca-se a ocupação de áreas de risco pela população mais pobre.",
+    "A ocupação de áreas de risco pela população mais pobre é o principal obstáculo à prevenção das enchentes."
    ]
   ],
   "RED-06": [
@@ -75,6 +79,10 @@
    [
     " (para o comando \"papel dos órgãos\")",
     ""
+   ],
+   [
+    "No que se refere aos fatores que agravam os desastres no Brasil, destaca-se a combinação entre eventos climáticos mais intensos e a vulnerabilidade das cidades.",
+    "O principal desafio na prevenção de desastres é a combinação entre eventos climáticos mais intensos e a vulnerabilidade das cidades."
    ]
   ],
   "RED-07": [
@@ -85,6 +93,10 @@
    [
     " (o gancho de 2021)",
     ""
+   ],
+   [
+    "Quanto aos conflitos pelo uso da água, observa-se que a escassez acirra",
+    "A falta de água também gera conflitos, pois a escassez acirra"
    ]
   ],
   "RLM-05": [
@@ -117,6 +129,18 @@
    [
     "elimina muito item errado",
     "elimina muita alternativa errada"
+   ]
+  ],
+  "RED-08": [
+   [
+    "Acerca do papel do corpo de bombeiros na prevenção de incêndios, cabe destacar que a fiscalização",
+    "A prevenção é a etapa que mais salva vidas, pois a fiscalização"
+   ]
+  ],
+  "RED-09": [
+   [
+    "No que se refere aos obstáculos à efetivação dos direitos humanos, destaca-se a distância",
+    "O maior obstáculo à efetivação dos direitos humanos é a distância"
    ]
   ]
  },
@@ -900,19 +924,11 @@
     },
     {
      "codigo": "PEATU-03",
-     "nome": "Consciência ambiental e mudanças climáticas",
-     "reaproveita": [
-      "RED-06"
-     ],
-     "falta": "o panorama mundial e os acordos do clima (o aproveitado é de redação)"
+     "nome": "Consciência ambiental e mudanças climáticas"
     },
     {
      "codigo": "PEATU-04",
-     "nome": "Crise energética e hídrica",
-     "reaproveita": [
-      "RED-07"
-     ],
-     "falta": "a crise energética (o aproveitado é de redação)"
+     "nome": "Crise energética e hídrica"
     },
     {
      "codigo": "PEATU-05",

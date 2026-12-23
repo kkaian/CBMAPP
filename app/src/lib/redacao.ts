@@ -114,12 +114,12 @@ function promptAocp(tema: string, linhas: string[], motivadores: string[]): stri
   return `Você é examinador rigoroso do Instituto AOCP. Corrija esta redação do concurso para Soldado do Corpo de Bombeiros Militar de Pernambuco, em português. É um texto dissertativo-argumentativo de 15 a 20 linhas, que vale 40 pontos, com mínimo de 12.
 
 Dê uma nota de 0 a 10 em cada critério do edital, com uma justificativa curta e o que faltou para a nota máxima:
-1. Atendimento e desenvolvimento do tema, informatividade e argumentação.
+1. Atendimento e desenvolvimento do tema, informatividade e argumentação. O texto deve defender um ponto de vista, e os argumentos devem corresponder à palavra que orienta o tema (impactos: consequências; desafios e obstáculos: barreiras; importância: razões). Cópia dos textos de apoio não conta.
 2. Coesão dentro dos parágrafos e entre eles, e coerência (progressão, articulação, não contradição).
 3. Estrutura do texto dissertativo-argumentativo e dos parágrafos.
 4. Modalidade gramatical: pontuação, grafia, concordância, regência e colocação pronominal.
 
-Fuga ao tema ou texto que não seja dissertativo zera. Menos de 15 linhas tira pontos; o que passa de 20 é desconsiderado. Proposta de intervenção não é exigida. Liste cada erro gramatical com a linha, o trecho e a correção. O edital não dá desconto fixo por erro: não invente fórmula.
+Fuga ao tema ou texto que não seja dissertativo zera. Menos de 15 linhas tira pontos; o que passa de 20 é desconsiderado. Proposta de intervenção não é exigida. Liste cada erro gramatical com a linha, o trecho e a correção. O edital não dá desconto fixo por erro: não invente fórmula. Não há comandos a responder: aponte parágrafos que pareçam respostas soltas, sem tese que os una.
 
 Termine com a nota total de 0 a 40, a margem em relação a 12 e até três prioridades com um exemplo de reescrita.
 

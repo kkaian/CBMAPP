@@ -21,12 +21,14 @@ export function RedacaoModelo() {
   const tema = red.temas?.find((t) => t.id === m.tema)
   const palavras = m.paragrafos.reduce((s, p) => s + p.texto.split(/\s+/).length, 0)
   const repertorio = red.repertorio ?? []
+  // na AOCP o teto de 20 linhas é curto: conta também a sobra do fim de cada parágrafo
+  const linhas = concurso.redacao.porCriterio ? m.paragrafos.reduce((s, p) => s + Math.ceil(p.texto.split(/\s+/).length / PALAVRAS_POR_LINHA), 0) : Math.round(palavras / PALAVRAS_POR_LINHA)
 
   return (
     <>
       <Cabecalho titulo={m.titulo} sub="Redação-modelo comentada" />
 
-      {tema && (
+      {tema && tema.comandos.length > 0 && (
         <Card className="text-[14px]">
           <div className="text-suave text-xs uppercase tracking-wide mb-1">Comandos do tema</div>
           <ol className="list-decimal pl-5 space-y-1">{tema.comandos.map((c) => <li key={c}>{c}</li>)}</ol>
@@ -36,7 +38,7 @@ export function RedacaoModelo() {
       <div className="flex flex-wrap gap-1.5 mb-2.5">
         <Pill>{m.paragrafos.length} parágrafos</Pill>
         <Pill>{palavras} palavras</Pill>
-        <Pill>≈ {Math.round(palavras / PALAVRAS_POR_LINHA)} linhas manuscritas</Pill>
+        <Pill>≈ {linhas} linhas manuscritas</Pill>
       </div>
 
       <div className="grid grid-cols-2 gap-2 mb-3">
@@ -73,7 +75,7 @@ export function RedacaoModelo() {
           )
         })}
       </Card>
-      <div className="text-suave text-[12px]">Use o modelo para estudar a estrutura, e não para decorar: na prova, os comandos serão outros. Contagem de linhas aproximada (≈ {PALAVRAS_POR_LINHA} palavras por linha); confira com a sua letra.</div>
+      <div className="text-suave text-[12px]">Use o modelo para estudar a estrutura, e não para decorar: na prova, {concurso.redacao.porCriterio ? 'o tema será outro' : 'os comandos serão outros'}. Contagem de linhas aproximada (≈ {PALAVRAS_POR_LINHA} palavras por linha); confira com a sua letra.</div>
     </>
   )
 }

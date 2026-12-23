@@ -173,13 +173,26 @@ for (const { id, edital, pasta: base, multipla } of CONCURSOS) {
       if (m.tema != null && !idsTemas.has(m.tema)) erros.push(`${materia.codigo}/modelos.json: modelo ${m.id} aponta para tema ${m.tema}, que não existe`)
     }
 
-    // temas e repertório da redação servem aos dois; os comandos e as redações-modelo são do formato do Cebraspe
+    // Redação do CBMPE: aproveita repertório, ganchos e textos de apoio do CBMAL. Os comandos ficam de fora (a AOCP dá só o tema),
+    // os títulos são reescritos no formato dela e as redações-modelo são próprias (temas-aocp.json e modelos-aocp.json).
     if (materia.codigo === 'PERED') {
       const red = porMateria.RED
-      porMateria.PERED = {
-        questoes, grupos, conteudos, repertorio: red.repertorio,
-        temas: red.temas.map((t) => ({ ...t, eixo: `PE${t.eixo}`, comandos: [] })),
+      const { titulos, novos } = opcional('temas-aocp.json')
+      const temasPE = [...novos, ...red.temas.map((t) => ({ ...t, titulo: titulos[t.id], eixo: `PE${t.eixo}` }))].map((t) => ({ ...t, comandos: [] }))
+      for (const t of temasPE) {
+        if (!t.titulo) erros.push(`PERED/temas-aocp.json: tema ${t.id} sem título no formato da AOCP`)
+        if (topicoDaMateria.get(t.eixo) !== 'PERED') erros.push(`PERED/temas-aocp.json: tema ${t.id} com eixo inválido "${t.eixo}"`)
+        if ((t.motivadores?.length ?? 0) < 2) erros.push(`PERED/temas-aocp.json: tema ${t.id} precisa de ao menos 2 textos de apoio`)
       }
+      if (new Set(temasPE.map((t) => t.id)).size !== temasPE.length) erros.push('PERED/temas-aocp.json: id de tema repetido')
+      const modelosPE = opcional('modelos-aocp.json')
+      for (const m of modelosPE) {
+        // ~11 palavras por linha manuscrita, e cada parágrafo começa em linha nova
+        const linhas = m.paragrafos.reduce((n, x) => n + Math.ceil(x.texto.split(/\s+/).length / 11), 0)
+        if (linhas < 15 || linhas > 20) erros.push(`PERED/modelos-aocp.json: modelo ${m.id} ocupa cerca de ${linhas} linhas (o edital pede de 15 a 20)`)
+        if (!temasPE.some((t) => t.id === m.tema)) erros.push(`PERED/modelos-aocp.json: modelo ${m.id} aponta para tema ${m.tema}, que não existe`)
+      }
+      porMateria.PERED = { questoes, grupos, conteudos, repertorio: red.repertorio, temas: temasPE, modelos: modelosPE }
       continue
     }
 

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEATU-06-0001",
+  "topico": "PEATU-06",
+  "enunciado": "A taxa básica de juros da economia brasileira, usada como instrumento de controle da inflação, é a",
+  "alternativas": {
+   "A": "CBS.",
+   "B": "Ptax.",
+   "C": "Selic.",
+   "D": "Taxa Gini.",
+   "E": "TR."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É definida pelo Copom, do Banco Central.\n\n- **A:** É **tributo** criado na reforma tributária.\n- **B:** É taxa de **câmbio** de referência.\n- **D:** Gini é o índice de **desigualdade**.\n- **E:** É taxa de **referência** usada, por exemplo, na poupança.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0002",
+  "topico": "PEATU-06",
+  "enunciado": "O índice oficial de inflação do Brasil, calculado pelo IBGE, é o",
+  "alternativas": {
+   "A": "IDH.",
+   "B": "IPCA.",
+   "C": "IGP-M.",
+   "D": "PIB.",
+   "E": "IBS."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Mede a variação de preços para famílias de 1 a 40 salários mínimos.\n\n- **A:** Mede o **desenvolvimento humano**.\n- **C:** É calculado pela **FGV** e usado, por exemplo, em aluguéis.\n- **D:** Mede a **produção** de bens e serviços.\n- **E:** É **tributo** da reforma tributária.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0003",
+  "topico": "PEATU-06",
+  "enunciado": "Quando o Banco Central eleva a taxa Selic, o efeito esperado na economia é",
+  "alternativas": {
+   "A": "crédito mais caro e menor pressão sobre os preços.",
+   "B": "crédito mais barato e menor pressão sobre os preços.",
+   "C": "crédito mais barato e maior pressão sobre os preços.",
+   "D": "crédito mais caro e aumento imediato do consumo.",
+   "E": "fim dos impostos e aumento dos salários."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Com menos consumo, a inflação tende a ceder, mas o crescimento também.\n\n- **B:** O crédito fica **mais caro**.\n- **C:** É o efeito da **redução** da taxa.\n- **D:** O consumo tende a **cair**.\n- **E:** Não há essa relação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0004",
+  "topico": "PEATU-06",
+  "enunciado": "A reforma tributária aprovada pela Emenda Constitucional nº 132/2023 prevê",
+  "alternativas": {
+   "A": "a extinção de todos os impostos federais, estaduais e municipais.",
+   "B": "o fim da cobrança de imposto sobre a renda.",
+   "C": "a substituição de tributos sobre o consumo pela CBS e pelo IBS.",
+   "D": "a cobrança do ICMS apenas pela União.",
+   "E": "a criação de uma moeda digital para pagar tributos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Também cria o Imposto Seletivo. A transição vai até 2033.\n\n- **A:** Há **substituição**, e não extinção.\n- **B:** O Imposto de Renda **continua**.\n- **D:** O ICMS será **substituído** pelo IBS.\n- **E:** Não é o objeto da reforma.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0005",
+  "topico": "PEATU-06",
+  "enunciado": "Um grupo de moradores quer realizar um ato pacífico, sem armas, em uma praça do Recife, para cobrar melhorias no transporte. Segundo a Constituição, os organizadores",
+  "alternativas": {
+   "A": "estão proibidos, pois praças são bens públicos.",
+   "B": "precisam obter autorização da Polícia Militar.",
+   "C": "devem pagar taxa pelo uso do espaço público.",
+   "D": "devem apenas avisar previamente a autoridade competente.",
+   "E": "só podem agir por meio de um partido político."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O aviso evita choque com outra reunião marcada antes para o mesmo local.\n\n- **A:** A reunião em local **aberto ao público** é direito.\n- **B:** A reunião **independe** de autorização.\n- **C:** A Constituição **não** exige isso.\n- **E:** **Qualquer** grupo pode se reunir.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0006",
+  "topico": "PEATU-06",
+  "enunciado": "O Movimento dos Trabalhadores Rurais Sem Terra (MST), fundado em 1984, tem como principal reivindicação",
+  "alternativas": {
+   "A": "a moradia nas cidades.",
+   "B": "a reforma agrária.",
+   "C": "a privatização das estatais.",
+   "D": "a redução da tarifa de ônibus.",
+   "E": "a demarcação de terras indígenas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Busca a distribuição de terras que não cumprem a função social.\n\n- **A:** É pauta dos movimentos de **sem-teto**.\n- **C:** Não é pauta do movimento.\n- **D:** Marcou o início dos atos de **2013**.\n- **E:** É pauta do movimento **indígena**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0007",
+  "topico": "PEATU-06",
+  "enunciado": "As manifestações conhecidas como Jornadas de Junho, que levaram milhões de pessoas às ruas do País, começaram em 2013 com protestos contra",
+  "alternativas": {
+   "A": "a vacinação obrigatória.",
+   "B": "a reforma tributária.",
+   "C": "o confisco da poupança.",
+   "D": "a ditadura militar no País.",
+   "E": "o aumento da tarifa de ônibus."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Depois, a pauta se ampliou para saúde, educação e corrupção.\n\n- **A:** A **Revolta da Vacina** é de 1904.\n- **B:** Foi aprovada em **2023**.\n- **C:** Ocorreu em **1990**, no governo Collor.\n- **D:** O regime terminou em **1985**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0008",
+  "topico": "PEATU-06",
+  "enunciado": "Desde janeiro de 2026, a legislação brasileira prevê isenção do Imposto de Renda para quem recebe, por mês, até",
+  "alternativas": {
+   "A": "R$ 5 mil.",
+   "B": "R$ 50 mil.",
+   "C": "R$ 2 mil.",
+   "D": "R$ 15 mil.",
+   "E": "R$ 10 mil."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Para compensar, criou-se uma cobrança mínima para rendas muito altas.\n\n- **B:** O valor é muito **menor**.\n- **C:** O valor é **maior**.\n- **D:** O valor é **menor**.\n- **E:** O valor é **menor**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0009",
+  "topico": "PEATU-06",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre indicadores econômicos e sociais.",
+  "alternativas": {
+   "A": "O PIB per capita é uma média e não mostra a desigualdade.",
+   "B": "O IDH considera saúde, educação e renda.",
+   "C": "A inflação reduz o poder de compra dos salários.",
+   "D": "A pessoa que desistiu de procurar trabalho é chamada de desalentada.",
+   "E": "Quanto mais próximo de 1 é o índice de Gini, menor é a desigualdade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** No **Gini**, **0** é igualdade total, e **1** é desigualdade máxima. Perto de 1, a desigualdade é **maior**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0010",
+  "topico": "PEATU-06",
+  "enunciado": "Analise as assertivas sobre movimentos sociais no Brasil e assinale a alternativa que aponta as corretas.\n\nI. A Lei de Cotas no ensino superior federal é uma conquista ligada à luta por igualdade racial e social.\n\nII. O debate sobre o marco temporal diz respeito à demarcação de terras indígenas.\n\nIII. Movimentos sociais são o mesmo que partidos políticos, pois disputam eleições.\n\nIV. Chico Mendes ficou conhecido pela defesa da floresta e dos seringueiros.",
+  "alternativas": {
+   "A": "Apenas I e III.",
+   "B": "Apenas II e IV.",
+   "C": "Apenas I, II e III.",
+   "D": "Apenas I, II e IV.",
+   "E": "Apenas II, III e IV."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A III está errada: movimento social **não disputa eleições** como organização. Ele pressiona por **direitos**. As demais estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0011",
+  "topico": "PEATU-06",
+  "enunciado": "\"O imposto sobre o consumo é o mesmo para o rico e para o pobre que compram o mesmo produto.\" A partir dessa frase, conclui-se que esse tipo de imposto",
+  "alternativas": {
+   "A": "pesa igual, em proporção à renda, sobre todas as pessoas.",
+   "B": "só é cobrado de quem declara Imposto de Renda.",
+   "C": "pesa mais, em proporção à renda, sobre quem ganha menos.",
+   "D": "deixa de ser pago por quem tem baixa renda.",
+   "E": "pesa mais, em proporção à renda, sobre quem ganha mais."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É o que se chama de tributo **regressivo**.\n\n- **A:** O **valor** é igual, mas a **proporção** da renda não é.\n- **B:** É cobrado na **compra**, de qualquer pessoa.\n- **D:** Está **embutido** no preço para todos.\n- **E:** Seria o caso de um tributo **progressivo**.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0012",
+  "topico": "PEATU-06",
+  "enunciado": "Em uma democracia, os movimentos sociais têm como característica",
+  "alternativas": {
+   "A": "a ação coletiva e organizada em defesa de direitos.",
+   "B": "a ação individual e isolada em defesa de lucros.",
+   "C": "a subordinação direta ao Presidente da República.",
+   "D": "a proibição de participação de jovens e mulheres.",
+   "E": "o uso obrigatório de armas nas reuniões."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Usam protesto, diálogo, internet e pressão sobre o poder público.\n\n- **B:** São **coletivos** e buscam direitos.\n- **C:** São **autônomos**.\n- **D:** A participação é **aberta**.\n- **E:** A Constituição garante a reunião **sem armas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

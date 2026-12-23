@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEATU-02-0001",
+  "topico": "PEATU-02",
+  "enunciado": "A guerra iniciada em abril de 2023 entre o Exército e as Forças de Apoio Rápido, que provocou o maior deslocamento interno do mundo, ocorre",
+  "alternativas": {
+   "A": "em Angola.",
+   "B": "na Nigéria.",
+   "C": "na Somália.",
+   "D": "no Marrocos.",
+   "E": "no Sudão."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O país vive fome e deslocamento em massa, com destaque para a região do Darfur.\n\n- **A:** A guerra civil terminou em **2002**.\n- **B:** O conflito mais conhecido ali é com o **Boko Haram**.\n- **C:** O principal grupo armado é o **Al-Shabaab**.\n- **D:** Não vive essa guerra.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0002",
+  "topico": "PEATU-02",
+  "enunciado": "Em outubro de 2023, um ataque contra Israel deu início a uma guerra na Faixa de Gaza. O grupo palestino responsável pelo ataque foi",
+  "alternativas": {
+   "A": "o Hamas.",
+   "B": "o Talibã.",
+   "C": "o Hezbollah.",
+   "D": "a Autoridade Palestina.",
+   "E": "o Boko Haram."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O ataque ocorreu em 7 de outubro de 2023 e incluiu a captura de reféns.\n\n- **B:** Governa o **Afeganistão**.\n- **C:** Atua no **Líbano**.\n- **D:** Administra partes da **Cisjordânia** e é rival do Hamas.\n- **E:** Atua na **Nigéria**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0003",
+  "topico": "PEATU-02",
+  "enunciado": "O Estreito de Ormuz, no centro das tensões entre Irã e Estados Unidos em 2026, tem importância mundial porque",
+  "alternativas": {
+   "A": "separa a Europa da África na entrada do Mediterrâneo.",
+   "B": "une os oceanos Atlântico e Pacífico na América Central.",
+   "C": "liga o mar Mediterrâneo ao mar Vermelho e encurta a rota até a Ásia.",
+   "D": "é passagem de grande parte do petróleo exportado pelo golfo Pérsico.",
+   "E": "abriga as maiores reservas de lítio usadas em baterias."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Por ali circulava cerca de 20% do petróleo consumido no mundo.\n\n- **A:** Esse é o estreito de **Gibraltar**.\n- **B:** Essa é a função do **canal do Panamá**.\n- **C:** Essa é a função do **canal de Suez**.\n- **E:** Essas reservas estão na **América do Sul**, entre outros lugares.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0004",
+  "topico": "PEATU-02",
+  "enunciado": "A região africana situada logo abaixo do deserto do Saara, marcada por golpes militares e pela ação de grupos jihadistas em países como Mali, Burkina Faso e Níger, é chamada de",
+  "alternativas": {
+   "A": "Magreb.",
+   "B": "Levante.",
+   "C": "Cabo.",
+   "D": "Sahel.",
+   "E": "Chifre da África."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** As juntas militares da região afastaram tropas francesas e se aproximaram da Rússia.\n\n- **A:** Fica no **norte** da África, junto ao Mediterrâneo.\n- **B:** Fica no **Oriente Médio**.\n- **C:** Fica no **sul** do continente.\n- **E:** Fica no **leste**, com Somália e Etiópia.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0005",
+  "topico": "PEATU-02",
+  "enunciado": "Entre as causas históricas de conflitos em países africanos, costuma-se apontar",
+  "alternativas": {
+   "A": "a divisão do território pelas potências europeias, sem respeito aos povos locais.",
+   "B": "a ausência de recursos naturais, que afastou o interesse de outros países.",
+   "C": "a recusa dos países africanos em participar do comércio mundial.",
+   "D": "a existência de um único povo e de uma só língua em todo o continente.",
+   "E": "a colonização iniciada pelos Estados Unidos após a Segunda Guerra Mundial."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A Conferência de Berlim (1884–1885) é o símbolo dessa partilha.\n\n- **B:** A África tem **muitas** riquezas, que são disputadas.\n- **C:** Eles **participam**, como exportadores de matérias-primas.\n- **D:** Há enorme **diversidade** de povos e línguas.\n- **E:** A colonização foi sobretudo **europeia** e anterior.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0006",
+  "topico": "PEATU-02",
+  "enunciado": "Assinale a alternativa que associa corretamente o grupo armado ao local de sua atuação principal.",
+  "alternativas": {
+   "A": "Boko Haram – Líbano",
+   "B": "Hezbollah – Líbano",
+   "C": "Houthis – Nigéria",
+   "D": "Al-Shabaab – Síria",
+   "E": "Hamas – Iêmen"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É um grupo xiita, aliado do Irã.\n\n- **A:** O Boko Haram atua na **Nigéria**.\n- **C:** Os houthis atuam no **Iêmen**.\n- **D:** O Al-Shabaab atua na **Somália**.\n- **E:** O Hamas atua em **Gaza**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0007",
+  "topico": "PEATU-02",
+  "enunciado": "No leste da República Democrática do Congo, o grupo M23 tomou a cidade de Goma em 2025. Entre os fatores que alimentam esse conflito está",
+  "alternativas": {
+   "A": "a cobrança de dívidas pela União Europeia.",
+   "B": "a divisão da ilha entre dois países.",
+   "C": "a construção do canal de Suez.",
+   "D": "a saída do país do Mercosul.",
+   "E": "a disputa por áreas ricas em minérios."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A região tem coltan, usado em eletrônicos. A ONU aponta apoio de Ruanda ao grupo.\n\n- **A:** Não é a causa do conflito.\n- **B:** O país não é uma **ilha**.\n- **C:** O canal fica no **Egito**.\n- **D:** O Mercosul é bloco **sul-americano**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0008",
+  "topico": "PEATU-02",
+  "enunciado": "A Constituição Federal de 1988 trata do terrorismo ao",
+  "alternativas": {
+   "A": "permiti-lo quando houver motivação religiosa.",
+   "B": "deixar o assunto somente para os Estados.",
+   "C": "repudiá-lo nas relações internacionais e torná-lo crime inafiançável.",
+   "D": "autorizar a pena de morte para quem o pratica em tempo de paz.",
+   "E": "considerá-lo crime de menor potencial ofensivo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Estão no art. 4º, VIII, e no art. 5º, XLIII.\n\n- **A:** **Não** há essa exceção.\n- **B:** Legislar sobre crime cabe à **União**.\n- **D:** A pena de morte só é possível em **guerra declarada**.\n- **E:** É tratado com **máximo rigor**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0009",
+  "topico": "PEATU-02",
+  "enunciado": "Considere o trecho a seguir:\n\n\"O Índice Global de Terrorismo de 2026 registrou queda de 28% nas mortes por terrorismo em 2025. Apesar disso, quase 70% delas ocorreram em apenas cinco países: Paquistão, Burkina Faso, Nigéria, Níger e República Democrática do Congo.\"\n\nA partir do trecho, é correto concluir que",
+  "alternativas": {
+   "A": "o terrorismo diminuiu no mundo, mas segue concentrado, sobretudo na África.",
+   "B": "o terrorismo aumentou no mundo e se espalhou de modo igual entre os países.",
+   "C": "a Europa reúne a maior parte das mortes por terrorismo.",
+   "D": "os cinco países citados reduziram a zero os atentados.",
+   "E": "o terrorismo deixou de existir fora do continente africano."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Quatro dos cinco países citados são **africanos**.\n\n- **B:** Houve **queda** e **concentração**.\n- **C:** Nenhum país europeu é citado.\n- **D:** Eles **concentram** as mortes.\n- **E:** O **Paquistão**, na Ásia, está na lista.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0010",
+  "topico": "PEATU-02",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o Oriente Médio.",
+  "alternativas": {
+   "A": "O Irã é um país de maioria xiita.",
+   "B": "A religião muçulmana tem dois ramos principais: sunitas e xiitas.",
+   "C": "O Irã é um país árabe, assim como a Arábia Saudita e o Egito.",
+   "D": "O governo de Bashar al-Assad, na Síria, caiu em dezembro de 2024.",
+   "E": "Israel e o Hamas chegaram a um cessar-fogo em outubro de 2025."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O Irã é um país **persa**, com língua própria, o farsi. **Árabe** é povo e língua; **muçulmano** é religião.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0011",
+  "topico": "PEATU-02",
+  "enunciado": "Analise as assertivas sobre conflitos atuais e assinale a alternativa que aponta as corretas.\n\nI. As Forças de Apoio Rápido são um grupo paramilitar que luta contra o Exército do Sudão.\n\nII. O Sudão do Sul é parte do Sudão e luta para se separar dele.\n\nIII. Os houthis, do Iêmen, atacaram embarcações no mar Vermelho.\n\nIV. A solução de dois Estados prevê a existência de Israel e da Palestina lado a lado.",
+  "alternativas": {
+   "A": "Apenas I e II.",
+   "B": "Apenas I, III e IV.",
+   "C": "Apenas II e III.",
+   "D": "Apenas II, III e IV.",
+   "E": "Apenas III e IV."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A II está errada: o **Sudão do Sul** já é **independente** desde **2011**. As demais estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0012",
+  "topico": "PEATU-02",
+  "enunciado": "Atos violentos praticados para espalhar medo na população e pressionar governos por razões políticas, religiosas ou ideológicas caracterizam",
+  "alternativas": {
+   "A": "a migração forçada.",
+   "B": "a desobediência civil.",
+   "C": "o latrocínio.",
+   "D": "o terrorismo.",
+   "E": "a guerra fria."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Não há uma definição única aceita por todos os países, mas o medo como instrumento é o ponto central.\n\n- **A:** É a **consequência** de conflitos, e não o ato.\n- **B:** É a recusa **pacífica** de cumprir uma norma.\n- **C:** É o roubo seguido de **morte**, com fim econômico.\n- **E:** É a **disputa** sem confronto direto entre potências.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,132 @@
+{
+ "titulos": {
+  "1": "Desafios para a prevenção de desastres naturais no Brasil",
+  "2": "Os impactos das enchentes nas cidades brasileiras",
+  "3": "Os impactos dos eventos climáticos extremos na vida da população",
+  "4": "Desafios para o combate às queimadas e aos incêndios florestais no Brasil",
+  "5": "A importância da educação da população para situações de emergência",
+  "6": "Obstáculos para a redução da ocupação de áreas de risco no Brasil",
+  "7": "Desafios para a garantia da segurança hídrica no Brasil",
+  "8": "Os impactos da falta de saneamento básico na saúde da população brasileira",
+  "9": "Desafios para conciliar desenvolvimento econômico e preservação ambiental",
+  "10": "Obstáculos para o descarte adequado de resíduos sólidos no Brasil",
+  "11": "Desafios para a segurança contra incêndio em edificações no Brasil",
+  "12": "Desafios para a redução de acidentes de trânsito no Brasil",
+  "13": "Caminhos para a prevenção de afogamentos no Brasil",
+  "14": "A importância do ensino de primeiros socorros à população",
+  "15": "Os impactos da desigualdade social no acesso a direitos no Brasil",
+  "16": "Obstáculos para a efetivação dos direitos humanos no Brasil",
+  "17": "Os impactos da desinformação na sociedade brasileira",
+  "18": "A importância do voluntariado em situações de crise",
+  "19": "Obstáculos para a inclusão das pessoas com deficiência na sociedade brasileira",
+  "20": "Desafios para a valorização do serviço público no Brasil",
+  "21": "Desafios para o cuidado com a saúde mental na sociedade contemporânea",
+  "22": "Desafios para o combate ao Aedes aegypti no Brasil",
+  "23": "Caminhos para a prevenção ao uso de drogas entre os jovens",
+  "24": "Os impactos do sedentarismo na qualidade de vida dos brasileiros",
+  "25": "Os impactos da inteligência artificial na sociedade",
+  "26": "Desafios para a proteção de dados pessoais na era digital",
+  "27": "O papel da tecnologia no trabalho da defesa civil e dos bombeiros",
+  "28": "Desafios para a transição energética no Brasil",
+  "29": "Desafios para o enfrentamento da violência contra a mulher no Brasil",
+  "30": "Desafios para a garantia dos direitos da pessoa idosa no Brasil"
+ },
+ "novos": [
+  {
+   "id": 31,
+   "eixo": "PERED-06",
+   "caiu": "Soldado CBMPE, último concurso",
+   "titulo": "Os impactos do calor extremo na sociedade brasileira",
+   "ganchos": [
+    "2024: ano mais quente já registrado no mundo",
+    "CF, art. 196: saúde é direito de todos",
+    "Milton Santos: o lugar de moradia define o acesso a direitos",
+    "Trabalhadores ao ar livre, idosos e crianças entre os mais expostos",
+    "Ilhas de calor: cidade com pouca árvore e muito asfalto"
+   ],
+   "motivadores": [
+    {
+     "texto": "As ondas de calor têm ficado mais frequentes e mais longas no Brasil. Em anos recentes, várias capitais registraram temperaturas bem acima da média por muitos dias seguidos, o que aumentou o consumo de água e de energia.",
+     "fonte": "Texto elaborado para o treino."
+    },
+    {
+     "texto": "O calor intenso pode causar desidratação, queda de pressão e insolação, além de agravar doenças do coração e dos rins. Crianças, idosos e pessoas que trabalham ao ar livre precisam de atenção redobrada.",
+     "fonte": "Texto elaborado para o treino."
+    },
+    {
+     "texto": "Bairros com poucas árvores, casas mal ventiladas e ruas asfaltadas podem ser bem mais quentes que áreas arborizadas da mesma cidade. É o fenômeno conhecido como ilha de calor.",
+     "fonte": "Texto elaborado para o treino."
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "eixo": "PERED-06",
+   "caiu": "Oficial CBMPE, último concurso",
+   "titulo": "Desafios para o trabalho dos bombeiros em ocorrências de eventos climáticos extremos",
+   "ganchos": [
+    "CF, art. 144, §5º: bombeiros e defesa civil",
+    "Lei 12.608/2012: Política Nacional de Proteção e Defesa Civil",
+    "Enchentes no Rio Grande do Sul (2024): muitas ocorrências ao mesmo tempo",
+    "Ulrich Beck: sociedade de risco",
+    "Municípios sem quartel e equipamento insuficiente"
+   ],
+   "motivadores": [
+    {
+     "texto": "Em uma enchente de grandes proporções, o número de pedidos de socorro pode superar em muito a capacidade das equipes. Ruas alagadas, falta de energia e queda da telefonia dificultam ainda mais a chegada às vítimas.",
+     "fonte": "Texto elaborado para o treino."
+    },
+    {
+     "texto": "O atendimento a desastres exige embarcações, equipamentos de proteção, comunicação por rádio e treino constante. Exige também cuidado com a saúde física e mental de quem passa dias seguidos em operação.",
+     "fonte": "Texto elaborado para o treino."
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "eixo": "PERED-07",
+   "caiu": "Soldado PMPE, último concurso",
+   "titulo": "Desafios para a promoção do turismo sustentável no Brasil",
+   "ganchos": [
+    "CF, art. 225: meio ambiente equilibrado",
+    "Desenvolvimento sustentável (Relatório Brundtland, 1987)",
+    "Fernando de Noronha: controle de visitantes e taxa de preservação",
+    "Porto de Galinhas: piscinas naturais e pressão do turismo",
+    "Renda para a comunidade local"
+   ],
+   "motivadores": [
+    {
+     "texto": "O turismo gera emprego e renda, mas, sem controle, pode produzir lixo, poluir praias e destruir recifes e trilhas. O destino perde, aos poucos, aquilo que atraía os visitantes.",
+     "fonte": "Texto elaborado para o treino."
+    },
+    {
+     "texto": "No turismo sustentável, a visita respeita a natureza e a cultura do lugar, e parte da renda fica com os moradores. Limite de visitantes, guias locais e educação ambiental são exemplos de medidas adotadas.",
+     "fonte": "Texto elaborado para o treino."
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "eixo": "PERED-09",
+   "caiu": "Oficial PMPE, último concurso",
+   "titulo": "Obstáculos para a inserção da pessoa idosa no mercado de trabalho brasileiro",
+   "ganchos": [
+    "Lei 10.741/2003: Estatuto da Pessoa Idosa, que proíbe discriminação por idade no trabalho",
+    "Etarismo: preconceito por causa da idade",
+    "Censo 2022: população mais velha",
+    "CF, art. 3º, IV: promover o bem de todos, sem preconceito de idade",
+    "Exclusão digital"
+   ],
+   "motivadores": [
+    {
+     "texto": "O Brasil envelhece em ritmo acelerado: as famílias têm menos filhos, e as pessoas vivem mais. Com isso, cresce o número de idosos que desejam ou precisam continuar trabalhando.",
+     "fonte": "Texto elaborado para o treino."
+    },
+    {
+     "texto": "Muitos candidatos com mais de 60 anos relatam que são recusados antes mesmo da entrevista. O preconceito supõe que a pessoa mais velha não aprende, adoece mais ou não se adapta à tecnologia.",
+     "fonte": "Texto elaborado para o treino."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEATU-08-0001",
+  "topico": "PEATU-08",
+  "enunciado": "A Lei nº 11.340/2006, que criou mecanismos para coibir a violência doméstica e familiar contra a mulher, é conhecida como Lei",
+  "alternativas": {
+   "A": "Maria da Penha.",
+   "B": "do Minuto Seguinte.",
+   "C": "Lucas.",
+   "D": "Menino Bernardo.",
+   "E": "Carolina Dieckmann."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Homenageia a farmacêutica cearense que sobreviveu a duas tentativas de assassinato.\n\n- **B:** Trata do **atendimento** à vítima de violência sexual.\n- **C:** Trata de **primeiros socorros** nas escolas.\n- **D:** Trata dos **castigos físicos** contra crianças.\n- **E:** Trata da **invasão de dispositivos** eletrônicos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0002",
+  "topico": "PEATU-08",
+  "enunciado": "De acordo com a Lei Maria da Penha, feito o registro da ocorrência, a autoridade policial deve remeter ao juiz o pedido de medidas protetivas de urgência no prazo de",
+  "alternativas": {
+   "A": "24 horas.",
+   "B": "48 horas.",
+   "C": "5 dias.",
+   "D": "72 horas.",
+   "E": "30 dias."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O juiz tem outras 48 horas para decidir.\n\n- **A:** É o prazo para **comunicar ao juiz** o afastamento feito pela polícia.\n- **C:** O prazo é em **horas**.\n- **D:** É o erro que a banca já usou em **prova**.\n- **E:** O prazo é em **horas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0003",
+  "topico": "PEATU-08",
+  "enunciado": "Desde outubro de 2024, com a Lei nº 14.994, o feminicídio passou a ser tratado no Código Penal como",
+  "alternativas": {
+   "A": "qualificadora do homicídio, com pena de 12 a 30 anos.",
+   "B": "causa de aumento da lesão corporal.",
+   "C": "contravenção penal, com pena de multa.",
+   "D": "crime autônomo, com pena de 20 a 40 anos.",
+   "E": "crime culposo, com pena de 1 a 3 anos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Está no art. 121-A.\n\n- **A:** Era a regra **anterior**, de 2015.\n- **B:** Trata-se de **morte**.\n- **C:** É crime **hediondo**.\n- **E:** Exige **intenção** de matar.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0004",
+  "topico": "PEATU-08",
+  "enunciado": "Uma mulher é morta pelo ex-companheiro, que não aceitava o fim do relacionamento. À luz da legislação, o fato caracteriza",
+  "alternativas": {
+   "A": "lesão corporal, por não haver casamento.",
+   "B": "homicídio culposo, por ter motivação emocional.",
+   "C": "latrocínio, por ter sido praticado com violência.",
+   "D": "importunação sexual, por envolver ex-companheiros.",
+   "E": "feminicídio, por envolver violência doméstica e familiar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O vínculo passado também conta; não é preciso morar junto.\n\n- **A:** Houve **morte**, e o casamento não é exigido.\n- **B:** Houve **intenção** de matar.\n- **C:** Latrocínio exige **roubo**.\n- **D:** É ato **libidinoso** sem consentimento.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0005",
+  "topico": "PEATU-08",
+  "enunciado": "Considere o trecho a seguir:\n\n\"Segundo o Anuário Brasileiro de Segurança Pública de 2026, as mortes violentas intencionais caíram 8,2% em 2025. No mesmo período, os feminicídios somaram 1.571 casos.\"\n\nEm relação aos feminicídios, o Anuário apontou",
+  "alternativas": {
+   "A": "queda ainda maior que a das mortes violentas em geral.",
+   "B": "o menor número desde a criação da lei de 2015.",
+   "C": "estabilidade em relação aos cinco anos anteriores.",
+   "D": "recorde da série histórica, em sentido contrário à queda geral.",
+   "E": "fim dos casos cometidos por parceiros ou ex-parceiros."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Houve alta de cerca de 4% sobre 2024.\n\n- **A:** Os feminicídios **subiram**.\n- **B:** Foi o **maior** número.\n- **C:** Foi o **quarto recorde** seguido.\n- **E:** Eles são os autores na **maioria** dos casos.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0006",
+  "topico": "PEATU-08",
+  "enunciado": "A violência vicária, incluída na Lei Maria da Penha em 2026, consiste em",
+  "alternativas": {
+   "A": "reter documentos, bens ou dinheiro da mulher.",
+   "B": "caluniar, difamar ou injuriar a mulher.",
+   "C": "atingir a mulher ao agredir filhos ou parentes.",
+   "D": "forçar a mulher a manter relação não desejada.",
+   "E": "controlar as ações e isolar a mulher dos amigos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A intenção é causar sofrimento a ela.\n\n- **A:** É violência **patrimonial**.\n- **B:** É violência **moral**.\n- **D:** É violência **sexual**.\n- **E:** É violência **psicológica**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0007",
+  "topico": "PEATU-08",
+  "enunciado": "Para orientação e denúncia de violência contra a mulher e para emergência policial em andamento, os telefones indicados são, respectivamente,",
+  "alternativas": {
+   "A": "192 e 193.",
+   "B": "180 e 190.",
+   "C": "100 e 188.",
+   "D": "190 e 180.",
+   "E": "193 e 192."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O 180 funciona 24 horas, em todo o País.\n\n- **A:** São do **Samu** e do **Corpo de Bombeiros**.\n- **C:** São do **Disque Direitos Humanos** e do **CVV**.\n- **D:** Está **invertido**.\n- **E:** São do **Corpo de Bombeiros** e do **Samu**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0008",
+  "topico": "PEATU-08",
+  "enunciado": "Os dados sobre mortes violentas no Brasil mostram que as vítimas são, em sua maioria,",
+  "alternativas": {
+   "A": "homens jovens e negros.",
+   "B": "turistas estrangeiros.",
+   "C": "homens idosos e brancos.",
+   "D": "mulheres idosas e brancas.",
+   "E": "crianças de áreas rurais."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Vivem sobretudo na periferia e morrem por arma de fogo.\n\n- **B:** Não é o perfil predominante.\n- **C:** Não é o perfil predominante.\n- **D:** Não é o perfil predominante.\n- **E:** Não é o perfil predominante.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0009",
+  "topico": "PEATU-08",
+  "enunciado": "Assinale a alternativa **INCORRETA** quanto à proteção dada pela Lei Maria da Penha.",
+  "alternativas": {
+   "A": "A orientação sexual da vítima não impede a aplicação da lei.",
+   "B": "O descumprimento de medida protetiva de urgência é crime.",
+   "C": "A lei só se aplica quando vítima e agressor moram na mesma casa.",
+   "D": "É proibido aplicar ao agressor pena apenas de cesta básica.",
+   "E": "A servidora pública em situação de violência tem prioridade na remoção."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A lei alcança a relação íntima de afeto **independentemente de coabitação**. As demais afirmações estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0010",
+  "topico": "PEATU-08",
+  "enunciado": "A cidade X registrou 200 homicídios em um ano e tem 2 milhões de habitantes. A cidade Y registrou 60 homicídios e tem 200 mil habitantes. Com base nas taxas por 100 mil habitantes, conclui-se que",
+  "alternativas": {
+   "A": "X é mais violenta que Y, com taxa de 100 contra 30.",
+   "B": "X é mais violenta que Y, com taxa de 200 contra 60.",
+   "C": "não é possível comparar cidades de tamanhos diferentes.",
+   "D": "Y é mais violenta que X, com taxa de 30 contra 10.",
+   "E": "as duas têm a mesma taxa, de 10 por 100 mil."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** X: \\(200 \\div 20 = 10\\). Y: \\(60 \\div 2 = 30\\). A comparação deve ser pela **taxa**.\n\n- **A:** A taxa de X é \\(200 \\div 20 = 10\\).\n- **B:** Esses são os números **absolutos**, e não as taxas.\n- **C:** A **taxa** existe justamente para isso.\n- **E:** A taxa de Y é **30**.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0011",
+  "topico": "PEATU-08",
+  "enunciado": "Analise as assertivas sobre violência urbana e segurança pública e assinale a alternativa que aponta as corretas.\n\nI. A Constituição define a segurança pública como dever do Estado e direito e responsabilidade de todos.\n\nII. O Pacto pela Vida foi uma política de segurança criada em Pernambuco, em 2007.\n\nIII. Em 2025, Pernambuco registrou a menor taxa de mortes violentas do País.\n\nIV. Ações de educação, iluminação e esporte podem ajudar a prevenir a violência.",
+  "alternativas": {
+   "A": "Apenas I e III.",
+   "B": "Apenas II e IV.",
+   "C": "Apenas I, II e III.",
+   "D": "Apenas III e IV.",
+   "E": "Apenas I, II e IV."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A III está errada: Pernambuco teve a menor taxa da **sua série histórica**, mas ficou com a **quinta maior** entre os Estados.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0012",
+  "topico": "PEATU-08",
+  "enunciado": "Fatores como desigualdade social, crescimento urbano sem planejamento e atuação de facções são apontados como causas",
+  "alternativas": {
+   "A": "do êxodo urbano.",
+   "B": "da violência urbana.",
+   "C": "da globalização.",
+   "D": "da inflação.",
+   "E": "do efeito estufa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Não há causa única; os fatores se somam.\n\n- **A:** É a saída da **cidade** para o campo.\n- **C:** É processo de **integração** mundial.\n- **D:** É a alta geral dos **preços**.\n- **E:** É fenômeno **climático**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

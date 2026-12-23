@@ -212,9 +212,9 @@ BASE (edital, item 12)
 - O texto é curto: não exija a profundidade de um texto de 30 linhas, mas exija tese clara e argumentos explicados.
 ${escritas < AOCP.linhasMin ? `- O texto tem ${escritas} linhas, abaixo do mínimo: o edital manda tirar pontos. Desconte no critério 3 e diga isso.\n` : ''}
 CRITÉRIOS (devolva os quatro em "criterios", nesta ordem, cada um com nota de 0 a 10)
-1. Atendimento e desenvolvimento do tema, informatividade e argumentação: tese, argumentos explicados (não listados), repertório correto e ligado ao argumento.
+1. Atendimento e desenvolvimento do tema, informatividade e argumentação: tese, argumentos explicados (não listados), repertório correto e ligado ao argumento. O texto precisa defender um ponto de vista. Os argumentos devem corresponder à palavra que orienta o tema (impactos pedem consequências; desafios e obstáculos pedem causas ou barreiras; importância pede razões): se não corresponderem, diga isso e desconte. Cópia dos textos de apoio não conta como argumento.
 2. Coesão dentro dos parágrafos e entre eles, e coerência: conectivos com o sentido certo, retomadas sem repetição, progressão, articulação e ausência de contradição.
-3. Estrutura do texto dissertativo-argumentativo e dos parágrafos: introdução com tese, desenvolvimento, conclusão que fecha, equilíbrio entre os parágrafos.
+3. Estrutura do texto dissertativo-argumentativo e dos parágrafos: introdução com tese, desenvolvimento, conclusão que fecha, equilíbrio entre os parágrafos. Não exija número fixo de parágrafos. Opinião em forma de afirmação é o esperado; não desconte por haver ponto de vista. Se os parágrafos parecerem respostas a perguntas ("No que se refere a..."), sem tese que os una, aponte e sugira a abertura pelo argumento.
 4. Modalidade gramatical: pontuação, grafia, concordância, regência e colocação pronominal. A nota deve ser compatível com a quantidade e a gravidade dos erros listados.
 Referência: 9 a 10 excelente; 7 a 8 bom, com falhas pontuais; 5 a 6 regular; 3 a 4 fraco; 0 a 2 muito fraco ou ausente.
 Em "comentario", diga o que foi bem feito e o que pesou na nota; em "faltou", o que faltou para a nota máxima (vazio se nada).

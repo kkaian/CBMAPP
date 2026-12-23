@@ -52,5 +52,14 @@ Lido em quatro provas de 2023 enviadas pelo usuário: CBMPE Soldado, CBMPE 2º T
 - **Trocas:** Índias Orientais × Ocidentais; Rosa e Silva × Dantas Barreto; Conselheiro no lugar de Vicente de Paula; Insurreição × Revolução Pernambucana.
 - **Ao povoar:** textos-base curtos, mais V/F e relação de colunas, e questões que comparem duas revoltas.
 
-## Outras matérias
-A preencher quando cada uma for produzida (as mesmas quatro provas trazem as demais matérias).
+## Atualidades
+- **Trecho de notícia para completar:** o final é cortado, e a lógica do texto quase entrega a resposta (refugiados acolhidos por países de baixa e média renda).
+- **Detalhe de lei:** prazo trocado na Maria da Penha (72 no lugar de 48 horas).
+- **Mudança recente:** novo ensino médio, com alternativas que confundem formação geral e itinerário.
+- **Lista de países** com itens I a IV (acordo do Mercosul) e **consequência científica** (permafrost e patógenos).
+- **Ao povoar:** mais trechos de notícia, mais I a IV e V/F.
+
+## Redação
+- **Pedido igual nas quatro provas:** texto dissertativo-argumentativo sobre o tema, com "valores, opiniões, crenças, hipóteses e ideias" em defesa do ponto de vista. Dois ou três textos de apoio. **Sem comandos.**
+- **Temas reais:** impactos do calor extremo (Soldado CBMPE); desafios do trabalho dos bombeiros em eventos extremos (Oficial CBMPE); turismo sustentável (Soldado PMPE); pessoa idosa no mercado de trabalho (Oficial PMPE).
+- **A palavra que abre o tema** decide o argumento: impactos → consequências; desafios e obstáculos → barreiras; importância → razões.

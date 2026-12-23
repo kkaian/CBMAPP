@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEATU-07-0001",
+  "topico": "PEATU-07",
+  "enunciado": "A Constituição de 1988 estabelece que a saúde é",
+  "alternativas": {
+   "A": "serviço prestado só pela iniciativa privada.",
+   "B": "direito de quem contribui com a previdência.",
+   "C": "dever exclusivo da família.",
+   "D": "direito de todos e dever do Estado.",
+   "E": "benefício concedido a trabalhadores formais."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Está no art. 196 e fundamenta o SUS.\n\n- **A:** O setor privado é **complementar** no SUS.\n- **B:** Era a lógica **anterior** a 1988.\n- **C:** O dever é do **Estado**.\n- **E:** É **universal**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0002",
+  "topico": "PEATU-07",
+  "enunciado": "No atendimento de uma emergência do SUS, pacientes em estado mais grave são atendidos antes dos demais. Essa conduta expressa, sobretudo, o princípio da",
+  "alternativas": {
+   "A": "universalidade.",
+   "B": "gratuidade.",
+   "C": "equidade.",
+   "D": "descentralização.",
+   "E": "integralidade."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Dá mais a quem precisa mais, conforme a necessidade.\n\n- **A:** Garante acesso a **todos**.\n- **B:** Refere-se à ausência de **pagamento**.\n- **D:** Distribui a **gestão** entre os entes.\n- **E:** Garante o cuidado **completo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0003",
+  "topico": "PEATU-07",
+  "enunciado": "Assinale a alternativa que relaciona corretamente o princípio do SUS ao seu significado.",
+  "alternativas": {
+   "A": "Descentralização – gestão concentrada no governo federal",
+   "B": "Universalidade – atendimento apenas a quem comprove baixa renda",
+   "C": "Participação social – decisão reservada aos médicos",
+   "D": "Equidade – tratamento idêntico, sem considerar as necessidades",
+   "E": "Integralidade – cuidado que inclui prevenção, tratamento e reabilitação"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Vai da vacina ao procedimento mais complexo.\n\n- **A:** A gestão é **distribuída** entre União, Estados e Municípios.\n- **B:** Alcança **todos**, sem prova de renda.\n- **C:** Envolve **usuários**, trabalhadores e gestores.\n- **D:** Considera as **necessidades** de cada um.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0004",
+  "topico": "PEATU-07",
+  "enunciado": "Conforme a Lei nº 14.945/2024, que alterou o ensino médio, a formação geral básica passou a ter, no mínimo,",
+  "alternativas": {
+   "A": "3.000 horas.",
+   "B": "1.200 horas.",
+   "C": "1.800 horas.",
+   "D": "600 horas.",
+   "E": "2.400 horas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O total dos três anos é de 3.000 horas; os itinerários ficam com 600.\n\n- **A:** É a carga **total**.\n- **B:** Era o mínimo dos **itinerários** na regra de 2017.\n- **C:** Era o **limite** da reforma de 2017.\n- **D:** É a carga dos **itinerários**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0005",
+  "topico": "PEATU-07",
+  "enunciado": "No novo ensino médio, a parte do currículo em que o estudante aprofunda uma área do conhecimento ou faz formação técnica recebe o nome de",
+  "alternativas": {
+   "A": "educação infantil.",
+   "B": "itinerário formativo.",
+   "C": "progressão continuada.",
+   "D": "formação geral básica.",
+   "E": "ensino supletivo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Complementa a formação geral básica.\n\n- **A:** É a etapa da **creche** e da **pré-escola**.\n- **C:** Trata da **aprovação** entre séries.\n- **D:** É a parte **comum** a todos.\n- **E:** Destina-se a quem **não estudou** na idade adequada.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0006",
+  "topico": "PEATU-07",
+  "enunciado": "A Base Nacional Comum Curricular (BNCC) deve ser entendida como",
+  "alternativas": {
+   "A": "currículo único, com as mesmas aulas em todas as escolas.",
+   "B": "prova nacional aplicada no fim do ensino médio.",
+   "C": "referência obrigatória para a elaboração dos currículos escolares.",
+   "D": "plano de metas com duração de dez anos.",
+   "E": "fundo que financia o salário dos professores."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Define as aprendizagens essenciais a que todo aluno tem direito.\n\n- **A:** Cada rede faz o **seu** currículo.\n- **B:** É o **Enem**.\n- **D:** É o **PNE**.\n- **E:** É o **Fundeb**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0007",
+  "topico": "PEATU-07",
+  "enunciado": "Sancionado em abril de 2026, o novo Plano Nacional de Educação prevê que o investimento público em educação alcance, ao fim de sua vigência, o equivalente a",
+  "alternativas": {
+   "A": "25% do PIB.",
+   "B": "50% do PIB.",
+   "C": "5% do PIB.",
+   "D": "10% do PIB.",
+   "E": "2% do PIB."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A etapa intermediária é de 7,5% até o sétimo ano.\n\n- **A:** O percentual de 25% é o mínimo da **receita** de Estados e Municípios.\n- **B:** Não há essa previsão.\n- **C:** É próximo do que **já se investia**.\n- **E:** O valor é **muito maior**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0008",
+  "topico": "PEATU-07",
+  "enunciado": "Durante a aula, uma professora do ensino fundamental pede que os alunos usem o celular para uma pesquisa orientada. À luz da Lei nº 15.100/2025, essa conduta é",
+  "alternativas": {
+   "A": "permitida, pois a lei admite o uso para fins pedagógicos.",
+   "B": "permitida, pois a lei liberou o uso em todo o horário.",
+   "C": "permitida apenas no recreio e nos intervalos.",
+   "D": "proibida, pois a lei só vale para o ensino superior.",
+   "E": "proibida, pois a lei veda qualquer uso na escola."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Também há exceções de acessibilidade, saúde e emergência.\n\n- **B:** O uso é **restrito**.\n- **C:** A restrição **alcança** esses momentos.\n- **D:** Vale para a **educação básica**.\n- **E:** Há **exceções** na lei.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0009",
+  "topico": "PEATU-07",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o Sistema Único de Saúde.",
+  "alternativas": {
+   "A": "A iniciativa privada é proibida de participar do SUS.",
+   "B": "Os Conselhos de Saúde contam com representantes dos usuários.",
+   "C": "A vigilância sanitária faz parte das ações do SUS.",
+   "D": "O SUS realiza transplantes de órgãos.",
+   "E": "A Estratégia Saúde da Família é porta de entrada do sistema."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A iniciativa privada pode participar de forma **complementar**, por contrato ou convênio (art. 199 da Constituição).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0010",
+  "topico": "PEATU-07",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma sobre a educação brasileira e assinale a alternativa com a sequência correta.\n\n( ) A educação básica é formada por educação infantil, ensino fundamental e ensino médio.\n\n( ) A educação básica é obrigatória dos 4 aos 17 anos.\n\n( ) O ensino médio é responsabilidade prioritária dos Municípios.\n\n( ) Filosofia e sociologia deixaram de ser obrigatórias com a lei de 2024.",
+  "alternativas": {
+   "A": "V – F – V – F.",
+   "B": "V – V – F – F.",
+   "C": "F – V – F – V.",
+   "D": "V – V – V – F.",
+   "E": "F – F – F – V."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O ensino médio cabe, em prioridade, aos **Estados**. Filosofia e sociologia **continuam** na formação geral básica.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0011",
+  "topico": "PEATU-07",
+  "enunciado": "\"Mesmo quem tem plano de saúde usa o SUS.\" A afirmação se sustenta porque o SUS",
+  "alternativas": {
+   "A": "obriga os planos privados a fechar as portas nos fins de semana.",
+   "B": "paga a mensalidade dos planos de todos os brasileiros.",
+   "C": "também cuida de vacinas, vigilância e epidemias.",
+   "D": "substituiu todos os hospitais particulares do País.",
+   "E": "atende apenas pessoas que perderam o plano de saúde."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Alimentos, remédios e serviços fiscalizados atingem **toda** a população.\n\n- **A:** Não existe essa obrigação.\n- **B:** **Não** há esse pagamento.\n- **D:** Eles **continuam** existindo.\n- **E:** É **universal**.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0012",
+  "topico": "PEATU-07",
+  "enunciado": "O personagem Zé Gotinha tornou-se símbolo, no Brasil, das campanhas de",
+  "alternativas": {
+   "A": "vacinação.",
+   "B": "doação de sangue.",
+   "C": "alfabetização.",
+   "D": "economia de água.",
+   "E": "combate ao fumo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Foi criado nos anos 1980, na luta contra a poliomielite.\n\n- **B:** Não é o símbolo dessa campanha.\n- **C:** Não é campanha de **educação**.\n- **D:** Apesar do nome, não trata de **água**.\n- **E:** Não é o símbolo dessa campanha.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

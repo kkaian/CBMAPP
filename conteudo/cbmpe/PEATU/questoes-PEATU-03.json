@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEATU-03-0001",
+  "topico": "PEATU-03",
+  "enunciado": "O efeito estufa é um fenômeno",
+  "alternativas": {
+   "A": "artificial, benéfico em qualquer medida.",
+   "B": "natural, intensificado pela ação humana.",
+   "C": "artificial, criado pela indústria.",
+   "D": "natural, causado pelo buraco na camada de ozônio.",
+   "E": "natural, sem relação com a ação humana."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sem ele, a Terra seria muito fria. O excesso de gases é que causa o aquecimento.\n\n- **A:** É natural, e o excesso é **prejudicial**.\n- **C:** Existe **naturalmente**.\n- **D:** São fenômenos **diferentes**.\n- **E:** A ação humana o **intensifica**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0002",
+  "topico": "PEATU-03",
+  "enunciado": "A 30ª Conferência das Nações Unidas sobre Mudança do Clima, a COP30, foi realizada em novembro de 2025, na cidade de",
+  "alternativas": {
+   "A": "Recife.",
+   "B": "Brasília.",
+   "C": "Manaus.",
+   "D": "Belém.",
+   "E": "Rio de Janeiro."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Foi a primeira COP realizada na Amazônia.\n\n- **A:** Não sediou o evento.\n- **B:** A capital não sediou o evento.\n- **C:** Fica na Amazônia, mas não foi a **sede**.\n- **E:** Sediou a **Rio-92** e a **Rio+20**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0003",
+  "topico": "PEATU-03",
+  "enunciado": "Sobre os acordos internacionais do clima, é correto afirmar que o Acordo de Paris (2015)",
+  "alternativas": {
+   "A": "estabelece metas apenas para os países desenvolvidos.",
+   "B": "trata da proteção da camada de ozônio contra os CFCs.",
+   "C": "prevê metas apresentadas por todos os países participantes.",
+   "D": "proibiu de imediato o uso de petróleo e carvão.",
+   "E": "criou o conceito de desenvolvimento sustentável."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** São as contribuições nacionais, conhecidas como NDCs.\n\n- **A:** Era a regra do **Protocolo de Kyoto**.\n- **B:** É o **Protocolo de Montreal**.\n- **D:** **Não** houve proibição imediata.\n- **E:** O conceito é do **Relatório Brundtland**, de 1987.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0004",
+  "topico": "PEATU-03",
+  "enunciado": "Diante das mudanças climáticas, fala-se em ações de mitigação e de adaptação. É exemplo de mitigação",
+  "alternativas": {
+   "A": "a ampliação da drenagem urbana.",
+   "B": "a instalação de sirenes em áreas de risco.",
+   "C": "o cultivo de plantas resistentes à seca.",
+   "D": "a contenção de encostas.",
+   "E": "a redução do desmatamento."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mitigar é agir sobre a **causa**, diminuindo as emissões.\n\n- **A:** É **adaptação**.\n- **B:** É **adaptação**: prepara para o efeito.\n- **C:** É **adaptação**.\n- **D:** É **adaptação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0005",
+  "topico": "PEATU-03",
+  "enunciado": "No Brasil, diferentemente do que ocorre em grande parte dos países industrializados, a maior parte das emissões de gases do efeito estufa está associada",
+  "alternativas": {
+   "A": "ao desmatamento e à agropecuária.",
+   "B": "às usinas nucleares e às hidrelétricas.",
+   "C": "à produção de energia eólica no Nordeste.",
+   "D": "ao uso de aerossóis com CFC.",
+   "E": "ao transporte aéreo internacional."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O uso da terra pesa mais que a geração de energia.\n\n- **B:** São fontes de **baixa** emissão.\n- **C:** É fonte **limpa**.\n- **D:** O CFC afeta sobretudo a camada de **ozônio** e foi banido.\n- **E:** Representa parcela **pequena**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0006",
+  "topico": "PEATU-03",
+  "enunciado": "O Fundo Florestas Tropicais para Sempre (TFFF), lançado durante a COP30, tem como proposta",
+  "alternativas": {
+   "A": "multar os países que possuem florestas tropicais.",
+   "B": "financiar a troca de florestas por áreas de cultivo.",
+   "C": "remunerar países que mantêm suas florestas em pé.",
+   "D": "transferir a gestão da Amazônia para a ONU.",
+   "E": "vender madeira nativa para pagar a dívida externa."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A conservação passa a gerar renda para quem preserva.\n\n- **A:** Trata-se de **incentivo**, e não de multa.\n- **B:** O objetivo é **conservar**.\n- **D:** **Não** há perda de soberania.\n- **E:** Não é essa a proposta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0007",
+  "topico": "PEATU-03",
+  "enunciado": "Uma empresa faz campanha publicitária em que se apresenta como \"amiga da natureza\", mas continua a poluir rios e a descumprir normas ambientais. Essa prática é conhecida como",
+  "alternativas": {
+   "A": "licenciamento ambiental.",
+   "B": "logística reversa.",
+   "C": "pegada ecológica.",
+   "D": "*greenwashing*.",
+   "E": "crédito de carbono."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É a \"maquiagem verde\": discurso ambiental sem prática correspondente.\n\n- **A:** É a **autorização** dada pelo poder público.\n- **B:** É o **retorno** de produtos usados ao fabricante.\n- **C:** É a **medida** do consumo de recursos naturais.\n- **E:** É o certificado por **redução** de emissões.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0008",
+  "topico": "PEATU-03",
+  "enunciado": "Bioma exclusivamente brasileiro, presente em grande parte do Semiárido nordestino e ameaçado pela desertificação:",
+  "alternativas": {
+   "A": "Pampa.",
+   "B": "Caatinga.",
+   "C": "Pantanal.",
+   "D": "Mata Atlântica.",
+   "E": "Amazônia."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Tem vegetação adaptada à falta de água.\n\n- **A:** Ocorre também no **Uruguai** e na **Argentina**.\n- **C:** Ocorre também na **Bolívia** e no **Paraguai**.\n- **D:** Está no **litoral** e chega a países vizinhos.\n- **E:** Está em vários países da **América do Sul**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0009",
+  "topico": "PEATU-03",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre as mudanças climáticas.",
+  "alternativas": {
+   "A": "O IPCC é um tribunal que pune países poluidores.",
+   "B": "O derretimento do permafrost pode liberar metano na atmosfera.",
+   "C": "O aumento do nível do mar ameaça cidades litorâneas como o Recife.",
+   "D": "Eventos extremos tendem a ficar mais frequentes e intensos.",
+   "E": "As populações pobres costumam ser as mais atingidas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O **IPCC** reúne e avalia a **pesquisa científica** sobre o clima. Não julga nem pune países.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0010",
+  "topico": "PEATU-03",
+  "enunciado": "Relacione os acontecimentos às suas marcas e assinale a alternativa com a sequência correta.\n\n1. Conferência de Estocolmo (1972)\n\n2. Rio-92\n\n3. Protocolo de Kyoto (1997)\n\n4. Agenda 2030 (2015)\n\n( ) Dezessete Objetivos de Desenvolvimento Sustentável.\n\n( ) Primeira grande conferência da ONU sobre meio ambiente.\n\n( ) Metas de redução para países desenvolvidos.\n\n( ) Agenda 21 e Convenção do Clima.",
+  "alternativas": {
+   "A": "4 – 2 – 3 – 1.",
+   "B": "2 – 1 – 4 – 3.",
+   "C": "3 – 1 – 4 – 2.",
+   "D": "4 – 3 – 1 – 2.",
+   "E": "4 – 1 – 3 – 2."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **Agenda 2030**: 17 ODS. **Estocolmo**: primeira conferência. **Kyoto**: metas para os ricos. **Rio-92**: Agenda 21.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0011",
+  "topico": "PEATU-03",
+  "enunciado": "Diz-se que há injustiça climática no mundo. O fato que melhor ilustra essa ideia é o de que",
+  "alternativas": {
+   "A": "os países mais ricos são sempre os mais atingidos por secas e enchentes.",
+   "B": "os gases do efeito estufa permanecem apenas no país que os emitiu.",
+   "C": "as emissões de todos os países são iguais desde a Revolução Industrial.",
+   "D": "os desastres atingem todos os bairros de uma cidade com a mesma força.",
+   "E": "comunidades que pouco emitiram gases estão entre as mais atingidas por desastres."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Quem menos contribuiu para o problema sofre **mais** os efeitos.\n\n- **A:** Eles têm **mais recursos** para se proteger.\n- **B:** Os gases se espalham por **toda** a atmosfera.\n- **C:** As emissões são muito **desiguais**.\n- **D:** As áreas **pobres** são mais vulneráveis.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0012",
+  "topico": "PEATU-03",
+  "enunciado": "O desenvolvimento que atende às necessidades do presente sem comprometer a capacidade das futuras gerações de atender às suas é chamado de",
+  "alternativas": {
+   "A": "sustentável.",
+   "B": "industrial.",
+   "C": "predatório.",
+   "D": "extensivo.",
+   "E": "autossuficiente."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O conceito foi difundido pelo Relatório Brundtland, de 1987.\n\n- **B:** Refere-se ao crescimento das **fábricas**.\n- **C:** **Esgota** os recursos naturais.\n- **D:** Refere-se ao uso de **grandes áreas**, com pouca técnica.\n- **E:** Refere-se a **não depender** de outros.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

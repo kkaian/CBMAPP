@@ -49,7 +49,8 @@ Tudo em **português do Brasil**: conversa, conteúdo, comentários de questão 
 - **Direito Constitucional, ECA, Estatuto da Juventude e Lei Maria da Penha:** só com o texto vigente do Planalto aberto (páginas em `conteudo/_fontes/leis/LEIAME.md`). O edital é de 29/09/2026: mudança posterior vai em "Mudou depois do edital", sem questão.
 - **Figuras:** SVG em uma linha só, dentro de `<div class="figura">`, com `currentColor` nas linhas.
 - **Matemática do CBMPE tem geometria, funções e trigonometria**, ao contrário da do CBMAL.
-- **Redação:** 15 a 20 linhas, 40 pontos (4 critérios de 10), mínimo 12. Sem comandos e sem NPD.
+- **Redação:** 15 a 20 linhas, 40 pontos (4 critérios de 10), mínimo 12. Sem comandos e sem NPD: o tema traz uma palavra-chave (impactos, desafios, obstáculos, importância) que define o tipo de argumento, e o texto defende uma tese. Temas em `PERED/temas-aocp.json` (títulos no formato da banca; `caiu` marca os reais) e modelos em `PERED/modelos-aocp.json` (o build recusa modelo fora de 15 a 20 linhas).
+- **Atualidades envelhece:** cada tópico tem "De olho: depois do edital" com a data. Revisar os oito perto da prova; questão só com fato até 29/09/2026.
 - Quando o banco estiver pronto, ligar `cobraMetas` do CBMPE em `concurso.ts` (hoje meta não cumprida não tira XP lá).
 
 ## Ao terminar uma tarefa
