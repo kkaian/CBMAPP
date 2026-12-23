@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEATU-07-0041",
+  "topico": "PEATU-07",
+  "enunciado": "A vacinação no Brasil é organizada pelo",
+  "alternativas": {
+   "A": "PNI.",
+   "B": "Ibama.",
+   "C": "INSS.",
+   "D": "Enem.",
+   "E": "Fundeb."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Programa Nacional de Imunizações, de 1973.\n\n- **B:** Cuida do **ambiente**.\n- **C:** Paga **benefícios**.\n- **D:** É **exame** do ensino médio.\n- **E:** Financia a **educação**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0042",
+  "topico": "PEATU-07",
+  "enunciado": "A educação infantil (creche e pré-escola) é responsabilidade prioritária",
+  "alternativas": {
+   "A": "das igrejas.",
+   "B": "das Forças Armadas.",
+   "C": "dos Municípios.",
+   "D": "dos Estados, que mantêm as creches.",
+   "E": "da União."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Com apoio dos demais entes.\n\n- **A:** **Não** é atribuição.\n- **B:** **Não** é atribuição.\n- **D:** Cuidam do ensino **médio**.\n- **E:** Cuida da rede **federal**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0043",
+  "topico": "PEATU-07",
+  "enunciado": "O profissional que visita as casas na Estratégia Saúde da Família é o agente",
+  "alternativas": {
+   "A": "de trânsito.",
+   "B": "penitenciário.",
+   "C": "de viagens.",
+   "D": "aduaneiro.",
+   "E": "comunitário de saúde."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Elo com a comunidade.\n\n- **A:** Fiscaliza **vias**.\n- **B:** Trabalha em **presídios**.\n- **C:** Trabalha com **turismo**.\n- **D:** Trabalha na **fronteira**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0044",
+  "topico": "PEATU-07",
+  "enunciado": "O documento que define as aprendizagens essenciais da educação básica é a",
+  "alternativas": {
+   "A": "LOA.",
+   "B": "BNCC.",
+   "C": "CLT.",
+   "D": "Selic.",
+   "E": "CNH."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Base Nacional Comum Curricular.\n\n- **A:** É a lei do **orçamento**.\n- **C:** Trata do **trabalho**.\n- **D:** São **juros**.\n- **E:** É a carteira de **motorista**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0045",
+  "topico": "PEATU-07",
+  "enunciado": "A **8ª Conferência Nacional de Saúde**, de 1986, é um marco porque",
+  "alternativas": {
+   "A": "criou o programa de transplantes nos Estados Unidos.",
+   "B": "suas propostas inspiraram a criação do SUS.",
+   "C": "instituiu o plano de saúde obrigatório.",
+   "D": "extinguiu os hospitais públicos do País.",
+   "E": "proibiu as campanhas de vacinação."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Reforma Sanitária.\n\n- **A:** **Não** criou.\n- **C:** **Não** instituiu.\n- **D:** **Não** extinguiu.\n- **E:** **Não** proibiu.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0046",
+  "topico": "PEATU-07",
+  "enunciado": "Antes do SUS, quem trabalhava com carteira assinada era atendido pelo",
+  "alternativas": {
+   "A": "Bolsa Família.",
+   "B": "Pronatec.",
+   "C": "Inamps.",
+   "D": "Conselho Tutelar.",
+   "E": "Fundeb, criado em 1973."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ligado à previdência.\n\n- **A:** Transfere **renda**.\n- **B:** É de **cursos** técnicos.\n- **D:** Protege **crianças**.\n- **E:** Financia a **educação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0047",
+  "topico": "PEATU-07",
+  "enunciado": "O mínimo que os **Municípios** devem aplicar em saúde é de",
+  "alternativas": {
+   "A": "5% da receita.",
+   "B": "50% da receita de impostos e transferências.",
+   "C": "25% da receita.",
+   "D": "12% da receita.",
+   "E": "15% da receita."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Estados: 12%.\n\n- **A:** São **15%**.\n- **B:** São **15%**.\n- **C:** É o mínimo da **educação**.\n- **D:** É o mínimo dos **Estados**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0048",
+  "topico": "PEATU-07",
+  "enunciado": "Um paciente faz consulta, exame, cirurgia e fisioterapia pela rede pública. O princípio que garante o cuidado completo é o da",
+  "alternativas": {
+   "A": "integralidade.",
+   "B": "universalidade.",
+   "C": "centralização.",
+   "D": "gratuidade condicionada à renda da família.",
+   "E": "equidade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Da prevenção à reabilitação.\n\n- **B:** Para **todos**.\n- **C:** A diretriz é a **descentralização**.\n- **D:** **Não** é princípio do SUS.\n- **E:** Mais a quem **precisa** mais.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0049",
+  "topico": "PEATU-07",
+  "enunciado": "Os recursos do **Fundeb** podem ser usados para",
+  "alternativas": {
+   "A": "manter universidades privadas.",
+   "B": "construir estradas.",
+   "C": "pagar professores da educação básica.",
+   "D": "comprar armas.",
+   "E": "financiar campanhas eleitorais dos prefeitos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Parte importante do fundo.\n\n- **A:** É da educação **básica**.\n- **B:** **Não** é educação.\n- **D:** **Não** é educação.\n- **E:** É **vedado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0050",
+  "topico": "PEATU-07",
+  "enunciado": "A Lei de Cotas (12.711/2012) reserva, nas instituições federais, para estudantes de escola pública,",
+  "alternativas": {
+   "A": "dois terços das vagas, por sorteio.",
+   "B": "só as vagas que sobrarem.",
+   "C": "todas as vagas.",
+   "D": "um décimo das vagas.",
+   "E": "metade das vagas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Com critérios de renda e raça.\n\n- **A:** São **50%**, com seleção.\n- **B:** É **reserva**.\n- **C:** São **50%**.\n- **D:** São **50%**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0051",
+  "topico": "PEATU-07",
+  "enunciado": "Na educação profissional técnica de nível médio, a Lei 14.945/2024 permite formação geral de",
+  "alternativas": {
+   "A": "3.000 horas.",
+   "B": "2.100 horas, para dar espaço ao curso técnico.",
+   "C": "1.000 horas.",
+   "D": "600 horas, igual ao itinerário do ensino regular.",
+   "E": "5.000 horas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** No regular, são 2.400.\n\n- **A:** É o **total** do curso.\n- **C:** **Não** é o número.\n- **D:** Esse é o **itinerário**.\n- **E:** Passa do **total**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0052",
+  "topico": "PEATU-07",
+  "enunciado": "O **Sistema Nacional de Educação**, organizado por lei complementar de 2025, tem o papel de",
+  "alternativas": {
+   "A": "coordenar a cooperação entre União, Estados e Municípios.",
+   "B": "criar mensalidade nas escolas públicas.",
+   "C": "transferir todas as escolas municipais e estaduais para o governo federal.",
+   "D": "substituir a LDB.",
+   "E": "extinguir as redes municipais."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Responsabilidades articuladas.\n\n- **B:** O ensino é **gratuito**.\n- **C:** **Não** transfere.\n- **D:** A LDB **continua**.\n- **E:** **Não** extingue.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0053",
+  "topico": "PEATU-07",
+  "enunciado": "Uma pesquisa mostra que muitos alunos sabem ler, mas não entendem uma notícia curta. A política mais ligada ao problema é",
+  "alternativas": {
+   "A": "reduzir os dias de aula.",
+   "B": "retirar livros da escola.",
+   "C": "ampliar o estacionamento.",
+   "D": "reforçar a leitura e a interpretação desde cedo.",
+   "E": "distribuir mais uniformes no início do ano letivo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Combate ao analfabetismo funcional.\n\n- **A:** **Agrava**.\n- **B:** **Agrava**.\n- **C:** **Não** ataca o problema.\n- **E:** **Não** ataca o problema.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0054",
+  "topico": "PEATU-07",
+  "enunciado": "Relacione os programas às finalidades e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Pé-de-Meia\n\n2. Farmácia Popular\n\n3. Agora Tem Especialistas\n\n( ) Reduzir a espera por consultas e cirurgias.\n\n( ) Manter o jovem no ensino médio.\n\n( ) Facilitar o acesso a remédios.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O **Pé-de-Meia** é uma poupança para alunos de baixa renda.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0055",
+  "topico": "PEATU-07",
+  "enunciado": "No ensino médio regular, com 3.000 horas em três anos, a formação geral ocupa 2.400. Ela representa",
+  "alternativas": {
+   "A": "20% da carga total.",
+   "B": "75% da carga total.",
+   "C": "80% da carga total.",
+   "D": "24% da carga total.",
+   "E": "60% da carga total."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 2.400 ÷ 3.000.\n\n- **A:** É a parte do **itinerário**.\n- **B:** Seriam **2.250** horas.\n- **D:** **Confundiu** horas com porcentagem.\n- **E:** Seriam **1.800** horas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0056",
+  "topico": "PEATU-07",
+  "enunciado": "Um posto atende por ordem de chegada; outro, pela gravidade. O segundo aplica a **equidade**, pois",
+  "alternativas": {
+   "A": "trata de modo diferente quem tem necessidades diferentes.",
+   "B": "dá a todos o mesmo tempo de consulta.",
+   "C": "atende primeiro quem paga imposto mais alto no Município.",
+   "D": "exclui os casos leves do atendimento.",
+   "E": "segue a ordem alfabética."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Justiça no cuidado.\n\n- **B:** Isso é tratamento **igual**.\n- **C:** **Não** é critério.\n- **D:** Eles **também** são atendidos.\n- **E:** **Não** é critério.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0057",
+  "topico": "PEATU-07",
+  "enunciado": "Um município atingiu 95% de cobertura de uma vacina, e pessoas que não podem se vacinar também ficaram mais protegidas. O fenômeno é",
+  "alternativas": {
+   "A": "a quarentena.",
+   "B": "a imunidade coletiva.",
+   "C": "o efeito colateral.",
+   "D": "a resistência bacteriana a antibióticos.",
+   "E": "a automedicação."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Menos circulação do vírus.\n\n- **A:** É **isolamento** temporário.\n- **C:** É **reação** à vacina.\n- **D:** É **outro** problema.\n- **E:** É tomar remédio **sem** orientação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0058",
+  "topico": "PEATU-07",
+  "enunciado": "\"Vaciná-lo é escolha só minha\", diz o responsável por uma criança. O contra-argumento mais forte é que a vacinação",
+  "alternativas": {
+   "A": "é dispensável quando a doença desaparece da região.",
+   "B": "deve ser decidida por votação dos vizinhos.",
+   "C": "só interessa ao fabricante.",
+   "D": "protege também os outros e é direito da criança.",
+   "E": "é proibida a menores."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Dever dos pais, previsto no ECA.\n\n- **A:** Ela pode **voltar**.\n- **B:** **Não** é assim.\n- **C:** É de interesse **coletivo**.\n- **E:** É **recomendada**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0059",
+  "topico": "PEATU-07",
+  "enunciado": "Assinale a alternativa que associa corretamente a norma ao conteúdo.",
+  "alternativas": {
+   "A": "Lei 14.945/2024 – uso do celular na escola.",
+   "B": "Lei 9.394/1996 – criação do Sistema Único de Saúde.",
+   "C": "Lei 15.100/2025 – reserva de vagas nas universidades.",
+   "D": "Lei 12.711/2012 – carga horária do ensino médio.",
+   "E": "Lei 8.142/1990 – participação da comunidade no SUS."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Conselhos e conferências.\n\n- **A:** É o **ensino médio**.\n- **B:** É a **LDB**.\n- **C:** Trata do **celular**.\n- **D:** É a de **cotas**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-07-0060",
+  "topico": "PEATU-07",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A educação é dever do Estado e da família.\n\nII. O espanhol é obrigatório em todo o ensino médio brasileiro.\n\nIII. Os Conselhos de Saúde são permanentes e deliberativos.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O **inglês** é obrigatório; o espanhol, opcional.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

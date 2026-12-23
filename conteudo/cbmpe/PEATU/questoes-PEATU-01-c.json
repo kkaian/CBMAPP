@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEATU-01-0041",
+  "topico": "PEATU-01",
+  "enunciado": "O **Banco Mundial** tem como função principal",
+  "alternativas": {
+   "A": "controlar a produção de petróleo.",
+   "B": "fixar as regras do comércio.",
+   "C": "proteger refugiados.",
+   "D": "julgar crimes de guerra cometidos por chefes de Estado.",
+   "E": "financiar projetos de desenvolvimento."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Em países mais pobres, sobretudo.\n\n- **A:** É da **Opep**.\n- **B:** É da **OMC**.\n- **C:** É do **ACNUR**.\n- **D:** É do **Tribunal Penal** Internacional.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0042",
+  "topico": "PEATU-01",
+  "enunciado": "Quem não tem nenhuma nacionalidade reconhecida é chamado de",
+  "alternativas": {
+   "A": "asilado.",
+   "B": "apátrida.",
+   "C": "imigrante.",
+   "D": "deslocado interno.",
+   "E": "repatriado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sem pátria.\n\n- **A:** Recebe proteção por perseguição **política**.\n- **C:** **Entra** em outro país.\n- **D:** Foge dentro do **próprio** país.\n- **E:** **Volta** ao seu país.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0043",
+  "topico": "PEATU-01",
+  "enunciado": "A globalização se intensificou no fim do século XX, com a internet e o fim",
+  "alternativas": {
+   "A": "da Guerra Fria.",
+   "B": "da Primeira Guerra.",
+   "C": "do comércio entre os países da Ásia e da Europa.",
+   "D": "da escravidão no Brasil.",
+   "E": "do Império Romano."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Abertura dos mercados.\n\n- **B:** Foi em **1918**.\n- **C:** O comércio **cresceu**.\n- **D:** Foi em **1888**.\n- **E:** É da **Antiguidade**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0044",
+  "topico": "PEATU-01",
+  "enunciado": "O mar que muitos migrantes atravessam para chegar à Grécia e à Itália é o",
+  "alternativas": {
+   "A": "do Caribe.",
+   "B": "do Norte.",
+   "C": "Mediterrâneo.",
+   "D": "da China Meridional.",
+   "E": "Báltico."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Rota perigosa.\n\n- **A:** Fica na **América**.\n- **B:** Banha o **Reino Unido**.\n- **D:** Fica na **Ásia**.\n- **E:** Fica no **norte** da Europa.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0045",
+  "topico": "PEATU-01",
+  "enunciado": "Uma fábrica fecha em um país rico e reabre em outro, onde os salários são menores. O fenômeno é conhecido como",
+  "alternativas": {
+   "A": "estatização.",
+   "B": "êxodo rural.",
+   "C": "reforma agrária.",
+   "D": "deslocalização da produção.",
+   "E": "substituição de importações pela indústria nacional."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Busca de custo menor.\n\n- **A:** É a passagem ao **Estado**.\n- **B:** É a saída do **campo**.\n- **C:** Trata de **terra**.\n- **E:** É produzir **no país** o que se comprava fora.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0046",
+  "topico": "PEATU-01",
+  "enunciado": "\"O comércio mundial cresceu, mas a renda se concentrou.\" A palavra **mas** indica que a globalização",
+  "alternativas": {
+   "A": "trouxe ganhos distribuídos de forma desigual.",
+   "B": "impediu o crescimento do comércio.",
+   "C": "eliminou a pobreza nos países que exportam.",
+   "D": "igualou os salários do mundo.",
+   "E": "acabou com as empresas nacionais."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Contraste entre crescimento e renda.\n\n- **B:** O comércio **cresceu**.\n- **C:** **Não** eliminou.\n- **D:** **Não** igualou.\n- **E:** **Não** é o que diz.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0047",
+  "topico": "PEATU-01",
+  "enunciado": "O termo **interdependência**, usado em textos sobre globalização, é bem ilustrado por",
+  "alternativas": {
+   "A": "uma lei municipal de trânsito.",
+   "B": "falta de peças asiáticas que para fábricas no Brasil.",
+   "C": "uma escola que troca o uniforme.",
+   "D": "um país que não faz comércio com ninguém.",
+   "E": "um agricultor que planta só o que a família consome."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Uma economia depende da outra.\n\n- **A:** É assunto **local**.\n- **C:** É assunto **local**.\n- **D:** É **isolamento**.\n- **E:** É **subsistência**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0048",
+  "topico": "PEATU-01",
+  "enunciado": "A **xenofobia** se combate, no curto e no longo prazo, com",
+  "alternativas": {
+   "A": "proibição do ensino de línguas.",
+   "B": "silêncio da imprensa sobre o tema.",
+   "C": "separação de escolas por nacionalidade.",
+   "D": "expulsão de todos os estrangeiros que cometam infração de trânsito.",
+   "E": "punição dos ataques e educação para a diversidade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Respostas complementares.\n\n- **A:** **Afasta** as culturas.\n- **B:** **Esconde** o problema.\n- **C:** **Reforça** o preconceito.\n- **D:** Seria **desproporcional**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0049",
+  "topico": "PEATU-01",
+  "enunciado": "O **Brexit** teve a imigração como tema central de campanha. Seus defensores diziam que a saída da União Europeia permitiria ao Reino Unido",
+  "alternativas": {
+   "A": "integrar o Mercosul.",
+   "B": "adotar o euro como moeda oficial do país.",
+   "C": "controlar as próprias fronteiras.",
+   "D": "entrar no Espaço Schengen.",
+   "E": "receber mais refugiados."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Fim da livre circulação de europeus.\n\n- **A:** **Não** era a proposta.\n- **B:** **Nunca** adotou.\n- **D:** **Não** fazia parte e não entrou.\n- **E:** Era o **contrário** do discurso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0050",
+  "topico": "PEATU-01",
+  "enunciado": "A diferença entre **migrante econômico** e **refugiado** está",
+  "alternativas": {
+   "A": "na religião que ela pratica no país de destino.",
+   "B": "no idioma que ela fala.",
+   "C": "na idade da pessoa.",
+   "D": "no motivo da saída do país.",
+   "E": "no meio de transporte."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Melhores condições ou perigo à vida.\n\n- **A:** **Não** é critério.\n- **B:** **Não** é critério.\n- **C:** **Não** é critério.\n- **E:** **Não** é critério.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0051",
+  "topico": "PEATU-01",
+  "enunciado": "Um país europeu perde habitantes jovens e tem muitos aposentados. O recurso mais rápido para manter os serviços funcionando é",
+  "alternativas": {
+   "A": "proibir a aposentadoria de quem já contribuiu por toda a vida.",
+   "B": "esperar o aumento da natalidade.",
+   "C": "fechar os hospitais.",
+   "D": "reduzir a frota de ônibus.",
+   "E": "receber trabalhadores de outros países."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Compensa a falta de mão de obra.\n\n- **A:** Fere **direitos**.\n- **B:** Leva **décadas**.\n- **C:** **Agrava** o problema.\n- **D:** **Não** resolve.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0052",
+  "topico": "PEATU-01",
+  "enunciado": "O dinheiro que o migrante envia à família, no país de origem, é chamado de",
+  "alternativas": {
+   "A": "tarifa.",
+   "B": "remessa.",
+   "C": "subsídio agrícola.",
+   "D": "cota.",
+   "E": "superávit."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Importante para a renda de países pobres.\n\n- **A:** É cobrança na **importação**.\n- **C:** É ajuda do governo ao **produtor**.\n- **D:** É limite de **quantidade**.\n- **E:** É **sobra** nas contas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0053",
+  "topico": "PEATU-01",
+  "enunciado": "A **padronização cultural** é uma crítica à globalização porque",
+  "alternativas": {
+   "A": "as culturas locais podem perder espaço.",
+   "B": "o turismo desaparece.",
+   "C": "os países voltam a ter uma só língua.",
+   "D": "as pessoas deixam de ter acesso a filmes estrangeiros.",
+   "E": "a internet passa a ser proibida."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Consumo parecido em toda parte.\n\n- **B:** O turismo **cresceu**.\n- **C:** **Não** ocorre.\n- **D:** O acesso **aumenta**.\n- **E:** **Não** é o caso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0054",
+  "topico": "PEATU-01",
+  "enunciado": "Relacione as instituições às funções e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. OMC\n\n2. FMI\n\n3. ACNUR\n\n( ) Proteção a refugiados.\n\n( ) Regras do comércio entre os países.\n\n( ) Empréstimos e estabilidade financeira.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O **G20** reúne as maiores economias, mas não é organização com essas funções.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0055",
+  "topico": "PEATU-01",
+  "enunciado": "O relatório do ACNUR de junho de 2026 informa 117,8 milhões de deslocados no fim de 2025, com queda de 3% no ano. O total anterior era de aproximadamente",
+  "alternativas": {
+   "A": "117,5 milhões.",
+   "B": "121,4 milhões.",
+   "C": "153,1 milhões.",
+   "D": "114,3 milhões.",
+   "E": "120,8 milhões."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 117,8 ÷ 0,97.\n\n- **A:** Usou **0,3%**.\n- **C:** Usou **30%**.\n- **D:** Descontou **3%** em vez de recuperar o valor.\n- **E:** Somou **3 milhões**, e não 3%.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0056",
+  "topico": "PEATU-01",
+  "enunciado": "\"A maioria dos refugiados do mundo mora em países ricos.\" Para corrigir a frase com base nos dados, o candidato deve escrever que",
+  "alternativas": {
+   "A": "não existem dados sobre o assunto na Organização das Nações Unidas.",
+   "B": "os refugiados voltam para casa em até um ano.",
+   "C": "a maior parte vive em países vizinhos, de baixa ou média renda.",
+   "D": "todos vivem em campos na Europa.",
+   "E": "a maior parte vive nos Estados Unidos e na Alemanha."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Fogem para perto.\n\n- **A:** O **ACNUR** publica.\n- **B:** Muitos ficam **anos**.\n- **D:** **Não** vivem.\n- **E:** **Não** é a maioria.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0057",
+  "topico": "PEATU-01",
+  "enunciado": "O Pacto europeu de 2024 exige que os países ajudem os que recebem mais chegadas. A regra tenta corrigir o fato de que",
+  "alternativas": {
+   "A": "a União Europeia não tinha fronteiras externas.",
+   "B": "a Suíça decidia sozinha os pedidos.",
+   "C": "os países do norte recebiam todos os barcos do Mediterrâneo.",
+   "D": "os migrantes eram proibidos de pedir asilo.",
+   "E": "países de fronteira arcavam com a maior carga."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Itália, Grécia, Espanha e Malta.\n\n- **A:** **Tem**.\n- **B:** **Não** decidia.\n- **C:** Os barcos chegam ao **sul**.\n- **D:** **Podiam** pedir.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0058",
+  "topico": "PEATU-01",
+  "enunciado": "Um governo impõe tarifa de 50% sobre um produto importado que custava 200 reais. Se a tarifa for toda repassada, o preço será de",
+  "alternativas": {
+   "A": "200 reais, pois tarifa não altera preço.",
+   "B": "400 reais, o que elimina o imposto.",
+   "C": "100 reais, o que favorece o importado.",
+   "D": "300 reais, o que favorece o produto nacional.",
+   "E": "250 reais, o que favorece o importado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 200 × 1,5.\n\n- **A:** O imposto **encarece**.\n- **B:** Usou **100%**.\n- **C:** **Descontou** a tarifa.\n- **E:** Usou **25%**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0059",
+  "topico": "PEATU-01",
+  "enunciado": "Assinale a alternativa em que a situação caracteriza **deslocamento interno**.",
+  "alternativas": {
+   "A": "Família do Darfur que foge para outra região do Sudão.",
+   "B": "Estudante brasileira em intercâmbio no Canadá.",
+   "C": "Ucraniana com proteção temporária na Polônia.",
+   "D": "Família da Síria que atravessa a fronteira e se abriga na Turquia.",
+   "E": "Médico cubano que trabalha em Portugal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Não cruzou fronteira.\n\n- **B:** É migração **temporária**.\n- **C:** Cruzou a **fronteira**.\n- **D:** Cruzou a **fronteira**.\n- **E:** Está em **outro** país.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-01-0060",
+  "topico": "PEATU-01",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Todo país da União Europeia usa o euro.\n\nII. O Espaço Schengen e a União Europeia têm composições diferentes.\n\nIII. O Brasil possui lei própria para o refúgio.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Há membros da União Europeia **fora** do euro, como a Suécia e a Dinamarca.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

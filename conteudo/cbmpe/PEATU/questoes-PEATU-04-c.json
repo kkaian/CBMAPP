@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEATU-04-0041",
+  "topico": "PEATU-04",
+  "enunciado": "A energia obtida da luz do sol é a",
+  "alternativas": {
+   "A": "nuclear.",
+   "B": "solar.",
+   "C": "eólica.",
+   "D": "térmica a carvão.",
+   "E": "hidráulica."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Painéis fotovoltaicos.\n\n- **A:** Vem do **urânio**.\n- **C:** Vem do **vento**.\n- **D:** Vem da **queima**.\n- **E:** Vem da **água**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0042",
+  "topico": "PEATU-04",
+  "enunciado": "Na conta de luz, a bandeira que **não** traz acréscimo é a",
+  "alternativas": {
+   "A": "verde.",
+   "B": "vermelha, em qualquer patamar.",
+   "C": "amarela.",
+   "D": "vermelha 2.",
+   "E": "vermelha 1."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Geração favorável.\n\n- **B:** Traz **acréscimo**.\n- **C:** Traz **acréscimo**.\n- **D:** Traz o **maior** acréscimo.\n- **E:** Traz **acréscimo** maior.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0043",
+  "topico": "PEATU-04",
+  "enunciado": "O etanol brasileiro é produzido, principalmente, a partir",
+  "alternativas": {
+   "A": "da água do mar.",
+   "B": "do urânio.",
+   "C": "da cana-de-açúcar.",
+   "D": "do petróleo.",
+   "E": "do carvão mineral."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Biocombustível.\n\n- **A:** **Não** é a origem.\n- **B:** É da energia **nuclear**.\n- **D:** Dá **gasolina**.\n- **E:** É **fóssil**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0044",
+  "topico": "PEATU-04",
+  "enunciado": "A fruticultura irrigada de Petrolina usa água do rio",
+  "alternativas": {
+   "A": "Beberibe.",
+   "B": "Amazonas.",
+   "C": "Capibaribe.",
+   "D": "São Francisco.",
+   "E": "Tietê."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Vale do São Francisco.\n\n- **A:** Fica no **Recife** e em Olinda.\n- **B:** Fica no **Norte**.\n- **C:** Corta o **Recife**.\n- **E:** Fica em **São Paulo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0045",
+  "topico": "PEATU-04",
+  "enunciado": "O órgão que **opera** o Sistema Interligado Nacional, decidindo quais usinas gerar, é o",
+  "alternativas": {
+   "A": "Copom.",
+   "B": "ONS.",
+   "C": "Ibama, que cuida das licenças ambientais.",
+   "D": "IBGE.",
+   "E": "ACNUR."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Operador Nacional do Sistema Elétrico.\n\n- **A:** Define a **Selic**.\n- **C:** É do **meio ambiente**.\n- **D:** Faz **estatísticas**.\n- **E:** Cuida de **refugiados**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0046",
+  "topico": "PEATU-04",
+  "enunciado": "A maior parte da água doce do planeta está",
+  "alternativas": {
+   "A": "nos oceanos.",
+   "B": "em reservatórios de usinas construídas pelo homem.",
+   "C": "nas nuvens.",
+   "D": "nos rios e lagos de superfície.",
+   "E": "em geleiras e no subsolo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Difícil de usar.\n\n- **A:** Ali é **salgada**.\n- **B:** É parcela **mínima**.\n- **C:** É parcela **mínima**.\n- **D:** É a **menor** parte.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0047",
+  "topico": "PEATU-04",
+  "enunciado": "O corte do fornecimento de gás russo à Europa, a partir de 2022, está ligado",
+  "alternativas": {
+   "A": "à guerra na Ucrânia.",
+   "B": "ao terremoto do Haiti.",
+   "C": "ao acordo com o Mercosul.",
+   "D": "à pandemia de gripe espanhola.",
+   "E": "à saída do Reino Unido da União Europeia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sanções e resposta da Rússia.\n\n- **B:** É de **2010**.\n- **C:** **Não** há relação.\n- **D:** É de **1918**.\n- **E:** É de **2020**, por outro motivo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0048",
+  "topico": "PEATU-04",
+  "enunciado": "Um exemplo de **biomassa** usada para gerar eletricidade em Pernambuco é",
+  "alternativas": {
+   "A": "o vento do litoral.",
+   "B": "a queda d'água de Itaparica.",
+   "C": "o bagaço da cana.",
+   "D": "o diesel importado.",
+   "E": "o painel instalado no telhado das casas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Queimado nas usinas.\n\n- **A:** É **eólica**.\n- **B:** É **hidráulica**.\n- **D:** É **fóssil**.\n- **E:** É **solar**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0049",
+  "topico": "PEATU-04",
+  "enunciado": "A gestão das águas no Brasil tem como unidade territorial",
+  "alternativas": {
+   "A": "a região metropolitana.",
+   "B": "o Estado, sem participação dos usuários.",
+   "C": "a bacia hidrográfica.",
+   "D": "a zona eleitoral.",
+   "E": "o bairro."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Lei 9.433/1997.\n\n- **A:** **Não** é a unidade.\n- **B:** A gestão é **participativa**.\n- **D:** **Não** é a unidade.\n- **E:** **Não** é a unidade.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0050",
+  "topico": "PEATU-04",
+  "enunciado": "Conforme o Marco do Saneamento, além de água e esgoto, o saneamento inclui",
+  "alternativas": {
+   "A": "segurança e trânsito.",
+   "B": "lixo e drenagem da chuva.",
+   "C": "energia elétrica e telefonia.",
+   "D": "asfalto e iluminação das vias públicas.",
+   "E": "habitação e lazer."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Quatro serviços.\n\n- **A:** **Não** fazem parte.\n- **C:** **Não** fazem parte.\n- **D:** **Não** fazem parte.\n- **E:** **Não** fazem parte.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0051",
+  "topico": "PEATU-04",
+  "enunciado": "Uma cidade alterna os bairros que recebem água durante a semana. Essa prática é o",
+  "alternativas": {
+   "A": "reuso.",
+   "B": "saneamento básico.",
+   "C": "bombeamento de emergência para outro Estado.",
+   "D": "reflorestamento.",
+   "E": "rodízio."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Racionamento por revezamento.\n\n- **A:** É usar a água **de novo**.\n- **B:** É o **conjunto** de serviços.\n- **C:** **Não** é o caso.\n- **D:** É o plantio de **árvores**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0052",
+  "topico": "PEATU-04",
+  "enunciado": "A expansão da energia eólica no interior do Nordeste traz renda, mas moradores relatam problemas como",
+  "alternativas": {
+   "A": "ruído das turbinas e conflitos por terra.",
+   "B": "falta de vento.",
+   "C": "emissão de gases tóxicos pelas pás.",
+   "D": "lixo radioativo.",
+   "E": "alagamento de cidades pelas torres dos parques."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Impacto local a ser avaliado.\n\n- **B:** O vento é **forte** ali.\n- **C:** **Não** emitem.\n- **D:** É da energia **nuclear**.\n- **E:** É das **hidrelétricas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0053",
+  "topico": "PEATU-04",
+  "enunciado": "O Brasil tem matriz **elétrica** mais limpa que a média mundial. O principal motivo é",
+  "alternativas": {
+   "A": "o consumo zero de gás.",
+   "B": "a compra de energia da Europa.",
+   "C": "a proibição total do uso de petróleo no transporte.",
+   "D": "o peso das hidrelétricas.",
+   "E": "a energia nuclear, que é a maior fonte."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Somado a eólica, solar e biomassa.\n\n- **A:** **Usa** gás.\n- **B:** **Não** compra.\n- **C:** **Não** há proibição.\n- **E:** É **pequena** parte.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0054",
+  "topico": "PEATU-04",
+  "enunciado": "Relacione as fontes aos problemas e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Termelétrica a carvão\n\n2. Hidrelétrica\n\n3. Solar\n\n( ) Desloca populações e depende da chuva.\n\n( ) Não gera à noite sem armazenamento.\n\n( ) Emite muito gás de efeito estufa.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "2 – 3 – 1."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Toda fonte tem **custo**; a escolha compara vantagens e danos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0055",
+  "topico": "PEATU-04",
+  "enunciado": "Uma casa troca 5 lâmpadas de 60 W por 5 de 10 W, ligadas 4 horas por dia. Em 30 dias, a economia é de",
+  "alternativas": {
+   "A": "30 kWh.",
+   "B": "36 kWh.",
+   "C": "300 kWh.",
+   "D": "7,5 kWh.",
+   "E": "6 kWh."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 5 × 50 W × 120 h = 30.000 Wh.\n\n- **B:** Não descontou o consumo das **novas**.\n- **C:** Errou a passagem de Wh para **kWh**.\n- **D:** Contou só **uma** hora por dia.\n- **E:** É o consumo das **novas**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0056",
+  "topico": "PEATU-04",
+  "enunciado": "O Brasil tem cerca de 12% da água doce superficial do mundo, e mesmo assim cidades sofrem com a falta dela. A explicação é que",
+  "alternativas": {
+   "A": "a Constituição proíbe o uso de rios.",
+   "B": "a água da Amazônia é salgada e não pode ser usada por ninguém.",
+   "C": "a população brasileira é a maior do mundo.",
+   "D": "a água está longe da maior parte da população.",
+   "E": "o País não tem rios fora do Norte."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Concentrada na Amazônia, além de perdas e poluição.\n\n- **A:** **Não** proíbe.\n- **B:** É **doce**.\n- **C:** **Não** é.\n- **E:** **Tem**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0057",
+  "topico": "PEATU-04",
+  "enunciado": "Uma hidrelétrica reduz a geração na seca, e usinas a gás são ligadas. Os três efeitos encadeados mais prováveis são",
+  "alternativas": {
+   "A": "fim da cobrança, menos emissões e rios cheios.",
+   "B": "aumento da chuva, conta mais cara e menos emissões.",
+   "C": "conta mais cara, mais emissões e bandeira amarela ou vermelha.",
+   "D": "conta mais barata, menos emissões e bandeira verde o ano inteiro.",
+   "E": "conta igual, ar mais limpo e bandeira verde."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Geração térmica custa mais e polui.\n\n- **A:** **Não** ocorre.\n- **B:** **Não** causa chuva.\n- **D:** É o **oposto**.\n- **E:** O gás **polui**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0058",
+  "topico": "PEATU-04",
+  "enunciado": "\"Carro elétrico não polui.\" A afirmação precisa de cuidado porque",
+  "alternativas": {
+   "A": "não existe carro elétrico no Brasil.",
+   "B": "depende de como a eletricidade foi gerada.",
+   "C": "a bateria dura para sempre.",
+   "D": "todo carro elétrico usa gasolina para recarregar a bateria.",
+   "E": "o motor elétrico solta mais fumaça que o a diesel."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Se vier do carvão, há emissão na origem.\n\n- **A:** **Existe**.\n- **C:** Exige **descarte** correto.\n- **D:** **Não** usa.\n- **E:** **Não** solta.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0059",
+  "topico": "PEATU-04",
+  "enunciado": "Assinale a alternativa que relaciona corretamente a crise ao seu contexto.",
+  "alternativas": {
+   "A": "Crise hídrica de 2021 – excesso de chuva nos reservatórios.",
+   "B": "Falta de gás na Europa em 2022 – greve no Brasil.",
+   "C": "Alta do petróleo de 2026 – terremoto no Japão e no Chile.",
+   "D": "Marco do Saneamento – abertura de usinas nucleares.",
+   "E": "Racionamento de 2001 – pouca chuva e pouco investimento no Brasil."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O \"apagão\".\n\n- **A:** Foi a **falta**.\n- **B:** Foi a guerra na **Ucrânia**.\n- **C:** Foi a guerra no **Irã**.\n- **D:** Trata de **água** e esgoto.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-04-0060",
+  "topico": "PEATU-04",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A energia nuclear usa combustível não renovável.\n\nII. A transposição do São Francisco tem um único eixo.\n\nIII. A água usada para produzir uma roupa é exemplo de água virtual.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** São **dois** eixos: Norte e Leste.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

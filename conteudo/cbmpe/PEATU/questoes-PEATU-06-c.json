@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEATU-06-0041",
+  "topico": "PEATU-06",
+  "enunciado": "O órgão que calcula o PIB e o IPCA é o",
+  "alternativas": {
+   "A": "Ibama.",
+   "B": "INSS.",
+   "C": "IBGE.",
+   "D": "Copom, do Banco Central.",
+   "E": "Incra."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Instituto Brasileiro de Geografia e Estatística.\n\n- **A:** Cuida do **ambiente**.\n- **B:** Paga **aposentadorias**.\n- **D:** Define a **Selic**.\n- **E:** Cuida de **terras**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0042",
+  "topico": "PEATU-06",
+  "enunciado": "A principal bandeira do MTST, movimento dos trabalhadores sem teto, é a",
+  "alternativas": {
+   "A": "reforma do ensino superior.",
+   "B": "demarcação de terras.",
+   "C": "volta da monarquia.",
+   "D": "pesca.",
+   "E": "moradia."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Função social da propriedade.\n\n- **A:** **Não** é a pauta central.\n- **B:** É do movimento **indígena**.\n- **C:** **Não** é a pauta.\n- **D:** **Não** é a pauta.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0043",
+  "topico": "PEATU-06",
+  "enunciado": "Quando as exportações são maiores que as importações, a balança comercial tem",
+  "alternativas": {
+   "A": "superávit.",
+   "B": "recessão.",
+   "C": "déficit.",
+   "D": "inflação.",
+   "E": "desocupação."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Saldo positivo.\n\n- **B:** É queda da **produção**.\n- **C:** É saldo **negativo**.\n- **D:** É alta de **preços**.\n- **E:** É falta de **emprego**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0044",
+  "topico": "PEATU-06",
+  "enunciado": "Os juros básicos do País influenciam diretamente",
+  "alternativas": {
+   "A": "o tamanho do território.",
+   "B": "a cor da bandeira.",
+   "C": "o preço do crédito.",
+   "D": "a quantidade de chuva no Semiárido.",
+   "E": "a idade mínima para votar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Empréstimos e financiamentos.\n\n- **A:** **Não** influenciam.\n- **B:** **Não** influenciam.\n- **D:** **Não** influenciam.\n- **E:** **Não** influenciam.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0045",
+  "topico": "PEATU-06",
+  "enunciado": "O **INPC** se diferencia do IPCA porque mede a inflação",
+  "alternativas": {
+   "A": "do governo federal.",
+   "B": "somente dos produtos importados da China.",
+   "C": "apenas dos aluguéis.",
+   "D": "das famílias de renda mais baixa.",
+   "E": "de outros países da América do Sul."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O IPCA tem faixa mais ampla.\n\n- **A:** **Não** é a diferença.\n- **B:** **Não** é a diferença.\n- **C:** **Não** é a diferença.\n- **E:** Mede a do **Brasil**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0046",
+  "topico": "PEATU-06",
+  "enunciado": "O **IDH**, calculado pela ONU, combina",
+  "alternativas": {
+   "A": "exportação, importação e dívida externa do país.",
+   "B": "saúde, educação e renda.",
+   "C": "segurança, transporte e lazer.",
+   "D": "inflação, juros e câmbio.",
+   "E": "território, população e clima."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Expectativa de vida, estudo e renda.\n\n- **A:** **Não** compõem.\n- **C:** **Não** compõem.\n- **D:** **Não** compõem.\n- **E:** **Não** compõem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0047",
+  "topico": "PEATU-06",
+  "enunciado": "A reforma tributária reúne vários tributos em um modelo de **IVA**. A vantagem apontada é",
+  "alternativas": {
+   "A": "cobrar mais de quem exporta.",
+   "B": "eliminar toda a arrecadação dos Municípios.",
+   "C": "criar um imposto só para pobres.",
+   "D": "acabar com o Imposto de Renda.",
+   "E": "evitar imposto sobre imposto na cadeia."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Não cumulatividade.\n\n- **A:** **Não** é a vantagem.\n- **B:** O **IBS** é deles também.\n- **C:** Há ***cashback*** para baixa renda.\n- **D:** Trata do **consumo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0048",
+  "topico": "PEATU-06",
+  "enunciado": "A **autonomia do Banco Central**, desde 2021, prevê que seu presidente tenha",
+  "alternativas": {
+   "A": "mandato fixo, que não coincide com o do Presidente.",
+   "B": "demissão livre a qualquer momento.",
+   "C": "mandato igual ao dos deputados.",
+   "D": "eleição direta pelos brasileiros.",
+   "E": "cargo vitalício, como o dos ministros do Supremo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reduz pressão política.\n\n- **B:** Há **limites**.\n- **C:** **Não** é a regra.\n- **D:** É **indicado** e aprovado pelo Senado.\n- **E:** O mandato é de **quatro** anos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0049",
+  "topico": "PEATU-06",
+  "enunciado": "O **Acampamento Terra Livre**, realizado em Brasília, é mobilização do movimento",
+  "alternativas": {
+   "A": "dos caminhoneiros.",
+   "B": "feminista.",
+   "C": "indígena.",
+   "D": "estudantil.",
+   "E": "dos servidores do Judiciário."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Defesa da demarcação.\n\n- **A:** **Não** é a sua marca.\n- **B:** **Não** é a sua marca.\n- **D:** **Não** é a sua marca.\n- **E:** **Não** é a sua marca.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0050",
+  "topico": "PEATU-06",
+  "enunciado": "Em 2019, o Supremo Tribunal Federal decidiu que a **homofobia**",
+  "alternativas": {
+   "A": "só é crime dentro das escolas.",
+   "B": "é apenas falta de educação, sem punição prevista.",
+   "C": "deve ser julgada por tribunal internacional.",
+   "D": "se enquadra na lei do racismo, até haver lei própria.",
+   "E": "é protegida pela liberdade de expressão."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Proteção à população LGBTQIA+.\n\n- **A:** Vale em **geral**.\n- **B:** É **crime**.\n- **C:** **Não** deve.\n- **E:** **Não** é.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0051",
+  "topico": "PEATU-06",
+  "enunciado": "Os alimentos subiram 12% no ano, e a inflação geral foi de 4%. O grupo mais prejudicado foi o",
+  "alternativas": {
+   "A": "das famílias pobres, que gastam mais com comida.",
+   "B": "dos exportadores de alimentos, que vendem em dólar.",
+   "C": "das famílias ricas.",
+   "D": "dos bancos.",
+   "E": "dos turistas estrangeiros."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Peso maior no orçamento.\n\n- **B:** Podem **ganhar**.\n- **C:** Gastam **menor** parte da renda com comida.\n- **D:** **Não** é o grupo.\n- **E:** **Não** é o grupo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0052",
+  "topico": "PEATU-06",
+  "enunciado": "A **agricultura familiar** se destaca, na economia brasileira, por",
+  "alternativas": {
+   "A": "ocupar a maior parte das terras do País.",
+   "B": "usar apenas máquinas de grande porte.",
+   "C": "ser proibida de receber crédito.",
+   "D": "dominar a exportação de soja e de minério de ferro.",
+   "E": "produzir boa parte dos alimentos do dia a dia."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Feijão, mandioca, hortaliças.\n\n- **A:** Ocupa a **menor**.\n- **B:** Usa sobretudo mão de obra da **família**.\n- **C:** Tem programas de **crédito**.\n- **D:** É do **agronegócio** e da mineração.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0053",
+  "topico": "PEATU-06",
+  "enunciado": "O movimento **quilombola** tem como principal reivindicação",
+  "alternativas": {
+   "A": "a criação de um novo partido político nacional.",
+   "B": "a titulação de seus territórios.",
+   "C": "a privatização dos rios.",
+   "D": "a redução da tarifa de ônibus.",
+   "E": "o fim da escola pública."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Garantida no ADCT de 1988.\n\n- **A:** **Não** é a principal.\n- **C:** **Não** é a pauta.\n- **D:** É de **2013**.\n- **E:** **Não** é a pauta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0054",
+  "topico": "PEATU-06",
+  "enunciado": "Relacione os termos às definições e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Déficit\n\n2. Deflação\n\n3. Recessão\n\n( ) Queda geral dos preços.\n\n( ) Gasto maior que a receita.\n\n( ) Retração da atividade econômica.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Inflação **menor** ainda é alta de preços; deflação é queda.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0055",
+  "topico": "PEATU-06",
+  "enunciado": "A inflação caiu de 6% para 4% ao ano. Isso significa que os preços",
+  "alternativas": {
+   "A": "continuam subindo, mas em ritmo menor.",
+   "B": "subiram mais do que antes.",
+   "C": "ficaram congelados.",
+   "D": "caíram 2% em relação ao ano anterior.",
+   "E": "voltaram ao valor de dois anos antes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Desaceleração não é queda.\n\n- **B:** Subiram **menos**.\n- **C:** **Subiram**.\n- **D:** Ainda **sobem** 4%.\n- **E:** **Não** voltaram.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0056",
+  "topico": "PEATU-06",
+  "enunciado": "O PIB per capita de dois países é igual. No país A, a renda é bem distribuída; no B, 1% da população fica com metade dela. O indicador que mostra essa diferença é o",
+  "alternativas": {
+   "A": "PIB per capita, que será maior em B.",
+   "B": "saldo da balança comercial.",
+   "C": "índice de Gini.",
+   "D": "PIB total.",
+   "E": "IPCA."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Será maior em B.\n\n- **A:** É **igual** nos dois.\n- **B:** Mede **comércio** externo.\n- **D:** **Não** mostra distribuição.\n- **E:** Mede **preços**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0057",
+  "topico": "PEATU-06",
+  "enunciado": "Em uma cidade, 100 mil pessoas estão na força de trabalho: 92 mil ocupadas e 8 mil procurando emprego. Outras 5 mil desistiram de procurar. A taxa de desocupação é de",
+  "alternativas": {
+   "A": "5%.",
+   "B": "13%.",
+   "C": "3%.",
+   "D": "8%.",
+   "E": "92%."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 8 mil em 100 mil.\n\n- **A:** É o grupo dos **desalentados**.\n- **B:** Somou os **desalentados**.\n- **C:** **Subtraiu** os desalentados.\n- **E:** É a parte **ocupada**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0058",
+  "topico": "PEATU-06",
+  "enunciado": "Dois trabalhadores compram o mesmo produto e pagam R$ 20 de imposto. Um ganha R$ 2.000; o outro, R$ 10.000. O imposto pesa",
+  "alternativas": {
+   "A": "2% para o primeiro e 10% para o segundo.",
+   "B": "1% para o primeiro e 0,2% para o segundo.",
+   "C": "1% para os dois, por ser o mesmo valor.",
+   "D": "10% para o primeiro e 2% para o segundo.",
+   "E": "0,2% para o primeiro e 1% para o segundo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Tributo regressivo.\n\n- **A:** Está invertido e **maior**.\n- **C:** A **renda** é diferente.\n- **D:** Errou a **vírgula**.\n- **E:** Está **invertido**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0059",
+  "topico": "PEATU-06",
+  "enunciado": "Assinale a alternativa que associa corretamente o movimento à época.",
+  "alternativas": {
+   "A": "Fundação do MST – 1930.",
+   "B": "Caras-pintadas – 2016.",
+   "C": "Ataques às sedes dos Três Poderes – 1988.",
+   "D": "Diretas Já – 1964, no início do regime militar.",
+   "E": "Jornadas de Junho – 2013."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Começaram pela tarifa de ônibus.\n\n- **A:** Foi em **1984**.\n- **B:** Foi em **1992**.\n- **C:** Foram em **2023**.\n- **D:** Foi em **1984**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0060",
+  "topico": "PEATU-06",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O ICMS e o ISS serão substituídos pelo IBS.\n\nII. O aumento da Selic barateia os financiamentos.\n\nIII. A transição da reforma tributária vai até 2033.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A alta da Selic **encarece** o crédito.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
