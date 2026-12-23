@@ -14,9 +14,9 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icon.svg', 'push-sw.js'],
       manifest: {
-        name: 'CBMAPP — CBM/AL 2026',
+        name: 'CBMAPP — CBMAL e CBMPE',
         short_name: 'CBMAPP',
-        description: 'Estudos para o CBM/AL 2026',
+        description: 'Estudos para o CBMAL e o CBMPE',
         lang: 'pt-BR',
         theme_color: '#161920',
         background_color: '#161920',

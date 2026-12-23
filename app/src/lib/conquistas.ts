@@ -1,3 +1,4 @@
+import { concurso, ehCompleto } from './concurso'
 import { diaLocal, inicioSemana } from './datas'
 import {
   ITENS_PARA_CONTAR_MATERIA, calcularXp, condecoracoes, leiturasValidas, patente, trilhasConcluidas,
@@ -10,10 +11,11 @@ export interface GrupoConquistas { titulo: string; itens: Conquista[] }
 
 const ICONE_MATERIA: Record<string, string> = {
   MAT: '🧮', RLM: '🧠', FIS: '⚛️', QUI: '🧪', MEC: '🔧', BIO: '🧬', INF: '💻', PT: '✒️', ING: '🌎', CDH: '⚖️', LEG: '📜',
+  PEMAT: '🧮', PERLM: '🧠', PEFIS: '⚛️', PEBIO: '🧬', PEINF: '💻', PEPT: '✒️', PEDCO: '⚖️', PEATU: '📰', PEHIS: '🏰',
 }
 
 // Todas ligadas a progresso real. Usadas no Perfil e no resumo público do ranking.
-export function calcularConquistas({ ind, respostas, leituras, revisoes, simulados, redacoes = [], metaDiaria }: {
+export function calcularConquistas({ ind, respostas, leituras, revisoes, simulados, redacoes = [], metaDiaria, todas = respostas }: {
   ind: IndiceConteudo
   respostas: RegistroResposta[]
   leituras: RegistroLeitura[]
@@ -21,19 +23,22 @@ export function calcularConquistas({ ind, respostas, leituras, revisoes, simulad
   simulados: RegistroSimulado[] // só os concluídos
   redacoes?: RegistroRedacao[]
   metaDiaria?: number
+  todas?: RegistroResposta[] // dos dois concursos, para a sequência de dias
 }): GrupoConquistas[] {
-  const streak = calcularStreak(diasComEstudo(respostas))
+  const pe = concurso.id === 'cbmpe'
+  const cod = (m: string) => (pe ? `PE${m}` : m)
+  const streak = calcularStreak(diasComEstudo(todas))
   const porMateria = (m: string) => respostas.filter((r) => r.materia === m).length
   const diag = diagnosticoPorTopico(respostas)
-  const rlmVerde = ind.edital.materias.find((m) => m.codigo === 'RLM')!.topicos.every((t) => diag[t.codigo]?.status === 'dominado')
-  const ultimos30 = new Set([...diasComEstudo(respostas)])
+  const rlmVerde = ind.edital.materias.find((m) => m.codigo === cod('RLM'))!.topicos.every((t) => diag[t.codigo]?.status === 'dominado')
+  const ultimos30 = new Set([...diasComEstudo(todas)])
 
   const sims = simulados
-  const completos = sims.filter((s) => s.itens.length >= 120)
+  const completos = sims.filter((s) => ehCompleto(s))
   const driveFeitos = new Set(sims.filter((s) => s.tipo === 'drive').map((s) => s.titulo))
   const materiaVerde = ind.edital.materias.some((m) => m.topicos.length > 0 && m.topicos.every((t) => diag[t.codigo]?.status === 'dominado'))
   // Tópico estudado: tem diagnóstico (10+ itens julgados). A redação fica de fora: o banco dela é pequeno.
-  const materiasDeItens = ind.edital.materias.filter((m) => m.codigo !== 'RED')
+  const materiasDeItens = ind.edital.materias.filter((m) => m.codigo !== concurso.redacao.materia)
   const topicosDeItens = materiasDeItens.flatMap((m) => m.topicos)
   const estudado = (codigo: string) => (diag[codigo]?.status ?? 'semdados') !== 'semdados'
   const topicosEstudados = topicosDeItens.filter((t) => estudado(t.codigo)).length
@@ -44,7 +49,7 @@ export function calcularConquistas({ ind, respostas, leituras, revisoes, simulad
     && respostas.filter((r) => Date.now() - new Date(r.criadaEm).getTime() < 7 * 86_400_000).length >= 50
 
   // novas: XP, acertos, inéditos, revisão, missões e redação
-  const xp = calcularXp({ respostas, leituras, simulados, redacoes, metaDiaria })
+  const xp = calcularXp({ respostas, leituras, simulados, redacoes, metaDiaria, todas })
   const nivel = patente(xp).nivel
   const nCond = condecoracoes(xp).obtidas.length
   const acertos = respostas.filter((r) => r.correta === 1).length
@@ -53,7 +58,7 @@ export function calcularConquistas({ ind, respostas, leituras, revisoes, simulad
   const trilhas = trilhasConcluidas(respostas).length
   const corrigidas = redacoes.filter((x) => !x.excluida && x.npd !== null)
   const melhorNpd = Math.max(0, ...corrigidas.map((x) => x.npd ?? 0))
-  const acimaDoMinimo = corrigidas.filter((x) => (x.npd ?? 0) >= 15).length
+  const acimaDoMinimo = corrigidas.filter((x) => (x.npd ?? 0) >= concurso.redacao.minimo).length
   const melhorCompleto = Math.max(0, ...completos.map((s) => s.resumo?.nota ?? 0))
   const semanas: Record<string, Record<string, number>> = {}
   for (const r of respostas) {
@@ -70,7 +75,7 @@ export function calcularConquistas({ ind, respostas, leituras, revisoes, simulad
   }
   const diaDe90 = Object.values(porDia).some((d) => d.n >= 30 && d.ok / d.n >= 0.9)
   const diaDe100 = Object.values(porDia).some((d) => d.n >= 100)
-  const materias100 = ind.edital.materias.filter((m) => m.codigo !== 'RED').every((m) => porMateria(m.codigo) >= 100)
+  const materias100 = ind.edital.materias.filter((m) => m.codigo !== concurso.redacao.materia).every((m) => porMateria(m.codigo) >= 100)
   const todosLidos = ind.edital.materias.every((m) => m.topicos.every((t) => !ind.temConteudo[t.codigo] || lidos.has(t.codigo)))
 
   return [
@@ -110,12 +115,7 @@ export function calcularConquistas({ ind, respostas, leituras, revisoes, simulad
       { icone: '✍️', nome: '1ª redação corrigida', ok: corrigidas.length >= 1 },
       { icone: '📄', nome: '5 redações corrigidas', ok: corrigidas.length >= 5 },
       { icone: '📚', nome: '12 redações corrigidas', ok: corrigidas.length >= 12 },
-      { icone: '🎯', nome: 'NPD 15+ (acima do mínimo)', ok: melhorNpd >= 15 },
-      { icone: '📈', nome: 'NPD 18+', ok: melhorNpd >= 18 },
-      { icone: '🖋️', nome: 'NPD 20+', ok: melhorNpd >= 20 },
-      { icone: '🥈', nome: 'NPD 22+', ok: melhorNpd >= 22 },
-      { icone: '🏆', nome: 'NPD 25+', ok: melhorNpd >= 25 },
-      { icone: '👑', nome: 'NPD 28+', ok: melhorNpd >= 28 },
+      ...concurso.redacao.metas.map((v, i) => ({ icone: ['🎯', '📈', '🖋️', '🥈', '🏆', '👑'][i], nome: `${pe ? 'Nota' : 'NPD'} ${v}+${i ? '' : ' (acima do mínimo)'}`, ok: melhorNpd >= v })),
       { icone: '🧱', nome: '5 redações acima do mínimo', ok: acimaDoMinimo >= 5 },
       { icone: '🏰', nome: '10 redações acima do mínimo', ok: acimaDoMinimo >= 10 },
     ] },
@@ -125,12 +125,12 @@ export function calcularConquistas({ ind, respostas, leituras, revisoes, simulad
       { icone: '🗂️', nome: '500 itens', ok: respostas.length >= 500 },
       { icone: '🏅', nome: '1.000 itens', ok: respostas.length >= 1000 },
       { icone: '🏛️', nome: '5.000 itens', ok: respostas.length >= 5000 },
-      { icone: '⚛️', nome: '100 itens de Física', ok: porMateria('FIS') >= 100 },
-      { icone: '🧪', nome: '100 itens de Química', ok: porMateria('QUI') >= 100 },
-      { icone: '🧬', nome: '100 itens de Biologia', ok: porMateria('BIO') >= 100 },
-      { icone: '🔧', nome: '100 itens de Mecânica', ok: porMateria('MEC') >= 100 },
-      { icone: '🧮', nome: '100 itens de Matemática', ok: porMateria('MAT') >= 100 },
-      { icone: '✒️', nome: '100 itens de Português', ok: porMateria('PT') >= 100 },
+      { icone: '⚛️', nome: '100 itens de Física', ok: porMateria(cod('FIS')) >= 100 },
+      ...(pe ? [] : [{ icone: '🧪', nome: '100 itens de Química', ok: porMateria('QUI') >= 100 }]),
+      { icone: '🧬', nome: '100 itens de Biologia', ok: porMateria(cod('BIO')) >= 100 },
+      ...(pe ? [{ icone: '⚖️', nome: '100 itens de Constitucional', ok: porMateria('PEDCO') >= 100 }] : [{ icone: '🔧', nome: '100 itens de Mecânica', ok: porMateria('MEC') >= 100 }]),
+      { icone: '🧮', nome: '100 itens de Matemática', ok: porMateria(cod('MAT')) >= 100 },
+      { icone: '✒️', nome: '100 itens de Português', ok: porMateria(cod('PT')) >= 100 },
     ] },
     { titulo: 'Constância', itens: [
       { icone: '🔥', nome: '7 dias seguidos', ok: streak.dias >= 7 },
@@ -167,12 +167,8 @@ export function calcularConquistas({ ind, respostas, leituras, revisoes, simulad
       { icone: '✅', nome: 'Mini acima do mínimo', ok: sims.some((s) => s.tipo === 'mini' && s.resumo?.passou) },
       { icone: '📝', nome: '1º simulado completo', ok: completos.length > 0 },
       { icone: '🎖️', nome: 'Simulado completo acima do mínimo', ok: completos.some((s) => s.resumo?.passou) },
-      { icone: '🚀', nome: 'Nota 60+ num simulado completo', ok: melhorCompleto >= 60 },
-      { icone: '🛫', nome: 'Nota 70+ num simulado completo', ok: melhorCompleto >= 70 },
-      { icone: '🌠', nome: 'Nota 80+ num simulado completo', ok: melhorCompleto >= 80 },
-      { icone: '🏅', nome: 'Nota 90+ num simulado completo', ok: melhorCompleto >= 90 },
-      { icone: '🥇', nome: 'Nota 100+ num simulado completo', ok: melhorCompleto >= 100 },
-      { icone: '🗃️', nome: 'Simulados 01–05 feitos', ok: driveFeitos.size >= 5 },
+      ...(pe ? [30, 36, 42, 48, 54] : [60, 70, 80, 90, 100]).map((v, i) => ({ icone: ['🚀', '🛫', '🌠', '🏅', '🥇'][i], nome: `Nota ${v}+ num simulado completo`, ok: melhorCompleto >= v })),
+      ...(pe ? [] : [{ icone: '🗃️', nome: 'Simulados 01–05 feitos', ok: driveFeitos.size >= 5 }]),
       { icone: '📈', nome: '5 simulados concluídos', ok: sims.length >= 5 },
       { icone: '🩹', nome: 'Pontos fracos encarados', ok: sims.some((s) => s.tipo === 'fracos') },
       { icone: '🧪', nome: 'Mini por matérias', ok: sims.some((s) => s.tipo === 'materias') },

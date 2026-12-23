@@ -9,7 +9,7 @@ create table if not exists public.respostas (
   item_id text not null,
   topico text not null,
   materia text not null,
-  resposta text not null check (resposta in ('C', 'E', 'B')),
+  resposta text not null,               -- C, E ou B (branco); letra minúscula de a a e na múltipla escolha (CBMPE)
   correta boolean,                      -- null = em branco
   confianca text check (confianca in ('certeza', 'duvida', 'chute')),
   armadilha text,
@@ -18,6 +18,8 @@ create table if not exists public.respostas (
   criada_em timestamptz not null,       -- quando respondeu (no aparelho)
   recebida_em timestamptz not null default now()  -- quando chegou ao servidor (usado na sincronização)
 );
+alter table public.respostas drop constraint if exists respostas_resposta_check;
+alter table public.respostas add constraint respostas_resposta_check check (resposta in ('C', 'E', 'B', 'a', 'b', 'c', 'd', 'e'));
 create index if not exists respostas_user_recebida on public.respostas (user_id, recebida_em);
 
 -- Caderno de erros (revisão espaçada): uma linha por item.

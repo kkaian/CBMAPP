@@ -2,6 +2,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { useEffect, useMemo, useState } from 'react'
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { Botao, Cabecalho, Card, Carregando, Pill, Secao } from '../components/ui'
+import { concurso } from '../lib/concurso'
 import { carregarMateria, useAsync } from '../lib/conteudo'
 import { db } from '../lib/db'
 import {
@@ -12,6 +13,7 @@ import { modoLocal } from '../lib/supabase'
 import type { RegistroRedacao } from '../lib/types'
 import { ErrosParaRevisar, TextosMotivadores } from './Redacao'
 
+const RED = concurso.redacao
 const fmt = (n: number | null) => (n == null ? '—' : n.toLocaleString('pt-BR', { maximumFractionDigits: 2 }))
 
 // ---------- escrever / editar ----------
@@ -19,7 +21,7 @@ const fmt = (n: number | null) => (n == null ? '—' : n.toLocaleString('pt-BR',
 export function RedacaoEscrever() {
   const [params] = useSearchParams()
   const nav = useNavigate()
-  const { dados: red } = useAsync(() => carregarMateria('RED'), [])
+  const { dados: red } = useAsync(() => carregarMateria(RED.materia), [])
   const idEdicao = params.get('id')
   const existente = useLiveQuery(async () => (idEdicao ? (await db.redacoes.get(idEdicao)) ?? null : null), [idEdicao])
   const [r, setR] = useState<RegistroRedacao | null>(null)
@@ -72,7 +74,7 @@ export function RedacaoEscrever() {
 
   async function corrigir() {
     const x = atual()
-    if (!x.tema || !x.comandos.length) { setErro('Informe o tema e os comandos.'); return }
+    if (!x.tema || (!RED.porCriterio && !x.comandos.length)) { setErro(RED.porCriterio ? 'Informe o tema.' : 'Informe o tema e os comandos.'); return }
     if (tl < 7) { setErro('Escreva pelo menos 7 linhas.'); return }
     setErro(null)
     setEstado('corrigindo')
@@ -92,7 +94,7 @@ export function RedacaoEscrever() {
     const x = atual()
     try {
       await navigator.clipboard.writeText(montarPromptManual(x, motivadores))
-      window.alert('Prompt copiado. Cole no Claude ou no ChatGPT e, depois, lance aqui o NC e o NE que ele der.')
+      window.alert(`Prompt copiado. Cole no Claude ou no ChatGPT e, depois, lance aqui ${RED.porCriterio ? 'a nota total e o número de erros' : 'o NC e o NE'} que ele der.`)
     } catch {
       window.prompt('Copie o texto abaixo:', montarPromptManual(x, motivadores))
     }
@@ -103,8 +105,8 @@ export function RedacaoEscrever() {
     if (!manual) return
     const x0 = atual()
     const nc = Number(manual.nc.replace(',', '.')), ne = Number(manual.ne)
-    if (!(nc >= 0 && nc <= 30) || !(ne >= 0)) { setErro('NC entre 0 e 30 e NE a partir de 0.'); return }
-    const x = { ...x0, origem: 'manual' as const, nc, ne, npd: calcularNpd(nc, ne, linhasParaNota(x0.texto)) }
+    if (!manual.nc.trim() || !(nc >= 0 && nc <= RED.max) || !(ne >= 0)) { setErro(RED.porCriterio ? 'Nota entre 0 e 40 e erros a partir de 0.' : 'NC entre 0 e 30 e NE a partir de 0.'); return }
+    const x = { ...x0, origem: 'manual' as const, nc, ne, npd: RED.porCriterio ? nc : calcularNpd(nc, ne, linhasParaNota(x0.texto)) }
     await salvarRedacao(x)
     nav(`/redacao/r/${x.id}`, { replace: true })
   }
@@ -126,8 +128,8 @@ export function RedacaoEscrever() {
           <>
             <input value={r.tema} onChange={(e) => setR({ ...r, tema: e.target.value })} placeholder="Título do tema"
               className="w-full mt-2 p-2 rounded-lg bg-card2 text-[14px] outline-none" />
-            <textarea value={comandosTexto} onChange={(e) => setComandosTexto(e.target.value)} rows={3} placeholder="Um comando por linha"
-              className="w-full mt-2 p-2 rounded-lg bg-card2 text-[14px] outline-none" />
+            {!RED.porCriterio && <textarea value={comandosTexto} onChange={(e) => setComandosTexto(e.target.value)} rows={3} placeholder="Um comando por linha"
+              className="w-full mt-2 p-2 rounded-lg bg-card2 text-[14px] outline-none" />}
           </>
         ) : (
           <>
@@ -150,7 +152,7 @@ export function RedacaoEscrever() {
           placeholder="Linha 1 da sua redação&#10;Linha 2…"
           className="w-full p-2 rounded-lg bg-card2 text-[15px] leading-relaxed outline-none font-[inherit]" />
         <div className="flex justify-between items-center mt-1.5 text-[13px]">
-          <span className={tl > 30 ? 'text-destaque font-bold' : 'text-suave'}>{tl} {tl === 1 ? 'linha' : 'linhas'}{tl > 30 ? ' · passou de 30: o excedente é desconsiderado' : ''}</span>
+          <span className={tl > RED.linhasMax ? 'text-destaque font-bold' : 'text-suave'}>{tl} {tl === 1 ? 'linha' : 'linhas'}{tl > RED.linhasMax ? ` · passou de ${RED.linhasMax}: o excedente é desconsiderado` : tl < RED.linhasMin ? ` · mínimo ${RED.linhasMin}` : ''}</span>
           {linhas.some((l) => l.length > 95) && <span className="text-amarelo text-[12px]">linha muito longa? quebre como na folha</span>}
         </div>
       </Card>
@@ -167,16 +169,18 @@ export function RedacaoEscrever() {
         <Card>
           <div className="font-semibold text-sm mb-2">Lançar a nota da correção externa</div>
           <div className="grid grid-cols-3 gap-2 items-end">
-            <label className="text-[12px] text-suave">NC (0–30)<input inputMode="decimal" value={manual.nc} onChange={(e) => setManual({ ...manual, nc: e.target.value })} className="w-full mt-1 p-2 rounded-lg bg-card2 text-texto outline-none" /></label>
-            <label className="text-[12px] text-suave">Erros (NE)<input inputMode="numeric" value={manual.ne} onChange={(e) => setManual({ ...manual, ne: e.target.value })} className="w-full mt-1 p-2 rounded-lg bg-card2 text-texto outline-none" /></label>
+            <label className="text-[12px] text-suave">{RED.porCriterio ? 'Nota (0–40)' : 'NC (0–30)'}<input inputMode="decimal" value={manual.nc} onChange={(e) => setManual({ ...manual, nc: e.target.value })} className="w-full mt-1 p-2 rounded-lg bg-card2 text-texto outline-none" /></label>
+            <label className="text-[12px] text-suave">Erros{RED.porCriterio ? '' : ' (NE)'}<input inputMode="numeric" value={manual.ne} onChange={(e) => setManual({ ...manual, ne: e.target.value })} className="w-full mt-1 p-2 rounded-lg bg-card2 text-texto outline-none" /></label>
             <button onClick={lancarManual} className="py-2 rounded-lg bg-destaque text-white font-bold">Salvar</button>
           </div>
-          <div className="text-suave text-[12px] mt-1.5">TL = {tl} linhas (contado aqui).</div>
+          <div className="text-suave text-[12px] mt-1.5">{RED.porCriterio ? 'Linhas' : 'TL'} = {tl} linhas (contado aqui).</div>
         </Card>
       )}
       <Botao variante="secundario" onClick={guardar}>Salvar rascunho</Botao>
       <div className="text-suave text-[12px] mt-3">
-        A IA avalia o conteúdo por comando e aponta os erros; você confirma quais erros aceita e o app calcula a nota pela fórmula do edital. É uma estimativa: a correção real do Cebraspe é feita por dois examinadores.
+        {RED.porCriterio
+          ? 'A IA dá uma nota de 0 a 10 em cada um dos quatro critérios do edital e lista os erros. É uma estimativa de treino, não a correção da AOCP.'
+          : 'A IA avalia o conteúdo por comando e aponta os erros; você confirma quais erros aceita e o app calcula a nota pela fórmula do edital. É uma estimativa: a correção real do Cebraspe é feita por dois examinadores.'}
       </div>
     </>
   )
@@ -197,7 +201,7 @@ export function RedacaoResultado() {
   const a = r.avaliacao
   const riscos = a?.riscos ?? []
   const npdComRiscos = r.nc != null && r.ne != null && riscos.length ? calcularNpd(r.nc, r.ne + riscos.length, tl) : null
-  const margem = r.npd != null ? Math.round((r.npd - 15) * 100) / 100 : 0
+  const margem = r.npd != null ? Math.round((r.npd - RED.minimo) * 100) / 100 : 0
   const linhasComErro = new Set(a?.erros.filter((_, i) => !r.errosRecusados.includes(i)).map((e) => e.linha) ?? [])
 
   async function alternarErro(i: number) {
@@ -215,15 +219,15 @@ export function RedacaoResultado() {
       <Cabecalho titulo={r.tema || 'Redação'} sub={`${new Date(r.criadaEm).toLocaleDateString('pt-BR')} · ${tl} linhas · ${r.origem === 'ia' ? 'corrigida pela IA' : r.origem === 'manual' ? 'nota lançada' : 'rascunho'}`} />
 
       {r.npd != null ? (
-        <Card className={`border ${r.npd >= 15 ? 'border-verde/50' : 'border-destaque/50'}`}>
+        <Card className={`border ${r.npd >= RED.minimo ? 'border-verde/50' : 'border-destaque/50'}`}>
           <div className="flex justify-between items-center">
             <div>
-              <div className="text-suave text-xs">NPD = NC − 6 × NE ÷ TL</div>
-              <div className={`text-3xl font-bold ${r.npd >= 15 ? 'text-verde' : 'text-destaque'}`}>{fmt(r.npd)}</div>
+              <div className="text-suave text-xs">{RED.porCriterio ? 'Nota (soma dos critérios), de 40' : 'NPD = NC − 6 × NE ÷ TL'}</div>
+              <div className={`text-3xl font-bold ${r.npd >= RED.minimo ? 'text-verde' : 'text-destaque'}`}>{fmt(r.npd)}</div>
             </div>
-            <Pill cor={r.npd >= 15 ? 'green' : 'red'}>{r.npd >= 15 ? 'acima do mínimo (15)' : 'abaixo do mínimo (15)'}</Pill>
+            <Pill cor={r.npd >= RED.minimo ? 'green' : 'red'}>{r.npd >= RED.minimo ? `acima do mínimo (${RED.minimo})` : `abaixo do mínimo (${RED.minimo})`}</Pill>
           </div>
-          <div className="text-suave text-[13px] mt-1">NC {fmt(r.nc)} · NE {r.ne} · TL {tl} · cada erro custou {fmt(tl ? 6 / tl : 0)}</div>
+          <div className="text-suave text-[13px] mt-1">{RED.porCriterio ? `${tl} linhas · ${r.ne} ${r.ne === 1 ? 'erro' : 'erros'} de gramática` : `NC ${fmt(r.nc)} · NE ${r.ne} · TL ${tl} · cada erro custou ${fmt(tl ? 6 / tl : 0)}`}</div>
           <div className="text-suave text-[13px]">Margem em relação ao corte: {margem > 0 ? '+' : ''}{fmt(margem)}</div>
           {npdComRiscos != null && <div className="text-amarelo text-[13px] mt-1">Se {riscos.length === 1 ? 'o risco contar' : `os ${riscos.length} riscos contarem`}: NE {r.ne! + riscos.length} e NPD {fmt(npdComRiscos)}</div>}
         </Card>
@@ -235,6 +239,16 @@ export function RedacaoResultado() {
 
       {a && (
         <>
+          {a.criterios ? <>
+          <Secao>Critérios da AOCP · {fmt(a.nc)} de 40</Secao>
+          {a.criterios.map((c, i) => (
+            <Card key={c.nome} className="text-[14px]">
+              <div className="flex justify-between gap-2"><span className="text-suave text-[13px]">{i + 1}. {c.nome}</span><b className="whitespace-nowrap">{fmt(c.nota)} / {fmt(c.maximo)}</b></div>
+              <div className="mt-1.5">{c.comentario}</div>
+              {c.faltou && <div className="mt-1.5"><b>Faltou:</b> {c.faltou}</div>}
+            </Card>
+          ))}
+          </> : <>
           <Secao>Conteúdo · NC {fmt(a.nc)} de 30</Secao>
           {a.comandos.map((c, i) => (
             <Card key={i} className="text-[14px]">
@@ -256,10 +270,11 @@ export function RedacaoResultado() {
             ))}
             <div className="mt-1.5">{a.estrutura.comentario}</div>
           </Card>
+          </>}
 
-          <Secao>Erros · {r.ne} {r.ne === 1 ? 'aceito' : 'aceitos'} de {a.erros.length}</Secao>
+          <Secao>Erros · {a.criterios ? a.erros.length : `${r.ne} ${r.ne === 1 ? 'aceito' : 'aceitos'} de ${a.erros.length}`}</Secao>
           <ErrosParaRevisar redacoes={[r]} titulo="O que revisar" />
-          <div className="text-suave text-[12px] mb-2">Toque em "não é erro" se discordar da IA: o NE e a nota são recalculados.</div>
+          {!a.criterios && <div className="text-suave text-[12px] mb-2">Toque em "não é erro" se discordar da IA: o NE e a nota são recalculados.</div>}
           {a.erros.length === 0 && <Card className="text-sm text-suave">A IA não encontrou erros.</Card>}
           {a.erros.map((e, i) => {
             const recusado = r.errosRecusados.includes(i)
@@ -267,7 +282,7 @@ export function RedacaoResultado() {
               <Card key={i} className={`text-[14px] ${recusado ? 'opacity-50' : ''}`}>
                 <div className="flex justify-between items-center gap-2">
                   <span className="text-suave text-[12px]">Linha {e.linha} · {categoriaDoErro(e)}</span>
-                  <button onClick={() => alternarErro(i)} className="text-[12px] px-2 py-1 rounded-lg bg-card2">{recusado ? 'contar como erro' : 'não é erro'}</button>
+                  {!a.criterios && <button onClick={() => alternarErro(i)} className="text-[12px] px-2 py-1 rounded-lg bg-card2">{recusado ? 'contar como erro' : 'não é erro'}</button>}
                 </div>
                 <div className="mt-1"><s className="text-[#ff8a8d]">{e.trecho}</s> → <b className="text-verde">{e.correcao}</b></div>
                 <div className="text-suave text-[13px] mt-1">{e.explicacao}</div>

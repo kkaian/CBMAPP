@@ -1,0 +1,1073 @@
+{
+ "concurso": "CBMPE 2026",
+ "cargo": "Soldado do Corpo de Bombeiros Militar (código 201)",
+ "banca": "Instituto AOCP",
+ "dataProva": "2027-02-28",
+ "provas": [
+  {
+   "codigo": "I",
+   "nome": "Bloco I",
+   "itens": 30,
+   "minimo": 9
+  },
+  {
+   "codigo": "II",
+   "nome": "Bloco II",
+   "itens": 10,
+   "minimo": 3
+  },
+  {
+   "codigo": "III",
+   "nome": "Bloco III",
+   "itens": 20,
+   "minimo": 6
+  },
+  {
+   "codigo": "RED",
+   "nome": "Redação (15 a 20 linhas, 40 pontos)",
+   "itens": 0,
+   "minimo": 12
+  }
+ ],
+ "minimoTotal": 18,
+ "ajustes": {
+  "PT-01": [
+   [
+    "Em Cebraspe, extrapolação = **ERRADO**.",
+    "Na múltipla escolha, a alternativa que extrapola é a errada mais comum."
+   ],
+   [
+    "Na dúvida real, lembre que na Cebraspe **um item errado anula um certo**: deixar em branco é estratégia legítima.",
+    "Na dúvida real, elimine as alternativas que extrapolam e marque a que sobrar: na AOCP, errar não tira ponto."
+   ]
+  ],
+  "PT-08": [
+   [
+    "a questão de reescrita mais clássica da Cebraspe sobre o assunto",
+    "uma questão clássica de reescrita"
+   ]
+  ],
+  "RED-03": [
+   [
+    "Cada erro custa \\(6 \\div TL\\) pontos (≈ 0,2 a 0,3). **Os campeões de desconto:**",
+    "A modalidade gramatical vale **10 dos 40 pontos**. **Os erros que mais aparecem:**"
+   ]
+  ],
+  "RED-04": [
+   [
+    "### Por que conectivo importa no Cebraspe\nO NC avalia \"apresentação e estrutura textual\".",
+    "### Por que conectivo importa na AOCP\nCoesão e coerência valem **10 dos 40 pontos**."
+   ],
+   [
+    "Abrir parágrafo (comando)",
+    "Abrir parágrafo"
+   ]
+  ],
+  "RED-05": [
+   [
+    "Em **Redações-modelo**, você os vê aplicados em textos completos.",
+    ""
+   ],
+   [
+    "**servir ao comando**",
+    "**servir ao argumento**"
+   ]
+  ],
+  "RED-06": [
+   [
+    "### Ganchos para Alagoas",
+    "### Exemplos no Nordeste (Alagoas)"
+   ],
+   [
+    " (tema de 2021)",
+    ""
+   ],
+   [
+    " (para o comando \"papel dos órgãos\")",
+    ""
+   ]
+  ],
+  "RED-07": [
+   [
+    " **Foi o eixo de 2021** (usos múltiplos das águas do Rio São Francisco).",
+    ""
+   ],
+   [
+    " (o gancho de 2021)",
+    ""
+   ]
+  ],
+  "RLM-05": [
+   [
+    "O Cebraspe dá as pistas",
+    "A banca dá as pistas"
+   ]
+  ]
+ },
+ "materias": [
+  {
+   "codigo": "PEPT",
+   "nome": "Língua Portuguesa",
+   "prova": "I",
+   "itensProva": 10,
+   "exatas": false,
+   "metaPorTopico": 40,
+   "topicos": [
+    {
+     "codigo": "PEPT-01",
+     "nome": "Compreensão e interpretação de textos",
+     "reaproveita": [
+      "PT-01"
+     ]
+    },
+    {
+     "codigo": "PEPT-02",
+     "nome": "Tipologias e gêneros textuais",
+     "reaproveita": [
+      "PT-02"
+     ]
+    },
+    {
+     "codigo": "PEPT-03",
+     "nome": "Figuras de linguagem"
+    },
+    {
+     "codigo": "PEPT-04",
+     "nome": "Relações semânticas entre orações, períodos e parágrafos",
+     "reaproveita": [
+      "PT-07"
+     ],
+     "falta": "as relações de subordinação (por enquanto, em Sintaxe)"
+    },
+    {
+     "codigo": "PEPT-05",
+     "nome": "Ortografia oficial",
+     "reaproveita": [
+      "PT-03"
+     ]
+    },
+    {
+     "codigo": "PEPT-06",
+     "nome": "Acentuação gráfica",
+     "reaproveita": [
+      "PT-03"
+     ]
+    },
+    {
+     "codigo": "PEPT-07",
+     "nome": "Emprego das classes de palavras",
+     "reaproveita": [
+      "PT-06",
+      "PT-05"
+     ]
+    },
+    {
+     "codigo": "PEPT-08",
+     "nome": "Crase",
+     "reaproveita": [
+      "PT-12"
+     ]
+    },
+    {
+     "codigo": "PEPT-09",
+     "nome": "Sintaxe da oração e do período",
+     "reaproveita": [
+      "PT-08",
+      "PT-07"
+     ]
+    },
+    {
+     "codigo": "PEPT-10",
+     "nome": "Funções do “que” e do “se”",
+     "falta": "o tópico completo (há uma introdução em Classes de palavras)"
+    },
+    {
+     "codigo": "PEPT-11",
+     "nome": "Mecanismos de coesão textual",
+     "reaproveita": [
+      "PT-04"
+     ]
+    },
+    {
+     "codigo": "PEPT-12",
+     "nome": "Pontuação",
+     "reaproveita": [
+      "PT-09"
+     ]
+    },
+    {
+     "codigo": "PEPT-13",
+     "nome": "Concordância nominal e verbal",
+     "reaproveita": [
+      "PT-10"
+     ]
+    },
+    {
+     "codigo": "PEPT-14",
+     "nome": "Regência nominal e verbal",
+     "reaproveita": [
+      "PT-11"
+     ]
+    },
+    {
+     "codigo": "PEPT-15",
+     "nome": "Colocação pronominal",
+     "reaproveita": [
+      "PT-13"
+     ]
+    },
+    {
+     "codigo": "PEPT-16",
+     "nome": "Processos de formação de palavras"
+    },
+    {
+     "codigo": "PEPT-17",
+     "nome": "Significação das palavras",
+     "reaproveita": [
+      "PT-14"
+     ]
+    },
+    {
+     "codigo": "PEPT-18",
+     "nome": "Variação linguística",
+     "reaproveita": [
+      "PT-15"
+     ],
+     "falta": "as variações regional, social e histórica (só a parte de formalidade foi aproveitada)"
+    }
+   ]
+  },
+  {
+   "codigo": "PEMAT",
+   "nome": "Matemática",
+   "prova": "I",
+   "itensProva": 10,
+   "exatas": true,
+   "metaPorTopico": 50,
+   "topicos": [
+    {
+     "codigo": "PEMAT-01",
+     "nome": "Conjuntos numéricos, operações e desigualdades",
+     "reaproveita": [
+      "MAT-01"
+     ],
+     "falta": "operações entre conjuntos (união, interseção) e desigualdades"
+    },
+    {
+     "codigo": "PEMAT-02",
+     "nome": "Divisibilidade e fatoração",
+     "falta": "o tópico completo (MMC e MDC estão em Conjuntos numéricos)"
+    },
+    {
+     "codigo": "PEMAT-03",
+     "nome": "Razões, proporções e grandezas proporcionais",
+     "reaproveita": [
+      "MAT-02",
+      "MAT-03"
+     ]
+    },
+    {
+     "codigo": "PEMAT-04",
+     "nome": "Porcentagem",
+     "reaproveita": [
+      "MAT-04"
+     ]
+    },
+    {
+     "codigo": "PEMAT-05",
+     "nome": "Juros",
+     "reaproveita": [
+      "MAT-05",
+      "MAT-06"
+     ]
+    },
+    {
+     "codigo": "PEMAT-06",
+     "nome": "Sequências e progressões (PA e PG)",
+     "reaproveita": [
+      "RLM-06"
+     ],
+     "falta": "PA e PG, com termo geral e soma (o aproveitado é de sequências lógicas)"
+    },
+    {
+     "codigo": "PEMAT-07",
+     "nome": "Princípios de contagem",
+     "reaproveita": [
+      "RLM-08"
+     ]
+    },
+    {
+     "codigo": "PEMAT-08",
+     "nome": "Geometria plana: ângulos, retas, polígonos, circunferências e áreas"
+    },
+    {
+     "codigo": "PEMAT-09",
+     "nome": "Geometria espacial: áreas e volumes"
+    },
+    {
+     "codigo": "PEMAT-10",
+     "nome": "Unidades de medida e escalas",
+     "falta": "o tópico completo (as conversões básicas estão em Conjuntos numéricos)"
+    },
+    {
+     "codigo": "PEMAT-11",
+     "nome": "Triângulos: congruência, semelhança, Tales e relações métricas"
+    },
+    {
+     "codigo": "PEMAT-12",
+     "nome": "Trigonometria do ângulo agudo"
+    },
+    {
+     "codigo": "PEMAT-13",
+     "nome": "Estatística: dados, médias, moda, mediana e dispersão",
+     "reaproveita": [
+      "RLM-11",
+      "RLM-07"
+     ]
+    },
+    {
+     "codigo": "PEMAT-14",
+     "nome": "Probabilidade",
+     "reaproveita": [
+      "RLM-09"
+     ]
+    },
+    {
+     "codigo": "PEMAT-15",
+     "nome": "Funções do 1º e do 2º grau"
+    },
+    {
+     "codigo": "PEMAT-16",
+     "nome": "Funções polinomiais e racionais"
+    },
+    {
+     "codigo": "PEMAT-17",
+     "nome": "Funções exponenciais e logarítmicas"
+    },
+    {
+     "codigo": "PEMAT-18",
+     "nome": "Equações, inequações e sistemas"
+    },
+    {
+     "codigo": "PEMAT-19",
+     "nome": "Ciclo trigonométrico e funções trigonométricas"
+    },
+    {
+     "codigo": "PEMAT-20",
+     "nome": "Geometria analítica: plano cartesiano, retas e circunferências"
+    }
+   ]
+  },
+  {
+   "codigo": "PERLM",
+   "nome": "Raciocínio Lógico",
+   "prova": "I",
+   "itensProva": 5,
+   "exatas": true,
+   "metaPorTopico": 50,
+   "topicos": [
+    {
+     "codigo": "PERLM-01",
+     "nome": "Proposições e conectivos lógicos",
+     "reaproveita": [
+      "RLM-01",
+      "RLM-02"
+     ]
+    },
+    {
+     "codigo": "PERLM-02",
+     "nome": "Quantificadores e diagramas lógicos",
+     "falta": "os diagramas (silogismos e quantificadores estão em Lógica de argumentação)"
+    },
+    {
+     "codigo": "PERLM-03",
+     "nome": "Falácias",
+     "reaproveita": [
+      "RLM-10"
+     ]
+    },
+    {
+     "codigo": "PERLM-04",
+     "nome": "Equivalência e implicação lógica",
+     "reaproveita": [
+      "RLM-03"
+     ]
+    },
+    {
+     "codigo": "PERLM-05",
+     "nome": "Lógica de argumentação: analogias, inferências e deduções",
+     "reaproveita": [
+      "RLM-04",
+      "RLM-05"
+     ]
+    },
+    {
+     "codigo": "PERLM-06",
+     "nome": "Contagem: permutações, arranjos e combinações",
+     "reaproveita": [
+      "RLM-08"
+     ]
+    },
+    {
+     "codigo": "PERLM-07",
+     "nome": "Probabilidade",
+     "reaproveita": [
+      "RLM-09"
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "PEINF",
+   "nome": "Informática",
+   "prova": "I",
+   "itensProva": 5,
+   "exatas": false,
+   "metaPorTopico": 35,
+   "topicos": [
+    {
+     "codigo": "PEINF-01",
+     "nome": "Internet e intranet",
+     "reaproveita": [
+      "INF-06"
+     ]
+    },
+    {
+     "codigo": "PEINF-02",
+     "nome": "Navegadores e serviços de internet",
+     "reaproveita": [
+      "INF-07",
+      "INF-08",
+      "INF-09"
+     ]
+    },
+    {
+     "codigo": "PEINF-03",
+     "nome": "Computação em nuvem",
+     "reaproveita": [
+      "INF-10"
+     ]
+    },
+    {
+     "codigo": "PEINF-04",
+     "nome": "Segurança da informação",
+     "reaproveita": [
+      "INF-12"
+     ]
+    },
+    {
+     "codigo": "PEINF-05",
+     "nome": "Armazenamento e backup",
+     "reaproveita": [
+      "INF-13"
+     ]
+    },
+    {
+     "codigo": "PEINF-06",
+     "nome": "Arquivos, pastas e programas",
+     "reaproveita": [
+      "INF-11"
+     ]
+    },
+    {
+     "codigo": "PEINF-07",
+     "nome": "Organização de computadores e periféricos"
+    },
+    {
+     "codigo": "PEINF-08",
+     "nome": "Windows 11, Painel de Controle e Prompt de Comando",
+     "reaproveita": [
+      "INF-01"
+     ],
+     "falta": "comandos do Prompt e detalhes do Windows 11"
+    },
+    {
+     "codigo": "PEINF-09",
+     "nome": "Textos: Word 2019 e Writer 7",
+     "reaproveita": [
+      "INF-03"
+     ]
+    },
+    {
+     "codigo": "PEINF-10",
+     "nome": "Planilhas: Excel 2019 e Calc 7",
+     "reaproveita": [
+      "INF-04"
+     ]
+    },
+    {
+     "codigo": "PEINF-11",
+     "nome": "Apresentações: PowerPoint 2019 e Impress 7",
+     "reaproveita": [
+      "INF-05"
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "PEFIS",
+   "nome": "Física",
+   "prova": "II",
+   "itensProva": 5,
+   "exatas": true,
+   "metaPorTopico": 40,
+   "topicos": [
+    {
+     "codigo": "PEFIS-01",
+     "nome": "Grandezas, SI, notação científica e ordem de grandeza"
+    },
+    {
+     "codigo": "PEFIS-02",
+     "nome": "Vetores",
+     "reaproveita": [
+      "FIS-01"
+     ]
+    },
+    {
+     "codigo": "PEFIS-03",
+     "nome": "Movimentos: MRU, MUV e queda livre",
+     "reaproveita": [
+      "FIS-02",
+      "FIS-03"
+     ]
+    },
+    {
+     "codigo": "PEFIS-04",
+     "nome": "Projéteis e movimento circular",
+     "reaproveita": [
+      "FIS-04"
+     ]
+    },
+    {
+     "codigo": "PEFIS-05",
+     "nome": "Leis de Newton, atrito e força centrípeta",
+     "reaproveita": [
+      "FIS-05"
+     ],
+     "falta": "referenciais inerciais e não inerciais"
+    },
+    {
+     "codigo": "PEFIS-06",
+     "nome": "Quantidade de movimento e impulso"
+    },
+    {
+     "codigo": "PEFIS-07",
+     "nome": "Torque, centro de massa e equilíbrio",
+     "reaproveita": [
+      "FIS-01"
+     ],
+     "falta": "centro de massa"
+    },
+    {
+     "codigo": "PEFIS-08",
+     "nome": "Hidrostática: Stevin, Pascal e Arquimedes",
+     "reaproveita": [
+      "FIS-09",
+      "FIS-10"
+     ]
+    },
+    {
+     "codigo": "PEFIS-09",
+     "nome": "Trabalho e potência",
+     "reaproveita": [
+      "FIS-07"
+     ]
+    },
+    {
+     "codigo": "PEFIS-10",
+     "nome": "Energia mecânica e conservação",
+     "reaproveita": [
+      "FIS-08"
+     ]
+    },
+    {
+     "codigo": "PEFIS-11",
+     "nome": "Gravitação, Kepler e universo",
+     "reaproveita": [
+      "FIS-06"
+     ],
+     "falta": "marés e origem do universo"
+    },
+    {
+     "codigo": "PEFIS-12",
+     "nome": "Eletrostática: carga, Coulomb, campo e potencial",
+     "reaproveita": [
+      "FIS-17"
+     ],
+     "falta": "potencial elétrico, superfícies equipotenciais, blindagem, poder das pontas e capacitores"
+    },
+    {
+     "codigo": "PEFIS-13",
+     "nome": "Corrente, Ohm, circuitos e potência",
+     "reaproveita": [
+      "FIS-18"
+     ]
+    },
+    {
+     "codigo": "PEFIS-14",
+     "nome": "Magnetismo",
+     "reaproveita": [
+      "FIS-20"
+     ]
+    },
+    {
+     "codigo": "PEFIS-15",
+     "nome": "Óptica geométrica: espelhos, lentes e refração",
+     "reaproveita": [
+      "FIS-15"
+     ],
+     "falta": "espelhos esféricos, índice de refração em detalhe e instrumentos ópticos"
+    },
+    {
+     "codigo": "PEFIS-16",
+     "nome": "Ondas e fenômenos ondulatórios",
+     "reaproveita": [
+      "FIS-16"
+     ],
+     "falta": "ondas além do som: reflexão, refração, difração e interferência"
+    },
+    {
+     "codigo": "PEFIS-17",
+     "nome": "Temperatura, calor e mudanças de estado",
+     "reaproveita": [
+      "FIS-11",
+      "FIS-12"
+     ]
+    },
+    {
+     "codigo": "PEFIS-18",
+     "nome": "Propagação do calor",
+     "reaproveita": [
+      "FIS-14"
+     ]
+    },
+    {
+     "codigo": "PEFIS-19",
+     "nome": "Dilatação térmica",
+     "reaproveita": [
+      "FIS-13"
+     ]
+    },
+    {
+     "codigo": "PEFIS-20",
+     "nome": "Gases ideais, termodinâmica e máquinas térmicas"
+    },
+    {
+     "codigo": "PEFIS-21",
+     "nome": "Fenômenos climáticos e térmicos do cotidiano",
+     "reaproveita": [
+      "FIS-21"
+     ],
+     "falta": "a relação com o ciclo da água"
+    }
+   ]
+  },
+  {
+   "codigo": "PEBIO",
+   "nome": "Biologia",
+   "prova": "II",
+   "itensProva": 5,
+   "exatas": false,
+   "metaPorTopico": 40,
+   "topicos": [
+    {
+     "codigo": "PEBIO-01",
+     "nome": "Célula: membrana, citoplasma e núcleo",
+     "reaproveita": [
+      "BIO-02"
+     ]
+    },
+    {
+     "codigo": "PEBIO-02",
+     "nome": "Divisão celular",
+     "falta": "o tópico completo (há uma noção em Célula)"
+    },
+    {
+     "codigo": "PEBIO-03",
+     "nome": "Bioquímica e metabolismo energético",
+     "falta": "o tópico completo (há uma noção em Célula)"
+    },
+    {
+     "codigo": "PEBIO-04",
+     "nome": "Código genético e síntese proteica"
+    },
+    {
+     "codigo": "PEBIO-05",
+     "nome": "Biotecnologia, clonagem, células-tronco e DNA"
+    },
+    {
+     "codigo": "PEBIO-06",
+     "nome": "Tecidos animais e vegetais",
+     "reaproveita": [
+      "BIO-12"
+     ],
+     "falta": "tecidos vegetais e diferenciação celular"
+    },
+    {
+     "codigo": "PEBIO-07",
+     "nome": "Origem e evolução da vida",
+     "reaproveita": [
+      "BIO-13"
+     ]
+    },
+    {
+     "codigo": "PEBIO-08",
+     "nome": "Classificação e diversidade dos seres vivos",
+     "reaproveita": [
+      "BIO-01"
+     ]
+    },
+    {
+     "codigo": "PEBIO-09",
+     "nome": "Plantas",
+     "reaproveita": [
+      "BIO-14"
+     ]
+    },
+    {
+     "codigo": "PEBIO-10",
+     "nome": "Animais",
+     "reaproveita": [
+      "BIO-15",
+      "BIO-16"
+     ]
+    },
+    {
+     "codigo": "PEBIO-11",
+     "nome": "Embriologia"
+    },
+    {
+     "codigo": "PEBIO-12",
+     "nome": "Corpo humano: organização e pele",
+     "reaproveita": [
+      "BIO-03",
+      "BIO-04"
+     ]
+    },
+    {
+     "codigo": "PEBIO-13",
+     "nome": "Corpo humano: músculos e ossos",
+     "reaproveita": [
+      "BIO-05",
+      "BIO-06"
+     ]
+    },
+    {
+     "codigo": "PEBIO-14",
+     "nome": "Corpo humano: respiração e circulação",
+     "reaproveita": [
+      "BIO-07",
+      "BIO-08"
+     ]
+    },
+    {
+     "codigo": "PEBIO-15",
+     "nome": "Corpo humano: digestão, excreção e reprodução",
+     "reaproveita": [
+      "BIO-10",
+      "BIO-09"
+     ]
+    },
+    {
+     "codigo": "PEBIO-16",
+     "nome": "Corpo humano: sistema nervoso e imunidade",
+     "reaproveita": [
+      "BIO-11",
+      "BIO-20"
+     ]
+    },
+    {
+     "codigo": "PEBIO-17",
+     "nome": "Ecologia: ecossistemas, relações, sucessão e biomas",
+     "reaproveita": [
+      "BIO-21"
+     ],
+     "falta": "biogeografia"
+    },
+    {
+     "codigo": "PEBIO-18",
+     "nome": "Ciclos biogeoquímicos, problemas ambientais e conservação",
+     "reaproveita": [
+      "BIO-22"
+     ],
+     "falta": "microplásticos, serviços ecossistêmicos e tecnologias ambientais"
+    },
+    {
+     "codigo": "PEBIO-19",
+     "nome": "Saneamento e legislação ambiental"
+    },
+    {
+     "codigo": "PEBIO-20",
+     "nome": "Indicadores sociais, IDH e desenvolvimento"
+    },
+    {
+     "codigo": "PEBIO-21",
+     "nome": "Doenças: viroses, bacterioses e parasitoses",
+     "reaproveita": [
+      "BIO-17",
+      "BIO-18",
+      "BIO-19"
+     ]
+    },
+    {
+     "codigo": "PEBIO-22",
+     "nome": "Infecções sexualmente transmissíveis",
+     "falta": "o tópico completo (AIDS e sífilis estão em Doenças)"
+    },
+    {
+     "codigo": "PEBIO-23",
+     "nome": "Primeiros socorros"
+    },
+    {
+     "codigo": "PEBIO-24",
+     "nome": "Saúde Única, drogas, obesidade e saúde mental"
+    }
+   ]
+  },
+  {
+   "codigo": "PEDCO",
+   "nome": "Direito Constitucional",
+   "prova": "III",
+   "itensProva": 10,
+   "exatas": false,
+   "metaPorTopico": 40,
+   "topicos": [
+    {
+     "codigo": "PEDCO-01",
+     "nome": "Princípios fundamentais"
+    },
+    {
+     "codigo": "PEDCO-02",
+     "nome": "Direitos e deveres individuais e coletivos"
+    },
+    {
+     "codigo": "PEDCO-03",
+     "nome": "Remédios constitucionais"
+    },
+    {
+     "codigo": "PEDCO-04",
+     "nome": "Direitos sociais"
+    },
+    {
+     "codigo": "PEDCO-05",
+     "nome": "Nacionalidade"
+    },
+    {
+     "codigo": "PEDCO-06",
+     "nome": "Direitos políticos"
+    },
+    {
+     "codigo": "PEDCO-07",
+     "nome": "Organização político-administrativa e competências"
+    },
+    {
+     "codigo": "PEDCO-08",
+     "nome": "Administração Pública e servidores",
+     "reaproveita": [
+      "CDH-04"
+     ],
+     "falta": "o texto completo dos arts. 37 a 41 (o aproveitado cobre princípios e improbidade)"
+    },
+    {
+     "codigo": "PEDCO-09",
+     "nome": "Militares dos Estados, do DF e dos Territórios"
+    },
+    {
+     "codigo": "PEDCO-10",
+     "nome": "Poder Legislativo"
+    },
+    {
+     "codigo": "PEDCO-11",
+     "nome": "Poder Executivo"
+    },
+    {
+     "codigo": "PEDCO-12",
+     "nome": "Poder Judiciário"
+    },
+    {
+     "codigo": "PEDCO-13",
+     "nome": "Funções essenciais à Justiça"
+    },
+    {
+     "codigo": "PEDCO-14",
+     "nome": "Defesa do Estado e das instituições democráticas"
+    },
+    {
+     "codigo": "PEDCO-15",
+     "nome": "Súmulas e jurisprudência dos Tribunais Superiores"
+    },
+    {
+     "codigo": "PEDCO-16",
+     "nome": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)"
+    },
+    {
+     "codigo": "PEDCO-17",
+     "nome": "Estatuto da Juventude (Lei 12.852/2013)"
+    },
+    {
+     "codigo": "PEDCO-18",
+     "nome": "Lei Maria da Penha (Lei 11.340/2006)"
+    }
+   ]
+  },
+  {
+   "codigo": "PEATU",
+   "nome": "Atualidades",
+   "prova": "III",
+   "itensProva": 5,
+   "exatas": false,
+   "metaPorTopico": 30,
+   "topicos": [
+    {
+     "codigo": "PEATU-01",
+     "nome": "Globalização e questão migratória na Europa"
+    },
+    {
+     "codigo": "PEATU-02",
+     "nome": "Conflitos na África e no Oriente Médio e ameaça terrorista"
+    },
+    {
+     "codigo": "PEATU-03",
+     "nome": "Consciência ambiental e mudanças climáticas",
+     "reaproveita": [
+      "RED-06"
+     ],
+     "falta": "o panorama mundial e os acordos do clima (o aproveitado é de redação)"
+    },
+    {
+     "codigo": "PEATU-04",
+     "nome": "Crise energética e hídrica",
+     "reaproveita": [
+      "RED-07"
+     ],
+     "falta": "a crise energética (o aproveitado é de redação)"
+    },
+    {
+     "codigo": "PEATU-05",
+     "nome": "América Latina e Mercosul"
+    },
+    {
+     "codigo": "PEATU-06",
+     "nome": "Economia e movimentos sociais no Brasil"
+    },
+    {
+     "codigo": "PEATU-07",
+     "nome": "SUS e reformas do ensino"
+    },
+    {
+     "codigo": "PEATU-08",
+     "nome": "Lei Maria da Penha, feminicídio e violência urbana"
+    }
+   ]
+  },
+  {
+   "codigo": "PEHIS",
+   "nome": "História de Pernambuco",
+   "prova": "III",
+   "itensProva": 5,
+   "exatas": false,
+   "metaPorTopico": 30,
+   "topicos": [
+    {
+     "codigo": "PEHIS-01",
+     "nome": "Ocupação e colonização: Capitanias e Duarte Coelho"
+    },
+    {
+     "codigo": "PEHIS-02",
+     "nome": "O açúcar na economia local"
+    },
+    {
+     "codigo": "PEHIS-03",
+     "nome": "Formação de Olinda e Recife"
+    },
+    {
+     "codigo": "PEHIS-04",
+     "nome": "Presença holandesa e Maurício de Nassau"
+    },
+    {
+     "codigo": "PEHIS-05",
+     "nome": "Resistência e movimentos emancipacionistas"
+    },
+    {
+     "codigo": "PEHIS-06",
+     "nome": "Pernambuco no período republicano"
+    },
+    {
+     "codigo": "PEHIS-07",
+     "nome": "Cultura popular: frevo, maracatu, culinária e festas"
+    },
+    {
+     "codigo": "PEHIS-08",
+     "nome": "Aspectos afro-brasileiros em Pernambuco"
+    }
+   ]
+  },
+  {
+   "codigo": "PERED",
+   "nome": "Redação",
+   "prova": "RED",
+   "itensProva": 0,
+   "exatas": false,
+   "metaPorTopico": 10,
+   "topicos": [
+    {
+     "codigo": "PERED-01",
+     "nome": "Formato AOCP: critérios, linhas e nota"
+    },
+    {
+     "codigo": "PERED-02",
+     "nome": "Estrutura para 15 a 20 linhas"
+    },
+    {
+     "codigo": "PERED-03",
+     "nome": "Norma culta: os erros que mais aparecem",
+     "reaproveita": [
+      "RED-03"
+     ]
+    },
+    {
+     "codigo": "PERED-04",
+     "nome": "Coesão, conectivos e impessoalidade",
+     "reaproveita": [
+      "RED-04"
+     ]
+    },
+    {
+     "codigo": "PERED-05",
+     "nome": "Repertório coringa",
+     "reaproveita": [
+      "RED-05"
+     ]
+    },
+    {
+     "codigo": "PERED-06",
+     "nome": "Atualidades: desastres, defesa civil e clima",
+     "reaproveita": [
+      "RED-06"
+     ]
+    },
+    {
+     "codigo": "PERED-07",
+     "nome": "Atualidades: água, saneamento e meio ambiente",
+     "reaproveita": [
+      "RED-07"
+     ]
+    },
+    {
+     "codigo": "PERED-08",
+     "nome": "Atualidades: segurança, prevenção e saúde",
+     "reaproveita": [
+      "RED-08"
+     ]
+    },
+    {
+     "codigo": "PERED-09",
+     "nome": "Atualidades: sociedade, cidadania e tecnologia",
+     "reaproveita": [
+      "RED-09"
+     ]
+    }
+   ]
+  }
+ ]
+}

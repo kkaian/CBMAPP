@@ -1,5 +1,6 @@
 import { useNavigate } from 'react-router-dom'
 import { Botao, Cabecalho, Card, Carregando, Secao } from '../components/ui'
+import { concurso } from '../lib/concurso'
 import { acharTopico, useIndice } from '../lib/conteudo'
 import { agruparPor, cadernoDeDuvidas } from '../lib/stats'
 import { useRespostas } from '../lib/useDados'
@@ -20,7 +21,7 @@ export default function Duvidas() {
       <Cabecalho titulo="Caderno de dúvidas" sub={`${itens.length} ${itens.length === 1 ? 'item' : 'itens'}`} />
       <Card className="text-sm">
         Os acertos que você marcou como dúvida ficam aqui, sem prazo: às vezes foi um chute disfarçado. Isso vale também para os itens do caderno de erros acertados na dúvida.
-        Acertou com certeza → soma só a diferença para a dúvida e o item sai. Errou → tira o valor normal e o item vai para o caderno de erros.
+        Acertou com certeza → soma só a diferença para a dúvida e o item sai. Errou → {concurso.erroAnula ? 'tira o valor normal e ' : ''}o item vai para o caderno de erros.
       </Card>
       {itens.length === 0
         ? <div className="text-suave text-sm text-center py-4">Nenhuma dúvida guardada por enquanto.</div>

@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { concurso } from './concurso'
 import type { DadosMateria, IndiceConteudo, Materia, Questao } from './types'
 
 // O conteúdo vem de app/public/data (gerado por scripts/build-conteudo.mjs)
@@ -7,7 +8,7 @@ let indice: Promise<IndiceConteudo> | null = null
 const materias = new Map<string, Promise<DadosMateria>>()
 
 export function carregarIndice(): Promise<IndiceConteudo> {
-  indice ??= fetch('/data/index.json').then((r) => {
+  indice ??= fetch(concurso.indice).then((r) => {
     if (!r.ok) throw new Error('Não foi possível carregar o conteúdo')
     return r.json()
   })
@@ -62,6 +63,11 @@ export function useAsync<T>(fn: () => Promise<T>, deps: unknown[]): { dados: T |
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, deps)
   return estado
+}
+
+// Itens no banco do concurso aberto (0 enquanto as questões não foram produzidas)
+export function itensNoBanco(ind: IndiceConteudo): number {
+  return Object.values(ind.resumo).reduce((s, r) => s + r.itens, 0)
 }
 
 export function useIndice() {

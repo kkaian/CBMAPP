@@ -1,3 +1,4 @@
+import { concurso, concursoDoCodigo, ehCompleto } from './concurso'
 import { diaLocal, inicioSemana, somarDias } from './datas'
 import type { Armadilha, IndiceConteudo, RegistroLeitura, RegistroRedacao, RegistroResposta, RegistroRevisao, RegistroSimulado } from './types'
 
@@ -176,7 +177,9 @@ export const PENALIDADE_META = { dia: 20, semana: 100, trilha: 50, mes: 150 }
 // e os meses a partir de novembro (outubro já estava no fim). Nada antes disso é cobrado.
 // A trilha de revisão passou de mensal a semanal em 4/11/2026 e é cobrada a partir da semana de 2/11.
 export const INICIO_PENALIDADES = { dia: '2026-10-29', semana: '2026-10-26', trilha: '2026-11-02', mes: '2026-11' }
-export const REGRA_XP = 'Questão: certa soma e errada tira o mesmo valor, conforme a confiança: certeza ±10, dúvida ±6, chute ±3; branco +1. Física e Química valem 20% a mais. Item repetido vale metade; no caderno de erros o acerto vale conforme a fase (1/3, 2/3 e cheio na 3ª), e só o avanço de fase aumenta o valor; acertar um item do caderno em qualquer lugar conta como revisita. No caderno de dúvidas, acertar com certeza dá só a diferença para a dúvida (+4), e errar tira o valor normal. Leitura confirmada 10, simulado completo 100 (menores 30), redação corrigida 150. Tudo multiplicado pela sequência do dia: ×0,4 no 1º dia até ×1,0 a partir do 7º. Perder a sequência custa 30 XP por dia dela (máx. 300). Meta não cumprida no prazo: −20 (dia), −100 (7 matérias na semana), −50 (trilha da semana), −150 (cada meta do mês). Coronel aos 50.000 XP.'
+const REGRA_CEBRASPE = 'Questão: certa soma e errada tira o mesmo valor, conforme a confiança: certeza ±10, dúvida ±6, chute ±3; branco +1. Física e Química valem 20% a mais. Item repetido vale metade; no caderno de erros o acerto vale conforme a fase (1/3, 2/3 e cheio na 3ª), e só o avanço de fase aumenta o valor; acertar um item do caderno em qualquer lugar conta como revisita. No caderno de dúvidas, acertar com certeza dá só a diferença para a dúvida (+4), e errar tira o valor normal. Leitura confirmada 10, simulado completo 100 (menores 30), redação corrigida 150. Tudo multiplicado pela sequência do dia: ×0,4 no 1º dia até ×1,0 a partir do 7º. Perder a sequência custa 30 XP por dia dela (máx. 300). Meta não cumprida no prazo: −20 (dia), −100 (7 matérias na semana), −50 (trilha da semana), −150 (cada meta do mês). Coronel aos 50.000 XP.'
+const REGRA_AOCP = 'Questão certa soma conforme a confiança: certeza +10, dúvida +6, chute +3. Errada ou em branco vale 0, porque na AOCP o erro não anula acerto. Questão repetida vale metade; no caderno de erros o acerto vale conforme a fase (1/3, 2/3 e cheio na 3ª). Leitura confirmada 10, simulado completo 100 (menores 30), redação corrigida 150. Tudo multiplicado pela sequência do dia: ×0,4 no 1º dia até ×1,0 a partir do 7º. A sequência conta o estudo nos dois concursos; perdê-la custa 30 XP por dia dela (máx. 300). Enquanto o banco do CBMPE está em produção, meta não cumprida não tira XP. Coronel aos 50.000 XP.'
+export const REGRA_XP = concurso.multipla ? REGRA_AOCP : REGRA_CEBRASPE
 
 export function multiplicadorSequencia(dias: number): number {
   if (dias <= 0) return 0.4
@@ -193,6 +196,7 @@ export interface DadosXp {
   simulados?: RegistroSimulado[]
   redacoes?: RegistroRedacao[]
   metaDiaria?: number
+  todas?: RegistroResposta[] // dos dois concursos: valem para a sequência e a meta diária
 }
 
 export interface ExtratoXp {
@@ -206,7 +210,7 @@ export interface ExtratoXp {
   emRisco: number // quanto se perde se a sequência atual quebrar
 }
 
-export function extratoXp({ respostas, leituras, simulados = [], redacoes = [], metaDiaria = 40 }: DadosXp, hoje = diaLocal()): ExtratoXp {
+export function extratoXp({ respostas, leituras, simulados = [], redacoes = [], metaDiaria = 40, todas = respostas }: DadosXp, hoje = diaLocal()): ExtratoXp {
   const base: Record<string, number> = {}
   const somar = (iso: string, v: number) => { const d = diaLocal(new Date(iso)); base[d] = (base[d] ?? 0) + v }
   // Valor da questão: ± pela confiança (certa soma, errada tira), branco +1.
@@ -221,11 +225,13 @@ export function extratoXp({ respostas, leituras, simulados = [], redacoes = [], 
     estados[r.itemId] = proximoEstado(r, estado)
   }
   for (const l of leiturasValidas(leituras, respostas)) somar(l.criadaEm, XP_BASE.leitura)
-  for (const x of simulados) if (x.status === 'concluido' && x.concluidoEm) somar(x.concluidoEm, x.itens.length >= 120 ? XP_BASE.simuladoCompleto : XP_BASE.simulado)
+  for (const x of simulados) if (x.status === 'concluido' && x.concluidoEm) somar(x.concluidoEm, ehCompleto(x) ? XP_BASE.simuladoCompleto : XP_BASE.simulado)
   for (const x of redacoes) if (!x.excluida && x.npd !== null) somar(x.atualizadaEm ?? x.criadaEm, XP_BASE.redacao)
 
-  const estudo = diasComEstudo(respostas)
-  const penalidadesMetas = penalidadesDeMetas(respostas, simulados, redacoes, metaDiaria, hoje)
+  const estudo = diasComEstudo(todas)
+  // sequência perdida antes de começar neste concurso não tira XP dele
+  const inicio = [...diasComEstudo(respostas)].sort()[0] ?? null
+  const penalidadesMetas = concurso.cobraMetas ? penalidadesDeMetas(respostas, simulados, redacoes, metaDiaria, hoje, todas) : []
   const multa: Record<string, number> = {}
   for (const p of penalidadesMetas) multa[p.dia] = (multa[p.dia] ?? 0) + p.xp
   const dias = [...new Set([...estudo, ...Object.keys(base), ...Object.keys(multa)])].sort()
@@ -239,7 +245,7 @@ export function extratoXp({ respostas, leituras, simulados = [], redacoes = [], 
   for (const d of dias) {
     let ganho = Math.round((base[d] ?? 0) * multiplicadorSequencia(seq[d] ?? 0))
     if (estudo.has(d)) {
-      if (anterior && seq[d] === 1) {
+      if (anterior && seq[d] === 1 && inicio && anterior >= inicio) {
         const p = penalidadeQuebra(seq[anterior])
         penalidades.push({ dia: d, diasPerdidos: seq[anterior], xp: p })
         ganho -= p
@@ -251,7 +257,7 @@ export function extratoXp({ respostas, leituras, simulados = [], redacoes = [], 
     total = Math.max(0, total + ganho)
   }
   // sequência já perdida sem volta: dois ou mais dias seguidos sem estudo antes de hoje
-  if (anterior && anterior < somarDias(hoje, -2) && !estudo.has(hoje)) {
+  if (anterior && inicio && anterior >= inicio && anterior < somarDias(hoje, -2) && !estudo.has(hoje)) {
     const p = penalidadeQuebra(seq[anterior])
     penalidades.push({ dia: hoje, diasPerdidos: seq[anterior], xp: p })
     porDia[hoje] = (porDia[hoje] ?? 0) - p
@@ -260,14 +266,15 @@ export function extratoXp({ respostas, leituras, simulados = [], redacoes = [], 
 
   const atual = calcularStreak(estudo, hoje).dias
   const sequenciaHoje = estudo.has(hoje) ? atual : atual + 1
-  return { total, porDia, penalidades, penalidadesMetas, sequenciaAtual: atual, sequenciaHoje, multiplicadorHoje: multiplicadorSequencia(sequenciaHoje), emRisco: atual ? penalidadeQuebra(atual) : 0 }
+  return { total, porDia, penalidades, penalidadesMetas, sequenciaAtual: atual, sequenciaHoje, multiplicadorHoje: multiplicadorSequencia(sequenciaHoje), emRisco: atual && inicio ? penalidadeQuebra(atual) : 0 }
 }
 
 // Valor de uma resposta antes do multiplicador da sequência, com a explicação de cada parte.
 export function valorResposta(r: RegistroResposta, jaVisto: boolean, estado: EstadoCaderno = FORA_DO_CADERNO) {
   const bonus = BONUS_MATERIA[r.materia] ?? 1
   const textoBonus = bonus !== 1 ? `${r.materia === 'FIS' ? 'Física' : 'Química'} +${Math.round((bonus - 1) * 100)}%` : null
-  const cheio = (r.resposta === 'B' ? XP_BASE.branco : (r.correta === 1 ? 1 : -1) * XP_CONFIANCA[r.confianca ?? 'duvida']) * bonus
+  // AOCP: erro e branco valem 0, como na prova
+  const cheio = concursoDoCodigo(r.topico) === 'cbmpe' && r.correta !== 1 ? 0 : (r.resposta === 'B' ? XP_BASE.branco : (r.correta === 1 ? 1 : -1) * XP_CONFIANCA[r.confianca ?? 'duvida']) * bonus
   const juntar = (...motivos: (string | null)[]) => motivos.filter(Boolean).join(' · ') || null
 
   // Caderno de dúvidas: o acerto já pagou o valor da dúvida, então só falta a diferença; errar tira o valor normal.
@@ -325,7 +332,7 @@ export function xpDaRespostaNova(r: RegistroResposta, historicoDoItem: RegistroR
 }
 
 // Metas vencidas e não cumpridas, desde INICIO_PENALIDADES (o período atual ainda não conta).
-export function penalidadesDeMetas(respostas: RegistroResposta[], simulados: RegistroSimulado[], redacoes: RegistroRedacao[], metaDiaria: number, hoje = diaLocal()) {
+export function penalidadesDeMetas(respostas: RegistroResposta[], simulados: RegistroSimulado[], redacoes: RegistroRedacao[], metaDiaria: number, hoje = diaLocal(), todas = respostas) {
   const saida: ExtratoXp['penalidadesMetas'] = []
   if (!respostas.length) return saida
   const porDia: Record<string, number> = {}
@@ -334,10 +341,10 @@ export function penalidadesDeMetas(respostas: RegistroResposta[], simulados: Reg
   for (const r of respostas) {
     const d = diaLocal(new Date(r.criadaEm))
     if (d < primeiro) primeiro = d
-    porDia[d] = (porDia[d] ?? 0) + 1
     const w = (materiasSemana[inicioSemana(d)] ??= {})
     w[r.materia] = (w[r.materia] ?? 0) + 1
   }
+  for (const r of todas) { const d = diaLocal(new Date(r.criadaEm)); porDia[d] = (porDia[d] ?? 0) + 1 }
   // dia: meta de itens
   for (let d = primeiro < INICIO_PENALIDADES.dia ? INICIO_PENALIDADES.dia : primeiro; d < hoje; d = somarDias(d, 1)) {
     if ((porDia[d] ?? 0) < metaDiaria) saida.push({ dia: d, tipo: 'dia', descricao: `meta de ${metaDiaria} itens em ${d.split('-').reverse().join('/')}`, xp: PENALIDADE_META.dia })
@@ -355,7 +362,7 @@ export function penalidadesDeMetas(respostas: RegistroResposta[], simulados: Reg
   // mês: simulado completo e redação corrigida (penalidade no último dia do mês)
   const mesesFeitos = (datas: string[]) => new Set(datas.map((x) => diaLocal(new Date(x)).slice(0, 7)))
   const metas: [string, Set<string>][] = [
-    ['simulado completo', mesesFeitos(simulados.filter((x) => x.status === 'concluido' && x.itens.length >= 120 && x.concluidoEm).map((x) => x.concluidoEm!))],
+    ['simulado completo', mesesFeitos(simulados.filter((x) => x.status === 'concluido' && ehCompleto(x) && x.concluidoEm).map((x) => x.concluidoEm!))],
     ['redação corrigida', mesesFeitos(redacoes.filter((x) => !x.excluida && x.npd !== null).map((x) => x.criadaEm))],
   ]
   const mesAtual = hoje.slice(0, 7)
@@ -523,7 +530,7 @@ export function metasMensais(respostas: RegistroResposta[], simulados: RegistroS
   const atual = hoje.slice(0, 7)
   const primeiro = respostas.reduce<string | null>((min, r) => (!min || r.criadaEm < min ? r.criadaEm : min), null)
   const inicio = primeiro && mesDe(primeiro) < atual ? mesDe(primeiro) : atual
-  const sims = simulados.filter((x) => x.status === 'concluido' && x.itens.length >= 120 && x.concluidoEm).map((x) => x.concluidoEm!)
+  const sims = simulados.filter((x) => x.status === 'concluido' && ehCompleto(x) && x.concluidoEm).map((x) => x.concluidoEm!)
   const reds = redacoes.filter((x) => !x.excluida && x.npd !== null).map((x) => x.criadaEm)
   return { simulado: metaCumulativa(sims, inicio, atual), redacao: metaCumulativa(reds, inicio, atual) }
 }
@@ -576,6 +583,7 @@ export function montarMissao(
   revisoes: RegistroRevisao[],
   leituras: RegistroLeitura[],
   metaItens: number,
+  todas: RegistroResposta[] = respostas, // a meta diária conta os dois concursos
 ): Missao {
   const hoje = diaLocal()
   const deHoje = respostasDoDia(respostas, hoje)
@@ -634,9 +642,10 @@ export function montarMissao(
     revisaoPendentes: revisoesPendentes(revisoes, hoje).length,
     revisaoFeitas: deHoje.filter((r) => r.modo === 'revisao').length,
     leituraTopico,
-    leituraFeita: !!(leituraHoje && sitLeitura.valida),
+    // sem questões no tópico não há como confirmar com acertos: a leitura do dia basta para a missão
+    leituraFeita: !!(leituraHoje && (sitLeitura.valida || !(ind.resumo[leituraTopico!]?.itens))),
     metaItens,
-    itensHoje: deHoje.length,
+    itensHoje: respostasDoDia(todas, hoje).length,
   }
 }
 

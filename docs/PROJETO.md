@@ -569,3 +569,14 @@ CBMAPP/
 4. **Meta do banco:** ~6.170 itens, como na §5.2.
 5. **Videoaulas:** sim, links sugeridos por tópico na recomendação 🔴.
 6. **TAF, áudio dos resumos e botão "não entendi":** ficam para depois da primeira versão (§4.10).
+
+## 10. CBMPE (23/12/2026)
+O app passou a atender também o CBMPE 2026, cargo Soldado, banca AOCP. A árvore do edital fica em `conteudo/cbmpe/edital.json`; as regras de prova, em `app/src/lib/concurso.ts`; as de produção, em `CLAUDE.md` (seção CBMPE).
+
+| | CBMAL | CBMPE |
+|---|---|---|
+| Prova | 24/01/2027 | 28/02/2027 |
+| Objetiva | 120 itens C/E, erro anula acerto | 60 questões de A a E, erro não desconta |
+| Mínimos | P1 10, P2 21, total 36 | 30% em cada bloco (9, 3 e 6) e no total (18); nenhuma matéria zerada |
+| Matérias | §2.2 | Português 10, Matemática 10, Constitucional 10; Informática, Raciocínio Lógico, Física, Biologia, Atualidades e História de Pernambuco 5 cada |
+| Redação | até 30 linhas, 30 pontos, mínimo 15, NPD | 15 a 20 linhas, 40 pontos, mínimo 12, quatro critérios |

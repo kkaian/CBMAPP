@@ -5,12 +5,25 @@ import { carregarMateria, useAsync, useIndice } from '../lib/conteudo'
 import type { RegistroRedacao, TemaRedacao } from '../lib/types'
 import { useLeituras } from '../lib/useDados'
 import { useLiveQuery } from 'dexie-react-hooks'
+import { concurso, registrosDoConcurso } from '../lib/concurso'
 import { db } from '../lib/db'
 import { TOPICO_DO_ERRO, contarLinhas, errosFrequentes, excluirRedacao, resumoRedacoes } from '../lib/redacao'
 
 const br = (n: number) => n.toFixed(1).replace('.', ',')
 
-const CHECKLIST = [
+const RED = concurso.redacao
+
+const CHECKLIST = RED.porCriterio ? [
+  'A introdução termina com a tese?',
+  'Cada parágrafo de desenvolvimento traz um argumento explicado?',
+  'Está em 3ª pessoa, sem opinião pessoal declarada?',
+  'Os conectivos têm o sentido certo e ligam os parágrafos?',
+  'A conclusão retoma a tese e fecha o texto?',
+  'Nenhum dado, número ou citação inventada?',
+  'Conferi crase, concordância, regência e vírgula entre sujeito e verbo?',
+  'Entre 15 e 20 linhas?',
+  'Nenhuma marca de identificação no texto?',
+] : [
   'Respondi todos os comandos, na ordem e de forma explícita?',
   'Cada parágrafo de desenvolvimento abre sinalizando o comando?',
   'Está em 3ª pessoa, sem opinião pessoal?',
@@ -25,7 +38,7 @@ const CHECKLIST = [
 export default function Redacao() {
   const nav = useNavigate()
   const { dados: ind } = useIndice()
-  const { dados: red } = useAsync(() => carregarMateria('RED'), [])
+  const { dados: red } = useAsync(() => carregarMateria(RED.materia), [])
   const leituras = useLeituras()
   const [aberto, setAberto] = useState<number | null>(null)
   const [nc, setNc] = useState('22')
@@ -33,13 +46,13 @@ export default function Redacao() {
   const [tl, setTl] = useState('28')
   const [params, setParams] = useSearchParams()
   const historico = params.get('aba') === 'historico'
-  const lista = useLiveQuery(() => db.redacoes.orderBy('criadaEm').reverse().toArray(), [])
+  const lista = useLiveQuery(async () => registrosDoConcurso(await db.redacoes.orderBy('criadaEm').reverse().toArray()), [])
 
   if (!ind || !red || !leituras || !lista) return <Carregando />
   const redacoes = lista.filter((r) => !r.excluida)
   const corrigidas = redacoes.filter((r) => r.npd != null)
   const rascunhos = redacoes.filter((r) => r.npd == null)
-  const materia = ind.edital.materias.find((m) => m.codigo === 'RED')
+  const materia = ind.edital.materias.find((m) => m.codigo === RED.materia)
   const temas = red.temas ?? []
   const modelos = red.modelos ?? []
   const repertorio = red.repertorio ?? []
@@ -57,7 +70,7 @@ export default function Redacao() {
 
   return (
     <>
-      <Cabecalho titulo="Redação" sub="Discursiva · até 30 linhas · 30 pontos · mínimo 15" />
+      <Cabecalho titulo="Redação" sub={RED.porCriterio ? 'Dissertação · 15 a 20 linhas · 40 pontos · mínimo 12' : 'Discursiva · até 30 linhas · 30 pontos · mínimo 15'} />
 
       <div className="grid grid-cols-2 gap-2 mb-3">
         <button type="button" onClick={() => setParams({}, { replace: true })}
@@ -69,7 +82,11 @@ export default function Redacao() {
       {historico ? <Historico corrigidas={corrigidas} totalTemas={temas.length} /> : <>
       <Rascunhos rascunhos={rascunhos} />
 
-      <Card>
+      {RED.porCriterio ? <Card className="text-sm">
+        <div className="font-semibold mb-1">Como a AOCP dá a nota</div>
+        {['Tema, informatividade e argumentação', 'Coesão e coerência', 'Estrutura do texto e dos parágrafos', 'Gramática'].map((c) => <div key={c} className="flex justify-between py-0.5"><span>{c}</span><b>10</b></div>)}
+        <div className="text-suave text-[13px] mt-1">Total 40. Com menos de 12, elimina. Diferente do CBMAL, não há comandos nem fórmula de desconto por erro.</div>
+      </Card> : <Card>
         <div className="font-semibold mb-1">Calculadora da nota (fórmula do edital)</div>
         <div className="text-suave text-[13px] mb-2">NPD = NC − 6 × NE ÷ TL</div>
         <div className="grid grid-cols-3 gap-2">
@@ -84,10 +101,11 @@ export default function Redacao() {
           </div>
         ) : <div className="text-suave text-sm mt-2">Preencha NC até 30 e linhas entre 1 e 30.</div>}
         {valido && <div className="text-suave text-xs mt-1">Cada erro está custando {(6 / t).toFixed(2).replace('.', ',')} ponto.</div>}
-      </Card>
+      </Card>}
 
       <Botao onClick={() => nav('/redacao/escrever')} className="mb-2.5">✍️ Corrigir uma redação (IA ou nota manual)</Botao>
 
+      {modelos.length > 0 && <>
       <Secao>Redações-modelo · {modelos.length}</Secao>
       <div className="text-suave text-[13px] mb-2">Textos completos, em 2 desenvolvimentos e um parágrafo final com o comando 3, com o comentário de cada parágrafo: qual comando responde, como o repertório foi amarrado e por que pontua.</div>
       {modelos.map((m) => (
@@ -100,6 +118,8 @@ export default function Redacao() {
           <span className="text-suave">›</span>
         </Card>
       ))}
+
+      </>}
 
       <Secao>Repertório comentado · {repertorio.length}</Secao>
       <div className="text-suave text-[13px] mb-2">Quem é o autor, o contexto da obra, a ideia central, os conceitos e frases prontas por tema.</div>
@@ -123,7 +143,7 @@ export default function Redacao() {
           <span className="text-suave">›</span>
         </Card>
       ))}
-      <Botao variante="secundario" to="/quiz?modo=materia&m=RED&n=10">Treinar técnica · 10 itens C/E</Botao>
+      {red.questoes.length > 0 && <Botao variante="secundario" to={`/quiz?modo=materia&m=${RED.materia}&n=10`}>Treinar técnica · 10 itens</Botao>}
 
       <Secao>Temas · {temas.length}</Secao>
       <Botao onClick={sortear} className="mb-2.5">🎲 Sortear um tema para escrever</Botao>
@@ -165,8 +185,10 @@ function Tema({ tema, aberto, onToggle, modelo, onAbrir }: {
         {aberto && (
           <div className="mt-3 text-[14px]" onClick={(e) => e.stopPropagation()}>
             <TextosMotivadores textos={tema.motivadores} />
+            {tema.comandos.length > 0 && <>
             <div className="text-suave text-xs uppercase tracking-wide mb-1">Comandos</div>
             <ol className="list-decimal pl-5 space-y-1 mb-3">{tema.comandos.map((c) => <li key={c}>{c}</li>)}</ol>
+            </>}
             <div className="text-suave text-xs uppercase tracking-wide mb-1">Ganchos de repertório</div>
             <ul className="list-disc pl-5 space-y-1 text-suave">
               {tema.ganchos.map((g) => <li key={g}>{g.replace(/\[confirme[^\]]*\]/g, '')}{/\[confirme/.test(g) && <span className="text-amarelo"> (confirme o dado atual)</span>}</li>)}
@@ -239,14 +261,15 @@ function Historico({ corrigidas, totalTemas }: { corrigidas: RegistroRedacao[]; 
       <div className="grid grid-cols-3 gap-2 mb-2.5">
         <Card className="!mb-0 text-center"><div className="text-[22px] font-bold">{br(resumo.mediaNpd)}</div><div className="text-suave text-[12px]">média</div></Card>
         <Card className="!mb-0 text-center"><div className="text-[22px] font-bold">{br(resumo.melhor)}</div><div className="text-suave text-[12px]">melhor nota</div></Card>
-        <Card className="!mb-0 text-center"><div className="text-[22px] font-bold">{resumo.acimaDoMinimo}/{resumo.total}</div><div className="text-suave text-[12px]">acima de 15</div></Card>
+        <Card className="!mb-0 text-center"><div className="text-[22px] font-bold">{resumo.acimaDoMinimo}/{resumo.total}</div><div className="text-suave text-[12px]">acima de {RED.minimo}</div></Card>
       </div>
       <EvolucaoNotas corrigidas={corrigidas} />
       <Card className="text-sm">
         <div className="font-semibold mb-1">De onde vem a sua nota</div>
-        <div className="flex justify-between py-0.5"><span>Conteúdo (NC médio)</span><b>{br(resumo.mediaNc)} de 30</b></div>
+        {RED.porCriterio ? criteriosMedios(corrigidas).map((c) => <div key={c.nome} className="flex justify-between gap-2 py-0.5"><span>{c.nome}</span><b className="whitespace-nowrap">{br(c.media)} de 10</b></div>)
+          : <div className="flex justify-between py-0.5"><span>Conteúdo (NC médio)</span><b>{br(resumo.mediaNc)} de 30</b></div>}
         <div className="flex justify-between py-0.5"><span>Erros por redação</span><b>{br(resumo.mediaErros)}</b></div>
-        <div className="flex justify-between py-0.5"><span>Os erros tiram, em média</span><b>{br(resumo.perdaPorErros)} ponto{resumo.perdaPorErros >= 2 ? 's' : ''}</b></div>
+        {!RED.porCriterio && <div className="flex justify-between py-0.5"><span>Os erros tiram, em média</span><b>{br(resumo.perdaPorErros)} ponto{resumo.perdaPorErros >= 2 ? 's' : ''}</b></div>}
         {sim + parcial + superficial + nao > 0 && <div className="flex justify-between gap-2 py-0.5"><span>Comandos atendidos</span><b className="text-right">{sim} sim · {parcial} parcial{superficial > 0 ? ` · ${superficial} superficial` : ''} · {nao} não</b></div>}
         <div className="flex justify-between py-0.5"><span>Temas escritos</span><b>{resumo.temasEscritos} de {totalTemas}</b></div>
       </Card>
@@ -257,12 +280,12 @@ function Historico({ corrigidas, totalTemas }: { corrigidas: RegistroRedacao[]; 
           <div className="min-w-0">
             <div className="font-semibold leading-snug">{r.tema || 'Sem tema'}</div>
             <div className="text-suave text-[13px]">{new Date(r.criadaEm).toLocaleDateString('pt-BR')} · {r.origem === 'ia' ? 'IA' : 'nota manual'} · {contarLinhas(r.texto)} linhas</div>
-            <div className="text-suave text-[13px]">NC {br(r.nc ?? 0)} · {r.ne ?? 0} {r.ne === 1 ? 'erro' : 'erros'}{r.avaliacao?.fugaAoTema ? ' · fuga ao tema' : ''}</div>
+            <div className="text-suave text-[13px]">{RED.porCriterio ? '' : `NC ${br(r.nc ?? 0)} · `}{r.ne ?? 0} {r.ne === 1 ? 'erro' : 'erros'}{r.avaliacao?.fugaAoTema ? ' · fuga ao tema' : ''}</div>
             <div className="text-azul text-[12px] mt-0.5">{r.origem === 'ia' ? 'Ver correção ›' : 'Ver nota e texto ›'}</div>
           </div>
           <div className="text-right shrink-0">
-            <div className={`text-xl font-bold ${r.npd! >= 15 ? 'text-verde' : 'text-destaque'}`}>{br(r.npd!)}</div>
-            <div className="text-suave text-[11px]">{r.npd! >= 15 ? 'acima do mínimo' : 'abaixo'}</div>
+            <div className={`text-xl font-bold ${r.npd! >= RED.minimo ? 'text-verde' : 'text-destaque'}`}>{br(r.npd!)}</div>
+            <div className="text-suave text-[11px]">{r.npd! >= RED.minimo ? 'acima do mínimo' : 'abaixo'}</div>
           </div>
         </Card>
       ))}
@@ -291,16 +314,22 @@ export function ErrosParaRevisar({ redacoes, titulo }: { redacoes: RegistroRedac
   )
 }
 
+function criteriosMedios(corrigidas: RegistroRedacao[]) {
+  const conta = new Map<string, number[]>()
+  for (const r of corrigidas) for (const c of r.avaliacao?.criterios ?? []) conta.set(c.nome, [...(conta.get(c.nome) ?? []), c.nota])
+  return [...conta.entries()].map(([nome, v]) => ({ nome, media: v.reduce((s, x) => s + x, 0) / v.length }))
+}
+
 function EvolucaoNotas({ corrigidas }: { corrigidas: RegistroRedacao[] }) {
   const notas = corrigidas.slice(0, 12).reverse()
   if (notas.length < 2) return null
   return (
     <Card>
-      <div className="flex justify-between text-xs text-suave mb-1"><span>NPD das últimas {notas.length}</span><span>tracejado = mínimo (15)</span></div>
+      <div className="flex justify-between text-xs text-suave mb-1"><span>{RED.porCriterio ? 'Nota' : 'NPD'} das últimas {notas.length}</span><span>tracejado = mínimo ({RED.minimo})</span></div>
       <svg viewBox="0 0 100 100" preserveAspectRatio="none" className="w-full h-20">
-        <line x1="0" x2="100" y1={100 - (15 / 30) * 100} y2={100 - (15 / 30) * 100} stroke="#9aa1ae" strokeDasharray="2 2" strokeWidth="0.6" vectorEffect="non-scaling-stroke" />
+        <line x1="0" x2="100" y1={100 - (RED.minimo / RED.max) * 100} y2={100 - (RED.minimo / RED.max) * 100} stroke="#9aa1ae" strokeDasharray="2 2" strokeWidth="0.6" vectorEffect="non-scaling-stroke" />
         <polyline fill="none" stroke="#e5484d" strokeWidth="2" vectorEffect="non-scaling-stroke"
-          points={notas.map((r, i) => `${(i / (notas.length - 1)) * 100},${100 - (Math.min(30, r.npd!) / 30) * 100}`).join(' ')} />
+          points={notas.map((r, i) => `${(i / (notas.length - 1)) * 100},${100 - (Math.min(RED.max, r.npd!) / RED.max) * 100}`).join(' ')} />
       </svg>
       <div className="flex justify-end text-[12px] text-suave mt-1"><span>última <b className="text-texto">{br(notas[notas.length - 1].npd!)}</b></span></div>
     </Card>

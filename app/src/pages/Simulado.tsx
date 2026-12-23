@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
+import { Alternativas } from '../components/Alternativas'
 import { Rico } from '../components/Rico'
 import { Barra, Botao, Card, Carregando, Pill } from '../components/ui'
 import { carregarMateria, materiaDoTopico, questoesPorId } from '../lib/conteudo'
@@ -124,7 +125,7 @@ function Prova({ inicial, questoes, grupos, onEntregue }: {
       const atual = s.respostas[q.id]
       return { ...s, respostas: { ...s.respostas, [q.id]: { r, c: r === 'B' ? null : atual?.c ?? null } } }
     })
-    // Certo ou Errado espera a segurança; o branco não tem o que marcar
+    // a resposta espera a segurança; o branco não tem o que marcar
     if (r === 'B') avancar()
   }
 
@@ -183,11 +184,18 @@ function Prova({ inicial, questoes, grupos, onEntregue }: {
         <Rico texto={q.enunciado} />
       </Card>
 
-      <div className="grid grid-cols-3 gap-2 mt-3">
-        <button onClick={() => marcar('C')} className={`py-3.5 rounded-xl border-2 font-bold ${marcada === 'C' ? 'border-verde bg-[#173324]' : 'border-linha bg-card'}`}>CERTO</button>
-        <button onClick={() => marcar('E')} className={`py-3.5 rounded-xl border-2 font-bold ${marcada === 'E' ? 'border-destaque bg-[#3a1d20]' : 'border-linha bg-card'}`}>ERRADO</button>
-        <button onClick={() => marcar('B')} className={`py-3.5 rounded-xl border-2 font-bold ${marcada === 'B' ? 'border-azul bg-[#1b2740]' : 'border-linha bg-card'}`}>Branco</button>
-      </div>
+      {q.alternativas ? (
+        <div className="mt-3">
+          <Alternativas q={q} marcada={marcada} onMarcar={marcar} />
+          <button onClick={() => marcar('B')} className={`w-full mt-2 py-3 rounded-xl border-2 font-bold ${marcada === 'B' ? 'border-azul bg-[#1b2740]' : 'border-linha bg-card'}`}>Deixar em branco</button>
+        </div>
+      ) : (
+        <div className="grid grid-cols-3 gap-2 mt-3">
+          <button onClick={() => marcar('C')} className={`py-3.5 rounded-xl border-2 font-bold ${marcada === 'C' ? 'border-verde bg-[#173324]' : 'border-linha bg-card'}`}>CERTO</button>
+          <button onClick={() => marcar('E')} className={`py-3.5 rounded-xl border-2 font-bold ${marcada === 'E' ? 'border-destaque bg-[#3a1d20]' : 'border-linha bg-card'}`}>ERRADO</button>
+          <button onClick={() => marcar('B')} className={`py-3.5 rounded-xl border-2 font-bold ${marcada === 'B' ? 'border-azul bg-[#1b2740]' : 'border-linha bg-card'}`}>Branco</button>
+        </div>
+      )}
       <div className="text-suave text-[12px] mt-3 mb-1.5">Sua segurança: ao marcar, passa para o próximo item</div>
       <div className="grid grid-cols-3 gap-2">
         {CONFIANCAS.map((c) => (
@@ -216,16 +224,16 @@ function Prova({ inicial, questoes, grupos, onEntregue }: {
             {questoes.map((x, i) => {
               const r = sim.respostas[x.id]
               const v = r?.r ?? null
-              const cor = v === 'C' ? 'bg-[#173324] text-[#6fdc98]' : v === 'E' ? 'bg-[#3a1d20] text-[#ff8a8d]' : v === 'B' ? 'bg-[#1b2740] text-[#8ab4ff]' : 'bg-card2 text-suave'
+              const cor = v === 'C' ? 'bg-[#173324] text-[#6fdc98]' : v === 'E' ? 'bg-[#3a1d20] text-[#ff8a8d]' : v === 'B' ? 'bg-[#1b2740] text-[#8ab4ff]' : v ? 'bg-[#173324] text-[#6fdc98]' : 'bg-card2 text-suave'
               return (
                 <button key={x.id} onClick={() => ir(i)}
                   className={`h-9 rounded-lg text-[11px] font-semibold ${cor} ${i === sim.atual ? 'ring-2 ring-texto' : ''}`}>
-                  {i + 1}{v && v !== 'B' ? v : ''}
+                  {i + 1}{v && v !== 'B' ? v.toUpperCase() : ''}
                 </button>
               )
             })}
           </div>
-          <div className="text-suave text-[11px] mt-2">Verde = Certo · vermelho = Errado · azul = branco marcado · cinza = não respondido</div>
+          <div className="text-suave text-[11px] mt-2">{q.alternativas ? 'Verde = respondido · azul = branco marcado · cinza = não respondido' : 'Verde = Certo · vermelho = Errado · azul = branco marcado · cinza = não respondido'}</div>
           <div className="mt-3"><Botao onClick={pedirEntrega}>Entregar simulado</Botao></div>
         </Card>
       )}

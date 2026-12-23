@@ -1,14 +1,16 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
+import { Alternativas, LETRAS, rotuloResposta } from '../components/Alternativas'
 import { Rico } from '../components/Rico'
 import { Barra, Botao, Card, Carregando, Pill } from '../components/ui'
+import { concurso } from '../lib/concurso'
 import { carregarMateria, materiaDoTopico } from '../lib/conteudo'
 import { gravarConfig, lerConfig } from '../lib/db'
 import { db } from '../lib/db'
 import { INTERVALOS, registrarResposta } from '../lib/estudo'
 import { estaNoCaderno, xpDaRespostaNova } from '../lib/stats'
 import { itensDaMateria, itensDaTrilha, itensDeDuvidas, itensDeRevisao, itensDoTopico, itensRelampago } from '../lib/selecao'
-import type { Confianca, Grupo, ModoEstudo, Questao, RegistroResposta, RegistroRevisao, Resposta } from '../lib/types'
+import type { Confianca, Grupo, ModoEstudo, Questao, RegistroResposta, RegistroRevisao, Letra, Resposta } from '../lib/types'
 
 const CONFIANCAS: { id: Confianca; rotulo: string; tecla: string }[] = [
   { id: 'certeza', rotulo: '✅ Certeza', tecla: '1' },
@@ -103,13 +105,18 @@ export default function Quiz() {
       if (registro) { if (k === 'enter' || k === ' ') { e.preventDefault(); proximo() } return }
       const c = CONFIANCAS.find((x) => x.tecla === k)
       if (c) setConfianca(c.id)
+      if (q?.alternativas) {
+        if (LETRAS.includes(k as Letra)) void responder(k as Letra)
+        if (k === '0') void responder('B')
+        return
+      }
       if (k === 'c') void responder('C')
       if (k === 'e') void responder('E')
       if (k === 'b') void responder('B')
     }
     window.addEventListener('keydown', tecla)
     return () => window.removeEventListener('keydown', tecla)
-  }, [registro, responder, proximo])
+  }, [registro, responder, proximo, q])
 
   async function reportar() {
     if (!q) return
@@ -170,28 +177,36 @@ export default function Quiz() {
             ))}
           </div>
           <div className="text-suave text-[13px] mb-1.5">2. Sua resposta{!confianca && <span> (escolha a confiança primeiro)</span>}</div>
-          <div className="grid grid-cols-3 gap-2">
-            <button disabled={!confianca} onClick={() => responder('C')} className="py-3.5 rounded-xl border-2 border-verde bg-card font-bold disabled:opacity-35">CERTO</button>
-            <button disabled={!confianca} onClick={() => responder('E')} className="py-3.5 rounded-xl border-2 border-destaque bg-card font-bold disabled:opacity-35">ERRADO</button>
-            <button onClick={() => responder('B')} className="py-3.5 rounded-xl border-2 border-linha bg-card font-bold">Branco</button>
-          </div>
-          <div className="hidden md:block text-center text-xs text-suave mt-3">Atalhos: 1/2/3 confiança · C, E ou B para responder · Enter para avançar</div>
+          {q.alternativas ? (
+            <>
+              <Alternativas q={q} marcada={null} desativado={!confianca} onMarcar={(l) => void responder(l)} />
+              <button onClick={() => responder('B')} className="w-full mt-2 py-3 rounded-xl border-2 border-linha bg-card font-bold">Deixar em branco</button>
+            </>
+          ) : (
+            <div className="grid grid-cols-3 gap-2">
+              <button disabled={!confianca} onClick={() => responder('C')} className="py-3.5 rounded-xl border-2 border-verde bg-card font-bold disabled:opacity-35">CERTO</button>
+              <button disabled={!confianca} onClick={() => responder('E')} className="py-3.5 rounded-xl border-2 border-destaque bg-card font-bold disabled:opacity-35">ERRADO</button>
+              <button onClick={() => responder('B')} className="py-3.5 rounded-xl border-2 border-linha bg-card font-bold">Branco</button>
+            </div>
+          )}
+          <div className="hidden md:block text-center text-xs text-suave mt-3">{q.alternativas ? 'Atalhos: 1/2/3 confiança · A a E para responder · 0 em branco · Enter para avançar' : 'Atalhos: 1/2/3 confiança · C, E ou B para responder · Enter para avançar'}</div>
         </>
       )}
 
       {registro && (
         <>
+          <Alternativas q={q} marcada={registro.resposta} gabarito />
           <Card className={`mt-3 border ${registro.correta === null ? 'border-linha' : acertou ? 'border-verde/50' : 'border-destaque/50'}`}>
             {registro.correta === null
               ? <b>Em branco (0)</b>
-              : acertou ? <b className="text-verde">✔ Acertou (+1)</b> : <b className="text-destaque">✘ Errou (−1)</b>}
-            <span className="text-suave text-sm"> · gabarito: {q.gabarito === 'C' ? 'CERTO' : 'ERRADO'}</span>
+              : acertou ? <b className="text-verde">✔ Acertou (+1)</b> : <b className="text-destaque">✘ Errou ({concurso.erroAnula ? '−1' : '0'})</b>}
+            <span className="text-suave text-sm"> · gabarito: {rotuloResposta(q.gabarito)}</span>
             {xpItem && <SeloXp x={xpItem} />}
             {(registro.correta !== 1 || registro.confianca === 'chute') && <div className="text-suave text-[13px] mt-1">Foi para o caderno de erros (volta amanhã).</div>}
             {avisoCaderno && <div className="text-suave text-[13px] mt-1">{avisoCaderno}</div>}
             {modo === 'duvidas' && acertou && registro.confianca === 'certeza' && <div className="text-suave text-[13px] mt-1">Virou certeza: saiu do caderno de dúvidas.</div>}
             {modo === 'duvidas' && acertou && registro.confianca === 'duvida' && <div className="text-suave text-[13px] mt-1">Ainda na dúvida: continua no caderno de dúvidas.</div>}
-            {registro.correta === 0 && registro.confianca === 'certeza' && <div className="text-amarelo text-[13px] mt-1">⚠️ Errou com certeza: esse é o tipo de erro que mais custa na prova.</div>}
+            {registro.correta === 0 && registro.confianca === 'certeza' && <div className="text-amarelo text-[13px] mt-1">⚠️ Errou com certeza: {concurso.erroAnula ? 'esse é o tipo de erro que mais custa na prova.' : 'você acha que sabe este assunto, então revise antes de seguir.'}</div>}
           </Card>
           <Card>
             <div className="font-semibold mb-1">Comentário</div>
@@ -238,7 +253,7 @@ function Resultado({ feitos, xp, onSair }: { feitos: RegistroResposta[]; xp: num
   const acertos = feitos.filter((r) => r.correta === 1).length
   const erros = feitos.filter((r) => r.correta === 0).length
   const brancos = feitos.filter((r) => r.correta === null).length
-  const liquida = acertos - erros
+  const liquida = concurso.erroAnula ? acertos - erros : acertos
   const errosCerteza = feitos.filter((r) => r.correta === 0 && r.confianca === 'certeza').length
   const chutes = feitos.filter((r) => r.confianca === 'chute' && r.correta !== null)
   return (
@@ -250,7 +265,7 @@ function Resultado({ feitos, xp, onSair }: { feitos: RegistroResposta[]; xp: num
         <Card className="!mb-0 text-center"><div className="text-2xl font-bold">{brancos}</div><div className="text-suave text-xs">brancos</div></Card>
       </div>
       <Card>
-        <div className="flex justify-between"><span>Nota Cebraspe (certos − errados)</span><b className={liquida >= 0 ? 'text-verde' : 'text-destaque'}>{liquida > 0 ? '+' : ''}{liquida}</b></div>
+        <div className="flex justify-between"><span>{concurso.erroAnula ? 'Nota Cebraspe (certos − errados)' : 'Pontos (erro não desconta)'}</span><b className={liquida >= 0 ? 'text-verde' : 'text-destaque'}>{liquida > 0 && concurso.erroAnula ? '+' : ''}{liquida}</b></div>
         <div className="flex justify-between text-sm text-suave mt-1"><span>Acerto entre os respondidos</span><span>{acertos + erros ? Math.round((acertos / (acertos + erros)) * 100) : 0}%</span></div>
         <div className="flex justify-between text-sm mt-1"><span>XP nesta sessão</span><b className={xp >= 0 ? 'text-verde' : 'text-destaque'}>{xp > 0 ? '+' : ''}{(Math.round(xp * 10) / 10).toLocaleString('pt-BR')}</b></div>
         {chutes.length > 0 && <div className="flex justify-between text-sm text-suave mt-1"><span>Chutes certos</span><span>{chutes.filter((r) => r.correta === 1).length} de {chutes.length}</span></div>}

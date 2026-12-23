@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Card, Carregando, Pill, Secao, StatusPill, pct } from '../components/ui'
+import { concurso } from '../lib/concurso'
 import { useIndice } from '../lib/conteudo'
 import {
   ARMADILHA_ROTULO, MIN_RESPOSTAS, armadilhasMaisErradas, chutesPorMateria, diagnosticoPorTopico,
@@ -42,7 +43,8 @@ export default function Desempenho() {
       <h2 className="text-[22px] font-bold mb-3">Desempenho</h2>
       <div className="grid grid-cols-2 gap-2">
         <Card className="!mb-0"><div className="text-suave text-sm">Acerto geral</div><div className="text-[28px] font-bold">{pct(acertoGeral)}</div><div className="text-suave text-xs">{julgadas.length} itens julgados</div></Card>
-        <Card className="!mb-0"><div className="text-suave text-sm">Nota líquida</div><div className="text-[28px] font-bold">{liquida >= 0 ? '+' : ''}{liquida.toFixed(2).replace('.', ',')}</div><div className="text-suave text-xs">(certos − errados) ÷ feitos</div></Card>
+        {concurso.erroAnula ? <Card className="!mb-0"><div className="text-suave text-sm">Nota líquida</div><div className="text-[28px] font-bold">{liquida >= 0 ? '+' : ''}{liquida.toFixed(2).replace('.', ',')}</div><div className="text-suave text-xs">(certos − errados) ÷ feitos</div></Card>
+          : <Card className="!mb-0"><div className="text-suave text-sm">Aproveitamento</div><div className="text-[28px] font-bold">{pct(respostas.filter((r) => r.correta === 1).length / respostas.length)}</div><div className="text-suave text-xs">acertos ÷ feitos, com brancos · mínimo 30%</div></Card>}
       </div>
 
       <div className="flex gap-1.5 overflow-x-auto mt-4 -mx-4 px-4">
@@ -78,18 +80,18 @@ export default function Desempenho() {
             <span className="text-right">
               {c.total < 10
                 ? <span className="text-suave">{c.total} chutes (mín. 10)</span>
-                : <>acertam <b>{pct(c.acerto)}</b> <Pill cor={c.acerto > 0.5 ? 'green' : 'red'}>{c.acerto > 0.5 ? 'arrisque' : 'deixe em branco'}</Pill></>}
+                : !concurso.erroAnula ? <>acertam <b>{pct(c.acerto)}</b></> : <>acertam <b>{pct(c.acerto)}</b> <Pill cor={c.acerto > 0.5 ? 'green' : 'red'}>{c.acerto > 0.5 ? 'arrisque' : 'deixe em branco'}</Pill></>}
             </span>
           </div>
         ))}
-        <div className="text-suave text-xs mt-2">No Cebraspe um chute só compensa com mais de 50% de acerto (valor esperado = 2p − 1).</div>
+        <div className="text-suave text-xs mt-2">{concurso.erroAnula ? 'No Cebraspe um chute só compensa com mais de 50% de acerto (valor esperado = 2p − 1).' : 'Na AOCP, sim, sempre: o erro não desconta. Não deixe nenhuma questão em branco.'}</div>
       </Card>
 
       <Secao>Excesso de confiança · 7 dias</Secao>
       <Card className="text-sm">
         {excesso.length === 0
           ? <span className="text-suave">Nenhum erro marcado como certeza nos últimos 7 dias. 👌</span>
-          : <>⚠️ <b>{excesso.length}</b> {excesso.length === 1 ? 'item marcado' : 'itens marcados'} como <b>certeza</b> e errados. Na prova, são os que tiram ponto sem você perceber. Eles já estão no <Link to="/erros" className="text-azul">caderno de erros ›</Link></>}
+          : <>⚠️ <b>{excesso.length}</b> {excesso.length === 1 ? 'item marcado' : 'itens marcados'} como <b>certeza</b> e errados. {concurso.erroAnula ? 'Na prova, são os que tiram ponto sem você perceber.' : 'São assuntos que você acha que sabe.'} Eles já estão no <Link to="/erros" className="text-azul">caderno de erros ›</Link></>}
       </Card>
 
       {armadilhas.length > 0 && (

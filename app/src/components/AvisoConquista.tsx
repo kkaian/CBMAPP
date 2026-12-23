@@ -1,10 +1,12 @@
-import { useLiveQuery } from 'dexie-react-hooks'
 import { useEffect, useState } from 'react'
 import { calcularConquistas } from '../lib/conquistas'
 import { useIndice } from '../lib/conteudo'
-import { db, gravarConfig, lerConfig } from '../lib/db'
+import { concurso } from '../lib/concurso'
+import { gravarConfig, lerConfig } from '../lib/db'
 import { ouvirSync } from '../lib/sync'
-import { useLeituras, useMetaDiaria, useRespostas, useRevisoes } from '../lib/useDados'
+import { useLeituras, useMetaDiaria, useRedacoes, useRespostas, useRevisoes, useSimuladosConcluidos, useTodasRespostas } from '../lib/useDados'
+
+const CHAVE_VISTAS = concurso.id === 'cbmal' ? 'conquistas.vistas' : `conquistas.vistas.${concurso.id}`
 
 interface Nova { icone: string; nome: string; grupo: string }
 
@@ -19,8 +21,9 @@ export default function AvisoConquista({ abrirPerfil }: { abrirPerfil: () => voi
   const leituras = useLeituras()
   const revisoes = useRevisoes()
   const meta = useMetaDiaria()
-  const simulados = useLiveQuery(() => db.simulados.where('status').equals('concluido').toArray(), [])
-  const redacoes = useLiveQuery(() => db.redacoes.toArray(), [])
+  const simulados = useSimuladosConcluidos()
+  const todas = useTodasRespostas()
+  const redacoes = useRedacoes()
   const [sincronizado, setSincronizado] = useState(false)
   const [fila, setFila] = useState<Nova[]>([])
 
@@ -29,21 +32,21 @@ export default function AvisoConquista({ abrirPerfil }: { abrirPerfil: () => voi
   }), [])
 
   useEffect(() => {
-    if (!sincronizado || !ind || !respostas || !leituras || !revisoes || !simulados || !redacoes) return
+    if (!sincronizado || !ind || !respostas || !leituras || !revisoes || !simulados || !redacoes || !todas) return
     const timer = setTimeout(() => {
       void (async () => {
-        const atuais = calcularConquistas({ ind, respostas, leituras, revisoes, simulados, redacoes, metaDiaria: meta })
+        const atuais = calcularConquistas({ ind, respostas, leituras, revisoes, simulados, redacoes, metaDiaria: meta, todas })
           .flatMap((g) => g.itens.filter((c) => c.ok).map((c) => ({ icone: c.icone, nome: c.nome, grupo: g.titulo })))
-        const vistas = await lerConfig<string[] | null>('conquistas.vistas', null)
-        if (vistas === null) { await gravarConfig('conquistas.vistas', atuais.map((c) => c.nome)); return }
+        const vistas = await lerConfig<string[] | null>(CHAVE_VISTAS, null)
+        if (vistas === null) { await gravarConfig(CHAVE_VISTAS, atuais.map((c) => c.nome)); return }
         const novas = atuais.filter((c) => !vistas.includes(c.nome))
         if (!novas.length) return
-        await gravarConfig('conquistas.vistas', [...vistas, ...novas.map((c) => c.nome)])
+        await gravarConfig(CHAVE_VISTAS, [...vistas, ...novas.map((c) => c.nome)])
         setFila((f) => [...f, ...novas.filter((n) => !f.some((x) => x.nome === n.nome))])
       })()
     }, 1500)
     return () => clearTimeout(timer)
-  }, [sincronizado, ind, respostas, leituras, revisoes, simulados, redacoes, meta])
+  }, [sincronizado, ind, respostas, leituras, revisoes, simulados, redacoes, meta, todas])
 
   const atual = fila[0]
   if (!atual) return null

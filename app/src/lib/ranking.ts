@@ -1,4 +1,5 @@
 import { calcularConquistas } from './conquistas'
+import { concurso, doConcurso, ehCompleto, registrosDoConcurso } from './concurso'
 import { carregarIndice } from './conteudo'
 import { diaLocal, inicioSemana } from './datas'
 import { db, gravarConfig, lerConfig } from './db'
@@ -9,6 +10,7 @@ import { supabase } from './supabase'
 // Só números agregados: nada de respostas item a item.
 export interface ResumoPublico {
   versao: 1
+  semana?: string // segunda-feira da semana de xpSemana (resumos antigos não têm)
   xp: number
   xpSemana: number
   patente: string
@@ -26,6 +28,15 @@ export interface ResumoPublico {
   ultimaAtividade: string | null
 }
 
+// Na tabela há uma linha por pessoa: o resumo do CBMAL na raiz (como sempre foi) e o do CBMPE dentro de "cbmpe".
+type DadosRanking = ResumoPublico & { cbmpe?: ResumoPublico }
+
+const VAZIO: ResumoPublico = {
+  versao: 1, xp: 0, xpSemana: 0, patente: 'Soldado', nivel: 0, streak: 0, diasEstudo: 0, itens: 0, itensSemana: 0, acertoSemana: null,
+  materias: [], conquistas: [], totalConquistas: 0, simulados: { feitos: 0, melhorCompleto: null, ultimo: null }, ultimaAtividade: null,
+}
+const CHAVE_ENVIADO = concurso.id === 'cbmal' ? 'ranking.enviado' : `ranking.enviado.${concurso.id}`
+
 export interface LinhaRanking {
   userId: string
   usuario: string
@@ -36,34 +47,36 @@ export interface LinhaRanking {
 
 export async function montarResumo(): Promise<ResumoPublico> {
   const ind = await carregarIndice()
-  const respostas = await db.respostas.orderBy('criadaEm').toArray()
-  const leituras = await db.leituras.toArray()
-  const revisoes = await db.revisoes.toArray()
-  const simulados = (await db.simulados.where('status').equals('concluido').toArray())
+  const todas = await db.respostas.orderBy('criadaEm').toArray()
+  const respostas = doConcurso(todas)
+  const leituras = doConcurso(await db.leituras.toArray())
+  const revisoes = doConcurso(await db.revisoes.toArray())
+  const simulados = registrosDoConcurso(await db.simulados.where('status').equals('concluido').toArray())
     .sort((a, b) => (a.concluidoEm ?? '').localeCompare(b.concluidoEm ?? ''))
 
   const semana = inicioSemana(diaLocal())
   const daSemana = <T extends { criadaEm: string }>(xs: T[]) => xs.filter((x) => diaLocal(new Date(x.criadaEm)) >= semana)
   const respSemana = daSemana(respostas)
   const julgadasSemana = respSemana.filter((r) => r.correta !== null)
-  const redacoes = await db.redacoes.toArray()
+  const redacoes = registrosDoConcurso(await db.redacoes.toArray())
   const metaDiaria = await lerConfig<number>('metaDiaria', 40)
-  const extrato = extratoXp({ respostas, leituras, simulados, redacoes, metaDiaria })
+  const extrato = extratoXp({ respostas, leituras, simulados, redacoes, metaDiaria, todas })
   const xp = extrato.total
   const p = patente(xp)
   const diag = diagnosticoPorMateria(respostas)
-  const conquistas = calcularConquistas({ ind, respostas, leituras, revisoes, simulados, redacoes, metaDiaria }).flatMap((g) => g.itens)
-  const completos = simulados.filter((s) => s.itens.length >= 120 && s.resumo)
+  const conquistas = calcularConquistas({ ind, respostas, leituras, revisoes, simulados, redacoes, metaDiaria, todas }).flatMap((g) => g.itens)
+  const completos = simulados.filter((s) => ehCompleto(s) && s.resumo)
   const ultimo = simulados[simulados.length - 1]
 
   return {
     versao: 1,
+    semana,
     xp,
     xpSemana: Math.max(0, xpDesde(extrato, semana)),
     patente: p.nome,
     nivel: p.nivel,
     condecoracoes: condecoracoes(xp).obtidas.length,
-    streak: calcularStreak(diasComEstudo(respostas)).dias,
+    streak: calcularStreak(diasComEstudo(todas)).dias,
     diasEstudo: diasComEstudo(respostas).size,
     itens: respostas.length,
     itensSemana: respSemana.length,
@@ -88,7 +101,7 @@ export async function lerVisivel(): Promise<boolean> {
 
 export async function definirVisivel(v: boolean) {
   await gravarConfig('ranking.visivel', v)
-  await gravarConfig('ranking.enviado', null) // força reenviar
+  await gravarConfig(CHAVE_ENVIADO, null) // força reenviar
   await publicarResumo()
 }
 
@@ -98,18 +111,29 @@ export async function publicarResumo() {
   const dados = await montarResumo()
   const visivel = await lerVisivel()
   const assinatura = JSON.stringify({ dados, visivel })
-  if ((await lerConfig<string | null>('ranking.enviado', null)) === assinatura) return
-  const { error } = await supabase.from('ranking').upsert({ dados, visivel }, { onConflict: 'user_id' })
+  if ((await lerConfig<string | null>(CHAVE_ENVIADO, null)) === assinatura) return
+  // junta com o resumo do outro concurso, que já está na linha
+  const { data: sessao } = await supabase.auth.getSession()
+  const { data: linha, error: erroLer } = await supabase.from('ranking').select('dados').eq('user_id', sessao.session?.user.id ?? '').maybeSingle()
+  if (erroLer) throw erroLer
+  const anterior = (linha?.dados as DadosRanking | undefined) ?? null
+  const juntos: DadosRanking = concurso.id === 'cbmal'
+    ? { ...dados, ...(anterior?.cbmpe ? { cbmpe: anterior.cbmpe } : {}) }
+    : { ...(anterior ?? VAZIO), cbmpe: dados }
+  const { error } = await supabase.from('ranking').upsert({ dados: juntos, visivel }, { onConflict: 'user_id' })
   if (error) throw error
-  await gravarConfig('ranking.enviado', assinatura)
+  await gravarConfig(CHAVE_ENVIADO, assinatura)
 }
 
 export async function buscarRanking(): Promise<LinhaRanking[]> {
   if (!supabase) return []
   const { data, error } = await supabase.from('ranking').select('user_id, usuario, visivel, dados, atualizado_em')
   if (error) throw error
-  return (data ?? []).map((l) => ({
-    userId: l.user_id as string, usuario: l.usuario as string, visivel: l.visivel as boolean,
-    dados: l.dados as ResumoPublico, atualizadoEm: l.atualizado_em as string,
-  }))
+  // cada concurso tem o seu ranking; quem não estuda por ele fica de fora
+  return (data ?? []).flatMap((l) => {
+    const todos = l.dados as DadosRanking
+    const dados = concurso.id === 'cbmal' ? todos : todos.cbmpe
+    if (!dados || (todos.cbmpe && !dados.itens && concurso.id === 'cbmal')) return []
+    return [{ userId: l.user_id as string, usuario: l.usuario as string, visivel: l.visivel as boolean, dados, atualizadoEm: l.atualizado_em as string }]
+  })
 }

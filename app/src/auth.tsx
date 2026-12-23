@@ -1,5 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
 import type { Session } from '@supabase/supabase-js'
+import { esquecerConcurso, guardarPrincipal, lerPrincipal, principalPendente, receberPrincipal, type ConcursoId } from './lib/concurso'
 import { emailInterno, modoLocal, nomeDeUsuario, supabase } from './lib/supabase'
 import { definirAprovado, limparDadosLocais, sincronizar } from './lib/sync'
 
@@ -14,9 +15,30 @@ interface Auth {
   usuario: string
   perfil: Perfil | null
   entrar: (usuario: string, senha: string) => Promise<string | null>
-  cadastrar: (usuario: string, senha: string, codigo: string) => Promise<string | null>
+  cadastrar: (usuario: string, senha: string, codigo: string, principal: ConcursoId) => Promise<string | null>
+  definirPrincipal: (id: ConcursoId) => Promise<void>
   sair: () => Promise<void>
   recarregarPerfil: () => Promise<void>
+}
+
+// O concurso principal fica nos metadados da conta, para valer em todos os aparelhos.
+// Escolha feita sem internet fica pendente e sobe na próxima abertura.
+async function enviarPrincipal(id: ConcursoId) {
+  guardarPrincipal(id, !!supabase)
+  if (!supabase) return
+  try {
+    const { error } = await supabase.auth.updateUser({ data: { concurso_principal: id } })
+    if (!error) guardarPrincipal(id, false)
+  } catch { /* sem internet: continua pendente */ }
+}
+
+// Abre o app no principal da conta. Devolve true se a página vai recarregar.
+function aplicarPrincipal(s: Session | null): boolean {
+  if (!s) return false
+  if (principalPendente()) { void enviarPrincipal(lerPrincipal()); return false }
+  if (!receberPrincipal(s.user.user_metadata?.concurso_principal)) return false
+  window.location.reload()
+  return true
 }
 
 const Ctx = createContext<Auth | null>(null)
@@ -57,6 +79,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (!supabase) return
     definirAprovado(perfilSalvo()?.status === 'aprovado')
     supabase.auth.getSession().then(async ({ data }) => {
+      if (aplicarPrincipal(data.session)) return
       setSessao(data.session)
       await carregarPerfil(data.session)
       setPronto(true)
@@ -75,20 +98,23 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     perfil,
     async entrar(usuario, senha) {
       if (!supabase) return null
-      const { error } = await supabase.auth.signInWithPassword({ email: emailInterno(usuario), password: senha })
+      const { data, error } = await supabase.auth.signInWithPassword({ email: emailInterno(usuario), password: senha })
+      if (!error) aplicarPrincipal(data.session)
       return error ? traduzir(error.message) : null
     },
-    async cadastrar(usuario, senha, codigo) {
+    async cadastrar(usuario, senha, codigo, principal) {
       if (!supabase) return null
       const { data, error } = await supabase.auth.signUp({
         email: emailInterno(usuario),
         password: senha,
-        options: { data: { codigo_convite: codigo.trim() } },
+        options: { data: { codigo_convite: codigo.trim(), concurso_principal: principal } },
       })
       if (error) return traduzir(error.message)
       if (!data.session) return traduzir('email not confirmed')
+      aplicarPrincipal(data.session)
       return null
     },
+    definirPrincipal: enviarPrincipal,
     async sair() {
       if (!supabase) return
       if (perfil?.status === 'aprovado') await sincronizar()
@@ -97,6 +123,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       setPerfil(null)
       definirAprovado(false)
       await limparDadosLocais()
+      esquecerConcurso()
+      window.location.reload() // volta ao login sem nada do concurso anterior na memória
     },
     recarregarPerfil: () => carregarPerfil(sessao),
   }

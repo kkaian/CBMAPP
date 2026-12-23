@@ -1,16 +1,15 @@
 import { carregarIndice, carregarMateria, carregarTodas, materiaDoTopico } from './conteudo'
+import { concurso, doConcurso } from './concurso'
 import { db } from './db'
 import { registrarResposta } from './estudo'
 import { diagnosticoPorTopico } from './stats'
 import { agendarSincronizacao } from './sync'
 import type { Edital, Questao, RegistroResposta, RegistroSimulado, TipoSimulado } from './types'
 
-// Distribuição da prova (docs/PROJETO.md §2.2) e versão reduzida do mini-simulado (30 itens, proporcional).
-const DIST_MINI: Record<string, number> = { PT: 3, ING: 1, INF: 2, MAT: 2, RLM: 2, LEG: 1, CDH: 1, FIS: 5, QUI: 5, BIO: 5, MEC: 3 }
-const MIN = 60_000
-export const LIMITE_COMPLETO = 270 * MIN // 4h30
-export const LIMITE_MINI = 40 * MIN
-const POR_ITEM_FRACOS = 80_000 // mesmo ritmo do mini (40 min ÷ 30 itens)
+// Distribuição, tempos e ordem do caderno de cada prova: lib/concurso.ts
+export const LIMITE_COMPLETO = concurso.limiteCompletoMs
+export const LIMITE_MINI = concurso.mini.limiteMs
+export const POR_ITEM = concurso.porItemMs
 export const DRIVE = [1, 2, 3, 4, 5]
 
 function embaralhar<T>(lista: T[]): T[] {
@@ -48,12 +47,9 @@ async function sortear(questoes: Questao[], n: number): Promise<Questao[]> {
   return saida
 }
 
-// P1 primeiro, na ordem do caderno do Cebraspe; depois P2
-const ORDEM_CADERNO = ['PT', 'ING', 'INF', 'MAT', 'RLM', 'LEG', 'CDH', 'FIS', 'QUI', 'BIO', 'MEC']
-
 function posicaoNoCaderno(edital: Edital): Map<string, number> {
   const ordemMateria = new Map<string, number>()
-  ORDEM_CADERNO.forEach((m, i) => ordemMateria.set(m, i))
+  concurso.ordemCaderno.forEach((m, i) => ordemMateria.set(m, i))
   edital.materias.forEach((m, i) => { if (!ordemMateria.has(m.codigo)) ordemMateria.set(m.codigo, 100 + i) })
   return ordemMateria
 }
@@ -82,24 +78,26 @@ export async function montarDrive(numero: number): Promise<Montagem> {
   return { tipo: 'drive', titulo: `Simulado ${String(numero).padStart(2, '0')}`, itens, limiteMs: LIMITE_COMPLETO }
 }
 
-export async function montarCompleto(): Promise<Montagem> {
+export async function montarCompleto(): Promise<Montagem | null> {
   const ind = await carregarIndice()
   const partes: Questao[] = []
   for (const m of ind.edital.materias.filter((m) => m.itensProva > 0)) {
     partes.push(...(await sortear((await carregarMateria(m.codigo)).questoes, m.itensProva)))
   }
+  if (partes.length < concurso.itensProva) return null // banco ainda incompleto
   return { tipo: 'completo', titulo: 'Simulado completo', itens: ordenarComoProva(partes, ind.edital), limiteMs: LIMITE_COMPLETO }
 }
 
-export async function montarMini(): Promise<Montagem> {
+export async function montarMini(): Promise<Montagem | null> {
   const ind = await carregarIndice()
   const partes: Questao[] = []
-  for (const [cod, n] of Object.entries(DIST_MINI)) partes.push(...(await sortear((await carregarMateria(cod)).questoes, n)))
+  for (const [cod, n] of Object.entries(concurso.mini.dist)) partes.push(...(await sortear((await carregarMateria(cod)).questoes, n)))
+  if (partes.length < 30) return null
   return { tipo: 'mini', titulo: 'Mini-simulado', itens: ordenarComoProva(partes, ind.edital), limiteMs: LIMITE_MINI }
 }
 
 export async function topicosFracos(): Promise<string[]> {
-  const diag = diagnosticoPorTopico(await db.respostas.orderBy('criadaEm').toArray())
+  const diag = diagnosticoPorTopico(doConcurso(await db.respostas.orderBy('criadaEm').toArray()))
   return Object.entries(diag).filter(([, d]) => d.status === 'critico' || d.status === 'construcao').map(([t]) => t)
 }
 
@@ -115,7 +113,7 @@ export async function montarFracos(n = 30): Promise<Montagem | null> {
   const partes: Questao[] = []
   for (const qs of porTopico.values()) partes.push(...(await sortear(qs, cota)))
   const itens = ordenarComoProva(embaralharBlocos(partes).slice(0, n), ind.edital)
-  return { tipo: 'fracos', titulo: 'Pontos fracos', itens, limiteMs: itens.length * POR_ITEM_FRACOS }
+  return { tipo: 'fracos', titulo: 'Pontos fracos', itens, limiteMs: itens.length * POR_ITEM }
 }
 
 // Mini por matérias: mistura itens de todos os tópicos das matérias escolhidas,
@@ -140,7 +138,7 @@ export async function montarPorMaterias(codigos: string[], n: number): Promise<M
   const itens = embaralharBlocos(partes).slice(0, n)
   const nomes = materias.map((m) => m.nome)
   const titulo = nomes.length <= 2 ? `Mini · ${nomes.join(' + ')}` : `Mini · ${nomes.length} matérias`
-  return { tipo: 'materias', titulo, itens, limiteMs: itens.length * POR_ITEM_FRACOS }
+  return { tipo: 'materias', titulo, itens, limiteMs: itens.length * POR_ITEM }
 }
 
 // embaralha mantendo os itens de um mesmo texto-base juntos
@@ -153,7 +151,7 @@ function embaralharBlocos(questoes: Questao[]): Questao[] {
 export async function iniciarSimulado(m: Montagem): Promise<string> {
   const agora = new Date().toISOString()
   const reg: RegistroSimulado = {
-    id: crypto.randomUUID(), tipo: m.tipo, titulo: m.titulo, itens: m.itens.map((q) => q.id), respostas: {}, tempos: {},
+    id: crypto.randomUUID(), concurso: concurso.id, tipo: m.tipo, titulo: m.titulo, itens: m.itens.map((q) => q.id), respostas: {}, tempos: {},
     limiteMs: m.limiteMs, gastoMs: 0, atual: 0, status: 'andamento', iniciadoEm: agora, concluidoEm: null, atualizadaEm: agora, sincronizada: 0,
   }
   await db.simulados.add(reg)
@@ -206,6 +204,7 @@ export interface NotaSimulado {
   total: Placar
   minimoTotal: number
   proporcional: boolean // mínimos ajustados ao tamanho do simulado
+  zeradas: string[] // AOCP: matéria zerada elimina (só no simulado completo)
   passou: boolean
   materias: { codigo: string; nome: string; placar: Placar }[]
 }
@@ -218,7 +217,7 @@ function placar(ids: string[], s: RegistroSimulado, porId: Map<string, Questao>)
     else if (r === porId.get(id)?.gabarito) p.certos++
     else p.errados++
   }
-  p.nota = p.certos - p.errados
+  p.nota = concurso.erroAnula ? p.certos - p.errados : p.certos
   return p
 }
 
@@ -234,15 +233,16 @@ export function calcularNota(s: RegistroSimulado, questoes: Questao[], edital: E
     return { codigo: p.codigo, nome: p.nome, placar: placar(daProva, s, porId), minimo }
   })
   const total = placar(ids, s, porId)
-  const minimoTotal = completo ? edital.minimoTotal : Math.round(((edital.minimoTotal * ids.length) / 120) * 10) / 10
+  const minimoTotal = completo ? edital.minimoTotal : Math.round(((edital.minimoTotal * ids.length) / concurso.itensProva) * 10) / 10
   const posicao = posicaoNoCaderno(edital)
   const materias = edital.materias
     .map((m) => ({ codigo: m.codigo, nome: m.nome, placar: placar(ids.filter((id) => materiaDoTopico(id) === m.codigo), s, porId) }))
     .filter((m) => m.placar.itens > 0)
     .sort((a, b) => posicao.get(a.codigo)! - posicao.get(b.codigo)!)
+  const zeradas = completo && !concurso.erroAnula ? materias.filter((m) => m.placar.certos === 0).map((m) => m.nome) : []
   return {
-    provas, total, minimoTotal, proporcional: !completo, materias,
-    passou: provas.every((p) => p.placar.nota >= p.minimo) && total.nota >= minimoTotal,
+    provas, total, minimoTotal, proporcional: !completo, materias, zeradas,
+    passou: !zeradas.length && provas.every((p) => p.placar.nota >= p.minimo) && total.nota >= minimoTotal,
   }
 }
 

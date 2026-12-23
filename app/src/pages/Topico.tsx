@@ -24,18 +24,20 @@ export default function Topico() {
   const info = acharTopico(ind, cod)
   if (!info) return <Carregando texto="Tópico não encontrado." />
 
+  const topico = info.materia.topicos.find((t) => t.codigo === cod)
   const conteudo = mat.conteudos[cod] ?? {}
+  const vazio = !conteudo.resumo && !conteudo.teoria
   const itens = mat.questoes.filter((q) => q.topico === cod)
   const diag = diagnosticar(respostas.filter((r) => r.topico === cod))
   const lidoHoje = leituras.some((l) => l.topico === cod && diaLocal(new Date(l.criadaEm)) === diaLocal())
   const ultimaLeitura = leituras.filter((l) => l.topico === cod).map((l) => l.criadaEm).sort().pop()
   const sitLeitura = situacaoLeitura(cod, leituras, respostas)
-  const abaAtual: Aba = aba ?? (conteudo.resumo ? 'resumo' : 'questoes')
+  const abaAtual: Aba = aba ?? (conteudo.resumo || !mat.questoes.some((q) => q.topico === cod) ? 'resumo' : 'questoes')
 
   const abas: { id: Aba; rotulo: string; tem: boolean }[] = [
     { id: 'resumo', rotulo: 'Resumo', tem: !!conteudo.resumo },
     { id: 'teoria', rotulo: 'Teoria', tem: !!conteudo.teoria },
-    { id: 'manias', rotulo: 'Manias da banca', tem: !!conteudo.manias },
+    ...(conteudo.manias || !topico?.reaproveita ? [{ id: 'manias' as const, rotulo: 'Manias da banca', tem: !!conteudo.manias }] : []),
     { id: 'questoes', rotulo: `Questões (${itens.length})`, tem: true },
   ]
 
@@ -48,7 +50,7 @@ export default function Topico() {
         <Pill>{itens.length} itens no banco</Pill>
       </div>
       <div className="border-l-[3px] border-amarelo bg-[#2a2716] rounded-md px-2.5 py-2 text-[13px] mb-3">
-        {STATUS_INFO[diag.status].recomendacao}
+        {itens.length || diag.respondidas ? STATUS_INFO[diag.status].recomendacao : vazio ? 'Tópico do edital ainda sem conteúdo e sem questões.' : 'Leia o resumo e a teoria. As questões deste tópico ainda serão produzidas.'}
         {diag.status === 'critico' && (
           <> <a className="text-azul" target="_blank" rel="noreferrer" href={`https://www.youtube.com/results?search_query=${encodeURIComponent(`${info.nome} aula concurso`)}`}>Buscar videoaula ›</a></>
         )}
@@ -65,10 +67,16 @@ export default function Topico() {
 
       {abaAtual !== 'questoes' && (
         <>
+          {(topico?.reaproveita || topico?.falta) && (
+            <Card className="text-[13px] text-suave">
+              {topico.reaproveita && !vazio && <div>♻️ Conteúdo aproveitado do CBMAL. Os exemplos de certo ou errado servem para treinar o assunto, mas a prova da AOCP é de múltipla escolha.</div>}
+              {topico.falta && <div className={topico.reaproveita ? 'mt-1' : ''}><b className="text-amarelo">Ainda falta:</b> {topico.falta}.</div>}
+            </Card>
+          )}
           <Card>
             {conteudo[abaAtual]
               ? <Rico texto={conteudo[abaAtual]!} />
-              : <div className="text-suave text-sm">Conteúdo deste tópico ainda não foi produzido. Ele entra conforme a produção avança (exatas primeiro).</div>}
+              : <div className="text-suave text-sm">Conteúdo deste tópico ainda não foi produzido. Ele entra conforme a produção avança.</div>}
           </Card>
           {(abaAtual === 'resumo' || abaAtual === 'teoria') && conteudo[abaAtual] && (
             <Botao variante="secundario" disabled={lidoHoje} onClick={() => registrarLeitura(cod, abaAtual)}>
@@ -76,7 +84,7 @@ export default function Topico() {
             </Botao>
           )}
           {ultimaLeitura && <div className="text-suave text-xs text-center mt-2">Última leitura: {new Date(ultimaLeitura).toLocaleDateString('pt-BR')}</div>}
-          {sitLeitura && (
+          {sitLeitura && itens.length > 0 && (
             <div className={`text-xs text-center mt-1 ${sitLeitura.valida ? 'text-verde' : 'text-suave'}`}>
               {sitLeitura.valida
                 ? '✔ Leitura confirmada: valeu XP'

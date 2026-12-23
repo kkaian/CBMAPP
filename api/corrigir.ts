@@ -12,11 +12,12 @@ const NC_MAX = 30
 
 const MAX_LINHAS = 30 // o que passa disso é desconsiderado (edital, 9.7.5, c)
 
-type Pedido = { tema: string; comandos: string[]; linhas: string[]; motivadores?: string[] }
+type Pedido = { concurso: 'cbmal' | 'cbmpe'; tema: string; comandos: string[]; linhas: string[]; motivadores?: string[] }
 type Nivel = 'sim' | 'parcial' | 'superficial' | 'nao'
 
 export interface Avaliacao {
   fugaAoTema: boolean
+  criterios?: { nome: string; nota: number; maximo: number; comentario: string; faltou: string }[] // só na AOCP
   estrutura: { nota: number; maximo: number; comentario: string; falhas: { falha: string; desconto: number }[] }
   comandos: { comando: string; partes: string[]; atendido: Nivel; nota: number; maximo: number; comentario: string; faltou: string; erroConteudo: string }[]
   erros: { linha: number; trecho: string; correcao: string; tipo: 'grafia' | 'morfossintaxe' | 'propriedade vocabular'; explicacao: string }[]
@@ -190,8 +191,78 @@ export function normalizar(bruto: Record<string, unknown>, p: Pedido, modelo: st
   }
 }
 
+// ---------- AOCP (CBMPE): quatro critérios de 0 a 10, 15 a 20 linhas (edital, item 12) ----------
+
+const AOCP = { linhasMin: 15, linhasMax: 20, porCriterio: 10 }
+const CRITERIOS_AOCP = [
+  'Tema, informatividade e argumentação',
+  'Coesão e coerência',
+  'Estrutura do texto e dos parágrafos',
+  'Gramática',
+]
+
+export function montarInstrucaoAocp(p: Pedido): string {
+  const escritas = p.linhas.filter((l) => l.trim()).length
+  return `Você é um examinador rigoroso do Instituto AOCP corrigindo a redação do concurso para Soldado do Corpo de Bombeiros Militar de Pernambuco. Em português do Brasil. Seja exigente e justo: nenhuma nota é alta por padrão; cada ponto precisa estar justificado pelo que está escrito.
+
+BASE (edital, item 12)
+- Texto dissertativo-argumentativo de ${AOCP.linhasMin} a ${AOCP.linhasMax} linhas sobre um tema, com textos de apoio. Vale 40 pontos; mínimo 12.
+- Fuga ao tema, ou texto que não seja dissertativo, zera (fugaAoTema = true).
+- Não há comandos a responder nem desconto fixo por erro. Proposta de intervenção não é exigida: não desconte a ausência dela.
+- O texto é curto: não exija a profundidade de um texto de 30 linhas, mas exija tese clara e argumentos explicados.
+${escritas < AOCP.linhasMin ? `- O texto tem ${escritas} linhas, abaixo do mínimo: o edital manda tirar pontos. Desconte no critério 3 e diga isso.\n` : ''}
+CRITÉRIOS (devolva os quatro em "criterios", nesta ordem, cada um com nota de 0 a 10)
+1. Atendimento e desenvolvimento do tema, informatividade e argumentação: tese, argumentos explicados (não listados), repertório correto e ligado ao argumento.
+2. Coesão dentro dos parágrafos e entre eles, e coerência: conectivos com o sentido certo, retomadas sem repetição, progressão, articulação e ausência de contradição.
+3. Estrutura do texto dissertativo-argumentativo e dos parágrafos: introdução com tese, desenvolvimento, conclusão que fecha, equilíbrio entre os parágrafos.
+4. Modalidade gramatical: pontuação, grafia, concordância, regência e colocação pronominal. A nota deve ser compatível com a quantidade e a gravidade dos erros listados.
+Referência: 9 a 10 excelente; 7 a 8 bom, com falhas pontuais; 5 a 6 regular; 3 a 4 fraco; 0 a 2 muito fraco ou ausente.
+Em "comentario", diga o que foi bem feito e o que pesou na nota; em "faltou", o que faltou para a nota máxima (vazio se nada).
+
+ERROS: liste em "erros" cada ocorrência que a norma-padrão justifique, com a linha exatamente como numerada e o trecho copiado. Preferência de estilo não é erro. Comece "explicacao" pelo nome do erro (Crase, Vírgula, Concordância nominal, Concordância verbal, Tempo ou modo verbal, Regência, Paralelismo, Maiúscula, Grafia, Acentuação, Colocação pronominal, Propriedade vocabular).
+
+REPERTÓRIO: diga se autores, leis e fatos citados estão corretos e ligados ao argumento. Aponte dados que pareçam inventados e atribuições erradas. A citação coringa do candidato é Darcy Ribeiro, O Povo Brasileiro: diga se foi bem usada, quando aparecer.
+
+SAÍDA: só o JSON pedido, com justificativas curtas. Em "reescritas", até 3 prioridades: "mudanca" diz o que fazer, "original" copia o trecho e "sugestao" traz a reescrita.
+
+TEMA: ${p.tema}
+${p.motivadores?.length ? `\nTEXTOS DE APOIO:\n${p.motivadores.map((m, i) => `Texto ${i + 1}: ${m}`).join('\n')}\n` : ''}
+TEXTO DO CANDIDATO (${escritas} linhas escritas, numeradas):
+${p.linhas.map((l, i) => `${String(i + 1).padStart(2, '0')}| ${l}`).join('\n')}`
+}
+
+const ESQUEMA_AOCP = {
+  type: 'OBJECT',
+  properties: {
+    fugaAoTema: { type: 'BOOLEAN' },
+    criterios: {
+      type: 'ARRAY',
+      items: { type: 'OBJECT', properties: { nota: { type: 'NUMBER' }, comentario: { type: 'STRING' }, faltou: { type: 'STRING' } }, required: ['nota', 'comentario', 'faltou'] },
+    },
+    erros: ESQUEMA.properties.erros,
+    repertorio: { type: 'STRING' },
+    pontosFortes: { type: 'ARRAY', items: { type: 'STRING' } },
+    reescritas: ESQUEMA.properties.reescritas,
+  },
+  required: ['fugaAoTema', 'criterios', 'erros', 'repertorio', 'pontosFortes', 'reescritas'],
+}
+
+export function normalizarAocp(bruto: Record<string, unknown>, p: Pedido, modelo: string): Avaliacao {
+  const recebidos = (bruto.criterios ?? []) as { nota?: number; comentario?: string; faltou?: string }[]
+  // sem os quatro critérios a nota sairia errada: melhor tentar o próximo modelo
+  if (recebidos.length !== CRITERIOS_AOCP.length) throw new Error('a IA não devolveu os quatro critérios')
+  const base = normalizar({ ...bruto, comandos: [], estrutura: { falhas: [], comentario: '' }, riscos: [] }, { ...p, comandos: [] }, modelo)
+  const criterios = CRITERIOS_AOCP.map((nome, i) => ({
+    nome, nota: limitar(recebidos[i].nota, AOCP.porCriterio), maximo: AOCP.porCriterio,
+    comentario: String(recebidos[i].comentario ?? ''), faltou: String(recebidos[i].faltou ?? ''),
+  }))
+  const nc = base.fugaAoTema ? 0 : pontos(criterios.reduce((s, c) => s + c.nota, 0))
+  return { ...base, criterios, estrutura: { nota: 0, maximo: 0, comentario: '', falhas: [] }, nc }
+}
+
 // Tenta os modelos em ordem; pula para o próximo se estiver sobrecarregado ou indisponível.
 export async function corrigirTexto(p: Pedido, chave: string): Promise<Avaliacao> {
+  const aocp = p.concurso === 'cbmpe'
   let ultimoErro = 'sem modelo configurado'
   for (const modelo of MODELOS) {
     const ctrl = new AbortController()
@@ -202,14 +273,14 @@ export async function corrigirTexto(p: Pedido, chave: string): Promise<Avaliacao
         signal: ctrl.signal,
         headers: { 'Content-Type': 'application/json', 'x-goog-api-key': chave },
         body: JSON.stringify({
-          contents: [{ role: 'user', parts: [{ text: montarInstrucao(p) }] }],
-          generationConfig: { temperature: 0.2, responseMimeType: 'application/json', responseSchema: ESQUEMA },
+          contents: [{ role: 'user', parts: [{ text: aocp ? montarInstrucaoAocp(p) : montarInstrucao(p) }] }],
+          generationConfig: { temperature: 0.2, responseMimeType: 'application/json', responseSchema: aocp ? ESQUEMA_AOCP : ESQUEMA },
         }),
       })
       const corpo = await r.json() as { candidates?: { content?: { parts?: { text?: string }[] } }[]; error?: { message?: string } }
       if (!r.ok) { ultimoErro = `${modelo}: ${r.status} ${corpo.error?.message ?? ''}`; continue }
       const texto = corpo.candidates?.[0]?.content?.parts?.map((x) => x.text ?? '').join('') ?? ''
-      return normalizar(JSON.parse(texto), p, modelo)
+      return (aocp ? normalizarAocp : normalizar)(JSON.parse(texto), p, modelo)
     } catch (e) {
       ultimoErro = `${modelo}: ${(e as Error).message}`
     } finally {
@@ -264,14 +335,17 @@ export async function POST(req: Request) {
   try {
     const b = await req.json() as Partial<Pedido>
     let escritas = 0
+    const concurso = b.concurso === 'cbmpe' ? 'cbmpe' : 'cbmal' // versões antigas do app não mandam o campo
+    const maximo = concurso === 'cbmpe' ? AOCP.linhasMax : MAX_LINHAS
     p = {
+      concurso,
       tema: String(b.tema ?? '').slice(0, 300),
       comandos: (b.comandos ?? []).map(String).filter(Boolean).slice(0, 6).map((c) => c.slice(0, 400)),
       motivadores: (b.motivadores ?? []).map(String).filter(Boolean).slice(0, 4).map((m) => m.slice(0, 1500)),
-      linhas: (b.linhas ?? []).map((l) => String(l).slice(0, 200)).filter((l) => (escritas += l.trim() ? 1 : 0) <= MAX_LINHAS),
+      linhas: (b.linhas ?? []).map((l) => String(l).slice(0, 200)).filter((l) => (escritas += l.trim() ? 1 : 0) <= maximo),
     }
   } catch { return json({ erro: 'Pedido inválido.' }, 400) }
-  if (!p.tema || !p.comandos.length) return json({ erro: 'Informe o tema e pelo menos um comando.' }, 400)
+  if (!p.tema || (p.concurso === 'cbmal' && !p.comandos.length)) return json({ erro: p.concurso === 'cbmpe' ? 'Informe o tema.' : 'Informe o tema e pelo menos um comando.' }, 400)
   const escritas = p.linhas.filter((l) => l.trim()).length
   if (escritas < 7) return json({ erro: 'Texto curto demais para corrigir (menos de 7 linhas).' }, 400)
 

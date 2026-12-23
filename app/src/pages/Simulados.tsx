@@ -2,22 +2,25 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { Cabecalho, Card, Carregando, Pill, Secao } from '../components/ui'
-import { useIndice } from '../lib/conteudo'
+import { TEXTO_SEM_BANCO } from '../components/Alternativas'
+import { concurso, registrosDoConcurso } from '../lib/concurso'
+import { itensNoBanco, useIndice } from '../lib/conteudo'
 import { db } from '../lib/db'
 import {
-  DRIVE, LIMITE_MINI, descartarSimulado, formatarDuracao, iniciarSimulado,
+  DRIVE, LIMITE_MINI, POR_ITEM, descartarSimulado, formatarDuracao, iniciarSimulado,
   montarCompleto, montarDrive, montarFracos, montarMini, montarPorMaterias, topicosFracos, type Montagem,
 } from '../lib/simulado'
 import type { RegistroSimulado } from '../lib/types'
 
 export default function Simulados() {
   const nav = useNavigate()
-  const simulados = useLiveQuery(() => db.simulados.orderBy('iniciadoEm').reverse().toArray(), [])
+  const simulados = useLiveQuery(async () => registrosDoConcurso(await db.simulados.orderBy('iniciadoEm').reverse().toArray()), [])
+  const { dados: ind } = useIndice()
   const fracos = useLiveQuery(() => topicosFracos(), [])
   const [montando, setMontando] = useState<string | null>(null)
   const [params, setParams] = useSearchParams()
   const historico = params.get('aba') === 'historico'
-  if (!simulados) return <Carregando />
+  if (!simulados || !ind) return <Carregando />
 
   const andamento = simulados.filter((s) => s.status === 'andamento')
   const concluidos = simulados.filter((s) => s.status === 'concluido')
@@ -28,7 +31,7 @@ export default function Simulados() {
     setMontando(chave)
     try {
       const m = await montar()
-      if (!m || !m.itens.length) { window.alert('Não há itens suficientes para montar este simulado.'); return }
+      if (!m || !m.itens.length) { window.alert(concurso.multipla ? 'O banco ainda não tem questões suficientes, em todas as matérias, para montar este simulado.' : 'Não há itens suficientes para montar este simulado.'); return }
       nav(`/simulado/${await iniciarSimulado(m)}`)
     } finally {
       setMontando(null)
@@ -43,7 +46,7 @@ export default function Simulados() {
 
   return (
     <>
-      <Cabecalho titulo="Simulados" sub="Nota pela regra do edital: certos − errados" />
+      <Cabecalho titulo="Simulados" sub={concurso.erroAnula ? 'Nota pela regra do edital: certos − errados' : 'Nota pela regra do edital: 1 ponto por acerto, mínimo de 30% por bloco e nenhuma matéria zerada'} />
 
       <div className="grid grid-cols-2 gap-2 mb-3">
         <button type="button" onClick={() => setParams({}, { replace: true })}
@@ -72,16 +75,18 @@ export default function Simulados() {
       })}
 
       <Secao>Novo simulado</Secao>
-      <Opcao icone="📝" titulo="Completo" sub="120 itens (50 da P1 + 70 da P2) · 4h30 · itens sorteados, priorizando os inéditos"
+      {itensNoBanco(ind) === 0 ? <Card className="text-sm text-suave">{TEXTO_SEM_BANCO} Quando elas entrarem, os simulados saem no formato da prova: {concurso.resumoProva}.</Card> : <>
+      <Opcao icone="📝" titulo="Completo" sub={`${concurso.resumoProva} · itens sorteados, priorizando os inéditos`}
         carregando={montando === 'completo'} onClick={() => comecar('completo', montarCompleto)} />
       <Opcao icone="⏱️" titulo="Mini-simulado" sub={`30 itens proporcionais · ${LIMITE_MINI / 60_000} min · dá para fazer fora de casa`}
         carregando={montando === 'mini'} onClick={() => comecar('mini', montarMini)} />
       <Opcao icone="🎯" titulo="Pontos fracos"
-        sub={fracos === undefined ? '…' : fracos.length ? `30 itens ${fracos.length === 1 ? 'do seu tópico' : `dos seus ${fracos.length} tópicos`} 🔴🟠 · 40 min` : 'disponível quando houver tópicos 🔴 ou 🟠 no diagnóstico'}
+        sub={fracos === undefined ? '…' : fracos.length ? `30 itens ${fracos.length === 1 ? 'do seu tópico' : `dos seus ${fracos.length} tópicos`} 🔴🟠 · ${Math.round((30 * POR_ITEM) / 60_000)} min` : 'disponível quando houver tópicos 🔴 ou 🟠 no diagnóstico'}
         desativado={!fracos?.length} carregando={montando === 'fracos'} onClick={() => comecar('fracos', () => montarFracos())} />
 
       <PorMaterias carregando={montando === 'materias'} onComecar={(cods, n) => comecar('materias', () => montarPorMaterias(cods, n))} />
 
+      {!concurso.multipla && <>
       <Secao>Simulados 01–05 (caderno do Drive)</Secao>
       <div className="grid grid-cols-5 gap-2 mb-1">
         {DRIVE.map((n) => {
@@ -96,6 +101,8 @@ export default function Simulados() {
         })}
       </div>
       <div className="text-suave text-[12px] mb-2">120 itens cada, na ordem do caderno · 4h30. Os gráficos que faltavam no PDF viraram tabelas.</div>
+      </>}
+      </>}
 
       </>}
     </>
@@ -151,7 +158,7 @@ function PorMaterias({ carregando, onComecar }: { carregando: boolean; onComecar
   if (!ind) return <Carregando />
   const materias = ind.edital.materias
     .map((m) => ({ ...m, itens: m.topicos.reduce((t, x) => t + (ind.resumo[x.codigo]?.itens ?? 0), 0) }))
-    .filter((m) => m.itens > 0 && m.prova !== 'P3') // a discursiva fica de fora
+    .filter((m) => m.itens > 0 && m.itensProva > 0) // a discursiva fica de fora
   const disponiveis = materias.filter((m) => escolhidas.includes(m.codigo)).reduce((t, m) => t + m.itens, 0)
   const alternar = (c: string) => setEscolhidas((e) => (e.includes(c) ? e.filter((x) => x !== c) : [...e, c]))
   const chip = (ativo: boolean) => `px-3 py-1.5 rounded-full text-sm font-semibold border ${ativo ? 'bg-destaque text-white border-destaque' : 'bg-card2 border-linha text-texto'}`
@@ -178,9 +185,9 @@ function PorMaterias({ carregando, onComecar }: { carregando: boolean; onComecar
         onClick={() => onComecar(escolhidas, n)}
         className="w-full py-3 rounded-xl bg-destaque text-white font-bold disabled:opacity-40"
       >
-        {carregando ? 'Montando…' : escolhidas.length ? `Começar · ${total} itens · ${formatarDuracao(total * 80_000)}` : 'Escolha pelo menos uma matéria'}
+        {carregando ? 'Montando…' : escolhidas.length ? `Começar · ${total} itens · ${formatarDuracao(total * POR_ITEM)}` : 'Escolha pelo menos uma matéria'}
       </button>
-      <div className="text-suave text-[11px] mt-2">Os itens são repartidos entre todos os tópicos das matérias escolhidas, priorizando os que você nunca respondeu. Nota pela regra do edital (certos − errados).</div>
+      <div className="text-suave text-[11px] mt-2">Os itens são repartidos entre todos os tópicos das matérias escolhidas, priorizando os que você nunca respondeu. Nota pela regra do edital{concurso.erroAnula ? ' (certos − errados)' : ''}.</div>
     </Card>
   )
 }
@@ -192,12 +199,12 @@ function Evolucao({ simulados }: { simulados: RegistroSimulado[] }) {
   const v = pontos.map((s) => s.resumo!.nota / s.resumo!.itens)
   const max = Math.max(0.6, ...v)
   const min = Math.min(0, ...v)
-  const ref = 36 / 120 // mínimo do total na prova
+  const ref = 0.3 // mínimo do total na prova
   const y = (x: number) => 100 - ((x - min) / (max - min)) * 100
   return (
     <Card>
       <div className="flex justify-between text-xs text-suave mb-1">
-        <span>Nota líquida (% dos itens)</span><span>tracejado = mínimo do edital (30%)</span>
+        <span>{concurso.erroAnula ? 'Nota líquida' : 'Pontos'} (% dos itens)</span><span>tracejado = mínimo do edital (30%)</span>
       </div>
       <svg viewBox="0 0 100 100" preserveAspectRatio="none" className="w-full h-24">
         <line x1="0" x2="100" y1={y(ref)} y2={y(ref)} stroke="#9aa1ae" strokeDasharray="2 2" strokeWidth="0.6" vectorEffect="non-scaling-stroke" />

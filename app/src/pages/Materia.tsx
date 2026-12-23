@@ -1,6 +1,7 @@
 import { useNavigate, useParams } from 'react-router-dom'
 import { EscolherQuantidade, useQuantidade } from '../components/Quantidade'
 import { Botao, Cabecalho, Card, Carregando, StatusPill } from '../components/ui'
+import { concurso } from '../lib/concurso'
 import { useIndice } from '../lib/conteudo'
 import { diagnosticoPorTopico } from '../lib/stats'
 import { useRespostas } from '../lib/useDados'
@@ -20,7 +21,7 @@ export default function Materia() {
 
   return (
     <>
-      <Cabecalho titulo={m.nome} sub={`${m.prova} · ~${m.itensProva} itens na prova`} />
+      <Cabecalho titulo={m.nome} sub={concurso.multipla ? `Bloco ${m.prova} · ${m.itensProva} questões na prova` : `${m.prova} · ~${m.itensProva} itens na prova`} />
       {itensMateria > 0 && (
         <Card>
           <EscolherQuantidade max={itensMateria} valor={Math.min(qtd, itensMateria)} onChange={setQtd} />

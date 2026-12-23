@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { Barra, Cabecalho, Card, Carregando, Pill, Secao, pct } from '../components/ui'
 import { useIndice } from '../lib/conteudo'
+import { concurso } from '../lib/concurso'
 import { diaLocal, inicioSemana } from '../lib/datas'
 import { buscarRanking, publicarResumo, type LinhaRanking } from '../lib/ranking'
 import { PATENTES, condecoracao } from '../lib/stats'
@@ -31,12 +32,13 @@ function useRanking(): Estado | null {
 }
 
 // XP da semana só vale se o resumo foi publicado nesta semana (segunda a domingo)
+const desta = (l: LinhaRanking) => (l.dados.semana ?? inicioSemana(diaLocal(new Date(l.atualizadoEm)))) === inicioSemana(diaLocal())
 function xpSemana(l: LinhaRanking): number {
-  return inicioSemana(diaLocal(new Date(l.atualizadoEm))) === inicioSemana(diaLocal()) ? l.dados.xpSemana : 0
+  return desta(l) ? l.dados.xpSemana : 0
 }
 
 function itensSemana(l: LinhaRanking): number {
-  return inicioSemana(diaLocal(new Date(l.atualizadoEm))) === inicioSemana(diaLocal()) ? l.dados.itensSemana : 0
+  return desta(l) ? l.dados.itensSemana : 0
 }
 
 const MEDALHAS = ['🥇', '🥈', '🥉']
@@ -55,7 +57,7 @@ export default function Ranking() {
 
   return (
     <>
-      <Cabecalho titulo="Ranking" sub="XP de quem estuda com o app" />
+      <Cabecalho titulo="Ranking" sub={`${concurso.sigla} · XP de quem estuda com o app`} />
       <div className="grid grid-cols-2 gap-2 mb-3">
         {(['semana', 'total'] as const).map((a) => (
           <button key={a} onClick={() => setAba(a)}

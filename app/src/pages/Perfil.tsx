@@ -3,12 +3,13 @@ import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { Barra, Cabecalho, Card, Carregando, Secao } from '../components/ui'
 import { useIndice } from '../lib/conteudo'
-import { db, gravarConfig, lerConfig } from '../lib/db'
+import { concurso } from '../lib/concurso'
+import { gravarConfig, lerConfig } from '../lib/db'
 import { calcularConquistas } from '../lib/conquistas'
 import { definirVisivel } from '../lib/ranking'
 import { modoLocal } from '../lib/supabase'
 import { PATENTES, REGRA_XP, condecoracoes, extratoXp, patente } from '../lib/stats'
-import { useLeituras, useMetaDiaria, useRespostas, useRevisoes } from '../lib/useDados'
+import { useLeituras, useMetaDiaria, useRedacoes, useRespostas, useRevisoes, useSimuladosConcluidos, useTodasRespostas } from '../lib/useDados'
 
 export default function Perfil() {
   const { dados: ind } = useIndice()
@@ -16,25 +17,26 @@ export default function Perfil() {
   const leituras = useLeituras()
   const revisoes = useRevisoes()
   const meta = useMetaDiaria()
-  const simulados = useLiveQuery(() => db.simulados.where('status').equals('concluido').toArray(), [])
+  const simulados = useSimuladosConcluidos()
+  const todas = useTodasRespostas()
   const visivel = useLiveQuery(() => lerConfig<boolean>('ranking.visivel', true), [])
   const [mudando, setMudando] = useState(false)
   const nav = useNavigate()
-  const redacoes = useLiveQuery(() => db.redacoes.toArray(), [])
+  const redacoes = useRedacoes()
   const reportes = useLiveQuery(() => lerConfig<{ itemId: string; motivo: string; em: string }[]>('reportes', []), [])
-  if (!ind || !respostas || !leituras || !revisoes) return <Carregando />
+  if (!ind || !respostas || !leituras || !revisoes || !todas) return <Carregando />
 
-  const ext = extratoXp({ respostas, leituras, simulados: simulados ?? [], redacoes: redacoes ?? [], metaDiaria: meta })
+  const ext = extratoXp({ respostas, leituras, simulados: simulados ?? [], redacoes: redacoes ?? [], metaDiaria: meta, todas })
   const xp = ext.total
   const p = patente(xp)
   const cond = condecoracoes(xp)
   const anterior = cond.obtidas.length ? cond.obtidas[cond.obtidas.length - 1].xp : PATENTES[PATENTES.length - 1][1]
-  const grupos = calcularConquistas({ ind, respostas, leituras, revisoes, simulados: simulados ?? [], redacoes: redacoes ?? [], metaDiaria: meta })
+  const grupos = calcularConquistas({ ind, respostas, leituras, revisoes, simulados: simulados ?? [], redacoes: redacoes ?? [], metaDiaria: meta, todas })
   const conquistas = grupos.flatMap((g) => g.itens)
 
   return (
     <>
-      <Cabecalho titulo="Perfil" />
+      <Cabecalho titulo="Perfil" sub={concurso.sigla} />
       {!modoLocal && <Card onClick={() => nav('/ranking')} className="flex justify-between items-center text-sm"><span>🏆 <b>Ranking</b> <span className="text-suave">· XP da semana e perfil dos colegas</span></span><span className="text-suave">›</span></Card>}
       <Card>
         <div className="flex justify-between"><b>{p.nome}</b><span className="text-suave text-sm">{xp.toLocaleString('pt-BR')} / {(p.proximaXp ?? cond.proxima.xp).toLocaleString('pt-BR')} XP</span></div>
@@ -90,7 +92,7 @@ export default function Perfil() {
       <Secao>Configurações</Secao>
       <Card className="text-sm">
         <label className="flex justify-between items-center">
-          <span>Meta diária (itens)</span>
+          <span>Meta diária (itens, somando os dois concursos)</span>
           <select value={meta} onChange={(e) => void gravarConfig('metaDiaria', Number(e.target.value))} className="bg-card2 rounded-lg px-2 py-1">
             {[20, 30, 40, 50, 60, 80, 100].map((v) => <option key={v} value={v}>{v}</option>)}
           </select>

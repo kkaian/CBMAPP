@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import { useAuth } from '../auth'
+import { CONCURSOS, type ConcursoId } from '../lib/concurso'
 import { usuarioValido } from '../lib/supabase'
 
 export default function Login() {
@@ -9,6 +10,7 @@ export default function Login() {
   const [senha, setSenha] = useState('')
   const [confirma, setConfirma] = useState('')
   const [codigo, setCodigo] = useState('')
+  const [principal, setPrincipal] = useState<ConcursoId>('cbmal')
   const [erro, setErro] = useState<string | null>(null)
   const [enviando, setEnviando] = useState(false)
 
@@ -20,7 +22,7 @@ export default function Login() {
     if (aba === 'cadastrar' && senha !== confirma) return setErro('As senhas não conferem.')
     if (aba === 'cadastrar' && !codigo.trim()) return setErro('Informe o código de convite.')
     setEnviando(true)
-    const msg = aba === 'entrar' ? await entrar(usuario, senha) : await cadastrar(usuario, senha, codigo)
+    const msg = aba === 'entrar' ? await entrar(usuario, senha) : await cadastrar(usuario, senha, codigo, principal)
     setEnviando(false)
     if (msg) setErro(msg)
   }
@@ -30,7 +32,7 @@ export default function Login() {
     <div className="max-w-sm mx-auto px-4 pt-16">
       <div className="text-center mb-8">
         <div className="text-[34px] font-bold tracking-wide">CBM<span className="text-destaque">APP</span></div>
-        <div className="text-suave text-sm">CBM/AL 2026 · Praça Combatente</div>
+        <div className="text-suave text-sm">CBMAL e CBMPE · Praça e Soldado</div>
       </div>
       <div className="flex justify-center gap-1.5 mb-4">
         {(['entrar', 'cadastrar'] as const).map((a) => (
@@ -47,6 +49,16 @@ export default function Login() {
           <>
             <input className={campo} placeholder="Confirmar senha" type="password" autoComplete="new-password" value={confirma} onChange={(e) => setConfirma(e.target.value)} />
             <input className={campo} placeholder="Código de convite" autoCapitalize="characters" autoComplete="off" value={codigo} onChange={(e) => setCodigo(e.target.value)} />
+            <div className="text-suave text-[13px] mb-1.5">Seu concurso principal</div>
+            <div className="grid grid-cols-2 gap-2 mb-1.5">
+              {Object.values(CONCURSOS).map((c) => (
+                <button key={c.id} type="button" aria-pressed={principal === c.id} onClick={() => setPrincipal(c.id)}
+                  className={`p-2.5 rounded-xl border text-left ${principal === c.id ? 'border-azul bg-[#1b2740]' : 'border-linha bg-card'}`}>
+                  <b>{c.sigla}</b><div className="text-suave text-[12px]">{c.cargo} · {c.banca}</div>
+                </button>
+              ))}
+            </div>
+            <p className="text-suave text-xs mb-3">O app abre nele. Dá para usar os dois e trocar depois em Mais.</p>
             <p className="text-suave text-xs -mt-1 mb-2.5">Depois do cadastro, sua conta fica aguardando a aprovação do administrador.</p>
           </>
         )}

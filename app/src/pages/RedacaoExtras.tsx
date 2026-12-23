@@ -1,12 +1,13 @@
 import { useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { Cabecalho, Card, Carregando, Pill, Secao } from '../components/ui'
+import { concurso } from '../lib/concurso'
 import { carregarMateria, useAsync } from '../lib/conteudo'
 
 const PALAVRAS_POR_LINHA = 11 // média de uma linha manuscrita da folha
 
 function useRed() {
-  return useAsync(() => carregarMateria('RED'), []).dados
+  return useAsync(() => carregarMateria(concurso.redacao.materia), []).dados
 }
 
 export function RedacaoModelo() {

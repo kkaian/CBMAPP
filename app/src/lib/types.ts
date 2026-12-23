@@ -1,4 +1,8 @@
-export type Gabarito = 'C' | 'E'
+import type { ConcursoId } from './concurso'
+
+// CBMAL: 'C' ou 'E'. CBMPE: a letra da alternativa, sempre minúscula, para não confundir com C, E e B.
+export type Letra = 'a' | 'b' | 'c' | 'd' | 'e'
+export type Gabarito = 'C' | 'E' | Letra
 export type Resposta = Gabarito | 'B' // B = em branco
 export type Confianca = 'certeza' | 'duvida' | 'chute'
 export type Armadilha = 'numero' | 'absoluto' | 'inversao' | 'competencia' | 'excecao' | 'outro'
@@ -9,6 +13,7 @@ export interface Questao {
   grupo?: string
   enunciado: string
   gabarito: Gabarito
+  alternativas?: Record<Letra, string> // só na múltipla escolha
   comentario: string
   dificuldade: 1 | 2 | 3
   tipo: 'conceito' | 'calculo' | 'situacao' | 'interpretacao'
@@ -31,12 +36,14 @@ export interface ConteudoTopico {
 export interface Topico {
   codigo: string
   nome: string
+  reaproveita?: string[] // CBMPE: tópicos do CBMAL de onde veio o conteúdo
+  falta?: string // CBMPE: o que o edital pede e o conteúdo ainda não cobre
 }
 
 export interface Materia {
   codigo: string
   nome: string
-  prova: 'P1' | 'P2' | 'P3'
+  prova: string // código em Edital.provas
   itensProva: number
   exatas: boolean
   metaPorTopico: number
@@ -150,6 +157,7 @@ export interface RespostaSimulado {
 
 export interface RegistroSimulado {
   id: string
+  concurso?: ConcursoId // ausente = cbmal
   tipo: TipoSimulado
   titulo: string
   itens: string[] // ids na ordem da prova
@@ -173,6 +181,7 @@ export type TipoErro = 'grafia' | 'morfossintaxe' | 'propriedade vocabular'
 // Campos opcionais: as correções antigas, salvas antes das regras novas, não têm.
 export interface AvaliacaoIA {
   fugaAoTema: boolean
+  criterios?: { nome: string; nota: number; maximo: number; comentario: string; faltou: string }[] // AOCP: a nota é a soma deles
   estrutura: { nota: number; maximo: number; comentario: string; falhas?: { falha: string; desconto: number }[] }
   comandos: { comando: string; partes?: string[]; atendido: 'sim' | 'parcial' | 'superficial' | 'nao'; nota: number; maximo: number; comentario: string; faltou?: string; erroConteudo?: string }[]
   erros: { linha: number; trecho: string; correcao: string; tipo: TipoErro; explicacao: string }[]
@@ -187,6 +196,7 @@ export interface AvaliacaoIA {
 
 export interface RegistroRedacao {
   id: string
+  concurso?: ConcursoId // ausente = cbmal
   temaId: number | null // id em temas.json; null = tema próprio
   tema: string
   comandos: string[]

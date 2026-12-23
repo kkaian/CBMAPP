@@ -2,7 +2,9 @@ import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../auth'
 import { CardInstalar, CardNotificacoes } from '../components/Extras'
+import TrocarConcurso from '../components/TrocarConcurso'
 import { Card, Carregando } from '../components/ui'
+import { concurso } from '../lib/concurso'
 import { noCaderno, revisoesPendentes } from '../lib/stats'
 import { ouvirSync, sincronizar, type EstadoSync } from '../lib/sync'
 import { useRevisoes } from '../lib/useDados'
@@ -20,7 +22,7 @@ export default function Mais() {
     { icone: '🤔', titulo: 'Caderno de dúvidas', sub: 'acertos na dúvida, para voltar quando quiser', para: '/duvidas' },
     { icone: '🎖️', titulo: 'Perfil e conquistas', sub: 'patente, XP, meta diária', para: '/perfil' },
     { icone: '🏆', titulo: 'Ranking', sub: 'XP da semana e geral, perfil dos colegas', para: '/ranking' },
-    { icone: '📝', titulo: 'Simulados', sub: 'completo, mini, pontos fracos e 01–05', para: '/simulados' },
+    { icone: '📝', titulo: 'Simulados', sub: concurso.id === 'cbmal' ? 'completo, mini, pontos fracos e 01–05' : 'completo, mini e pontos fracos', para: '/simulados' },
     { icone: '✍️', titulo: 'Redação', sub: 'estudo, 30 temas, correção e histórico', para: '/redacao' },
     { icone: '🗓️', titulo: 'Plano de estudos', sub: 'em breve', para: '/em-breve?o=Plano de estudos' },
     ...(perfil?.admin ? [{ icone: '🛡️', titulo: 'Administração', sub: 'código de convite e aprovação de contas', para: '/admin' }] : []),
@@ -37,6 +39,7 @@ export default function Mais() {
   return (
     <>
       <h2 className="text-[22px] font-bold mb-3">Mais</h2>
+      <TrocarConcurso />
       <CardInstalar />
       <CardNotificacoes />
       {itens.map((i) => (

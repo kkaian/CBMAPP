@@ -2,6 +2,8 @@
 
 App pessoal de estudos para o concurso **CBM/AL 2026 — Cargo 2: Praça Combatente**. Banca **Cebraspe** (certo/errado, item errado anula um certo). **Prova em 24/01/2027** (Edital nº 7, de 4/9/2026).
 
+Desde 23/12/2026 atende também o **CBMPE 2026 — Soldado (código 201)**. Banca **Instituto AOCP** (múltipla escolha de A a E, erro não anula acerto). **Prova em 28/02/2027** (Portaria Conjunta SAD/SDS nº 300, de 29/9/2026). As regras do CBMPE estão na seção própria, abaixo; o resto deste arquivo vale para o CBMAL.
+
 ## Leia antes de qualquer tarefa
 1. `PROGRESSO.md`: estado atual, última sessão, próximos passos.
 2. `docs/PROJETO.md`: especificação completa (árvore do edital, funcionalidades, formato das questões, arquitetura).
@@ -36,6 +38,16 @@ Tudo em **português do Brasil**: conversa, conteúdo, comentários de questão 
 - **Citação coringa do usuário: Darcy Ribeiro, *O Povo Brasileiro*** (desigualdade estrutural). Preferir paráfrase; aspas só com frase conferida.
 - Fórmula do edital: NPD = NC − 6 × NE ÷ TL, mínimo 15 (o guia antigo do Drive diz "fator 2 ou 3": está errado, é 6).
 - Não inventar números nos temas: marcar `[confirme]` quando o dado muda com o tempo.
+
+## CBMPE
+- **Separação:** todo código do CBMPE começa com `PE` (`PEFIS-05`), e nenhum do CBMAL pode começar assim. É o prefixo que separa respostas, revisões e leituras; simulados e redações usam o campo `concurso` (ausente = CBMAL). Regras de cada prova em `app/src/lib/concurso.ts`.
+- **Edital e conteúdo:** `conteudo/cbmpe/edital.json` (árvore do Anexo II) e `conteudo/cbmpe/<MATÉRIA>/`. Cada tópico pode ter `reaproveita` (tópicos do CBMAL de onde o build copia resumo e teoria) e `falta` (o que o edital pede e ainda não está coberto). Um `.md` próprio na pasta do CBMPE substitui o reaproveitado: ao escrevê-lo, tirar `reaproveita` e `falta`.
+- **Editar um tópico do CBMAL muda o do CBMPE que o reaproveita.** As trocas de texto por causa da banca ficam em `ajustes`, no mesmo edital; o validador avisa se uma delas deixar de funcionar.
+- **Questões:** não reaproveitar as do CBMAL. Mesmo formato, com `alternativas: { "A": …, "E": … }` e `gabarito` de `"A"` a `"E"` (maiúsculas no arquivo; o build passa para minúsculas). Gabarito distribuído entre as cinco letras. Modelo: provas da AOCP que o usuário vai enviar.
+- **Direito Constitucional, ECA, Estatuto da Juventude e Lei Maria da Penha:** só com o texto oficial em mãos, como em LEG.
+- **Matemática do CBMPE tem geometria, funções e trigonometria**, ao contrário da do CBMAL.
+- **Redação:** 15 a 20 linhas, 40 pontos (4 critérios de 10), mínimo 12. Sem comandos e sem NPD.
+- Quando o banco estiver pronto, ligar `cobraMetas` do CBMPE em `concurso.ts` (hoje meta não cumprida não tira XP lá).
 
 ## Ao terminar uma tarefa
 Atualizar `PROGRESSO.md`: estado atual, o que foi feito nesta sessão (com data), decisões e por quê, próximos passos e pendências.

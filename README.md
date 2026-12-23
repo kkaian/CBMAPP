@@ -1,6 +1,6 @@
 # CBMAPP
 
-App pessoal de estudos para o CBM/AL 2026 (Praça Combatente, banca Cebraspe). Especificação completa em [docs/PROJETO.md](docs/PROJETO.md); andamento em [PROGRESSO.md](PROGRESSO.md).
+App pessoal de estudos para o CBM/AL 2026 (Praça Combatente, banca Cebraspe) e o CBMPE 2026 (Soldado, banca AOCP). Especificação completa em [docs/PROJETO.md](docs/PROJETO.md); andamento em [PROGRESSO.md](PROGRESSO.md).
 
 ## Rodar no computador
 

@@ -1,3 +1,4 @@
+import { concurso } from './concurso'
 import { db } from './db'
 import { supabase } from './supabase'
 import { agendarSincronizacao } from './sync'
@@ -22,13 +23,13 @@ export function contarLinhas(texto: string): number {
 
 // TL da fórmula: o que passa de 30 linhas é desconsiderado (edital, 9.7.5, c)
 export function linhasParaNota(texto: string): number {
-  return Math.min(30, contarLinhas(texto))
+  return Math.min(concurso.redacao.linhasMax, contarLinhas(texto))
 }
 
 export function novaRedacao(parcial: Partial<RegistroRedacao> = {}): RegistroRedacao {
   const agora = new Date().toISOString()
   return {
-    id: crypto.randomUUID(), temaId: null, tema: '', comandos: [], texto: '', origem: 'rascunho', avaliacao: null,
+    id: crypto.randomUUID(), concurso: concurso.id, temaId: null, tema: '', comandos: [], texto: '', origem: 'rascunho', avaliacao: null,
     errosRecusados: [], nc: null, ne: null, npd: null, criadaEm: agora, atualizadaEm: agora, sincronizada: 0, ...parcial,
   }
 }
@@ -44,6 +45,8 @@ export async function excluirRedacao(r: RegistroRedacao) {
 
 // recalcula NE e NPD a partir dos erros aceitos (os que o usuário não recusou)
 export function aplicarAvaliacao(r: RegistroRedacao, avaliacao: AvaliacaoIA, recusados = r.errosRecusados): RegistroRedacao {
+  // AOCP: a nota é a soma dos quatro critérios; o edital não dá desconto por erro
+  if (avaliacao.criterios) return { ...r, origem: 'ia', avaliacao, errosRecusados: [], nc: avaliacao.nc, ne: avaliacao.erros.length, npd: avaliacao.nc }
   const ne = avaliacao.erros.length - recusados.filter((i) => i < avaliacao.erros.length).length
   const tl = linhasParaNota(r.texto)
   return { ...r, origem: 'ia', avaliacao, errosRecusados: recusados, nc: avaliacao.nc, ne, npd: calcularNpd(avaliacao.nc, ne, tl) }
@@ -72,7 +75,7 @@ export async function corrigirComIA(r: RegistroRedacao, motivadores: string[] = 
   const resp = await fetch('/api/corrigir', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${t}` },
-    body: JSON.stringify({ tema: r.tema, comandos: r.comandos, motivadores, linhas: linhasDoTexto(r.texto) }),
+    body: JSON.stringify({ concurso: concurso.id, tema: r.tema, comandos: r.comandos, motivadores, linhas: linhasDoTexto(r.texto) }),
   })
   const corpo = await resp.json().catch(() => ({ erro: `Erro ${resp.status} do servidor.` }))
   if (!resp.ok) throw new Error(corpo.erro ?? `Erro ${resp.status}`)
@@ -82,6 +85,7 @@ export async function corrigirComIA(r: RegistroRedacao, motivadores: string[] = 
 // Prompt para colar no Claude ou no ChatGPT (reserva, sem cota)
 export function montarPromptManual(r: RegistroRedacao, motivadores: string[] = []): string {
   const linhas = linhasDoTexto(r.texto)
+  if (concurso.redacao.porCriterio) return promptAocp(r.tema, linhas, motivadores)
   const porComando = Math.round((24 / Math.max(1, r.comandos.length)) * 100) / 100
   const faixa = (de: number, ate: number) => `${Math.round(de * porComando * 100) / 100} a ${Math.round(ate * porComando * 100) / 100}`
   return `Você é examinador rigoroso da banca Cebraspe. Corrija esta redação da prova discursiva do concurso do Corpo de Bombeiros Militar de Alagoas (praça), em português. Não é correção do ENEM: nenhuma nota é alta por padrão, e proposta de intervenção só conta se um comando pedir. Fuga ao tema zera.
@@ -103,6 +107,25 @@ COMANDOS:
 ${r.comandos.map((c, i) => `${i + 1}. ${c}`).join('\n')}
 ${motivadores.length ? `\nTEXTOS MOTIVADORES:\n${motivadores.map((m, i) => `Texto ${i + 1}: ${m}`).join('\n')}\n` : ''}
 TEXTO (linhas numeradas):
+${linhas.map((l, i) => `${String(i + 1).padStart(2, '0')}| ${l}`).join('\n')}`
+}
+
+function promptAocp(tema: string, linhas: string[], motivadores: string[]): string {
+  return `Você é examinador rigoroso do Instituto AOCP. Corrija esta redação do concurso para Soldado do Corpo de Bombeiros Militar de Pernambuco, em português. É um texto dissertativo-argumentativo de 15 a 20 linhas, que vale 40 pontos, com mínimo de 12.
+
+Dê uma nota de 0 a 10 em cada critério do edital, com uma justificativa curta e o que faltou para a nota máxima:
+1. Atendimento e desenvolvimento do tema, informatividade e argumentação.
+2. Coesão dentro dos parágrafos e entre eles, e coerência (progressão, articulação, não contradição).
+3. Estrutura do texto dissertativo-argumentativo e dos parágrafos.
+4. Modalidade gramatical: pontuação, grafia, concordância, regência e colocação pronominal.
+
+Fuga ao tema ou texto que não seja dissertativo zera. Menos de 15 linhas tira pontos; o que passa de 20 é desconsiderado. Proposta de intervenção não é exigida. Liste cada erro gramatical com a linha, o trecho e a correção. O edital não dá desconto fixo por erro: não invente fórmula.
+
+Termine com a nota total de 0 a 40, a margem em relação a 12 e até três prioridades com um exemplo de reescrita.
+
+TEMA: ${tema}
+${motivadores.length ? `\nTEXTOS DE APOIO:\n${motivadores.map((m, i) => `Texto ${i + 1}: ${m}`).join('\n')}\n` : ''}
+TEXTO (${linhas.filter((l) => l.trim()).length} linhas, numeradas):
 ${linhas.map((l, i) => `${String(i + 1).padStart(2, '0')}| ${l}`).join('\n')}`
 }
 
@@ -143,7 +166,10 @@ export function errosFrequentes(redacoes: RegistroRedacao[]): { nome: string; n:
 }
 
 // tópico de Português para revisar cada categoria de erro (as sem tópico no edital ficam de fora)
-export const TOPICO_DO_ERRO: Record<string, string> = {
+export const TOPICO_DO_ERRO: Record<string, string> = concurso.id === 'cbmpe' ? {
+  Crase: 'PEPT-08', 'Concordância': 'PEPT-13', 'Regência': 'PEPT-14', 'Pontuação': 'PEPT-12', 'Acentuação': 'PEPT-06',
+  'Colocação pronominal': 'PEPT-15', 'Tempo ou modo verbal': 'PEPT-07', Ortografia: 'PEPT-05',
+} : {
   Crase: 'PT-12',
   'Concordância': 'PT-10',
   'Regência': 'PT-11',
@@ -166,7 +192,7 @@ export function resumoRedacoes(redacoes: RegistroRedacao[]) {
     total: corrigidas.length,
     mediaNpd: media(corrigidas.map((r) => r.npd!)),
     melhor: Math.max(0, ...corrigidas.map((r) => r.npd!)),
-    acimaDoMinimo: corrigidas.filter((r) => r.npd! >= 15).length,
+    acimaDoMinimo: corrigidas.filter((r) => r.npd! >= concurso.redacao.minimo).length,
     mediaNc: media(corrigidas.map((r) => r.nc ?? 0)),
     mediaErros: media(corrigidas.map((r) => r.ne ?? 0)),
     // quanto os erros tiram da nota de conteúdo, em média

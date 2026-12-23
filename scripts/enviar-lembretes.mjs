@@ -9,7 +9,7 @@ const { SUPABASE_DB_URL, VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY } = process.env
 if (!SUPABASE_DB_URL || !VAPID_PUBLIC_KEY || !VAPID_PRIVATE_KEY) { console.error('Faltam variáveis de ambiente.'); process.exit(1) }
 
 const META = 40 // meta diária padrão do app
-const PROVA = '2027-01-24'
+const PROVAS = { cbmal: ['CBMAL', '2027-01-24'], cbmpe: ['CBMPE', '2027-02-28'] }
 const FUSO = 'America/Maceio'
 
 webpush.setVapidDetails('mailto:noreply@cbmapp.local', VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY)
@@ -19,7 +19,12 @@ const partes = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: F
   .formatToParts(agora).map((p) => [p.type, p.value]))
 const hoje = `${partes.year}-${partes.month}-${partes.day}`
 const hora = Number(partes.hour)
-const faltam = Math.round((Date.parse(PROVA) - Date.parse(hoje)) / 86400000)
+// contagem regressiva do concurso principal da pessoa (metadados da conta); depois da prova, não aparece
+function contagem(principal) {
+  const [sigla, dia] = PROVAS[principal] ?? PROVAS.cbmal
+  const faltam = Math.round((Date.parse(dia) - Date.parse(hoje)) / 86400000)
+  return faltam > 0 ? ` ${faltam === 1 ? 'Falta 1 dia' : `Faltam ${faltam} dias`} para a prova do ${sigla}.` : ''
+}
 // permite rodar à mão para testar: HORA=19 node scripts/enviar-lembretes.mjs
 const horaAlvo = process.env.HORA ? Number(process.env.HORA) : hora
 
@@ -27,8 +32,9 @@ const db = new pg.Client({ connectionString: SUPABASE_DB_URL, ssl: { rejectUnaut
 await db.connect()
 
 const { rows: inscricoes } = await db.query(
-  `select endpoint, user_id, p256dh, auth from public.push_inscricoes
-   where ativo and hora = $1 and (ultimo_envio is null or ultimo_envio < $2::date)`,
+  `select i.endpoint, i.user_id, i.p256dh, i.auth, u.raw_user_meta_data ->> 'concurso_principal' as principal
+   from public.push_inscricoes i join auth.users u on u.id = i.user_id
+   where i.ativo and i.hora = $1 and (i.ultimo_envio is null or i.ultimo_envio < $2::date)`,
   [horaAlvo, hoje],
 )
 console.log(`${hoje} ${hora}h (alvo ${horaAlvo}h): ${inscricoes.length} inscrição(ões)`)
@@ -43,7 +49,7 @@ for (const i of inscricoes) {
   if (r.feitos >= META && r.revisoes === 0) { console.log('  meta batida, sem lembrete'); continue }
 
   const corpo = r.feitos === 0
-    ? `Você ainda não estudou hoje.${r.revisoes ? ` ${r.revisoes} revisões te esperam.` : ''} Faltam ${faltam} dias para a prova.`
+    ? `Você ainda não estudou hoje.${r.revisoes ? ` ${r.revisoes} revisões te esperam.` : ''}${contagem(i.principal)}`
     : r.feitos < META
       ? `${r.feitos} de ${META} itens hoje. Faltam ${META - r.feitos} para fechar a meta.${r.revisoes ? ` E ${r.revisoes} revisões pendentes.` : ''}`
       : `Meta batida! Ainda há ${r.revisoes} revisões no caderno de erros.`

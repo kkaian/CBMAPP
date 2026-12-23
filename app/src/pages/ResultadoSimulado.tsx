@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
+import { Alternativas, rotuloResposta } from '../components/Alternativas'
 import { Rico } from '../components/Rico'
 import { Botao, Card, Carregando, Pill, Secao, StatusPill } from '../components/ui'
+import { concurso } from '../lib/concurso'
 import { acharTopico, materiaDoTopico, useIndice } from '../lib/conteudo'
 import { calcularNota, diagnosticarSimulado, formatarDuracao, valeChutar, type DiagnosticoSimulado, type NotaSimulado, type Placar, type Seguranca } from '../lib/simulado'
 import { STATUS_INFO, diagnosticoPorTopico } from '../lib/stats'
@@ -40,7 +42,7 @@ export default function ResultadoSimulado({ sim, questoes, grupos }: { sim: Regi
       <Card className={`border ${nota.passou ? 'border-verde/50' : 'border-destaque/50'}`}>
         <div className="flex justify-between items-center">
           <div>
-            <div className="text-suave text-xs">Nota objetiva (certos − errados)</div>
+            <div className="text-suave text-xs">{concurso.erroAnula ? 'Nota objetiva (certos − errados)' : 'Pontos na objetiva (1 por acerto)'}</div>
             <div className={`text-3xl font-bold ${nota.total.nota >= nota.minimoTotal ? 'text-verde' : 'text-destaque'}`}>{nota.total.nota}</div>
           </div>
           <Pill cor={nota.passou ? 'green' : 'red'}>{nota.passou ? '✔ acima dos mínimos' : '✘ abaixo do mínimo'}</Pill>
@@ -49,18 +51,19 @@ export default function ResultadoSimulado({ sim, questoes, grupos }: { sim: Regi
           Mínimo {nota.proporcional ? 'proporcional ' : ''}do total: {fmt(nota.minimoTotal)}
           {nota.proporcional && ' (regra do edital ajustada ao tamanho deste simulado)'}
         </div>
+        {nota.zeradas.length > 0 && <div className="text-destaque text-[13px] mt-1">Zerou {nota.zeradas.join(', ')}: na prova da AOCP, zerar uma matéria elimina.</div>}
       </Card>
 
-      <div className="grid grid-cols-2 gap-2 mb-2.5">
+      <div className={`grid ${nota.provas.length > 2 ? 'grid-cols-3' : 'grid-cols-2'} gap-2 mb-2.5`}>
         {nota.provas.filter((p) => p.placar.itens > 0).map((p) => (
           <Card key={p.codigo} className="!mb-0">
-            <div className="text-suave text-xs">{p.codigo} · {p.placar.itens} itens</div>
+            <div className="text-suave text-xs">{concurso.multipla ? p.nome : p.codigo} · {p.placar.itens} itens</div>
             <div className={`text-2xl font-bold ${p.placar.nota >= p.minimo ? 'text-verde' : 'text-destaque'}`}>{p.placar.nota}</div>
             <div className="text-suave text-[12px]">mínimo {fmt(p.minimo)}</div>
           </Card>
         ))}
       </div>
-      <div className="text-suave text-[12px] mb-3">Na prova real ainda conta a redação (P3, mínimo 15 de 30).</div>
+      <div className="text-suave text-[12px] mb-3">Na prova real ainda conta a redação ({concurso.multipla ? '' : 'P3, '}mínimo {concurso.redacao.minimo} de {concurso.redacao.max}).</div>
 
       <div className="grid grid-cols-3 gap-2 mb-2.5">
         <Card className="!mb-0 text-center"><div className="text-2xl font-bold text-verde">{nota.total.certos}</div><div className="text-suave text-xs">certos</div></Card>
@@ -77,7 +80,7 @@ export default function ResultadoSimulado({ sim, questoes, grupos }: { sim: Regi
       {nota.total.brancos > 0 && (
         <Card className="text-sm">
           <div className="font-semibold mb-1">Os brancos foram boa escolha?</div>
-          {chute ? (
+          {!concurso.erroAnula ? <span>Não: na AOCP o erro não desconta. Responda todas, mesmo no chute. Ao acaso, {nota.total.brancos} {nota.total.brancos === 1 ? 'branco renderia' : 'brancos renderiam'} em média {fmt(nota.total.brancos / 5)} ponto(s).</span> : chute ? (
             chute.acerto > 0.5
               ? <span>Seus chutes acertam <b>{Math.round(chute.acerto * 100)}%</b> ({chute.n} chutes). Acima de 50%, chutar rende em média <b>+{fmt((2 * chute.acerto - 1) * nota.total.brancos)}</b> ponto(s) nesses {nota.total.brancos} brancos: vale arriscar mais.</span>
               : <span>Seus chutes acertam <b>{Math.round(chute.acerto * 100)}%</b> ({chute.n} chutes). Abaixo de 50%, chutar tira ponto: deixar em branco foi a escolha certa.</span>
@@ -137,8 +140,8 @@ function Revisao({ sim, questoes, grupos, filtro, errosCerteza, inseguros }: {
                 {sim.tempos[q.id] > 0 && <> · {formatarDuracao(sim.tempos[q.id])}</>}
               </span>
               <span>
-                você: <b className={r === 'B' ? '' : certo ? 'text-verde' : 'text-destaque'}>{r === 'B' ? 'branco' : r === 'C' ? 'CERTO' : 'ERRADO'}</b>
-                {' · '}gabarito: <b>{q.gabarito === 'C' ? 'CERTO' : 'ERRADO'}</b>
+                você: <b className={r === 'B' ? '' : certo ? 'text-verde' : 'text-destaque'}>{r === 'B' ? 'branco' : rotuloResposta(r)}</b>
+                {' · '}gabarito: <b>{rotuloResposta(q.gabarito)}</b>
               </span>
             </div>
             {grupo && (
@@ -148,6 +151,7 @@ function Revisao({ sim, questoes, grupos, filtro, errosCerteza, inseguros }: {
               </details>
             )}
             <Rico texto={q.enunciado} className="text-[15px]" />
+            {q.alternativas && <div className="mt-2"><Alternativas q={q} marcada={r} gabarito /></div>}
             <div className="border-t border-linha mt-2 pt-2 text-[13px]"><Rico texto={q.comentario} /></div>
           </Card>
         )
@@ -181,7 +185,7 @@ function Diagnostico({ d, nota, paraCaderno }: { d: DiagnosticoSimulado; nota: N
     pior && pior.placar.errados + pior.placar.brancos > 0 && `Menor aproveitamento: ${pior.nome} (nota ${pior.placar.nota} em ${pior.placar.itens} ${pior.placar.itens === 1 ? 'item' : 'itens'}).`,
     d.errosCerteza.length > 0 && `${d.errosCerteza.length} ${d.errosCerteza.length === 1 ? 'erro' : 'erros'} com certeza: aqui você acha que sabe, e é onde mais perde ponto sem perceber.`,
     d.inseguros.length > 0 && `${d.inseguros.length} ${d.inseguros.length === 1 ? 'acerto' : 'acertos'} na dúvida ou no chute: o ponto veio, mas o assunto ainda não está firme.`,
-    nota.total.brancos > 0 && `${nota.total.brancos} em branco: não tiraram ponto, mas também não somaram.`,
+    nota.total.brancos > 0 && `${nota.total.brancos} em branco: ${concurso.erroAnula ? 'não tiraram ponto, mas também não somaram' : 'pontos deixados na mesa, porque o erro não desconta'}.`,
     faixas.length === 1 && faixas[0] === 'sem' && 'Você não marcou a segurança nas respostas. Marque na próxima prova para este diagnóstico ficar mais preciso.',
   ].filter(Boolean) as string[]
 
@@ -241,7 +245,7 @@ function Diagnostico({ d, nota, paraCaderno }: { d: DiagnosticoSimulado; nota: N
                 <span className="w-6 text-center text-verde">{t.certos}</span>
                 <span className="w-6 text-center text-destaque">{t.errados}</span>
                 <span className="w-6 text-center">{t.brancos}</span>
-                <span className="w-10 text-right font-semibold">{t.certos - t.errados}</span>
+                <span className="w-10 text-right font-semibold">{concurso.erroAnula ? t.certos - t.errados : t.certos}</span>
               </button>
             ))}
           </div>

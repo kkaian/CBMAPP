@@ -1,14 +1,14 @@
-import { useLiveQuery } from 'dexie-react-hooks'
 import { Link, useNavigate } from 'react-router-dom'
 import { useAuth } from '../auth'
+import { TEXTO_SEM_BANCO } from '../components/Alternativas'
 import { CardInstalar } from '../components/Extras'
 import { CartaoXp, LinhaMissao, NovaMissao, useMissoesPessoais, type ItemMissao } from '../components/Missoes'
 import { Anel, Botao, Card, Carregando, Pill, Secao } from '../components/ui'
-import { acharTopico, useIndice } from '../lib/conteudo'
-import { db } from '../lib/db'
+import { acharTopico, itensNoBanco, useIndice } from '../lib/conteudo'
+import { concurso } from '../lib/concurso'
 import { diaLocal, diasEntre, formatarDia, somarDias } from '../lib/datas'
 import { calcularStreak, condecoracoes, extratoXp, diasComEstudo, metaTrilhaSemanal, metasMensais, montarMissao, patente } from '../lib/stats'
-import { useLeituras, useMetaDiaria, useRespostas, useRevisoes } from '../lib/useDados'
+import { useLeituras, useMetaDiaria, useRedacoes, useRespostas, useRevisoes, useSimuladosConcluidos, useTodasRespostas } from '../lib/useDados'
 
 function saudacao() {
   const h = new Date().getHours()
@@ -23,21 +23,23 @@ export default function Inicio() {
   const meta = useMetaDiaria()
   const { usuario } = useAuth()
   const nav = useNavigate()
-  const simulados = useLiveQuery(() => db.simulados.where('status').equals('concluido').toArray(), [])
-  const redacoes = useLiveQuery(() => db.redacoes.toArray(), [])
+  const simulados = useSimuladosConcluidos()
+  const redacoes = useRedacoes()
+  const todas = useTodasRespostas()
   const pessoais = useMissoesPessoais()
 
   if (erro) return <Carregando texto={erro} />
-  if (!ind || !respostas || !revisoes || !leituras) return <Carregando />
+  if (!ind || !respostas || !revisoes || !leituras || !todas) return <Carregando />
 
   const hoje = diaLocal()
   const faltam = diasEntre(hoje, ind.edital.dataProva)
-  const streak = calcularStreak(diasComEstudo(respostas))
-  const ext = extratoXp({ respostas, leituras, simulados: simulados ?? [], redacoes: redacoes ?? [], metaDiaria: meta }, hoje)
+  const temBanco = itensNoBanco(ind) > 0
+  const streak = calcularStreak(diasComEstudo(todas))
+  const ext = extratoXp({ respostas, leituras, simulados: simulados ?? [], redacoes: redacoes ?? [], metaDiaria: meta, todas }, hoje)
   const xp = ext.total
   const pat = patente(xp)
   const cond = condecoracoes(xp)
-  const m = montarMissao(ind, respostas, revisoes, leituras, meta)
+  const m = montarMissao(ind, respostas, revisoes, leituras, meta, todas)
   const foco = m.focoTopico ? acharTopico(ind, m.focoTopico) : null
   const leitura = m.leituraTopico ? acharTopico(ind, m.leituraTopico) : null
   const sugerida = m.materiaSugerida ? ind.edital.materias.find((x) => x.codigo === m.materiaSugerida) ?? null : null
@@ -57,7 +59,8 @@ export default function Inicio() {
     ...(leitura && m.leituraTopico ? [{
       chave: 'leitura', periodo: 'dia' as const, feita: m.leituraFeita,
       titulo: `Resumo · ${m.leituraTopico} ${leitura.nome}`,
-      sub: m.leituraFeita ? 'lido hoje e confirmado com 10 acertos'
+      sub: !ind.resumo[m.leituraTopico]?.itens ? (m.leituraFeita ? 'lido hoje' : 'leia e marque como lido')
+        : m.leituraFeita ? 'lido hoje e confirmado com 10 acertos'
         : m.leituraAcertos > 0 || leituraMarcadaHoje ? `lido · faltam ${Math.max(0, 10 - m.leituraAcertos)} acertos no tópico para contar`
         : 'leia o resumo e depois acerte 10 itens do tópico',
       onClick: () => nav(`/t/${m.leituraTopico}`),
@@ -105,15 +108,18 @@ export default function Inicio() {
     },
     ...pessoais.itens,
   ]
+  // sem questões no banco só ficam as missões que dá para cumprir; e a obrigatória só existe onde a meta é cobrada
+  const visiveis = missoes.filter((x) => temBanco || !['semana', 'simulado', 'trilha', 'revisao'].includes(x.chave))
+    .map((x) => (concurso.cobraMetas ? x : { ...x, obrigatoria: false }))
   const ordemPeriodo = { dia: 0, semana: 1, mes: 2 }
-  missoes.sort((a, b) => ordemPeriodo[a.periodo] - ordemPeriodo[b.periodo] || Number(!!a.pessoal) - Number(!!b.pessoal) || Number(!a.obrigatoria) - Number(!b.obrigatoria))
+  visiveis.sort((a, b) => ordemPeriodo[a.periodo] - ordemPeriodo[b.periodo] || Number(!!a.pessoal) - Number(!!b.pessoal) || Number(!a.obrigatoria) - Number(!b.obrigatoria))
   const nome = usuario && usuario !== 'modo local' ? `, ${usuario}` : ''
 
   return (
     <>
       <div className="flex items-start justify-between">
         <div>
-          <div className="text-suave text-sm capitalize">{formatarDia(hoje)}</div>
+          <div className="text-suave text-sm"><Link to="/mais" className="text-azul font-semibold">{concurso.sigla}</Link> · <span className="capitalize">{formatarDia(hoje)}</span></div>
           <h2 className="text-[22px] font-bold">{saudacao()}{nome}</h2>
         </div>
         <Pill cor={streak.dias > 0 ? 'orange' : 'gray'}>🔥 {streak.dias} {streak.dias === 1 ? 'dia' : 'dias'}</Pill>
@@ -122,8 +128,8 @@ export default function Inicio() {
       <Card className="flex items-center gap-3 mt-3.5">
         <Anel valor={m.itensHoje / m.metaItens} centro={`${m.itensHoje}/${m.metaItens}`} legenda="itens hoje" />
         <div>
-          <div className="text-[28px] font-bold leading-none">{faltam} dias</div>
-          <div className="text-suave text-sm">até a prova · {ind.edital.dataProva.split('-').reverse().join('/')}</div>
+          <div className="text-[28px] font-bold leading-none">{faltam > 0 ? `${faltam} ${faltam === 1 ? 'dia' : 'dias'}` : faltam === 0 ? 'É hoje' : 'Prova feita'}</div>
+          <div className="text-suave text-sm">{faltam > 0 ? 'até a prova · ' : ''} {ind.edital.dataProva.split('-').reverse().join('/')}</div>
         </div>
       </Card>
 
@@ -140,12 +146,12 @@ export default function Inicio() {
 
       <Secao>Missões</Secao>
       <Card>
-        {missoes.map((x) => <LinhaMissao key={x.chave} m={x} />)}
+        {visiveis.map((x) => <LinhaMissao key={x.chave} m={x} />)}
         <NovaMissao onAdicionar={pessoais.adicionar} />
       </Card>
 
       <div className="flex gap-2">
-        <Botao to="/quiz?modo=relampago&n=5">⚡ Relâmpago · 5 itens</Botao>
+        {temBanco && <Botao to="/quiz?modo=relampago&n=5">⚡ Relâmpago · 5 itens</Botao>}
         <Botao variante="secundario" to="/estudar">Escolher tópico</Botao>
       </div>
 
@@ -166,7 +172,11 @@ export default function Inicio() {
         <Card className="mt-3 border border-verde/40">✅ Meta de hoje batida. Tudo o que fizer agora é bônus.</Card>
       )}
 
-      {respostas.length === 0 && (
+      {!temBanco && (
+        <Card className="mt-3 text-sm text-suave">{TEXTO_SEM_BANCO} A meta diária conta as questões feitas nos dois concursos.</Card>
+      )}
+
+      {temBanco && respostas.length === 0 && (
         <>
           <Secao>Primeiros passos</Secao>
           <Card className="text-sm text-suave">

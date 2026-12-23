@@ -1,4 +1,5 @@
 import { carregarIndice, carregarMateria, carregarTodas, materiaDoTopico, questoesPorId } from './conteudo'
+import { doConcurso } from './concurso'
 import { db } from './db'
 import { diaLocal } from './datas'
 import { cadernoDeDuvidas, diagnosticoPorTopico, revisoesPendentes } from './stats'
@@ -43,7 +44,7 @@ export async function itensDaMateria(materia: string, n: number): Promise<Questa
 }
 
 export async function itensDeRevisao(n: number): Promise<Questao[]> {
-  const pendentes = revisoesPendentes(await db.revisoes.toArray(), diaLocal())
+  const pendentes = revisoesPendentes(doConcurso(await db.revisoes.toArray()), diaLocal())
     .sort((a, b) => (a.proxima ?? '').localeCompare(b.proxima ?? ''))
     .slice(0, n)
   return questoesPorId(pendentes.map((r) => r.itemId))
@@ -51,7 +52,7 @@ export async function itensDeRevisao(n: number): Promise<Questao[]> {
 
 // Caderno de dúvidas: sorteia entre os itens do caderno, de um tópico, de uma matéria ou de todos.
 export async function itensDeDuvidas(n: number, filtro: { topico?: string; materia?: string } = {}): Promise<Questao[]> {
-  const itens = cadernoDeDuvidas(await db.respostas.toArray())
+  const itens = cadernoDeDuvidas(doConcurso(await db.respostas.toArray()))
     .filter((r) => (!filtro.topico || r.topico === filtro.topico) && (!filtro.materia || r.materia === filtro.materia))
   return questoesPorId(embaralhar(itens).slice(0, n).map((r) => r.itemId))
 }
@@ -81,7 +82,7 @@ export async function itensDaTrilha(topicos: string[], porTopico = 5): Promise<Q
 // Relâmpago: 5 itens rápidos, puxando mais dos tópicos fracos
 export async function itensRelampago(n = 5): Promise<Questao[]> {
   const todas = Object.values(await carregarTodas()).flatMap((d) => d.questoes)
-  const diag = diagnosticoPorTopico(await db.respostas.orderBy('criadaEm').toArray())
+  const diag = diagnosticoPorTopico(doConcurso(await db.respostas.orderBy('criadaEm').toArray()))
   const fracos = new Set(Object.entries(diag).filter(([, d]) => d.status === 'critico' || d.status === 'construcao').map(([t]) => t))
   const dosFracos = embaralhar(todas.filter((q) => fracos.has(q.topico))).slice(0, Math.ceil(n / 2))
   const outros = embaralhar(todas.filter((q) => !dosFracos.includes(q))).slice(0, n - dosFracos.length)
