@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PERLM-03-0001",
+  "topico": "PERLM-03",
+  "enunciado": "\"Não aceite a proposta do soldado Lima: ele chegou ao quartel há uma semana.\" A falácia presente é",
+  "alternativas": {
+   "A": "apelo à tradição, pois defende o costume.",
+   "B": "*ad hominem*, pois ataca a pessoa, e não a proposta.",
+   "C": "apelo à autoridade, pois cita um militar.",
+   "D": "falso dilema, pois oferece só duas opções.",
+   "E": "falsa causa, pois confunde sequência com causa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O tempo de serviço não mostra se a proposta é boa ou ruim.\n\n- **A:** Não se recorre a costume.\n- **C:** Nenhuma autoridade é usada como prova.\n- **D:** Não há duas opções apresentadas.\n- **E:** Não se fala em causa.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0002",
+  "topico": "PERLM-03",
+  "enunciado": "\"Quase todos os meus amigos usam esse aplicativo; logo, ele é seguro.\" O raciocínio é um exemplo de",
+  "alternativas": {
+   "A": "ladeira escorregadia.",
+   "B": "apelo à ignorância.",
+   "C": "apelo à popularidade.",
+   "D": "petição de princípio.",
+   "E": "espantalho."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O número de usuários não prova a segurança.\n\n- **A:** Seria prever uma cadeia de consequências.\n- **B:** Seria \"ninguém provou que é inseguro\".\n- **D:** Seria usar a conclusão como premissa.\n- **E:** Seria distorcer a fala de alguém.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0003",
+  "topico": "PERLM-03",
+  "enunciado": "Um relatório reuniu quatro hipóteses e, com base em todas elas, deduziu corretamente que haveria um deslizamento até sexta-feira. O deslizamento **não** ocorreu. Conclui-se que",
+  "alternativas": {
+   "A": "pelo menos uma das hipóteses é falsa.",
+   "B": "pelo menos uma das hipóteses é verdadeira.",
+   "C": "as hipóteses são verdadeiras, e a dedução estava errada.",
+   "D": "todas as hipóteses são falsas.",
+   "E": "a primeira hipótese é falsa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Se todas fossem verdadeiras, o deslizamento teria ocorrido.\n\n- **B:** Não é garantido: podem ser todas falsas.\n- **C:** O enunciado diz que a dedução foi correta.\n- **D:** Basta uma falsa para o resultado não ser garantido.\n- **E:** Não há como saber qual delas falhou.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0004",
+  "topico": "PERLM-03",
+  "enunciado": "\"Depois que trocaram o comandante, choveu a semana toda. A troca trouxe a chuva.\" Nesse raciocínio, há",
+  "alternativas": {
+   "A": "espantalho, pois se exagera a posição do comandante.",
+   "B": "generalização apressada, pois se parte de muitos casos.",
+   "C": "apelo à emoção, pois se busca comover o ouvinte.",
+   "D": "falsa causa, pois se toma a sequência no tempo como causa.",
+   "E": "*tu quoque*, pois se devolve a crítica a quem criticou."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Vir depois não é ser provocado por (*post hoc*).\n\n- **A:** Nenhuma posição é distorcida.\n- **B:** Não se cria regra geral, e há um caso só.\n- **C:** Não há recurso a sentimentos.\n- **E:** Não há crítica devolvida.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0005",
+  "topico": "PERLM-03",
+  "enunciado": "\"Ou compramos a viatura nova agora, ou o quartel vai fechar.\" A falácia é o",
+  "alternativas": {
+   "A": "apelo à autoridade.",
+   "B": "argumento circular.",
+   "C": "falso dilema.",
+   "D": "apelo à novidade.",
+   "E": "ataque pessoal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Reduz a situação a duas saídas, embora haja outras, como reformar a viatura ou alugar.\n\n- **A:** Ninguém é citado como fonte.\n- **B:** A conclusão não repete a premissa.\n- **D:** O argumento não é \"o novo é melhor\", e sim \"não há outra opção\".\n- **E:** Ninguém é atacado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0006",
+  "topico": "PERLM-03",
+  "enunciado": "O tenente disse: \"Precisamos revisar a escala de sábado\". Um colega respondeu: \"Então o senhor quer acabar com as folgas de todo mundo?\" A resposta traz a falácia do",
+  "alternativas": {
+   "A": "apelo à ignorância, pois usa a falta de provas.",
+   "B": "espantalho, pois distorce a proposta para atacá-la.",
+   "C": "apelo à tradição, pois defende a escala antiga pelo costume.",
+   "D": "*tu quoque*, pois acusa o tenente de fazer o mesmo.",
+   "E": "divisão, pois atribui à parte o que é do todo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Revisar a escala de sábado não é acabar com as folgas.\n\n- **A:** Não se fala em falta de provas.\n- **C:** O costume não é mencionado.\n- **D:** Não se diz que ele faz o que critica.\n- **E:** Não há passagem do todo para a parte.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0007",
+  "topico": "PERLM-03",
+  "enunciado": "\"Ninguém conseguiu provar que essa fiação é perigosa. Portanto, ela é segura.\" Trata-se de",
+  "alternativas": {
+   "A": "generalização apressada.",
+   "B": "falsa causa.",
+   "C": "apelo à popularidade.",
+   "D": "apelo à ignorância.",
+   "E": "petição de princípio."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A falta de prova de um lado não prova o outro.\n\n- **A:** Não se parte de poucos casos para uma regra.\n- **B:** Não se aponta uma causa.\n- **C:** Não se fala em quantidade de pessoas que acreditam.\n- **E:** A premissa é diferente da conclusão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0008",
+  "topico": "PERLM-03",
+  "enunciado": "Assinale a alternativa que apresenta um argumento que **não** é falacioso.",
+  "alternativas": {
+   "A": "Você também dirige rápido. Logo, sua crítica não vale.",
+   "B": "Dois turistas foram mal-educados. Logo, os turistas são mal-educados.",
+   "C": "Todo bombeiro sabe nadar. Caio sabe nadar. Logo, Caio é bombeiro.",
+   "D": "O ator disse que o remédio funciona. Logo, funciona.",
+   "E": "Todo bombeiro sabe nadar. Caio não sabe nadar. Logo, Caio não é bombeiro."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É dedução válida: quem está fora do conjunto maior está fora do menor.\n\n- **A:** *Tu quoque*.\n- **B:** Generalização apressada.\n- **C:** Afirma o consequente: há nadadores que não são bombeiros.\n- **D:** Apelo a autoridade de outra área.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0009",
+  "topico": "PERLM-03",
+  "enunciado": "\"Esse livro diz a verdade, porque está escrito nele que tudo o que contém é verdadeiro.\" O problema do argumento é",
+  "alternativas": {
+   "A": "usar a própria conclusão como prova (petição de princípio).",
+   "B": "tirar uma regra de poucos casos (generalização apressada).",
+   "C": "atacar o autor do livro (*ad hominem*).",
+   "D": "recorrer ao que a maioria pensa (apelo à popularidade).",
+   "E": "apresentar apenas duas saídas (falso dilema), quando existem várias outras."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O livro é usado para garantir o próprio livro: raciocínio circular.\n\n- **B:** Não se parte de casos particulares.\n- **C:** O autor não é atacado.\n- **D:** A maioria não é citada.\n- **E:** Não há opções apresentadas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0010",
+  "topico": "PERLM-03",
+  "enunciado": "\"Cada jogador da seleção é excelente. Logo, a seleção é excelente.\" A falácia cometida é a de",
+  "alternativas": {
+   "A": "falsa analogia, pois compara coisas diferentes.",
+   "B": "pista falsa, pois muda de assunto.",
+   "C": "acidente, pois aplica uma regra geral a uma exceção.",
+   "D": "divisão, pois atribui às partes uma qualidade do todo.",
+   "E": "composição, pois atribui ao todo uma qualidade das partes."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Bons jogadores podem não formar um bom conjunto.\n\n- **A:** Não se comparam dois casos.\n- **B:** O assunto é o mesmo.\n- **C:** Não há regra geral aplicada a exceção.\n- **D:** É o caminho inverso.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0011",
+  "topico": "PERLM-03",
+  "enunciado": "Ao ser criticado por não usar o cinto, o motorista responde: \"Você também não usa\". A resposta",
+  "alternativas": {
+   "A": "não refuta a crítica, pois a conduta de quem critica não muda o fato.",
+   "B": "é um argumento por analogia bem construído.",
+   "C": "refuta a crítica, pois mostra que ela é injusta.",
+   "D": "é um argumento válido por *modus tollens*.",
+   "E": "prova que o cinto não é necessário."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É *tu quoque*: a crítica continua valendo.\n\n- **B:** Não se comparam casos para concluir algo sobre o cinto.\n- **C:** A incoerência de quem fala não torna a crítica falsa.\n- **D:** Não há condicional nem dedução.\n- **E:** Nada é dito sobre a utilidade do cinto.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0012",
+  "topico": "PERLM-03",
+  "enunciado": "Analise as assertivas sobre falácias e assinale a alternativa que aponta a(s) correta(s).\n\nI. Um argumento falacioso pode ter conclusão verdadeira.\n\nII. Citar um especialista na área dele é sempre uma falácia.\n\nIII. \"Se chove, a rua molha. A rua molhou. Logo, choveu\" é uma falácia formal.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I**: o defeito está no raciocínio, e não necessariamente na conclusão. **II** está errada: na área dele e com base em provas, é apoio legítimo. **III**: é a afirmação do consequente.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

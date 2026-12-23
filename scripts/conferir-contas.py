@@ -13,6 +13,15 @@ from math import *  # noqa: F403
 def perto(a, b, tol=1e-9):
     return abs(a - b) <= tol
 
+def conclui(letras, premissas, conclusao="True"):
+    """A conclusão é verdadeira em todas as linhas da tabela-verdade em que as premissas são verdadeiras? (e há ao menos uma)"""
+    linhas = [dict(zip(letras, v)) for v in product([True, False], repeat=len(letras))]
+    linhas = [l for l in linhas if eval(premissas, {}, l)]
+    return bool(linhas) and all(eval(conclusao, {}, l) for l in linhas)
+
+def equivale(letras, a, b):
+    return all(bool(eval(a, {}, dict(zip(letras, v)))) == bool(eval(b, {}, dict(zip(letras, v)))) for v in product([True, False], repeat=len(letras)))
+
 ruins = 0
 for arq in sys.argv[1:]:
     blocos = re.split(r"^## ", open(arq, encoding="utf8").read(), flags=re.M)[1:]

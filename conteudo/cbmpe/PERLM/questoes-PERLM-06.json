@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PERLM-06-0001",
+  "topico": "PERLM-06",
+  "enunciado": "De 7 soldados e 4 cabos, será formada uma equipe com 3 soldados e 2 cabos. O número de equipes possíveis é",
+  "alternativas": {
+   "A": "2.520",
+   "B": "210",
+   "C": "462",
+   "D": "41",
+   "E": "70"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(C_{7,3} \\times C_{4,2} = 35 \\times 6\\).\n\n- **A:** Usou arranjos no lugar de combinações.\n- **C:** Escolheu 5 entre os 11, sem separar os grupos.\n- **D:** Somou as combinações em vez de multiplicar.\n- **E:** Calculou \\(35 \\times 2\\).",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0002",
+  "topico": "PERLM-06",
+  "enunciado": "Uma equipe de 4 pessoas será escolhida entre 5 homens e 5 mulheres, com homens e mulheres, e **mais mulheres** do que homens. O número de escolhas é",
+  "alternativas": {
+   "A": "50",
+   "B": "210",
+   "C": "100",
+   "D": "55",
+   "E": "15"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O único caso é 3 mulheres e 1 homem: \\(10 \\times 5\\).\n\n- **B:** É o total de equipes, sem restrição.\n- **C:** É o caso de 2 mulheres e 2 homens.\n- **D:** Incluiu a equipe só de mulheres, que não tem homem.\n- **E:** Somou \\(10 + 5\\).",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0003",
+  "topico": "PERLM-06",
+  "enunciado": "As letras da palavra CORAGEM são permutadas de todas as formas possíveis. A porcentagem de permutações que **começam por consoante** é, aproximadamente,",
+  "alternativas": {
+   "A": "80%",
+   "B": "14%",
+   "C": "50%",
+   "D": "57%",
+   "E": "43%"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Consoantes: C, R, G e M: 4 em 7 letras diferentes. Cada letra tem a mesma chance de ser a primeira.\n\n- **A:** Dividiu 4 por 5.\n- **B:** É a chance de começar por uma letra específica.\n- **C:** As quantidades de vogais e consoantes são diferentes.\n- **E:** É a porcentagem das que começam por **vogal**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0004",
+  "topico": "PERLM-06",
+  "enunciado": "Com as letras da palavra SERTÃO (considere Ã como A), formam-se anagramas. O número dos que começam por consoante **e** terminam por vogal é",
+  "alternativas": {
+   "A": "144",
+   "B": "360",
+   "C": "216",
+   "D": "720",
+   "E": "72"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Primeira: 3 consoantes. Última: 3 vogais. Meio: \\(4! = 24\\). \\(3 \\times 3 \\times 24\\).\n\n- **A:** Usou \\(3 \\times 2 \\times 24\\).\n- **B:** Exigiu só uma das duas condições.\n- **D:** É o total de anagramas.\n- **E:** Usou \\(3 \\times 24\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0005",
+  "topico": "PERLM-06",
+  "enunciado": "Assinale a alternativa que descreve uma situação de **combinação**.",
+  "alternativas": {
+   "A": "Escolher 3 livros, entre 10, para levar em uma viagem.",
+   "B": "Criar uma senha de 3 algarismos distintos.",
+   "C": "Escolher presidente e vice entre 10 sócios.",
+   "D": "Organizar 10 pessoas em uma fila.",
+   "E": "Definir o 1º, o 2º e o 3º lugares entre 10 atletas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A ordem da escolha não muda o conjunto levado.\n\n- **B:** A ordem importa: arranjo.\n- **C:** Os cargos são diferentes: arranjo.\n- **D:** Usa todos, em ordem: permutação.\n- **E:** A ordem importa: arranjo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0006",
+  "topico": "PERLM-06",
+  "enunciado": "Uma sala tem 5 portas. O número de maneiras de entrar por uma porta e sair por outra, **diferente** da primeira, é",
+  "alternativas": {
+   "A": "9",
+   "B": "120",
+   "C": "20",
+   "D": "10",
+   "E": "25"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(5 \\times 4\\).\n\n- **A:** Somou \\(5 + 4\\).\n- **B:** Calculou \\(5!\\).\n- **D:** Dividiu por 2, mas entrar por A e sair por B é diferente do contrário.\n- **E:** Permitiu sair pela mesma porta.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0007",
+  "topico": "PERLM-06",
+  "enunciado": "Seis amigos vão ao cinema e ocupam seis poltronas em fila. Dois deles, Ivo e Lia, querem ficar **juntos**. O número de maneiras de acomodá-los é",
+  "alternativas": {
+   "A": "480",
+   "B": "48",
+   "C": "120",
+   "D": "240",
+   "E": "720"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ivo e Lia formam um bloco: \\(5! = 120\\). Trocando os dois de lugar: \\(\\times 2\\).\n\n- **A:** É o número de maneiras em que ficam **separados**.\n- **B:** Usou \\(4! \\times 2\\).\n- **C:** Esqueceu de trocar os dois de lugar.\n- **E:** É o total, sem restrição.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0008",
+  "topico": "PERLM-06",
+  "enunciado": "Em um tabuleiro de ruas, uma viatura precisa andar 4 quadras para o leste e 3 para o norte, sem outros movimentos. O número de caminhos possíveis é",
+  "alternativas": {
+   "A": "210",
+   "B": "35",
+   "C": "5.040",
+   "D": "12",
+   "E": "7"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São 7 passos, e basta escolher quais 3 são para o norte: \\(C_{7,3}\\).\n\n- **A:** Calculou \\(7 \\times 6 \\times 5\\), sem dividir por \\(3!\\).\n- **C:** Calculou \\(7!\\), sem descontar os passos iguais.\n- **D:** Multiplicou 4 por 3.\n- **E:** Somou as quadras.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0009",
+  "topico": "PERLM-06",
+  "enunciado": "O valor de \\(\\dfrac{9!}{7!}\\) é",
+  "alternativas": {
+   "A": "17",
+   "B": "504",
+   "C": "63",
+   "D": "2",
+   "E": "72"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(9 \\times 8\\), pois o \\(7!\\) se cancela.\n\n- **A:** Somou \\(9 + 8\\).\n- **B:** Calculou \\(9 \\times 8 \\times 7\\).\n- **C:** Multiplicou 9 por 7.\n- **D:** Subtraiu 9 e 7.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0010",
+  "topico": "PERLM-06",
+  "enunciado": "Sobre os anagramas da palavra BONITA, que tem 6 letras diferentes, é correto afirmar que",
+  "alternativas": {
+   "A": "são 360 no total.",
+   "B": "mais anagramas começam por B do que por A.",
+   "C": "metade deles começa por vogal.",
+   "D": "6 deles têm as letras em ordem alfabética.",
+   "E": "60 deles começam por B."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Há 3 vogais em 6 letras: \\(3 \\times 5! = 360\\), metade de 720.\n\n- **A:** São \\(6! = 720\\).\n- **B:** Cada letra inicia 120.\n- **D:** Só um: ABINOT.\n- **E:** São \\(5! = 120\\).",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0011",
+  "topico": "PERLM-06",
+  "enunciado": "Um cofre tem senha de 3 letras **distintas**, escolhidas entre A, B, C, D e E. Quem sabe que a senha começa por C precisa testar, no máximo,",
+  "alternativas": {
+   "A": "25 senhas.",
+   "B": "12 senhas.",
+   "C": "16 senhas.",
+   "D": "60 senhas.",
+   "E": "20 senhas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Restam 4 letras para a segunda posição e 3 para a terceira: \\(4 \\times 3\\).\n\n- **A:** Permitiu repetição com as 5 letras.\n- **C:** Permitiu repetição entre as 4 letras restantes.\n- **D:** É o total, sem a informação.\n- **E:** Usou \\(5 \\times 4\\), sem retirar o C.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0012",
+  "topico": "PERLM-06",
+  "enunciado": "Um grupo tem 6 pessoas. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. É possível formar 15 duplas.\n\nII. O número de equipes de 4 pessoas é igual ao de duplas.\n\nIII. O número de formas de escolher um chefe e um auxiliar é 15.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "Apenas I e II."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I**: \\(C_{6,2} = 15\\). **II**: escolher 4 é o mesmo que escolher os 2 que ficam de fora. **III** está errada: com funções diferentes, são \\(6 \\times 5 = 30\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

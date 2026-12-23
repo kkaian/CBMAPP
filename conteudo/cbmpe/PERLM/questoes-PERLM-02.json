@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PERLM-02-0001",
+  "topico": "PERLM-02",
+  "enunciado": "A negação da proposição \"Todos os extintores estão carregados\" é",
+  "alternativas": {
+   "A": "Todos os equipamentos carregados são extintores.",
+   "B": "Todos os extintores estão descarregados.",
+   "C": "Existe extintor que está carregado.",
+   "D": "Nenhum extintor está carregado.",
+   "E": "Existe extintor que não está carregado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Para derrubar \"todos\", basta um contraexemplo.\n\n- **A:** Inverte os termos, sem negar.\n- **B:** Diz o mesmo que \"nenhum está carregado\".\n- **C:** Pode ser verdadeira junto com a frase original.\n- **D:** Exagera: a negação não exige que todos estejam vazios.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0002",
+  "topico": "PERLM-02",
+  "enunciado": "A negação de \"Nenhum recruta faltou\" é",
+  "alternativas": {
+   "A": "Todos os recrutas faltaram.",
+   "B": "Algum recruta não faltou.",
+   "C": "Pelo menos um recruta faltou.",
+   "D": "Todo recruta compareceu.",
+   "E": "Nenhum recruta compareceu."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Nenhum\" é negado por \"algum\".\n\n- **A:** Exagera: basta um.\n- **B:** Pode ser verdadeira junto com a original.\n- **D:** Diz o mesmo que a original.\n- **E:** Também exagera e muda o verbo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0003",
+  "topico": "PERLM-02",
+  "enunciado": "Sabe-se que todo mergulhador é bom nadador. Logo, é correto concluir que",
+  "alternativas": {
+   "A": "quem não é bom nadador não é mergulhador.",
+   "B": "quem não é mergulhador não é bom nadador.",
+   "C": "não existe bom nadador que não seja mergulhador.",
+   "D": "quem é bom nadador é mergulhador.",
+   "E": "todas as pessoas do grupo são mergulhadoras."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É a contrapositiva: fora do conjunto maior, está fora do menor.\n\n- **B:** É a inversa, que não é garantida.\n- **C:** Afirma o mesmo que \"todo nadador é mergulhador\".\n- **D:** Pode haver nadadores que não mergulham.\n- **E:** A frase não diz isso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0004",
+  "topico": "PERLM-02",
+  "enunciado": "Considere verdadeiras as premissas: \"Algum cabo é paraquedista\" e \"Nenhum paraquedista é músico\". Conclui-se, com certeza, que",
+  "alternativas": {
+   "A": "todo paraquedista é cabo.",
+   "B": "algum cabo não é músico.",
+   "C": "algum músico é paraquedista.",
+   "D": "nenhum cabo é músico.",
+   "E": "algum cabo é músico."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O cabo que é paraquedista está fora do conjunto dos músicos.\n\n- **A:** As premissas só garantem **algum** em comum.\n- **C:** Contraria a segunda premissa.\n- **D:** Outros cabos, que não são paraquedistas, podem ser músicos.\n- **E:** É possível, mas não é garantido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0005",
+  "topico": "PERLM-02",
+  "enunciado": "Se o conjunto S está contido no conjunto A, e S não é vazio, então é correto afirmar que",
+  "alternativas": {
+   "A": "existe elemento de S que não pertence a A.",
+   "B": "quem pertence a A pertence a S.",
+   "C": "existe elemento de A que não pertence a S.",
+   "D": "quem não pertence a A não pertence a S.",
+   "E": "a interseção de A e S é vazia."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Todo elemento de S está em A. Fora de A, não há ninguém de S.\n\n- **A:** Contraria a definição de subconjunto.\n- **B:** Só vale se forem iguais.\n- **C:** Os dois conjuntos podem ser iguais.\n- **E:** A interseção é o próprio S, que não é vazio.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0006",
+  "topico": "PERLM-02",
+  "enunciado": "Assinale a alternativa que apresenta um par de proposições em que uma é a **negação** da outra.",
+  "alternativas": {
+   "A": "\"Toda viatura é nova\" e \"Alguma viatura não é nova\".",
+   "B": "\"Toda viatura é nova\" e \"Nenhuma viatura é nova\".",
+   "C": "\"Toda viatura é nova\" e \"Alguma viatura é nova\".",
+   "D": "\"Nenhuma viatura é nova\" e \"Alguma viatura não é nova\".",
+   "E": "\"Alguma viatura é nova\" e \"Alguma viatura não é nova\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** São contraditórias: uma é verdadeira, e a outra, falsa, sempre.\n\n- **B:** As duas podem ser falsas ao mesmo tempo.\n- **C:** As duas podem ser verdadeiras ao mesmo tempo.\n- **D:** As duas podem ser verdadeiras ao mesmo tempo.\n- **E:** As duas podem ser verdadeiras ao mesmo tempo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0007",
+  "topico": "PERLM-02",
+  "enunciado": "A frase \"Nem todo voluntário é treinado\" é equivalente a",
+  "alternativas": {
+   "A": "\"Algum treinado não é voluntário\".",
+   "B": "\"Nenhum voluntário é treinado\".",
+   "C": "\"Algum voluntário não é treinado\".",
+   "D": "\"Todo treinado é voluntário\".",
+   "E": "\"Todo voluntário não é treinado\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Nem todo\" é a negação de \"todo\".\n\n- **A:** Inverte os termos.\n- **B:** Vai além do que a frase diz.\n- **D:** Não decorre da frase.\n- **E:** É o mesmo que \"nenhum é treinado\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0008",
+  "topico": "PERLM-02",
+  "enunciado": "Considere: \"Todo socorrista tem curso\" e \"Alguns motoristas têm curso\". A partir dessas premissas, é correto afirmar que",
+  "alternativas": {
+   "A": "algum motorista é socorrista, com certeza.",
+   "B": "algum socorrista não tem curso.",
+   "C": "todo motorista com curso é socorrista.",
+   "D": "nenhum motorista é socorrista, com certeza.",
+   "E": "é possível que nenhum motorista seja socorrista."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Os dois grupos estão ligados a \"ter curso\", mas podem não se encontrar.\n\n- **A:** O motorista com curso pode não ser socorrista.\n- **B:** Contraria a primeira premissa.\n- **C:** Inverte a primeira premissa.\n- **D:** Também não é garantido: pode haver encontro.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0009",
+  "topico": "PERLM-02",
+  "enunciado": "A proposição \\(\\exists x \\in \\mathbb{N},\\; x + 4 = 9\\) é",
+  "alternativas": {
+   "A": "uma sentença aberta, sem valor lógico definido.",
+   "B": "verdadeira, pois x = 5 satisfaz a igualdade.",
+   "C": "verdadeira, pois qualquer natural satisfaz a igualdade.",
+   "D": "falsa, pois x = 1 não satisfaz a igualdade.",
+   "E": "falsa, pois só há um valor possível."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Para \"existe\", um exemplo basta.\n\n- **A:** O quantificador a transforma em proposição.\n- **C:** Só o 5 satisfaz.\n- **D:** Um caso que falha não derruba \"existe\".\n- **E:** \"Existe\" pede pelo menos um.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0010",
+  "topico": "PERLM-02",
+  "enunciado": "Em uma turma de 40 alunos, 28 têm curso de primeiros socorros e 25 têm curso de combate a incêndio. O número **mínimo** de alunos que têm os dois cursos é",
+  "alternativas": {
+   "A": "3",
+   "B": "12",
+   "C": "0",
+   "D": "13",
+   "E": "25"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mesmo que ninguém fique sem curso, a soma passa do total em 13: \\(28 + 25 - 40\\).\n\n- **A:** É a diferença entre os dois grupos.\n- **B:** É o número de alunos sem primeiros socorros.\n- **C:** Seria possível se a soma não passasse de 40.\n- **E:** É o **máximo** possível.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0011",
+  "topico": "PERLM-02",
+  "enunciado": "A negação de \"Todo candidato corre e nada\" é",
+  "alternativas": {
+   "A": "Nenhum candidato corre e nada.",
+   "B": "Algum candidato não corre e não nada.",
+   "C": "Algum candidato não corre ou não nada.",
+   "D": "Algum candidato corre ou nada.",
+   "E": "Todo candidato não corre ou não nada."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Todo\" vira \"algum\", e o \"e\" vira \"ou\", com as duas partes negadas.\n\n- **A:** \"Nenhum\" não é a negação de \"todo\".\n- **B:** Faltou trocar o \"e\" por \"ou\".\n- **D:** Faltou negar as partes.\n- **E:** Faltou trocar o quantificador.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0012",
+  "topico": "PERLM-02",
+  "enunciado": "Considere verdadeiras: \"Todo A é B\" e \"Nenhum B é C\", com A não vazio. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Nenhum A é C.\n\nII. Todo B é A.\n\nIII. Algum B é A.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I**: A está dentro de B, que é separado de C. **II** está errada: B pode ter elementos fora de A. **III**: como A não é vazio e está em B, há elementos comuns.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

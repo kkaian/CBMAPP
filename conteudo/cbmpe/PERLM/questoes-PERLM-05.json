@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PERLM-05-0001",
+  "topico": "PERLM-05",
+  "enunciado": "Se Lia é médica, então Rui é piloto. Se Rui é piloto, então Téo é músico. Sabe-se que Téo **não** é músico. Então,",
+  "alternativas": {
+   "A": "Lia é médica ou Rui é piloto.",
+   "B": "Rui é piloto, e Lia não é médica.",
+   "C": "Lia não é médica, e Rui não é piloto.",
+   "D": "Lia é médica.",
+   "E": "Lia é médica, e Rui não é piloto."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Volta-se pela corrente: sem músico, sem piloto; sem piloto, sem médica.\n\n- **A:** As duas partes são falsas.\n- **B:** Rui piloto levaria a Téo músico.\n- **D:** Levaria a Téo músico.\n- **E:** Contraria a primeira condicional.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0002",
+  "topico": "PERLM-05",
+  "enunciado": "Se Bela não canta, Davi dança. Se Bela canta, Enzo não estuda. Sabe-se que Enzo estuda. Logo,",
+  "alternativas": {
+   "A": "Davi dança.",
+   "B": "Bela canta.",
+   "C": "Davi não dança.",
+   "D": "Bela canta ou Enzo não estuda.",
+   "E": "Bela canta, e Davi dança."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Enzo estuda, então Bela não canta. Se ela não canta, Davi dança.\n\n- **B:** Se cantasse, Enzo não estudaria.\n- **C:** Bela não canta, o que obriga Davi a dançar.\n- **D:** As duas partes são falsas.\n- **E:** A primeira parte é falsa.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0003",
+  "topico": "PERLM-05",
+  "enunciado": "\"As 50 mangueiras testadas neste mês suportaram a pressão. Logo, todas as mangueiras deste modelo suportam.\" O raciocínio é",
+  "alternativas": {
+   "A": "dedutivo, pois parte de números exatos.",
+   "B": "indutivo, com conclusão provável.",
+   "C": "inválido, pois a conclusão é falsa.",
+   "D": "por analogia, pois compara dois modelos diferentes.",
+   "E": "dedutivo, com conclusão certa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Vai de casos observados a uma regra geral.\n\n- **A:** O que define a dedução é a forma, e não o uso de números.\n- **C:** Não se sabe se a conclusão é falsa.\n- **D:** Fala-se de um só modelo.\n- **E:** A dedução parte do geral. Aqui, uma mangueira não testada pode falhar.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0004",
+  "topico": "PERLM-05",
+  "enunciado": "Paula é mais velha que Rita. Sara tem a mesma idade que Rita. Tina tem a mesma idade que Paula. Logo,",
+  "alternativas": {
+   "A": "Paula é a mais nova das quatro.",
+   "B": "Sara é mais velha que Tina ou tem a idade dela.",
+   "C": "Rita e Tina têm a mesma idade.",
+   "D": "Tina é mais velha que Sara.",
+   "E": "Sara é mais velha que Paula."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Tina = Paula > Rita = Sara.\n\n- **A:** Paula e Tina são as mais velhas.\n- **B:** Sara é mais nova que Tina.\n- **C:** Tina = Paula, mais velha que Rita.\n- **E:** Sara = Rita, mais nova que Paula.",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0005",
+  "topico": "PERLM-05",
+  "enunciado": "Um lanche custa menos que um almoço. Não tenho dinheiro suficiente para comprar três lanches. Então,",
+  "alternativas": {
+   "A": "tenho dinheiro suficiente para comprar um lanche.",
+   "B": "não tenho dinheiro suficiente para comprar três almoços.",
+   "C": "não tenho dinheiro suficiente para comprar um lanche.",
+   "D": "não tenho dinheiro suficiente para comprar um almoço.",
+   "E": "tenho dinheiro suficiente para comprar dois lanches."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Três almoços custam mais que três lanches.\n\n- **A:** Também não é garantido.\n- **C:** Pode ser que eu consiga comprar um ou dois.\n- **D:** Não se sabe: um almoço pode custar menos que três lanches.\n- **E:** Não há informação que garanta.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0006",
+  "topico": "PERLM-05",
+  "enunciado": "Caio, Davi e Hugo são, não necessariamente nessa ordem, cabo, soldado e sargento. Sabe-se que: Caio não é cabo; Hugo não é sargento nem cabo. As funções de Caio, Davi e Hugo são, respectivamente,",
+  "alternativas": {
+   "A": "sargento, soldado e cabo.",
+   "B": "soldado, sargento e cabo.",
+   "C": "cabo, sargento e soldado.",
+   "D": "soldado, cabo e sargento.",
+   "E": "sargento, cabo e soldado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Hugo só pode ser soldado. Caio não é cabo, então é sargento. Davi é cabo.\n\n- **A:** Hugo não é cabo.\n- **B:** Hugo não é cabo.\n- **C:** Caio não é cabo.\n- **D:** Hugo não é sargento.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0007",
+  "topico": "PERLM-05",
+  "enunciado": "Três caixas, A, B e C, têm as inscrições: A: \"O apito está aqui\"; B: \"O apito não está aqui\"; C: \"O apito não está em A\". Sabe-se que há um só apito e que **apenas uma** inscrição é verdadeira. O apito está",
+  "alternativas": {
+   "A": "na caixa B.",
+   "B": "em nenhuma das caixas.",
+   "C": "na caixa A ou na C, sem que se possa decidir.",
+   "D": "na caixa C.",
+   "E": "na caixa A."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Em B: A é falsa, B é falsa, e C é verdadeira. Uma só verdadeira.\n\n- **B:** O enunciado garante que há um apito.\n- **C:** Os dois casos dão duas inscrições verdadeiras.\n- **D:** B e C seriam verdadeiras.\n- **E:** A e B seriam verdadeiras.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0008",
+  "topico": "PERLM-05",
+  "enunciado": "Bombeiro está para mangueira assim como pintor está para",
+  "alternativas": {
+   "A": "quadro.",
+   "B": "parede.",
+   "C": "pincel.",
+   "D": "tinta azul.",
+   "E": "artista."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A relação é entre o profissional e o instrumento de trabalho.\n\n- **A:** É o resultado do trabalho.\n- **B:** É o lugar em que ele trabalha.\n- **D:** É um material, e não o instrumento.\n- **E:** É uma categoria a que ele pode pertencer.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0009",
+  "topico": "PERLM-05",
+  "enunciado": "Se Nina é advogada, então Otto é biólogo ou Lara é chef. Se Otto é biólogo, então Lara é chef. Sabe-se que Lara **não** é chef. É correto afirmar que",
+  "alternativas": {
+   "A": "Nina é advogada ou Otto é biólogo.",
+   "B": "Otto é biólogo.",
+   "C": "Nina é advogada.",
+   "D": "se Nina é advogada, então Otto não é biólogo.",
+   "E": "Nina não é advogada, e Otto é biólogo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Lara não é chef, então Otto não é biólogo, e Nina não é advogada. Antecedente falso: condicional verdadeira.\n\n- **A:** As duas partes são falsas.\n- **B:** Levaria a Lara chef.\n- **C:** O consequente seria falso (nem biólogo nem chef).\n- **E:** A segunda parte é falsa.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0010",
+  "topico": "PERLM-05",
+  "enunciado": "O argumento \"Se é feriado, o banco fecha. É feriado. Logo, o banco fecha\" é",
+  "alternativas": {
+   "A": "válido, por afirmar o antecedente.",
+   "B": "válido, por afirmar o consequente.",
+   "C": "inválido, por afirmar o antecedente.",
+   "D": "inválido, por negar o consequente.",
+   "E": "inválido, pois há bancos que abrem no feriado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o *modus ponens*.\n\n- **B:** Afirmar o consequente é forma **inválida**.\n- **C:** Afirmar o antecedente é forma válida.\n- **D:** Nada foi negado, e negar o consequente seria válido.\n- **E:** A validade depende da forma, e não dos fatos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0011",
+  "topico": "PERLM-05",
+  "enunciado": "Em uma corrida sem empates, com Ana, Bia, Cida e Duda, foram feitas duas afirmações verdadeiras: \"Ou Ana foi a 1ª, ou Bia foi a 2ª\" e \"Ou Bia foi a 1ª, ou Duda foi a 4ª\" (as duas com \"ou\" exclusivo). Uma classificação possível, da 1ª à 4ª, é",
+  "alternativas": {
+   "A": "Cida, Bia, Duda, Ana.",
+   "B": "Ana, Cida, Bia, Duda.",
+   "C": "Cida, Ana, Duda, Bia.",
+   "D": "Bia, Ana, Cida, Duda.",
+   "E": "Ana, Bia, Cida, Duda."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ana 1ª e Bia não 2ª: a primeira vale. Duda 4ª e Bia não 1ª: a segunda vale.\n\n- **A:** Nenhuma parte da segunda afirmação seria verdadeira.\n- **C:** Nenhuma parte da primeira afirmação seria verdadeira.\n- **D:** Nenhuma parte da primeira afirmação seria verdadeira.\n- **E:** As duas partes da primeira afirmação seriam verdadeiras.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0012",
+  "topico": "PERLM-05",
+  "enunciado": "Analise as assertivas sobre argumentos e assinale a alternativa que aponta a(s) correta(s).\n\nI. Na dedução válida com premissas verdadeiras, a conclusão é necessariamente verdadeira.\n\nII. A analogia garante a conclusão, desde que os casos sejam parecidos.\n\nIII. Um argumento válido pode ter premissa falsa.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I** é a definição de validade. **II** está errada: a analogia dá conclusão **provável**. **III**: validade é questão de forma.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

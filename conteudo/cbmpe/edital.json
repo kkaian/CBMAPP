@@ -89,14 +89,24 @@
   ],
   "RLM-05": [
    [
-    "O Cebraspe dá as pistas",
-    "A banca dá as pistas"
+    "Para ser CERTO",
+    "Para ser a correta"
+   ],
+   [
+    "um item \"conclui-se que X\" só é certo se X aparecer",
+    "uma alternativa \"conclui-se que X\" só está certa se X aparecer"
    ]
   ],
   "INF-06": [
    [
     "portal interno do CBMAL",
     "portal interno da corporação"
+   ]
+  ],
+  "RLM-08": [
+   [
+    "CBMAL começando por C: \\(4! = 24\\).",
+    "NOITE começando por N: \\(4! = 24\\)."
    ]
   ]
  },
@@ -347,8 +357,7 @@
     },
     {
      "codigo": "PERLM-02",
-     "nome": "Quantificadores e diagramas lógicos",
-     "falta": "os diagramas (silogismos e quantificadores estão em Lógica de argumentação)"
+     "nome": "Quantificadores e diagramas lógicos"
     },
     {
      "codigo": "PERLM-03",

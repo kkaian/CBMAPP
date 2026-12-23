@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PERLM-07-0001",
+  "topico": "PERLM-07",
+  "enunciado": "Em um canil, 40% dos cães são machos. Entre os machos, 25% são treinados para busca. No total, 30% dos cães são treinados. Escolhido um cão ao acaso, é correto afirmar que",
+  "alternativas": {
+   "A": "o canil tem exatamente 100 cães.",
+   "B": "a probabilidade de ser fêmea **não** treinada é de 60%.",
+   "C": "há mais machos treinados do que fêmeas treinadas.",
+   "D": "a probabilidade de ser macho treinado é superior a 20%.",
+   "E": "a probabilidade de ser fêmea treinada é de 20%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Machos treinados: \\(0{,}4 \\times 0{,}25 = 10\\%\\). Fêmeas treinadas: \\(30\\% - 10\\%\\).\n\n- **A:** Só há porcentagens: a quantidade não pode ser descoberta.\n- **B:** É de \\(60\\% - 20\\% = 40\\%\\).\n- **C:** São 10% contra 20%.\n- **D:** É de 10%.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0002",
+  "topico": "PERLM-07",
+  "enunciado": "Em um depósito, metade dos extintores é da classe A, 30% são da classe B, e o restante, da classe C. Dois inspetores escolhem, cada um, um extintor ao acaso, sem saber da escolha do outro. A probabilidade de que **pelo menos um** escolha um da classe C é",
+  "alternativas": {
+   "A": "4%",
+   "B": "36%",
+   "C": "32%",
+   "D": "40%",
+   "E": "64%"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Classe C: 20%. Nenhum da classe C: \\(0{,}8 \\times 0{,}8 = 0{,}64\\).\n\n- **A:** É a chance de **os dois** escolherem C.\n- **C:** É a chance de **exatamente um** escolher C.\n- **D:** Somou 20% com 20%, contando duas vezes o caso em que os dois escolhem C.\n- **E:** É a chance de nenhum escolher C.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0003",
+  "topico": "PERLM-07",
+  "enunciado": "Uma urna tem bolas pretas e brancas. A probabilidade de retirar duas pretas, sem reposição, é \\(\\tfrac{3}{10}\\), e há 5 bolas no total. O número de bolas pretas é",
+  "alternativas": {
+   "A": "4",
+   "B": "1",
+   "C": "6",
+   "D": "3",
+   "E": "2"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{p(p - 1)}{5 \\cdot 4} = \\tfrac{3}{10} \\Rightarrow p(p - 1) = 6\\).\n\n- **A:** Daria \\(\\tfrac{12}{20}\\).\n- **B:** Não seria possível retirar duas pretas.\n- **C:** É o valor de \\(p(p - 1)\\), e passa do total de bolas.\n- **E:** Daria \\(\\tfrac{2}{20}\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0004",
+  "topico": "PERLM-07",
+  "enunciado": "Um cartão é sorteado entre 30, numerados de 1 a 30. A probabilidade de sair múltiplo de 5 **ou** de 6 é",
+  "alternativas": {
+   "A": "\\(\\tfrac13\\)",
+   "B": "\\(\\tfrac{1}{30}\\)",
+   "C": "\\(\\tfrac16\\)",
+   "D": "\\(\\tfrac15\\)",
+   "E": "\\(\\tfrac{11}{30}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Múltiplos de 5: 6. De 6: 5. O 30 está nos dois: \\(6 + 5 - 1 = 10\\). \\(\\tfrac{10}{30}\\).\n\n- **B:** É a chance de ser múltiplo dos **dois**.\n- **C:** Contou só os múltiplos de 6.\n- **D:** Contou só os múltiplos de 5.\n- **E:** Contou o 30 duas vezes.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0005",
+  "topico": "PERLM-07",
+  "enunciado": "Todos os inscritos fizeram duas etapas. Foram aprovados 200 na 1ª, 150 na 2ª e 120 nas duas. Outros 20 foram reprovados nas duas. Escolhido um inscrito ao acaso, é correto afirmar que a probabilidade de ele ter sido",
+  "alternativas": {
+   "A": "aprovado em pelo menos uma é menor que 90%.",
+   "B": "aprovado só na 1ª é de 30%.",
+   "C": "aprovado em exatamente uma etapa é de 44%.",
+   "D": "reprovado nas duas é de 10%.",
+   "E": "aprovado nas duas é maior que 50%."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Total: \\(200 + 150 - 120 + 20 = 250\\). Só uma: \\(80 + 30 = 110\\). \\(110 \\div 250\\).\n\n- **A:** \\(230 \\div 250 = 92\\%\\).\n- **B:** \\(80 \\div 250 = 32\\%\\).\n- **D:** \\(20 \\div 250 = 8\\%\\).\n- **E:** \\(120 \\div 250 = 48\\%\\).",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0006",
+  "topico": "PERLM-07",
+  "enunciado": "A probabilidade de um evento **impossível** e a de um evento **certo** são, respectivamente,",
+  "alternativas": {
+   "A": "0 e 1.",
+   "B": "0 e 0,5.",
+   "C": "−1 e 1.",
+   "D": "1 e 0.",
+   "E": "1 e 100."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O impossível nunca ocorre; o certo sempre ocorre.\n\n- **B:** O evento certo tem probabilidade 1.\n- **C:** Não existe probabilidade negativa.\n- **D:** Estão trocadas.\n- **E:** A probabilidade vai de 0 a 1, isto é, de 0% a 100%.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0007",
+  "topico": "PERLM-07",
+  "enunciado": "Três lâmpadas são retiradas, ao acaso e sem reposição, de uma caixa com 8 boas e 2 queimadas. A probabilidade de que as três sejam boas é",
+  "alternativas": {
+   "A": "\\(\\tfrac45\\)",
+   "B": "\\(\\tfrac{7}{15}\\)",
+   "C": "\\(\\tfrac{3}{10}\\)",
+   "D": "\\(\\tfrac{64}{125}\\)",
+   "E": "\\(\\tfrac{8}{15}\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac{8}{10} \\cdot \\tfrac{7}{9} \\cdot \\tfrac{6}{8} = \\tfrac{336}{720}\\).\n\n- **A:** É a chance de uma só lâmpada ser boa.\n- **C:** Dividiu 3 por 10.\n- **D:** Calculou **com** reposição.\n- **E:** É a chance de haver pelo menos uma queimada.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0008",
+  "topico": "PERLM-07",
+  "enunciado": "Dois atiradores acertam o alvo com probabilidades de 80% e 60%, de forma independente. A probabilidade de que **exatamente um** acerte é",
+  "alternativas": {
+   "A": "32%",
+   "B": "92%",
+   "C": "48%",
+   "D": "8%",
+   "E": "44%"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(0{,}8 \\times 0{,}4 + 0{,}2 \\times 0{,}6 = 0{,}32 + 0{,}12\\).\n\n- **A:** Considerou só o caso em que o primeiro acerta.\n- **B:** É a chance de **pelo menos um** acertar.\n- **C:** É a chance de os dois acertarem.\n- **D:** É a chance de os dois errarem.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0009",
+  "topico": "PERLM-07",
+  "enunciado": "Um teste detecta uma falha em 90% dos equipamentos defeituosos, mas também acusa falha em 10% dos equipamentos bons. Em um lote, 10% são defeituosos. Se o teste acusou falha, a probabilidade de o equipamento ser defeituoso é",
+  "alternativas": {
+   "A": "10%",
+   "B": "9%",
+   "C": "18%",
+   "D": "50%",
+   "E": "90%"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Em 100: 10 defeituosos (9 acusados) e 90 bons (9 acusados). \\(9 \\div 18\\).\n\n- **A:** É a chance de ser defeituoso antes do teste.\n- **B:** É a chance de ser defeituoso **e** acusado.\n- **C:** É a chance de o teste acusar falha.\n- **E:** É a chance de acusar falha **quando** há defeito.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0010",
+  "topico": "PERLM-07",
+  "enunciado": "Lançam-se uma moeda e um dado comuns. A probabilidade de sair cara **e** número maior que 4 é",
+  "alternativas": {
+   "A": "\\(\\tfrac{1}{12}\\)",
+   "B": "\\(\\tfrac16\\)",
+   "C": "\\(\\tfrac14\\)",
+   "D": "\\(\\tfrac56\\)",
+   "E": "\\(\\tfrac13\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac12 \\times \\tfrac26\\).\n\n- **A:** Contou um único número do dado.\n- **C:** Contou três números (4, 5 e 6).\n- **D:** Somou as probabilidades.\n- **E:** Considerou só o dado.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0011",
+  "topico": "PERLM-07",
+  "enunciado": "De 4 homens e 3 mulheres, sorteia-se uma comissão de 3 pessoas. A probabilidade de que ela tenha **exatamente 2** mulheres é",
+  "alternativas": {
+   "A": "\\(\\tfrac{12}{35}\\)",
+   "B": "\\(\\tfrac{3}{35}\\)",
+   "C": "\\(\\tfrac{7}{35}\\)",
+   "D": "\\(\\tfrac{18}{35}\\)",
+   "E": "\\(\\tfrac{13}{35}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(C_{3,2} \\times C_{4,1} = 3 \\times 4 = 12\\). Total: \\(C_{7,3} = 35\\).\n\n- **B:** Esqueceu de escolher o homem.\n- **C:** Somou \\(3 + 4\\) em vez de multiplicar.\n- **D:** É a chance de exatamente 1 mulher.\n- **E:** Incluiu a comissão só de mulheres (**pelo menos** 2).",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0012",
+  "topico": "PERLM-07",
+  "enunciado": "Em uma urna, 50% das bolas são azuis e 20% são verdes. Uma bola é retirada ao acaso. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A probabilidade de ser azul ou verde é 70%.\n\nII. A probabilidade de não ser azul é 50%.\n\nIII. A urna tem exatamente 10 bolas.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: os eventos não ocorrem juntos, e as chances se somam. **II**: complementar de 50%. **III** está errada: 10, 20 ou 100 bolas dariam as mesmas porcentagens.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

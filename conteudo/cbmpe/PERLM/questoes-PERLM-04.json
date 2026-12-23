@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PERLM-04-0001",
+  "topico": "PERLM-04",
+  "enunciado": "A proposição \"Se há fogo, então há fumaça\" é equivalente a",
+  "alternativas": {
+   "A": "Se há fumaça, então há fogo.",
+   "B": "Se não há fumaça, então não há fogo.",
+   "C": "Há fogo e não há fumaça.",
+   "D": "Há fogo e há fumaça.",
+   "E": "Se não há fogo, então não há fumaça."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É a contrapositiva: inverte e nega.\n\n- **A:** É a recíproca.\n- **C:** É a **negação** da condicional.\n- **D:** Afirma as duas partes, o que a condicional não faz.\n- **E:** É a inversa.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-04-0002",
+  "topico": "PERLM-04",
+  "enunciado": "A negação de \"Marcos é cabo **ou** Júlia é tenente\" é",
+  "alternativas": {
+   "A": "Marcos não é cabo e Júlia não é tenente.",
+   "B": "Marcos é cabo e Júlia não é tenente.",
+   "C": "Marcos não é cabo ou Júlia não é tenente.",
+   "D": "Marcos não é tenente e Júlia não é cabo.",
+   "E": "Marcos não é cabo e Júlia é tenente."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** De Morgan: nega as duas partes e troca \"ou\" por \"e\".\n\n- **B:** Faltou negar a primeira parte.\n- **C:** Faltou trocar o conectivo.\n- **D:** Trocou os cargos.\n- **E:** Faltou negar a segunda parte.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-04-0003",
+  "topico": "PERLM-04",
+  "enunciado": "A negação de \"Se o rio sobe, então a ponte é fechada\" é",
+  "alternativas": {
+   "A": "O rio não sobe, e a ponte é fechada.",
+   "B": "O rio não sobe, e a ponte não é fechada.",
+   "C": "Se o rio sobe, então a ponte não é fechada.",
+   "D": "Se o rio não sobe, então a ponte não é fechada.",
+   "E": "O rio sobe, e a ponte não é fechada."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mantém o antecedente **e** nega o consequente.\n\n- **A:** Negou a parte errada.\n- **B:** O antecedente não deve ser negado.\n- **C:** A negação de uma condicional não é outra condicional.\n- **D:** É a inversa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-04-0004",
+  "topico": "PERLM-04",
+  "enunciado": "\"Se Davi estudou, então será aprovado.\" Logo, para a lógica,",
+  "alternativas": {
+   "A": "Davi será aprovado.",
+   "B": "se Davi for aprovado, então estudou.",
+   "C": "Davi estudou.",
+   "D": "se Davi não for aprovado, então não estudou.",
+   "E": "se Davi não estudou, então não será aprovado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É a contrapositiva, sempre equivalente.\n\n- **A:** A frase não diz que ele estudou.\n- **B:** É a recíproca: ele pode ser aprovado por outro motivo.\n- **C:** A frase apenas supõe que ele estudou.\n- **E:** É a inversa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-04-0005",
+  "topico": "PERLM-04",
+  "enunciado": "A proposição \"Se a chave está na mesa, então a porta está aberta\" é equivalente a",
+  "alternativas": {
+   "A": "A chave não está na mesa ou a porta está aberta.",
+   "B": "A chave está na mesa ou a porta não está aberta.",
+   "C": "A chave está na mesa ou a porta está aberta.",
+   "D": "A chave não está na mesa ou a porta não está aberta.",
+   "E": "A chave não está na mesa e a porta está aberta."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Condicional vira \"ou\": nega a primeira e mantém a segunda.\n\n- **B:** Negou a parte errada.\n- **C:** Faltou negar a primeira.\n- **D:** Negou também a segunda.\n- **E:** Usou \"e\" no lugar de \"ou\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-04-0006",
+  "topico": "PERLM-04",
+  "enunciado": "A negação de \"O paciente está consciente **e**, se tiver febre, será medicado\" é",
+  "alternativas": {
+   "A": "O paciente não está consciente ou, se tiver febre, não será medicado.",
+   "B": "O paciente está consciente, ou tem febre e não será medicado.",
+   "C": "O paciente não está consciente e, se tiver febre, não será medicado.",
+   "D": "O paciente não está consciente, e tem febre e não será medicado.",
+   "E": "O paciente não está consciente, ou tem febre e não será medicado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O \"e\" vira \"ou\". A condicional negada é \"tem febre **e** não será medicado\".\n\n- **A:** A condicional foi negada com outra condicional.\n- **B:** Faltou negar a primeira parte.\n- **C:** Errou o conectivo e a negação da condicional.\n- **D:** Faltou trocar o primeiro \"e\" por \"ou\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-04-0007",
+  "topico": "PERLM-04",
+  "enunciado": "Assinale a alternativa em que a primeira proposição **implica** a segunda.",
+  "alternativas": {
+   "A": "\"P ou Q\" implica \"P\".",
+   "B": "\"Se P, então Q\" implica \"P\".",
+   "C": "\"Se P, então Q\" implica \"Q\".",
+   "D": "\"P e Q\" implica \"P\".",
+   "E": "\"P ou Q\" implica \"P e Q\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Se as duas são verdadeiras, P é verdadeira.\n\n- **A:** Pode ser que só Q seja verdadeira.\n- **B:** A condicional não afirma o antecedente.\n- **C:** A condicional pode ser verdadeira com Q falsa.\n- **E:** Basta uma verdadeira para o \"ou\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-04-0008",
+  "topico": "PERLM-04",
+  "enunciado": "A contrapositiva de \"Se não treina, então não vence\" é",
+  "alternativas": {
+   "A": "Treina e não vence.",
+   "B": "Se vence, então treina.",
+   "C": "Se não vence, então não treina.",
+   "D": "Se vence, então não treina.",
+   "E": "Se treina, então vence."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Inverte e nega: a negação de \"não vence\" é \"vence\".\n\n- **A:** Não é condicional nem equivale à frase.\n- **C:** É a recíproca.\n- **D:** Inverteu, mas só negou uma das partes.\n- **E:** É a inversa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-04-0009",
+  "topico": "PERLM-04",
+  "enunciado": "A negação de \"O tanque está cheio **e** a bomba está ligada\" é",
+  "alternativas": {
+   "A": "O tanque não está cheio e a bomba não está ligada.",
+   "B": "Se o tanque está cheio, então a bomba está ligada.",
+   "C": "O tanque não está cheio ou a bomba não está ligada.",
+   "D": "O tanque está vazio e a bomba está ligada.",
+   "E": "O tanque está cheio ou a bomba está ligada."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** De Morgan: nega as duas e troca \"e\" por \"ou\".\n\n- **A:** Faltou trocar o conectivo.\n- **B:** A negação seria \"se está cheio, a bomba **não** está ligada\".\n- **D:** Negou uma só, e \"vazio\" não é o mesmo que \"não cheio\".\n- **E:** Trocou o conectivo sem negar.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-04-0010",
+  "topico": "PERLM-04",
+  "enunciado": "A proposição \"Ana viaja se, e somente se, Bruno viaja\" é **falsa** quando",
+  "alternativas": {
+   "A": "apenas um dos dois viaja.",
+   "B": "os dois viajam.",
+   "C": "nenhum dos dois viaja.",
+   "D": "Ana viaja, qualquer que seja a decisão de Bruno.",
+   "E": "Bruno não viaja, qualquer que seja a decisão de Ana."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A bicondicional exige valores iguais. Se só um viaja, os valores diferem.\n\n- **B:** Valores iguais: verdadeira.\n- **C:** Valores iguais: verdadeira.\n- **D:** Se Bruno também viajar, é verdadeira.\n- **E:** Se Ana também não viajar, é verdadeira.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-04-0011",
+  "topico": "PERLM-04",
+  "enunciado": "Dizer que \"não é verdade que o motorista bebeu e dirigiu\" é o mesmo que dizer que o motorista",
+  "alternativas": {
+   "A": "bebeu, mas não dirigiu.",
+   "B": "dirigiu, mas não bebeu.",
+   "C": "não bebeu e não dirigiu.",
+   "D": "não bebeu ou não dirigiu.",
+   "E": "bebeu ou dirigiu."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Pelo menos uma das duas ações não ocorreu.\n\n- **A:** É só um dos casos possíveis.\n- **B:** É só um dos casos possíveis.\n- **C:** É mais do que a frase garante.\n- **E:** Trocou o conectivo sem negar.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-04-0012",
+  "topico": "PERLM-04",
+  "enunciado": "Sobre a proposição \"Se é sargento, então tem curso\", analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Equivale a \"Se não tem curso, então não é sargento\".\n\nII. Sua negação é \"É sargento e não tem curso\".\n\nIII. Equivale a \"Se tem curso, então é sargento\".",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I** é a contrapositiva. **II** é a negação correta. **III** está errada: é a recíproca, que não equivale à original.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

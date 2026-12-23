@@ -747,6 +747,11 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Raciocínio Lógico do CBMPE: 7 tópicos e 84 questões** (12 por tópico; meta 50). Com ele, o Bloco I (30 questões da prova) tem conteúdo e questões em todas as matérias.
+  - **Conteúdo:** PERLM-02 (quantificadores e diagramas) é novo, com duas figuras; os outros 6 mantêm a teoria do CBMAL com um complemento sobre a AOCP.
+  - **Conferência:** tabelas-verdade, contagens e probabilidades conferidas por programa; `conferir-contas.py` ganhou `conclui()` e `equivale()`. Falácias, diagramas e definições não têm conta: dependem de leitura.
+  - **Testado:** as 84 questões e os 7 tópicos na tela, em largura de celular. **Não testado:** conta real.
+  - **Próxima:** Física (21 tópicos, 3 sem teoria aproveitada) e Biologia (24, 10 sem teoria aproveitada).
 - **23/12** — **Matemática do CBMPE: 20 tópicos e 240 questões** (12 por tópico; meta 50).
   - **Conteúdo:** 13 tópicos com texto próprio completo (PEMAT-02, 06, 08 a 12 e 15 a 20); os outros 7 mantêm a teoria do CBMAL com um complemento sobre a AOCP. Dez figuras em SVG (Venn, paralelas, ângulo inscrito, cilindro, Tales, relações métricas, trigonometria, parábola, ciclo, reta e circunferência).
   - **Contas:** gabaritos com conta conferidos por programa (`scripts/conferir-contas.py`). As explicações das alternativas erradas não passam por essa conferência.

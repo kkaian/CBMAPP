@@ -19,5 +19,12 @@ Lido em quatro provas de 2023 enviadas pelo usuário: CBMPE Soldado, CBMPE 2º T
 - **Assuntos das provas de 2023:** frações do total e resto; sistema com dois tipos de caminhão; PA decrescente (avanço do fogo); mistura com retirada e reposição; perímetro com ponto sobre o lado; inequação que perde o zero ao simplificar; potência com expoente desmembrado; probabilidade de "pelo menos um"; porcentagem do que restou; lucro como função do 2º grau; reta e circunferência; líquido que muda de cilindro.
 - **Alternativas erradas:** o valor intermediário da conta (juros × montante, tamanho × quantidade, "quando" × "quanto"), a unidade errada e o erro clássico de cada assunto.
 
+## Raciocínio Lógico
+- **Lógica das frases:** corrente de "se… então" com um fato no fim; negação de "ou" com nomes; contrapositiva em "logo, para a lógica"; negação de "todo"; subconjunto em palavras; hipóteses que falham ("pelo menos uma é falsa").
+- **Alternativas compostas** ("Paula não é… ou César é…"): é preciso calcular o valor lógico de cada uma.
+- **Problemas:** ordenação por comparação, verdade e mentira, "ou… ou" com jurados, equipes com vários grupos (multiplicar combinações).
+- **Também caem aqui:** probabilidade com tabela de dupla entrada, urna com quantidade desconhecida, anagramas em porcentagem, taxa de juros com entrada e até reta perpendicular.
+- **Alternativas erradas:** recíproca e inversa juntas, "nenhum" no lugar de "algum não", conclusão possível tratada como certa, soma no lugar do produto.
+
 ## Outras matérias
 A preencher quando cada uma for produzida (as mesmas quatro provas trazem as demais matérias).
