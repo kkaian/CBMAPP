@@ -1,0 +1,394 @@
+[
+ {
+  "id": "PEPT-08-0041",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T35",
+  "enunciado": "Em \"Ela se acumula **junto ao teto**\", se \"teto\" fosse trocado por \"janela\", a forma correta seria",
+  "alternativas": {
+   "A": "junto as janela.",
+   "B": "junto à janela.",
+   "C": "junto na janela.",
+   "D": "junto há janela.",
+   "E": "junto a janela."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Junto a\" + \"a janela\".\n\n- **A:** Há erro de **número**.\n- **C:** A locução é \"junto **a**\".\n- **D:** \"Há\" é do verbo **haver**.\n- **E:** Falta o acento da **fusão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0042",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T36",
+  "enunciado": "Em \"uma tomada de três pinos **à qual** nada se encaixa\", ocorre crase pela fusão da preposição pedida por \"encaixar-se\" com o artigo de \"a qual\". A forma ficaria igualmente correta em",
+  "alternativas": {
+   "A": "uma peça à qual nada se ajusta.",
+   "B": "uma peça à quem nada se ajusta.",
+   "C": "uma peça à que ninguém deu valor.",
+   "D": "um plugue à qual nada se encaixa.",
+   "E": "uma peça à qual ninguém comprou."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Ajustar-se **a**\" + \"a qual\".\n\n- **B:** \"Quem\" refere-se a **pessoa** e não aceita crase.\n- **C:** Com \"que\", usa-se \"**a que**\".\n- **D:** Termo masculino pede \"**ao qual**\".\n- **E:** \"Comprar\" é transitivo **direto**: \"a qual\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0043",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T37",
+  "enunciado": "Em \"que resistiu **à ideia** no começo\", o acento grave é justificado porque",
+  "alternativas": {
+   "A": "o verbo está no passado.",
+   "B": "\"ideia\" é palavra feminina no singular, o que basta para haver o acento.",
+   "C": "\"à ideia\" é locução adverbial de modo.",
+   "D": "a expressão indica o tempo em que o fato ocorreu.",
+   "E": "\"resistir\" pede a preposição \"a\", e \"ideia\" aceita artigo feminino."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Fusão a + a.\n\n- **A:** O tempo **não** influi.\n- **B:** É preciso também a **preposição**.\n- **C:** É **objeto indireto**.\n- **D:** **Não** é locução de tempo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0044",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T38",
+  "enunciado": "Em \"pessoas submetidas **a tarefas** monótonas\", não há acento grave porque",
+  "alternativas": {
+   "A": "\"tarefas\" é palavra masculina.",
+   "B": "nunca se usa crase antes de plural em textos formais escritos.",
+   "C": "só existe a preposição, sem artigo antes de \"tarefas\".",
+   "D": "o verbo está no particípio.",
+   "E": "a expressão indica lugar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sentido genérico, no plural.\n\n- **A:** É **feminina**.\n- **B:** Usa-se com o artigo: \"**às** tarefas\".\n- **D:** Isso **não** impede a crase.\n- **E:** **Não** indica lugar.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0045",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T39",
+  "enunciado": "Em \"Nenhum navio **à vista**\", o acento grave aparece por se tratar de locução feminina. O mesmo ocorre em",
+  "alternativas": {
+   "A": "Andou a pé.",
+   "B": "Pagou a prazo.",
+   "C": "Começou a chover.",
+   "D": "Falou às pressas.",
+   "E": "Ficaram frente a frente."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Locução adverbial feminina.\n\n- **A:** \"Pé\" é **masculino**.\n- **B:** \"Prazo\" é **masculino**.\n- **C:** Antes de **verbo** não há crase.\n- **E:** Entre palavras **repetidas** não há crase.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0046",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T40",
+  "enunciado": "Em \"para sentir o chão **à sua frente**\", o acento grave é",
+  "alternativas": {
+   "A": "exigido pelo verbo \"sentir\".",
+   "B": "errado, pois não há verbo antes.",
+   "C": "facultativo antes de possessivo feminino, mas usual na locução.",
+   "D": "proibido, pois \"sua\" é pronome.",
+   "E": "obrigatório porque \"chão\" é masculino e a frase fala de um lugar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"A sua frente\" também é aceito por parte das gramáticas.\n\n- **A:** \"Sentir\" é transitivo **direto**.\n- **B:** A crase **não** depende disso.\n- **D:** Só é proibido antes dos que **não** aceitam artigo.\n- **E:** \"Chão\" **não** influi.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0047",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T41",
+  "enunciado": "Em \"apresentado ontem **à Câmara Municipal**\", se o complemento fosse \"vereadores\", a forma correta seria",
+  "alternativas": {
+   "A": "apresentado ontem há vereadores.",
+   "B": "apresentado ontem aos vereadores.",
+   "C": "apresentado ontem os vereadores.",
+   "D": "apresentado ontem à vereadores.",
+   "E": "apresentado ontem às vereadores."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Masculino plural: a + os.\n\n- **A:** \"Há\" é do verbo **haver**.\n- **C:** Falta a **preposição**.\n- **D:** **Não** há crase antes de masculino.\n- **E:** \"Vereadores\" é **masculino**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0048",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T42",
+  "enunciado": "Em \"Coloco a pessoa **ao lado de** quem tem ouvido firme\", se a expressão fosse \"à direita de\", o acento grave",
+  "alternativas": {
+   "A": "seria obrigatório, por ser locução feminina.",
+   "B": "seria facultativo, por haver pronome depois.",
+   "C": "só caberia se o verbo fosse \"ir\".",
+   "D": "seria proibido, pois \"direita\" é adjetivo.",
+   "E": "só caberia no plural."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"À direita de\", \"à esquerda de\".\n\n- **B:** Na locução, é **obrigatório**.\n- **C:** Independe do **verbo**.\n- **D:** Ali é **substantivo** na locução.\n- **E:** Usa-se no **singular**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0049",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T43",
+  "enunciado": "Em \"correu **à rainha**\", se a formiga corresse a \"Sua Majestade\", a forma correta seria",
+  "alternativas": {
+   "A": "correu às Sua Majestade.",
+   "B": "correu à Sua Majestade.",
+   "C": "correu há Sua Majestade.",
+   "D": "correu ao Sua Majestade.",
+   "E": "correu a Sua Majestade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Pronome de tratamento com \"Sua\" não aceita artigo.\n\n- **A:** Erro de **número**.\n- **B:** **Não** há artigo antes de \"Sua Majestade\".\n- **C:** \"Há\" é do verbo **haver**.\n- **D:** **Não** há artigo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0050",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T44",
+  "enunciado": "Em \"É ela que dá gosto de barro **à beterraba** e, às vezes, **à água da torneira**\", os acentos em \"à beterraba\" e \"à água\" se explicam",
+  "alternativas": {
+   "A": "pelo sentido de tempo, como em \"às vezes\".",
+   "B": "por serem locuções adverbiais de lugar.",
+   "C": "por serem facultativos antes de alimentos.",
+   "D": "por estarem antes de palavras iniciadas por vogal.",
+   "E": "pela regência de \"dar algo a\", com nomes femininos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Objeto indireto.\n\n- **A:** Só \"**às vezes**\" é locução.\n- **B:** São **complementos** do verbo.\n- **C:** São **obrigatórios** ali.\n- **D:** \"Beterraba\" começa por **consoante**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0051",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T45",
+  "enunciado": "Em \"pendure-o no pátio da creche, **preso a um fio**\", não ocorre crase porque",
+  "alternativas": {
+   "A": "\"fio\" está no singular.",
+   "B": "\"um\" é artigo indefinido, e \"fio\" é masculino.",
+   "C": "\"preso\" é particípio de verbo usado como adjetivo na frase.",
+   "D": "falta um verbo antes de \"a\".",
+   "E": "a expressão indica lugar."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Só há a preposição.\n\n- **A:** O número **não** é a razão.\n- **C:** Isso **não** impede a crase.\n- **D:** A crase **não** depende disso.\n- **E:** **Não** é a razão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0052",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T46",
+  "enunciado": "Em \"enquanto houver outra, igual, **à espera de telhado**\", a expressão destacada leva acento grave por ser",
+  "alternativas": {
+   "A": "locução formada com palavra feminina.",
+   "B": "caso de crase facultativa antes de possessivo.",
+   "C": "expressão com palavra masculina subentendida.",
+   "D": "complemento de um verbo que pede \"a\".",
+   "E": "indicação de horas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Como \"à procura de\".\n\n- **B:** **Não** há possessivo.\n- **C:** \"Espera\" é **feminina**.\n- **D:** \"Haver\" **não** pede \"a\".\n- **E:** **Não** indica hora.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0053",
+  "topico": "PEPT-08",
+  "enunciado": "Assinale a alternativa em que o acento grave está correto.",
+  "alternativas": {
+   "A": "Fui à pé.",
+   "B": "Fui à um hospital.",
+   "C": "Fui à Recife.",
+   "D": "Fui à farmácia.",
+   "E": "Começou à chover."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ir a + a farmácia.\n\n- **A:** \"Pé\" é **masculino**.\n- **B:** **Não** há crase antes de \"um\".\n- **C:** \"Recife\" **não** aceita artigo feminino.\n- **E:** **Não** há crase antes de verbo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0054",
+  "topico": "PEPT-08",
+  "enunciado": "Na frase \"A aula começa _____ oito horas\", a lacuna é preenchida por",
+  "alternativas": {
+   "A": "a.",
+   "B": "há.",
+   "C": "às.",
+   "D": "ás.",
+   "E": "as."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Hora determinada.\n\n- **A:** Falta o artigo **plural**.\n- **B:** Indica tempo **passado**.\n- **D:** Acento **errado**.\n- **E:** Falta o **acento**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0055",
+  "topico": "PEPT-08",
+  "enunciado": "Assinale a alternativa em que a troca do nome masculino pelo feminino exige acento grave.",
+  "alternativas": {
+   "A": "Visitou o museu / visitou a praça.",
+   "B": "Encontrou o amigo / encontrou a amiga.",
+   "C": "Fechou o portão / fechou a porta.",
+   "D": "Assistiu ao filme / assistiu à peça.",
+   "E": "Comprou o livro / comprou a revista."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ao → à.\n\n- **A:** **Não** há preposição.\n- **B:** **Não** há preposição.\n- **C:** **Não** há preposição.\n- **E:** **Não** há preposição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0056",
+  "topico": "PEPT-08",
+  "enunciado": "Na frase \"Viajou de segunda _____ sexta, das 8h _____ 12h\", completam-se as lacunas com",
+  "alternativas": {
+   "A": "a / as",
+   "B": "a / às",
+   "C": "à / às",
+   "D": "há / às",
+   "E": "à / as"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"De... a\", sem artigo; \"das... às\", com artigo.\n\n- **A:** Com \"das\", usa-se \"**às**\".\n- **C:** Sem artigo em \"de\", **não** há crase.\n- **D:** \"Há\" indica tempo **passado**.\n- **E:** As **duas** estão erradas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0057",
+  "topico": "PEPT-08",
+  "enunciado": "Não ocorre crase em \"Chegou **a casa** cansado\" porque",
+  "alternativas": {
+   "A": "\"casa\", sem especificação, dispensa o artigo.",
+   "B": "\"cansado\" é particípio.",
+   "C": "\"casa\" é palavra masculina.",
+   "D": "o verbo \"chegar\" não pede preposição em nenhum caso.",
+   "E": "a frase tem adjetivo no fim."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sentido de \"próprio lar\".\n\n- **B:** **Não** influi.\n- **C:** É **feminina**.\n- **D:** **Pede** \"a\".\n- **E:** **Não** influi.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0058",
+  "topico": "PEPT-08",
+  "enunciado": "Assinale a alternativa em que o acento grave é **proibido**.",
+  "alternativas": {
+   "A": "Referiu-se à professora de Artes.",
+   "B": "Saiu à noite.",
+   "C": "Obedeceu à lei.",
+   "D": "Deu parabéns à aniversariante.",
+   "E": "Entregou os papéis à ela."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Não há artigo antes de pronome pessoal.\n\n- **A:** Está **correto**.\n- **B:** Está **correto**: locução.\n- **C:** Está **correto**.\n- **D:** Está **correto**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0059",
+  "topico": "PEPT-08",
+  "enunciado": "Preencha as lacunas: \"Fez alusão _____ obra que lemos, igual _____ que caiu na prova, mas não _____ de que você gosta.\" A sequência correta é",
+  "alternativas": {
+   "A": "a / à / à",
+   "B": "à / a / à",
+   "C": "à / à / à",
+   "D": "a / a / a",
+   "E": "à / à / a"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Alusão a + a obra; igual a + a (que); alusão a + a (de que).\n\n- **A:** \"Alusão\" pede \"**a**\", mais o artigo.\n- **B:** \"Igual à que\": há **pronome** \"a\".\n- **D:** Falta a **fusão** nas três.\n- **E:** A regência de \"alusão\" se **mantém**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0060",
+  "topico": "PEPT-08",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Em \"bife à milanesa\", o acento se deve à ideia de \"à moda de\".\n\nII. Em \"Ficamos cara à cara\", o acento está correto.\n\nIII. Em \"Voltou à terra natal\", a crase ocorre porque \"terra\" está especificada.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Entre palavras repetidas não há crase: \"**cara a cara**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

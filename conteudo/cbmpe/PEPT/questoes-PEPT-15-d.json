@@ -1,0 +1,394 @@
+[
+ {
+  "id": "PEPT-15-0041",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T35",
+  "enunciado": "Em \"o cérebro, mal abastecido, **apaga-se** aos poucos\", se a frase fosse iniciada por \"É assim que\", a forma correta seria",
+  "alternativas": {
+   "A": "\"É assim que o cérebro apagando-se aos poucos\".",
+   "B": "\"É assim que o cérebro apaga-se aos poucos\".",
+   "C": "\"É assim que se o cérebro apaga aos poucos\".",
+   "D": "\"É assim que o cérebro apagar-se-á aos poucos\".",
+   "E": "\"É assim que o cérebro se apaga aos poucos\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Que\" atrai o pronome.\n\n- **A:** Ficou **sem** verbo principal.\n- **B:** A próclise é **obrigatória** aqui.\n- **C:** O pronome fica junto ao **verbo**.\n- **D:** Mudou o **tempo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0042",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T36",
+  "enunciado": "Em \"**Sentei-me** no chão\", a ênclise foi usada porque",
+  "alternativas": {
+   "A": "o pronome átono não deve iniciar a frase na norma-padrão.",
+   "B": "o verbo está no futuro.",
+   "C": "há palavra negativa antes do verbo ou pronome relativo na frase.",
+   "D": "o sujeito está no plural.",
+   "E": "a palavra \"chão\" atrai o pronome."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Regra de início de oração.\n\n- **B:** Está no **passado**.\n- **C:** **Não** há.\n- **D:** Está no **singular**.\n- **E:** **Não** atrai.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0043",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T37",
+  "enunciado": "Em \"O aprendiz, **que a conhece bem**, jura\", o pronome \"a\" está antes do verbo porque",
+  "alternativas": {
+   "A": "o verbo está no início da frase.",
+   "B": "o pronome relativo \"que\" o atrai.",
+   "C": "a frase é uma pergunta.",
+   "D": "\"aprendiz\" é palavra masculina.",
+   "E": "o advérbio \"bem\" o atrai."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Próclise obrigatória.\n\n- **A:** **Não** está.\n- **C:** É **declarativa**.\n- **D:** O gênero **não** influi.\n- **E:** \"Bem\" está **depois**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0044",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T38",
+  "enunciado": "Em \"**Dê-lhe** dez minutos\", se a frase fosse negativa, a forma correta seria",
+  "alternativas": {
+   "A": "\"Não dar-lhe-á dez minutos\".",
+   "B": "\"Não dê ela dez minutos\".",
+   "C": "\"Não lhe dê dez minutos\".",
+   "D": "\"Não o dê dez minutos\".",
+   "E": "\"Não dê-lhe dez minutos\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Não\" atrai o pronome.\n\n- **A:** Mudou o tempo e errou a **posição**.\n- **B:** Falta o pronome **oblíquo** adequado.\n- **D:** O complemento é **indireto**: lhe.\n- **E:** A próclise é **obrigatória**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0045",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T39",
+  "enunciado": "Em \"e **guardava-as** em uma lata de biscoitos\", o pronome assume a forma \"as\" porque",
+  "alternativas": {
+   "A": "o verbo termina em som nasal.",
+   "B": "vem depois de vírgula.",
+   "C": "substitui \"cartas\", objeto direto, e o verbo termina em vogal.",
+   "D": "o verbo termina em \"r\", que cai antes do pronome na escrita.",
+   "E": "substitui um objeto indireto."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Guardava + as.\n\n- **A:** Seria \"guardavam-**nas**\".\n- **B:** **Não** é o motivo.\n- **D:** Seria o caso de \"guardá-**las**\".\n- **E:** Seria \"**lhes**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0046",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T40",
+  "enunciado": "Em \"**Afaste-se** de postes\", se fosse acrescentado \"sempre\" no início, a forma preferida na norma-padrão seria",
+  "alternativas": {
+   "A": "\"Sempre se afaste de postes\".",
+   "B": "\"Sempre afastar-se-á de postes\".",
+   "C": "\"Sempre afaste-se de postes\".",
+   "D": "\"Se sempre afaste de postes\".",
+   "E": "\"Sempre te afaste de postes\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O advérbio atrai o pronome.\n\n- **B:** Mudou o **modo**.\n- **C:** Sem pausa, o advérbio pede **próclise**.\n- **D:** O pronome fica junto ao **verbo**.\n- **E:** Misturou as **pessoas** do discurso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0047",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T41",
+  "enunciado": "Em \"os tocos **se concentram** em frente a lojas\", dentro da frase \"perceberam ainda que os tocos se concentram\", a próclise é adequada porque",
+  "alternativas": {
+   "A": "o verbo está no início do período.",
+   "B": "existe vírgula antes do pronome.",
+   "C": "\"tocos\" é palavra no plural.",
+   "D": "há a conjunção \"que\" antes do sujeito.",
+   "E": "o verbo está no gerúndio."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Oração subordinada.\n\n- **A:** **Não** está.\n- **B:** **Não** existe.\n- **C:** O número **não** influi.\n- **E:** Está no **presente**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0048",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T42",
+  "enunciado": "Em \"ninguém paga ingresso para **nos ouvir**\", o pronome também poderia vir depois do verbo, na forma",
+  "alternativas": {
+   "A": "\"para ouvir-lhes\".",
+   "B": "\"para ouvirmo-nos\".",
+   "C": "\"para ouvi-nos\".",
+   "D": "\"para ouvir-no\".",
+   "E": "\"para ouvir-nos\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Com infinitivo precedido de preposição, as duas são aceitas.\n\n- **A:** Mudaria a **pessoa**.\n- **B:** Mudaria o **sentido**.\n- **C:** O \"r\" **não** cai diante de \"nos\".\n- **D:** A forma é \"**nos**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0049",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T43",
+  "enunciado": "Em \"**Outra a viu** e fez o mesmo\", o pronome \"a\" está antes do verbo porque",
+  "alternativas": {
+   "A": "o verbo está no futuro.",
+   "B": "o pronome indefinido \"Outra\" favorece a próclise.",
+   "C": "\"mesmo\" é advérbio.",
+   "D": "existe vírgula entre o sujeito e o verbo principal.",
+   "E": "a frase começa com o pronome átono."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Indefinidos atraem o pronome.\n\n- **A:** Está no **passado**.\n- **C:** Está **depois**.\n- **D:** **Não** existe.\n- **E:** Começa com \"**Outra**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0050",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T44",
+  "enunciado": "Em \"O vento **se encarrega** do resto\", se a frase começasse pelo verbo, a forma correta seria",
+  "alternativas": {
+   "A": "\"Encarrega-se do resto o vento\".",
+   "B": "\"Encarrega do resto se o vento\".",
+   "C": "\"Se encarrega do resto o vento\".",
+   "D": "\"Encarregar-se-á do resto o vento\".",
+   "E": "\"Encarrega-o do resto o vento\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Não se inicia frase com pronome átono.\n\n- **B:** O pronome ficou **solto**.\n- **C:** O pronome **não** inicia a frase na norma-padrão.\n- **D:** Mudou o **tempo**.\n- **E:** Mudou o **pronome**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0051",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T45",
+  "enunciado": "Em \"**Proponho-lhe** um acordo\", se a frase fosse \"Eu nunca\", seguida do verbo e do pronome, a forma correta seria",
+  "alternativas": {
+   "A": "\"Eu nunca proponho-lhe um acordo\".",
+   "B": "\"Eu nunca lhe proponho um acordo\".",
+   "C": "\"Eu nunca propor-lhe-ei um acordo\".",
+   "D": "\"Eu nunca o proponho um acordo\".",
+   "E": "\"Eu nunca lhe proponho-lhe um acordo\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Nunca\" atrai o pronome.\n\n- **A:** A próclise é **obrigatória**.\n- **C:** Mudou o tempo, e \"nunca\" pede **próclise**.\n- **D:** O pronome deve ser **indireto**.\n- **E:** **Repetiu** o pronome.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0052",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T46",
+  "enunciado": "Em \"a placa [...] continua lá para **nos lembrar**\", a posição do pronome antes do infinitivo",
+  "alternativas": {
+   "A": "é obrigatória, pois \"lá\" atrai o pronome.",
+   "B": "é errada, pois o infinitivo só aceita ênclise.",
+   "C": "é correta e poderia ser trocada por \"para lembrar-nos\".",
+   "D": "é errada, pois o correto é \"para lembrar-lhes\" no plural.",
+   "E": "só é aceita em textos de internet."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** As duas são aceitas depois de preposição.\n\n- **A:** **Não** é obrigatória.\n- **B:** Aceita as **duas**.\n- **D:** Mudaria a **pessoa**.\n- **E:** É da **norma-padrão**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0053",
+  "topico": "PEPT-15",
+  "enunciado": "De acordo com a norma-padrão, está correta a frase",
+  "alternativas": {
+   "A": "Disse-me-ram a verdade.",
+   "B": "Me-disseram a verdade.",
+   "C": "Me disseram a verdade.",
+   "D": "Disseram me a verdade.",
+   "E": "Disseram-me a verdade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Não se inicia frase com pronome átono.\n\n- **A:** **Não** existe essa forma.\n- **B:** **Não** existe essa forma.\n- **C:** O pronome **inicia** a frase.\n- **D:** Falta o **hífen**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0054",
+  "topico": "PEPT-15",
+  "enunciado": "Na frase \"Ninguém _____\", a forma correta é",
+  "alternativas": {
+   "A": "avisou me.",
+   "B": "avisar-me-ia.",
+   "C": "avisou-me.",
+   "D": "me avisou.",
+   "E": "avisou-mim."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Ninguém\" atrai o pronome.\n\n- **A:** Falta o hífen, e a posição está **errada**.\n- **B:** A palavra negativa pede **próclise**.\n- **C:** A palavra negativa pede **próclise**.\n- **E:** \"Mim\" exige **preposição**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0055",
+  "topico": "PEPT-15",
+  "enunciado": "A substituição do termo em \"Encontraram **as chaves**\" está correta em",
+  "alternativas": {
+   "A": "Encontraram-as.",
+   "B": "Encontraram-elas.",
+   "C": "Encontraram-nas.",
+   "D": "Encontraram-lhes.",
+   "E": "Encontraram-las."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Verbo em som nasal: -nas.\n\n- **A:** Depois de \"-m\", usa-se \"**-nas**\".\n- **B:** \"Elas\" **não** é objeto na norma-padrão.\n- **D:** O complemento é **direto**.\n- **E:** \"-las\" vem depois de **r, s, z**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0056",
+  "topico": "PEPT-15",
+  "enunciado": "Assinale a alternativa em que a próclise se deve a um **pronome interrogativo**.",
+  "alternativas": {
+   "A": "Sempre o convidam.",
+   "B": "Tudo o irrita.",
+   "C": "Disse que o convidou.",
+   "D": "Quem o convidou?",
+   "E": "Não o convidaram."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Quem\" inicia a pergunta.\n\n- **A:** Deve-se ao **advérbio**.\n- **B:** Deve-se ao pronome **indefinido**.\n- **C:** Deve-se à **conjunção**.\n- **E:** Deve-se à **negação**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0057",
+  "topico": "PEPT-15",
+  "enunciado": "A **mesóclise** é usada, na norma-padrão formal, com verbos no",
+  "alternativas": {
+   "A": "particípio, em qualquer posição.",
+   "B": "gerúndio, depois de \"em\".",
+   "C": "infinitivo, sempre.",
+   "D": "presente do indicativo, em início de frase ou depois de vírgula.",
+   "E": "futuro do presente e futuro do pretérito, sem palavra atrativa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Dar-lhe-ei\"; \"dir-se-ia\".\n\n- **A:** O particípio **não** aceita pronome depois.\n- **B:** Usa-se **próclise**.\n- **C:** Aceita **ênclise** ou próclise.\n- **D:** Usa-se **ênclise**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0058",
+  "topico": "PEPT-15",
+  "enunciado": "Assinale a alternativa em que o pronome está **mal** colocado.",
+  "alternativas": {
+   "A": "Os livros que emprestei-lhe sumiram.",
+   "B": "Os livros que lhe emprestei sumiram.",
+   "C": "Emprestei-lhe os livros.",
+   "D": "Quando lhe emprestei os livros, sorriu.",
+   "E": "Nada lhe emprestei."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Que\" exige próclise: \"que lhe emprestei\".\n\n- **B:** Está **correta**.\n- **C:** Está **correta**.\n- **D:** Está **correta**.\n- **E:** Está **correta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0059",
+  "topico": "PEPT-15",
+  "enunciado": "Em \"Em **se tratando** de segurança, não há exagero\", a posição do pronome é",
+  "alternativas": {
+   "A": "errada, pois não se inicia oração assim.",
+   "B": "obrigatória, pois há gerúndio precedido de \"em\".",
+   "C": "facultativa, pois \"em\" não influi.",
+   "D": "errada, pois o gerúndio só aceita ênclise.",
+   "E": "obrigatória, por causa de \"não\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Caso clássico de próclise.\n\n- **A:** O pronome **não** inicia: vem depois de \"em\".\n- **C:** **Influi**.\n- **D:** Com \"**em**\", pede próclise.\n- **E:** \"Não\" está na **outra** oração.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0060",
+  "topico": "PEPT-15",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Em \"Vou-lhe contar um segredo\" e \"Vou contar-lhe um segredo\", as duas colocações são aceitas.\n\nII. Em \"Tenho dedicado-me ao curso\", a colocação está correta.\n\nIII. Em \"Deus o proteja!\", a próclise se explica por ser frase que exprime desejo.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Não há ênclise ao **particípio**: \"Tenho-me dedicado ao curso\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

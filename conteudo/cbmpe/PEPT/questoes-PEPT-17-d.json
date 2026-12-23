@@ -1,0 +1,394 @@
+[
+ {
+  "id": "PEPT-17-0041",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T35",
+  "enunciado": "Em \"O mais **traiçoeiro** é o monóxido de carbono\", a palavra destacada significa",
+  "alternativas": {
+   "A": "que custa caro.",
+   "B": "que queima depressa.",
+   "C": "que brilha no escuro.",
+   "D": "que cheira mal.",
+   "E": "que engana."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Não se percebe o perigo.\n\n- **A:** **Não** é o sentido.\n- **B:** **Não** é o sentido.\n- **C:** **Não** é o sentido.\n- **D:** O gás **não tem** cheiro.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0042",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T36",
+  "enunciado": "Em \"disposto a ser **implacável**\", o adjetivo tem o sentido de",
+  "alternativas": {
+   "A": "cansado, sem força.",
+   "B": "rigoroso, sem perdão.",
+   "C": "distraído, sem atenção.",
+   "D": "generoso, sem limites.",
+   "E": "calmo, sem pressa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Queria jogar tudo fora.\n\n- **A:** **Não** é o sentido.\n- **C:** **Não** é o sentido.\n- **D:** É o **oposto**.\n- **E:** É quase o **oposto** do tom.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0043",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T37",
+  "enunciado": "Em \"a **freguesia** apertou\", o termo destacado, no contexto, significa",
+  "alternativas": {
+   "A": "procura dos clientes.",
+   "B": "bairro da igreja.",
+   "C": "falta de dinheiro.",
+   "D": "reclamação dos vizinhos.",
+   "E": "roupa de trabalho."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Aumentaram os pedidos.\n\n- **B:** É **outro** sentido da palavra.\n- **C:** O texto fala de **trabalho** acumulado.\n- **D:** **Não** é o sentido.\n- **E:** **Não** é o sentido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0044",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T38",
+  "enunciado": "Em \"O tédio tem **má fama**\", a expressão destacada significa que ele",
+  "alternativas": {
+   "A": "é uma doença grave.",
+   "B": "é famoso no mundo do cinema.",
+   "C": "é malvisto pelas pessoas.",
+   "D": "é desconhecido da maioria.",
+   "E": "é sempre elogiado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Tem reputação ruim.\n\n- **A:** É só a **comparação** do autor.\n- **B:** **Não** é o sentido.\n- **D:** É **conhecido**, e mal.\n- **E:** É o **oposto**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0045",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T39",
+  "enunciado": "Em \"A lâmpada falhou uma, duas vezes, e **morreu**\", o verbo destacado significa, no contexto,",
+  "alternativas": {
+   "A": "ficou mais fraca.",
+   "B": "quebrou o vidro.",
+   "C": "foi roubada.",
+   "D": "caiu no mar.",
+   "E": "apagou-se."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sentido figurado.\n\n- **A:** Ela **apagou** de vez.\n- **B:** **Não** é dito.\n- **C:** **Não** é o sentido.\n- **D:** **Não** é o sentido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0046",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T40",
+  "enunciado": "Em \"Se for **inevitável**, use um cabo de vassoura\", a palavra destacada significa",
+  "alternativas": {
+   "A": "que é agradável.",
+   "B": "que é fácil de fazer.",
+   "C": "que não se pode evitar.",
+   "D": "que ninguém percebe.",
+   "E": "que é proibido por lei."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Prefixo de negação.\n\n- **A:** **Não** é o sentido.\n- **B:** **Não** é o sentido.\n- **D:** **Não** é o sentido.\n- **E:** **Não** é o sentido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0047",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T41",
+  "enunciado": "Em \"A lei municipal proíbe a retirada sem autorização e **prevê** multa\", o verbo destacado significa",
+  "alternativas": {
+   "A": "estabelecer com antecedência.",
+   "B": "ver outra vez.",
+   "C": "perdoar uma dívida.",
+   "D": "dar com fartura.",
+   "E": "adivinhar por mágica ou por sorte."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A lei já fixa a punição.\n\n- **B:** É \"**rever**\".\n- **C:** **Não** é o sentido.\n- **D:** É \"**prover**\", parônimo.\n- **E:** **Não** é o sentido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0048",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T42",
+  "enunciado": "A expressão \"**como manda o figurino**\", no texto, significa",
+  "alternativas": {
+   "A": "por ordem de um diretor de teatro.",
+   "B": "com ajuda de um professor.",
+   "C": "de improviso, sem regra.",
+   "D": "do modo esperado, conforme o costume.",
+   "E": "com roupas de gala."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Seguindo a regra.\n\n- **A:** **Não** é o sentido.\n- **B:** **Não** é o sentido.\n- **C:** É o **oposto**.\n- **E:** É a origem, e não o **sentido**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0049",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T43",
+  "enunciado": "Em \"riu com **moderação**\", a palavra destacada tem como antônimo",
+  "alternativas": {
+   "A": "\"comedimento\".",
+   "B": "\"exagero\".",
+   "C": "\"equilíbrio\".",
+   "D": "\"prudência\".",
+   "E": "\"discrição\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Moderação é comedimento.\n\n- **A:** É **sinônimo**.\n- **C:** É de sentido **próximo**.\n- **D:** É de sentido **próximo**.\n- **E:** É de sentido **próximo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0050",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T44",
+  "enunciado": "Em \"óleos que as plantas liberam na **estiagem**\", a palavra destacada significa",
+  "alternativas": {
+   "A": "hora mais fria do dia.",
+   "B": "noite de lua cheia.",
+   "C": "início da enchente.",
+   "D": "período sem chuva.",
+   "E": "época de colheita."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Seca.\n\n- **A:** **Não** é o sentido.\n- **B:** **Não** é o sentido.\n- **C:** É o **oposto**.\n- **E:** **Não** é o sentido.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0051",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T45",
+  "enunciado": "Em \"coloridos, **solenes**\", ao falar dos balões, a palavra destacada significa",
+  "alternativas": {
+   "A": "barulhentos e rápidos como foguetes.",
+   "B": "tristes e apagados.",
+   "C": "majestosos, com ar de cerimônia.",
+   "D": "pequenos e frágeis.",
+   "E": "solitários e perdidos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sobem com imponência.\n\n- **A:** É quase o **oposto**.\n- **B:** Estão **acesos**.\n- **D:** **Não** é o sentido.\n- **E:** Confunde com \"**sozinhos**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0052",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T46",
+  "enunciado": "Em \"é preciso demolir parte do que foi **erguido**\", o termo destacado pode ser substituído por",
+  "alternativas": {
+   "A": "\"comprado\".",
+   "B": "\"destruído\".",
+   "C": "\"escondido\".",
+   "D": "\"pintado\".",
+   "E": "\"construído\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Levantado.\n\n- **A:** **Não** é o sentido.\n- **B:** É o **oposto**.\n- **C:** **Não** é o sentido.\n- **D:** **Não** é o sentido.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0053",
+  "topico": "PEPT-17",
+  "enunciado": "O antônimo de \"**escasso**\" é",
+  "alternativas": {
+   "A": "pouco.",
+   "B": "abundante.",
+   "C": "raro.",
+   "D": "limitado.",
+   "E": "reduzido."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Em grande quantidade.\n\n- **A:** É **sinônimo**.\n- **C:** É **sinônimo**.\n- **D:** É de sentido **próximo**.\n- **E:** É de sentido **próximo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0054",
+  "topico": "PEPT-17",
+  "enunciado": "Em \"A viagem foi **exaustiva**\", a palavra destacada significa",
+  "alternativas": {
+   "A": "muito cansativa.",
+   "B": "muito cara.",
+   "C": "muito alegre.",
+   "D": "muito curta.",
+   "E": "muito silenciosa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Que esgota.\n\n- **B:** **Não** é o sentido.\n- **C:** **Não** é o sentido.\n- **D:** **Não** é o sentido.\n- **E:** **Não** é o sentido.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0055",
+  "topico": "PEPT-17",
+  "enunciado": "Assinale a alternativa em que a palavra \"**cabeça**\" foi usada em sentido **literal**.",
+  "alternativas": {
+   "A": "A cabeça do prego entortou.",
+   "B": "Perdeu a cabeça na discussão.",
+   "C": "Ele é o cabeça do grupo.",
+   "D": "Bateu a cabeça na porta.",
+   "E": "Tem boa cabeça para números."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Parte do corpo.\n\n- **A:** É por **semelhança**.\n- **B:** É **figurado**.\n- **C:** É **líder**.\n- **E:** É **inteligência**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0056",
+  "topico": "PEPT-17",
+  "enunciado": "Em \"O **flagrante** cheiro das flores\", há erro de sentido. A palavra adequada é",
+  "alternativas": {
+   "A": "fragmentado.",
+   "B": "fragrante.",
+   "C": "flagelado.",
+   "D": "flutuante.",
+   "E": "fulgurante."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Perfumado. Flagrante é evidente ou surpreendido no ato.\n\n- **A:** Significa em **pedaços**.\n- **C:** Significa que **sofreu** calamidade.\n- **D:** Significa que **flutua**.\n- **E:** Significa que **brilha**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0057",
+  "topico": "PEPT-17",
+  "enunciado": "A palavra \"**inócuo**\", em \"O produto é inócuo para as crianças\", significa",
+  "alternativas": {
+   "A": "que não faz mal.",
+   "B": "que tem cheiro forte.",
+   "C": "que é proibido.",
+   "D": "que custa pouco.",
+   "E": "que é muito tóxico."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Inofensivo.\n\n- **B:** **Não** é o sentido.\n- **C:** **Não** é o sentido.\n- **D:** **Não** é o sentido.\n- **E:** É o **oposto**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0058",
+  "topico": "PEPT-17",
+  "enunciado": "Em relação a \"**veículo**\", a palavra \"**ambulância**\" é",
+  "alternativas": {
+   "A": "homônimo.",
+   "B": "hiperônimo, de sentido mais geral.",
+   "C": "hipônimo, de sentido mais específico.",
+   "D": "antônimo.",
+   "E": "parônimo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Um tipo de veículo.\n\n- **A:** **Não** têm a mesma forma.\n- **B:** Está **invertido**.\n- **D:** **Não** se opõem.\n- **E:** **Não** são parecidas na forma.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0059",
+  "topico": "PEPT-17",
+  "enunciado": "Assinale a alternativa em que os dois termos destacados foram usados corretamente.",
+  "alternativas": {
+   "A": "O deputado teve o mandato caçado; o cassador foi multado.",
+   "B": "Emigraram para o Brasil muitos italianos, que aqui chegaram.",
+   "C": "O mandado do deputado dura quatro anos.",
+   "D": "O juiz expediu mandato de busca.",
+   "E": "O deputado teve o mandato cassado; o caçador foi multado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cassar é anular; caçar é perseguir animais.\n\n- **A:** Estão **trocados**.\n- **B:** Quem entra **imigra**.\n- **C:** O período é \"**mandato**\"; mandado é ordem judicial.\n- **D:** É \"**mandado**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0060",
+  "topico": "PEPT-17",
+  "enunciado": "Relacione as palavras aos sentidos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Emergir\n\n2. Imergir\n\n3. Eminente\n\n( ) Ilustre, de destaque.\n\n( ) Vir à tona.\n\n( ) Mergulhar.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"**Iminente**\" é o que está prestes a acontecer.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

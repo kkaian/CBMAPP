@@ -1,0 +1,394 @@
+[
+ {
+  "id": "PEPT-10-0041",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T35",
+  "enunciado": "Considere os trechos: \"uma mistura de gases da **qual** quase ninguém suspeita\", \"o monóxido de carbono, **que** não tem cor\" e \"Talvez falte entender **que** o fogo não é um ladrão\". Os termos destacados são, respectivamente,",
+  "alternativas": {
+   "A": "conjunção integrante, pronome relativo e pronome relativo.",
+   "B": "pronome relativo, pronome relativo e conjunção integrante.",
+   "C": "pronomes relativos nos três casos.",
+   "D": "pronome relativo, conjunção integrante e pronome relativo.",
+   "E": "conjunções integrantes nos três casos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os dois primeiros retomam nomes; o último introduz oração-objeto.\n\n- **A:** \"Qual\" **retoma** \"mistura\".\n- **C:** No último, **não** há nome retomado.\n- **D:** O segundo **retoma** \"monóxido\".\n- **E:** Só o **último** é.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0042",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T36",
+  "enunciado": "Em \"Minha mulher, **que** me observava da porta, deu a sentença\", o termo destacado",
+  "alternativas": {
+   "A": "indica a causa de a mulher estar na porta.",
+   "B": "liga duas orações sem retomar palavra alguma.",
+   "C": "retoma \"minha mulher\" e é sujeito de \"observava\".",
+   "D": "retoma \"a sentença\" e é objeto de \"deu\".",
+   "E": "é partícula de realce, sem função."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Pronome relativo.\n\n- **A:** **Não** indica causa.\n- **B:** **Retoma** um nome.\n- **D:** Retoma \"**minha mulher**\".\n- **E:** Tem **função** de sujeito.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0043",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T37",
+  "enunciado": "Em \"Ali **se** conserta sanfona, e quem conserta sanfona trabalha de ouvido\", se \"sanfona\" fosse para o plural na primeira oração, o correto seria",
+  "alternativas": {
+   "A": "\"Ali se conserta sanfonas\", pois o sujeito é indeterminado.",
+   "B": "\"Ali consertam-se sanfonas\", pois o advérbio exige ênclise.",
+   "C": "\"Ali conserta-se as sanfonas\", pois \"se\" é o sujeito.",
+   "D": "\"Ali se consertam sanfona\", pois só o verbo varia.",
+   "E": "\"Ali se consertam sanfonas\", pois \"se\" é partícula apassivadora."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sanfonas são consertadas.\n\n- **A:** Com verbo transitivo direto, há **passiva**.\n- **B:** \"Ali\" atrai a **próclise**.\n- **C:** \"Se\" **não** é sujeito.\n- **D:** O sujeito também está no **plural**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0044",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T38",
+  "enunciado": "Sobre o \"se\" nos trechos \"Não **se** trata de saudade\", \"**se** puder, espie\" e \"Uma geração que nunca **se** aborrece\", é correto afirmar que ele é, respectivamente,",
+  "alternativas": {
+   "A": "índice de indeterminação do sujeito, conjunção condicional e parte do verbo pronominal.",
+   "B": "partícula apassivadora, conjunção integrante e pronome recíproco em todos os casos.",
+   "C": "pronome recíproco, conjunção causal e partícula de realce.",
+   "D": "índice de indeterminação do sujeito nos três casos.",
+   "E": "conjunção condicional nos três casos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Três valores diferentes.\n\n- **B:** \"Tratar-se de\" **não** forma passiva.\n- **C:** **Nenhum** corresponde.\n- **D:** Só no **primeiro**.\n- **E:** Só no **segundo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0045",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T39",
+  "enunciado": "Em \"fez com eles uma fogueira no alto da torre, **que** alimentou até o amanhecer\", o pronome relativo retoma",
+  "alternativas": {
+   "A": "\"eles\", como objeto indireto.",
+   "B": "\"o amanhecer\", como adjunto de tempo.",
+   "C": "\"uma fogueira\", como objeto direto de \"alimentou\".",
+   "D": "\"alto\", como predicativo.",
+   "E": "\"torre\", como sujeito de \"alimentou\" depois do temporal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Alimentou a fogueira.\n\n- **A:** Retoma \"**fogueira**\".\n- **B:** Vem **depois** do pronome.\n- **D:** **Não** retoma \"alto\".\n- **E:** O sujeito é **Otávio**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0046",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T40",
+  "enunciado": "Em \"**Se** você está de carro\" e \"Afaste-**se** de postes\", o termo destacado é, respectivamente,",
+  "alternativas": {
+   "A": "pronome reflexivo e conjunção causal.",
+   "B": "pronome apassivador e conjunção condicional.",
+   "C": "conjunção integrante e índice de indeterminação.",
+   "D": "conjunção condicional e pronome ligado ao verbo.",
+   "E": "conjunção condicional nos dois casos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Condição; verbo pronominal.\n\n- **A:** O primeiro liga **orações**.\n- **B:** Está **invertido** e errado.\n- **C:** **Não** introduz oração-objeto.\n- **E:** O segundo é **pronome**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0047",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T41",
+  "enunciado": "Em \"Depois **que** você conta, não dá mais para não ver\", o termo destacado faz parte de",
+  "alternativas": {
+   "A": "uma expressão de realce, que pode ser retirada.",
+   "B": "uma locução conjuntiva de tempo.",
+   "C": "um pronome relativo que retoma \"você\".",
+   "D": "um pronome interrogativo.",
+   "E": "uma locução conjuntiva de causa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Depois que\".\n\n- **A:** **Não** pode ser retirada.\n- **C:** **Não** retoma nome.\n- **D:** **Não** há pergunta.\n- **E:** Indica **tempo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0048",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T42",
+  "enunciado": "Em \"um menino perguntou **se** podia entrar no coro. Respondi **que** faltavam sessenta anos\", os termos destacados são",
+  "alternativas": {
+   "A": "conjunções integrantes, que iniciam orações com função de objeto direto.",
+   "B": "partículas de realce, que podem ser retiradas sem mudar o sentido das frases.",
+   "C": "pronomes, que retomam \"menino\" e \"coro\".",
+   "D": "conjunção condicional e pronome relativo.",
+   "E": "pronome apassivador e conjunção causal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Perguntou isso; respondi isso.\n\n- **B:** **Não** podem.\n- **C:** **Não** retomam nomes.\n- **D:** \"Se\" introduz pergunta **indireta**.\n- **E:** **Não** há passiva nem causa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0049",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T43",
+  "enunciado": "Em \"Régua reparou **que** a sombra do paredão chegara mais cedo\" e \"uma operária velha, **que** não sabia contar até dez\", os termos destacados são, respectivamente,",
+  "alternativas": {
+   "A": "conjunções integrantes nos dois casos.",
+   "B": "pronome relativo e conjunção integrante.",
+   "C": "partículas de realce nos dois casos.",
+   "D": "pronomes relativos nos dois casos.",
+   "E": "conjunção integrante e pronome relativo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Reparou isso; a operária não sabia contar.\n\n- **A:** O segundo **retoma** \"operária\".\n- **B:** Está **invertido**.\n- **C:** **Não** podem ser retiradas.\n- **D:** O primeiro **não** retoma nome.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0050",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T44",
+  "enunciado": "Em \"Durante muito tempo, **acreditou-se que** a chuva tivesse perfume próprio\", os termos \"se\" e \"que\" são, respectivamente,",
+  "alternativas": {
+   "A": "marca de sujeito não identificado e conjunção integrante.",
+   "B": "partícula de realce e preposição.",
+   "C": "conjunção condicional e pronome relativo.",
+   "D": "pronome recíproco e conjunção causal.",
+   "E": "pronome reflexivo e pronome interrogativo, em frase com dúvida."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Não se diz quem acreditava; \"que\" introduz oração.\n\n- **B:** \"Que\" **não** é preposição ali.\n- **C:** **Não** há condição.\n- **D:** **Não** há reciprocidade.\n- **E:** **Não** há pergunta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0051",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T45",
+  "enunciado": "Em \"**é** justamente aí **que** mora o problema\", as palavras destacadas",
+  "alternativas": {
+   "A": "têm a função de sujeito e objeto.",
+   "B": "são verbo de ligação e pronome relativo obrigatório.",
+   "C": "introduzem a causa do incêndio.",
+   "D": "indicam pergunta indireta.",
+   "E": "formam expressão de realce e poderiam ser retiradas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Justamente aí mora o problema\".\n\n- **A:** **Não** exercem função.\n- **B:** A retirada **não** altera o sentido básico.\n- **C:** **Não** indicam causa.\n- **D:** **Não** há pergunta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0052",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T46",
+  "enunciado": "Em \"**Paga-se** duas vezes pelo mesmo tijolo\", o \"se\" contribui para",
+  "alternativas": {
+   "A": "indicar que o tijolo paga a si mesmo.",
+   "B": "mostrar que duas pessoas pagam uma à outra pelo mesmo serviço.",
+   "C": "não identificar quem paga, dando sentido geral à frase.",
+   "D": "retomar a palavra \"conta\".",
+   "E": "expressar condição para o pagamento."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Pode ser qualquer contribuinte.\n\n- **A:** **Não** é reflexivo.\n- **B:** **Não** é recíproco.\n- **D:** **Não** retoma.\n- **E:** **Não** é conjunção.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0053",
+  "topico": "PEPT-10",
+  "enunciado": "Em \"O livro **que** comprei chegou\", o termo destacado retoma",
+  "alternativas": {
+   "A": "\"comprei\".",
+   "B": "nada, pois é conjunção.",
+   "C": "\"chegou\".",
+   "D": "\"livro\".",
+   "E": "\"eu\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Pronome relativo.\n\n- **A:** **Não** retoma verbo.\n- **B:** **Retoma** um nome.\n- **C:** **Não** retoma verbo.\n- **E:** É o sujeito **oculto** de \"comprei\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0054",
+  "topico": "PEPT-10",
+  "enunciado": "Em \"**Se** chover, o jogo será adiado\", o termo destacado indica",
+  "alternativas": {
+   "A": "realce.",
+   "B": "condição.",
+   "C": "voz passiva.",
+   "D": "tempo passado.",
+   "E": "reflexão."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Conjunção condicional.\n\n- **A:** **Não** pode ser retirado.\n- **C:** **Não** há passiva.\n- **D:** **Não** indica tempo.\n- **E:** **Não** é pronome.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0055",
+  "topico": "PEPT-10",
+  "enunciado": "Assinale a alternativa em que o \"se\" é **pronome reflexivo**, com sentido de \"a si mesmo\".",
+  "alternativas": {
+   "A": "Alugam-se bicicletas.",
+   "B": "Não sei se ele vem.",
+   "C": "Trabalha-se muito aqui.",
+   "D": "Se quiser, ligue.",
+   "E": "O menino se machucou ao cair."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Machucou a si mesmo.\n\n- **A:** É **apassivador**.\n- **B:** É **conjunção** integrante.\n- **C:** **Indetermina** o sujeito.\n- **D:** É **conjunção** condicional.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0056",
+  "topico": "PEPT-10",
+  "enunciado": "Em \"**Que** belo gesto!\", o termo destacado",
+  "alternativas": {
+   "A": "retoma um nome citado na frase anterior do texto.",
+   "B": "introduz uma pergunta.",
+   "C": "intensifica o adjetivo, em frase exclamativa.",
+   "D": "une duas orações.",
+   "E": "indica causa."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Valor próximo de \"quão\".\n\n- **A:** **Não** há antecedente.\n- **B:** É **exclamação**.\n- **D:** Há **uma** só.\n- **E:** **Não** indica.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0057",
+  "topico": "PEPT-10",
+  "enunciado": "Assinale a alternativa em que a transformação para a voz passiva com \"ser\" está correta.",
+  "alternativas": {
+   "A": "\"Entrega-se o prêmio\" → \"O prêmio foi entregue\".",
+   "B": "\"Entregou-se o prêmio\" → \"O prêmio era entregue\".",
+   "C": "\"Entregou-se o prêmio\" → \"O prêmio entregou\".",
+   "D": "\"Entregou-se o prêmio\" → \"O prêmio foi entregue\".",
+   "E": "\"Entregaram-se os prêmios\" → \"Os prêmios foi entregue\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mesmo tempo verbal.\n\n- **A:** Mudou o **tempo**.\n- **B:** Mudou o **tempo**.\n- **C:** Está na voz **ativa**.\n- **E:** Erro de **concordância**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0058",
+  "topico": "PEPT-10",
+  "enunciado": "Em \"Há pessoas **de que** nunca nos esquecemos\", a preposição \"de\" foi usada porque",
+  "alternativas": {
+   "A": "o \"que\" sempre pede preposição.",
+   "B": "é exigida pelo verbo \"esquecer-se\".",
+   "C": "é exigida por \"pessoas\".",
+   "D": "\"nunca\" é palavra negativa.",
+   "E": "\"há\" indica existência."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Esquecer-se de.\n\n- **A:** Só quando a regência **pede**.\n- **C:** O nome **não** a exige.\n- **D:** Influi na **colocação**, e não na regência.\n- **E:** **Não** exige preposição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0059",
+  "topico": "PEPT-10",
+  "enunciado": "Em \"Disseram **que** o prédio **que** desabou estava vazio, **que** nada mais havia lá\", os termos são, respectivamente,",
+  "alternativas": {
+   "A": "conjunção integrante, pronome relativo e conjunção integrante.",
+   "B": "conjunção integrante, pronome relativo e partícula de realce.",
+   "C": "pronomes relativos nos três casos.",
+   "D": "pronome relativo, conjunção integrante e pronome relativo.",
+   "E": "conjunções integrantes nos três casos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Só o segundo retoma \"prédio\".\n\n- **B:** O terceiro **introduz** outra oração-objeto.\n- **C:** O primeiro e o terceiro **não** retomam nome.\n- **D:** Está **invertido**.\n- **E:** O **segundo** é pronome.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0060",
+  "topico": "PEPT-10",
+  "enunciado": "Relacione as classificações do \"se\" às frases e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Partícula apassivadora\n\n2. Índice de indeterminação do sujeito\n\n3. Parte integrante do verbo\n\n( ) Ela se queixou do barulho.\n\n( ) Consertam-se relógios.\n\n( ) Confia-se em gente honesta.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Queixar-se\" só existe com o **pronome**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

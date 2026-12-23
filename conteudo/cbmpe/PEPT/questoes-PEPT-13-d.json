@@ -1,0 +1,394 @@
+[
+ {
+  "id": "PEPT-13-0041",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T35",
+  "enunciado": "Em \"Em países onde se tornou obrigatório, as mortes **caíram** bastante\", se \"as mortes\" fosse trocado por \"o número de mortes\", o verbo ficaria",
+  "alternativas": {
+   "A": "\"caiu\", em concordância com \"número\".",
+   "B": "\"cairão\", por causa de \"bastante\".",
+   "C": "\"caíssem\", por causa de \"onde\".",
+   "D": "\"caíram\", em concordância com \"mortes\".",
+   "E": "\"caíram\" ou \"caiu\", pois se trata de coletivo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Núcleo do sujeito.\n\n- **B:** O tempo **não** muda.\n- **C:** O modo **não** muda.\n- **D:** \"De mortes\" é só o **adjunto**.\n- **E:** \"Número de\" pede o **singular**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0042",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T36",
+  "enunciado": "Em \"Toda casa **tem** uma gaveta onde **moram** os cabos sem dono\", os verbos concordam, respectivamente, com",
+  "alternativas": {
+   "A": "\"uma gaveta\" e \"dono\".",
+   "B": "\"casa\" e \"gaveta\".",
+   "C": "\"toda\" e \"onde\".",
+   "D": "\"gaveta\" e \"casa\".",
+   "E": "\"casa\" e \"os cabos\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O segundo sujeito está posposto.\n\n- **A:** **Nenhum** dos dois é sujeito.\n- **B:** \"Moram\" está no **plural**.\n- **C:** **Não** são núcleos de sujeito.\n- **D:** \"Gaveta\" é **objeto** de \"tem\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0043",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T37",
+  "enunciado": "Em \"**Dos seis jovens** a quem ensinou, só um **permaneceu**\", se \"só um\" fosse trocado por \"só dois\", o verbo ficaria",
+  "alternativas": {
+   "A": "\"permanecerem\", por causa de \"a quem\".",
+   "B": "\"permaneceram\".",
+   "C": "\"permanecia\", por causa de \"ensinou\".",
+   "D": "\"permaneceu\", por causa de \"seis jovens\".",
+   "E": "\"permaneceu\", por causa de \"só\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Concorda com \"dois\".\n\n- **A:** O modo **não** muda.\n- **C:** O **tempo** não precisa mudar.\n- **D:** O núcleo é \"**dois**\".\n- **E:** \"Só\" **não** impede o plural.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0044",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T38",
+  "enunciado": "Em \"Esquecemos que foi dele que **nasceram** muitas das melhores brincadeiras\", o verbo está no plural porque concorda com",
+  "alternativas": {
+   "A": "\"telas, cursos e passeios\".",
+   "B": "\"nós\", sujeito de \"esquecemos\".",
+   "C": "\"dele\", que se refere ao tédio.",
+   "D": "\"muitas das melhores brincadeiras\".",
+   "E": "\"que\", que retoma \"esquecemos\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Sujeito posposto.\n\n- **A:** Estão na frase **anterior**.\n- **B:** É **outro** verbo.\n- **C:** É **singular** e não é sujeito.\n- **E:** **Não** retoma verbo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0045",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T39",
+  "enunciado": "Em \"**Teria passado** algum?\", o verbo auxiliar está no singular porque concorda com",
+  "alternativas": {
+   "A": "\"manhã\", que indica tempo.",
+   "B": "\"algum\", isto é, algum navio.",
+   "C": "\"ele\", referente a Otávio.",
+   "D": "\"nada\", da frase anterior.",
+   "E": "\"mar\", da frase anterior."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sujeito posposto.\n\n- **A:** **Não** é o sujeito.\n- **C:** Ele **pergunta**; não passou.\n- **D:** **Não** é o sujeito.\n- **E:** **Não** é o sujeito.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0046",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T40",
+  "enunciado": "Em \"**a maioria dos carros começa** a flutuar\", também estaria correta a forma",
+  "alternativas": {
+   "A": "\"a maioria dos carros começou a flutuarem\".",
+   "B": "\"a maioria do carros começa a flutuar\".",
+   "C": "\"a maioria dos carros começam a flutuar\".",
+   "D": "\"as maioria dos carros começam a flutuar\".",
+   "E": "\"a maioria dos carro começam a flutuar\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Expressão partitiva admite as duas.\n\n- **A:** Errou no **infinitivo**.\n- **B:** Errou \"**dos**\".\n- **D:** Errou o **artigo**.\n- **E:** Errou \"**carros**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0047",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T41",
+  "enunciado": "Em \"só **há** dois fiscais para toda a cidade\", se o verbo fosse trocado por \"existir\", a frase correta seria",
+  "alternativas": {
+   "A": "\"só existe dois fiscais para toda a cidade\".",
+   "B": "\"só hão dois fiscais para toda a cidade\".",
+   "C": "\"só existem dois fiscal para toda a cidade\".",
+   "D": "\"só existirem dois fiscais para toda a cidade\".",
+   "E": "\"só existem dois fiscais para toda a cidade\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Existir\" concorda com o sujeito.\n\n- **A:** \"Existir\" **não** é impessoal.\n- **B:** \"Haver\" fica no **singular**.\n- **C:** Errou \"**fiscais**\".\n- **D:** Errou a **forma** verbal.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0048",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T42",
+  "enunciado": "Em \"Respondi que **faltavam** sessenta anos\", o verbo está no plural porque",
+  "alternativas": {
+   "A": "todo verbo que indica tempo vai para o plural.",
+   "B": "concorda com \"eu\", de \"respondi\".",
+   "C": "concorda com \"crianças\", citadas antes.",
+   "D": "concorda com \"sessenta anos\", seu sujeito.",
+   "E": "\"que\" exige verbo no plural."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Faltar\" é pessoal.\n\n- **A:** \"Fazer\" e \"haver\" ficam no **singular**.\n- **B:** São **orações** diferentes.\n- **C:** O sujeito é **outro**.\n- **E:** **Não** exige.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0049",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T43",
+  "enunciado": "Em \"**metade do formigueiro tinha** se mudado\", se a expressão fosse \"metade das formigas\", o verbo poderia ficar",
+  "alternativas": {
+   "A": "no singular ou no plural.",
+   "B": "só no plural, por causa de \"formigas\".",
+   "C": "no infinitivo, por causa de \"sem que\".",
+   "D": "só no singular, por causa de \"metade\".",
+   "E": "no feminino."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Expressão partitiva com nome no plural.\n\n- **B:** O singular **também** é aceito.\n- **C:** **Não** muda para infinitivo.\n- **D:** O plural **também** é aceito.\n- **E:** O verbo \"ter\" **não** varia em gênero.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0050",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T44",
+  "enunciado": "Em \"Quando as primeiras gotas caem, **prendem** pequenas bolhas de ar\", o verbo concorda com",
+  "alternativas": {
+   "A": "\"ar\".",
+   "B": "\"bactérias\".",
+   "C": "\"pedras e solo\".",
+   "D": "\"as primeiras gotas\", sujeito subentendido.",
+   "E": "\"pequenas bolhas\" presas entre a gota e o chão."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Está na oração anterior.\n\n- **A:** Faz parte do **objeto**.\n- **B:** Está na frase **anterior**.\n- **C:** **Não** é o sujeito.\n- **E:** É o **objeto**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0051",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T45",
+  "enunciado": "Em \"a lei, que considera **crime** fabricar, vender, transportar ou soltar balões\", se \"crime\" fosse trocado por um adjetivo, a concordância correta com as ações seria",
+  "alternativas": {
+   "A": "\"que considera criminoso fabricar, vender [...]\".",
+   "B": "\"que considera criminosas fabricar, vender [...]\".",
+   "C": "\"que consideram criminoso fabricar, vender [...]\".",
+   "D": "\"que considera criminosos fabricar, vender [...]\".",
+   "E": "\"que considera criminosa fabricar, vender [...]\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Com infinitivos, o adjetivo fica no masculino singular.\n\n- **B:** Infinitivos pedem **masculino singular**.\n- **C:** O sujeito é \"a **lei**\".\n- **D:** O usual é o **singular**.\n- **E:** Infinitivos pedem **masculino**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0052",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T46",
+  "enunciado": "Em \"**Levantamentos** de órgãos de controle **apontam** milhares de obras\", se o sujeito fosse \"Um dos levantamentos\", o verbo poderia ficar",
+  "alternativas": {
+   "A": "\"apontados\", por causa de \"levantamentos\".",
+   "B": "somente \"apontem\", por causa de \"um\".",
+   "C": "\"aponta\", em concordância com \"um\".",
+   "D": "somente \"apontam\", por causa de \"milhares\".",
+   "E": "\"apontarem\", por causa de \"órgãos\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Um dos levantamentos aponta.\n\n- **A:** **Não** é particípio.\n- **B:** O modo **não** muda.\n- **D:** \"Milhares\" é **objeto**.\n- **E:** **Não** é infinitivo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0053",
+  "topico": "PEPT-13",
+  "enunciado": "Assinale a alternativa em que a concordância está correta.",
+  "alternativas": {
+   "A": "As porta estavam aberta.",
+   "B": "As portas estavam aberto.",
+   "C": "As portas estava abertas.",
+   "D": "A portas estavam abertas.",
+   "E": "As portas estavam abertas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sujeito, verbo e adjetivo no plural.\n\n- **A:** Falta o **plural**.\n- **B:** Erro de gênero e **número**.\n- **C:** O verbo deve ir ao **plural**.\n- **D:** Erro no **artigo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0054",
+  "topico": "PEPT-13",
+  "enunciado": "Na frase \"_____ dez alunos na sala\", o verbo \"haver\", com sentido de existir, fica",
+  "alternativas": {
+   "A": "Houveram.",
+   "B": "Havia.",
+   "C": "Hão.",
+   "D": "Haviam.",
+   "E": "Haverão."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Impessoal: sempre no singular.\n\n- **A:** O verbo é **impessoal**.\n- **C:** O verbo é **impessoal**.\n- **D:** O verbo é **impessoal**.\n- **E:** O verbo é **impessoal**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0055",
+  "topico": "PEPT-13",
+  "enunciado": "Assinale a alternativa em que o verbo \"**fazer**\" foi usado corretamente.",
+  "alternativas": {
+   "A": "Fazem cinco anos que me formei.",
+   "B": "Faziam cinco anos que me formara.",
+   "C": "Vão fazer cinco anos que me formei.",
+   "D": "Faz cinco anos que me formei.",
+   "E": "Devem fazer cinco anos que me formei."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Tempo decorrido: singular.\n\n- **A:** É **impessoal**.\n- **B:** É **impessoal**.\n- **C:** O auxiliar também fica no **singular**.\n- **E:** O auxiliar também fica no **singular**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0056",
+  "topico": "PEPT-13",
+  "enunciado": "Na frase \"Vossa Senhoria _____ convidado para a cerimônia com _____ família\", referindo-se a um homem, as lacunas são",
+  "alternativas": {
+   "A": "foi / sua",
+   "B": "fostes / vossa",
+   "C": "fostes / sua",
+   "D": "foram / suas",
+   "E": "foi / vossa"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Tratamento pede 3ª pessoa.\n\n- **B:** Pronome de tratamento pede a **3ª** pessoa.\n- **C:** O verbo vai à **3ª** pessoa.\n- **D:** O tratamento está no **singular**.\n- **E:** O possessivo também vai à **3ª** pessoa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0057",
+  "topico": "PEPT-13",
+  "enunciado": "Assinale a alternativa em que o adjetivo concorda corretamente com os dois substantivos.",
+  "alternativas": {
+   "A": "Comprou camisa e sapato nova.",
+   "B": "Comprou camisa e sapato novas.",
+   "C": "Comprou camisa e sapato novos.",
+   "D": "Comprou camisa e sapatos novo.",
+   "E": "Comprou camisas e sapato nova."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Masculino plural: vale para os dois.\n\n- **A:** **Não** concorda com nenhum caso previsto ali.\n- **B:** Com gêneros diferentes, vai ao **masculino**.\n- **D:** Erro de **número**.\n- **E:** Erro de gênero e **número**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0058",
+  "topico": "PEPT-13",
+  "enunciado": "Em \"**Alugam-se** casas\" e \"**Trata-se** de casas antigas\", a diferença de número ocorre porque",
+  "alternativas": {
+   "A": "no primeiro, \"se\" indetermina o sujeito.",
+   "B": "no primeiro, \"casas\" é sujeito; no segundo, há preposição e sujeito indeterminado.",
+   "C": "os dois deveriam estar no singular.",
+   "D": "no segundo, \"casas\" é sujeito no singular, e no primeiro é objeto direto do verbo \"alugar\".",
+   "E": "os dois deveriam estar no plural."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Passiva × indeterminação.\n\n- **A:** É **apassivador**.\n- **C:** O primeiro concorda com \"**casas**\".\n- **D:** **Não** é sujeito.\n- **E:** \"Tratar-se de\" fica no **singular**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0059",
+  "topico": "PEPT-13",
+  "enunciado": "Assinale a alternativa em que a concordância com porcentagem está correta.",
+  "alternativas": {
+   "A": "Os vinte por cento da turma faltou.",
+   "B": "Um por cento dos alunos faltarão ontem.",
+   "C": "Vinte por cento dos alunos faltou-se.",
+   "D": "Oitenta por cento dos alunos faltou todos.",
+   "E": "Vinte por cento da turma faltou."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Pode concordar com \"turma\"; \"faltaram\" também é aceito.\n\n- **A:** Com o artigo no plural, o verbo vai ao **plural**.\n- **B:** Erro de **tempo**.\n- **C:** O pronome é **indevido**.\n- **D:** Mistura **inadequada**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0060",
+  "topico": "PEPT-13",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Em \"É necessário calma\", a concordância está correta.\n\n( ) Em \"Os Estados Unidos anunciou a medida\", a concordância está correta.\n\n( ) Em \"Bateram três horas no relógio da igreja\", o verbo concorda com \"três horas\".",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Com artigo no plural, o verbo vai ao plural: \"Os Estados Unidos **anunciaram**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

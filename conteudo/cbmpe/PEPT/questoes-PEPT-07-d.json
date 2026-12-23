@@ -1,0 +1,394 @@
+[
+ {
+  "id": "PEPT-07-0041",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T35",
+  "enunciado": "Em \"A pessoa sente sono, **não** dor. É por isso que **não** reage\", as duas ocorrências de \"não\" são, respectivamente,",
+  "alternativas": {
+   "A": "adjetivos que caracterizam \"sono\" e \"isso\".",
+   "B": "conjunções que ligam orações de mesmo valor.",
+   "C": "pronomes que retomam a palavra \"pessoa\".",
+   "D": "advérbios de negação que incidem sobre \"dor\" e sobre \"reage\".",
+   "E": "substantivos que nomeiam a falta de dor e a falta de ação."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** No primeiro caso, o verbo \"sente\" está subentendido.\n\n- **A:** **Não** caracterizam nomes.\n- **B:** **Não** ligam orações.\n- **C:** **Não** são pronomes.\n- **E:** **Não** estão substantivados.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0042",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T36",
+  "enunciado": "Em \"Vai **que** um dia aparece o aparelho dele\", a expressão \"vai que\", na fala comum, indica",
+  "alternativas": {
+   "A": "uma possibilidade, com sentido de \"pode ser que\".",
+   "B": "uma certeza baseada em provas.",
+   "C": "um tempo já encerrado no passado.",
+   "D": "uma ordem para alguém sair da casa.",
+   "E": "um lugar para onde o cabo será levado no dia da arrumação."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Hipótese temida ou esperada.\n\n- **B:** Indica **dúvida**.\n- **C:** Refere-se ao **futuro**.\n- **D:** **Não** é ordem.\n- **E:** **Não** indica lugar.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0043",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T37",
+  "enunciado": "Em \"Ele **me** diz se a nota está certa\", o pronome destacado equivale a",
+  "alternativas": {
+   "A": "\"comigo\", como adjunto de companhia.",
+   "B": "\"mim mesma\", como pronome reflexivo.",
+   "C": "\"a mim\", como objeto indireto de \"diz\".",
+   "D": "\"eu\", como sujeito de \"diz\".",
+   "E": "\"minha\", como adjunto de \"nota\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Quem diz diz algo \"a\" alguém.\n\n- **A:** **Não** indica companhia.\n- **B:** O sujeito é **outro**.\n- **D:** O sujeito é \"**ele**\".\n- **E:** **Não** indica posse.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0044",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T38",
+  "enunciado": "Em \"alguém **lhe** estende um celular\", o pronome \"lhe\" se refere à criança e pode ser trocado por",
+  "alternativas": {
+   "A": "\"ela\".",
+   "B": "\"a ela\".",
+   "C": "\"com ela\".",
+   "D": "\"por ela\".",
+   "E": "\"dela\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Objeto indireto.\n\n- **A:** Falta a **preposição**.\n- **C:** **Não** indica companhia.\n- **D:** A preposição é \"**a**\".\n- **E:** **Não** indica posse aqui.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0045",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T39",
+  "enunciado": "Em \"**Não havia nada, e era exatamente aquele nada que ele devia vigiar**\", a palavra \"nada\" é, respectivamente,",
+  "alternativas": {
+   "A": "pronome indefinido e substantivo.",
+   "B": "pronome indefinido nas duas ocorrências.",
+   "C": "substantivo e pronome indefinido.",
+   "D": "interjeição e adjetivo.",
+   "E": "advérbio e verbo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O segundo vem acompanhado de \"aquele\".\n\n- **B:** \"**Aquele** nada\" está substantivado.\n- **C:** Está **invertido**.\n- **D:** **Nenhum** corresponde.\n- **E:** **Não** é verbo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0046",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T40",
+  "enunciado": "Em \"Abra a janela **logo**, antes que a pressão da água impeça a saída\", o termo destacado é",
+  "alternativas": {
+   "A": "conjunção conclusiva, com sentido de \"portanto\".",
+   "B": "substantivo, que nomeia a pressa.",
+   "C": "advérbio de tempo, com sentido de \"imediatamente\".",
+   "D": "preposição, que liga \"janela\" a \"antes\".",
+   "E": "adjetivo, que caracteriza \"janela\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Modifica \"abra\".\n\n- **A:** Ali **não** liga orações.\n- **B:** **Não** nomeia.\n- **D:** **Não** é preposição.\n- **E:** **Não** varia nem caracteriza o nome.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0047",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T41",
+  "enunciado": "Em \"surpreendeu **até** os professores\", a palavra destacada tem valor de",
+  "alternativas": {
+   "A": "limite de tempo, como em \"até junho\".",
+   "B": "negação, com sentido de \"nem\".",
+   "C": "dúvida, com sentido de \"talvez\".",
+   "D": "inclusão, com sentido de \"inclusive\".",
+   "E": "limite de lugar, como em \"foi até a porta\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ninguém esperava, nem eles.\n\n- **A:** É o uso do **quarto** parágrafo.\n- **B:** A frase é **afirmativa**.\n- **C:** **Não** indica dúvida.\n- **E:** **Não** indica lugar.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0048",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T42",
+  "enunciado": "Em \"deixe ao menos **isto** para lá\", o pronome demonstrativo se refere",
+  "alternativas": {
+   "A": "à sala de ensaio.",
+   "B": "à ficha médica dela.",
+   "C": "à música do repertório.",
+   "D": "à idade da regente.",
+   "E": "ao teste de seleção."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O que a senhora pedia para evitar.\n\n- **A:** **Não** é o referente.\n- **B:** **Não** é citada.\n- **C:** **Não** é o referente.\n- **D:** **Não** é o referente.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0049",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T43",
+  "enunciado": "Em \"**Outra** a viu e fez **o mesmo**\", os termos destacados são, respectivamente,",
+  "alternativas": {
+   "A": "numeral e conjunção.",
+   "B": "pronome indefinido e expressão que retoma ações anteriores.",
+   "C": "pronome pessoal e advérbio que indicam lugar e modo da ação.",
+   "D": "artigo e substantivo.",
+   "E": "advérbio e adjetivo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Outra operária; pôr o ovo nas costas e sair.\n\n- **A:** **Nenhum** corresponde.\n- **C:** \"Outra\" é **indefinido**.\n- **D:** \"Outra\" **não** é artigo.\n- **E:** **Nenhum** corresponde.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0050",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T44",
+  "enunciado": "Em \"O nariz humano é **muitíssimo** sensível\", o termo destacado é",
+  "alternativas": {
+   "A": "numeral, que indica ordem.",
+   "B": "advérbio de intensidade, em grau superlativo.",
+   "C": "pronome indefinido, que indica quantidade.",
+   "D": "substantivo, que nomeia uma medida.",
+   "E": "adjetivo, que caracteriza \"nariz\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Modifica o adjetivo \"sensível\".\n\n- **A:** **Não** é numeral.\n- **C:** **Não** acompanha substantivo.\n- **D:** **Não** nomeia.\n- **E:** Modifica \"**sensível**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0051",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T45",
+  "enunciado": "Em \"vejo-**os** subir por trás do muro\", o pronome destacado é",
+  "alternativas": {
+   "A": "indefinido, com valor de \"alguns\".",
+   "B": "artigo definido, que acompanha \"subir\".",
+   "C": "possessivo, com valor de \"seus\".",
+   "D": "pessoal oblíquo, que substitui \"balões\".",
+   "E": "demonstrativo, com valor de \"aqueles\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Vejo os balões.\n\n- **A:** Retoma termo **definido**.\n- **B:** Está **ligado** ao verbo por hífen.\n- **C:** **Não** indica posse.\n- **E:** É **pessoal**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0052",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T46",
+  "enunciado": "Em \"**Este** jornal passará a publicar\", o pronome demonstrativo foi usado porque",
+  "alternativas": {
+   "A": "aponta para um tempo futuro distante.",
+   "B": "substitui o nome do autor do texto.",
+   "C": "indica algo distante de quem fala e de quem lê.",
+   "D": "retoma um jornal citado no segundo parágrafo.",
+   "E": "se refere ao próprio veículo em que o texto aparece."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O jornal que fala.\n\n- **A:** Aponta para o **veículo**.\n- **B:** Acompanha \"**jornal**\".\n- **C:** Seria \"**aquele**\".\n- **D:** **Não** há essa citação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0053",
+  "topico": "PEPT-07",
+  "enunciado": "Em \"O **velho** marinheiro sorriu\", a palavra destacada é",
+  "alternativas": {
+   "A": "advérbio.",
+   "B": "verbo.",
+   "C": "adjetivo.",
+   "D": "pronome.",
+   "E": "substantivo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Caracteriza \"marinheiro\".\n\n- **A:** **Não** modifica verbo.\n- **B:** O verbo é \"**sorriu**\".\n- **D:** **Não** substitui nome.\n- **E:** O substantivo é \"**marinheiro**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0054",
+  "topico": "PEPT-07",
+  "enunciado": "Em \"Chegaram **três** cartas\", a palavra destacada é",
+  "alternativas": {
+   "A": "numeral.",
+   "B": "artigo.",
+   "C": "interjeição.",
+   "D": "advérbio.",
+   "E": "preposição."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Indica quantidade exata.\n\n- **B:** **Não** determina apenas.\n- **C:** **Não** exprime emoção.\n- **D:** **Não** modifica verbo.\n- **E:** **Não** liga termos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0055",
+  "topico": "PEPT-07",
+  "enunciado": "Assinale a alternativa em que a palavra \"**muito**\" é **advérbio**.",
+  "alternativas": {
+   "A": "Muito dinheiro foi gasto.",
+   "B": "Bebeu muita água.",
+   "C": "Havia muito trabalho.",
+   "D": "Estavam muito cansados.",
+   "E": "Muitos desistiram."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Modifica o adjetivo.\n\n- **A:** Acompanha **substantivo**.\n- **B:** Acompanha **substantivo**.\n- **C:** Acompanha **substantivo**: pronome.\n- **E:** É **pronome** substantivo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0056",
+  "topico": "PEPT-07",
+  "enunciado": "Em \"Talvez ele **chegue** cedo\", o verbo está no modo subjuntivo porque a frase expressa",
+  "alternativas": {
+   "A": "certeza.",
+   "B": "dúvida.",
+   "C": "fato passado.",
+   "D": "ordem.",
+   "E": "hábito."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Marcada por \"talvez\".\n\n- **A:** Pede **indicativo**.\n- **C:** Pede **pretérito**.\n- **D:** Pede **imperativo**.\n- **E:** Pede **presente** do indicativo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0057",
+  "topico": "PEPT-07",
+  "enunciado": "Em \"Quando **cheguei**, ele já **saíra**\", o verbo \"saíra\" indica ação",
+  "alternativas": {
+   "A": "anterior a outra ação passada.",
+   "B": "que ocorre no momento da fala.",
+   "C": "repetida no passado.",
+   "D": "futura em relação a \"cheguei\".",
+   "E": "hipotética."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pretérito mais-que-perfeito.\n\n- **B:** Está no **passado**.\n- **C:** Seria \"**saía**\".\n- **D:** É **anterior**.\n- **E:** É um **fato**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0058",
+  "topico": "PEPT-07",
+  "enunciado": "Em \"Comprei **uns** cadernos\" e \"Comprei **os** cadernos\", a troca do artigo muda o sentido porque",
+  "alternativas": {
+   "A": "o primeiro é singular, e o segundo, plural.",
+   "B": "o primeiro indica posse, e o segundo, lugar.",
+   "C": "o primeiro é indefinido, e o segundo, definido.",
+   "D": "os dois significam a mesma coisa.",
+   "E": "o primeiro é feminino."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cadernos quaisquer × já conhecidos.\n\n- **A:** Os dois são **plurais**.\n- **B:** **Nenhum** indica isso.\n- **D:** O sentido **muda**.\n- **E:** Os dois são **masculinos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0059",
+  "topico": "PEPT-07",
+  "enunciado": "Assinale a alternativa em que a palavra \"**mesmo**\" tem valor de **inclusão**, como \"até\".",
+  "alternativas": {
+   "A": "Usamos o mesmo caminho.",
+   "B": "Foi isso mesmo que ele disse.",
+   "C": "Moram na mesma rua.",
+   "D": "Ela mesma fez o bolo.",
+   "E": "Mesmo os mais experientes erraram."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Até os mais experientes\".\n\n- **A:** Indica **identidade**.\n- **B:** Tem valor de **confirmação**.\n- **C:** Indica **identidade**.\n- **D:** **Reforça** o sujeito.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0060",
+  "topico": "PEPT-07",
+  "enunciado": "Relacione as preposições destacadas aos valores e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Causa\n\n2. Matéria\n\n3. Companhia\n\n( ) Tremia **de** frio.\n\n( ) Saiu **com** os primos.\n\n( ) Comprou uma porta **de** madeira.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 3 – 1.",
+   "C": "3 – 1 – 2.",
+   "D": "2 – 1 – 3.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A mesma preposição pode ter **valores diferentes** conforme a frase.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

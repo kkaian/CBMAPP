@@ -1,0 +1,394 @@
+[
+ {
+  "id": "PEPT-14-0041",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T35",
+  "enunciado": "Em \"Há outro detalhe **a que** poucos dão atenção\", a preposição \"a\" é exigida pela expressão \"dar atenção\". Assinale a alternativa em que a troca mantém a regência correta.",
+  "alternativas": {
+   "A": "Há outro detalhe que poucos se referem.",
+   "B": "Há outro detalhe de que poucos observam.",
+   "C": "Há outro detalhe a que poucos se lembram.",
+   "D": "Há outro detalhe de que poucos se lembram.",
+   "E": "Há outro detalhe em que poucos obedecem."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Lembrar-se **de**\".\n\n- **A:** \"Referir-se\" pede \"**a**\".\n- **B:** \"Observar\" é transitivo **direto**.\n- **C:** \"Lembrar-se\" pede \"**de**\".\n- **E:** \"Obedecer\" pede \"**a**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0042",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T36",
+  "enunciado": "Em \"tempo que levei para **reconhecer que ela tinha razão**\", se fosse usado \"convencer-se\", a regência correta seria",
+  "alternativas": {
+   "A": "tempo que levei para me convencer de que ela tinha razão.",
+   "B": "tempo que levei para me convencer que ela tinha razão.",
+   "C": "tempo que levei para me convencer a que ela tinha razão.",
+   "D": "tempo que levei para convencer-lhe de que ela tinha razão.",
+   "E": "tempo que levei para me convencer em que ela tinha razão."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Convencer-se **de**\".\n\n- **B:** Falta a preposição, na norma **padrão**.\n- **C:** A preposição é \"**de**\".\n- **D:** O pronome deve ser **reflexivo**.\n- **E:** A preposição é \"**de**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0043",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T37",
+  "enunciado": "Em \"Dos seis jovens **a quem ensinou**\", a preposição \"a\" é exigida por \"ensinar algo a alguém\". A regência também está correta em",
+  "alternativas": {
+   "A": "Dos seis jovens que se referiu, só um permaneceu.",
+   "B": "Dos seis jovens de quem auxiliou, só um permaneceu.",
+   "C": "Dos seis jovens em quem confiou, só um permaneceu.",
+   "D": "Dos seis jovens a quem confiou, só um permaneceu.",
+   "E": "Dos seis jovens com quem orientou, só um permaneceu."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Confiar **em**\".\n\n- **A:** \"Referir-se\" pede \"**a**\".\n- **B:** \"Auxiliar\" é transitivo **direto**.\n- **D:** Sem objeto, \"confiar\" pede \"**em**\".\n- **E:** \"Orientar\" é transitivo **direto**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0044",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T38",
+  "enunciado": "Em \"Proponho que se **desconfie dessa paz**\", a regência do verbo pede \"de\". A mesma preposição é pedida por",
+  "alternativas": {
+   "A": "\"obedecer\".",
+   "B": "\"concordar\".",
+   "C": "\"confiar\".",
+   "D": "\"assistir\", no sentido de ver.",
+   "E": "\"suspeitar\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Suspeitar de algo.\n\n- **A:** Pede \"**a**\".\n- **B:** Pede \"**com**\".\n- **C:** Pede \"**em**\".\n- **D:** Pede \"**a**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0045",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T39",
+  "enunciado": "Em \"Escrevia cartas à mãe, **as quais** ninguém vinha buscar\", não há acento grave em \"as quais\" porque \"buscar\" é transitivo direto. O acento seria necessário se o verbo fosse",
+  "alternativas": {
+   "A": "\"recolher\", em \"ninguém vinha recolher\".",
+   "B": "\"roubar\", em \"ninguém vinha roubar\".",
+   "C": "\"responder\", em \"ninguém vinha responder\".",
+   "D": "\"ler\", em \"ninguém vinha ler\".",
+   "E": "\"levar\", em \"ninguém vinha levar\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Responder **a** cartas: \"às quais\".\n\n- **A:** É transitivo **direto**.\n- **B:** O objeto \"as cartas\" é **direto**.\n- **D:** É transitivo **direto**.\n- **E:** O objeto \"as cartas\" é **direto**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0046",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T40",
+  "enunciado": "Em \"fios caídos e portões metálicos, **aos quais** a corrente elétrica pode chegar\", a preposição é exigida por \"chegar a\". Assinale a alternativa em que a regência também está correta.",
+  "alternativas": {
+   "A": "fios caídos, os quais todos devem se afastar.",
+   "B": "fios caídos, com os quais todos devem temer.",
+   "C": "fios caídos, aos quais todos devem se afastar.",
+   "D": "fios caídos, dos quais todos devem se afastar.",
+   "E": "fios caídos, nos quais todos devem evitar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Afastar-se **de**\".\n\n- **A:** Falta a **preposição**.\n- **B:** \"Temer\" é transitivo **direto**.\n- **C:** A preposição é \"**de**\".\n- **E:** \"Evitar\" é transitivo **direto**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0047",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T41",
+  "enunciado": "Em \"convidou os estudantes **a** acompanhar o serviço\", o verbo \"convidar\" aparece com objeto direto e preposição \"a\" antes do infinitivo. A preposição também é correta em",
+  "alternativas": {
+   "A": "convidou os estudantes de acompanhar o serviço.",
+   "B": "convidou os estudantes para a cerimônia.",
+   "C": "convidou-lhes para a cerimônia.",
+   "D": "convidou os estudantes em acompanhar o serviço.",
+   "E": "convidou aos estudantes a cerimônia."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Convidar alguém **para**\" algo.\n\n- **A:** A preposição é \"**a**\" ou \"**para**\".\n- **C:** O pronome seria \"**-os**\".\n- **D:** A preposição é \"**a**\" ou \"**para**\".\n- **E:** A pessoa é objeto **direto**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0048",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T42",
+  "enunciado": "Em \"Aí chega a terça, que é dia de ensaio, e eu **me esqueço**\", se a frase fosse completada, a regência correta seria",
+  "alternativas": {
+   "A": "\"e eu me esqueço de parar\".",
+   "B": "\"e eu me esqueço a parar\".",
+   "C": "\"e eu me esqueço em parar\".",
+   "D": "\"e eu esqueço de parar\", única forma aceita.",
+   "E": "\"e eu me esqueço parar\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Esquecer-se **de**\".\n\n- **B:** A preposição é \"**de**\".\n- **C:** A preposição é \"**de**\".\n- **D:** Sem pronome, a norma pede \"esqueço parar\" ou \"esqueço **algo**\".\n- **E:** Falta a **preposição**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0049",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T43",
+  "enunciado": "Em \"ninguém **lhe dava ouvidos**\", a expressão \"dar ouvidos\" rege a preposição \"a\". A regência também está correta em",
+  "alternativas": {
+   "A": "ninguém ouvia-lhe, e ninguém a obedecia.",
+   "B": "ninguém lhe ouvia, e ninguém a obedecia.",
+   "C": "ninguém ouvia a ela, e ninguém obedecia ela.",
+   "D": "ninguém lhe ouvia, e ninguém obedecia nela.",
+   "E": "ninguém a ouvia, e ninguém obedecia a ela."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Ouvir\" é direto; \"obedecer\" pede \"a\".\n\n- **A:** Erros de regência e de **colocação**.\n- **B:** Os dois estão **trocados**.\n- **C:** \"Obedecer\" pede \"**a**\".\n- **D:** **Nenhum** está correto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0050",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T44",
+  "enunciado": "Em \"O nariz humano é muitíssimo sensível **à geosmina**\", o adjetivo \"sensível\" rege \"a\". Assinale a alternativa em que a regência nominal está correta.",
+  "alternativas": {
+   "A": "O nariz humano é imune da geosmina.",
+   "B": "O nariz humano é propenso de sentir a geosmina.",
+   "C": "O nariz humano é capaz em sentir a geosmina.",
+   "D": "O nariz humano é semelhante com o de outros animais.",
+   "E": "O nariz humano é capaz de sentir a geosmina."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Capaz **de**.\n\n- **A:** Imune **a**.\n- **B:** Propenso **a**.\n- **C:** A preposição é \"**de**\".\n- **D:** Semelhante **a**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0051",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T45",
+  "enunciado": "Em \"costumes **de que** me orgulho e outros **a que** renunciei\", as preposições são exigidas, respectivamente, por",
+  "alternativas": {
+   "A": "\"que\", nas duas vezes.",
+   "B": "\"herdei\" e \"renunciei\".",
+   "C": "\"orgulhar-se\" e \"renunciar\".",
+   "D": "\"costumes\" e \"outros\".",
+   "E": "\"orgulho\", como substantivo, e \"outros\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Orgulhar-se de; renunciar a.\n\n- **A:** O relativo **não** exige preposição.\n- **B:** \"Herdar\" é transitivo **direto**.\n- **D:** São os nomes **retomados**.\n- **E:** Ali, \"orgulho\" é **verbo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0052",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T46",
+  "enunciado": "Em \"**Consiste em** não começar sem projeto completo\", a preposição \"em\" é exigida pelo verbo. Assinale a alternativa em que a regência também está correta.",
+  "alternativas": {
+   "A": "A solução necessita um projeto completo.",
+   "B": "A solução implica em um projeto completo, na norma-padrão.",
+   "C": "A solução resulta um projeto completo.",
+   "D": "A solução depende de um projeto completo.",
+   "E": "A solução consiste de um projeto completo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Depender **de**.\n\n- **A:** Necessitar **de**.\n- **B:** \"Implicar\" é transitivo **direto** nesse sentido.\n- **C:** Resultar **em** ou **de**.\n- **E:** Consistir **em**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0053",
+  "topico": "PEPT-14",
+  "enunciado": "Assinale a alternativa em que a regência está correta.",
+  "alternativas": {
+   "A": "Gosto de música.",
+   "B": "Gosto em música.",
+   "C": "Gosto música.",
+   "D": "Gosto com música.",
+   "E": "Gosto a música."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Gostar de.\n\n- **B:** A preposição é \"**de**\".\n- **C:** Falta \"**de**\".\n- **D:** A preposição é \"**de**\".\n- **E:** A preposição é \"**de**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0054",
+  "topico": "PEPT-14",
+  "enunciado": "Na frase \"Ele confia _____ você\", a preposição correta é",
+  "alternativas": {
+   "A": "a.",
+   "B": "em.",
+   "C": "contra.",
+   "D": "de.",
+   "E": "por."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Confiar em.\n\n- **A:** **Não** é a regência.\n- **C:** **Não** é a regência.\n- **D:** **Não** é a regência.\n- **E:** **Não** é a regência.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0055",
+  "topico": "PEPT-14",
+  "enunciado": "O verbo \"**chegar**\", na norma-padrão, foi usado corretamente em",
+  "alternativas": {
+   "A": "Chegamos no quartel às seis.",
+   "B": "Chegamos do quartel no destino às seis.",
+   "C": "Chegamos em o quartel às seis.",
+   "D": "Chegamos ao quartel às seis.",
+   "E": "Chegamos para o quartel às seis."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Chegar a um lugar.\n\n- **A:** É uso **coloquial**.\n- **B:** Chegar \"**ao**\" destino.\n- **C:** A preposição é \"**a**\".\n- **E:** A preposição é \"**a**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0056",
+  "topico": "PEPT-14",
+  "enunciado": "Assinale a alternativa em que \"**assistir**\" foi usado com o sentido de **ajudar**.",
+  "alternativas": {
+   "A": "Assistimos à palestra.",
+   "B": "O enfermeiro assistiu o ferido.",
+   "C": "Eles assistiram ao jogo.",
+   "D": "Assiste ao noticiário.",
+   "E": "Assistiu a três filmes."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Transitivo direto: prestar assistência.\n\n- **A:** Significa **ver**.\n- **C:** Significa **ver**.\n- **D:** Significa **ver**.\n- **E:** Significa **ver**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0057",
+  "topico": "PEPT-14",
+  "enunciado": "O substantivo \"**respeito**\" foi usado com a preposição adequada em",
+  "alternativas": {
+   "A": "Tenha respeito pelos idosos.",
+   "B": "Tenha respeito dos idosos, com sentido de respeitá-los.",
+   "C": "Tenha respeito entre os idosos, com sentido de respeitá-los.",
+   "D": "Tenha respeito nos idosos.",
+   "E": "Tenha respeito desde os idosos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Respeito por, a ou para com.\n\n- **B:** Indicaria que **eles** respeitam.\n- **C:** Muda o **sentido**.\n- **D:** A preposição **não** é \"em\".\n- **E:** **Não** é a preposição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0058",
+  "topico": "PEPT-14",
+  "enunciado": "A frase \"Prefiro mais café do que chá\" foi corrigida, segundo a norma-padrão, em",
+  "alternativas": {
+   "A": "Prefiro café do que chá.",
+   "B": "Prefiro mais café a chá.",
+   "C": "Prefiro café à chá.",
+   "D": "Prefiro café que chá.",
+   "E": "Prefiro café a chá."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Preferir algo a algo.\n\n- **A:** A preposição é \"**a**\".\n- **B:** \"Mais\" é **desnecessário**.\n- **C:** \"Chá\" é **masculino**: sem crase.\n- **D:** A preposição é \"**a**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0059",
+  "topico": "PEPT-14",
+  "enunciado": "Em \"A lei **a que** desobedeceram foi mudada\", o verbo rege \"a\". A mesma construção é correta em",
+  "alternativas": {
+   "A": "O regulamento a que discordamos é antigo.",
+   "B": "O regulamento a que cumprimos é antigo.",
+   "C": "O regulamento a que respondemos é antigo.",
+   "D": "O regulamento a que lemos é antigo.",
+   "E": "O regulamento a que escrevemos ontem é antigo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Responder a algo.\n\n- **A:** Discordar \"**de**\".\n- **B:** \"Cumprir\" é transitivo **direto**.\n- **D:** \"Ler\" é transitivo **direto**.\n- **E:** \"Escrever\" o regulamento é **direto**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0060",
+  "topico": "PEPT-14",
+  "enunciado": "Relacione os sentidos do verbo às frases e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Pedir a presença\n\n2. Dar nome ou apelido\n\n3. Atrair, no sentido figurado\n\n( ) Chamaram-lhe de herói.\n\n( ) Chamou os bombeiros.\n\n( ) A profissão o chamava desde cedo.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Com o sentido de convocar, \"chamar\" é transitivo **direto**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

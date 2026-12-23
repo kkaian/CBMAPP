@@ -1,0 +1,394 @@
+[
+ {
+  "id": "PEPT-09-0041",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T35",
+  "enunciado": "Em \"Perto do chão, ainda resta **ar menos quente e menos sujo**\", o termo destacado exerce a função de",
+  "alternativas": {
+   "A": "adjunto adverbial de lugar.",
+   "B": "agente da passiva.",
+   "C": "predicativo do sujeito \"chão\".",
+   "D": "sujeito do verbo \"resta\".",
+   "E": "objeto direto do verbo \"resta\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Ar menos quente... ainda resta\".\n\n- **A:** É \"perto do **chão**\".\n- **B:** **Não** há voz passiva.\n- **C:** \"Chão\" **não** é sujeito.\n- **E:** \"Restar\" é **intransitivo** aqui.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0042",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T36",
+  "enunciado": "Em \"Lá dentro, enroscados uns nos outros, dormem **carregadores de celulares que já não existem, um fio de ferro elétrico e uma tomada de três pinos**\", o termo destacado é",
+  "alternativas": {
+   "A": "adjunto adverbial de lugar.",
+   "B": "objeto direto do verbo \"dormem\".",
+   "C": "aposto de \"outros\".",
+   "D": "vocativo, por estar no fim da frase.",
+   "E": "sujeito composto, posposto ao verbo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** São eles que \"dormem\".\n\n- **A:** É \"lá **dentro**\".\n- **B:** \"Dormir\" é **intransitivo**.\n- **C:** **Não** explica \"outros\".\n- **D:** **Não** há chamamento.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0043",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T37",
+  "enunciado": "Em \"O que não mudou foi **a dificuldade de formar aprendizes**\", a oração \"de formar aprendizes\" completa o sentido de",
+  "alternativas": {
+   "A": "\"dificuldade\", como complemento nominal.",
+   "B": "\"foi\", como adjunto adverbial.",
+   "C": "\"mudou\", como objeto direto.",
+   "D": "\"o que\", como aposto.",
+   "E": "\"aprendizes\", como adjunto adnominal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Dificuldade de quê?\n\n- **B:** **Não** indica circunstância.\n- **C:** O verbo **não** pede esse complemento.\n- **D:** **Não** é aposto.\n- **E:** \"Aprendizes\" está **dentro** da oração.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0044",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T38",
+  "enunciado": "Em \"Proponho **que se desconfie dessa paz**\", a oração destacada exerce, em relação a \"proponho\", a função de",
+  "alternativas": {
+   "A": "predicativo do sujeito.",
+   "B": "objeto direto.",
+   "C": "sujeito.",
+   "D": "complemento nominal.",
+   "E": "objeto indireto."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Proponho isso.\n\n- **A:** **Não** há verbo de ligação.\n- **C:** O sujeito é \"**eu**\", oculto.\n- **D:** Completa um **verbo**, e não um nome.\n- **E:** **Não** há preposição pedida por \"propor\" aqui.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0045",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T39",
+  "enunciado": "Em \"Só na hora de ir embora, já com o remo na água, **avisou**\", o sujeito do verbo destacado é",
+  "alternativas": {
+   "A": "oculto, identificado como \"o barqueiro\".",
+   "B": "inexistente, por ser verbo impessoal.",
+   "C": "\"Otávio\", personagem principal.",
+   "D": "\"o remo\", que está na mesma frase.",
+   "E": "indeterminado, pois ninguém sabe quem falou."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sujeito da frase anterior.\n\n- **B:** \"Avisar\" é **pessoal**.\n- **C:** Ele **ouve** o aviso.\n- **D:** Está no **adjunto**.\n- **E:** Sabe-se pelo **contexto**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0046",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T40",
+  "enunciado": "Em \"**Bastam** quinze centímetros de água em movimento para derrubar um adulto\", o sujeito de \"bastam\" é",
+  "alternativas": {
+   "A": "oculto: \"vocês\", pessoas que leem o aviso da rua.",
+   "B": "\"quinze centímetros de água em movimento\".",
+   "C": "\"movimento\".",
+   "D": "\"um adulto\".",
+   "E": "indeterminado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Posposto ao verbo.\n\n- **A:** Está **expresso**.\n- **C:** Faz parte do **adjunto**.\n- **D:** É **objeto** de \"derrubar\".\n- **E:** Está **expresso**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0047",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T41",
+  "enunciado": "Em \"**coordenado pela professora de Matemática Rosângela Lima**, foi feito rua por rua\", a expressão \"pela professora\" exerce a função de",
+  "alternativas": {
+   "A": "adjunto adverbial de lugar.",
+   "B": "sujeito.",
+   "C": "agente da passiva.",
+   "D": "complemento nominal.",
+   "E": "objeto indireto."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Quem coordenou foi a professora.\n\n- **A:** **Não** indica lugar.\n- **B:** O sujeito é \"o **levantamento**\".\n- **D:** **Não** completa nome.\n- **E:** **Não** completa verbo ativo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0048",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T42",
+  "enunciado": "Em \"Vejo **gente que não saía de casa** comprar batom\", o termo \"gente\" é",
+  "alternativas": {
+   "A": "objeto indireto de \"comprar\".",
+   "B": "apenas adjunto adverbial de companhia, ligado ao verbo no infinitivo.",
+   "C": "vocativo, por nomear pessoas.",
+   "D": "objeto direto de \"vejo\" e, ao mesmo tempo, sujeito de \"comprar\".",
+   "E": "predicativo do sujeito \"eu\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Construção com verbo de percepção.\n\n- **A:** O objeto é \"**batom**\".\n- **B:** **Não** indica circunstância.\n- **C:** **Não** há chamamento.\n- **E:** **Não** há verbo de ligação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0049",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T43",
+  "enunciado": "Em \"**Riram-se as conselheiras**\", o termo \"as conselheiras\" exerce a função de",
+  "alternativas": {
+   "A": "predicativo.",
+   "B": "agente da passiva.",
+   "C": "aposto.",
+   "D": "objeto direto.",
+   "E": "sujeito."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Quem riu? As conselheiras.\n\n- **A:** **Não** há verbo de ligação.\n- **B:** **Não** há passiva.\n- **C:** **Não** explica outro termo.\n- **D:** **Praticam** a ação.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0050",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T44",
+  "enunciado": "Em \"**Dois personagens invisíveis** participam **dessa história**\", os termos destacados são, respectivamente,",
+  "alternativas": {
+   "A": "sujeito e objeto indireto.",
+   "B": "objeto direto e sujeito.",
+   "C": "predicativo e adjunto adnominal.",
+   "D": "sujeito e aposto.",
+   "E": "sujeito e objeto direto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Participar de algo.\n\n- **B:** Está **invertido**.\n- **C:** **Nenhum** corresponde.\n- **D:** **Não** é explicação.\n- **E:** Há **preposição** exigida pelo verbo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0051",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T45",
+  "enunciado": "Em \"Talvez não fosse seu. **Quem solta um balão** nunca sabe onde ele cai\", a oração destacada é",
+  "alternativas": {
+   "A": "objeto direto de \"sabe\".",
+   "B": "sujeito de \"sabe\".",
+   "C": "predicativo de \"balão\".",
+   "D": "vocativo.",
+   "E": "adjunto adverbial de tempo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Aquele que solta um balão nunca sabe.\n\n- **A:** O objeto é \"**onde ele cai**\".\n- **C:** **Não** há verbo de ligação.\n- **D:** **Não** há chamamento.\n- **E:** O tempo está em \"**nunca**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0052",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T46",
+  "enunciado": "Em \"Atrás dela, **restam quatro paredes, um pé de mamona e a esperança**\", o sujeito do verbo é",
+  "alternativas": {
+   "A": "simples e está antes dele: \"Atrás dela\".",
+   "B": "oculto, \"elas\".",
+   "C": "inexistente, pois \"restar\" é impessoal.",
+   "D": "composto e está depois dele.",
+   "E": "indeterminado, pois não se sabe quem restou."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Três núcleos: paredes, pé e esperança.\n\n- **A:** É **adjunto** adverbial.\n- **B:** Está **expresso**.\n- **C:** \"Restar\" é **pessoal**.\n- **E:** Está **expresso**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0053",
+  "topico": "PEPT-09",
+  "enunciado": "Em \"**O menino** chutou a bola\", o termo destacado é",
+  "alternativas": {
+   "A": "vocativo.",
+   "B": "objeto direto.",
+   "C": "predicado.",
+   "D": "adjunto adverbial.",
+   "E": "sujeito."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Quem chutou?\n\n- **A:** **Não** há chamamento.\n- **B:** É \"**a bola**\".\n- **C:** É \"**chutou a bola**\".\n- **D:** **Não** indica circunstância.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0054",
+  "topico": "PEPT-09",
+  "enunciado": "Na oração \"**Choveu** ontem\", o sujeito é",
+  "alternativas": {
+   "A": "composto.",
+   "B": "\"ontem\".",
+   "C": "inexistente.",
+   "D": "oculto.",
+   "E": "indeterminado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Verbo que indica fenômeno da natureza.\n\n- **A:** **Não** há sujeito.\n- **B:** É **adjunto** adverbial.\n- **D:** **Não** há quem pratique.\n- **E:** O verbo é **impessoal**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0055",
+  "topico": "PEPT-09",
+  "enunciado": "Em \"A plateia ficou **emocionada**\", o termo destacado é",
+  "alternativas": {
+   "A": "agente da passiva.",
+   "B": "aposto.",
+   "C": "predicativo do sujeito.",
+   "D": "objeto direto.",
+   "E": "adjunto adverbial de modo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Qualidade ligada pelo verbo \"ficar\".\n\n- **A:** **Não** há passiva.\n- **B:** **Não** explica com pausa.\n- **D:** \"Ficar\" é de **ligação**.\n- **E:** **Caracteriza** o sujeito.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0056",
+  "topico": "PEPT-09",
+  "enunciado": "Em \"Precisamos **de voluntários**\", o termo destacado é",
+  "alternativas": {
+   "A": "objeto indireto.",
+   "B": "sujeito.",
+   "C": "complemento nominal.",
+   "D": "objeto direto.",
+   "E": "adjunto adnominal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Precisar de algo.\n\n- **B:** O sujeito é \"**nós**\".\n- **C:** Completa **verbo**.\n- **D:** Há **preposição** exigida.\n- **E:** Completa **verbo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0057",
+  "topico": "PEPT-09",
+  "enunciado": "Assinale a alternativa em que o predicado é **verbo-nominal**.",
+  "alternativas": {
+   "A": "Os alunos estão no pátio.",
+   "B": "Os alunos saíram satisfeitos.",
+   "C": "Os alunos permaneceram calados.",
+   "D": "Os alunos saíram cedo.",
+   "E": "Os alunos são estudiosos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ação + característica do sujeito.\n\n- **A:** Indica **lugar**, e não qualidade.\n- **C:** É **nominal**.\n- **D:** É **verbal**.\n- **E:** É **nominal**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0058",
+  "topico": "PEPT-09",
+  "enunciado": "No período \"Chegou cedo, abriu a loja e varreu a calçada\", as orações são",
+  "alternativas": {
+   "A": "subordinadas adverbiais.",
+   "B": "subordinadas substantivas.",
+   "C": "subordinadas adjetivas.",
+   "D": "reduzidas de gerúndio.",
+   "E": "coordenadas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Independentes, em sequência.\n\n- **A:** **Não** indicam circunstância de outra.\n- **B:** **Nenhuma** é termo da outra.\n- **C:** **Não** qualificam nome.\n- **D:** **Não** há gerúndio.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0059",
+  "topico": "PEPT-09",
+  "enunciado": "Assinale a alternativa em que a oração destacada é **adverbial causal**.",
+  "alternativas": {
+   "A": "Ninguém sabe **como tudo começou**.",
+   "B": "Correu **como um atleta corre**.",
+   "C": "Perguntou **como a máquina funcionava** e saiu para testá-la.",
+   "D": "**Como estava sem bateria**, o rádio não funcionou.",
+   "E": "Fez o relatório **como o chefe pediu**."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Porque estava sem bateria.\n\n- **A:** É **substantiva** objetiva direta.\n- **B:** É **comparativa**.\n- **C:** É **substantiva** objetiva direta.\n- **E:** É **conformativa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0060",
+  "topico": "PEPT-09",
+  "enunciado": "Analise as assertivas sobre \"O temor do povo era justificado\" e \"O amor à pátria move o povo\" e assinale a alternativa que aponta a(s) correta(s).\n\nI. Em \"temor do povo\", se é o povo que teme, \"do povo\" é adjunto adnominal.\n\nII. Em \"amor à pátria\", \"à pátria\" é complemento nominal.\n\nIII. Em \"move o povo\", \"o povo\" é sujeito.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"O povo\" recebe a ação de mover: é **objeto direto**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

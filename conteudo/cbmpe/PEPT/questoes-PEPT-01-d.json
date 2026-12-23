@@ -1,0 +1,394 @@
+[
+ {
+  "id": "PEPT-01-0041",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T35",
+  "enunciado": "De acordo com o texto, muitas vítimas de incêndio não reagem porque",
+  "alternativas": {
+   "A": "a fumaça tem cheiro forte e causa desmaio imediato.",
+   "B": "o barulho do fogo impede que elas ouçam o alarme.",
+   "C": "o calor junto ao chão é maior do que perto do teto.",
+   "D": "as chamas bloqueiam a única porta de saída da casa.",
+   "E": "o monóxido de carbono provoca sono, em vez de dor."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O texto diz: \"A pessoa sente sono, não dor\".\n\n- **A:** O gás **não tem** cheiro, e o efeito é aos poucos.\n- **B:** O perigo chega **sem barulho**.\n- **C:** É o **contrário**.\n- **D:** O texto **não** fala de porta bloqueada.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0042",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T36",
+  "enunciado": "O episódio do vizinho, no fim do texto, tem efeito irônico porque",
+  "alternativas": {
+   "A": "o cabo procurado era igual ao que o narrador havia jogado fora.",
+   "B": "o vizinho queria devolver um cabo emprestado.",
+   "C": "o vizinho morava em uma casa sem nenhuma gaveta.",
+   "D": "a mulher do narrador havia escondido o carregador por engano.",
+   "E": "o narrador nunca tinha aberto a gaveta da cozinha."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A arrumação parecia certa e se mostrou inútil.\n\n- **B:** Ele **procurava** um cabo.\n- **C:** Ele tinha uma gaveta **inteira** de cabos.\n- **D:** Ela **não** escondeu nada.\n- **E:** Ele a **arrumou**.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0043",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T37",
+  "enunciado": "A atitude do pai, que \"Puxou uma cadeira para o lado da filha\", permite inferir que ele",
+  "alternativas": {
+   "A": "passou a ensinar o ofício aos vizinhos.",
+   "B": "aceitou o trabalho dela, ainda que sem dizer.",
+   "C": "continuou contrário à presença da filha ali.",
+   "D": "quis mostrar que os consertos estavam errados.",
+   "E": "decidiu fechar a oficina naquele mesmo dia."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O gesto substitui o elogio.\n\n- **A:** O texto **não** diz isso.\n- **C:** Dividir a bancada indica o **oposto**.\n- **D:** Os instrumentos estavam **prontos**.\n- **E:** O trabalho **continuou**.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0044",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T38",
+  "enunciado": "A tese defendida pelo autor é a de que",
+  "alternativas": {
+   "A": "os pais cansados são os culpados pela falta de criatividade.",
+   "B": "as tarefas monótonas devem ocupar a maior parte do dia escolar.",
+   "C": "as telas devem ser proibidas por lei para menores de dez anos.",
+   "D": "momentos sem distração são úteis e não devem ser sempre preenchidos.",
+   "E": "as crianças de antigamente eram mais felizes que as de hoje."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O tédio estimula a imaginação.\n\n- **A:** Ele se recusa a **atirar a primeira pedra**.\n- **B:** **Exagera** o dado do estudo.\n- **C:** O autor **aceita** o uso de vez em quando.\n- **E:** Ele diz que o passado perfeito \"**nunca existiu**\".",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0045",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T39",
+  "enunciado": "A fala final do barqueiro, \"Passaram três\", tem força no conto porque",
+  "alternativas": {
+   "A": "indica que se passaram três semanas desde a tempestade.",
+   "B": "mostra que o rapaz perdeu três dias de salário na ilha.",
+   "C": "revela que três cartas foram entregues à mãe do rapaz.",
+   "D": "responde à dúvida de Otávio e dá sentido ao que ele sacrificou.",
+   "E": "informa que três faroleiros já haviam desistido do trabalho."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Três navios foram guiados pelo fogo.\n\n- **A:** Foi **uma** semana.\n- **B:** O texto **não** trata disso.\n- **C:** As cartas foram **queimadas**.\n- **E:** Refere-se aos **navios**.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0046",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T40",
+  "enunciado": "A orientação de contar ao posto de saúde que esteve na água é importante porque",
+  "alternativas": {
+   "A": "a doença não tem tratamento conhecido.",
+   "B": "a leptospirose pode ser confundida com uma gripe.",
+   "C": "a febre sempre aparece no mesmo dia da enchente.",
+   "D": "o posto registra as ruas alagadas da cidade.",
+   "E": "o atendimento só é gratuito para vítimas de enchente."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A informação ajuda o diagnóstico.\n\n- **A:** O texto **não** afirma isso.\n- **C:** Fala-se em até **trinta dias**.\n- **D:** **Não** é a razão dada.\n- **E:** O texto **não** diz isso.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0047",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T41",
+  "enunciado": "A frase \"Já avisaram que vão continuar contando\" sugere que os alunos",
+  "alternativas": {
+   "A": "vão cobrar dos comerciantes a multa prevista em lei.",
+   "B": "não confiam nos números que eles mesmos reuniram.",
+   "C": "pretendem fiscalizar se a promessa será cumprida.",
+   "D": "querem repetir o trabalho em outra cidade.",
+   "E": "desistiram de acompanhar o trabalho da prefeitura."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Por isso também pediram o cronograma.\n\n- **A:** Isso cabe à **prefeitura**.\n- **B:** **Não** há essa dúvida.\n- **D:** O texto **não** diz isso.\n- **E:** Eles **aceitaram** acompanhar.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0048",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T42",
+  "enunciado": "Ao dizer que \"reclamar é sinal de saúde\", a regente quer mostrar que o senhor viúvo",
+  "alternativas": {
+   "A": "voltou a se interessar pelo que acontece à sua volta.",
+   "B": "está insatisfeito e deve abandonar o coro em breve.",
+   "C": "tem ouvido melhor do que o dos outros cantores.",
+   "D": "passou a escolher sozinho as músicas do grupo.",
+   "E": "foi curado de uma doença grave pelos médicos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Antes, não dizia uma frase inteira.\n\n- **B:** **Não** é o que ela conclui.\n- **C:** O texto **não** compara.\n- **D:** Ele só **reclama** delas.\n- **E:** O texto **não** diz isso.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0049",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T43",
+  "enunciado": "Régua pede que a estátua seja da operária velha porque reconhece que",
+  "alternativas": {
+   "A": "suas medições estavam erradas e causaram a queda.",
+   "B": "a velha havia feito as contas antes de qualquer formiga.",
+   "C": "a operária tinha convencido o conselho com um discurso.",
+   "D": "a rainha merecia uma homenagem maior do que a dela.",
+   "E": "a atitude de verificar e agir foi o que salvou as outras."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Quem escutou foi ela\".\n\n- **A:** Estavam **certas**.\n- **B:** Ela **não sabia** contar até dez.\n- **C:** Ela agiu **sem** discursar.\n- **D:** A homenagem é à **velha**.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0050",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T44",
+  "enunciado": "De acordo com o texto, o cheiro que se sente antes da chuva vem",
+  "alternativas": {
+   "A": "da beterraba plantada no Sertão durante a seca.",
+   "B": "de óleos vegetais e de uma substância produzida por bactérias.",
+   "C": "da própria água, que tem perfume quando está nas nuvens.",
+   "D": "das piscinas, que evaporam nos dias quentes.",
+   "E": "do vento, que traz o aroma das flores das serras."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os \"dois personagens invisíveis\".\n\n- **A:** É exemplo de **gosto** de barro.\n- **C:** O texto **nega**: \"Não tem\".\n- **D:** A piscina é só **comparação**.\n- **E:** O vento só **transporta**.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0051",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T45",
+  "enunciado": "A autora começa elogiando os balões. Do ponto de vista argumentativo, essa abertura",
+  "alternativas": {
+   "A": "contradiz a carta e enfraquece o pedido final.",
+   "B": "mostra que ela aprova a soltura de balões em junho.",
+   "C": "serve para esconder que houve um incêndio.",
+   "D": "diminui a resistência do leitor e prepara a crítica.",
+   "E": "revela que ela também fabrica balões em casa."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"para que o senhor não pense que escrevo por raiva\".\n\n- **A:** O elogio **ajuda** o pedido.\n- **B:** Ela é **contra** a soltura.\n- **C:** Ela **conta** o incêndio.\n- **E:** O texto **não** diz isso.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0052",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T46",
+  "enunciado": "De acordo com o editorial, a obra parada \"continua gastando\" porque",
+  "alternativas": {
+   "A": "o jornal cobra para publicar a lista das obras do município.",
+   "B": "as escolas prontas consomem mais energia do que o previsto.",
+   "C": "os materiais se perdem, há despesas fixas e parte precisa ser refeita.",
+   "D": "os alunos matriculados recebem transporte gratuito da empresa da região.",
+   "E": "a placa precisa ser trocada todos os meses pela prefeitura."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ferro, cimento, vigia e demolição.\n\n- **A:** O texto **não** diz isso.\n- **B:** O texto trata de obra **parada**.\n- **D:** O texto **não** diz isso.\n- **E:** A placa está **conservada**.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0053",
+  "topico": "PEPT-01",
+  "enunciado": "Leia: \"O elevador está em manutenção. Use a escada.\" A mensagem permite concluir que",
+  "alternativas": {
+   "A": "o elevador não pode ser usado no momento.",
+   "B": "o prédio não tem elevador.",
+   "C": "só os funcionários usam a escada nos dias de manutenção.",
+   "D": "a manutenção terminou ontem.",
+   "E": "a escada também está fechada."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o que justifica o aviso.\n\n- **B:** **Tem**, mas está parado.\n- **C:** O aviso é para **todos**.\n- **D:** Está **em andamento**.\n- **E:** Ela é a **alternativa**.",
+  "dificuldade": 1,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0054",
+  "topico": "PEPT-01",
+  "enunciado": "Leia: \"Marta foi a última a chegar e a primeira a sair.\" É correto afirmar que Marta",
+  "alternativas": {
+   "A": "organizou o encontro.",
+   "B": "saiu junto com os outros, no mesmo horário de sempre.",
+   "C": "não compareceu.",
+   "D": "chegou antes de todos.",
+   "E": "ficou menos tempo no local do que os demais."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Chegou depois e saiu antes.\n\n- **A:** **Não** se pode concluir.\n- **B:** Foi a **primeira** a sair.\n- **C:** **Compareceu**.\n- **D:** Foi a **última**.",
+  "dificuldade": 1,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0055",
+  "topico": "PEPT-01",
+  "enunciado": "Leia: \"Nem todos os voluntários têm curso de resgate, mas todos sabem acionar o socorro.\" A partir da frase, é correto afirmar que",
+  "alternativas": {
+   "A": "só quem tem curso sabe acionar o socorro.",
+   "B": "a maioria tem curso de resgate.",
+   "C": "nenhum voluntário tem curso de resgate.",
+   "D": "alguns voluntários não têm curso de resgate.",
+   "E": "quem aciona o socorro deixa de ser voluntário."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Nem todos\" = ao menos um não tem.\n\n- **A:** **Todos** sabem.\n- **B:** A frase **não** informa.\n- **C:** \"Nem todos\" **não** é \"nenhum\".\n- **E:** **Não** há essa ideia.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0056",
+  "topico": "PEPT-01",
+  "enunciado": "Leia: \"O museu voltou a cobrar ingresso.\" A informação **pressuposta** na frase é a de que o museu",
+  "alternativas": {
+   "A": "já cobrou ingresso antes e deixou de cobrar por um tempo.",
+   "B": "nunca cobrou ingresso.",
+   "C": "ficou mais caro que os outros da cidade nos fins de semana.",
+   "D": "vai fechar as portas.",
+   "E": "só recebe turistas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Voltou a\" pressupõe os dois fatos.\n\n- **B:** \"Voltou\" indica o **contrário**.\n- **C:** **Não** há comparação.\n- **D:** **Não** há essa pista.\n- **E:** **Não** há essa pista.",
+  "dificuldade": 1,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0057",
+  "topico": "PEPT-01",
+  "enunciado": "Leia: \"A loja garante a troca em até sete dias, desde que a etiqueta não tenha sido retirada.\" Um cliente **não** poderá trocar o produto se",
+  "alternativas": {
+   "A": "pagar em dinheiro.",
+   "B": "comprar mais de uma peça.",
+   "C": "voltar no sétimo dia, com a etiqueta.",
+   "D": "voltar no segundo dia, com a peça etiquetada.",
+   "E": "voltar no terceiro dia, com a peça sem etiqueta."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Falta uma das condições.\n\n- **A:** A forma de pagamento **não** é citada.\n- **B:** A quantidade **não** é citada.\n- **C:** Está no **prazo**.\n- **D:** Cumpre as **duas** condições.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0058",
+  "topico": "PEPT-01",
+  "enunciado": "Leia: \"O técnico elogiou o time, sobretudo a defesa.\" Infere-se que",
+  "alternativas": {
+   "A": "o ataque foi mal na partida e precisa ser trocado.",
+   "B": "a defesa se destacou mais do que os outros setores.",
+   "C": "a defesa foi criticada.",
+   "D": "só a defesa foi elogiada.",
+   "E": "o time perdeu o jogo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Sobretudo\" = principalmente.\n\n- **A:** **Não** se afirma.\n- **C:** Foi **elogiada**.\n- **D:** O **time** foi elogiado.\n- **E:** **Não** se informa.",
+  "dificuldade": 1,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0059",
+  "topico": "PEPT-01",
+  "enunciado": "Leia: \"Se a sirene tocar, o prédio será evacuado. O prédio não foi evacuado.\" Considerando apenas essas informações, conclui-se que",
+  "alternativas": {
+   "A": "o prédio estava vazio.",
+   "B": "a sirene está quebrada.",
+   "C": "a sirene não tocou.",
+   "D": "a sirene tocou, mas ninguém ouviu.",
+   "E": "a sirene tocou depois."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Se tivesse tocado, haveria evacuação.\n\n- **A:** **Não** se pode afirmar.\n- **B:** **Não** se pode afirmar.\n- **D:** Contraria a **primeira** frase.\n- **E:** **Não** se pode afirmar.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0060",
+  "topico": "PEPT-01",
+  "enunciado": "Leia: \"Apesar do anúncio de que a ponte ficaria pronta em março, os moradores compraram um barco em fevereiro.\" Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Os moradores duvidavam do prazo anunciado.\n\nII. A compra do barco foi anterior à data prometida para a ponte.\n\nIII. A ponte ficou pronta em março.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A frase traz só o **anúncio**; não diz se a obra terminou.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

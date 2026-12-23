@@ -1,0 +1,394 @@
+[
+ {
+  "id": "PEPT-03-0041",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T35",
+  "enunciado": "No último parágrafo, em \"Ele entra em silêncio, senta-se ao lado da cama e espera\", a construção do sentido se dá por",
+  "alternativas": {
+   "A": "personificação, que mostra o fogo como visitante discreto.",
+   "B": "hipérbole, que aumenta o tamanho das chamas.",
+   "C": "ironia, que elogia o fogo para dizer o contrário.",
+   "D": "metonímia, que troca a cama pela pessoa que dorme com ela no quarto.",
+   "E": "eufemismo, que suaviza a morte por doença."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O fogo recebe ações humanas.\n\n- **B:** **Não** há exagero de tamanho.\n- **C:** **Não** há elogio.\n- **D:** **Não** há essa troca como efeito central.\n- **E:** O tema é o **incêndio**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0042",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T36",
+  "enunciado": "Em \"carregadores de celulares que já não existem [...] **dormem**\", a figura de linguagem é a",
+  "alternativas": {
+   "A": "hipérbole.",
+   "B": "personificação.",
+   "C": "metonímia.",
+   "D": "onomatopeia.",
+   "E": "antítese."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Objetos recebem ação de seres vivos.\n\n- **A:** **Não** há exagero.\n- **C:** **Não** há troca por proximidade.\n- **D:** **Não** há imitação de som.\n- **E:** **Não** há ideias opostas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0043",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T37",
+  "enunciado": "Em \"Basta uma delas desafinar para que a música inteira **manque**\", o verbo destacado foi usado em sentido figurado para indicar que a música",
+  "alternativas": {
+   "A": "para de tocar por completo.",
+   "B": "ganha volume e alcance.",
+   "C": "passa a ser cantada em coro.",
+   "D": "fica mais rápida e animada.",
+   "E": "perde o ritmo ou a harmonia."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Como quem anda com dificuldade.\n\n- **A:** Ela **continua**, com defeito.\n- **B:** **Não** é o sentido.\n- **C:** **Não** é o sentido.\n- **D:** É o **contrário** do efeito.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0044",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T38",
+  "enunciado": "Em \"a vassoura virava cavalo; a caixa de papelão, navio\", além da omissão do verbo, há",
+  "alternativas": {
+   "A": "ironia, pois se diz o contrário do que se pensa.",
+   "B": "eufemismo, pois se suaviza algo desagradável.",
+   "C": "metáfora, pois os objetos são vistos como outros seres.",
+   "D": "onomatopeia, pois se imitam sons de animais.",
+   "E": "pleonasmo, pois se repete a mesma ideia."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Pela imaginação da criança.\n\n- **A:** **Não** há ironia.\n- **B:** **Não** há suavização.\n- **D:** **Não** há som imitado.\n- **E:** **Não** há repetição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0045",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T39",
+  "enunciado": "Em \"O mar, embaixo, **mastigava** as pedras\", a figura de linguagem ressalta",
+  "alternativas": {
+   "A": "a pouca profundidade da água.",
+   "B": "a beleza das pedras iluminadas pela lua.",
+   "C": "o silêncio completo do lugar.",
+   "D": "a força contínua das ondas contra a ilha.",
+   "E": "a fome do rapaz durante a primeira noite."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Personificação do mar.\n\n- **A:** **Não** é o efeito.\n- **B:** **Não** é o efeito do verbo.\n- **C:** O verbo sugere **barulho**.\n- **E:** O texto **não** fala de fome.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0046",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T40",
+  "enunciado": "Em \"Carro se compra outro\", a frase, sem dizer tudo, sugere que",
+  "alternativas": {
+   "A": "a vida, ao contrário do carro, não se substitui.",
+   "B": "carros alagados são vendidos mais barato.",
+   "C": "é melhor comprar um carro mais alto.",
+   "D": "o seguro sempre paga o carro perdido.",
+   "E": "vale a pena trocar de carro todos os anos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ideia subentendida.\n\n- **B:** O texto **não** trata disso.\n- **C:** **Não** é o sentido.\n- **D:** O texto **não** trata disso.\n- **E:** **Não** é o sentido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0047",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T41",
+  "enunciado": "Em \"98 **guardam** apenas tocos\", o verbo destacado, ligado a \"covas\", produz efeito de",
+  "alternativas": {
+   "A": "hipérbole, pois aumenta a quantidade de tocos.",
+   "B": "antítese, pois opõe dois sons parecidos.",
+   "C": "eufemismo, pois esconde o número de árvores cortadas pelos lojistas.",
+   "D": "metonímia, pois troca a autora pela obra.",
+   "E": "personificação leve, com ironia, pois o que se guarda é a perda."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Covas \"guardam\" o resto da árvore.\n\n- **A:** O dado é **exato**.\n- **B:** **Não** há sons em oposição.\n- **C:** O número é **revelado**.\n- **D:** **Não** há obra nem autora.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0048",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T42",
+  "enunciado": "Em \"daqui a pouco, **quem me rege são eles**\", a entrevistada",
+  "alternativas": {
+   "A": "revela que já foi substituída no coro.",
+   "B": "usa o humor para tratar da própria idade.",
+   "C": "anuncia a data em que deixará o cargo.",
+   "D": "critica os alunos por falta de disciplina.",
+   "E": "afirma que os cantores estudam regência."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Inverte os papéis de regente e cantores.\n\n- **A:** Ela **continua**.\n- **C:** **Não** há data.\n- **D:** **Não** há crítica.\n- **E:** **Não** é literal.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0049",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T43",
+  "enunciado": "Ao responder \"Justamente\" e \"Está cansado\" sobre o barranco, Régua produz um efeito de sentido ao",
+  "alternativas": {
+   "A": "elogiar a avó da rainha com sinceridade.",
+   "B": "concordar que o barranco jamais cairá.",
+   "C": "usar o argumento da rainha contra ela mesma.",
+   "D": "admitir que errou nas contas.",
+   "E": "mudar de assunto para evitar uma briga."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A idade do barranco vira motivo de risco.\n\n- **A:** **Não** há elogio.\n- **B:** Ela **alerta** para a queda.\n- **D:** Ela **mantém** o aviso.\n- **E:** Ela **insiste** no assunto.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0050",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T44",
+  "enunciado": "Em \"O que se sente é a terra **respondendo**\", o autor recorre a uma figura para dizer que",
+  "alternativas": {
+   "A": "as plantas crescem no mesmo instante.",
+   "B": "o cheiro nasce do solo, em reação à água.",
+   "C": "a terra emite sons durante a tempestade.",
+   "D": "o solo rejeita a água da chuva.",
+   "E": "os moradores conversam sobre a chuva."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Personificação da terra.\n\n- **A:** **Não** é dito.\n- **C:** **Não** é literal.\n- **D:** É o **contrário**.\n- **E:** **Não** é o sentido.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0051",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T45",
+  "enunciado": "Em \"vejo-os subir [...] com a sua lanterna acesa na **barriga**\", o termo destacado é usado em sentido",
+  "alternativas": {
+   "A": "técnico, próprio da aviação.",
+   "B": "irônico, para ofender o vizinho.",
+   "C": "jurídico, próprio da lei citada.",
+   "D": "literal, pois o balão tem órgãos por dentro, como um animal.",
+   "E": "figurado, ao comparar o balão a um corpo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Parte inferior do balão.\n\n- **A:** **Não** é termo técnico.\n- **B:** O tom é **respeitoso**.\n- **C:** **Não** é termo jurídico.\n- **D:** **Não** é literal.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0052",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T46",
+  "enunciado": "Em \"a esperança, já **desbotada**\", o adjetivo destacado foi usado de modo figurado para",
+  "alternativas": {
+   "A": "elogiar a paciência dos moradores.",
+   "B": "provar que a obra está quase pronta.",
+   "C": "indicar que a esperança enfraqueceu com o tempo.",
+   "D": "mostrar que a placa foi pintada de novo antes da visita do prefeito.",
+   "E": "dizer que as paredes perderam a cor."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Metáfora ligada à tinta que perde a cor.\n\n- **A:** **Não** é elogio.\n- **B:** É o **contrário**.\n- **D:** A placa está **conservada**.\n- **E:** Caracteriza \"**esperança**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0053",
+  "topico": "PEPT-03",
+  "enunciado": "Em \"Ela é uma **flor** de pessoa\", há",
+  "alternativas": {
+   "A": "onomatopeia.",
+   "B": "ironia.",
+   "C": "comparação.",
+   "D": "metáfora.",
+   "E": "eufemismo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Compara sem usar \"como\".\n\n- **A:** Imita **sons**.\n- **B:** Diz o **contrário**.\n- **C:** Teria \"**como**\".\n- **E:** **Suaviza**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0054",
+  "topico": "PEPT-03",
+  "enunciado": "Em \"O **tique-taque** do relógio não me deixou dormir\", a palavra destacada é exemplo de",
+  "alternativas": {
+   "A": "onomatopeia.",
+   "B": "hipérbole.",
+   "C": "metonímia.",
+   "D": "antítese.",
+   "E": "metáfora."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Imita um som.\n\n- **B:** **Não** há exagero.\n- **C:** **Não** há troca.\n- **D:** **Não** há oposição.\n- **E:** **Não** há comparação.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0055",
+  "topico": "PEPT-03",
+  "enunciado": "Em \"Ele **partiu desta para uma melhor**\", a expressão destacada é",
+  "alternativas": {
+   "A": "hipérbole, pois exagera a viagem.",
+   "B": "eufemismo, pois suaviza a ideia de morte.",
+   "C": "onomatopeia, pois imita um som.",
+   "D": "antítese, pois opõe \"esta\" e \"melhor\".",
+   "E": "pleonasmo, pois repete a ideia de partir."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Forma menos dura de dizer.\n\n- **A:** **Não** é viagem.\n- **C:** **Não** imita.\n- **D:** O efeito é **suavizar**.\n- **E:** **Não** repete.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0056",
+  "topico": "PEPT-03",
+  "enunciado": "Em \"Já repeti **um milhão de vezes** que a porta deve ficar aberta\", ocorre",
+  "alternativas": {
+   "A": "silepse.",
+   "B": "metonímia.",
+   "C": "paradoxo.",
+   "D": "hipérbole.",
+   "E": "eufemismo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Exagero para dar ênfase.\n\n- **A:** **Não** há concordância com a ideia.\n- **B:** **Não** há troca.\n- **C:** **Não** há contradição.\n- **E:** **Não** suaviza.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0057",
+  "topico": "PEPT-03",
+  "enunciado": "Em \"**Vi com meus próprios olhos** o balão cair\", a repetição de ideia constitui",
+  "alternativas": {
+   "A": "pleonasmo de reforço.",
+   "B": "ironia.",
+   "C": "antítese.",
+   "D": "metáfora.",
+   "E": "eufemismo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Só se vê com os olhos.\n\n- **B:** **Não** diz o contrário.\n- **C:** **Não** há oposição.\n- **D:** **Não** há comparação.\n- **E:** **Não** suaviza.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0058",
+  "topico": "PEPT-03",
+  "enunciado": "Em \"O rato roeu a roupa do rei\", a repetição do som de \"r\" é chamada de",
+  "alternativas": {
+   "A": "assonância.",
+   "B": "anáfora.",
+   "C": "aliteração.",
+   "D": "elipse.",
+   "E": "metáfora."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Repetição de consoante.\n\n- **A:** É a repetição de **vogal**.\n- **B:** Repete **palavra** no início.\n- **D:** É **omissão**.\n- **E:** É de **sentido**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0059",
+  "topico": "PEPT-03",
+  "enunciado": "Assinale a alternativa em que ocorre **anáfora**.",
+  "alternativas": {
+   "A": "\"O bebê miava de fome.\"",
+   "B": "\"O silêncio gritava.\"",
+   "C": "\"Bebeu dois copos e pediu outro ao garçom antes de pagar a conta e sair para a rua.\"",
+   "D": "\"Tinha olhos de águia.\"",
+   "E": "\"Quando a noite vem, quando o vento para, quando a rua dorme, eu escrevo.\""
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Repete \"quando\" no início.\n\n- **A:** Há **metáfora** ou catacrese.\n- **B:** Há **paradoxo** e personificação.\n- **C:** Há **elipse** ou metonímia.\n- **D:** Há **metáfora**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0060",
+  "topico": "PEPT-03",
+  "enunciado": "Relacione as frases às figuras e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Antítese\n\n2. Metonímia\n\n3. Gradação\n\n( ) \"O bairro inteiro assinou o pedido.\"\n\n( ) \"Um sopro, um vento, uma ventania.\"\n\n( ) \"Ria por fora e chorava por dentro.\"",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "3 – 2 – 1.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Bairro\" está no lugar dos **moradores**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

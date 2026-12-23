@@ -1,0 +1,394 @@
+[
+ {
+  "id": "PEPT-18-0041",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T35",
+  "enunciado": "A linguagem do texto, que explica um tema técnico com comparações como \"do tamanho de um pires\", é adequada porque",
+  "alternativas": {
+   "A": "desobedece à norma-padrão de propósito.",
+   "B": "aproxima a informação do leitor comum.",
+   "C": "registra gírias de um grupo de jovens.",
+   "D": "reproduz a fala regional do sertão.",
+   "E": "segue o jargão usado só por engenheiros."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Divulgação científica.\n\n- **A:** O texto a **segue**.\n- **C:** **Não** há gírias.\n- **D:** **Não** há marcas regionais.\n- **E:** **Evita** o jargão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0042",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T36",
+  "enunciado": "A frase \"Procurava, **veja só**, um carregador antigo\" traz uma expressão que",
+  "alternativas": {
+   "A": "dá uma ordem para o leitor olhar uma figura.",
+   "B": "mostra desconhecimento da norma-padrão.",
+   "C": "pertence ao vocabulário técnico da eletricidade doméstica e dos aparelhos.",
+   "D": "só é entendida em uma região do País.",
+   "E": "imita a conversa e chama a atenção do leitor para a coincidência."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Marca de oralidade.\n\n- **A:** **Não** há figura.\n- **B:** O uso é **intencional**.\n- **C:** É da fala **comum**.\n- **D:** É de uso **geral**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0043",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T37",
+  "enunciado": "Na fala \"Aí adoeceu, a freguesia apertou, e eu fui ficando\", o uso de \"aí\" para ligar os fatos é marca",
+  "alternativas": {
+   "A": "da oralidade, em que a palavra equivale a \"então\".",
+   "B": "da linguagem técnica dos músicos.",
+   "C": "de erro da jornalista ao escrever a matéria.",
+   "D": "de linguagem antiga, já fora de uso.",
+   "E": "da linguagem jurídica, com valor de lugar."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Conta o que veio depois.\n\n- **B:** É da fala **comum**.\n- **C:** Ela **reproduz** a fala.\n- **D:** É de uso **atual**.\n- **E:** Tem valor de **sequência**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0044",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T38",
+  "enunciado": "A expressão \"atirar a primeira pedra\", no quarto parágrafo, é",
+  "alternativas": {
+   "A": "erro de concordância mantido pelo autor.",
+   "B": "regionalismo que só existe em Pernambuco.",
+   "C": "de uso comum, com origem em passagem bíblica, e significa acusar.",
+   "D": "gíria recente, usada só por adolescentes em conversas pela internet.",
+   "E": "termo técnico da construção civil."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Expressão consagrada.\n\n- **A:** **Não** há erro.\n- **B:** É de uso **nacional**.\n- **D:** É **antiga** e geral.\n- **E:** Tem sentido **figurado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0045",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T39",
+  "enunciado": "O barqueiro fala apenas duas vezes, com frases muito curtas. Essa escolha de linguagem ajuda a",
+  "alternativas": {
+   "A": "mostrar que ele não domina a norma-padrão.",
+   "B": "tornar o texto uma peça de teatro.",
+   "C": "construir um personagem calado e direto.",
+   "D": "marcar o uso de jargão jurídico.",
+   "E": "indicar que ele é estrangeiro."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A fala revela o modo de ser.\n\n- **A:** As frases estão **corretas**.\n- **B:** É um **conto**.\n- **D:** **Não** há jargão.\n- **E:** **Não** há indício.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0046",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T40",
+  "enunciado": "A linguagem do texto é direta, com frases curtas e palavras comuns, porque",
+  "alternativas": {
+   "A": "precisa ser entendida com rapidez por qualquer pessoa.",
+   "B": "quer divertir o leitor com gírias.",
+   "C": "evita, por regra, o uso do imperativo.",
+   "D": "imita a fala de crianças pequenas.",
+   "E": "se destina só a engenheiros de trânsito e a técnicos da prefeitura."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Texto de utilidade pública.\n\n- **B:** **Não** é o objetivo.\n- **C:** O imperativo é **predominante**.\n- **D:** **Não** imita.\n- **E:** Destina-se a **todos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0047",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T41",
+  "enunciado": "Na fala de Jéssica, o uso de \"a gente\" e de \"você\" com sentido geral mostra",
+  "alternativas": {
+   "A": "linguagem técnica da área de Matemática.",
+   "B": "desrespeito da aluna à Câmara Municipal.",
+   "C": "variação de época, própria do século passado.",
+   "D": "registro informal, adequado a uma conversa com o repórter.",
+   "E": "erro do jornal, que deveria ter corrigido a fala antes de publicar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Reproduzido entre aspas.\n\n- **A:** É fala **comum**.\n- **B:** **Não** há desrespeito.\n- **C:** O uso é **atual**.\n- **E:** A citação **mantém** a fala.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0048",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T42",
+  "enunciado": "A fala \"Minha filha, passei a vida sendo reprovada\" usa \"minha filha\" para",
+  "alternativas": {
+   "A": "indicar jargão usado por músicos.",
+   "B": "mostrar afeto e intimidade, sem indicar parentesco.",
+   "C": "provar que a senhora era mãe da regente por adoção.",
+   "D": "expressar desprezo pela regente.",
+   "E": "marcar linguagem formal de documento."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Uso comum na fala popular.\n\n- **A:** É de uso **geral**.\n- **C:** **Não** é literal.\n- **D:** O tom é **afetuoso**.\n- **E:** É **coloquial**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0049",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T43",
+  "enunciado": "O tratamento \"Majestade\" e a expressão \"como convém às rainhas\" dão ao diálogo tom",
+  "alternativas": {
+   "A": "infantil, com erros de concordância e palavras inventadas.",
+   "B": "técnico, próprio de engenheiros.",
+   "C": "regional, próprio do litoral.",
+   "D": "de gíria, próprio de adolescentes.",
+   "E": "cerimonioso, que contrasta com a urgência do aviso."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Efeito de humor e crítica.\n\n- **A:** **Não** há erros.\n- **B:** **Não** é técnico.\n- **C:** **Não** há marca regional.\n- **D:** É **formal**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0050",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T44",
+  "enunciado": "O texto trata de ciência, mas usa expressões como \"dois personagens invisíveis\". Esse recurso",
+  "alternativas": {
+   "A": "mostra que o texto é uma peça de ficção, sem base em dados reais.",
+   "B": "indica o uso de jargão de laboratório.",
+   "C": "revela um erro de linguagem do autor.",
+   "D": "marca a fala regional dos cientistas.",
+   "E": "torna a explicação mais próxima de quem não é especialista."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Divulgação científica.\n\n- **A:** As informações são **reais**.\n- **B:** É o **contrário**.\n- **C:** É recurso **intencional**.\n- **D:** **Não** há marca regional.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0051",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T45",
+  "enunciado": "O tratamento \"o senhor\", a saudação \"Prezado vizinho\" e o fecho \"Com estima\" indicam registro",
+  "alternativas": {
+   "A": "regional, compreensível só no Agreste.",
+   "B": "coloquial, próprio de conversa entre amigos íntimos.",
+   "C": "vulgar, com ofensas ao destinatário.",
+   "D": "formal e cordial, adequado a uma carta a um desconhecido.",
+   "E": "técnico, próprio de um laudo de perícia."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Respeito sem frieza.\n\n- **A:** É de uso **geral**.\n- **B:** Usa \"**o senhor**\".\n- **C:** **Não** há ofensas.\n- **E:** **Não** é técnico.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0052",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T46",
+  "enunciado": "A frase \"São medidas que não rendem fotografia\" é uma crítica feita em linguagem",
+  "alternativas": {
+   "A": "regional, só entendida no interior.",
+   "B": "irônica, mas dentro da norma-padrão.",
+   "C": "técnica, própria de fotógrafos.",
+   "D": "informal, com erro de concordância.",
+   "E": "jurídica, com citação de lei."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sugere que políticos preferem o que aparece.\n\n- **A:** É de uso **geral**.\n- **C:** O tema é **político**.\n- **D:** **Não** há erro.\n- **E:** **Não** há citação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0053",
+  "topico": "PEPT-18",
+  "enunciado": "Um exemplo de linguagem **informal** é",
+  "alternativas": {
+   "A": "\"Prezados senhores,\"",
+   "B": "\"Solicito a Vossa Senhoria.\"",
+   "C": "\"E aí, beleza?\"",
+   "D": "\"Encaminho, em anexo, o relatório.\"",
+   "E": "\"Atenciosamente,\""
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Conversa entre amigos.\n\n- **A:** É **formal**.\n- **B:** É **formal**.\n- **D:** É **formal**.\n- **E:** É **formal**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0054",
+  "topico": "PEPT-18",
+  "enunciado": "As palavras \"pão de sal\", \"pão francês\" e \"cacetinho\", para o mesmo alimento, mostram variação",
+  "alternativas": {
+   "A": "regional.",
+   "B": "histórica.",
+   "C": "ortográfica.",
+   "D": "de idade, apenas.",
+   "E": "profissional."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Muda conforme o lugar.\n\n- **B:** Muda com o **tempo**.\n- **C:** São palavras **diferentes**.\n- **D:** O fator é o **lugar**.\n- **E:** É do **jargão**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0055",
+  "topico": "PEPT-18",
+  "enunciado": "A palavra \"**supimpa**\", comum entre os mais velhos e rara entre os jovens, ilustra variação",
+  "alternativas": {
+   "A": "ligada à época e à idade dos falantes.",
+   "B": "própria de textos científicos.",
+   "C": "exclusiva da escrita.",
+   "D": "que não existe em português.",
+   "E": "causada pela distância entre países."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Gíria antiga.\n\n- **B:** É **gíria**.\n- **C:** É da **fala**.\n- **D:** **Existe**.\n- **E:** **Não** é o fator.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0056",
+  "topico": "PEPT-18",
+  "enunciado": "Um advogado diz ao cliente: \"O juiz negou o pedido\", em vez de \"O pleito foi indeferido\". Ele",
+  "alternativas": {
+   "A": "usou linguagem regional do Nordeste com o cliente da capital.",
+   "B": "empregou gíria de adolescentes.",
+   "C": "cometeu erro grave de gramática.",
+   "D": "trocou o jargão por linguagem comum, para ser entendido.",
+   "E": "alterou o sentido da decisão."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Adequação ao ouvinte.\n\n- **A:** **Não** há marca regional.\n- **B:** **Não** é gíria.\n- **C:** A frase está **correta**.\n- **E:** O sentido é o **mesmo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0057",
+  "topico": "PEPT-18",
+  "enunciado": "A expressão \"**preconceito linguístico**\" refere-se a",
+  "alternativas": {
+   "A": "ensinar a norma-padrão na escola.",
+   "B": "traduzir textos para outras línguas.",
+   "C": "corrigir a pontuação de um texto.",
+   "D": "estudar as línguas indígenas.",
+   "E": "julgar alguém inferior pelo modo como fala."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Discriminação social.\n\n- **A:** Ensinar **não** é discriminar.\n- **B:** **Não** é o sentido.\n- **C:** **Não** é o sentido.\n- **D:** **Não** é o sentido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0058",
+  "topico": "PEPT-18",
+  "enunciado": "A forma \"**Nós vai**\" se afasta da norma-padrão. Em um relatório oficial, deve ser escrita como",
+  "alternativas": {
+   "A": "\"Nois vamo\".",
+   "B": "\"Nós vamos\".",
+   "C": "\"Nós vão\".",
+   "D": "\"Nós foi\".",
+   "E": "\"A gente vamos\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Concordância da norma-padrão.\n\n- **A:** Reproduz a **fala**.\n- **C:** O verbo é de **3ª** pessoa.\n- **D:** Erro de **concordância**.\n- **E:** \"A gente\" pede **singular**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0059",
+  "topico": "PEPT-18",
+  "enunciado": "Leia: \"Mainha disse que o caba saiu avexado.\" A reescrita em registro formal, sem mudar o sentido, é",
+  "alternativas": {
+   "A": "\"Minha mãe disse que o homem saiu envergonhado.\"",
+   "B": "\"Minha madrinha disse que o soldado saiu envergonhado.\"",
+   "C": "\"Minha mãe disse que o homem saiu apressado.\"",
+   "D": "\"Minha irmã disse que o cabo saiu irritado.\"",
+   "E": "\"Mamãe falou que o cara saiu ligeirinho.\""
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mainha = mãe; caba = homem; avexado = com pressa.\n\n- **A:** No uso regional, \"avexado\" é **apressado**.\n- **B:** **Não** são os sentidos regionais.\n- **D:** **Não** são os sentidos regionais.\n- **E:** Continua **informal**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0060",
+  "topico": "PEPT-18",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Um mesmo falante pode mudar o modo de falar conforme a situação.\n\nII. A fala do interior é uma forma errada e sem regras do português.\n\nIII. As línguas mudam com o tempo.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Toda variedade tem **regras** próprias, ainda que tenha menos prestígio.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,394 @@
+[
+ {
+  "id": "PEPT-16-0041",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T35",
+  "enunciado": "A palavra \"enfumaçado\" vem do verbo \"enfumaçar\", que é formado por",
+  "alternativas": {
+   "A": "parassíntese, com \"en-\" e \"-ar\" ligados a \"fumaça\".",
+   "B": "derivação regressiva a partir de um verbo.",
+   "C": "composição por aglutinação, com perda de som.",
+   "D": "composição por justaposição de duas palavras.",
+   "E": "derivação imprópria, sem mudança na forma."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Não existem as etapas \"enfumaça\" (nome) nem \"fumaçar\".\n\n- **B:** Houve **acréscimo**.\n- **C:** Há **um** só radical.\n- **D:** Há **um** só radical.\n- **E:** A forma **mudou**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0042",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T36",
+  "enunciado": "A palavra \"implacável\", em \"disposto a ser implacável\", é formada com prefixo de negação, assim como",
+  "alternativas": {
+   "A": "\"importar\".",
+   "B": "\"impor\".",
+   "C": "\"imigrar\".",
+   "D": "\"iluminar\".",
+   "E": "\"irresistível\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Que não se pode resistir.\n\n- **A:** \"Im-\" indica movimento para **dentro**.\n- **B:** **Não** há negação.\n- **C:** \"I-\" indica movimento para **dentro**.\n- **D:** **Não** há negação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0043",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T37",
+  "enunciado": "As palavras \"sanfoneiro\" e \"aprendiz\" nomeiam quem exerce uma atividade. O sufixo \"-eiro\" tem esse mesmo valor em",
+  "alternativas": {
+   "A": "\"formigueiro\".",
+   "B": "\"açucareiro\".",
+   "C": "\"pedreiro\".",
+   "D": "\"nevoeiro\".",
+   "E": "\"cajueiro\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Quem trabalha com pedra.\n\n- **A:** Indica **lugar** ou coleção.\n- **B:** Indica **recipiente**.\n- **D:** Indica **intensidade** ou fenômeno.\n- **E:** Indica **planta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0044",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T38",
+  "enunciado": "A palavra \"impossibilidade\", em \"a impossibilidade de esperar\", é formada por",
+  "alternativas": {
+   "A": "mudança de classe sem alterar a forma.",
+   "B": "prefixo e sufixo acrescentados a \"possível\", em etapas.",
+   "C": "empréstimo de outra língua, sem adaptação escrita ou sonora.",
+   "D": "redução de uma palavra mais longa.",
+   "E": "união de dois radicais."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Possível → impossível → impossibilidade.\n\n- **A:** A forma **mudou**.\n- **C:** **Não** é o caso.\n- **D:** Houve **acréscimo**.\n- **E:** Há **um** só.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0045",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T39",
+  "enunciado": "A palavra \"faroleiro\" é formada a partir de \"farol\" por acréscimo de",
+  "alternativas": {
+   "A": "nenhum elemento, pois é palavra primitiva.",
+   "B": "outro radical.",
+   "C": "sufixo.",
+   "D": "prefixo e sufixo ao mesmo tempo.",
+   "E": "prefixo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** -eiro.\n\n- **A:** É **derivada**.\n- **B:** Há **um** radical.\n- **D:** Só há **sufixo**.\n- **E:** O acréscimo está no **fim**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0046",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T40",
+  "enunciado": "A palavra \"enchente\" vem do verbo \"encher\". O sufixo \"-nte\" forma, do mesmo modo,",
+  "alternativas": {
+   "A": "\"dente\", de \"dar\".",
+   "B": "\"corrente\", de \"correr\".",
+   "C": "\"quente\", de \"querer\".",
+   "D": "\"gente\", de \"gerar\".",
+   "E": "\"ponte\", de \"pôr\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Verbo + nte.\n\n- **A:** É palavra **primitiva**.\n- **C:** **Não** vem de \"querer\".\n- **D:** **Não** é derivada em português.\n- **E:** É palavra **primitiva**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0047",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T41",
+  "enunciado": "A palavra \"arborizadas\" pertence à mesma família de",
+  "alternativas": {
+   "A": "\"aberta\".",
+   "B": "\"braço\".",
+   "C": "\"arco\".",
+   "D": "\"abrir\".",
+   "E": "\"árvore\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Radical comum, em forma erudita.\n\n- **A:** É da família de \"**abrir**\".\n- **B:** É de **outra** família.\n- **C:** É de **outra** família.\n- **D:** É de **outra** família.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0048",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T42",
+  "enunciado": "Em \"desafinar\", o prefixo \"des-\" indica ação contrária. O mesmo valor aparece em",
+  "alternativas": {
+   "A": "\"desmontar\".",
+   "B": "\"descrever\".",
+   "C": "\"despedir\".",
+   "D": "\"destino\".",
+   "E": "\"descer\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Contrário de montar.\n\n- **B:** **Não** indica ação contrária.\n- **C:** **Não** há esse valor.\n- **D:** **Não** há prefixo com esse valor.\n- **E:** \"Des\" faz parte do **radical**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0049",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T43",
+  "enunciado": "A palavra \"formigueiro\" é derivada de \"formiga\". O sufixo \"-eiro\" indica, nesse caso,",
+  "alternativas": {
+   "A": "tamanho pequeno.",
+   "B": "negação.",
+   "C": "qualidade de quem trabalha.",
+   "D": "lugar em que há muitos seres da espécie.",
+   "E": "profissão de quem cuida de formigas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Como \"galinheiro\".\n\n- **A:** Seria o **diminutivo**.\n- **B:** **Não** é prefixo de negação.\n- **C:** **Não** é o valor.\n- **E:** Seria como \"**jardineiro**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0050",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T44",
+  "enunciado": "A palavra \"antepassados\" traz o elemento \"ante-\", com o sentido de",
+  "alternativas": {
+   "A": "repetição.",
+   "B": "oposição.",
+   "C": "negação.",
+   "D": "anterioridade.",
+   "E": "companhia."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os que vieram antes.\n\n- **A:** É \"**re-**\".\n- **B:** É \"**anti-**\".\n- **C:** É \"**in-**\" ou \"des-\".\n- **E:** É \"**co-**\" ou \"con-\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0051",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T45",
+  "enunciado": "A palavra \"colorido\" é formada a partir de",
+  "alternativas": {
+   "A": "\"cor\".",
+   "B": "\"corrida\".",
+   "C": "\"colo\".",
+   "D": "\"colar\".",
+   "E": "\"calor\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cor → colorir → colorido.\n\n- **B:** É de \"**correr**\".\n- **C:** É de **outra** família.\n- **D:** É de **outra** família.\n- **E:** É de **outra** família.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0052",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T46",
+  "enunciado": "Em \"O ferro **enferruja**\", o verbo destacado vem de \"ferrugem\" por",
+  "alternativas": {
+   "A": "onomatopeia, por imitar o som do ferro.",
+   "B": "redução de uma palavra maior.",
+   "C": "simples troca de classe, sem mudar a forma nem o sentido da palavra.",
+   "D": "composição, pela união de \"ferro\" e \"gem\".",
+   "E": "parassíntese, com acréscimo de \"en-\" e terminação verbal."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Enferrujar.\n\n- **A:** **Não** imita som.\n- **B:** Houve **acréscimo**.\n- **C:** A forma **mudou**.\n- **D:** Há **um** radical.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0053",
+  "topico": "PEPT-16",
+  "enunciado": "A palavra \"refazer\" é formada por derivação",
+  "alternativas": {
+   "A": "parassintética.",
+   "B": "prefixal.",
+   "C": "sufixal.",
+   "D": "regressiva.",
+   "E": "imprópria."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** re- + fazer.\n\n- **A:** Só há **prefixo**.\n- **C:** O acréscimo está no **início**.\n- **D:** Houve **acréscimo**.\n- **E:** A forma **mudou**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0054",
+  "topico": "PEPT-16",
+  "enunciado": "A palavra formada por **composição** é",
+  "alternativas": {
+   "A": "lealdade.",
+   "B": "casinha.",
+   "C": "girassol.",
+   "D": "pedreiro.",
+   "E": "infeliz."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** gira + sol.\n\n- **A:** É **derivada**.\n- **B:** É **derivada**.\n- **D:** É **derivada**.\n- **E:** É **derivada**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0055",
+  "topico": "PEPT-16",
+  "enunciado": "Em \"planalto\" e \"pontapé\", os processos de formação são, respectivamente,",
+  "alternativas": {
+   "A": "justaposição nos dois casos.",
+   "B": "justaposição e aglutinação.",
+   "C": "aglutinação e justaposição.",
+   "D": "sufixação e prefixação.",
+   "E": "aglutinação nos dois casos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Plano + alto perde som; ponta + pé mantém.\n\n- **A:** \"Planalto\" **perde** som.\n- **B:** Está **invertido**.\n- **D:** São **compostas**.\n- **E:** \"Pontapé\" **não** perde som.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0056",
+  "topico": "PEPT-16",
+  "enunciado": "O prefixo de \"**bi**mestral\" tem o sentido de",
+  "alternativas": {
+   "A": "metade.",
+   "B": "fora.",
+   "C": "contra.",
+   "D": "muitos.",
+   "E": "dois."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A cada dois meses.\n\n- **A:** É \"**semi-**\".\n- **B:** É \"**ex-**\" ou \"extra-\".\n- **C:** É \"**anti-**\".\n- **D:** É \"**poli-**\" ou \"multi-\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0057",
+  "topico": "PEPT-16",
+  "enunciado": "Assinale a alternativa em que o sufixo forma **substantivo abstrato** a partir de adjetivo.",
+  "alternativas": {
+   "A": "belo → beleza",
+   "B": "Pernambuco → pernambucano",
+   "C": "livro → livreiro",
+   "D": "casa → casarão",
+   "E": "pedra → pedrada"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Qualidade.\n\n- **B:** Forma **adjetivo** pátrio.\n- **C:** Indica **profissão**.\n- **D:** É **aumentativo**.\n- **E:** Indica **golpe**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0058",
+  "topico": "PEPT-16",
+  "enunciado": "A palavra \"**bebedouro**\" tem sufixo que indica",
+  "alternativas": {
+   "A": "negação.",
+   "B": "intensidade.",
+   "C": "resultado da ação.",
+   "D": "lugar onde se faz a ação.",
+   "E": "quem pratica a ação."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Como \"dormitório\".\n\n- **A:** **Não** é o valor.\n- **B:** **Não** é o valor.\n- **C:** Seria \"**bebida**\".\n- **E:** Seria \"**bebedor**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0059",
+  "topico": "PEPT-16",
+  "enunciado": "Assinale a alternativa em que a palavra é formada por **derivação prefixal e sufixal**, e não por parassíntese.",
+  "alternativas": {
+   "A": "amanhecer",
+   "B": "deslealdade",
+   "C": "envelhecer",
+   "D": "anoitecer",
+   "E": "esclarecer"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Existem \"desleal\" e \"lealdade\".\n\n- **A:** É **parassíntese**.\n- **C:** É **parassíntese**.\n- **D:** Não existem \"anoite\" nem \"noitecer\": **parassíntese**.\n- **E:** É **parassíntese**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0060",
+  "topico": "PEPT-16",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) \"Hidromassagem\" é exemplo de hibridismo ou composição com elementos de origens distintas.\n\n( ) \"Caça\", de \"caçar\", é formada por derivação regressiva.\n\n( ) Em \"O **jantar** está pronto\", houve derivação sufixal.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O verbo virou substantivo sem mudar de forma: derivação **imprópria**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
