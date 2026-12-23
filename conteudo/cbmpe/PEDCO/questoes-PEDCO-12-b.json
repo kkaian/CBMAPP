@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEDCO-12-0013",
+  "topico": "PEDCO-12",
+  "enunciado": "O órgão que guarda a Constituição é",
+  "alternativas": {
+   "A": "o Ministério Público.",
+   "B": "o Conselho Nacional de Justiça.",
+   "C": "o Supremo Tribunal Federal.",
+   "D": "o Tribunal Superior Eleitoral.",
+   "E": "o Superior Tribunal de Justiça."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 102.\n\n- **A:** **Não** é do Judiciário.\n- **B:** Faz controle **administrativo**.\n- **D:** Cuida das **eleições**.\n- **E:** Uniformiza a lei **federal**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0014",
+  "topico": "PEDCO-12",
+  "enunciado": "O Supremo Tribunal Federal compõe-se de",
+  "alternativas": {
+   "A": "vinte e sete Ministros.",
+   "B": "onze Ministros.",
+   "C": "quinze Ministros.",
+   "D": "trinta e três Ministros.",
+   "E": "nove Ministros."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 101.\n\n- **A:** É o **TST**.\n- **C:** **Quinze** é o STM e o CNJ.\n- **D:** É o mínimo do **STJ**.\n- **E:** **Nove** é o TCU.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0015",
+  "topico": "PEDCO-12",
+  "enunciado": "A garantia de que o juiz não será transferido contra sua vontade é a",
+  "alternativas": {
+   "A": "inamovibilidade.",
+   "B": "irredutibilidade.",
+   "C": "imparcialidade.",
+   "D": "estabilidade.",
+   "E": "vitaliciedade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Salvo interesse público.\n\n- **B:** Trata do **subsídio**.\n- **C:** É **dever**.\n- **D:** É do **servidor**.\n- **E:** Trata da **perda** do cargo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0016",
+  "topico": "PEDCO-12",
+  "enunciado": "Conflitos entre empregado e empregador são julgados pela Justiça",
+  "alternativas": {
+   "A": "Desportiva.",
+   "B": "Eleitoral.",
+   "C": "Militar.",
+   "D": "Federal comum.",
+   "E": "do Trabalho."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 114.\n\n- **A:** **Não** é do Judiciário.\n- **B:** Trata de **eleições**.\n- **C:** Trata de crimes **militares**.\n- **D:** Trata de causas da **União**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0017",
+  "topico": "PEDCO-12",
+  "enunciado": "O ingresso na carreira de juiz ocorre por",
+  "alternativas": {
+   "A": "indicação do Governador.",
+   "B": "concurso público de provas e títulos.",
+   "C": "eleição.",
+   "D": "escolha da Assembleia Legislativa do Estado.",
+   "E": "sorteio entre advogados."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 93, I.\n\n- **A:** É por **concurso**.\n- **C:** **Não** há voto popular.\n- **D:** É por **concurso**.\n- **E:** É por **concurso**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0018",
+  "topico": "PEDCO-12",
+  "enunciado": "Todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e as decisões,",
+  "alternativas": {
+   "A": "aprovadas pelo Ministério Público.",
+   "B": "unânimes.",
+   "C": "fundamentadas, sob pena de nulidade.",
+   "D": "revistas pelo Conselho Nacional de Justiça antes da publicação.",
+   "E": "secretas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 93, IX.\n\n- **A:** **Não** é exigido.\n- **B:** **Não** é exigido.\n- **D:** **Não** é exigido.\n- **E:** São **públicas**, em regra.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0019",
+  "topico": "PEDCO-12",
+  "enunciado": "Um juiz de primeiro grau, com **um** ano de exercício, comete falta grave. Ele pode perder o cargo por",
+  "alternativas": {
+   "A": "deliberação do tribunal a que está vinculado.",
+   "B": "decisão da Assembleia Legislativa.",
+   "C": "sentença transitada em julgado, apenas.",
+   "D": "voto dos advogados da comarca, reunidos na OAB.",
+   "E": "decreto do Governador."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ainda não é vitalício.\n\n- **B:** **Não** é possível.\n- **C:** Isso é **após** a vitaliciedade.\n- **D:** **Não** é possível.\n- **E:** **Não** é possível.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0020",
+  "topico": "PEDCO-12",
+  "enunciado": "Um juiz pode, sem violar a Constituição,",
+  "alternativas": {
+   "A": "ser candidato a vereador sem deixar o cargo.",
+   "B": "advogar em outra comarca.",
+   "C": "receber participação em processo.",
+   "D": "acumular o cargo de secretário municipal de obras.",
+   "E": "dar aulas em uma faculdade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Uma função de magistério é permitida.\n\n- **A:** Atividade partidária é **vedada**.\n- **B:** É **vedado**.\n- **C:** É **vedado**.\n- **D:** É **vedado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0021",
+  "topico": "PEDCO-12",
+  "enunciado": "Aposentado, um desembargador quer advogar no tribunal de onde saiu. Ele deve esperar",
+  "alternativas": {
+   "A": "um ano.",
+   "B": "três anos.",
+   "C": "dois anos.",
+   "D": "cinco anos.",
+   "E": "oito anos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Quarentena: art. 95, parágrafo único, V.\n\n- **A:** São **três**.\n- **C:** São **três**.\n- **D:** São **três**.\n- **E:** São **três**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0022",
+  "topico": "PEDCO-12",
+  "enunciado": "Uma lei **estadual** contraria a Constituição Federal. A ação de controle concentrado cabível no Supremo é a",
+  "alternativas": {
+   "A": "ação de impugnação de mandato.",
+   "B": "ação declaratória de constitucionalidade.",
+   "C": "reclamação, prevista para qualquer lei estadual.",
+   "D": "ação popular.",
+   "E": "ação direta de inconstitucionalidade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Lei federal ou estadual: art. 102, I, a.\n\n- **A:** É **eleitoral**.\n- **B:** Só para lei **federal**.\n- **C:** Protege **decisão** do STF.\n- **D:** **Não** é controle concentrado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0023",
+  "topico": "PEDCO-12",
+  "enunciado": "**Não** pode propor ação direta de inconstitucionalidade",
+  "alternativas": {
+   "A": "o Prefeito.",
+   "B": "o Procurador-Geral da República.",
+   "C": "o Presidente da República.",
+   "D": "o partido político com representação no Congresso Nacional.",
+   "E": "a Mesa do Senado Federal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Não está no art. 103.\n\n- **B:** **Pode**.\n- **C:** **Pode**.\n- **D:** **Pode**.\n- **E:** **Pode**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0024",
+  "topico": "PEDCO-12",
+  "enunciado": "Contra decisão administrativa de um Estado que contraria súmula **vinculante** cabe",
+  "alternativas": {
+   "A": "habeas data.",
+   "B": "representação ao Conselho Nacional de Justiça.",
+   "C": "reclamação ao Supremo Tribunal Federal.",
+   "D": "recurso especial ao Superior Tribunal de Justiça, em quinze dias.",
+   "E": "recurso ao Congresso."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 103-A, § 3º.\n\n- **A:** **Não** é a via.\n- **B:** **Não** é a via.\n- **D:** É **reclamação**.\n- **E:** É ao **STF**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0025",
+  "topico": "PEDCO-12",
+  "enunciado": "O recurso **especial**, para discutir ofensa à lei federal, é julgado",
+  "alternativas": {
+   "A": "pelo Conselho da Justiça Federal.",
+   "B": "pelo Supremo Tribunal Federal.",
+   "C": "pelo Tribunal de Contas da União.",
+   "D": "pelo Superior Tribunal de Justiça.",
+   "E": "pelo Tribunal Superior do Trabalho."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 105, III.\n\n- **A:** É **administrativo**.\n- **B:** Julga o **extraordinário**.\n- **C:** **Não** é do Judiciário.\n- **E:** Julga o de **revista**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0026",
+  "topico": "PEDCO-12",
+  "enunciado": "Um quinto dos lugares dos Tribunais de Justiça será composto de",
+  "alternativas": {
+   "A": "professores de Direito com doutorado.",
+   "B": "delegados e defensores.",
+   "C": "membros do Ministério Público e advogados.",
+   "D": "deputados e senadores.",
+   "E": "juízes federais aposentados e procuradores do Estado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 94: mais de dez anos.\n\n- **A:** **Não** é o texto.\n- **B:** **Não** é o texto.\n- **D:** **Não** é o texto.\n- **E:** **Não** é o texto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0027",
+  "topico": "PEDCO-12",
+  "enunciado": "O Conselho Nacional de Justiça recebe pedido para **anular uma sentença** de um juiz. O conselho",
+  "alternativas": {
+   "A": "pode anular, com maioria de dois terços.",
+   "B": "pode anular, por ser órgão superior.",
+   "C": "deve enviar o pedido ao Presidente da República para decisão.",
+   "D": "não pode rever decisão judicial.",
+   "E": "pode anular só sentenças penais."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Atua no controle administrativo e disciplinar.\n\n- **A:** **Não** tem jurisdição.\n- **B:** **Não** tem jurisdição.\n- **C:** O caminho é o **recurso**.\n- **E:** **Não** tem jurisdição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0028",
+  "topico": "PEDCO-12",
+  "enunciado": "A Justiça Militar da **União** julga, em regra,",
+  "alternativas": {
+   "A": "crimes militares ligados às Forças Armadas.",
+   "B": "crimes eleitorais.",
+   "C": "crimes de bombeiros militares dos Estados.",
+   "D": "infrações disciplinares de policiais civis dos Estados.",
+   "E": "greves de trabalhadores."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 124.\n\n- **B:** É a **Eleitoral**.\n- **C:** É a **estadual**.\n- **D:** **Não** é a competência.\n- **E:** É do **Trabalho**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0029",
+  "topico": "PEDCO-12",
+  "enunciado": "O Presidente do Conselho Nacional de Justiça é",
+  "alternativas": {
+   "A": "o Procurador-Geral da República.",
+   "B": "o Presidente do Supremo Tribunal Federal.",
+   "C": "o Ministro da Justiça.",
+   "D": "o Presidente do Conselho Federal da OAB.",
+   "E": "o Presidente do Superior Tribunal de Justiça."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 103-B, § 1º.\n\n- **A:** Preside o **CNMP**.\n- **C:** É do **Executivo**.\n- **D:** É do **STF**.\n- **E:** É o do **STF**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0030",
+  "topico": "PEDCO-12",
+  "enunciado": "Relacione as autoridades aos foros nos crimes comuns e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Senador\n\n2. Governador\n\n3. Prefeito\n\n( ) Tribunal de Justiça.\n\n( ) Supremo Tribunal Federal.\n\n( ) Superior Tribunal de Justiça.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O **Presidente** da República também é julgado no STF, nos crimes comuns.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0031",
+  "topico": "PEDCO-12",
+  "enunciado": "**Não** é órgão do Poder Judiciário",
+  "alternativas": {
+   "A": "o Tribunal Regional do Trabalho.",
+   "B": "o juiz eleitoral.",
+   "C": "o Superior Tribunal Militar, com sede em Brasília.",
+   "D": "o Conselho Nacional de Justiça.",
+   "E": "o Tribunal de Contas do Estado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Auxilia o Poder Legislativo.\n\n- **A:** **É** órgão.\n- **B:** **É** órgão.\n- **C:** **É** órgão.\n- **D:** **É** órgão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0032",
+  "topico": "PEDCO-12",
+  "enunciado": "O Supremo tem onze ministros. Para aprovar súmula vinculante, são necessários, no mínimo,",
+  "alternativas": {
+   "A": "onze votos.",
+   "B": "oito votos.",
+   "C": "sete votos.",
+   "D": "nove votos.",
+   "E": "seis votos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Dois terços de onze: 7,33.\n\n- **A:** **Não** é unanimidade.\n- **C:** É **menos** que dois terços.\n- **D:** Bastam **oito**.\n- **E:** É a maioria **absoluta**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0033",
+  "topico": "PEDCO-12",
+  "enunciado": "Uma turma de tribunal, com três desembargadores, declara inconstitucional uma lei, sem levar a questão ao plenário ou ao órgão especial. A decisão ofende",
+  "alternativas": {
+   "A": "a reserva de plenário.",
+   "B": "a vitaliciedade.",
+   "C": "o princípio da unicidade sindical.",
+   "D": "a soberania dos veredictos.",
+   "E": "o quinto constitucional."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 97; Súmula Vinculante 10.\n\n- **B:** É garantia do **juiz**.\n- **C:** **Não** há relação.\n- **D:** É do **júri**.\n- **E:** Trata da **composição**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0034",
+  "topico": "PEDCO-12",
+  "enunciado": "Um juiz **singular** deixa de aplicar uma lei a um caso por considerá-la inconstitucional. Isso é",
+  "alternativas": {
+   "A": "vedado, pois só o Supremo examina a Constituição.",
+   "B": "vedado, por ofensa à reserva de plenário.",
+   "C": "permitido, no controle difuso.",
+   "D": "permitido, com efeito para todo o País.",
+   "E": "permitido só na Justiça Federal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A reserva de plenário vale para tribunais.\n\n- **A:** Há controle **difuso**.\n- **B:** Ela é para **tribunais**.\n- **D:** Vale para o **caso**.\n- **E:** Vale em **todas**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0035",
+  "topico": "PEDCO-12",
+  "enunciado": "Um brasileiro naturalizado, de 50 anos, jurista notável, pode ser nomeado Ministro",
+  "alternativas": {
+   "A": "do Supremo Tribunal Federal.",
+   "B": "do Supremo, se tiver mais de dez anos de naturalização.",
+   "C": "de nenhum tribunal superior.",
+   "D": "do Supremo, com aprovação unânime do Senado.",
+   "E": "do Superior Tribunal de Justiça."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Só o STF exige brasileiro nato.\n\n- **A:** É **privativo** de nato.\n- **B:** É **privativo** de nato.\n- **C:** Pode do **STJ**.\n- **D:** É **privativo** de nato.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0036",
+  "topico": "PEDCO-12",
+  "enunciado": "Um tribunal formou lista tríplice para vaga do quinto constitucional. A escolha final é feita",
+  "alternativas": {
+   "A": "pelo próprio tribunal, por voto secreto dos desembargadores.",
+   "B": "pelo Conselho Nacional de Justiça.",
+   "C": "pela OAB, em dez dias.",
+   "D": "pelo Poder Executivo, em vinte dias.",
+   "E": "pela Assembleia, em trinta dias."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 94, parágrafo único.\n\n- **A:** É do **Executivo**.\n- **B:** É do **Executivo**.\n- **C:** Ela indica a lista **sêxtupla**.\n- **E:** É do **Executivo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0037",
+  "topico": "PEDCO-12",
+  "enunciado": "Uma lei federal tem sua constitucionalidade discutida em vários tribunais, com decisões opostas. O Governador quer que o Supremo a declare **constitucional**. Ele pode propor",
+  "alternativas": {
+   "A": "ação direta de inconstitucionalidade.",
+   "B": "ação declaratória de constitucionalidade.",
+   "C": "mandado de injunção, por falta de norma.",
+   "D": "ação popular.",
+   "E": "nenhuma ação, por não ter legitimidade."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Lei federal; mesmos legitimados da ADI.\n\n- **A:** O pedido é o **oposto**.\n- **C:** A norma **existe**.\n- **D:** **Não** serve para isso.\n- **E:** Ele **tem**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0038",
+  "topico": "PEDCO-12",
+  "enunciado": "A súmula vinculante obriga os demais órgãos do Judiciário e a administração pública",
+  "alternativas": {
+   "A": "direta e indireta, nas três esferas.",
+   "B": "indireta, apenas nas empresas públicas estaduais.",
+   "C": "e também o Poder Legislativo, quando cria leis.",
+   "D": "direta e indireta, só na esfera federal.",
+   "E": "direta, só na esfera federal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 103-A.\n\n- **B:** **Direta** e indireta.\n- **C:** **Não** o obriga.\n- **D:** Nas **três** esferas.\n- **E:** Nas **três** esferas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0039",
+  "topico": "PEDCO-12",
+  "enunciado": "Assinale a alternativa correta sobre o Poder Judiciário.",
+  "alternativas": {
+   "A": "O Ministro do Supremo é nomeado sem participação do Senado.",
+   "B": "A extradição pedida por outro país é julgada pelo Superior Tribunal de Justiça.",
+   "C": "O Tribunal Superior Eleitoral tem, no mínimo, onze membros.",
+   "D": "Compete ao Superior Tribunal de Justiça homologar sentença estrangeira.",
+   "E": "Os juízes de tribunal adquirem vitaliciedade após dois anos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 105, I, i.\n\n- **A:** Precisa da **aprovação**.\n- **B:** É do **STF**.\n- **C:** São **sete**.\n- **E:** É com a **posse**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-12-0040",
+  "topico": "PEDCO-12",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Conselho Nacional de Justiça tem quinze membros, com mandato de dois anos.\n\nII. A Justiça Militar estadual é competente para julgar civil que agride bombeiro em serviço.\n\nIII. A lei pode ser declarada inconstitucional por maioria absoluta dos membros do tribunal.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A Justiça Militar **estadual** só julga militares dos Estados.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

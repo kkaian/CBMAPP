@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEDCO-18-0013",
+  "topico": "PEDCO-18",
+  "enunciado": "A Lei Maria da Penha é a Lei",
+  "alternativas": {
+   "A": "11.340/2006.",
+   "B": "10.826/2003.",
+   "C": "8.069/1990.",
+   "D": "9.605/1998.",
+   "E": "12.852/2013."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Coíbe a violência doméstica e familiar.\n\n- **B:** É a do **desarmamento**.\n- **C:** É o **ECA**.\n- **D:** É a de crimes **ambientais**.\n- **E:** É a da **Juventude**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0014",
+  "topico": "PEDCO-18",
+  "enunciado": "Bater, empurrar e chutar são exemplos de violência",
+  "alternativas": {
+   "A": "vicária.",
+   "B": "física.",
+   "C": "patrimonial.",
+   "D": "moral.",
+   "E": "psicológica."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ofende a integridade ou a saúde corporal.\n\n- **A:** Atinge **outra** pessoa.\n- **C:** Atinge **bens**.\n- **D:** É calúnia, difamação ou **injúria**.\n- **E:** Causa dano **emocional**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0015",
+  "topico": "PEDCO-18",
+  "enunciado": "A vítima protegida pela Lei Maria da Penha é",
+  "alternativas": {
+   "A": "qualquer morador da casa.",
+   "B": "o homem agredido pela companheira.",
+   "C": "apenas a esposa.",
+   "D": "apenas a mulher adulta.",
+   "E": "a mulher."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Em situação de violência doméstica e familiar.\n\n- **A:** A lei protege a **mulher**.\n- **B:** A lei protege a **mulher**.\n- **C:** Há **outros** vínculos.\n- **D:** Protege **qualquer** idade.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0016",
+  "topico": "PEDCO-18",
+  "enunciado": "Quem concede a medida protetiva de urgência é",
+  "alternativas": {
+   "A": "a assistente social do Município.",
+   "B": "o prefeito.",
+   "C": "o juiz.",
+   "D": "o bombeiro.",
+   "E": "o conselheiro tutelar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A pedido da ofendida ou do Ministério Público.\n\n- **A:** **Não** tem essa atribuição.\n- **B:** **Não** tem essa atribuição.\n- **D:** **Não** tem essa atribuição.\n- **E:** **Não** tem essa atribuição.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0017",
+  "topico": "PEDCO-18",
+  "enunciado": "Controlar as amizades, vigiar e humilhar a companheira são exemplos de violência",
+  "alternativas": {
+   "A": "psicológica.",
+   "B": "sexual.",
+   "C": "vicária.",
+   "D": "patrimonial.",
+   "E": "física."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Dano emocional e controle.\n\n- **B:** Atinge a liberdade **sexual**.\n- **C:** Atinge **terceiros** para ferir a mulher.\n- **D:** Atinge **bens**.\n- **E:** Atinge o **corpo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0018",
+  "topico": "PEDCO-18",
+  "enunciado": "A agressora pode ser outra **mulher**?",
+  "alternativas": {
+   "A": "Sim, mas só se forem irmãs.",
+   "B": "Não, salvo se houver casamento civil.",
+   "C": "Sim, mas só com autorização do Ministério Público.",
+   "D": "Não, pois a lei trata só de homens.",
+   "E": "Sim, pois a lei não exige que o agressor seja homem."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Independe de orientação sexual.\n\n- **A:** Há **outros** vínculos.\n- **B:** **Não** exige.\n- **C:** **Não** exige.\n- **D:** **Não** exige.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0019",
+  "topico": "PEDCO-18",
+  "enunciado": "Um homem retém o cartão do banco e o salário da esposa para que ela não saia de casa. A retenção dos valores é violência",
+  "alternativas": {
+   "A": "sexual.",
+   "B": "patrimonial.",
+   "C": "vicária.",
+   "D": "moral.",
+   "E": "física."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Reter ou subtrair bens e recursos econômicos.\n\n- **A:** **Não** é o caso.\n- **C:** **Não** usa terceiro.\n- **D:** É ofensa à **honra**.\n- **E:** **Não** atinge o corpo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0020",
+  "topico": "PEDCO-18",
+  "enunciado": "Um marido obriga a esposa a **não usar** método contraceptivo. A conduta é violência",
+  "alternativas": {
+   "A": "vicária.",
+   "B": "patrimonial.",
+   "C": "psicológica, apenas, por não haver contato físico.",
+   "D": "sexual.",
+   "E": "moral."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A lei cita impedir o uso de contraceptivo.\n\n- **A:** **Não** usa terceiro.\n- **B:** Atinge **bens**.\n- **C:** A lei a cita como **sexual**.\n- **E:** É ofensa à **honra**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0021",
+  "topico": "PEDCO-18",
+  "enunciado": "A empregada doméstica que trabalha e convive na casa é agredida pelo patrão. A lei",
+  "alternativas": {
+   "A": "aplica-se só se ela dormir no emprego todos os dias.",
+   "B": "não se aplica, por não haver parentesco.",
+   "C": "aplica-se só se houver relação afetiva.",
+   "D": "pode ser aplicada, pelo âmbito da unidade doméstica.",
+   "E": "não se aplica, pois é relação de trabalho."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Inclui pessoas esporadicamente agregadas.\n\n- **A:** **Não** é exigido.\n- **B:** **Não** é exigido.\n- **C:** Basta um dos **âmbitos**.\n- **E:** O convívio **doméstico** conta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0022",
+  "topico": "PEDCO-18",
+  "enunciado": "A autoridade policial recebe o pedido de medidas protetivas e deve remetê-lo ao juiz em",
+  "alternativas": {
+   "A": "trinta dias.",
+   "B": "cinco dias.",
+   "C": "quarenta e oito horas.",
+   "D": "vinte e quatro horas.",
+   "E": "setenta e duas horas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 12, III.\n\n- **A:** São **48 horas**.\n- **B:** São **48 horas**.\n- **D:** É o prazo da comunicação do **afastamento** policial.\n- **E:** São **48**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0023",
+  "topico": "PEDCO-18",
+  "enunciado": "O Município é sede de comarca, e há risco atual à vida da mulher. O afastamento imediato do agressor cabe",
+  "alternativas": {
+   "A": "ao policial da ocorrência.",
+   "B": "ao delegado, por ser mais rápido.",
+   "C": "ao Conselho Tutelar.",
+   "D": "ao comandante da guarnição de bombeiros no local.",
+   "E": "ao juiz."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Delegado e policial só onde não há comarca.\n\n- **A:** Há **comarca**.\n- **B:** Há **comarca**.\n- **C:** **Não** tem essa atribuição.\n- **D:** **Não** está na lista.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0024",
+  "topico": "PEDCO-18",
+  "enunciado": "Uma mulher retirou a queixa de ameaça na delegacia, em conversa com o escrivão. Essa retratação",
+  "alternativas": {
+   "A": "é válida, pois a vítima decide.",
+   "B": "não produz efeito, pois deve ser feita perante o juiz.",
+   "C": "não produz efeito, pois nunca é possível se retratar.",
+   "D": "é válida, se assinada com duas testemunhas do bairro.",
+   "E": "é válida, se o agressor concordar."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 16: audiência própria, antes do recebimento da denúncia.\n\n- **A:** Exige o **juiz**.\n- **C:** É **possível** perante o juiz.\n- **D:** Exige o **juiz**.\n- **E:** Exige o **juiz**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0025",
+  "topico": "PEDCO-18",
+  "enunciado": "A medida protetiva de urgência vigora",
+  "alternativas": {
+   "A": "enquanto persistir o risco à ofendida ou a seus dependentes.",
+   "B": "até o registro do boletim de ocorrência.",
+   "C": "até a separação do casal.",
+   "D": "por trinta dias, prorrogáveis uma única vez se houver novo boletim.",
+   "E": "por seis meses, sem prorrogação."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 19, § 6º.\n\n- **B:** **Não** depende dele.\n- **C:** Dura enquanto houver **risco**.\n- **D:** Dura enquanto houver **risco**.\n- **E:** Dura enquanto houver **risco**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0026",
+  "topico": "PEDCO-18",
+  "enunciado": "Uma servidora pública vítima de violência doméstica precisa mudar de cidade. A lei prevê",
+  "alternativas": {
+   "A": "aposentadoria imediata.",
+   "B": "acesso prioritário à remoção.",
+   "C": "licença sem vencimento por dois anos.",
+   "D": "exoneração com indenização.",
+   "E": "troca de cargo, sem concurso, em outro órgão público."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 9º, § 2º, I.\n\n- **A:** É **remoção**.\n- **C:** É **remoção**.\n- **D:** É **remoção**.\n- **E:** É **remoção**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0027",
+  "topico": "PEDCO-18",
+  "enunciado": "Uma vítima empregada em empresa privada precisa afastar-se do local de trabalho. O vínculo será mantido por até",
+  "alternativas": {
+   "A": "seis meses.",
+   "B": "quinze dias, pagos pelo empregador.",
+   "C": "noventa dias.",
+   "D": "dois anos.",
+   "E": "um mês."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 9º, § 2º, II.\n\n- **B:** São **seis meses**.\n- **C:** São **seis meses**.\n- **D:** São **seis meses**.\n- **E:** São **seis**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0028",
+  "topico": "PEDCO-18",
+  "enunciado": "No atendimento policial à mulher, a lei manda",
+  "alternativas": {
+   "A": "repetir o depoimento em cada setor da delegacia.",
+   "B": "aguardar o dia seguinte.",
+   "C": "ouvi-la na presença do agressor.",
+   "D": "exigir testemunhas antes de ouvi-la.",
+   "E": "evitar perguntas repetidas e sobre a vida privada."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Não revitimização: art. 10-A.\n\n- **A:** Deve ser **evitado**.\n- **B:** O atendimento é **ininterrupto**.\n- **C:** O contato é **vedado**.\n- **D:** **Não** é exigido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0029",
+  "topico": "PEDCO-18",
+  "enunciado": "Ao Juizado de Violência Doméstica e Familiar compete julgar causas",
+  "alternativas": {
+   "A": "só trabalhistas.",
+   "B": "só criminais.",
+   "C": "criminais e eleitorais, nas cidades menores.",
+   "D": "cíveis e criminais.",
+   "E": "só cíveis."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 14.\n\n- **A:** É da Justiça do **Trabalho**.\n- **B:** Também **cíveis**.\n- **C:** São **cíveis** e criminais.\n- **E:** Também **criminais**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0030",
+  "topico": "PEDCO-18",
+  "enunciado": "Relacione as condutas às formas de violência e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Moral\n\n2. Patrimonial\n\n3. Vicária\n\n( ) Ferir o filho para fazer a mãe sofrer.\n\n( ) Espalhar mentira que ofende a reputação da mulher.\n\n( ) Destruir os instrumentos de trabalho da mulher.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A forma **vicária** foi incluída em 2026, pela Lei 15.384.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0031",
+  "topico": "PEDCO-18",
+  "enunciado": "Um filho adulto agride a mãe idosa, com quem mora. Quanto à Lei Maria da Penha,",
+  "alternativas": {
+   "A": "não se aplica, pois só vale para casais.",
+   "B": "aplica-se só se o filho depender financeiramente dela.",
+   "C": "aplica-se, por ser violência no âmbito da família.",
+   "D": "não se aplica, pois só vale o Estatuto da Pessoa Idosa.",
+   "E": "aplica-se só se a mãe for viúva."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 5º, II.\n\n- **A:** Vale para a **família**.\n- **B:** **Não** é critério.\n- **D:** As duas podem se **somar**.\n- **E:** **Não** é critério.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0032",
+  "topico": "PEDCO-18",
+  "enunciado": "Um Município **não** é sede de comarca, e o delegado está na cidade. Há risco atual à integridade da mulher. O policial militar que atende a ocorrência afasta sozinho o agressor. A decisão é",
+  "alternativas": {
+   "A": "irregular, pois só o juiz pode afastar, em qualquer hipótese.",
+   "B": "regular, se a mulher concordar.",
+   "C": "regular, pois não há comarca.",
+   "D": "regular, pois todo policial pode afastar.",
+   "E": "irregular, pois havia delegado disponível."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O policial só decide na falta dele.\n\n- **A:** O **delegado** poderia.\n- **B:** **Não** muda a regra.\n- **C:** Falta o requisito do **delegado**.\n- **D:** Há **condições**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0033",
+  "topico": "PEDCO-18",
+  "enunciado": "O agressor descumpre medida protetiva fixada por juiz **cível** em ação de divórcio. Quanto ao crime do art. 24-A,",
+  "alternativas": {
+   "A": "há crime só se houver nova agressão física.",
+   "B": "há crime, pois a origem cível não importa.",
+   "C": "há crime só se o divórcio já tiver terminado.",
+   "D": "não há crime, por ser decisão cível.",
+   "E": "há apenas multa administrativa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A lei é expressa: juiz com competência civil ou criminal.\n\n- **A:** Basta **descumprir**.\n- **C:** **Não** é critério.\n- **D:** **Há**.\n- **E:** É **crime**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0034",
+  "topico": "PEDCO-18",
+  "enunciado": "Preso em flagrante por descumprir medida protetiva, o agressor pede fiança ao delegado. O delegado",
+  "alternativas": {
+   "A": "deve conceder, por ser direito do preso.",
+   "B": "não pode, pois o crime é inafiançável pela Constituição.",
+   "C": "pode conceder, com a concordância da vítima.",
+   "D": "não pode conceder, pois só o juiz concede.",
+   "E": "pode conceder, pois a pena é de até quatro anos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 24-A, § 2º.\n\n- **A:** A lei **reserva** ao juiz.\n- **B:** **Cabe** fiança, pelo juiz.\n- **C:** A lei **reserva** ao juiz.\n- **E:** A lei **reserva** ao juiz.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0035",
+  "topico": "PEDCO-18",
+  "enunciado": "O juiz condena o autor de lesão corporal leve contra a esposa ao pagamento de **cestas básicas**. A pena é",
+  "alternativas": {
+   "A": "vedada pela lei.",
+   "B": "permitida, se a vítima concordar.",
+   "C": "vedada só em caso de reincidência.",
+   "D": "permitida, se as cestas forem para a própria vítima e os filhos.",
+   "E": "permitida, por ser crime leve."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 17: também a multa isolada.\n\n- **B:** É **vedada**.\n- **C:** É **sempre** vedada.\n- **D:** É **vedada**.\n- **E:** É **vedada**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0036",
+  "topico": "PEDCO-18",
+  "enunciado": "Uma equipe de bombeiros socorre mulher ferida, que conta ter sido agredida pelo marido, ainda na casa. A conduta adequada é",
+  "alternativas": {
+   "A": "determinar o afastamento do marido por escrito e lavrar o auto.",
+   "B": "entregar à vítima intimação para o marido.",
+   "C": "garantir a segurança, prestar socorro e acionar a polícia.",
+   "D": "mediar a conversa do casal antes do socorro.",
+   "E": "ir embora, por ser assunto particular do casal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O bombeiro não está entre os que podem afastar o agressor.\n\n- **A:** **Não** tem essa atribuição.\n- **B:** É **vedado** à ofendida entregar.\n- **D:** O **socorro** vem primeiro.\n- **E:** Há **dever** de agir.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0037",
+  "topico": "PEDCO-18",
+  "enunciado": "Uma vítima pede medida protetiva, mas **não** quer registrar boletim de ocorrência. O juiz",
+  "alternativas": {
+   "A": "só pode conceder depois de ouvir o agressor em audiência.",
+   "B": "deve negar, por falta de registro.",
+   "C": "pode conceder a medida.",
+   "D": "só pode conceder se houver testemunhas.",
+   "E": "deve esperar a abertura do inquérito policial."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Independe de boletim, inquérito ou processo: art. 19, § 5º.\n\n- **A:** Independe de **audiência**.\n- **B:** **Não** é exigido.\n- **D:** Basta o **depoimento**, em regra.\n- **E:** **Não** é exigido.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0038",
+  "topico": "PEDCO-18",
+  "enunciado": "O agressor pagou tratamento médico da vítima no SUS e quer usar o fato para **reduzir** a pena. Conforme a lei,",
+  "alternativas": {
+   "A": "a pena cai pela metade.",
+   "B": "a pena vira multa, se ele pagar também os danos morais.",
+   "C": "a pena é extinta.",
+   "D": "o valor deve ser devolvido a ele.",
+   "E": "o ressarcimento não atenua a pena."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 9º, § 6º: nem pode onerar o patrimônio da mulher.\n\n- **A:** **Não** há redução.\n- **B:** **Não** há troca.\n- **C:** **Não** há extinção.\n- **D:** O ressarcimento é **devido**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0039",
+  "topico": "PEDCO-18",
+  "enunciado": "Assinale a alternativa correta conforme a Lei Maria da Penha.",
+  "alternativas": {
+   "A": "A ofendida pode entregar pessoalmente a intimação ao agressor.",
+   "B": "O agressor preso é solto sem que a vítima seja avisada, por sigilo.",
+   "C": "A lei só se aplica quando a agressão tem motivação amorosa.",
+   "D": "A capacitação permanente prevista na lei inclui o Corpo de Bombeiros.",
+   "E": "As formas de violência da lei são uma lista fechada."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 8º, VII.\n\n- **A:** É **vedado**.\n- **B:** Ela deve ser **notificada**.\n- **C:** Independe da **causa** ou motivação.\n- **E:** Diz \"**entre outras**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-18-0040",
+  "topico": "PEDCO-18",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O juiz pode suspender a posse de arma do agressor.\n\nII. A ação de divórcio pode ser proposta no Juizado de Violência Doméstica.\n\nIII. A partilha de bens também é decidida nesse Juizado.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A lei **exclui** a partilha de bens da competência do Juizado (art. 14-A, § 1º).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEDCO-06-0013",
+  "topico": "PEDCO-06",
+  "enunciado": "O voto, de acordo com a Constituição, é",
+  "alternativas": {
+   "A": "facultativo para todos.",
+   "B": "indireto e público.",
+   "C": "secreto e restrito aos alfabetizados.",
+   "D": "direto e aberto, com peso maior para os mais velhos.",
+   "E": "direto e secreto, com valor igual para todos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 14, caput.\n\n- **A:** É **obrigatório** para maiores de 18, em regra.\n- **B:** É **direto** e secreto.\n- **C:** O sufrágio é **universal**.\n- **D:** O valor é **igual**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0014",
+  "topico": "PEDCO-06",
+  "enunciado": "Para ser Presidente da República, a idade mínima é",
+  "alternativas": {
+   "A": "18 anos.",
+   "B": "35 anos.",
+   "C": "30 anos.",
+   "D": "40 anos.",
+   "E": "21 anos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 14, § 3º, VI, a.\n\n- **A:** É a do **Vereador**.\n- **C:** É a do **Governador**.\n- **D:** São **35**.\n- **E:** É a do **Prefeito** e do Deputado.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0015",
+  "topico": "PEDCO-06",
+  "enunciado": "Para uma jovem de 17 anos, o alistamento e o voto são",
+  "alternativas": {
+   "A": "permitidos com autorização dos pais.",
+   "B": "obrigatórios só no segundo turno.",
+   "C": "facultativos.",
+   "D": "proibidos.",
+   "E": "obrigatórios."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Maiores de 16 e menores de 18.\n\n- **A:** **Não** é exigida.\n- **B:** **Não** há essa regra.\n- **D:** São **permitidos** a partir dos 16.\n- **E:** Só a partir dos **18**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0016",
+  "topico": "PEDCO-06",
+  "enunciado": "Os estrangeiros, quanto ao alistamento eleitoral,",
+  "alternativas": {
+   "A": "não podem alistar-se.",
+   "B": "são obrigados a alistar-se.",
+   "C": "podem alistar-se facultativamente.",
+   "D": "podem votar só para vereador.",
+   "E": "podem alistar-se após um ano de residência no País."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 14, § 2º.\n\n- **B:** São **inalistáveis**.\n- **C:** São **inalistáveis**.\n- **D:** São **inalistáveis**.\n- **E:** São **inalistáveis**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0017",
+  "topico": "PEDCO-06",
+  "enunciado": "O referendo é a consulta feita ao povo",
+  "alternativas": {
+   "A": "para escolher o prefeito.",
+   "B": "antes do ato.",
+   "C": "só em caso de guerra.",
+   "D": "para propor um projeto de lei assinado por eleitores.",
+   "E": "depois do ato, para confirmá-lo ou rejeitá-lo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O plebiscito é antes.\n\n- **A:** Isso é **eleição**.\n- **B:** Isso é o **plebiscito**.\n- **C:** **Não** há essa restrição.\n- **D:** Isso é **iniciativa popular**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0018",
+  "topico": "PEDCO-06",
+  "enunciado": "A cassação de direitos políticos, na Constituição, é",
+  "alternativas": {
+   "A": "vedada.",
+   "B": "permitida em estado de defesa.",
+   "C": "permitida ao Presidente.",
+   "D": "aplicada a quem não vota em três eleições seguidas.",
+   "E": "decidida pela Câmara Municipal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 15: só há perda ou suspensão.\n\n- **B:** É **vedada**.\n- **C:** É **vedada**.\n- **D:** É **vedada**.\n- **E:** É **vedada**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0019",
+  "topico": "PEDCO-06",
+  "enunciado": "Uma cidadã de 29 anos quer ser Governadora na eleição em que terá essa idade na posse. Ela",
+  "alternativas": {
+   "A": "pode, com autorização da Justiça Eleitoral.",
+   "B": "não pode, pois a idade mínima é 35 anos.",
+   "C": "não pode, pois a idade mínima é 30 anos.",
+   "D": "pode, se já tiver sido vereadora por dois mandatos.",
+   "E": "pode, pois a idade mínima é 21 anos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 14, § 3º, VI, b.\n\n- **A:** **Não** há exceção.\n- **B:** Isso é para **Presidente** e Senador.\n- **D:** **Não** substitui a idade.\n- **E:** Isso é para **Prefeito** e Deputado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0020",
+  "topico": "PEDCO-06",
+  "enunciado": "Um Prefeito quer se candidatar a Deputado Federal. Ele deve",
+  "alternativas": {
+   "A": "pedir autorização à Câmara Municipal.",
+   "B": "renunciar ao mandato até seis meses antes da eleição.",
+   "C": "licenciar-se por três meses, sem perder o mandato.",
+   "D": "permanecer no cargo, pois não há restrição.",
+   "E": "renunciar até um ano antes."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 14, § 6º: outros cargos.\n\n- **A:** **Não** é a regra.\n- **C:** Exige **renúncia**.\n- **D:** Deve **renunciar**.\n- **E:** São **seis meses**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0021",
+  "topico": "PEDCO-06",
+  "enunciado": "A esposa do Prefeito de Olinda, que nunca teve mandato, quer ser vereadora em **Olinda**. Ela é",
+  "alternativas": {
+   "A": "inelegível em todo o País.",
+   "B": "inelegível, por ser cônjuge do chefe do Executivo local.",
+   "C": "elegível, se renunciar ao sobrenome.",
+   "D": "elegível, pois o cargo é do Legislativo.",
+   "E": "elegível, se o casal se separar durante o mandato."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 14, § 7º.\n\n- **A:** Só no **Município**.\n- **C:** **Não** há essa regra.\n- **D:** O **território** é o mesmo.\n- **E:** A Súmula Vinculante 18 **impede**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0022",
+  "topico": "PEDCO-06",
+  "enunciado": "O irmão do Governador de Pernambuco quer ser candidato a deputado estadual na **Paraíba**. Quanto ao parentesco, ele é",
+  "alternativas": {
+   "A": "inelegível no Nordeste.",
+   "B": "inelegível, por ser parente até o quarto grau.",
+   "C": "inelegível, por ser parente de Governador.",
+   "D": "elegível.",
+   "E": "elegível só se o irmão renunciar seis meses antes."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A restrição é no território de jurisdição do titular.\n\n- **A:** A vedação é no **Estado**.\n- **B:** O limite é o **segundo**.\n- **C:** A vedação é **territorial**.\n- **E:** **Não** é preciso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0023",
+  "topico": "PEDCO-06",
+  "enunciado": "Um soldado do CBMPE com **seis** anos de serviço quer ser candidato. Ele deve",
+  "alternativas": {
+   "A": "continuar no serviço normal durante a campanha.",
+   "B": "pedir baixa só se for eleito.",
+   "C": "afastar-se da atividade.",
+   "D": "ser agregado e voltar depois.",
+   "E": "desistir, pois militar é inelegível."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Menos de dez anos: art. 14, § 8º, I.\n\n- **A:** Deve **afastar-se**.\n- **B:** O afastamento é para **concorrer**.\n- **D:** Isso é para **mais** de dez anos.\n- **E:** O alistável é **elegível**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0024",
+  "topico": "PEDCO-06",
+  "enunciado": "A ação de impugnação de mandato eletivo deve ser proposta",
+  "alternativas": {
+   "A": "em um ano da eleição, no Supremo Tribunal Federal.",
+   "B": "em quinze dias da posse, no Tribunal de Contas do Estado.",
+   "C": "em cinco dias da votação, na Câmara.",
+   "D": "em trinta dias da posse, na Justiça comum.",
+   "E": "em quinze dias da diplomação, na Justiça Eleitoral."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 14, § 10.\n\n- **A:** É na Justiça **Eleitoral**.\n- **B:** Conta da **diplomação**.\n- **C:** É ação **judicial**.\n- **D:** São **quinze**, da **diplomação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0025",
+  "topico": "PEDCO-06",
+  "enunciado": "Um cidadão foi condenado por crime, com trânsito em julgado. Enquanto durarem os efeitos da condenação, seus direitos políticos ficam",
+  "alternativas": {
+   "A": "suspensos.",
+   "B": "mantidos, se a pena for de multa e for paga em dia.",
+   "C": "cassados.",
+   "D": "perdidos para sempre.",
+   "E": "mantidos, só com restrição de voto facultativo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 15, III.\n\n- **B:** A regra é a **condenação** criminal.\n- **C:** A cassação é **vedada**.\n- **D:** Dura **enquanto** houver efeitos.\n- **E:** Ficam **suspensos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0026",
+  "topico": "PEDCO-06",
+  "enunciado": "Os partidos políticos adquirem personalidade jurídica",
+  "alternativas": {
+   "A": "com a eleição do primeiro deputado federal do partido.",
+   "B": "com o registro no TSE.",
+   "C": "por autorização do Congresso.",
+   "D": "na forma da lei civil e, depois, registram o estatuto no TSE.",
+   "E": "por decreto do Presidente."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 17, § 2º.\n\n- **A:** **Não** é requisito.\n- **B:** Ele vem **depois**.\n- **C:** A criação é **livre**.\n- **E:** A criação é **livre**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0027",
+  "topico": "PEDCO-06",
+  "enunciado": "Sobre as coligações partidárias, a Constituição",
+  "alternativas": {
+   "A": "obriga a repetir no Estado a coligação nacional.",
+   "B": "veda nas eleições proporcionais.",
+   "C": "permite só para vereador e deputado.",
+   "D": "veda em todas as eleições.",
+   "E": "permite em todas as eleições, sem restrição."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São permitidas nas majoritárias.\n\n- **A:** **Não** há obrigatoriedade.\n- **C:** É justamente onde são **vedadas**.\n- **D:** São **permitidas** nas majoritárias.\n- **E:** Há a **vedação** citada.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0028",
+  "topico": "PEDCO-06",
+  "enunciado": "É vedado aos partidos políticos",
+  "alternativas": {
+   "A": "definir sua estrutura interna.",
+   "B": "prestar contas à Justiça Eleitoral.",
+   "C": "utilizar organização paramilitar.",
+   "D": "fundir-se com outro partido.",
+   "E": "escolher seus candidatos em convenção nacional ou estadual."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 17, § 4º.\n\n- **A:** Têm **autonomia**.\n- **B:** É **obrigatório**.\n- **D:** É **livre**.\n- **E:** Têm **autonomia**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0029",
+  "topico": "PEDCO-06",
+  "enunciado": "Um deputado estadual sai do partido pelo qual foi eleito, sem justa causa nem anuência. A consequência é",
+  "alternativas": {
+   "A": "a inelegibilidade por toda a vida.",
+   "B": "nenhuma, pois o mandato é da pessoa.",
+   "C": "a perda dos direitos políticos.",
+   "D": "a multa, com manutenção do cargo até o fim da legislatura.",
+   "E": "a perda do mandato."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 17, § 6º: fidelidade partidária.\n\n- **A:** **Não** há essa sanção.\n- **B:** Há **perda**.\n- **C:** A sanção é a perda do **mandato**.\n- **D:** Há **perda**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0030",
+  "topico": "PEDCO-06",
+  "enunciado": "Relacione os cargos às idades mínimas e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Senador\n\n2. Deputado Estadual\n\n3. Vereador\n\n( ) 18 anos.\n\n( ) 35 anos.\n\n( ) 21 anos.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Governador e Vice: **30** anos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0031",
+  "topico": "PEDCO-06",
+  "enunciado": "Um eleitor de 72 anos deixou de votar. Quanto à obrigação,",
+  "alternativas": {
+   "A": "não há irregularidade, pois o voto dele é facultativo.",
+   "B": "deve justificar em até sessenta dias no cartório eleitoral.",
+   "C": "deve pagar multa.",
+   "D": "só estaria dispensado aos 75.",
+   "E": "perde os direitos políticos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Maiores de setenta anos.\n\n- **B:** O voto é **facultativo**.\n- **C:** O voto é **facultativo**.\n- **D:** É a partir de **setenta**.\n- **E:** O voto é **facultativo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0032",
+  "topico": "PEDCO-06",
+  "enunciado": "Uma lei que muda o processo eleitoral entra em vigor em 10 de março de um ano com eleição em outubro. Ela",
+  "alternativas": {
+   "A": "aplica-se, pois já está em vigor.",
+   "B": "aplica-se, se faltarem mais de seis meses.",
+   "C": "é nula.",
+   "D": "aplica-se só ao segundo turno, por ser posterior a seis meses.",
+   "E": "não se aplica àquela eleição."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Falta um ano de vigência: art. 16.\n\n- **A:** Vigência não é **aplicação** à eleição.\n- **B:** O prazo é de **um ano**.\n- **C:** É **válida** para eleições futuras.\n- **D:** **Não** há essa regra.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0033",
+  "topico": "PEDCO-06",
+  "enunciado": "A filha do Prefeito já é vereadora no mesmo Município e quer a **reeleição**. Ela é",
+  "alternativas": {
+   "A": "inelegível, salvo se o pai renunciar no dia da eleição.",
+   "B": "elegível, pois já é titular de mandato e busca a reeleição.",
+   "C": "elegível só em outro Município.",
+   "D": "inelegível, por ser parente de primeiro grau.",
+   "E": "elegível para qualquer cargo no Município, inclusive o de Prefeita."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Exceção do art. 14, § 7º.\n\n- **A:** **Não** é preciso.\n- **C:** Pode no **mesmo**.\n- **D:** Há a **exceção**.\n- **E:** A exceção é para a **reeleição**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0034",
+  "topico": "PEDCO-06",
+  "enunciado": "Um sargento com 15 anos de serviço foi eleito deputado estadual. Na **diplomação**, ele",
+  "alternativas": {
+   "A": "é promovido a oficial.",
+   "B": "continua agregado até o fim do mandato e depois retorna ao serviço ativo.",
+   "C": "é excluído a bem da disciplina.",
+   "D": "passa automaticamente para a inatividade.",
+   "E": "volta ao quartel e acumula as funções."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 14, § 8º, II.\n\n- **A:** **Não** há essa previsão.\n- **B:** Passa à **inatividade**.\n- **C:** **Não** é punição.\n- **E:** Passa à **inatividade**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0035",
+  "topico": "PEDCO-06",
+  "enunciado": "Um Governador no segundo mandato **seguido** quer disputar um terceiro. Isso é",
+  "alternativas": {
+   "A": "permitido em caso de calamidade.",
+   "B": "vedado para sempre, mesmo após intervalo.",
+   "C": "vedado, pois só há uma reeleição para o período subsequente.",
+   "D": "permitido, se renunciar seis meses antes.",
+   "E": "permitido, se o povo autorizar em plebiscito estadual."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 14, § 5º.\n\n- **A:** **Não** há essa previsão.\n- **B:** O limite é **consecutivo**.\n- **D:** A renúncia é para **outro** cargo.\n- **E:** **Não** há essa previsão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0036",
+  "topico": "PEDCO-06",
+  "enunciado": "Um projeto de lei federal de iniciativa popular foi assinado por 1% do eleitorado nacional, distribuído em **três** Estados. Ele",
+  "alternativas": {
+   "A": "não cumpre o requisito de distribuição.",
+   "B": "cumpre todos os requisitos.",
+   "C": "não cumpre, pois são exigidos 5% do eleitorado.",
+   "D": "não cumpre, pois a iniciativa popular só existe nos Municípios.",
+   "E": "cumpre, desde que seja entregue ao Senado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** São pelo menos cinco Estados, com 0,3% em cada um.\n\n- **B:** Faltam **Estados**.\n- **C:** É **1%**.\n- **D:** Existe nas **três** esferas.\n- **E:** É na **Câmara**, e faltam Estados.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0037",
+  "topico": "PEDCO-06",
+  "enunciado": "O militar da ativa não pode ser filiado a partido, mas a filiação é condição de elegibilidade. A solução adotada é que",
+  "alternativas": {
+   "A": "ele não pode ser candidato.",
+   "B": "deve pedir exoneração dez anos antes.",
+   "C": "deve se filiar um ano antes, em segredo.",
+   "D": "concorre como candidato avulso, sem nenhum partido.",
+   "E": "basta o registro da candidatura escolhida em convenção."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Entendimento da Justiça Eleitoral.\n\n- **A:** O alistável é **elegível**.\n- **B:** **Não** há essa regra.\n- **C:** A filiação é **vedada** na ativa.\n- **D:** Precisa de **partido** para o registro.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0038",
+  "topico": "PEDCO-06",
+  "enunciado": "Assinale a alternativa correta sobre os direitos políticos.",
+  "alternativas": {
+   "A": "Os conscritos não podem alistar-se durante o serviço militar obrigatório.",
+   "B": "Os analfabetos são inalistáveis, mas podem ser eleitos para o cargo de vereador.",
+   "C": "A impugnação de mandato é pública, sem segredo de justiça.",
+   "D": "O domicílio eleitoral não é condição de elegibilidade.",
+   "E": "O voto é obrigatório para os maiores de setenta anos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 14, § 2º.\n\n- **B:** Podem **votar** e são inelegíveis.\n- **C:** Tramita em **segredo**.\n- **D:** **É** condição.\n- **E:** É **facultativo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0039",
+  "topico": "PEDCO-06",
+  "enunciado": "A Lei da Ficha Limpa criou novos casos de inelegibilidade. A base constitucional para isso é a previsão de que outros casos sejam estabelecidos por",
+  "alternativas": {
+   "A": "resolução do Senado.",
+   "B": "lei ordinária.",
+   "C": "lei complementar.",
+   "D": "decisão administrativa do Tribunal Superior Eleitoral.",
+   "E": "decreto legislativo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 14, § 9º.\n\n- **A:** Exige **lei complementar**.\n- **B:** Exige **complementar**.\n- **D:** Exige **lei complementar**.\n- **E:** Exige **lei complementar**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0040",
+  "topico": "PEDCO-06",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O cancelamento da naturalização por sentença transitada em julgado atinge os direitos políticos.\n\nII. A recusa de cumprir obrigação a todos imposta, cumprida a prestação alternativa, gera perda dos direitos políticos.\n\nIII. O partido deve ter caráter nacional.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Quem **cumpre** a alternativa não perde direitos (arts. 5º, VIII, e 15, IV).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

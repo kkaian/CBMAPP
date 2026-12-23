@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEDCO-07-0013",
+  "topico": "PEDCO-07",
+  "enunciado": "A Capital Federal é",
+  "alternativas": {
+   "A": "o Rio de Janeiro.",
+   "B": "Brasília.",
+   "C": "Goiânia.",
+   "D": "o Distrito Federal.",
+   "E": "Salvador."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 18, § 1º.\n\n- **A:** Foi até **1960**.\n- **C:** É capital de **Goiás**.\n- **D:** É o **ente**; a capital é Brasília.\n- **E:** Foi a **primeira** capital da Colônia.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0014",
+  "topico": "PEDCO-07",
+  "enunciado": "Os entes da federação brasileira são",
+  "alternativas": {
+   "A": "autônomos.",
+   "B": "subordinados ao Presidente.",
+   "C": "soberanos.",
+   "D": "independentes entre si, como países.",
+   "E": "hierarquizados, com os Municípios abaixo dos Estados."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Soberana é a República.\n\n- **B:** Têm **autonomia**.\n- **C:** Só a **República** é.\n- **D:** A união é **indissolúvel**.\n- **E:** **Não** há hierarquia.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0015",
+  "topico": "PEDCO-07",
+  "enunciado": "A competência para emitir moeda é",
+  "alternativas": {
+   "A": "dos Estados.",
+   "B": "dos Municípios.",
+   "C": "concorrente entre União e Estados.",
+   "D": "comum a todos.",
+   "E": "da União."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 21, VII.\n\n- **A:** É **exclusiva** da União.\n- **B:** É **exclusiva** da União.\n- **C:** É **exclusiva** da União.\n- **D:** É **exclusiva** da União.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0016",
+  "topico": "PEDCO-07",
+  "enunciado": "É competência **comum** a todos os entes",
+  "alternativas": {
+   "A": "combater a poluição.",
+   "B": "manter o serviço postal.",
+   "C": "declarar a guerra.",
+   "D": "legislar sobre direito penal.",
+   "E": "explorar o gás canalizado nas cidades."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 23, VI.\n\n- **B:** É da **União**.\n- **C:** É da **União**.\n- **D:** É da **União**.\n- **E:** É dos **Estados**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0017",
+  "topico": "PEDCO-07",
+  "enunciado": "O Município rege-se por",
+  "alternativas": {
+   "A": "regimento interno da Assembleia Legislativa.",
+   "B": "decreto do Governador.",
+   "C": "lei orgânica.",
+   "D": "lei complementar federal.",
+   "E": "Constituição municipal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 29.\n\n- **A:** Tem lei **própria**.\n- **B:** Tem **autonomia**.\n- **D:** Tem lei **própria**.\n- **E:** O nome é **lei orgânica**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0018",
+  "topico": "PEDCO-07",
+  "enunciado": "Os Territórios Federais",
+  "alternativas": {
+   "A": "são entes autônomos.",
+   "B": "são Municípios especiais.",
+   "C": "são hoje quatro, todos na região Norte.",
+   "D": "integram a União.",
+   "E": "integram os Estados vizinhos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 18, § 2º.\n\n- **A:** **Não** são entes.\n- **B:** Integram a **União**.\n- **C:** **Não** existe nenhum hoje.\n- **E:** Integram a **União**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0019",
+  "topico": "PEDCO-07",
+  "enunciado": "Uma lei estadual cria novo crime de trânsito. Ela é",
+  "alternativas": {
+   "A": "constitucional, se aprovada por plebiscito.",
+   "B": "constitucional, se não houver lei federal sobre o tema no momento.",
+   "C": "constitucional, pois trânsito é matéria concorrente.",
+   "D": "inconstitucional, pois é tema municipal.",
+   "E": "inconstitucional, pois penal e trânsito são da União."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 22, I e XI.\n\n- **A:** **Não** resolve.\n- **B:** A competência plena é só no **art. 24**.\n- **C:** É **privativa** da União.\n- **D:** É da **União**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0020",
+  "topico": "PEDCO-07",
+  "enunciado": "A União pode autorizar os Estados a legislar sobre questões específicas das matérias de sua competência privativa por meio de",
+  "alternativas": {
+   "A": "convênio assinado entre o Presidente e o Governador.",
+   "B": "lei complementar.",
+   "C": "resolução do Senado.",
+   "D": "medida provisória.",
+   "E": "decreto."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 22, parágrafo único.\n\n- **A:** Exige **lei complementar**.\n- **C:** Exige **lei complementar**.\n- **D:** Exige **lei complementar**.\n- **E:** Exige **lei complementar**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0021",
+  "topico": "PEDCO-07",
+  "enunciado": "Compete à União, aos Estados e ao Distrito Federal legislar **concorrentemente** sobre",
+  "alternativas": {
+   "A": "direito penitenciário.",
+   "B": "direito do trabalho.",
+   "C": "direito civil.",
+   "D": "direito penal.",
+   "E": "desapropriação por utilidade pública."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 24, I.\n\n- **B:** É **privativo** da União.\n- **C:** É **privativo** da União.\n- **D:** É **privativo** da União.\n- **E:** É **privativa** da União.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0022",
+  "topico": "PEDCO-07",
+  "enunciado": "Na legislação concorrente, a competência da União limita-se a estabelecer",
+  "alternativas": {
+   "A": "normas municipais.",
+   "B": "normas gerais.",
+   "C": "todas as normas.",
+   "D": "normas válidas só para o Distrito Federal.",
+   "E": "normas específicas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 24, § 1º.\n\n- **A:** São do **Município**.\n- **C:** Há **limite**.\n- **D:** São **nacionais**.\n- **E:** São dos **Estados**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0023",
+  "topico": "PEDCO-07",
+  "enunciado": "Quatro Municípios querem unir-se em um só. O ato final que cria o novo Município é",
+  "alternativas": {
+   "A": "lei federal ordinária aprovada pelo Congresso Nacional.",
+   "B": "decreto do Governador.",
+   "C": "lei orgânica conjunta.",
+   "D": "lei estadual.",
+   "E": "lei complementar federal."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 18, § 4º.\n\n- **A:** É lei **estadual**.\n- **B:** Exige **lei**.\n- **C:** É lei **estadual**.\n- **E:** Ela define o **período**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0024",
+  "topico": "PEDCO-07",
+  "enunciado": "Dois Estados querem fundir-se em um só. Além do plebiscito, é necessária",
+  "alternativas": {
+   "A": "lei estadual dos dois Estados.",
+   "B": "resolução do Senado, aprovada por dois terços dos senadores.",
+   "C": "decisão do Supremo Tribunal Federal.",
+   "D": "medida provisória.",
+   "E": "lei complementar do Congresso Nacional."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 18, § 3º.\n\n- **A:** É do **Congresso**.\n- **B:** Exige **lei complementar**.\n- **C:** **Não** é exigida.\n- **D:** Exige **lei complementar**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0025",
+  "topico": "PEDCO-07",
+  "enunciado": "Um rio nasce em Pernambuco e corre até a Paraíba. Ele é bem",
+  "alternativas": {
+   "A": "da Paraíba, onde termina.",
+   "B": "de Pernambuco, onde nasce.",
+   "C": "da União.",
+   "D": "comum aos dois Estados, em partes iguais.",
+   "E": "dos Municípios por onde passa."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Banha mais de um Estado: art. 20, III.\n\n- **A:** Atravessa **dois** Estados.\n- **B:** Atravessa **dois** Estados.\n- **D:** É da **União**.\n- **E:** É da **União**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0026",
+  "topico": "PEDCO-07",
+  "enunciado": "A prefeitura quer subvencionar a construção de um templo religioso. A Constituição",
+  "alternativas": {
+   "A": "só veda à União.",
+   "B": "permite, se houver lei municipal específica aprovada por dois terços.",
+   "C": "obriga a subvencionar todas.",
+   "D": "permite, se for da religião da maioria.",
+   "E": "veda, em regra."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 19, I: ressalva a colaboração de interesse público.\n\n- **A:** Alcança **todos** os entes.\n- **B:** A vedação é **constitucional**.\n- **C:** É **vedado**.\n- **D:** O Estado é **laico**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0027",
+  "topico": "PEDCO-07",
+  "enunciado": "Um concurso municipal exige que o candidato tenha nascido no próprio Município. A exigência é",
+  "alternativas": {
+   "A": "constitucional, por ser interesse local.",
+   "B": "inconstitucional, por criar distinção entre brasileiros.",
+   "C": "constitucional, se houver candidatos suficientes na cidade.",
+   "D": "constitucional, se prevista na lei orgânica.",
+   "E": "inconstitucional, pois Município não faz concurso."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 19, III.\n\n- **A:** Viola a **igualdade**.\n- **C:** Viola a **igualdade**.\n- **D:** Viola a **Constituição**.\n- **E:** **Faz**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0028",
+  "topico": "PEDCO-07",
+  "enunciado": "A União planeja ações permanentes contra secas e inundações. Essa competência é",
+  "alternativas": {
+   "A": "dos Municípios, por ser interesse local.",
+   "B": "privativa dos Estados.",
+   "C": "inexistente na Constituição, que não trata de desastres.",
+   "D": "exclusiva da União.",
+   "E": "do Exército, por norma da Constituição."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 21, XVIII: defesa contra calamidades públicas.\n\n- **A:** O texto a dá à **União**.\n- **B:** O texto a dá à **União**.\n- **C:** **Está** no art. 21.\n- **E:** O texto a dá à **União**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0029",
+  "topico": "PEDCO-07",
+  "enunciado": "O corpo de bombeiros militar do **Distrito Federal** é organizado e mantido",
+  "alternativas": {
+   "A": "pela União.",
+   "B": "pelo Estado de Goiás.",
+   "C": "pelo Exército.",
+   "D": "pelos Municípios do entorno de Brasília.",
+   "E": "pelo próprio Distrito Federal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 21, XIV.\n\n- **B:** É pela **União**.\n- **C:** É **reserva** dele, mas mantido pela União.\n- **D:** É pela **União**.\n- **E:** É pela **União**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0030",
+  "topico": "PEDCO-07",
+  "enunciado": "Relacione as competências aos tipos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Exclusiva da União\n\n2. Comum\n\n3. Concorrente\n\n( ) Legislar sobre direito tributário e financeiro.\n\n( ) Decretar o estado de sítio.\n\n( ) Preservar as florestas, a fauna e a flora.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A comum é de **fazer** (art. 23); a concorrente, de **legislar** (art. 24).",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0031",
+  "topico": "PEDCO-07",
+  "enunciado": "As regiões metropolitanas são instituídas",
+  "alternativas": {
+   "A": "pela União, por decreto.",
+   "B": "pelos Estados, por decreto do Governador.",
+   "C": "pelos Estados, por lei complementar.",
+   "D": "pela União, por lei ordinária aprovada no Senado.",
+   "E": "pelos Municípios, por consórcio."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 25, § 3º.\n\n- **A:** É dos **Estados**.\n- **B:** Exige **lei complementar**.\n- **D:** É dos **Estados**.\n- **E:** É dos **Estados**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0032",
+  "topico": "PEDCO-07",
+  "enunciado": "Um Estado fez lei plena sobre pesca em 2020, por falta de lei federal. Em 2024, a União editou normas gerais contrárias. Em 2026, a lei federal foi revogada. A lei estadual",
+  "alternativas": {
+   "A": "precisa ser votada de novo para existir.",
+   "B": "volta a produzir efeitos.",
+   "C": "nunca valeu, pois só a União legisla sobre pesca.",
+   "D": "continua sem efeito, pois foi revogada em 2024.",
+   "E": "passa a valer em todo o País."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Estava só suspensa, e não revogada.\n\n- **A:** Ela **existe**.\n- **C:** É **concorrente**.\n- **D:** Houve **suspensão**.\n- **E:** É só do **Estado**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0033",
+  "topico": "PEDCO-07",
+  "enunciado": "Um Município, sem lei federal sobre certo assunto do art. 24, faz lei com base na competência plena. O erro está em que",
+  "alternativas": {
+   "A": "a competência plena é dos Estados e do Distrito Federal.",
+   "B": "a competência plena é só da União.",
+   "C": "o assunto deveria ser tratado por decreto.",
+   "D": "o Município está expressamente citado no caput do art. 24.",
+   "E": "não existe competência plena."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O Município suplementa, no que couber.\n\n- **B:** Ela faz normas **gerais**.\n- **C:** Não é o **erro**.\n- **D:** Ele **não** está.\n- **E:** **Existe**, no § 3º.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0034",
+  "topico": "PEDCO-07",
+  "enunciado": "O Município fixa por lei o horário de funcionamento das farmácias. Conforme súmula vinculante, a lei é",
+  "alternativas": {
+   "A": "válida só se a União autorizar em lei complementar.",
+   "B": "inválida, pois é matéria dos Estados.",
+   "C": "válida, por ser assunto de interesse local.",
+   "D": "inválida, pois comércio é da União.",
+   "E": "válida só para o comércio atacadista."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Súmula Vinculante 38 e art. 30, I.\n\n- **A:** **Não** depende.\n- **B:** É **local**.\n- **D:** O **horário** é local.\n- **E:** **Não** há essa restrição.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0035",
+  "topico": "PEDCO-07",
+  "enunciado": "A União quer intervir em um **Município** do interior de Pernambuco. Ela",
+  "alternativas": {
+   "A": "pode, com autorização da Câmara Municipal por dois terços.",
+   "B": "pode, em qualquer caso de má gestão.",
+   "C": "pode, se o Prefeito concordar.",
+   "D": "não pode, pois não existe intervenção em Municípios.",
+   "E": "não pode, pois quem intervém é o Estado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A União só intervém em Município de Território.\n\n- **A:** **Não** é o critério.\n- **B:** **Não** é o critério.\n- **C:** **Não** é o critério.\n- **D:** O **Estado** pode intervir.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0036",
+  "topico": "PEDCO-07",
+  "enunciado": "Um Governador impede o funcionamento do Tribunal de Justiça. Para garantir o livre exercício do **Judiciário**, a intervenção federal depende de",
+  "alternativas": {
+   "A": "autorização prévia da Assembleia Legislativa.",
+   "B": "pedido do Ministério da Justiça.",
+   "C": "solicitação do Prefeito da capital.",
+   "D": "requisição do Supremo Tribunal Federal.",
+   "E": "plebiscito no Estado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 36, I.\n\n- **A:** É do **STF**.\n- **B:** É do **STF**.\n- **C:** É do **STF**.\n- **E:** É do **STF**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0037",
+  "topico": "PEDCO-07",
+  "enunciado": "O decreto de intervenção federal deve ser submetido ao Congresso Nacional no prazo de",
+  "alternativas": {
+   "A": "dez dias.",
+   "B": "cinco dias.",
+   "C": "trinta dias, prorrogáveis uma vez.",
+   "D": "quarenta e oito horas.",
+   "E": "vinte e quatro horas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 36, § 1º.\n\n- **A:** São **24 horas**.\n- **B:** São **24 horas**.\n- **C:** São **24 horas**.\n- **D:** São **24**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0038",
+  "topico": "PEDCO-07",
+  "enunciado": "Assinale a alternativa correta sobre a organização do Estado.",
+  "alternativas": {
+   "A": "Compete aos Estados legislar sobre águas, energia e telecomunicações, de forma privativa.",
+   "B": "O Município pode criar seu próprio Poder Judiciário.",
+   "C": "É vedado aos entes recusar fé aos documentos públicos.",
+   "D": "A competência residual pertence à União.",
+   "E": "A lei orgânica municipal é votada em turno único."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 19, II.\n\n- **A:** É da **União**.\n- **B:** **Não** tem.\n- **D:** É dos **Estados**.\n- **E:** São **dois** turnos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0039",
+  "topico": "PEDCO-07",
+  "enunciado": "Um Estado edita norma **geral** sobre inatividade dos bombeiros militares de todo o País. A norma é inconstitucional porque",
+  "alternativas": {
+   "A": "o tema é de interesse local dos Municípios.",
+   "B": "bombeiro militar não tem inatividade.",
+   "C": "a competência é concorrente, e o Estado deveria esperar a União.",
+   "D": "normas gerais sobre o tema são privativas da União.",
+   "E": "só decreto do Exército poderia tratar disso."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 22, XXI.\n\n- **A:** É da **União**.\n- **B:** **Tem**.\n- **C:** É **privativa**.\n- **E:** É por **lei** federal.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-07-0040",
+  "topico": "PEDCO-07",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. As terras tradicionalmente ocupadas pelos índios são bens da União.\n\nII. Os Estados podem explorar os serviços locais de gás canalizado, diretamente ou por concessão.\n\nIII. O Distrito Federal elege prefeitos para suas regiões.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O DF **não** pode ser dividido em Municípios: não há prefeitos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

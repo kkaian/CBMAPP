@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEDCO-14-0013",
+  "topico": "PEDCO-14",
+  "enunciado": "O estado de defesa é decretado",
+  "alternativas": {
+   "A": "pelo Ministro da Defesa.",
+   "B": "pelo Supremo Tribunal Federal.",
+   "C": "pelo Congresso Nacional.",
+   "D": "pelo Governador.",
+   "E": "pelo Presidente da República."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 136.\n\n- **A:** É do **Presidente**.\n- **B:** É do **Presidente**.\n- **C:** Ele **aprova** depois.\n- **D:** É do **Presidente**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0014",
+  "topico": "PEDCO-14",
+  "enunciado": "As Forças Armadas estão sob a autoridade suprema",
+  "alternativas": {
+   "A": "do Presidente da República.",
+   "B": "do Supremo Tribunal Federal.",
+   "C": "do Comandante mais antigo.",
+   "D": "do Ministro da Defesa.",
+   "E": "do Congresso Nacional."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 142.\n\n- **B:** É do **Presidente**.\n- **C:** É do **Presidente**.\n- **D:** É **subordinado**.\n- **E:** É do **Presidente**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0015",
+  "topico": "PEDCO-14",
+  "enunciado": "O serviço militar é, nos termos da lei,",
+  "alternativas": {
+   "A": "obrigatório para mulheres em tempo de paz.",
+   "B": "obrigatório.",
+   "C": "facultativo.",
+   "D": "exclusivo de voluntários.",
+   "E": "proibido a menores de 21 anos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 143.\n\n- **A:** Elas são **isentas**.\n- **C:** É **obrigatório**.\n- **D:** É **obrigatório**.\n- **E:** **Não** é a regra.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0016",
+  "topico": "PEDCO-14",
+  "enunciado": "A polícia ostensiva e a preservação da ordem pública cabem",
+  "alternativas": {
+   "A": "às polícias penais.",
+   "B": "aos bombeiros militares.",
+   "C": "às Forças Armadas.",
+   "D": "às polícias militares.",
+   "E": "às polícias civis."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 144, § 5º.\n\n- **A:** Cuidam dos **estabelecimentos penais**.\n- **B:** Executam **defesa civil**.\n- **C:** **Não** são órgão do art. 144.\n- **E:** Fazem polícia **judiciária**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0017",
+  "topico": "PEDCO-14",
+  "enunciado": "Os estabelecimentos penais têm a segurança a cargo",
+  "alternativas": {
+   "A": "dos bombeiros.",
+   "B": "da guarda municipal.",
+   "C": "da polícia rodoviária federal.",
+   "D": "das polícias penais.",
+   "E": "do Ministério Público."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 144, § 5º-A.\n\n- **A:** **Não** é a função.\n- **B:** **Não** é a função.\n- **C:** **Não** é a função.\n- **E:** **Fiscaliza**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0018",
+  "topico": "PEDCO-14",
+  "enunciado": "Antes de decretar o estado de defesa ou solicitar o de sítio, o Presidente deve ouvir",
+  "alternativas": {
+   "A": "a Ordem dos Advogados do Brasil.",
+   "B": "o Tribunal de Contas da União.",
+   "C": "os Governadores de todos os Estados e do Distrito Federal.",
+   "D": "o Supremo Tribunal Federal.",
+   "E": "o Conselho da República e o de Defesa Nacional."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Arts. 136 e 137.\n\n- **A:** São os dois **Conselhos**.\n- **B:** São os dois **Conselhos**.\n- **C:** São os dois **Conselhos**.\n- **D:** São os dois **Conselhos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0019",
+  "topico": "PEDCO-14",
+  "enunciado": "O estado de **sítio**, diferentemente do de defesa, exige do Congresso Nacional",
+  "alternativas": {
+   "A": "autorização prévia.",
+   "B": "autorização só do Senado.",
+   "C": "nenhuma participação.",
+   "D": "aprovação posterior.",
+   "E": "consulta à população por plebiscito em até dez dias."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** No de defesa, a aprovação é posterior.\n\n- **B:** É do **Congresso**.\n- **C:** Exige **autorização**.\n- **D:** Isso é no estado de **defesa**.\n- **E:** **Não** há.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0020",
+  "topico": "PEDCO-14",
+  "enunciado": "O estado de defesa durou trinta dias e as razões persistem. Ele pode ser prorrogado",
+  "alternativas": {
+   "A": "nenhuma vez.",
+   "B": "uma vez, por igual período.",
+   "C": "várias vezes, por trinta dias cada.",
+   "D": "por tempo indeterminado.",
+   "E": "uma vez, por noventa dias."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 136, § 2º.\n\n- **A:** Cabe **uma**.\n- **C:** Isso é o de **sítio**, no caso I.\n- **D:** É **uma** vez.\n- **E:** É **igual** período.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0021",
+  "topico": "PEDCO-14",
+  "enunciado": "Decretado o estado de defesa, o ato deve ser submetido ao Congresso em",
+  "alternativas": {
+   "A": "trinta dias.",
+   "B": "vinte e quatro horas.",
+   "C": "dez dias.",
+   "D": "cinco dias.",
+   "E": "quarenta e oito horas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 136, § 4º.\n\n- **A:** São **24 horas**.\n- **C:** É o prazo para o Congresso **apreciar**.\n- **D:** É o prazo da **convocação** no recesso.\n- **E:** São **24**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0022",
+  "topico": "PEDCO-14",
+  "enunciado": "O Congresso Nacional **rejeita** o decreto de estado de defesa. A consequência é",
+  "alternativas": {
+   "A": "a perda do cargo pelo Presidente da República.",
+   "B": "a transformação em estado de sítio.",
+   "C": "sua continuidade até o fim do prazo.",
+   "D": "a nova votação em dez dias.",
+   "E": "sua cessação imediata."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 136, § 7º.\n\n- **A:** **Não** há essa previsão.\n- **B:** Exige outro **procedimento**.\n- **C:** Cessa **na hora**.\n- **D:** Cessa **na hora**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0023",
+  "topico": "PEDCO-14",
+  "enunciado": "No estado de defesa, podem ser restringidos os direitos de",
+  "alternativas": {
+   "A": "crença e culto religioso.",
+   "B": "defesa e contraditório nos processos em curso.",
+   "C": "reunião e sigilo de correspondência.",
+   "D": "voto e propriedade.",
+   "E": "vida e integridade física."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 136, § 1º, I.\n\n- **A:** **Não** estão na lista.\n- **B:** **Não** estão na lista.\n- **D:** **Não** estão na lista.\n- **E:** **Nunca**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0024",
+  "topico": "PEDCO-14",
+  "enunciado": "Uma guerra é declarada. O estado de sítio, nesse caso, pode durar",
+  "alternativas": {
+   "A": "todo o tempo da guerra.",
+   "B": "até um ano, prorrogável uma vez.",
+   "C": "até a próxima eleição.",
+   "D": "até trinta dias.",
+   "E": "até sessenta dias."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 138, § 1º.\n\n- **B:** Dura **enquanto** houver guerra.\n- **C:** Dura **enquanto** houver guerra.\n- **D:** Isso é no caso de **comoção**.\n- **E:** Dura **enquanto** houver guerra.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0025",
+  "topico": "PEDCO-14",
+  "enunciado": "Um jovem alega convicção religiosa para não prestar atividades militares, em tempo de paz. As Forças Armadas devem",
+  "alternativas": {
+   "A": "cassar seu título de eleitor.",
+   "B": "prendê-lo por insubmissão.",
+   "C": "dispensá-lo de qualquer encargo.",
+   "D": "atribuir-lhe serviço alternativo.",
+   "E": "obrigá-lo ao serviço comum, sem alternativa possível."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 143, § 1º.\n\n- **A:** **Não** é o caso.\n- **B:** A escusa é **admitida**.\n- **C:** Há serviço **alternativo**.\n- **E:** Há serviço **alternativo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0026",
+  "topico": "PEDCO-14",
+  "enunciado": "A apuração de um homicídio comum em Caruaru cabe",
+  "alternativas": {
+   "A": "à polícia militar.",
+   "B": "à polícia federal.",
+   "C": "à guarda municipal da cidade.",
+   "D": "à polícia civil.",
+   "E": "ao corpo de bombeiros militar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 144, § 4º.\n\n- **A:** Faz polícia **ostensiva**.\n- **B:** Só crimes da competência **federal**.\n- **C:** Protege bens do **Município**.\n- **E:** **Não** investiga crimes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0027",
+  "topico": "PEDCO-14",
+  "enunciado": "A prevenção e a repressão ao tráfico internacional de drogas são atribuições",
+  "alternativas": {
+   "A": "do corpo de bombeiros.",
+   "B": "da guarda municipal.",
+   "C": "da polícia federal.",
+   "D": "da polícia civil, com exclusividade.",
+   "E": "do Superior Tribunal Militar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 144, § 1º, II.\n\n- **A:** **Não** é a função.\n- **B:** **Não** é a função.\n- **D:** Ela atua também, mas o texto cita a **federal**.\n- **E:** É do **Judiciário**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0028",
+  "topico": "PEDCO-14",
+  "enunciado": "Os Municípios podem constituir guardas municipais destinadas à proteção de seus",
+  "alternativas": {
+   "A": "bens, serviços e instalações.",
+   "B": "presos e presídios.",
+   "C": "aeroportos e fronteiras.",
+   "D": "quartéis e arsenais militares.",
+   "E": "rios e portos federais."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 144, § 8º.\n\n- **B:** É das polícias **penais**.\n- **C:** É da polícia **federal**.\n- **D:** **Não** é a função.\n- **E:** É da polícia **federal**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0029",
+  "topico": "PEDCO-14",
+  "enunciado": "O destino das Forças Armadas inclui a defesa da Pátria, a garantia dos poderes constitucionais e, por iniciativa de qualquer destes,",
+  "alternativas": {
+   "A": "da religião oficial.",
+   "B": "das fronteiras de países vizinhos em conflito.",
+   "C": "da economia nacional.",
+   "D": "do governo eleito.",
+   "E": "da lei e da ordem."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 142, caput.\n\n- **A:** O Estado é **laico**.\n- **B:** **Não** é o texto.\n- **C:** **Não** é o texto.\n- **D:** **Não** é o texto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0030",
+  "topico": "PEDCO-14",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O estado de defesa atinge locais restritos e determinados.\n\n( ) No estado de defesa, o preso pode ficar incomunicável por dez dias.\n\n( ) A segurança pública é dever do Estado, direito e responsabilidade de todos.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A incomunicabilidade é **vedada** (art. 136, § 3º, IV).",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0031",
+  "topico": "PEDCO-14",
+  "enunciado": "Uma inundação de grandes proporções abala a ordem pública em três Municípios. A União ocupa temporariamente um serviço público local, no estado de defesa. Os danos serão pagos",
+  "alternativas": {
+   "A": "pelo Estado.",
+   "B": "pela União.",
+   "C": "por ninguém, por ser calamidade.",
+   "D": "pelos moradores beneficiados, por meio de taxa.",
+   "E": "pelo Município."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 136, § 1º, II.\n\n- **A:** Responde a **União**.\n- **C:** Responde a **União**.\n- **D:** Responde a **União**.\n- **E:** Responde a **União**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0032",
+  "topico": "PEDCO-14",
+  "enunciado": "O estado de defesa não resolveu a crise. O Presidente pode, então,",
+  "alternativas": {
+   "A": "solicitar autorização para decretar o estado de sítio.",
+   "B": "emendar a Constituição por decreto.",
+   "C": "fechar o Congresso Nacional.",
+   "D": "prorrogar o estado de defesa sem limite de vezes.",
+   "E": "decretar o estado de sítio e avisar o Congresso em dez dias."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ineficácia do estado de defesa: art. 137, I.\n\n- **B:** É **vedado**.\n- **C:** Ele deve **funcionar**.\n- **D:** Só **uma** vez.\n- **E:** A autorização é **prévia**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0033",
+  "topico": "PEDCO-14",
+  "enunciado": "No estado de defesa, a autoridade executora prende alguém por crime contra o Estado e o mantém preso por **quinze** dias, sem decisão judicial. A prisão é",
+  "alternativas": {
+   "A": "ilegal, pois não se pode prender ninguém nesse período.",
+   "B": "ilegal, pois passou de dez dias.",
+   "C": "legal, pois vale até trinta dias.",
+   "D": "legal, pois o estado de defesa suspende as garantias.",
+   "E": "legal, se comunicada ao comandante da região."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 136, § 3º, III.\n\n- **A:** **Pode**, com limites.\n- **C:** O limite é **dez**.\n- **D:** Há **limites**.\n- **E:** Deve ir ao **juiz**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0034",
+  "topico": "PEDCO-14",
+  "enunciado": "No estado de sítio por **comoção grave**, é medida permitida contra as pessoas",
+  "alternativas": {
+   "A": "a detenção em presídio comum, junto com condenados.",
+   "B": "a pena de banimento.",
+   "C": "a suspensão do direito de voto por dez anos.",
+   "D": "o fechamento do Congresso.",
+   "E": "a obrigação de permanência em localidade determinada."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 139, I.\n\n- **A:** Em edifício **não** destinado a eles.\n- **B:** É **vedada** sempre.\n- **C:** **Não** está na lista.\n- **D:** Ele deve **funcionar**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0035",
+  "topico": "PEDCO-14",
+  "enunciado": "Durante o estado de sítio, a imprensa quer divulgar um pronunciamento de senador feito no plenário. A divulgação",
+  "alternativas": {
+   "A": "depende de autorização do Presidente da República.",
+   "B": "depende do comandante militar.",
+   "C": "é possível, desde que liberada pela Mesa da Casa.",
+   "D": "é proibida em qualquer caso.",
+   "E": "é livre, pois a imprensa não sofre restrição no estado de sítio."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 139, parágrafo único.\n\n- **A:** É da **Mesa**.\n- **B:** É da **Mesa**.\n- **D:** Há a **ressalva**.\n- **E:** **Pode** sofrer.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0036",
+  "topico": "PEDCO-14",
+  "enunciado": "Um crime foi praticado contra bens de uma **empresa pública federal**. A apuração cabe",
+  "alternativas": {
+   "A": "à polícia militar.",
+   "B": "ao Tribunal de Contas da União, por haver dinheiro público.",
+   "C": "à polícia civil do Estado.",
+   "D": "à polícia federal.",
+   "E": "à segurança da própria empresa."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 144, § 1º, I.\n\n- **A:** **Não** apura crimes comuns.\n- **B:** **Não** investiga crimes.\n- **C:** O interesse é da **União**.\n- **E:** **Não** tem essa função.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0037",
+  "topico": "PEDCO-14",
+  "enunciado": "O Congresso está em **recesso** quando é decretado o estado de defesa. Ele será",
+  "alternativas": {
+   "A": "convocado extraordinariamente em cinco dias.",
+   "B": "dispensado de apreciar o decreto.",
+   "C": "convocado em trinta dias.",
+   "D": "substituído pelo Supremo Tribunal Federal.",
+   "E": "substituído pelas Mesas, que decidem por maioria simples."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 136, § 5º.\n\n- **B:** Deve **apreciar**.\n- **C:** São **cinco**.\n- **D:** **Não** há essa previsão.\n- **E:** O **Congresso** decide.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0038",
+  "topico": "PEDCO-14",
+  "enunciado": "Um candidato afirma que o bombeiro militar integra a segurança pública, mas não tem função policial. A afirmação está",
+  "alternativas": {
+   "A": "errada, pois bombeiro faz polícia judiciária militar e civil.",
+   "B": "correta só no Distrito Federal.",
+   "C": "errada, pois bombeiro não está no art. 144.",
+   "D": "errada, pois bombeiro faz polícia ostensiva.",
+   "E": "correta, pois a Constituição lhe atribui a defesa civil."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 144, V e § 5º.\n\n- **A:** **Não** é a função constitucional.\n- **B:** Vale para **todos** os Estados.\n- **C:** **Está**, no inciso V.\n- **D:** É da **PM**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0039",
+  "topico": "PEDCO-14",
+  "enunciado": "Assinale a alternativa correta sobre a defesa do Estado.",
+  "alternativas": {
+   "A": "O estado de defesa pode ser decretado em caso de declaração de guerra.",
+   "B": "O Congresso Nacional continua funcionando durante o estado de defesa.",
+   "C": "As Forças Armadas são instituições estaduais permanentes.",
+   "D": "O decreto do estado de defesa é aprovado por dois terços dos membros.",
+   "E": "Os eclesiásticos são obrigados ao serviço militar em tempo de paz."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 136, § 6º.\n\n- **A:** É caso de **sítio**.\n- **C:** São **nacionais**.\n- **D:** É maioria **absoluta**.\n- **E:** São **isentos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-14-0040",
+  "topico": "PEDCO-14",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A prisão feita no estado de defesa deve ser comunicada imediatamente ao juiz competente.\n\nII. No estado de sítio por comoção grave, admite-se a busca e apreensão em domicílio.\n\nIII. As polícias civis apuram as infrações penais militares.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A apuração das infrações **militares** é ressalvada (art. 144, § 4º).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

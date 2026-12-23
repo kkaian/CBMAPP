@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEDCO-17-0013",
+  "topico": "PEDCO-17",
+  "enunciado": "O Estatuto da Juventude é a Lei",
+  "alternativas": {
+   "A": "8.069/1990.",
+   "B": "12.852/2013.",
+   "C": "9.099/1995.",
+   "D": "11.340/2006.",
+   "E": "10.741/2003."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Criou também o Sinajuve.\n\n- **A:** É o **ECA**.\n- **C:** É a dos **Juizados** Especiais.\n- **D:** É a **Maria da Penha**.\n- **E:** É a da **Pessoa Idosa**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0014",
+  "topico": "PEDCO-17",
+  "enunciado": "A meia-entrada corresponde ao pagamento de",
+  "alternativas": {
+   "A": "metade do preço cobrado do público em geral.",
+   "B": "um quarto do preço.",
+   "C": "um terço do preço.",
+   "D": "preço simbólico definido pelo artista.",
+   "E": "40% do preço."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 23.\n\n- **B:** É **metade**.\n- **C:** É **metade**.\n- **D:** É **metade**.\n- **E:** 40% é o limite de **ingressos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0015",
+  "topico": "PEDCO-17",
+  "enunciado": "A Carteira de Identificação Estudantil tem a sigla",
+  "alternativas": {
+   "A": "CIN.",
+   "B": "CNH.",
+   "C": "CPF.",
+   "D": "CTPS.",
+   "E": "CIE."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Comprova a condição de estudante.\n\n- **A:** É a de **identidade**.\n- **B:** É a de **motorista**.\n- **C:** É de **contribuinte**.\n- **D:** É a de **trabalho**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0016",
+  "topico": "PEDCO-17",
+  "enunciado": "O Sinajuve é o Sistema Nacional de",
+  "alternativas": {
+   "A": "Justiça.",
+   "B": "Jurisdição Especial.",
+   "C": "Jogos Estudantis.",
+   "D": "Juventude.",
+   "E": "Jornadas Universitárias."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Instituído pela Lei 12.852/2013.\n\n- **A:** **Não** é a sigla.\n- **B:** **Não** é a sigla.\n- **C:** **Não** é a sigla.\n- **E:** **Não** é a sigla.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0017",
+  "topico": "PEDCO-17",
+  "enunciado": "Uma pessoa de **28** anos, para o Estatuto da Juventude, é",
+  "alternativas": {
+   "A": "adolescente.",
+   "B": "jovem só se for estudante.",
+   "C": "idosa.",
+   "D": "jovem.",
+   "E": "adulta sem proteção da lei."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** De 15 a 29 anos.\n\n- **A:** É de **12 a 18**.\n- **B:** O critério é a **idade**.\n- **C:** É a partir de **60**.\n- **E:** Está na **faixa**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0018",
+  "topico": "PEDCO-17",
+  "enunciado": "O jovem tem direito à participação social e política,",
+  "alternativas": {
+   "A": "direta e por meio de representantes.",
+   "B": "apenas por meio dos pais.",
+   "C": "somente depois dos 21 anos.",
+   "D": "só em partidos políticos registrados no TSE.",
+   "E": "apenas pelo voto obrigatório."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 2º, II.\n\n- **B:** É **própria**.\n- **C:** Vale para o **jovem**.\n- **D:** É mais **ampla**.\n- **E:** É mais **ampla**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0019",
+  "topico": "PEDCO-17",
+  "enunciado": "Um rapaz de **14** anos quer invocar o Estatuto da Juventude. A lei",
+  "alternativas": {
+   "A": "aplica-se com autorização dos pais.",
+   "B": "aplica-se integralmente.",
+   "C": "aplica-se só em eventos culturais.",
+   "D": "aplica-se, se ele trabalhar como aprendiz.",
+   "E": "não se aplica a ele, que é protegido pelo ECA."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A faixa começa em 15 anos.\n\n- **A:** Começa em **15**.\n- **B:** Começa em **15**.\n- **C:** Começa em **15**.\n- **D:** Começa em **15**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0020",
+  "topico": "PEDCO-17",
+  "enunciado": "Um evento põe à venda 5.000 ingressos. O limite de meia-entrada previsto na lei é de",
+  "alternativas": {
+   "A": "1.000 ingressos.",
+   "B": "2.000 ingressos.",
+   "C": "3.000 ingressos.",
+   "D": "1.500 ingressos.",
+   "E": "2.500 ingressos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 40% do total.\n\n- **A:** Usou **20%**.\n- **C:** Usou **60%**.\n- **D:** Usou **30%**.\n- **E:** Usou **50%**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0021",
+  "topico": "PEDCO-17",
+  "enunciado": "Uma jovem de baixa renda quer viajar de ônibus **interestadual**, e as duas vagas gratuitas estão ocupadas. Ela pode",
+  "alternativas": {
+   "A": "pedir vaga com desconto mínimo de 50%.",
+   "B": "viajar de graça em pé.",
+   "C": "obter 30% de desconto.",
+   "D": "exigir nova vaga gratuita.",
+   "E": "pagar metade em ônibus urbano, pela mesma regra."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Duas vagas, depois de esgotadas as gratuitas.\n\n- **B:** **Não** há essa previsão.\n- **C:** É no mínimo **50%**.\n- **D:** São só **duas**.\n- **E:** A regra é do **interestadual**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0022",
+  "topico": "PEDCO-17",
+  "enunciado": "A carteira de estudante emitida em agosto de 2025 vale até",
+  "alternativas": {
+   "A": "31 de março de 2027.",
+   "B": "agosto de 2026.",
+   "C": "31 de março de 2026.",
+   "D": "31 de dezembro de 2025.",
+   "E": "30 de junho de 2026."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ano seguinte ao da emissão.\n\n- **A:** É o ano **seguinte** ao da emissão.\n- **B:** Vai até **31 de março**.\n- **D:** Vai até **março** do ano seguinte.\n- **E:** Vai até **31 de março**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0023",
+  "topico": "PEDCO-17",
+  "enunciado": "Uma família está no CadÚnico, com renda mensal de **três** salários mínimos. Para a meia-entrada, o jovem dela é",
+  "alternativas": {
+   "A": "excluído, pois o limite é de um salário mínimo.",
+   "B": "considerado de baixa renda, até os 24 anos.",
+   "C": "considerado de baixa renda, se tiver mais de três irmãos.",
+   "D": "considerado de baixa renda, por estar no cadastro.",
+   "E": "excluído do critério de baixa renda."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O limite é de dois salários mínimos.\n\n- **A:** São **dois**.\n- **B:** **Não** é critério.\n- **C:** **Não** é critério.\n- **D:** Falta a **renda**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0024",
+  "topico": "PEDCO-17",
+  "enunciado": "A emissão da Carteira de Identificação Estudantil para estudantes comprovadamente de baixa renda é",
+  "alternativas": {
+   "A": "paga pelo Município onde o estudante mora.",
+   "B": "paga pela metade.",
+   "C": "vedada a maiores de 18 anos.",
+   "D": "gratuita.",
+   "E": "proibida."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Custo coberto pelas entidades emissoras.\n\n- **A:** É **gratuita** ao estudante.\n- **B:** É **gratuita**.\n- **C:** **Não** há essa restrição.\n- **E:** É **assegurada**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0025",
+  "topico": "PEDCO-17",
+  "enunciado": "O direito do jovem à **mobilidade** está ligado, no Estatuto, ao direito",
+  "alternativas": {
+   "A": "à propriedade rural.",
+   "B": "ao território.",
+   "C": "à herança.",
+   "D": "à aposentadoria especial.",
+   "E": "ao sigilo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Direito ao território e à mobilidade.\n\n- **A:** **Não** é do Estatuto.\n- **C:** **Não** é do Estatuto.\n- **D:** **Não** é do Estatuto.\n- **E:** **Não** é do Estatuto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0026",
+  "topico": "PEDCO-17",
+  "enunciado": "É diretriz da política de juventude",
+  "alternativas": {
+   "A": "a separação entre as áreas do governo.",
+   "B": "a intersetorialidade das políticas.",
+   "C": "a cooperação só com a Europa.",
+   "D": "a exclusão dos jovens da avaliação das políticas públicas.",
+   "E": "a prioridade a jovens de renda alta."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 3º: saúde, educação, trabalho etc. em conjunto.\n\n- **A:** É **integração**.\n- **C:** Cita **América Latina** e África.\n- **D:** Eles **participam**.\n- **E:** **Não** é diretriz.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0027",
+  "topico": "PEDCO-17",
+  "enunciado": "Compete à **União**, na política de juventude,",
+  "alternativas": {
+   "A": "convocar só as conferências municipais.",
+   "B": "elaborar os planos municipais.",
+   "C": "coordenar e manter o Sinajuve.",
+   "D": "fiscalizar a venda de ingressos em cinemas da cidade.",
+   "E": "eleger os conselheiros tutelares."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 41.\n\n- **A:** É do **Município**.\n- **B:** É do **Município**.\n- **D:** **Não** é a competência citada.\n- **E:** É da **população** local.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0028",
+  "topico": "PEDCO-17",
+  "enunciado": "Na política de juventude, compete aos **Municípios**",
+  "alternativas": {
+   "A": "elaborar o plano municipal de juventude.",
+   "B": "legislar sobre o serviço militar dos jovens.",
+   "C": "coordenar o sistema nacional.",
+   "D": "formular a política nacional.",
+   "E": "convocar a conferência nacional."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Em conformidade com os planos nacional e estadual.\n\n- **B:** É da **União**.\n- **C:** É da **União**.\n- **D:** É da **União**.\n- **E:** É da **União**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0029",
+  "topico": "PEDCO-17",
+  "enunciado": "A respeito do direito à **educação**, o Estatuto assegura ao jovem",
+  "alternativas": {
+   "A": "só o ensino superior.",
+   "B": "a escola paga pelo empregador, em qualquer nível de ensino.",
+   "C": "a educação básica só até os 17 anos.",
+   "D": "a educação básica, inclusive a quem não a teve na idade adequada.",
+   "E": "a dispensa de frequência."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 7º.\n\n- **A:** Garante a **básica**.\n- **B:** **Não** é a regra.\n- **C:** Vale para o **jovem** que não teve acesso.\n- **E:** **Não** há essa regra.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0030",
+  "topico": "PEDCO-17",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O jovem de baixa renda pode ter meia-entrada mesmo sem estudar.\n\n( ) O Estatuto da Juventude revogou o ECA para pessoas de 15 a 18 anos.\n\n( ) Os conselhos de juventude não têm função jurisdicional.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Entre 15 e 18 anos, vale o **ECA**; o Estatuto da Juventude se aplica excepcionalmente.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0031",
+  "topico": "PEDCO-17",
+  "enunciado": "A política de **desporto e lazer** para jovens deve priorizar o desporto",
+  "alternativas": {
+   "A": "eletrônico com premiação em dinheiro.",
+   "B": "militar.",
+   "C": "de alto rendimento.",
+   "D": "profissional.",
+   "E": "de participação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Acesso de todos.\n\n- **A:** É o de **participação**.\n- **B:** É o de **participação**.\n- **C:** É o de **participação**.\n- **D:** É o de **participação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0032",
+  "topico": "PEDCO-17",
+  "enunciado": "Uma jovem de 16 anos trabalha como aprendiz. As regras sobre seu trabalho estão, principalmente,",
+  "alternativas": {
+   "A": "no Estatuto da Pessoa Idosa.",
+   "B": "em lei municipal de estágio e aprendizagem.",
+   "C": "no Estatuto da Juventude, com exclusividade.",
+   "D": "no ECA e na Constituição.",
+   "E": "no Código Civil."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A seção de trabalho do Estatuto não se aplica a quem tem 15 a 18 anos.\n\n- **A:** **Não** é a regra.\n- **B:** É tema **federal**.\n- **C:** **Não** nessa faixa.\n- **E:** **Não** é a regra.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0033",
+  "topico": "PEDCO-17",
+  "enunciado": "Um cinema vende 300 ingressos por sessão e já vendeu 120 com meia-entrada. Um estudante com a carteira pede desconto na mesma sessão. O cinema",
+  "alternativas": {
+   "A": "pode negar, pois o limite de 40% foi atingido.",
+   "B": "deve conceder, pois estudante não tem limite.",
+   "C": "deve conceder, pois o limite é de 50%.",
+   "D": "deve conceder até completar 150 ingressos com desconto.",
+   "E": "pode negar, mesmo que só 60 tivessem sido vendidos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 40% de 300 são 120.\n\n- **B:** O limite é **geral**.\n- **C:** É **40%**.\n- **D:** O limite é **120**.\n- **E:** Aí haveria **vagas**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0034",
+  "topico": "PEDCO-17",
+  "enunciado": "A emancipação citada no Estatuto da Juventude não tem os efeitos da emancipação civil. Isso significa que ela",
+  "alternativas": {
+   "A": "depende de escritura em cartório assinada pelos pais.",
+   "B": "extingue o poder familiar aos 15 anos.",
+   "C": "não antecipa a capacidade civil do menor de 18 anos.",
+   "D": "só vale para quem casa.",
+   "E": "permite ao jovem de 15 anos vender imóveis sozinho."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Refere-se à trajetória de inclusão, liberdade e participação.\n\n- **A:** Isso é a emancipação **civil**.\n- **B:** **Não** extingue.\n- **D:** **Não** é o sentido.\n- **E:** **Não** muda a capacidade civil.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0035",
+  "topico": "PEDCO-17",
+  "enunciado": "Uma cidade cria programa para jovens de 18 a 29 anos que saíram da prisão. O programa atende à diretriz de",
+  "alternativas": {
+   "A": "punir o jovem de forma mais rápida.",
+   "B": "transferir ao Conselho Tutelar a execução das penas de adultos.",
+   "C": "separar os egressos dos demais jovens.",
+   "D": "reduzir a maioridade penal.",
+   "E": "zelar pelos direitos dos jovens privados de liberdade e egressos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 3º, XI.\n\n- **A:** **Não** é diretriz.\n- **B:** **Não** é a função dele.\n- **C:** O fim é **integrar**.\n- **D:** **Não** é diretriz.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0036",
+  "topico": "PEDCO-17",
+  "enunciado": "O conselho de juventude e o Conselho Tutelar são parecidos porque são",
+  "alternativas": {
+   "A": "eleitos em voto obrigatório.",
+   "B": "permanentes, autônomos e não jurisdicionais.",
+   "C": "competentes para aplicar medidas socioeducativas aos adolescentes.",
+   "D": "voltados às mesmas idades.",
+   "E": "órgãos do Poder Judiciário."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Diferem no público e nas atribuições.\n\n- **A:** **Não** é a característica comum.\n- **C:** Só o **juiz**.\n- **D:** Os públicos são **diferentes**.\n- **E:** São **não** jurisdicionais.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0037",
+  "topico": "PEDCO-17",
+  "enunciado": "Um show tem ingresso a R$ 180,00. Um jovem de 24 anos, de baixa renda, tem direito à meia-entrada. Ele pagará",
+  "alternativas": {
+   "A": "R$ 60,00.",
+   "B": "R$ 180,00, pois a regra vale só para estudantes.",
+   "C": "R$ 90,00.",
+   "D": "R$ 72,00.",
+   "E": "R$ 108,00."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Metade do preço cobrado do público em geral.\n\n- **A:** Usou **um terço**.\n- **B:** Vale também para **baixa renda**.\n- **D:** Usou **40%** do preço.\n- **E:** Deu desconto de **40%**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0038",
+  "topico": "PEDCO-17",
+  "enunciado": "Um ônibus **interestadual** convencional sai com 44 lugares. Quanto aos jovens de baixa renda, a empresa deve reservar",
+  "alternativas": {
+   "A": "dez por cento dos lugares com passagem pela metade do preço.",
+   "B": "duas vagas gratuitas e duas com desconto de, no mínimo, 50%.",
+   "C": "duas vagas gratuitas, sem vagas com desconto.",
+   "D": "quatro vagas gratuitas.",
+   "E": "40% dos lugares."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 32, por veículo.\n\n- **A:** É número **fixo**.\n- **C:** Faltam as **duas** com desconto.\n- **D:** São **duas** gratuitas.\n- **E:** É regra de **ingressos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0039",
+  "topico": "PEDCO-17",
+  "enunciado": "Assinale a alternativa correta conforme o Estatuto da Juventude.",
+  "alternativas": {
+   "A": "O jovem é reconhecido como sujeito de direitos universais, geracionais e singulares.",
+   "B": "A comunicação e a livre expressão são vedadas a menores de 18 anos.",
+   "C": "A diversidade e a igualdade não são tratadas na lei, por já estarem na Constituição.",
+   "D": "O jovem não tem direito a voto nos espaços de decisão.",
+   "E": "A educação ambiental é restrita ao ensino superior."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 2º, IV.\n\n- **B:** São **direito**.\n- **C:** **São** tratadas.\n- **D:** Tem **voz e voto**.\n- **E:** É em **todos** os níveis.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-17-0040",
+  "topico": "PEDCO-17",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A meia-entrada vale para cinemas, teatros, espetáculos e eventos esportivos.\n\nII. A lei incentiva o diálogo do jovem com as demais gerações.\n\nIII. O direito à saúde do jovem, na lei, limita-se ao atendimento de emergência.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O direito é à saúde **integral**, com prevenção.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

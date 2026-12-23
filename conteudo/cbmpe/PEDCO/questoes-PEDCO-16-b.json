@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEDCO-16-0013",
+  "topico": "PEDCO-16",
+  "enunciado": "Para o ECA, adolescente é a pessoa entre",
+  "alternativas": {
+   "A": "quinze e vinte e nove anos de idade.",
+   "B": "dez e dezesseis anos de idade.",
+   "C": "treze e vinte anos de idade.",
+   "D": "doze e dezoito anos de idade.",
+   "E": "quatorze e vinte e um anos de idade."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 2º.\n\n- **A:** É o **jovem**.\n- **B:** É de **12 a 18**.\n- **C:** É de **12 a 18**.\n- **E:** É de **12 a 18**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0014",
+  "topico": "PEDCO-16",
+  "enunciado": "O Conselho Tutelar é composto de",
+  "alternativas": {
+   "A": "cinco membros.",
+   "B": "três membros.",
+   "C": "dez membros.",
+   "D": "onze membros.",
+   "E": "sete membros."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Escolhidos pela população local.\n\n- **B:** São **cinco**.\n- **C:** São **cinco**.\n- **D:** São **cinco**.\n- **E:** São **cinco**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0015",
+  "topico": "PEDCO-16",
+  "enunciado": "O ato infracional é a conduta descrita como",
+  "alternativas": {
+   "A": "falta escolar.",
+   "B": "dívida civil.",
+   "C": "infração de trânsito apenas.",
+   "D": "desobediência aos pais.",
+   "E": "crime ou contravenção penal."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 103.\n\n- **A:** **Não** é a definição.\n- **B:** **Não** é a definição.\n- **C:** **Não** é a definição.\n- **D:** **Não** é a definição.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0016",
+  "topico": "PEDCO-16",
+  "enunciado": "A Lei Menino Bernardo garante à criança o direito de ser educada",
+  "alternativas": {
+   "A": "com castigo físico moderado.",
+   "B": "sem o uso de castigo físico.",
+   "C": "em escola militar.",
+   "D": "sem a participação dos avós.",
+   "E": "só em casa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 18-A.\n\n- **A:** É **vedado**.\n- **C:** **Não** é o texto.\n- **D:** **Não** é o texto.\n- **E:** **Não** é o texto.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0017",
+  "topico": "PEDCO-16",
+  "enunciado": "O mandato do conselheiro tutelar é de",
+  "alternativas": {
+   "A": "três anos.",
+   "B": "dois anos.",
+   "C": "cinco anos.",
+   "D": "quatro anos.",
+   "E": "oito anos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Permitida a recondução por novo processo de escolha.\n\n- **A:** São **quatro**.\n- **B:** São **quatro**.\n- **C:** São **quatro**.\n- **E:** São **quatro**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0018",
+  "topico": "PEDCO-16",
+  "enunciado": "É proibida a venda a crianças e adolescentes de",
+  "alternativas": {
+   "A": "material esportivo.",
+   "B": "bebidas alcoólicas.",
+   "C": "alimentos.",
+   "D": "livros de história.",
+   "E": "fogos de estampido de reduzido potencial."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 81.\n\n- **A:** É **permitido**.\n- **C:** São **permitidos**.\n- **D:** São **permitidos**.\n- **E:** São a **exceção**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0019",
+  "topico": "PEDCO-16",
+  "enunciado": "Um vizinho apenas **suspeita** que uma criança sofre maus-tratos. A comunicação ao Conselho Tutelar é",
+  "alternativas": {
+   "A": "obrigatória, mesmo sem confirmação.",
+   "B": "desnecessária, por ser assunto de família.",
+   "C": "cabível só pela escola.",
+   "D": "cabível só após laudo médico assinado por dois profissionais.",
+   "E": "proibida, por falta de provas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 13: suspeita ou confirmação.\n\n- **B:** É dever de **todos**.\n- **C:** Vale para **todos**.\n- **D:** Basta a **suspeita**.\n- **E:** Basta a **suspeita**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0020",
+  "topico": "PEDCO-16",
+  "enunciado": "Uma família muito pobre corre o risco de perder os filhos só pela falta de dinheiro. O ECA determina que",
+  "alternativas": {
+   "A": "as crianças devem ser adotadas.",
+   "B": "o Conselho Tutelar deve decretar a perda do poder familiar.",
+   "C": "os pais devem ser presos por abandono.",
+   "D": "as crianças devem ir para abrigo até os 18 anos.",
+   "E": "a pobreza, sozinha, não é motivo para a perda do poder familiar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 23: a família deve ser incluída em programas de apoio.\n\n- **A:** A pobreza **não** basta.\n- **B:** Só o **juiz** decreta.\n- **C:** A pobreza **não** é crime.\n- **D:** A pobreza **não** basta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0021",
+  "topico": "PEDCO-16",
+  "enunciado": "Um adolescente de **13** anos será colocado em família substituta. Quanto à vontade dele, é necessário",
+  "alternativas": {
+   "A": "ouvir só os vizinhos.",
+   "B": "nada, pois a decisão é só do juiz.",
+   "C": "o consentimento, apenas se tiver mais de 16 anos completos.",
+   "D": "seu consentimento, colhido em audiência.",
+   "E": "apenas informá-lo depois."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Maior de 12 anos: art. 28, § 2º.\n\n- **A:** O consentimento é **necessário**.\n- **B:** O consentimento é **necessário**.\n- **C:** É maior de **doze**.\n- **E:** O consentimento é **necessário**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0022",
+  "topico": "PEDCO-16",
+  "enunciado": "Ana, de 30 anos e solteira, quer adotar um menino de **10** anos. Quanto à idade e ao estado civil, ela",
+  "alternativas": {
+   "A": "pode, só se for parente da criança.",
+   "B": "não pode, pois deve ter mais de 35 anos de idade completos na data do pedido.",
+   "C": "não pode, pois a diferença deve ser de 21 anos.",
+   "D": "não pode, por ser solteira.",
+   "E": "pode, pois é maior de 18 e tem mais de 16 anos de diferença."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 42.\n\n- **A:** **Não** é exigido.\n- **B:** Basta ter **18**.\n- **C:** São **16**.\n- **D:** O estado civil **não** importa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0023",
+  "topico": "PEDCO-16",
+  "enunciado": "A **guarda** difere da tutela porque",
+  "alternativas": {
+   "A": "pode coexistir com o poder familiar dos pais.",
+   "B": "transforma a criança em filho.",
+   "C": "só pode ser dada aos avós.",
+   "D": "é irrevogável.",
+   "E": "exige a perda do poder familiar por sentença definitiva."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A tutela exige perda ou suspensão dele.\n\n- **B:** Isso é a **adoção**.\n- **C:** **Não** há essa restrição.\n- **D:** É **revogável**.\n- **E:** Isso é a **tutela**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0024",
+  "topico": "PEDCO-16",
+  "enunciado": "Um adolescente cometeu ato infracional com **reflexo patrimonial**: quebrou a vitrine de uma loja. A medida mais ligada a esse caso é",
+  "alternativas": {
+   "A": "o trabalho forçado na loja até quitar a dívida.",
+   "B": "a obrigação de reparar o dano.",
+   "C": "a perda do poder familiar.",
+   "D": "a prisão em cela comum.",
+   "E": "a internação por três anos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 116.\n\n- **A:** É **vedado**.\n- **C:** **Não** é medida socioeducativa.\n- **D:** Adolescente **não** vai para prisão.\n- **E:** Exige as hipóteses do **art. 122**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0025",
+  "topico": "PEDCO-16",
+  "enunciado": "A prestação de serviços à comunidade deve respeitar a jornada máxima de",
+  "alternativas": {
+   "A": "quarenta horas semanais.",
+   "B": "quatro horas semanais.",
+   "C": "oito horas semanais.",
+   "D": "seis horas por dia, de segunda a sexta-feira.",
+   "E": "vinte horas semanais."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 117, parágrafo único; até seis meses.\n\n- **A:** São **oito**.\n- **B:** São **oito**.\n- **D:** São **oito** por semana.\n- **E:** São **oito**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0026",
+  "topico": "PEDCO-16",
+  "enunciado": "A internação provisória do adolescente, antes da sentença, não pode passar de",
+  "alternativas": {
+   "A": "trinta dias.",
+   "B": "noventa dias.",
+   "C": "quarenta e cinco dias.",
+   "D": "seis meses.",
+   "E": "cento e vinte dias, prorrogáveis uma vez."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 108.\n\n- **A:** São **45**.\n- **B:** São **45**.\n- **D:** É o intervalo máximo de **reavaliação**.\n- **E:** São **45**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0027",
+  "topico": "PEDCO-16",
+  "enunciado": "Um policial quer levar um adolescente apreendido no **compartimento fechado** da viatura. O ECA",
+  "alternativas": {
+   "A": "não trata do assunto.",
+   "B": "obriga, em atos com violência.",
+   "C": "permite, se os pais autorizarem e o Conselho Tutelar por escrito.",
+   "D": "proíbe, em condições atentatórias à dignidade ou de risco.",
+   "E": "permite, por ser mais seguro."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 178.\n\n- **A:** **Trata**, no art. 178.\n- **B:** É **vedado**.\n- **C:** É **vedado**.\n- **E:** É **vedado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0028",
+  "topico": "PEDCO-16",
+  "enunciado": "A **remissão** concedida pelo Ministério Público, antes do processo,",
+  "alternativas": {
+   "A": "exclui o processo.",
+   "B": "gera antecedentes.",
+   "C": "suspende o processo.",
+   "D": "inclui a internação do adolescente por até seis meses.",
+   "E": "vale como confissão."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 126.\n\n- **B:** **Não** gera.\n- **C:** Isso é a do **juiz**.\n- **D:** **Não** pode incluir.\n- **E:** **Não** vale.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0029",
+  "topico": "PEDCO-16",
+  "enunciado": "Uma criança de 9 anos cometeu ato descrito como dano. Quem aplica a medida adequada, em regra, é",
+  "alternativas": {
+   "A": "o juiz, com liberdade assistida.",
+   "B": "o delegado, com advertência.",
+   "C": "o promotor, com prestação de serviços à comunidade.",
+   "D": "o diretor da escola, com suspensão.",
+   "E": "o Conselho Tutelar, com medidas de proteção."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 105 e art. 136, I.\n\n- **A:** É medida **socioeducativa**.\n- **B:** Criança recebe **proteção**.\n- **C:** É medida **socioeducativa**.\n- **D:** **Não** é a regra do ECA.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0030",
+  "topico": "PEDCO-16",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A adoção é irrevogável.\n\n( ) A adoção pode ser feita por procuração.\n\n( ) A criança tem primazia de receber socorro em qualquer circunstância.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A adoção por procuração é **vedada** (art. 39).",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0031",
+  "topico": "PEDCO-16",
+  "enunciado": "Um pai quer viajar ao **exterior** com o filho de 8 anos, sem a mãe. Para dispensar a autorização judicial, precisa",
+  "alternativas": {
+   "A": "só da certidão de nascimento.",
+   "B": "da autorização da mãe, com firma reconhecida.",
+   "C": "de autorização do Conselho Tutelar.",
+   "D": "de autorização da escola e do posto de saúde.",
+   "E": "de nada, pois ele é o pai."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 84, II.\n\n- **A:** Falta a **autorização**.\n- **C:** É da **mãe**.\n- **D:** É da **mãe**.\n- **E:** Falta a **autorização**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0032",
+  "topico": "PEDCO-16",
+  "enunciado": "Um adolescente cumpre internação há **três anos** e tem 19 anos. O juiz deve",
+  "alternativas": {
+   "A": "mantê-lo até que a vítima concorde.",
+   "B": "transferi-lo para presídio comum.",
+   "C": "mantê-lo até os 21 anos.",
+   "D": "prorrogar a internação por mais um ano, com laudo psicológico.",
+   "E": "liberá-lo ou colocá-lo em semiliberdade ou liberdade assistida."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 121, § 4º.\n\n- **A:** **Não** é critério.\n- **B:** **Não** é possível.\n- **C:** O limite é de **três** anos.\n- **D:** **Não** cabe.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0033",
+  "topico": "PEDCO-16",
+  "enunciado": "Um adolescente descumpriu, sem justificativa e várias vezes, a liberdade assistida. A internação por esse motivo pode durar, no máximo,",
+  "alternativas": {
+   "A": "quarenta e cinco dias.",
+   "B": "três anos.",
+   "C": "três meses.",
+   "D": "seis meses.",
+   "E": "um ano."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 122, § 1º: internação-sanção.\n\n- **A:** É a **provisória**.\n- **B:** É o limite **geral**.\n- **D:** É o prazo de **reavaliação**.\n- **E:** São **três meses**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0034",
+  "topico": "PEDCO-16",
+  "enunciado": "O Conselho Tutelar decide **afastar** definitivamente uma criança da família e entregá-la para adoção a um casal. A decisão é",
+  "alternativas": {
+   "A": "regular, se aprovada pelos cinco conselheiros.",
+   "B": "regular, por ser órgão autônomo.",
+   "C": "irregular, pois cabe ao Ministério Público.",
+   "D": "irregular, pois isso cabe ao juiz.",
+   "E": "regular, se houver maus-tratos comprovados por laudo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Família substituta e perda do poder familiar são judiciais.\n\n- **A:** Cabe ao **juiz**.\n- **B:** Tem **limites**.\n- **C:** Cabe ao **juiz**.\n- **E:** Cabe ao **juiz**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0035",
+  "topico": "PEDCO-16",
+  "enunciado": "O avô cria o neto desde bebê e deseja adotá-lo. Pela **regra expressa** do ECA,",
+  "alternativas": {
+   "A": "ele não pode adotar, por ser ascendente.",
+   "B": "ele pode adotar, se tiver menos de 60 anos.",
+   "C": "ele só pode adotar se os pais tiverem morrido há mais de um ano.",
+   "D": "ele pode adotar, por já cuidar da criança.",
+   "E": "ele não pode adotar nem ter a guarda."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 42, § 1º; pode ter a guarda ou a tutela.\n\n- **B:** A lei **veda**.\n- **C:** A lei **veda**.\n- **D:** A lei **veda** ao ascendente.\n- **E:** A **guarda** é possível.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0036",
+  "topico": "PEDCO-16",
+  "enunciado": "Uma mulher grávida diz ao bombeiro que quer entregar o filho para adoção após o parto. A orientação correta é que ela",
+  "alternativas": {
+   "A": "pode entregar o bebê a quem quiser.",
+   "B": "será encaminhada, sem constrangimento, à Justiça da Infância.",
+   "C": "deve registrar boletim de ocorrência.",
+   "D": "deve ficar com a criança até ela completar 1 ano de idade.",
+   "E": "comete crime de abandono."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Arts. 13, § 1º, e 19-A.\n\n- **A:** Deve ser pela **Justiça**.\n- **C:** **Não** é caso de polícia.\n- **D:** **Não** há essa regra.\n- **E:** A entrega legal é **permitida**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0037",
+  "topico": "PEDCO-16",
+  "enunciado": "Um bombeiro médico atende criança com sinais de maus-tratos e **não** comunica o fato. Pelo art. 245 do ECA, isso configura",
+  "alternativas": {
+   "A": "conduta lícita, por sigilo profissional.",
+   "B": "infração administrativa.",
+   "C": "crime com pena de reclusão de quatro a dez anos.",
+   "D": "contravenção penal.",
+   "E": "ato infracional."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Multa ao médico, professor ou responsável por estabelecimento de saúde ou ensino.\n\n- **A:** Há **dever** de comunicar.\n- **C:** É infração **administrativa**.\n- **D:** É infração **administrativa**.\n- **E:** É conduta de **menor** de 18.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0038",
+  "topico": "PEDCO-16",
+  "enunciado": "Assinale a alternativa correta conforme o ECA.",
+  "alternativas": {
+   "A": "A liberdade assistida tem prazo máximo de seis meses.",
+   "B": "O adolescente internado é reavaliado a cada dois anos.",
+   "C": "A internação pode ser cumprida em presídio de adultos, em ala separada com vigilância própria.",
+   "D": "O adolescente pode ficar incomunicável por três dias.",
+   "E": "A semiliberdade permite atividades externas, independentemente de autorização judicial."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 120.\n\n- **A:** É o **mínimo**.\n- **B:** No máximo a cada **seis meses**.\n- **C:** É em local **exclusivo**.\n- **D:** **Nunca**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0039",
+  "topico": "PEDCO-16",
+  "enunciado": "Uma menina de 14 anos vai de ônibus do Recife a Garanhuns, acompanhada da **tia**, maior de idade, irmã de sua mãe. A autorização judicial é",
+  "alternativas": {
+   "A": "dispensada, pois a tia é parente até o terceiro grau.",
+   "B": "dispensada, pois maior de 12 anos viaja só.",
+   "C": "exigida, pois só pai e mãe podem acompanhar viagem de menor.",
+   "D": "exigida, por ser viagem intermunicipal.",
+   "E": "exigida, por ela ter menos de 16 anos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 83, § 1º, b, com documento que prove o parentesco.\n\n- **B:** A regra é até **16** anos.\n- **C:** **Parentes** podem.\n- **D:** Há a **dispensa**.\n- **E:** Ela vai **acompanhada**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-16-0040",
+  "topico": "PEDCO-16",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A idade considerada no ato infracional é a da data do fato.\n\nII. A internação exige local exclusivo para adolescentes.\n\nIII. O Conselho Tutelar é órgão vinculado ao Poder Judiciário.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O Conselho Tutelar é autônomo e **não jurisdicional** (art. 131).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEDCO-13-0013",
+  "topico": "PEDCO-13",
+  "enunciado": "O Ministério Público é instituição",
+  "alternativas": {
+   "A": "auxiliar do Tribunal de Contas.",
+   "B": "permanente, essencial à função jurisdicional do Estado.",
+   "C": "subordinada ao Judiciário.",
+   "D": "temporária, ligada ao Executivo, criada para assessorar o Presidente.",
+   "E": "privada, de interesse público."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 127.\n\n- **A:** Tem **autonomia**.\n- **C:** Tem **autonomia**.\n- **D:** É **permanente** e autônoma.\n- **E:** É **pública**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0014",
+  "topico": "PEDCO-13",
+  "enunciado": "A Defensoria Pública atende, de forma gratuita,",
+  "alternativas": {
+   "A": "apenas os servidores.",
+   "B": "as empresas públicas do Estado.",
+   "C": "qualquer pessoa, mesmo rica.",
+   "D": "apenas os presos.",
+   "E": "os necessitados."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Quem comprova insuficiência de recursos.\n\n- **A:** São os **necessitados**.\n- **B:** São os **necessitados**.\n- **C:** São os **necessitados**.\n- **D:** São os **necessitados**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0015",
+  "topico": "PEDCO-13",
+  "enunciado": "O chefe do Ministério Público da União é",
+  "alternativas": {
+   "A": "o Procurador-Geral da República.",
+   "B": "o Defensor Público-Geral Federal.",
+   "C": "o Advogado-Geral da União.",
+   "D": "o Presidente do Supremo Tribunal Federal.",
+   "E": "o Ministro da Justiça."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 128, § 1º.\n\n- **B:** Chefia a **Defensoria**.\n- **C:** Chefia a **AGU**.\n- **D:** É do **Judiciário**.\n- **E:** É do **Executivo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0016",
+  "topico": "PEDCO-13",
+  "enunciado": "A Advocacia-Geral da União representa",
+  "alternativas": {
+   "A": "a União, judicial e extrajudicialmente.",
+   "B": "os necessitados.",
+   "C": "os Municípios.",
+   "D": "os servidores públicos federais em suas causas pessoais.",
+   "E": "os Estados."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 131.\n\n- **B:** É a **Defensoria**.\n- **C:** Têm **procuradorias** próprias.\n- **D:** Representa a **União**.\n- **E:** São os **Procuradores** dos Estados.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0017",
+  "topico": "PEDCO-13",
+  "enunciado": "O advogado, no exercício da profissão e nos limites da lei, é",
+  "alternativas": {
+   "A": "dispensável em qualquer processo que tenha valor baixo.",
+   "B": "vitalício.",
+   "C": "inviolável por seus atos e manifestações.",
+   "D": "servidor público.",
+   "E": "subordinado ao juiz."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 133.\n\n- **A:** É **indispensável**, em regra.\n- **B:** **Não** é.\n- **D:** Exerce função **privada** de interesse social.\n- **E:** **Não** há hierarquia.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0018",
+  "topico": "PEDCO-13",
+  "enunciado": "A ação penal **pública** é promovida, privativamente, pelo",
+  "alternativas": {
+   "A": "delegado.",
+   "B": "comandante da guarnição que fez a prisão.",
+   "C": "defensor público.",
+   "D": "juiz.",
+   "E": "Ministério Público."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 129, I.\n\n- **A:** Conduz o **inquérito**.\n- **B:** **Não** tem essa função.\n- **C:** **Defende**.\n- **D:** **Julga**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0019",
+  "topico": "PEDCO-13",
+  "enunciado": "Um promotor recebe do Procurador-Geral a ordem de pedir a condenação de um réu que ele considera inocente. Ele pode recusar com base",
+  "alternativas": {
+   "A": "na unidade.",
+   "B": "na independência funcional.",
+   "C": "na hierarquia funcional entre os membros da carreira.",
+   "D": "na indivisibilidade.",
+   "E": "na vitaliciedade."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Decide conforme a lei e a consciência.\n\n- **A:** Trata da instituição **única**.\n- **C:** **Não** existe no conteúdo.\n- **D:** Trata da **substituição** entre membros.\n- **E:** Trata da **perda** do cargo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0020",
+  "topico": "PEDCO-13",
+  "enunciado": "Uma promotora sai de férias, e outro promotor assume o processo sem prejuízo. Isso expressa o princípio",
+  "alternativas": {
+   "A": "da irredutibilidade.",
+   "B": "do promotor eleito.",
+   "C": "da inamovibilidade.",
+   "D": "da indivisibilidade.",
+   "E": "da independência funcional."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Membros se substituem, pois agem pela instituição.\n\n- **A:** Trata do **subsídio**.\n- **B:** **Não** existe.\n- **C:** É **garantia** do membro.\n- **E:** Trata da **liberdade** de convicção.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0021",
+  "topico": "PEDCO-13",
+  "enunciado": "Para proteger um manguezal contra aterro ilegal, o Ministério Público pode promover",
+  "alternativas": {
+   "A": "habeas data.",
+   "B": "ação de impugnação de mandato.",
+   "C": "ação popular.",
+   "D": "inquérito civil e ação civil pública.",
+   "E": "medida provisória ambiental."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 129, III.\n\n- **A:** Trata de **dados** pessoais.\n- **B:** É **eleitoral**.\n- **C:** É do **cidadão**.\n- **E:** É do **Presidente**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0022",
+  "topico": "PEDCO-13",
+  "enunciado": "O membro do Ministério Público adquire vitaliciedade após",
+  "alternativas": {
+   "A": "cinco anos de exercício.",
+   "B": "um ano de exercício.",
+   "C": "dois anos de exercício.",
+   "D": "a posse, em qualquer grau da carreira.",
+   "E": "três anos de exercício."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 128, § 5º, I, a.\n\n- **A:** São **dois**.\n- **B:** São **dois**.\n- **D:** São **dois** anos.\n- **E:** É a **estabilidade** do servidor.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0023",
+  "topico": "PEDCO-13",
+  "enunciado": "O Procurador-Geral da República é nomeado pelo Presidente após aprovação",
+  "alternativas": {
+   "A": "do Supremo Tribunal Federal.",
+   "B": "da maioria absoluta do Senado.",
+   "C": "da maioria simples da Câmara.",
+   "D": "de dois terços do Congresso.",
+   "E": "dos membros do Ministério Público, em eleição obrigatória."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 128, § 1º.\n\n- **A:** É do **Senado**.\n- **C:** É do **Senado**.\n- **D:** É maioria **absoluta** do Senado.\n- **E:** **Não** está no texto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0024",
+  "topico": "PEDCO-13",
+  "enunciado": "O ingresso nas carreiras do Ministério Público exige do bacharel em Direito, no mínimo,",
+  "alternativas": {
+   "A": "três anos de atividade jurídica.",
+   "B": "cinco anos como delegado ou defensor público.",
+   "C": "dez anos de advocacia.",
+   "D": "um ano de atividade jurídica.",
+   "E": "doutorado em Direito."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 129, § 3º.\n\n- **B:** **Não** é exigido.\n- **C:** É o prazo do **quinto**.\n- **D:** São **três**.\n- **E:** **Não** é exigido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0025",
+  "topico": "PEDCO-13",
+  "enunciado": "A Procuradoria-Geral da Fazenda Nacional representa a União",
+  "alternativas": {
+   "A": "em todas as ações penais.",
+   "B": "nos processos eleitorais.",
+   "C": "nas causas trabalhistas de empresas.",
+   "D": "na defesa de contribuintes que não podem pagar advogado.",
+   "E": "na execução da dívida ativa de natureza tributária."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 131, § 3º.\n\n- **A:** É o **Ministério Público**.\n- **B:** **Não** é a função.\n- **C:** **Não** é a função.\n- **D:** É a **Defensoria**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0026",
+  "topico": "PEDCO-13",
+  "enunciado": "É vedado ao membro do Ministério Público",
+  "alternativas": {
+   "A": "residir na comarca.",
+   "B": "exercer a advocacia.",
+   "C": "dar aula.",
+   "D": "visitar delegacias para controle externo.",
+   "E": "requisitar inquérito."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 128, § 5º, II, b.\n\n- **A:** É **dever**.\n- **C:** Uma função de **magistério** é permitida.\n- **D:** É **função** dele.\n- **E:** É **função** dele.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0027",
+  "topico": "PEDCO-13",
+  "enunciado": "A garantia assegurada pela Constituição aos integrantes da **Defensoria Pública** é a",
+  "alternativas": {
+   "A": "imunidade parlamentar.",
+   "B": "eleição direta para o cargo.",
+   "C": "inamovibilidade.",
+   "D": "vitaliciedade.",
+   "E": "livre exercício da advocacia particular."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 134, § 1º.\n\n- **A:** É do **Legislativo**.\n- **B:** Ingressam por **concurso**.\n- **D:** É de **juízes** e do MP.\n- **E:** É **vedado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0028",
+  "topico": "PEDCO-13",
+  "enunciado": "Os Procuradores dos Estados ingressam por concurso com participação da OAB",
+  "alternativas": {
+   "A": "em todas as suas fases.",
+   "B": "apenas na prova escrita.",
+   "C": "apenas na prova oral.",
+   "D": "apenas na escolha da banca organizadora.",
+   "E": "somente se houver recurso."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 132.\n\n- **B:** É em **todas**.\n- **C:** É em **todas**.\n- **D:** É em **todas**.\n- **E:** É em **todas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0029",
+  "topico": "PEDCO-13",
+  "enunciado": "O Advogado-Geral da União é escolhido",
+  "alternativas": {
+   "A": "por lista tríplice da OAB.",
+   "B": "entre membros da carreira, com aprovação do Senado Federal.",
+   "C": "pelo Supremo Tribunal Federal.",
+   "D": "livremente pelo Presidente, entre cidadãos maiores de 35 anos.",
+   "E": "por eleição dos advogados da União."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Notável saber jurídico e reputação ilibada.\n\n- **A:** É **livre** nomeação.\n- **B:** É **livre** nomeação.\n- **C:** É do **Presidente**.\n- **E:** É **livre** nomeação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0030",
+  "topico": "PEDCO-13",
+  "enunciado": "Relacione as instituições às funções e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Ministério Público\n\n2. Defensoria Pública\n\n3. Advocacia-Geral da União\n\n( ) Consultoria jurídica do Poder Executivo federal.\n\n( ) Defesa da ordem jurídica e do regime democrático.\n\n( ) Orientação jurídica dos necessitados.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A defesa dos interesses sociais e individuais **indisponíveis** também é do MP.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0031",
+  "topico": "PEDCO-13",
+  "enunciado": "O Ministério Público da União compreende o Federal, o do Trabalho, o Militar e",
+  "alternativas": {
+   "A": "o Municipal, nas cidades com mais de cem mil habitantes.",
+   "B": "o de Contas.",
+   "C": "o Eleitoral, como ramo próprio.",
+   "D": "o dos Estados.",
+   "E": "o do Distrito Federal e Territórios."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 128, I.\n\n- **A:** **Não** existe.\n- **B:** Atua junto aos **Tribunais de Contas**.\n- **C:** **Não** está na lista.\n- **D:** São **separados** (inciso II).",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0032",
+  "topico": "PEDCO-13",
+  "enunciado": "Um Governador escolhe para Procurador-Geral de Justiça o **segundo** nome da lista tríplice. A escolha é",
+  "alternativas": {
+   "A": "inválida, pois a escolha é do Tribunal de Justiça.",
+   "B": "inválida, pois deve nomear o mais votado.",
+   "C": "inválida, pois não existe lista nos Estados.",
+   "D": "válida só com aprovação da Assembleia.",
+   "E": "válida, pois qualquer dos três pode ser nomeado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 128, § 3º.\n\n- **A:** É do chefe do **Executivo**.\n- **B:** **Não** é obrigatório.\n- **C:** **Existe**.\n- **D:** **Não** é exigida no texto.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0033",
+  "topico": "PEDCO-13",
+  "enunciado": "Um Procurador-Geral de Justiça já foi reconduzido **uma** vez e quer ficar por mais um mandato seguido. A Constituição",
+  "alternativas": {
+   "A": "não permite, pois veda qualquer recondução.",
+   "B": "permite, se o Governador for reeleito.",
+   "C": "permite, pois não há limite.",
+   "D": "não permite, pois só admite uma recondução.",
+   "E": "permite, com aprovação de dois terços da Assembleia."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 128, § 3º.\n\n- **A:** Permite **uma**.\n- **B:** **Não** há essa exceção.\n- **C:** O limite não existe para o **PGR**.\n- **E:** **Não** há essa exceção.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0034",
+  "topico": "PEDCO-13",
+  "enunciado": "Uma prefeitura pede a um promotor que seja seu consultor jurídico. O pedido",
+  "alternativas": {
+   "A": "só pode ser atendido por procurador da República.",
+   "B": "pode ser atendido, sem remuneração.",
+   "C": "não pode ser atendido, pois isso é vedado ao Ministério Público.",
+   "D": "pode ser atendido, com autorização da Câmara Municipal por maioria absoluta.",
+   "E": "pode ser atendido, se for fora do horário."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 129, IX.\n\n- **A:** É **vedado** a todos.\n- **B:** É **vedado**.\n- **D:** É **vedado**.\n- **E:** É **vedado**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0035",
+  "topico": "PEDCO-13",
+  "enunciado": "Uma associação ambiental propõe ação civil pública. O réu alega que só o Ministério Público pode propô-la. A alegação é",
+  "alternativas": {
+   "A": "errada, pois a legitimação dele não impede a de terceiros.",
+   "B": "errada, pois o Ministério Público não pode propor essa ação.",
+   "C": "correta, salvo se o juiz autorizar a associação.",
+   "D": "correta apenas em causas ambientais.",
+   "E": "correta, pois a função é privativa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 129, § 1º.\n\n- **B:** Ele **pode**.\n- **C:** **Não** é preciso.\n- **D:** **Não** é privativa.\n- **E:** Privativa é a ação **penal** pública.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0036",
+  "topico": "PEDCO-13",
+  "enunciado": "A polícia demora a apurar um crime. O promotor pode",
+  "alternativas": {
+   "A": "decretar a prisão do investigado.",
+   "B": "requisitar a instauração de inquérito policial.",
+   "C": "demitir o delegado.",
+   "D": "condenar o suspeito, por ter provas suficientes.",
+   "E": "assumir a chefia da delegacia."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 129, VIII.\n\n- **A:** É do **juiz**.\n- **C:** É do **Executivo**, com processo.\n- **D:** Quem julga é o **juiz**.\n- **E:** O controle é **externo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0037",
+  "topico": "PEDCO-13",
+  "enunciado": "A destituição do Procurador-Geral da República antes do fim do mandato depende de iniciativa",
+  "alternativas": {
+   "A": "do Supremo e aprovação da Câmara.",
+   "B": "do Congresso, por dois terços dos votos das duas Casas.",
+   "C": "do Presidente e autorização da maioria absoluta do Senado.",
+   "D": "do Conselho Nacional do Ministério Público.",
+   "E": "dos procuradores, por eleição."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 128, § 2º.\n\n- **A:** É **Presidente** e Senado.\n- **B:** É **Presidente** e Senado.\n- **D:** É **Presidente** e Senado.\n- **E:** É **Presidente** e Senado.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0038",
+  "topico": "PEDCO-13",
+  "enunciado": "Um defensor público estável pede para advogar em causas particulares nas horas vagas. A Constituição",
+  "alternativas": {
+   "A": "permite só em causas criminais.",
+   "B": "permite, em outra comarca.",
+   "C": "permite, com autorização da OAB e do Defensor-Geral.",
+   "D": "permite, se não houver conflito de horário.",
+   "E": "veda a advocacia fora das atribuições institucionais."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 134, § 1º.\n\n- **A:** É **vedada**.\n- **B:** É **vedada**.\n- **C:** É **vedada**.\n- **D:** É **vedada**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0039",
+  "topico": "PEDCO-13",
+  "enunciado": "Assinale a alternativa correta sobre as funções essenciais à Justiça.",
+  "alternativas": {
+   "A": "O Ministério Público integra o Poder Judiciário, com autonomia administrativa.",
+   "B": "O Conselho Nacional do Ministério Público tem quatorze membros.",
+   "C": "A AGU presta consultoria ao Poder Legislativo.",
+   "D": "A Defensoria Pública só atua em processos criminais.",
+   "E": "O Procurador do Estado é vitalício após três anos de exercício."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 130-A.\n\n- **A:** **Não** integra nenhum Poder.\n- **C:** Ao **Executivo**.\n- **D:** Atua em **todos** os graus e áreas.\n- **E:** Tem **estabilidade**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0040",
+  "topico": "PEDCO-13",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A unidade, a indivisibilidade e a independência funcional são princípios também da Defensoria Pública.\n\nII. Compete ao Ministério Público defender judicialmente os direitos das populações indígenas.\n\nIII. O advogado é inviolável por qualquer ato, dentro ou fora da profissão.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A inviolabilidade vale no **exercício da profissão** e nos limites da lei.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

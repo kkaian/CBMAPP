@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEDCO-03-0013",
+  "topico": "PEDCO-03",
+  "enunciado": "A ação usada quando alguém está preso ilegalmente é o",
+  "alternativas": {
+   "A": "habeas data.",
+   "B": "mandado de injunção.",
+   "C": "mandado de segurança.",
+   "D": "direito de resposta.",
+   "E": "habeas corpus."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 5º, LXVIII.\n\n- **A:** Trata de **dados** pessoais.\n- **B:** Trata da **falta** de norma.\n- **C:** Só cabe se **não** couber habeas corpus.\n- **D:** Não é **ação** para liberdade.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0014",
+  "topico": "PEDCO-03",
+  "enunciado": "O habeas corpus pode ser pedido",
+  "alternativas": {
+   "A": "por qualquer pessoa.",
+   "B": "só pelo preso.",
+   "C": "só por advogado.",
+   "D": "só por brasileiro maior de idade.",
+   "E": "só pelo Ministério Público."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Em favor próprio ou de outro, sem advogado.\n\n- **B:** Outros **podem** pedir.\n- **C:** **Dispensa** advogado.\n- **D:** Vale para **qualquer** pessoa.\n- **E:** Ele **também** pode.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0015",
+  "topico": "PEDCO-03",
+  "enunciado": "O remédio usado para conhecer informações sobre a própria pessoa em banco de dados público é o",
+  "alternativas": {
+   "A": "mandado de injunção.",
+   "B": "habeas data.",
+   "C": "referendo.",
+   "D": "plebiscito.",
+   "E": "habeas corpus."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 5º, LXXII.\n\n- **A:** Trata da **falta** de norma.\n- **C:** É consulta **popular**.\n- **D:** É consulta **popular**.\n- **E:** Trata da **locomoção**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0016",
+  "topico": "PEDCO-03",
+  "enunciado": "A ação popular pode ser proposta por",
+  "alternativas": {
+   "A": "partido político.",
+   "B": "associação de bairro com um ano de funcionamento.",
+   "C": "empresa.",
+   "D": "cidadão.",
+   "E": "estrangeiro."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Brasileiro com direitos políticos.\n\n- **A:** Pode o MS **coletivo**.\n- **B:** Pode o MS **coletivo**.\n- **C:** Pessoa jurídica **não** pode.\n- **E:** **Não** é cidadão.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0017",
+  "topico": "PEDCO-03",
+  "enunciado": "O mandado de injunção é cabível quando falta",
+  "alternativas": {
+   "A": "informação pessoal em cadastro público.",
+   "B": "prova do crime.",
+   "C": "dinheiro público.",
+   "D": "norma regulamentadora.",
+   "E": "advogado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 5º, LXXI.\n\n- **A:** É caso de **habeas data**.\n- **B:** Não é o **caso**.\n- **C:** Não é o **caso**.\n- **E:** Não é o **caso**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0018",
+  "topico": "PEDCO-03",
+  "enunciado": "O mandado de segurança protege direito",
+  "alternativas": {
+   "A": "duvidoso e futuro.",
+   "B": "líquido e certo.",
+   "C": "de ir e vir.",
+   "D": "que ainda depende de ouvir testemunhas para ser provado.",
+   "E": "de acesso aos próprios dados."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Provado de imediato, por documentos.\n\n- **A:** Precisa ser **certo**.\n- **C:** É o **habeas corpus**.\n- **D:** A prova é **pré-constituída**.\n- **E:** É o **habeas data**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0019",
+  "topico": "PEDCO-03",
+  "enunciado": "Um hospital particular impede a saída de um paciente que não pagou a conta. O remédio cabível é",
+  "alternativas": {
+   "A": "habeas corpus.",
+   "B": "habeas data.",
+   "C": "mandado de injunção.",
+   "D": "ação popular.",
+   "E": "nenhum, pois o hospital não é autoridade pública."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cabe também contra ato de particular.\n\n- **B:** Não há pedido de **dados**.\n- **C:** Não falta **norma**.\n- **D:** Não há dano a bem **público**.\n- **E:** O HC **alcança** particulares.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0020",
+  "topico": "PEDCO-03",
+  "enunciado": "Uma candidata aprovada dentro das vagas não foi nomeada, e o concurso venceu. Ela tem documentos que provam tudo. Cabe",
+  "alternativas": {
+   "A": "mandado de injunção, pois falta lei de concursos.",
+   "B": "habeas data.",
+   "C": "ação popular.",
+   "D": "habeas corpus.",
+   "E": "mandado de segurança."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Direito líquido e certo contra autoridade.\n\n- **A:** A lei **existe**.\n- **B:** Não se pedem **dados**.\n- **C:** O interesse é **individual**.\n- **D:** Não há ofensa à **locomoção**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0021",
+  "topico": "PEDCO-03",
+  "enunciado": "O prefeito vendeu um prédio público por valor irrisório a um amigo. Um eleitor quer anular o ato. A ação adequada é",
+  "alternativas": {
+   "A": "habeas data.",
+   "B": "mandado de injunção.",
+   "C": "mandado de segurança coletivo.",
+   "D": "habeas corpus.",
+   "E": "ação popular."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Lesão ao patrimônio público e à moralidade.\n\n- **A:** Não se pedem **dados** próprios.\n- **B:** Não falta **norma**.\n- **C:** O eleitor **não** é legitimado.\n- **D:** Não há ofensa à **locomoção**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0022",
+  "topico": "PEDCO-03",
+  "enunciado": "Uma associação criada há **oito meses** quer impetrar mandado de segurança coletivo para seus membros. Ela",
+  "alternativas": {
+   "A": "pode, pois basta estar registrada.",
+   "B": "não pode, pois precisa de um ano de funcionamento.",
+   "C": "pode, se todos os associados derem autorização por escrito.",
+   "D": "não pode, pois precisa de dois anos.",
+   "E": "não pode, pois só partidos podem."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 5º, LXX, b.\n\n- **A:** Falta o **prazo**.\n- **C:** O **tempo** continua faltando.\n- **D:** É **um** ano.\n- **E:** Associações **também** podem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0023",
+  "topico": "PEDCO-03",
+  "enunciado": "Um partido tem um único deputado **estadual** e nenhum parlamentar federal. Quanto ao mandado de segurança coletivo, ele",
+  "alternativas": {
+   "A": "pode impetrar, pois a representação na Assembleia do Estado é suficiente.",
+   "B": "pode, se tiver mais de um ano.",
+   "C": "não pode impetrar.",
+   "D": "não pode, pois só sindicatos podem.",
+   "E": "pode impetrar, pois todo partido pode."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Exige representação no Congresso Nacional.\n\n- **A:** Deve ser no **Congresso**.\n- **B:** Esse prazo é da **associação**.\n- **D:** Partidos **também** podem.\n- **E:** Há o **requisito**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0024",
+  "topico": "PEDCO-03",
+  "enunciado": "A diferença entre habeas corpus preventivo e repressivo é que o preventivo",
+  "alternativas": {
+   "A": "serve para processos civis.",
+   "B": "é usado depois da prisão.",
+   "C": "só pode ser pedido por delegado.",
+   "D": "é usado quando há ameaça à liberdade.",
+   "E": "exige pagamento de custas e contratação de advogado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Expede-se salvo-conduto.\n\n- **A:** Protege a **locomoção**.\n- **B:** Esse é o **repressivo**.\n- **C:** **Qualquer** pessoa pede.\n- **E:** É **gratuito**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0025",
+  "topico": "PEDCO-03",
+  "enunciado": "Um cidadão pede ao Município a relação de gastos com festas, e o pedido é negado. O remédio adequado é",
+  "alternativas": {
+   "A": "mandado de segurança.",
+   "B": "habeas data.",
+   "C": "nenhum, pois gastos públicos são sigilosos por regra.",
+   "D": "mandado de injunção.",
+   "E": "habeas corpus."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A informação é de interesse geral, e não sobre a pessoa dele.\n\n- **B:** Só para dados do **impetrante**.\n- **C:** A regra é a **publicidade**.\n- **D:** Não falta **norma**.\n- **E:** Não há ofensa à **locomoção**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0026",
+  "topico": "PEDCO-03",
+  "enunciado": "O autor de ação popular perdeu a causa, mas agiu de boa-fé. Quanto às custas e à sucumbência, ele",
+  "alternativas": {
+   "A": "está isento.",
+   "B": "deve pagar tudo.",
+   "C": "paga, se tiver renda alta.",
+   "D": "paga só os honorários do advogado do ente público.",
+   "E": "deve pagar metade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Só paga se houver comprovada má-fé.\n\n- **B:** Só com **má-fé**.\n- **C:** O critério é a **má-fé**.\n- **D:** A isenção inclui a **sucumbência**.\n- **E:** É **isento**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0027",
+  "topico": "PEDCO-03",
+  "enunciado": "O juiz percebe, no processo, que o réu está preso sem motivo legal, embora ninguém tenha pedido habeas corpus. Ele",
+  "alternativas": {
+   "A": "deve impetrar mandado de injunção.",
+   "B": "deve remeter o caso ao Congresso Nacional para decisão.",
+   "C": "pode conceder a ordem de ofício.",
+   "D": "precisa aguardar o pedido do advogado.",
+   "E": "só pode conceder com parecer favorável do delegado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sem provocação.\n\n- **A:** Não falta **norma**.\n- **B:** **Não** há essa previsão.\n- **D:** Pode agir de **ofício**.\n- **E:** **Não** é exigido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0028",
+  "topico": "PEDCO-03",
+  "enunciado": "Além de assegurar o conhecimento de informações, o habeas data serve para",
+  "alternativas": {
+   "A": "anular eleição.",
+   "B": "retificar dados.",
+   "C": "obter dados de vizinhos.",
+   "D": "obrigar a imprensa a revelar a fonte de uma reportagem.",
+   "E": "apagar condenação criminal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 5º, LXXII, b.\n\n- **A:** **Não** é a finalidade.\n- **C:** Só os do **impetrante**.\n- **D:** O sigilo da **fonte** é protegido.\n- **E:** **Não** é a finalidade.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0029",
+  "topico": "PEDCO-03",
+  "enunciado": "Conforme entendimento do STF, a impetração de mandado de segurança coletivo por entidade de classe em favor dos associados",
+  "alternativas": {
+   "A": "só vale para os que pagam anuidade.",
+   "B": "depende de autorização individual.",
+   "C": "depende de autorização do Ministério Público.",
+   "D": "exige assembleia com a presença de todos os associados.",
+   "E": "independe da autorização deles."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Súmula 629.\n\n- **A:** **Não** há essa regra.\n- **B:** **Dispensa**.\n- **C:** **Dispensa**.\n- **D:** **Dispensa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0030",
+  "topico": "PEDCO-03",
+  "enunciado": "Relacione os remédios às situações e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Habeas corpus\n\n2. Habeas data\n\n3. Ação popular\n\n( ) Corrigir registro errado sobre si em cadastro do governo.\n\n( ) Anular ato lesivo ao meio ambiente.\n\n( ) Afastar ameaça de prisão ilegal.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "3 – 2 – 1.",
+   "C": "2 – 3 – 1.",
+   "D": "2 – 1 – 3.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A ação popular protege também a **moralidade** e o patrimônio histórico e cultural.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0031",
+  "topico": "PEDCO-03",
+  "enunciado": "O mandado de segurança é chamado de residual porque",
+  "alternativas": {
+   "A": "só cabe depois de perdidos todos os recursos.",
+   "B": "substitui o habeas corpus na defesa da liberdade de locomoção.",
+   "C": "só pode ser usado uma vez por pessoa.",
+   "D": "só cabe quando não for caso de habeas corpus ou habeas data.",
+   "E": "tem valor menor que o das outras ações."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 5º, LXIX.\n\n- **A:** **Não** é o sentido.\n- **B:** É o **contrário**.\n- **C:** **Não** há limite.\n- **E:** **Não** é o sentido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0032",
+  "topico": "PEDCO-03",
+  "enunciado": "Um bombeiro militar foi punido com detenção por autoridade **sem competência** para isso. Conforme o STF, o habeas corpus",
+  "alternativas": {
+   "A": "só cabe depois de cumprida a punição.",
+   "B": "pode discutir a legalidade da punição.",
+   "C": "pode rever se a punição foi justa ou exagerada em seu mérito.",
+   "D": "deve ser trocado por habeas data.",
+   "E": "não cabe em hipótese alguma."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Só o mérito fica fora do exame.\n\n- **A:** A coação pode ser **atual**.\n- **C:** O **mérito** não é examinado.\n- **D:** Não há pedido de **dados**.\n- **E:** Cabe quanto à **legalidade**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0033",
+  "topico": "PEDCO-03",
+  "enunciado": "O diretor de uma faculdade **particular** nega, sem motivo, a emissão de diploma. O mandado de segurança",
+  "alternativas": {
+   "A": "não é cabível, pois ele não é servidor.",
+   "B": "não é cabível, pois diploma é dado pessoal protegido por habeas data.",
+   "C": "é cabível, pois ele exerce atribuição do Poder Público.",
+   "D": "só é cabível se a faculdade for filantrópica.",
+   "E": "é cabível contra qualquer ato de empresa privada."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 5º, LXIX, parte final.\n\n- **A:** O texto **inclui** o agente de pessoa jurídica.\n- **B:** Não é pedido de **informação**.\n- **D:** **Não** é critério.\n- **E:** Só em **atribuição** pública.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0034",
+  "topico": "PEDCO-03",
+  "enunciado": "Um direito constitucional depende de lei que nunca foi feita. O interessado impetra mandado de injunção. Isso é",
+  "alternativas": {
+   "A": "correto, pois a omissão inviabiliza o exercício do direito.",
+   "B": "correto, mas a decisão só vale se o Presidente a sancionar.",
+   "C": "incorreto, pois caberia habeas corpus.",
+   "D": "incorreto, pois caberia ação popular.",
+   "E": "incorreto, pois só o Congresso pode reclamar da falta de lei."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Foi o caso da greve do servidor.\n\n- **B:** Decisão judicial **não** tem sanção.\n- **C:** Não há ofensa à **locomoção**.\n- **D:** Não há ato **lesivo**.\n- **E:** O **titular** pode.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0035",
+  "topico": "PEDCO-03",
+  "enunciado": "Assinale a alternativa correta sobre os remédios constitucionais.",
+  "alternativas": {
+   "A": "O mandado de segurança é sempre gratuito, por previsão expressa da Constituição.",
+   "B": "O habeas corpus pode ser impetrado para proteger empresa.",
+   "C": "A ação popular pode ser proposta pelo Ministério Público.",
+   "D": "O habeas data dispensa advogado, como o habeas corpus.",
+   "E": "A gratuidade prevista no texto alcança habeas corpus e habeas data."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 5º, LXXVII.\n\n- **A:** **Não** é.\n- **B:** Ela **não** se locomove.\n- **C:** É do **cidadão**.\n- **D:** Só o **habeas corpus** dispensa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0036",
+  "topico": "PEDCO-03",
+  "enunciado": "Um estrangeiro em turismo no Recife é preso ilegalmente. Quanto ao habeas corpus, ele",
+  "alternativas": {
+   "A": "deve usar o mandado de segurança.",
+   "B": "só pode ser beneficiado se houver tratado.",
+   "C": "não pode ser beneficiado, pois não reside no País.",
+   "D": "pode ser beneficiado e também pode pedir.",
+   "E": "só pode pedir por meio do consulado do seu país de origem."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O STF estende os direitos a quem está de passagem.\n\n- **A:** É caso de **locomoção**.\n- **B:** **Não** é exigido.\n- **C:** O STF **estende**.\n- **E:** **Não** é exigido.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0037",
+  "topico": "PEDCO-03",
+  "enunciado": "Um vereador pede informação ao SPC, cadastro privado de consulta pública, sobre dívida em **seu** nome, e há recusa. Cabe habeas data porque",
+  "alternativas": {
+   "A": "o banco de dados tem caráter público.",
+   "B": "o SPC é órgão do governo.",
+   "C": "todo pedido de vereador é público.",
+   "D": "a dívida é um documento secreto do Estado.",
+   "E": "o mandado de segurança não existe contra empresas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A alínea \"a\" inclui entidades de caráter público.\n\n- **B:** É **privado**, com caráter público.\n- **C:** O cargo **não** importa.\n- **D:** **Não** é.\n- **E:** O motivo é o tipo de **dado**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0038",
+  "topico": "PEDCO-03",
+  "enunciado": "Um ato lesivo foi praticado por sociedade de economia mista da qual o Estado participa. A ação popular",
+  "alternativas": {
+   "A": "só pode ser proposta por acionista.",
+   "B": "só é cabível se o Estado tiver todo o capital.",
+   "C": "só cabe depois de a entidade reconhecer o prejuízo sofrido.",
+   "D": "não é cabível, pois a entidade tem capital privado.",
+   "E": "é cabível."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Alcança entidade de que o Estado participe.\n\n- **A:** É de qualquer **cidadão**.\n- **B:** Basta **participar**.\n- **C:** **Não** é exigido.\n- **D:** O texto **inclui**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0039",
+  "topico": "PEDCO-03",
+  "enunciado": "A proibição de habeas corpus em punições disciplinares militares aplica-se aos bombeiros militares porque",
+  "alternativas": {
+   "A": "o STF criou a regra por súmula, sem previsão na Constituição.",
+   "B": "o art. 42 remete ao art. 142, § 2º.",
+   "C": "eles integram as Forças Armadas.",
+   "D": "a lei municipal assim determina.",
+   "E": "são servidores civis."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Extensão expressa aos militares dos Estados.\n\n- **A:** A base é **constitucional**.\n- **C:** São **reserva** do Exército, mas do Estado.\n- **D:** A base é **constitucional**.\n- **E:** São **militares**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-03-0040",
+  "topico": "PEDCO-03",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O mandado de injunção pode envolver prerrogativas de nacionalidade, soberania e cidadania.\n\nII. A organização sindical pode impetrar mandado de segurança coletivo.\n\nIII. O habeas data pode ser usado para conhecer dados de terceiro, com autorização do juiz.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O habeas data trata só de informações sobre a pessoa do **impetrante**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

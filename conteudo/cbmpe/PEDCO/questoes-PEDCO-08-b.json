@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEDCO-08-0013",
+  "topico": "PEDCO-08",
+  "enunciado": "A investidura em cargo público efetivo depende de aprovação prévia em",
+  "alternativas": {
+   "A": "análise só de títulos.",
+   "B": "sorteio.",
+   "C": "eleição.",
+   "D": "entrevista com o prefeito.",
+   "E": "concurso público."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 37, II.\n\n- **A:** São **provas** ou provas e títulos.\n- **B:** **Não** há essa previsão.\n- **C:** É para cargo **eletivo**.\n- **D:** Fere a **impessoalidade**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0014",
+  "topico": "PEDCO-08",
+  "enunciado": "O prazo de validade do concurso público será de até",
+  "alternativas": {
+   "A": "um ano, sem prorrogação.",
+   "B": "dois anos, prorrogável uma vez, por igual período.",
+   "C": "três anos, prorrogável uma vez.",
+   "D": "quatro anos, sem prorrogação.",
+   "E": "dois anos, prorrogável duas vezes, por igual período."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 37, III.\n\n- **A:** São até **dois**, com prorrogação.\n- **C:** São até **dois**.\n- **D:** São até **dois**.\n- **E:** Só **uma** vez.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0015",
+  "topico": "PEDCO-08",
+  "enunciado": "O princípio que exige transparência dos atos administrativos é o da",
+  "alternativas": {
+   "A": "publicidade.",
+   "B": "impessoalidade.",
+   "C": "eficiência.",
+   "D": "legalidade.",
+   "E": "moralidade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 37, caput.\n\n- **B:** Trata de **neutralidade**.\n- **C:** Trata de **resultado**.\n- **D:** Trata de **lei**.\n- **E:** Trata de **ética**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0016",
+  "topico": "PEDCO-08",
+  "enunciado": "O cargo em comissão é de livre",
+  "alternativas": {
+   "A": "estabilidade, após três anos.",
+   "B": "acumulação.",
+   "C": "greve.",
+   "D": "nomeação e exoneração.",
+   "E": "criação pelo prefeito, sem lei."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Dispensa concurso.\n\n- **A:** **Não** gera estabilidade.\n- **B:** A acumulação é **vedada**, em regra.\n- **C:** Trata de **outro** tema.\n- **E:** Exige **lei**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0017",
+  "topico": "PEDCO-08",
+  "enunciado": "A autarquia é",
+  "alternativas": {
+   "A": "criada por lei específica.",
+   "B": "criada por contrato.",
+   "C": "autorizada por lei municipal genérica.",
+   "D": "criada por escritura pública registrada em cartório.",
+   "E": "autorizada por decreto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 37, XIX.\n\n- **B:** É criada por **lei**.\n- **C:** Exige lei **específica**.\n- **D:** É criada por **lei**.\n- **E:** É **criada** por lei.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0018",
+  "topico": "PEDCO-08",
+  "enunciado": "A Constituição assegura ao servidor público **civil** o direito à",
+  "alternativas": {
+   "A": "promoção automática.",
+   "B": "livre associação sindical.",
+   "C": "greve sem qualquer limite legal.",
+   "D": "vitaliciedade.",
+   "E": "escolha do local de trabalho."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 37, VI.\n\n- **A:** **Não** há essa garantia.\n- **C:** É nos limites da **lei**.\n- **D:** É de **juízes** e membros do MP.\n- **E:** **Não** há essa garantia.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0019",
+  "topico": "PEDCO-08",
+  "enunciado": "Um prefeito nomeia só amigos para obras e persegue adversários. O princípio mais diretamente violado é o da",
+  "alternativas": {
+   "A": "eficiência.",
+   "B": "continuidade do serviço.",
+   "C": "impessoalidade.",
+   "D": "publicidade.",
+   "E": "razoável duração do processo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sem favorecimento nem perseguição.\n\n- **A:** Trata de **resultado**.\n- **B:** Não está no **caput**.\n- **D:** Trata de **transparência**.\n- **E:** É do **art. 5º**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0020",
+  "topico": "PEDCO-08",
+  "enunciado": "Um edital tem validade de **dois anos**. Se houver prorrogação, o prazo total máximo será de",
+  "alternativas": {
+   "A": "três anos.",
+   "B": "seis anos.",
+   "C": "dois anos.",
+   "D": "cinco anos.",
+   "E": "quatro anos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Dois mais dois.\n\n- **A:** A prorrogação é por **igual** período.\n- **B:** Só há **uma** prorrogação.\n- **C:** Cabe **prorrogar**.\n- **D:** A prorrogação é por **igual** período.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0021",
+  "topico": "PEDCO-08",
+  "enunciado": "Uma servidora efetiva da saúde, enfermeira, quer assumir outro cargo público de enfermeira, com horários compatíveis. A acumulação é",
+  "alternativas": {
+   "A": "permitida só se um dos cargos for de médico.",
+   "B": "permitida.",
+   "C": "vedada, pois só professores acumulam.",
+   "D": "permitida, mesmo com horários sobrepostos.",
+   "E": "vedada, salvo se renunciar a um dos salários."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Dois cargos de profissionais de saúde: art. 37, XVI, c.\n\n- **A:** Vale para profissões **regulamentadas**.\n- **C:** A **saúde** também.\n- **D:** Exige **compatibilidade**.\n- **E:** Pode receber os **dois**, com teto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0022",
+  "topico": "PEDCO-08",
+  "enunciado": "Um agente administrativo quer acumular seu cargo com outro de **agente administrativo**, em horários compatíveis. A acumulação é",
+  "alternativas": {
+   "A": "vedada.",
+   "B": "permitida, se um for em autarquia.",
+   "C": "permitida, por haver compatibilidade.",
+   "D": "permitida, por até dois anos.",
+   "E": "permitida, se os órgãos forem de entes diferentes da federação."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Não está nas exceções do art. 37, XVI.\n\n- **B:** A vedação **alcança** autarquias.\n- **C:** O horário **não** basta.\n- **D:** **Não** há essa regra.\n- **E:** A vedação é **geral**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0023",
+  "topico": "PEDCO-08",
+  "enunciado": "Um servidor estadual foi eleito **Prefeito**. Quanto à remuneração, ele",
+  "alternativas": {
+   "A": "recebe as duas.",
+   "B": "não recebe nenhuma até o fim do mandato.",
+   "C": "pode optar pela do cargo ou pela do mandato.",
+   "D": "recebe só a do cargo, sem opção.",
+   "E": "recebe só a do mandato, sem opção."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 38, II.\n\n- **A:** Isso é possível ao **Vereador**.\n- **B:** Ele **recebe**.\n- **D:** Ele pode **optar**.\n- **E:** Isso é para mandato **federal, estadual ou distrital**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0024",
+  "topico": "PEDCO-08",
+  "enunciado": "Um servidor eleito Deputado Estadual",
+  "alternativas": {
+   "A": "perderá a estabilidade ao fim do mandato.",
+   "B": "acumulará o cargo, se houver horário.",
+   "C": "será exonerado.",
+   "D": "continuará no cargo e doará o subsídio.",
+   "E": "será afastado do cargo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 38, I.\n\n- **A:** **Não** perde.\n- **B:** Isso é do **Vereador**.\n- **C:** É só **afastado**.\n- **D:** Será **afastado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0025",
+  "topico": "PEDCO-08",
+  "enunciado": "Uma concessionária **privada** de transporte coletivo causa acidente por falha do motorista. Quanto à vítima, a empresa responde",
+  "alternativas": {
+   "A": "de forma subjetiva, por ser empresa privada.",
+   "B": "só na esfera penal.",
+   "C": "apenas se o Estado não tiver dinheiro para pagar.",
+   "D": "de forma objetiva.",
+   "E": "só se provado o dolo do motorista."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Presta serviço público: art. 37, § 6º.\n\n- **A:** A regra **inclui** as privadas prestadoras.\n- **B:** É responsabilidade **civil**.\n- **C:** Responde **ela** própria.\n- **E:** **Não** se exige culpa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0026",
+  "topico": "PEDCO-08",
+  "enunciado": "O Estado indenizou a vítima de um acidente causado por servidor **sem** dolo nem culpa. A ação de regresso contra ele",
+  "alternativas": {
+   "A": "é cabível, com desconto em folha.",
+   "B": "não é cabível.",
+   "C": "só não cabe se ele for militar.",
+   "D": "é obrigatória no prazo de trinta dias após o pagamento.",
+   "E": "é cabível em qualquer caso."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Exige dolo ou culpa.\n\n- **A:** **Não** cabe.\n- **C:** O critério é a **culpa**.\n- **D:** **Não** cabe.\n- **E:** Exige **dolo ou culpa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0027",
+  "topico": "PEDCO-08",
+  "enunciado": "Extinto o cargo de um servidor estável, ele ficará",
+  "alternativas": {
+   "A": "em disponibilidade, com remuneração proporcional.",
+   "B": "exonerado, com indenização.",
+   "C": "em disponibilidade, com remuneração integral por toda a vida.",
+   "D": "reintegrado.",
+   "E": "aposentado compulsoriamente."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 41, § 3º: até o aproveitamento.\n\n- **B:** Fica em **disponibilidade**.\n- **C:** É **proporcional**.\n- **D:** É para demissão **invalidada**.\n- **E:** **Não** é o caso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0028",
+  "topico": "PEDCO-08",
+  "enunciado": "As funções de confiança e os cargos em comissão destinam-se apenas às atribuições de",
+  "alternativas": {
+   "A": "direção, fiscalização e atendimento direto ao público.",
+   "B": "polícia e tributação.",
+   "C": "qualquer atividade do órgão.",
+   "D": "limpeza, vigilância e portaria.",
+   "E": "direção, chefia e assessoramento."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 37, V.\n\n- **A:** **Não** é o texto.\n- **B:** **Não** é o texto.\n- **C:** Há **limite**.\n- **D:** **Não** é o texto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0029",
+  "topico": "PEDCO-08",
+  "enunciado": "A contratação de pessoal por tempo determinado exige",
+  "alternativas": {
+   "A": "que o contratado seja militar.",
+   "B": "autorização do Tribunal de Justiça.",
+   "C": "necessidade temporária de excepcional interesse público.",
+   "D": "concurso de títulos.",
+   "E": "que o cargo seja permanente e esteja vago há mais de um ano."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 37, IX.\n\n- **A:** **Não** é o requisito.\n- **B:** **Não** é o requisito.\n- **D:** **Não** é o requisito.\n- **E:** A necessidade é **temporária**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0030",
+  "topico": "PEDCO-08",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A estabilidade exige avaliação especial de desempenho.\n\n( ) O cargo em comissão gera estabilidade após três anos.\n\n( ) A lei reservará percentual de cargos para pessoas com deficiência.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A estabilidade é só de quem ocupa cargo **efetivo**, por concurso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0031",
+  "topico": "PEDCO-08",
+  "enunciado": "A propaganda dos órgãos públicos deve ter caráter",
+  "alternativas": {
+   "A": "de promoção do governante.",
+   "B": "eleitoral, no ano da eleição.",
+   "C": "sigiloso.",
+   "D": "educativo, informativo ou de orientação social.",
+   "E": "comercial, para aumentar a arrecadação do órgão."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 37, § 1º.\n\n- **A:** É **vedada**.\n- **B:** **Não** é o texto.\n- **C:** Trata de **publicidade**.\n- **E:** **Não** é o texto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0032",
+  "topico": "PEDCO-08",
+  "enunciado": "Um servidor foi demitido e absolvido pela Justiça, que anulou a demissão. Outro servidor **estável** ocupava a vaga. Este será",
+  "alternativas": {
+   "A": "reintegrado.",
+   "B": "reconduzido ao cargo de origem, sem indenização.",
+   "C": "mantido na vaga, e o outro recebe indenização em dinheiro.",
+   "D": "reconduzido, com indenização.",
+   "E": "demitido."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 41, § 2º; ou aproveitado, ou posto em disponibilidade.\n\n- **A:** Isso é o **demitido** que volta.\n- **C:** O demitido **volta**.\n- **D:** É **sem** indenização.\n- **E:** É **reconduzido**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0033",
+  "topico": "PEDCO-08",
+  "enunciado": "Uma viatura de emergência atropela um pedestre que se jogou de propósito na frente dela. O Estado",
+  "alternativas": {
+   "A": "sempre responde, pois a responsabilidade é objetiva.",
+   "B": "nunca responde por atos de militares.",
+   "C": "pode ser isento, por culpa exclusiva da vítima.",
+   "D": "só responde se o motorista for condenado.",
+   "E": "responde em dobro, por se tratar de veículo de emergência."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Rompe o nexo causal; a responsabilidade é objetiva, mas não absoluta.\n\n- **A:** Há **excludentes**.\n- **B:** **Responde**, em regra.\n- **D:** **Não** é o critério.\n- **E:** **Não** há essa regra.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0034",
+  "topico": "PEDCO-08",
+  "enunciado": "Um servidor em estágio probatório, com **dois** anos de exercício, afirma ser estável. Ele está",
+  "alternativas": {
+   "A": "certo, se passou em primeiro lugar.",
+   "B": "certo, pois são dois anos.",
+   "C": "certo, se foi aprovado em avaliação antecipada pela chefia.",
+   "D": "errado, pois são exigidos cinco anos.",
+   "E": "errado, pois são exigidos três anos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Além da avaliação especial.\n\n- **A:** **Não** é critério.\n- **B:** Dois é a **vitaliciedade** do juiz.\n- **C:** O **tempo** é indispensável.\n- **D:** São **três**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0035",
+  "topico": "PEDCO-08",
+  "enunciado": "O servidor estável teve desempenho insuficiente na avaliação periódica. Ele pode perder o cargo por esse motivo, desde que",
+  "alternativas": {
+   "A": "haja decreto do Governador.",
+   "B": "a avaliação seja sigilosa, sem direito de resposta.",
+   "C": "o chefe imediato decida sozinho.",
+   "D": "haja lei complementar e ampla defesa.",
+   "E": "ele tenha mais de 60 anos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 41, § 1º, III.\n\n- **A:** Exige **lei complementar**.\n- **B:** Exige **ampla defesa**.\n- **C:** Exige **procedimento** com defesa.\n- **E:** **Não** é critério.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0036",
+  "topico": "PEDCO-08",
+  "enunciado": "Um gestor pratica ato de improbidade. Quanto aos direitos políticos e à função pública, a Constituição prevê, respectivamente,",
+  "alternativas": {
+   "A": "suspensão e perda.",
+   "B": "perda e perda.",
+   "C": "perda e suspensão.",
+   "D": "cassação e perda.",
+   "E": "suspensão e suspensão."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 37, § 4º.\n\n- **B:** Os direitos políticos são **suspensos**.\n- **C:** Está **trocado**.\n- **D:** Cassação é **vedada**.\n- **E:** A função é **perdida**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0037",
+  "topico": "PEDCO-08",
+  "enunciado": "Assinale a alternativa correta sobre a administração pública.",
+  "alternativas": {
+   "A": "A remuneração dos servidores pode ser fixada por portaria do secretário de administração.",
+   "B": "Os acréscimos pecuniários não serão acumulados para concessão de acréscimos ulteriores.",
+   "C": "O estrangeiro nunca pode ocupar cargo público.",
+   "D": "É permitida a vinculação de remunerações entre carreiras.",
+   "E": "A proibição de acumular não alcança empresas públicas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 37, XIV: veda o \"efeito cascata\".\n\n- **A:** Exige **lei** específica.\n- **C:** Pode, na **forma da lei**.\n- **D:** É **vedada**.\n- **E:** **Alcança**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0038",
+  "topico": "PEDCO-08",
+  "enunciado": "Lei autoriza a instituição de uma sociedade de economia mista. Depois, ela quer criar uma **subsidiária**. Isso",
+  "alternativas": {
+   "A": "depende de autorização legislativa.",
+   "B": "depende de decisão do Tribunal de Contas.",
+   "C": "é proibido.",
+   "D": "depende só do voto dos acionistas privados.",
+   "E": "independe de autorização."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 37, XX.\n\n- **B:** É **legislativa**.\n- **C:** É **permitido**, com autorização.\n- **D:** É **legislativa**.\n- **E:** **Depende**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0039",
+  "topico": "PEDCO-08",
+  "enunciado": "Um aprovado em 3º lugar, em concurso com **5 vagas**, não foi nomeado até o fim da validade. Conforme o STF, ele tem",
+  "alternativas": {
+   "A": "mera expectativa de direito.",
+   "B": "direito só a indenização.",
+   "C": "direito à nomeação, desde que haja novo concurso aberto na mesma área.",
+   "D": "direito à nomeação.",
+   "E": "nenhum direito, pois a nomeação é livre."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Aprovado dentro do número de vagas.\n\n- **A:** Isso é **fora** das vagas, em regra.\n- **B:** Tem direito à **nomeação**.\n- **C:** **Não** é condição.\n- **E:** Dentro das vagas, há **direito**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-08-0040",
+  "topico": "PEDCO-08",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A nomeação sem concurso para cargo efetivo implica nulidade do ato e punição da autoridade responsável.\n\nII. O tempo de afastamento para mandato eletivo conta para promoção por merecimento.\n\nIII. Obras e compras públicas dependem de licitação, ressalvados os casos da legislação.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O tempo conta para todos os efeitos, **exceto** promoção por merecimento.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEDCO-10-0013",
+  "topico": "PEDCO-10",
+  "enunciado": "A Câmara dos Deputados compõe-se de representantes",
+  "alternativas": {
+   "A": "do povo.",
+   "B": "dos partidos.",
+   "C": "dos Estados.",
+   "D": "dos sindicatos.",
+   "E": "dos Municípios."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 45: sistema proporcional.\n\n- **B:** Representam o **povo**.\n- **C:** São os do **Senado**.\n- **D:** Representam o **povo**.\n- **E:** **Não** têm representação própria.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0014",
+  "topico": "PEDCO-10",
+  "enunciado": "O mandato do Senador é de",
+  "alternativas": {
+   "A": "seis anos.",
+   "B": "dez anos.",
+   "C": "oito anos.",
+   "D": "dois anos.",
+   "E": "quatro anos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Duas legislaturas.\n\n- **A:** São **oito**.\n- **B:** São **oito**.\n- **D:** São **oito**.\n- **E:** É o do **Deputado**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0015",
+  "topico": "PEDCO-10",
+  "enunciado": "Cada Estado e o Distrito Federal elegem",
+  "alternativas": {
+   "A": "oito Senadores.",
+   "B": "dois Senadores.",
+   "C": "quatro Senadores.",
+   "D": "um número de Senadores proporcional à população.",
+   "E": "três Senadores."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 46, § 1º.\n\n- **A:** **Oito** é o mínimo de deputados.\n- **B:** São **três**.\n- **C:** **Quatro** deputados é o número do Território.\n- **D:** É número **fixo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0016",
+  "topico": "PEDCO-10",
+  "enunciado": "O controle externo das contas da União é exercido pelo Congresso Nacional com o auxílio",
+  "alternativas": {
+   "A": "do Supremo Tribunal Federal.",
+   "B": "do Tribunal de Contas da União.",
+   "C": "da Receita Federal.",
+   "D": "da Advocacia-Geral da União.",
+   "E": "do Banco Central."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 71.\n\n- **A:** É do **TCU**.\n- **C:** É do **TCU**.\n- **D:** É do **TCU**.\n- **E:** É do **TCU**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0017",
+  "topico": "PEDCO-10",
+  "enunciado": "O silêncio do Presidente sobre o projeto de lei, passados quinze dias úteis, importa",
+  "alternativas": {
+   "A": "sanção.",
+   "B": "veto.",
+   "C": "devolução ao Congresso.",
+   "D": "nova votação nas duas Casas.",
+   "E": "arquivamento."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 66, § 3º.\n\n- **B:** O silêncio **aprova**.\n- **C:** O silêncio **aprova**.\n- **D:** O silêncio **aprova**.\n- **E:** O silêncio **aprova**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0018",
+  "topico": "PEDCO-10",
+  "enunciado": "A emenda à Constituição é promulgada",
+  "alternativas": {
+   "A": "pelo Tribunal Superior Eleitoral.",
+   "B": "pelo Supremo Tribunal Federal.",
+   "C": "pelas Mesas da Câmara e do Senado.",
+   "D": "pelo Procurador-Geral da República.",
+   "E": "pelo Presidente da República."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 60, § 3º.\n\n- **A:** **Não** participa.\n- **B:** **Não** participa.\n- **D:** **Não** participa.\n- **E:** Ele **não** participa.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0019",
+  "topico": "PEDCO-10",
+  "enunciado": "Um deputado federal faz críticas duras a um ministro em discurso no plenário. Quanto a essas palavras, ele é",
+  "alternativas": {
+   "A": "responsável perante o Tribunal de Contas da União.",
+   "B": "inviolável só depois de um ano de mandato.",
+   "C": "inviolável só na esfera penal.",
+   "D": "responsável, se houver ofensa à honra.",
+   "E": "inviolável, civil e penalmente."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Imunidade material: art. 53.\n\n- **A:** É **inviolável**.\n- **B:** **Não** há prazo.\n- **C:** Também na **civil**.\n- **D:** É **inviolável** no mandato.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0020",
+  "topico": "PEDCO-10",
+  "enunciado": "Um senador, já diplomado, só pode ser preso, antes de condenação definitiva,",
+  "alternativas": {
+   "A": "por ordem do Presidente da República, em caso de urgência.",
+   "B": "em flagrante de crime inafiançável.",
+   "C": "em qualquer flagrante.",
+   "D": "com autorização do seu partido.",
+   "E": "por ordem do delegado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 53, § 2º.\n\n- **A:** **Não** há essa previsão.\n- **C:** Só de crime **inafiançável**.\n- **D:** **Não** há essa previsão.\n- **E:** Exige o **flagrante** citado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0021",
+  "topico": "PEDCO-10",
+  "enunciado": "Compete **privativamente** ao Senado Federal",
+  "alternativas": {
+   "A": "autorizar o processo contra o Presidente da República, por dois terços.",
+   "B": "sancionar as leis aprovadas.",
+   "C": "autorizar referendo e convocar plebiscito.",
+   "D": "julgar anualmente as contas do Presidente.",
+   "E": "julgar o Presidente da República por crime de responsabilidade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 52, I.\n\n- **A:** É da **Câmara**.\n- **B:** É do **Presidente**.\n- **C:** É do **Congresso**.\n- **D:** É do **Congresso**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0022",
+  "topico": "PEDCO-10",
+  "enunciado": "Compete **exclusivamente** ao Congresso Nacional",
+  "alternativas": {
+   "A": "autorizar referendo e convocar plebiscito.",
+   "B": "editar medidas provisórias.",
+   "C": "aprovar a escolha do Procurador-Geral da República.",
+   "D": "processar e julgar os Ministros do Supremo por crime de responsabilidade.",
+   "E": "conceder indulto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 49, XV.\n\n- **B:** É do **Presidente**.\n- **C:** É do **Senado**.\n- **D:** É do **Senado**.\n- **E:** É do **Presidente**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0023",
+  "topico": "PEDCO-10",
+  "enunciado": "A Câmara tem 513 deputados. Para criar uma comissão parlamentar de inquérito, o requerimento deve ter, no mínimo, assinaturas de",
+  "alternativas": {
+   "A": "103 deputados.",
+   "B": "342 deputados.",
+   "C": "257 deputados.",
+   "D": "171 deputados.",
+   "E": "308 deputados."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Um terço: art. 58, § 3º.\n\n- **A:** É um **quinto**.\n- **B:** São dois **terços**.\n- **C:** É a maioria **absoluta**.\n- **E:** São três **quintos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0024",
+  "topico": "PEDCO-10",
+  "enunciado": "O Presidente vetou apenas uma palavra de um artigo. O veto é",
+  "alternativas": {
+   "A": "válido, pois o veto parcial é livre.",
+   "B": "inconstitucional, pois deve abranger o texto integral do dispositivo.",
+   "C": "válido, se o Congresso não reclamar em trinta dias.",
+   "D": "inconstitucional, pois não existe veto parcial.",
+   "E": "válido, se a palavra for contrária ao interesse público e o veto for motivado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 66, § 2º.\n\n- **A:** Há **limite**.\n- **C:** O **limite** é constitucional.\n- **D:** **Existe**.\n- **E:** Há **limite**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0025",
+  "topico": "PEDCO-10",
+  "enunciado": "O veto do Presidente pode ser rejeitado",
+  "alternativas": {
+   "A": "pelo Supremo Tribunal Federal.",
+   "B": "por três quintos, em dois turnos, em cada Casa do Congresso Nacional.",
+   "C": "pela maioria absoluta dos Deputados e Senadores, em sessão conjunta.",
+   "D": "por dois terços do Senado.",
+   "E": "por maioria simples da Câmara."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 66, § 4º.\n\n- **A:** É ato **político**.\n- **B:** Isso é **emenda**.\n- **D:** É maioria **absoluta** das duas Casas.\n- **E:** É maioria **absoluta** das duas Casas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0026",
+  "topico": "PEDCO-10",
+  "enunciado": "É vedada a edição de medida provisória sobre",
+  "alternativas": {
+   "A": "saúde pública.",
+   "B": "criação de benefício assistencial em calamidade.",
+   "C": "direito penal.",
+   "D": "organização de programas sociais.",
+   "E": "educação básica."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 62, § 1º, I, b.\n\n- **A:** **Não** está vedada.\n- **B:** **Não** está vedada, em regra.\n- **D:** **Não** está vedada.\n- **E:** **Não** está vedada.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0027",
+  "topico": "PEDCO-10",
+  "enunciado": "Uma medida provisória não foi apreciada em **45 dias** da publicação. A consequência é",
+  "alternativas": {
+   "A": "perder a eficácia.",
+   "B": "entrar em regime de urgência e trancar a pauta da Casa.",
+   "C": "ser enviada ao Supremo Tribunal Federal para validação.",
+   "D": "ser arquivada.",
+   "E": "virar lei automaticamente."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 62, § 6º.\n\n- **A:** Isso é aos **60**, com prorrogação.\n- **C:** **Não** há essa previsão.\n- **D:** **Tranca** a pauta.\n- **E:** Precisa de **votação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0028",
+  "topico": "PEDCO-10",
+  "enunciado": "As contas do Presidente da República são julgadas",
+  "alternativas": {
+   "A": "pelo Congresso Nacional.",
+   "B": "pelo Supremo Tribunal Federal.",
+   "C": "pela Controladoria-Geral da União, com recurso ao Senado.",
+   "D": "pelo Tribunal de Contas da União.",
+   "E": "pelo Senado Federal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 49, IX.\n\n- **B:** É do **Congresso**.\n- **C:** É do **Congresso**.\n- **D:** Só emite **parecer** prévio.\n- **E:** É do **Congresso**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0029",
+  "topico": "PEDCO-10",
+  "enunciado": "Um deputado faltou, sem licença, a mais de um terço das sessões ordinárias da sessão legislativa. A perda do mandato será",
+  "alternativas": {
+   "A": "automática, sem direito a defesa.",
+   "B": "decidida pelo Plenário, por maioria absoluta.",
+   "C": "decretada pelo Presidente da República.",
+   "D": "decidida pelo Tribunal de Contas da União em trinta dias.",
+   "E": "declarada pela Mesa da Casa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 55, III e § 3º.\n\n- **A:** Há **ampla defesa**.\n- **B:** Isso é para **decoro** e condenação.\n- **C:** **Não** participa.\n- **D:** É da **Mesa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0030",
+  "topico": "PEDCO-10",
+  "enunciado": "Relacione as espécies aos quóruns e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Lei ordinária\n\n2. Lei complementar\n\n3. Emenda à Constituição\n\n( ) Três quintos, em dois turnos.\n\n( ) Maioria simples.\n\n( ) Maioria absoluta.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A emenda é votada em **cada Casa** e não vai à sanção.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0031",
+  "topico": "PEDCO-10",
+  "enunciado": "Não será objeto de deliberação a proposta de emenda que pretenda abolir",
+  "alternativas": {
+   "A": "o número de senadores.",
+   "B": "o horário de sessões do Congresso Nacional.",
+   "C": "a reeleição.",
+   "D": "o voto secreto.",
+   "E": "o voto obrigatório."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 60, § 4º, II.\n\n- **A:** **Não** é cláusula pétrea.\n- **B:** **Não** é cláusula pétrea.\n- **C:** **Não** é cláusula pétrea.\n- **E:** **Não** é cláusula pétrea.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0032",
+  "topico": "PEDCO-10",
+  "enunciado": "Uma proposta de emenda foi apresentada por **170** dos 513 deputados. Quanto à iniciativa, ela",
+  "alternativas": {
+   "A": "não cumpre, pois exige maioria absoluta.",
+   "B": "não cumpre o mínimo de um terço.",
+   "C": "cumpre, se o Presidente da República apoiar por escrito.",
+   "D": "cumpre, pois qualquer deputado pode propor emenda.",
+   "E": "cumpre, pois basta um quinto."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Seriam necessários 171.\n\n- **A:** É **um terço**.\n- **C:** A iniciativa dele é **própria**.\n- **D:** É **um terço**.\n- **E:** É **um terço**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0033",
+  "topico": "PEDCO-10",
+  "enunciado": "O Senado tem 81 membros. Para condenar o Presidente da República por crime de responsabilidade, são necessários, no mínimo,",
+  "alternativas": {
+   "A": "81 votos.",
+   "B": "41 votos.",
+   "C": "27 votos.",
+   "D": "54 votos.",
+   "E": "49 votos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Dois terços: art. 52, parágrafo único.\n\n- **A:** **Não** é unanimidade.\n- **B:** É a maioria **absoluta**.\n- **C:** É um **terço**.\n- **E:** São três **quintos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0034",
+  "topico": "PEDCO-10",
+  "enunciado": "Durante intervenção federal em um Estado, o Congresso quer votar uma emenda à Constituição. Isso",
+  "alternativas": {
+   "A": "é vedado enquanto durar a intervenção.",
+   "B": "é vedado só quando há estado de sítio.",
+   "C": "é permitido, com aprovação por quatro quintos dos membros.",
+   "D": "é permitido, por ser só em um Estado.",
+   "E": "é permitido, se a emenda não tratar de segurança."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 60, § 1º.\n\n- **B:** Inclui **intervenção** e defesa.\n- **C:** **Não** há essa exceção.\n- **D:** A vedação é **geral**.\n- **E:** A vedação é **geral**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0035",
+  "topico": "PEDCO-10",
+  "enunciado": "Uma comissão parlamentar de inquérito determina, por decisão própria e fundamentada, a quebra de sigilo **bancário** de um investigado. Conforme o STF, isso é",
+  "alternativas": {
+   "A": "possível só para servidores públicos.",
+   "B": "impossível, pois todo sigilo só cai com ordem judicial de tribunal superior.",
+   "C": "possível, assim como a prisão preventiva.",
+   "D": "impossível, pois a comissão só ouve testemunhas.",
+   "E": "possível, pois ela tem poderes de investigação próprios das autoridades judiciais."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Já a interceptação telefônica exige juiz.\n\n- **A:** Vale para **investigados** em geral.\n- **B:** O bancário **pode**.\n- **C:** Ela **não** decreta prisão.\n- **D:** Tem **mais** poderes.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0036",
+  "topico": "PEDCO-10",
+  "enunciado": "Uma proposta de emenda foi rejeitada em maio. O mesmo conteúdo pode ser reapresentado",
+  "alternativas": {
+   "A": "no mês seguinte, por maioria absoluta.",
+   "B": "nunca mais.",
+   "C": "na sessão legislativa seguinte.",
+   "D": "na próxima legislatura, depois de novas eleições.",
+   "E": "no mesmo ano, se o Presidente pedir."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 60, § 5º.\n\n- **A:** Isso vale para projeto de **lei** (art. 67).\n- **B:** **Pode**, no ano seguinte.\n- **D:** Basta a próxima **sessão**.\n- **E:** É **vedado**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0037",
+  "topico": "PEDCO-10",
+  "enunciado": "A Assembleia Legislativa de Pernambuco, sozinha, aprova proposta de emenda à Constituição **Federal**. Quanto à iniciativa,",
+  "alternativas": {
+   "A": "falta o apoio de mais da metade das Assembleias.",
+   "B": "está correta, se aprovada por três quintos dos seus deputados.",
+   "C": "está correta, pois cada Assembleia pode propor.",
+   "D": "é impossível, pois Assembleias não propõem emenda.",
+   "E": "falta apenas a sanção do Governador."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 60, III.\n\n- **B:** Cada uma decide por maioria **relativa**, e faltam as outras.\n- **C:** Exige **mais da metade**.\n- **D:** **Podem**, em conjunto.\n- **E:** **Não** há sanção.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0038",
+  "topico": "PEDCO-10",
+  "enunciado": "Um deputado cometeu crime **depois** da diplomação, e o Supremo recebeu a denúncia. A Câmara pode",
+  "alternativas": {
+   "A": "julgar o deputado no lugar do Supremo.",
+   "B": "sustar a ação, só se todos os líderes concordarem.",
+   "C": "nada fazer, pois não há mais imunidade processual.",
+   "D": "sustar o andamento da ação, pela maioria de seus membros.",
+   "E": "anular a denúncia."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 53, § 3º.\n\n- **A:** Só **sustar**.\n- **B:** É por **maioria** dos membros.\n- **C:** **Há**.\n- **E:** Só **sustar**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0039",
+  "topico": "PEDCO-10",
+  "enunciado": "Assinale a alternativa correta sobre o Poder Legislativo.",
+  "alternativas": {
+   "A": "O Tribunal de Contas da União integra o Poder Judiciário.",
+   "B": "O número de deputados por Estado é igual para todos, como no Senado.",
+   "C": "As imunidades parlamentares subsistem durante o estado de sítio, em regra.",
+   "D": "O decreto legislativo depende de sanção presidencial.",
+   "E": "A medida provisória começa a ser votada no Senado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 53, § 8º: suspensão só por dois terços da Casa.\n\n- **A:** Auxilia o **Legislativo**.\n- **B:** É **proporcional**, de 8 a 70.\n- **D:** **Não** depende.\n- **E:** Começa na **Câmara**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-10-0040",
+  "topico": "PEDCO-10",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Congresso pode sustar atos do Executivo que exorbitem do poder regulamentar.\n\nII. No julgamento do Presidente por crime de responsabilidade, a sessão é presidida pelo Presidente do Senado.\n\nIII. O veto parcial pode atingir um inciso inteiro.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Quem preside é o Presidente do **Supremo Tribunal Federal**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
