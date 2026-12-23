@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEMAT-17-0013",
+  "topico": "PEMAT-17",
+  "enunciado": "A solução da equação \\(2^x = 128\\) é",
+  "alternativas": {
+   "A": "126",
+   "B": "6",
+   "C": "64",
+   "D": "8",
+   "E": "7"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(128 = 2^7\\).\n\n- **A:** **Subtraiu** 2.\n- **B:** \\(2^6 = \\mathbf{64}\\).\n- **C:** **Dividiu** 128 por 2.\n- **D:** \\(2^8 = \\mathbf{256}\\).",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0014",
+  "topico": "PEMAT-17",
+  "enunciado": "O valor de \\(\\log 1.000\\), na base 10, é",
+  "alternativas": {
+   "A": "4",
+   "B": "3",
+   "C": "30",
+   "D": "100",
+   "E": "0,001"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(10^3 = 1.000\\).\n\n- **A:** Contou os **algarismos**.\n- **C:** Multiplicou 3 por **10**.\n- **D:** Dividiu por **10**.\n- **E:** É o **inverso** de 1.000.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0015",
+  "topico": "PEMAT-17",
+  "enunciado": "O valor de \\(\\log_5 1\\) é",
+  "alternativas": {
+   "A": "0",
+   "B": "−1",
+   "C": "1",
+   "D": "\\(\\tfrac15\\)",
+   "E": "5"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(5^0 = 1\\).\n\n- **B:** Esse é \\(\\log_5 \\tfrac15\\).\n- **C:** Esse é \\(\\log_5 \\mathbf5\\).\n- **D:** Dividiu 1 por **5**.\n- **E:** É a **base**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0016",
+  "topico": "PEMAT-17",
+  "enunciado": "A função \\(f(x) = 3 \\cdot 2^x\\) tem \\(f(4)\\) igual a",
+  "alternativas": {
+   "A": "1.296",
+   "B": "24",
+   "C": "162",
+   "D": "48",
+   "E": "19"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(3 \\times 16\\).\n\n- **A:** Calculou \\((3 \\cdot 2)^4\\).\n- **B:** Calculou \\(3 \\cdot 2 \\cdot 4\\).\n- **C:** Calculou \\(2 \\cdot 3^4\\).\n- **E:** **Somou** 3 e 16.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0017",
+  "topico": "PEMAT-17",
+  "enunciado": "Assinale a alternativa que apresenta uma função exponencial **decrescente**.",
+  "alternativas": {
+   "A": "\\(f(x) = (1{,}01)^x\\)",
+   "B": "\\(f(x) = (0{,}4)^x\\)",
+   "C": "\\(f(x) = \\left(\\tfrac54\\right)^x\\)",
+   "D": "\\(f(x) = x^4\\)",
+   "E": "\\(f(x) = 4^x\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Base entre 0 e 1.\n\n- **A:** Base **maior** que 1.\n- **C:** Base **maior** que 1.\n- **D:** A variável está na **base**: é potência.\n- **E:** Base **maior** que 1.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0018",
+  "topico": "PEMAT-17",
+  "enunciado": "Se \\(\\log_x 49 = 2\\), então a base \\(x\\) é",
+  "alternativas": {
+   "A": "−7",
+   "B": "98",
+   "C": "7",
+   "D": "47",
+   "E": "24,5"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(x^2 = 49\\), com \\(x > 0\\).\n\n- **A:** A base deve ser **positiva**.\n- **B:** **Multiplicou** por 2.\n- **D:** **Subtraiu** 2.\n- **E:** **Dividiu** 49 por 2.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0019",
+  "topico": "PEMAT-17",
+  "enunciado": "A solução da equação \\(9^{x} = 27\\) é",
+  "alternativas": {
+   "A": "\\(\\tfrac23\\)",
+   "B": "3",
+   "C": "18",
+   "D": "2",
+   "E": "1,5"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(3^{2x} = 3^3\\).\n\n- **A:** **Inverteu**: \\(27^x = 9\\).\n- **B:** **Dividiu** 27 por 9.\n- **C:** **Subtraiu** as bases.\n- **D:** \\(9^2 = \\mathbf{81}\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0020",
+  "topico": "PEMAT-17",
+  "enunciado": "Adotando \\(\\log 2 = 0{,}30\\), o valor de \\(\\log 5\\) é",
+  "alternativas": {
+   "A": "0,70",
+   "B": "1,30",
+   "C": "0,15",
+   "D": "0,60",
+   "E": "0,75"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\log\\tfrac{10}{2} = 1 - 0{,}30\\).\n\n- **B:** É \\(\\log \\mathbf{20}\\).\n- **C:** **Dividiu** 0,30 por 2.\n- **D:** É \\(\\log \\mathbf4\\).\n- **E:** Multiplicou 0,30 por **2,5**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0021",
+  "topico": "PEMAT-17",
+  "enunciado": "Uma população de 5.000 habitantes cresce 20% a cada década. Após \\(t\\) décadas, ela será",
+  "alternativas": {
+   "A": "\\(5.000 \\cdot 0{,}2^t\\)",
+   "B": "\\(5.000 \\cdot 20^t\\)",
+   "C": "\\(5.000 + 1.000t\\)",
+   "D": "\\(6.000^t\\)",
+   "E": "\\(5.000 \\cdot 1{,}2^t\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Multiplica-se por 1,2 a cada década.\n\n- **A:** Assim ela **diminuiria**.\n- **B:** Usou a taxa **sem** converter.\n- **C:** Assim o crescimento seria **linear**.\n- **D:** O valor inicial **não** é elevado a \\(t\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0022",
+  "topico": "PEMAT-17",
+  "enunciado": "Se \\(\\log_2 a = 5\\) e \\(\\log_2 b = 3\\), então \\(\\log_2 \\dfrac{a^2}{b}\\) é",
+  "alternativas": {
+   "A": "22",
+   "B": "4",
+   "C": "7",
+   "D": "13",
+   "E": "\\(\\tfrac{10}{3}\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(2 \\cdot 5 - 3\\).\n\n- **A:** Calculou \\(5^2 - 3\\).\n- **B:** Multiplicou por 2 a **diferença** \\(5 - 3\\).\n- **D:** **Somou** o de b.\n- **E:** **Dividiu** os logaritmos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0023",
+  "topico": "PEMAT-17",
+  "enunciado": "A desintegração de um material reduz sua massa à metade a cada 3 anos. De 240 g, restarão 30 g após",
+  "alternativas": {
+   "A": "3 anos.",
+   "B": "24 anos.",
+   "C": "6 anos.",
+   "D": "9 anos.",
+   "E": "12 anos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(240 \\to 120 \\to 60 \\to 30\\): três meias-vidas.\n\n- **A:** É **uma** meia-vida.\n- **B:** Dividiu 240 por 30 e multiplicou por **3**.\n- **C:** Contou **duas**: restariam 60 g.\n- **E:** Contou **quatro** meias-vidas.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0024",
+  "topico": "PEMAT-17",
+  "enunciado": "A solução da equação \\(\\log_2 (3x - 1) = 5\\) é",
+  "alternativas": {
+   "A": "\\(\\tfrac{31}{3}\\)",
+   "B": "11",
+   "C": "\\(\\tfrac{11}{3}\\)",
+   "D": "\\(\\tfrac{26}{3}\\)",
+   "E": "2"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(3x - 1 = 32\\).\n\n- **A:** Errou o **sinal** do 1.\n- **C:** Usou \\(2 \\cdot 5 = \\mathbf{10}\\).\n- **D:** Usou \\(5^2 = \\mathbf{25}\\).\n- **E:** Igualou \\(3x - 1\\) a **5**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0025",
+  "topico": "PEMAT-17",
+  "enunciado": "A inequação \\(2^{x+1} \\le 32\\) tem como solução, nos reais,",
+  "alternativas": {
+   "A": "\\(x \\le 4\\)",
+   "B": "\\(x \\ge 4\\)",
+   "C": "\\(x \\le 6\\)",
+   "D": "\\(x \\le 15\\)",
+   "E": "\\(x \\le 5\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(x + 1 \\le 5\\); a base maior que 1 mantém o sentido.\n\n- **B:** **Inverteu** o sentido sem motivo.\n- **C:** **Somou** 1 em vez de subtrair.\n- **D:** **Dividiu** 32 por 2 e subtraiu 1.\n- **E:** Esqueceu o **+1**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0026",
+  "topico": "PEMAT-17",
+  "enunciado": "Usando \\(\\log 2 = 0{,}30\\) e \\(\\log 3 = 0{,}48\\), a solução de \\(2^x = 3\\) é, aproximadamente,",
+  "alternativas": {
+   "A": "0,78",
+   "B": "1,6",
+   "C": "1,5",
+   "D": "0,18",
+   "E": "0,625"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(x = \\tfrac{\\log 3}{\\log 2} = 0{,}48 \\div 0{,}30\\).\n\n- **A:** **Somou** os logaritmos.\n- **C:** **Dividiu** 3 por 2.\n- **D:** **Subtraiu** os logaritmos.\n- **E:** **Inverteu** a divisão.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0027",
+  "topico": "PEMAT-17",
+  "enunciado": "Uma máquina perde 10% do valor a cada ano. Se hoje vale R$ 50.000, em 3 anos valerá",
+  "alternativas": {
+   "A": "R$ 50.",
+   "B": "R$ 13.550.",
+   "C": "R$ 40.500.",
+   "D": "R$ 36.450.",
+   "E": "R$ 35.000."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(50.000 \\cdot 0{,}9^3\\).\n\n- **A:** Usou fator **0,1**.\n- **B:** É o valor **perdido**.\n- **C:** Contou **dois** anos.\n- **E:** Descontou 30% do valor **inicial**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0028",
+  "topico": "PEMAT-17",
+  "enunciado": "O valor de \\(8^{\\frac23} + 16^{-\\frac12}\\) é",
+  "alternativas": {
+   "A": "4,25",
+   "B": "5,33",
+   "C": "2,25",
+   "D": "0",
+   "E": "8"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(4 + \\tfrac14\\).\n\n- **B:** Calculou \\(8 \\cdot \\tfrac23\\).\n- **C:** Calculou \\(8^{\\frac{\\mathbf1}{3}}\\).\n- **D:** Tratou \\(16^{-\\frac12}\\) como \\(-\\mathbf4\\).\n- **E:** Ignorou o sinal **negativo** do expoente.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0029",
+  "topico": "PEMAT-17",
+  "enunciado": "O valor de \\(\\log_4 32\\) é",
+  "alternativas": {
+   "A": "3",
+   "B": "5",
+   "C": "2,5",
+   "D": "0,4",
+   "E": "8"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(4^x = 32\\): \\(2^{2x} = 2^5\\).\n\n- **A:** \\(4^3 = \\mathbf{64}\\).\n- **B:** É \\(\\log_{\\mathbf2} 32\\).\n- **D:** **Inverteu**: \\(\\log_{32} 4\\).\n- **E:** **Dividiu** 32 por 4.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0030",
+  "topico": "PEMAT-17",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Não existe logaritmo de número negativo, nos reais.\n\n( ) \\(\\log (a + b) = \\log a + \\log b\\), para quaisquer \\(a\\) e \\(b\\) positivos.\n\n( ) O gráfico de \\(y = 2^x\\) nunca toca o eixo \\(x\\).",
+  "alternativas": {
+   "A": "F – V – V.",
+   "B": "V – V – F.",
+   "C": "V – V – V.",
+   "D": "V – F – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A soma de logaritmos corresponde ao **produto**: \\(\\log(ab)\\). E \\(2^x\\) é sempre positivo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0031",
+  "topico": "PEMAT-17",
+  "enunciado": "O pH de uma solução é \\(\\text{pH} = -\\log [H^+]\\). Se \\([H^+] = 10^{-4}\\) mol/L, o pH é",
+  "alternativas": {
+   "A": "−4",
+   "B": "0,0001",
+   "C": "40",
+   "D": "10",
+   "E": "4"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(-(-4)\\).\n\n- **A:** Esqueceu o sinal **da fórmula**.\n- **B:** É a **concentração**.\n- **C:** **Multiplicou** 10 por 4.\n- **D:** É a complementar para **14**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0032",
+  "topico": "PEMAT-17",
+  "enunciado": "As soluções da equação \\(9^x - 12 \\cdot 3^x + 27 = 0\\) são",
+  "alternativas": {
+   "A": "−1 e −2.",
+   "B": "1 e 3.",
+   "C": "0 e 2.",
+   "D": "3 e 9.",
+   "E": "1 e 2."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Com \\(y = 3^x\\): \\(y^2 - 12y + 27 = 0\\), \\(y = 3\\) ou \\(y = 9\\).\n\n- **A:** Errou o **sinal**.\n- **B:** \\(3^3 = 27\\) **não** é raiz em y.\n- **C:** \\(3^0 = 1\\) **não** é raiz em y.\n- **D:** São os valores de \\(\\mathbf{3^x}\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0033",
+  "topico": "PEMAT-17",
+  "enunciado": "A solução de \\(\\log_2 x + \\log_2 (x - 2) = 3\\) é",
+  "alternativas": {
+   "A": "−2 e 4",
+   "B": "3",
+   "C": "5",
+   "D": "4",
+   "E": "2"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(x(x - 2) = 8\\): raízes 4 e −2; só a positiva maior que 2 serve.\n\n- **A:** −2 está **fora** do domínio.\n- **B:** Repetiu o segundo **membro**.\n- **C:** Igualou a soma \\(x + x - 2\\) a **8**.\n- **E:** \\(\\log_2 0\\) **não** existe.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0034",
+  "topico": "PEMAT-17",
+  "enunciado": "Um capital, a juros compostos de 8% ao ano, triplica em, aproximadamente (use \\(\\log 3 = 0{,}477\\) e \\(\\log 1{,}08 = 0{,}033\\)),",
+  "alternativas": {
+   "A": "14,5 anos.",
+   "B": "25 anos.",
+   "C": "0,07 ano.",
+   "D": "37,5 anos.",
+   "E": "9 anos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(1{,}08^t = 3\\): \\(0{,}477 \\div 0{,}033\\).\n\n- **B:** Usou juros **simples**: \\(200\\% \\div 8\\%\\).\n- **C:** **Inverteu** a divisão.\n- **D:** Usou 300% em juros **simples**.\n- **E:** É o tempo para **dobrar**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0035",
+  "topico": "PEMAT-17",
+  "enunciado": "O número de bactérias é \\(N(t) = N_0 \\cdot 2^{t/30}\\), com \\(t\\) em minutos. O tempo para a população ficar 32 vezes maior é",
+  "alternativas": {
+   "A": "16h.",
+   "B": "2h30min.",
+   "C": "1h.",
+   "D": "5h.",
+   "E": "3h."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac{t}{30} = 5\\), \\(t = 150\\) min.\n\n- **A:** Multiplicou **32 por 30** minutos.\n- **C:** Usou **2** períodos.\n- **D:** Usou 5 **horas** no lugar de 5 períodos.\n- **E:** Usou **6** períodos: seriam 64 vezes.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0036",
+  "topico": "PEMAT-17",
+  "enunciado": "A inequação \\(\\log_{\\frac12} (x - 1) > -2\\) tem como solução",
+  "alternativas": {
+   "A": "\\(1 < x < \\tfrac54\\)",
+   "B": "\\(x > 1\\)",
+   "C": "\\(1 < x < 5\\)",
+   "D": "\\(x > 5\\)",
+   "E": "\\(x < 5\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Base entre 0 e 1 inverte: \\(0 < x - 1 < 4\\).\n\n- **A:** Usou \\(\\left(\\tfrac12\\right)^{\\mathbf2}\\).\n- **B:** É só a condição de **existência**.\n- **D:** **Não** inverteu o sentido.\n- **E:** Esqueceu a **condição** \\(x - 1 > 0\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0037",
+  "topico": "PEMAT-17",
+  "enunciado": "A magnitude de um terremoto cresce 1 unidade quando a amplitude das ondas fica 10 vezes maior. Um abalo de magnitude 7 tem amplitude, em relação a um de magnitude 4,",
+  "alternativas": {
+   "A": "100 vezes maior.",
+   "B": "1,75 vez maior.",
+   "C": "1.000 vezes maior.",
+   "D": "30 vezes maior.",
+   "E": "3 vezes maior."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(10^{7 - 4}\\).\n\n- **A:** Contou só **duas** unidades.\n- **B:** **Dividiu** as magnitudes.\n- **D:** Multiplicou 3 por **10**.\n- **E:** **Subtraiu** as magnitudes.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0038",
+  "topico": "PEMAT-17",
+  "enunciado": "Se \\(\\log_3 2 = k\\), então \\(\\log_3 18\\) é igual a",
+  "alternativas": {
+   "A": "\\(2 + k\\)",
+   "B": "\\(2k\\)",
+   "C": "\\(9 + k\\)",
+   "D": "\\(k^2\\)",
+   "E": "\\(9k\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(18 = 9 \\cdot 2\\).\n\n- **B:** Seria \\(\\log_3 \\mathbf4\\).\n- **C:** Usou 9 no lugar de \\(\\log_3 9\\).\n- **D:** Não há **potência** de k.\n- **E:** Transformou produto em **múltiplo**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0039",
+  "topico": "PEMAT-17",
+  "enunciado": "A temperatura de um corpo, em °C, é \\(T(t) = 20 + 60 \\cdot 2^{-t/10}\\), com \\(t\\) em minutos. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A temperatura inicial é 80 °C.\n\nII. Após 10 minutos, a temperatura é 40 °C.\n\nIII. Com o tempo, a temperatura se aproxima de 20 °C.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(T(0) = 80\\). \\(T(10) = 20 + 30 = \\mathbf{50}\\): só a diferença para o ambiente cai pela metade. O termo \\(60 \\cdot 2^{-t/10}\\) tende a zero.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0040",
+  "topico": "PEMAT-17",
+  "enunciado": "O número de algarismos de \\(2^{50}\\), com \\(\\log 2 = 0{,}301\\), é",
+  "alternativas": {
+   "A": "17",
+   "B": "100",
+   "C": "50",
+   "D": "15",
+   "E": "16"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(50 \\times 0{,}301 = 15{,}05\\): entre \\(10^{15}\\) e \\(10^{16}\\).\n\n- **A:** Somou **2** à parte inteira.\n- **B:** **Multiplicou** 2 por 50.\n- **C:** É o **expoente**.\n- **D:** Tomou só a parte **inteira** do logaritmo.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

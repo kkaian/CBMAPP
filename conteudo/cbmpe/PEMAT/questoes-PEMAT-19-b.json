@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEMAT-19-0013",
+  "topico": "PEMAT-19",
+  "enunciado": "O ângulo de \\(\\tfrac{3\\pi}{4}\\) rad corresponde, em graus, a",
+  "alternativas": {
+   "A": "75°.",
+   "B": "135°.",
+   "C": "240°.",
+   "D": "270°.",
+   "E": "45°."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac{3 \\times 180°}{4}\\).\n\n- **A:** Errou a **divisão**.\n- **C:** **Inverteu** a fração.\n- **D:** Usou \\(\\pi = \\mathbf{360}°\\).\n- **E:** É \\(\\tfrac{\\pi}{4}\\).",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0014",
+  "topico": "PEMAT-19",
+  "enunciado": "O valor de \\(\\operatorname{sen} 270°\\) é",
+  "alternativas": {
+   "A": "−1",
+   "B": "1",
+   "C": "inexistente",
+   "D": "\\(-\\tfrac12\\)",
+   "E": "0"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ponto mais baixo do ciclo.\n\n- **B:** É o seno de **90°**.\n- **C:** Quem não existe em 270° é a **tangente**.\n- **D:** É o seno de **210°**.\n- **E:** É o **cosseno** de 270°.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0015",
+  "topico": "PEMAT-19",
+  "enunciado": "Um ângulo de 200° pertence ao",
+  "alternativas": {
+   "A": "2º quadrante.",
+   "B": "4º quadrante.",
+   "C": "1º quadrante.",
+   "D": "3º quadrante.",
+   "E": "eixo horizontal."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Entre 180° e 270°.\n\n- **A:** Vai de 90° a **180°**.\n- **B:** Vai de **270°** a 360°.\n- **C:** Vai de 0° a **90°**.\n- **E:** Nele ficam 0°, **180°** e 360°.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0016",
+  "topico": "PEMAT-19",
+  "enunciado": "O ângulo de 60° corresponde, em radianos, a",
+  "alternativas": {
+   "A": "\\(\\tfrac{\\pi}{6}\\)",
+   "B": "\\(\\tfrac{2\\pi}{3}\\)",
+   "C": "\\(\\tfrac{\\pi}{4}\\)",
+   "D": "\\(\\tfrac{\\pi}{3}\\)",
+   "E": "\\(60\\pi\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{60\\pi}{180}\\).\n\n- **A:** É **30°**.\n- **B:** É **120°**.\n- **C:** É **45°**.\n- **E:** Esqueceu de **dividir** por 180.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0017",
+  "topico": "PEMAT-19",
+  "enunciado": "O maior valor possível da função \\(f(x) = 5 \\operatorname{sen} x\\) é",
+  "alternativas": {
+   "A": "90",
+   "B": "5",
+   "C": "1",
+   "D": "infinito",
+   "E": "10"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O seno chega, no máximo, a 1.\n\n- **A:** É o **ângulo** em que ocorre.\n- **C:** É o máximo do **seno**.\n- **D:** O seno é **limitado**.\n- **E:** É a diferença entre máximo e **mínimo**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0018",
+  "topico": "PEMAT-19",
+  "enunciado": "O valor de \\(\\cos 0° + \\operatorname{tg} 180°\\) é",
+  "alternativas": {
+   "A": "−1",
+   "B": "inexistente",
+   "C": "1",
+   "D": "0",
+   "E": "2"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(1 + 0\\).\n\n- **A:** Usou \\(\\cos \\mathbf{180}°\\).\n- **B:** A tangente de 180° **existe** e vale 0.\n- **D:** Usou \\(\\cos 0° = \\mathbf0\\).\n- **E:** Usou \\(\\operatorname{tg} 180° = \\mathbf1\\).",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0019",
+  "topico": "PEMAT-19",
+  "enunciado": "O valor de \\(\\operatorname{sen} 150°\\) é",
+  "alternativas": {
+   "A": "\\(\\tfrac{\\sqrt3}{2}\\)",
+   "B": "\\(-\\tfrac12\\)",
+   "C": "5",
+   "D": "\\(-\\tfrac{\\sqrt3}{2}\\)",
+   "E": "\\(\\tfrac12\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Igual a \\(\\operatorname{sen} 30°\\): suplementares têm o mesmo seno.\n\n- **A:** É \\(\\operatorname{sen} \\mathbf{120}°\\).\n- **B:** O seno é **positivo** no 2º quadrante.\n- **C:** Tratou o seno como **proporcional** ao ângulo.\n- **D:** É o **cosseno** de 150°.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0020",
+  "topico": "PEMAT-19",
+  "enunciado": "O valor de \\(\\operatorname{tg} 315°\\) é",
+  "alternativas": {
+   "A": "−1",
+   "B": "\\(-\\sqrt3\\)",
+   "C": "1",
+   "D": "inexistente",
+   "E": "0"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mesmo valor absoluto de \\(\\operatorname{tg}45°\\), negativo no 4º quadrante.\n\n- **B:** É a tangente de **300°**.\n- **C:** Esqueceu o **sinal** do quadrante.\n- **D:** Não existe em **270°**.\n- **E:** É a tangente de **360°**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0021",
+  "topico": "PEMAT-19",
+  "enunciado": "O período da função \\(f(x) = \\operatorname{sen}\\left(\\tfrac{x}{2}\\right)\\) é",
+  "alternativas": {
+   "A": "\\(4\\pi\\)",
+   "B": "\\(\\tfrac{\\pi}{2}\\)",
+   "C": "\\(\\pi\\)",
+   "D": "\\(2\\pi\\)",
+   "E": "2"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac{2\\pi}{1/2}\\).\n\n- **B:** Dividiu por **4**.\n- **C:** **Multiplicou** por \\(\\tfrac12\\).\n- **D:** É o de \\(\\operatorname{sen} x\\).\n- **E:** Usou só o **denominador**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0022",
+  "topico": "PEMAT-19",
+  "enunciado": "A menor determinação positiva do ângulo de 1.140° é",
+  "alternativas": {
+   "A": "120°.",
+   "B": "3°.",
+   "C": "300°.",
+   "D": "420°.",
+   "E": "60°."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(1.140 - 3 \\times 360\\).\n\n- **A:** Usou voltas de **340**°.\n- **B:** É o número de **voltas** completas.\n- **C:** É o que **falta** para a quarta volta.\n- **D:** Retirou só **duas** voltas.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0023",
+  "topico": "PEMAT-19",
+  "enunciado": "O ângulo de −50° é côngruo a",
+  "alternativas": {
+   "A": "130°.",
+   "B": "50°.",
+   "C": "310°.",
+   "D": "230°.",
+   "E": "410°."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(-50° + 360°\\).\n\n- **A:** Somou **180°**.\n- **B:** Trocou o **sinal**.\n- **D:** É \\(50° + \\mathbf{180}°\\).\n- **E:** É côngruo a **+50°**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0024",
+  "topico": "PEMAT-19",
+  "enunciado": "A imagem da função \\(f(x) = 4 - 3\\cos x\\) é o intervalo",
+  "alternativas": {
+   "A": "\\([-1, 1]\\)",
+   "B": "\\([1, 7]\\)",
+   "C": "\\([-3, 3]\\)",
+   "D": "\\([4, 7]\\)",
+   "E": "\\([-7, -1]\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(4 - 3\\) e \\(4 + 3\\).\n\n- **A:** É a imagem do **cosseno**.\n- **C:** Esqueceu o **4**.\n- **D:** Esqueceu os valores com cosseno **positivo**.\n- **E:** Errou o **sinal**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0025",
+  "topico": "PEMAT-19",
+  "enunciado": "Se \\(\\cos x = -\\tfrac35\\) e \\(x\\) está no 3º quadrante, \\(\\operatorname{sen} x\\) vale",
+  "alternativas": {
+   "A": "\\(-\\tfrac53\\)",
+   "B": "\\(\\tfrac45\\)",
+   "C": "\\(-\\tfrac25\\)",
+   "D": "\\(-\\tfrac45\\)",
+   "E": "\\(\\tfrac43\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** No 3º quadrante, o seno é negativo.\n\n- **A:** **Inverteu** o cosseno.\n- **B:** Esqueceu o **quadrante**.\n- **C:** Fez \\(1 - \\tfrac35\\).\n- **E:** É a **tangente**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0026",
+  "topico": "PEMAT-19",
+  "enunciado": "O nível de um reservatório, em metros, é \\(N(t) = 6 + 2\\cos\\left(\\tfrac{\\pi t}{12}\\right)\\), com \\(t\\) em horas após a meia-noite. O nível às 12h é",
+  "alternativas": {
+   "A": "6 m.",
+   "B": "8 m.",
+   "C": "5 m.",
+   "D": "4 m.",
+   "E": "2 m."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(6 + 2\\cos\\pi\\).\n\n- **A:** É o nível **médio**, às 6h.\n- **B:** É o nível à **meia-noite**.\n- **C:** Usou \\(\\cos\\pi = -\\tfrac12\\).\n- **E:** Subtraiu **4** em vez de 2.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0027",
+  "topico": "PEMAT-19",
+  "enunciado": "O ponteiro dos minutos de um relógio, em 25 minutos, gira",
+  "alternativas": {
+   "A": "25°.",
+   "B": "150°.",
+   "C": "75°.",
+   "D": "125°.",
+   "E": "12,5°."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(25 \\times 6°\\).\n\n- **A:** Usou **1°** por minuto.\n- **C:** Usou **3°** por minuto.\n- **D:** Usou **5°** por minuto.\n- **E:** É o giro do ponteiro das **horas**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0028",
+  "topico": "PEMAT-19",
+  "enunciado": "No intervalo de 0° a 360°, a equação \\(\\cos x = -\\tfrac12\\) tem como soluções",
+  "alternativas": {
+   "A": "210° e 330°.",
+   "B": "150° e 210°.",
+   "C": "60° e 300°.",
+   "D": "120°, apenas.",
+   "E": "120° e 240°."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cosseno negativo no 2º e no 3º quadrantes, com referência de 60°.\n\n- **A:** Nelas o **seno** vale −½.\n- **B:** Nelas o cosseno vale \\(-\\tfrac{\\sqrt3}{2}\\).\n- **C:** Nelas o cosseno vale **+½**.\n- **D:** Falta a do **3º** quadrante.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0029",
+  "topico": "PEMAT-19",
+  "enunciado": "Um arco de circunferência de raio 6 m corresponde a um ângulo central de 1,5 rad. O comprimento do arco é",
+  "alternativas": {
+   "A": "7,5 m.",
+   "B": "27 m.",
+   "C": "9 m.",
+   "D": "4 m.",
+   "E": "\\(9\\pi\\) m."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\ell = \\alpha \\cdot r\\).\n\n- **A:** **Somou** as medidas.\n- **B:** Calculou o **setor** com erro de fator 3.\n- **D:** **Dividiu** 6 por 1,5.\n- **E:** Acrescentou \\(\\pi\\) sem necessidade.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0030",
+  "topico": "PEMAT-19",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) \\(\\operatorname{sen}(180° - x) = \\operatorname{sen} x\\).\n\n( ) \\(\\cos(-x) = -\\cos x\\).\n\n( ) A tangente é positiva no 1º e no 3º quadrantes.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O cosseno é função **par**: \\(\\cos(-x) = \\cos x\\). No 3º quadrante, seno e cosseno são negativos, e a razão é positiva.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0031",
+  "topico": "PEMAT-19",
+  "enunciado": "A função \\(f(x) = 2\\operatorname{sen}(3x)\\) tem, respectivamente, amplitude e período iguais a",
+  "alternativas": {
+   "A": "2 e \\(\\tfrac{2\\pi}{3}\\)",
+   "B": "2 e \\(2\\pi\\)",
+   "C": "3 e \\(\\pi\\)",
+   "D": "4 e \\(\\tfrac{2\\pi}{3}\\)",
+   "E": "2 e \\(6\\pi\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O 2 multiplica o seno; o 3 multiplica o ângulo.\n\n- **B:** Ignorou o **3**.\n- **C:** **Trocou** os papéis dos coeficientes.\n- **D:** Usou a distância entre máximo e **mínimo**.\n- **E:** **Multiplicou** o período por 3.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0032",
+  "topico": "PEMAT-19",
+  "enunciado": "O menor ângulo formado pelos ponteiros de um relógio às 2h20min é",
+  "alternativas": {
+   "A": "40°.",
+   "B": "120°.",
+   "C": "70°.",
+   "D": "50°.",
+   "E": "60°."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Minutos: 120°. Horas: \\(60° + 10° = 70°\\).\n\n- **A:** Somou **20°** ao ponteiro das horas.\n- **B:** É a posição do ponteiro dos **minutos**.\n- **C:** É a posição do ponteiro das **horas**.\n- **E:** Esqueceu que o ponteiro das horas **anda** 10° em 20 minutos.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0033",
+  "topico": "PEMAT-19",
+  "enunciado": "No intervalo de 0° a 360°, o número de soluções de \\(2\\operatorname{sen}^2 x - \\operatorname{sen} x = 0\\), incluindo 0° e 360°, é",
+  "alternativas": {
+   "A": "4",
+   "B": "1",
+   "C": "3",
+   "D": "2",
+   "E": "5"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\operatorname{sen}x = 0\\): 0°, 180°, 360°. \\(\\operatorname{sen}x = \\tfrac12\\): 30° e 150°.\n\n- **A:** Esqueceu **360°**.\n- **B:** Contou só **30°**.\n- **C:** Contou só as de seno **nulo**.\n- **D:** Dividiu por sen x e perdeu as soluções de seno **nulo**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0034",
+  "topico": "PEMAT-19",
+  "enunciado": "O valor de \\(\\operatorname{sen} 75°\\) é",
+  "alternativas": {
+   "A": "\\(\\tfrac{\\sqrt6 + \\sqrt2}{4}\\)",
+   "B": "\\(\\tfrac{\\sqrt2}{4}\\)",
+   "C": "\\(\\tfrac{\\sqrt3 + \\sqrt2}{4}\\)",
+   "D": "\\(\\tfrac{\\sqrt2 + 1}{2}\\)",
+   "E": "\\(\\tfrac{\\sqrt6 - \\sqrt2}{4}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\operatorname{sen}(45° + 30°) = \\tfrac{\\sqrt2}{2}\\cdot\\tfrac{\\sqrt3}{2} + \\tfrac{\\sqrt2}{2}\\cdot\\tfrac12\\).\n\n- **B:** **Multiplicou** os senos.\n- **C:** Errou o **produto** \\(\\sqrt2 \\cdot \\sqrt3\\).\n- **D:** **Somou** os senos: passa de 1.\n- **E:** É o **cosseno** de 75°.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0035",
+  "topico": "PEMAT-19",
+  "enunciado": "A pressão de um pistão é \\(P(t) = 100 + 20\\operatorname{sen}(\\pi t)\\), em kPa, com \\(t\\) em segundos. A partir de \\(t = 0\\), a pressão atinge 110 kPa pela **segunda** vez em",
+  "alternativas": {
+   "A": "\\(t = \\tfrac12\\) s.",
+   "B": "\\(t = \\tfrac16\\) s.",
+   "C": "\\(t = \\tfrac56\\) s.",
+   "D": "\\(t = 1\\) s.",
+   "E": "\\(t = \\tfrac{13}{6}\\) s."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\operatorname{sen}(\\pi t) = \\tfrac12\\): \\(\\pi t = \\tfrac{\\pi}{6}\\) ou \\(\\tfrac{5\\pi}{6}\\).\n\n- **A:** É o instante da pressão **máxima**.\n- **B:** É a **primeira** vez.\n- **D:** A pressão é de **100** kPa.\n- **E:** É a **terceira** vez.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0036",
+  "topico": "PEMAT-19",
+  "enunciado": "Se \\(\\operatorname{sen} x = \\tfrac13\\) e \\(x\\) é agudo, \\(\\operatorname{sen} 2x\\) é",
+  "alternativas": {
+   "A": "\\(\\tfrac23\\)",
+   "B": "\\(\\tfrac{4\\sqrt2}{9}\\)",
+   "C": "\\(\\tfrac79\\)",
+   "D": "\\(\\tfrac{2\\sqrt2}{3}\\)",
+   "E": "\\(\\tfrac{2\\sqrt2}{9}\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(2 \\cdot \\tfrac13 \\cdot \\tfrac{2\\sqrt2}{3}\\).\n\n- **A:** **Dobrou** o seno.\n- **C:** É o **cosseno** de 2x.\n- **D:** É o cosseno de **x**.\n- **E:** Esqueceu o fator **2**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0037",
+  "topico": "PEMAT-19",
+  "enunciado": "Uma função da forma \\(f(x) = a + b\\operatorname{sen} x\\), com \\(b > 0\\), tem valor máximo 11 e mínimo 3. Os valores de \\(a\\) e \\(b\\) são, respectivamente,",
+  "alternativas": {
+   "A": "7 e 8.",
+   "B": "4 e 7.",
+   "C": "3 e 8.",
+   "D": "7 e 4.",
+   "E": "11 e 3."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(a\\) é a média; \\(b\\), metade da diferença.\n\n- **A:** Não **dividiu** a diferença por 2.\n- **B:** **Trocou** os coeficientes.\n- **C:** Usou o **mínimo** como média.\n- **E:** Usou os **extremos**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0038",
+  "topico": "PEMAT-19",
+  "enunciado": "Para \\(x\\) real, com \\(\\operatorname{sen}x \\ne 0\\), a expressão \\(\\dfrac{\\operatorname{sen}^2 x + \\cos^2 x - \\cos^4 x}{\\operatorname{sen}^2 x}\\) é igual a",
+  "alternativas": {
+   "A": "1",
+   "B": "\\(1 + \\cos^2 x\\)",
+   "C": "\\(\\cos^2 x\\)",
+   "D": "\\(\\operatorname{sen}^2 x\\)",
+   "E": "\\(1 - \\cos^2 x\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(1 - \\cos^4 x = (1 - \\cos^2 x)(1 + \\cos^2 x)\\).\n\n- **A:** O numerador é \\(1 - \\cos^{\\mathbf4} x\\).\n- **C:** Esqueceu o **1**.\n- **D:** Vale para \\((1 - \\cos^2 x)^2\\) dividido por \\(\\operatorname{sen}^2 x\\).\n- **E:** Ficou com o fator **errado**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0039",
+  "topico": "PEMAT-19",
+  "enunciado": "Sobre a função \\(f(x) = 2 + \\cos(2x)\\), analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Seu período é \\(\\pi\\).\n\nII. Ela nunca se anula.\n\nIII. Seu valor máximo é 4.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e III.",
+   "D": "I, II e III.",
+   "E": "Apenas I e II."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{2\\pi}{2} = \\pi\\). A imagem é \\([1, 3]\\): não passa por zero, e o máximo é **3**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0040",
+  "topico": "PEMAT-19",
+  "enunciado": "Duas polias, de raios 10 cm e 25 cm, estão ligadas por uma correia. Quando a menor gira \\(5\\pi\\) rad, a maior gira",
+  "alternativas": {
+   "A": "\\(2\\pi\\) rad.",
+   "B": "\\(4\\pi\\) rad.",
+   "C": "\\(\\pi\\) rad.",
+   "D": "\\(5\\pi\\) rad.",
+   "E": "\\(12{,}5\\pi\\) rad."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O arco é o mesmo: \\(10 \\times 5\\pi = 25\\,\\alpha\\).\n\n- **B:** Usou o **diâmetro** em só uma das polias.\n- **C:** Dividiu por **5**.\n- **D:** Só com raios **iguais**.\n- **E:** Tratou como grandezas **diretas**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

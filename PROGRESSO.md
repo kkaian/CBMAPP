@@ -747,6 +747,7 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Matemática do CBMPE na meta: 800 questões, 40 em cada um dos 20 tópicos.** Lote b com 560 (120 fáceis, 260 médias, 180 difíceis), cada conta conferida por script. `metaPorTopico` passou a 40 em todas as matérias, menos Redação, por decisão do usuário (povoar disciplina a disciplina e publicar cada uma ao fechar). Testado na tela: os 20 tópicos abrem 40 itens e 400 questões respondidas sem erro.
 - **23/12** — **Português do CBMPE fechado na meta: 720 questões, 40 em cada um dos 18 tópicos** (CBMPE: 2.124). O usuário aprovou o lote anterior e pediu para chegar aos 40.
   - **Lote c:** 324 questões em 18 textos inéditos (T17 a T34), uma por tópico em cada texto: crônica, conto, fábula, carta aberta, notícia, reportagem, entrevista, editorial, resenha, artigo, instrução e divulgação científica. Arquivos `questoes-PEPT-NN-c.json` e `grupos-c.json`.
   - **Equilíbrio do lote:** 82 fáceis, 146 médias, 96 difíceis; 62 a 67 gabaritos por letra; a certa é a alternativa mais longa em 57 de 324.

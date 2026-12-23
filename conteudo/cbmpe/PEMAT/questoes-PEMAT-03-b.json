@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEMAT-03-0013",
+  "topico": "PEMAT-03",
+  "enunciado": "Em um mapa de equipes, a razão entre motoristas e socorristas é de 2 para 7. Se há 14 motoristas, o número de socorristas é",
+  "alternativas": {
+   "A": "49",
+   "B": "4",
+   "C": "98",
+   "D": "63",
+   "E": "19"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(14 \\div 2 = 7\\); \\(7 \\times 7\\).\n\n- **B:** **Inverteu** a razão: \\(14 \\times 2 \\div 7\\).\n- **C:** Não **dividiu** por 2.\n- **D:** É o **total** de pessoas.\n- **E:** Somou a **diferença** (5) em vez de multiplicar.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0014",
+  "topico": "PEMAT-03",
+  "enunciado": "Se 5 cestas básicas custam R$ 340, 8 cestas iguais custam",
+  "alternativas": {
+   "A": "R$ 408.",
+   "B": "R$ 212,50.",
+   "C": "R$ 544.",
+   "D": "R$ 68.",
+   "E": "R$ 612."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(340 \\div 5 = 68\\); \\(68 \\times 8\\).\n\n- **A:** É o preço de **6** cestas.\n- **B:** Tratou como grandezas **inversas**.\n- **D:** É o preço de **uma** cesta.\n- **E:** É o preço de **9** cestas.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0015",
+  "topico": "PEMAT-03",
+  "enunciado": "Um carro percorre 270 km com 30 litros de combustível. O consumo médio, em km por litro, é",
+  "alternativas": {
+   "A": "90",
+   "B": "8,1",
+   "C": "0,11",
+   "D": "240",
+   "E": "9"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(270 \\div 30\\).\n\n- **A:** Dividiu por **3**.\n- **B:** Errou a **divisão**.\n- **C:** **Inverteu**: litros por km.\n- **D:** **Subtraiu** as grandezas.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0016",
+  "topico": "PEMAT-03",
+  "enunciado": "Assinale a alternativa que apresenta duas grandezas **inversamente** proporcionais, mantidas as demais condições.",
+  "alternativas": {
+   "A": "Quantidade de litros e preço a pagar.",
+   "B": "Número de pessoas e consumo diário de água.",
+   "C": "Velocidade e tempo para percorrer certa distância.",
+   "D": "Lado de um quadrado e seu perímetro.",
+   "E": "Tempo de vazão constante e volume de água."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Com o dobro da velocidade, gasta-se metade do tempo.\n\n- **A:** **Diretamente**: o dobro de litros, o dobro do preço.\n- **B:** **Diretamente** proporcionais.\n- **D:** **Diretamente** proporcionais.\n- **E:** **Diretamente** proporcionais.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0017",
+  "topico": "PEMAT-03",
+  "enunciado": "Dividindo 60 litros de água entre duas equipes na razão de 1 para 4, a equipe que recebe mais fica com",
+  "alternativas": {
+   "A": "48 litros.",
+   "B": "15 litros.",
+   "C": "40 litros.",
+   "D": "45 litros.",
+   "E": "12 litros."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(60 \\div 5 = 12\\); \\(12 \\times 4\\).\n\n- **B:** Dividiu por 4 e ficou com **uma** parte.\n- **C:** Usou a razão de 1 para **2**.\n- **D:** Dividiu por **4** em vez de 5.\n- **E:** É a **menor** parte.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0018",
+  "topico": "PEMAT-03",
+  "enunciado": "Três quintos de 250 candidatos equivalem a",
+  "alternativas": {
+   "A": "100 candidatos.",
+   "B": "150 candidatos.",
+   "C": "200 candidatos.",
+   "D": "75 candidatos.",
+   "E": "50 candidatos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(250 \\div 5 \\times 3\\).\n\n- **A:** É **dois** quintos.\n- **C:** É **quatro** quintos.\n- **D:** Errou a divisão por **5**.\n- **E:** É só **um** quinto.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0019",
+  "topico": "PEMAT-03",
+  "enunciado": "Um prêmio de R$ 9.000 será dividido entre três soldados em partes **diretamente** proporcionais ao tempo de serviço de cada um: 4, 6 e 8 anos. O que tem 6 anos receberá",
+  "alternativas": {
+   "A": "R$ 1.500.",
+   "B": "R$ 2.000.",
+   "C": "R$ 500.",
+   "D": "R$ 4.000.",
+   "E": "R$ 3.000."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(9.000 \\div 18 = 500\\); \\(500 \\times 6\\).\n\n- **A:** Dividiu 9.000 por **6**.\n- **B:** É a parte de quem tem **4** anos.\n- **C:** É o valor por **ano**.\n- **D:** É a parte de quem tem **8** anos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0020",
+  "topico": "PEMAT-03",
+  "enunciado": "Seis eletricistas instalam a rede de um galpão em 15 dias. Se o serviço precisa ficar pronto em 9 dias, no mesmo ritmo, devem ser contratados **a mais**",
+  "alternativas": {
+   "A": "10 eletricistas.",
+   "B": "3 eletricistas.",
+   "C": "6 eletricistas.",
+   "D": "4 eletricistas.",
+   "E": "9 eletricistas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(6 \\times 15 \\div 9 = 10\\); \\(10 - 6\\).\n\n- **A:** É o **total** necessário, e não os que faltam.\n- **B:** Achou 3,6 ao tratar como **direta**.\n- **C:** O dobro da equipe levaria **7,5** dias.\n- **E:** Repetiu o número de **dias**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0021",
+  "topico": "PEMAT-03",
+  "enunciado": "Duas bombas iguais enchem um tanque de 6.000 litros em 40 minutos. Três dessas bombas enchem um tanque de 13.500 litros em",
+  "alternativas": {
+   "A": "180 minutos.",
+   "B": "60 minutos.",
+   "C": "135 minutos.",
+   "D": "90 minutos.",
+   "E": "27 minutos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Cada bomba: 75 L/min. \\(13.500 \\div 225\\).\n\n- **A:** É o tempo de **uma** bomba.\n- **C:** Tratou o número de bombas como grandeza **direta**.\n- **D:** Não considerou a **terceira** bomba.\n- **E:** Não considerou o aumento do **volume**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0022",
+  "topico": "PEMAT-03",
+  "enunciado": "Uma peça de 1,2 kg de um metal ocupa 150 cm³. Uma peça de 2 kg do mesmo metal ocupa",
+  "alternativas": {
+   "A": "250 cm³.",
+   "B": "90 cm³.",
+   "C": "230 cm³.",
+   "D": "300 cm³.",
+   "E": "180 cm³."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(150 \\div 1{,}2 = 125\\) cm³ por kg; \\(125 \\times 2\\).\n\n- **B:** Tratou como grandezas **inversas**.\n- **C:** Somou 80 pela diferença de **0,8 kg**.\n- **D:** **Dobrou** o volume, mas a massa não dobrou.\n- **E:** Multiplicou 150 por **1,2**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0023",
+  "topico": "PEMAT-03",
+  "enunciado": "Uma torneira enche uma caixa em 4 horas, e um ralo a esvazia em 6 horas. Com a caixa vazia, a torneira aberta e o ralo também aberto, ela ficará cheia em",
+  "alternativas": {
+   "A": "5 horas.",
+   "B": "10 horas.",
+   "C": "2,4 horas.",
+   "D": "12 horas.",
+   "E": "2 horas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Por hora: \\(\\tfrac14 - \\tfrac16 = \\tfrac{1}{12}\\).\n\n- **A:** Fez a **média** dos tempos.\n- **B:** **Somou** os tempos.\n- **C:** **Somou** as frações, como se o ralo ajudasse a encher.\n- **E:** **Subtraiu** os tempos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0024",
+  "topico": "PEMAT-03",
+  "enunciado": "Para preparar uma calda, a receita usa 3 partes de produto para 17 partes de água. Em 400 litros de calda pronta, a quantidade de produto é de",
+  "alternativas": {
+   "A": "20 litros.",
+   "B": "340 litros.",
+   "C": "60 litros.",
+   "D": "70,6 litros.",
+   "E": "133,3 litros."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** São 20 partes: \\(400 \\div 20 \\times 3\\).\n\n- **A:** É o valor de **uma** parte.\n- **B:** É a quantidade de **água**.\n- **D:** Dividiu por **17**, só a parte de água.\n- **E:** Dividiu por **3**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0025",
+  "topico": "PEMAT-03",
+  "enunciado": "Se \\(\\dfrac{x}{y} = \\dfrac{5}{3}\\) e \\(x - y = 14\\), o valor de \\(x + y\\) é",
+  "alternativas": {
+   "A": "21",
+   "B": "112",
+   "C": "35",
+   "D": "14",
+   "E": "56"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(5k - 3k = 14\\), \\(k = 7\\): \\(35 + 21\\).\n\n- **A:** É o valor de **y**.\n- **B:** Usou \\(k = 14\\), sem dividir por **2**.\n- **C:** É o valor de **x**.\n- **D:** Repetiu a **diferença**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0026",
+  "topico": "PEMAT-03",
+  "enunciado": "Uma fábrica produz 1.800 máscaras em 6 horas, com 5 máquinas. Em 8 horas, com 7 máquinas iguais, produzirá",
+  "alternativas": {
+   "A": "1.714 máscaras.",
+   "B": "3.360 máscaras.",
+   "C": "2.520 máscaras.",
+   "D": "3.120 máscaras.",
+   "E": "2.400 máscaras."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(1.800 \\div 30 = 60\\) por máquina-hora; \\(60 \\times 56\\).\n\n- **A:** Tratou as máquinas como grandeza **inversa**.\n- **C:** Só considerou o aumento das **máquinas**.\n- **D:** **Somou** os acréscimos (600 + 720) sem combiná-los.\n- **E:** Só considerou o aumento das **horas**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0027",
+  "topico": "PEMAT-03",
+  "enunciado": "A sombra de um poste mede 6 m no momento em que a razão entre altura e sombra de qualquer objeto é de 3 para 2. Se a sombra desse poste passar a 4,5 m, a nova razão entre altura e sombra será de",
+  "alternativas": {
+   "A": "2 para 1.",
+   "B": "9 para 6.",
+   "C": "1 para 2.",
+   "D": "3 para 2.",
+   "E": "4 para 3."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Altura: \\(6 \\times \\tfrac32 = 9\\) m; \\(9 : 4{,}5\\).\n\n- **B:** É a razão **anterior**, sem simplificar.\n- **C:** **Inverteu** os termos.\n- **D:** A razão **muda** com a sombra.\n- **E:** É a razão entre as **sombras**, 6 e 4,5.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0028",
+  "topico": "PEMAT-03",
+  "enunciado": "Um grupo gastou \\(\\tfrac14\\) do orçamento com transporte e \\(\\tfrac38\\) com alimentação. Do que sobrou, metade foi para hospedagem. A fração do orçamento gasta com hospedagem foi",
+  "alternativas": {
+   "A": "\\(\\tfrac{5}{16}\\)",
+   "B": "\\(\\tfrac12\\)",
+   "C": "\\(\\tfrac{3}{16}\\)",
+   "D": "\\(\\tfrac{5}{8}\\)",
+   "E": "\\(\\tfrac{3}{8}\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sobraram \\(\\tfrac38\\); metade é \\(\\tfrac{3}{16}\\).\n\n- **A:** É metade do que foi **gasto**.\n- **B:** Tomou a metade do **total**.\n- **D:** É o gasto com transporte e **alimentação**.\n- **E:** É o que **sobrou** antes da hospedagem.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0029",
+  "topico": "PEMAT-03",
+  "enunciado": "Um caminhão a 60 km/h faz um trajeto em 2h30min. Para fazê-lo em 2 horas, a velocidade média deve ser de",
+  "alternativas": {
+   "A": "48 km/h.",
+   "B": "80 km/h.",
+   "C": "90 km/h.",
+   "D": "75 km/h.",
+   "E": "69 km/h."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(60 \\times 2{,}5 = 150\\) km; \\(150 \\div 2\\).\n\n- **A:** Tratou como **direta**: menos tempo, menos velocidade.\n- **B:** Somou 20 km/h **sem** relação de proporção.\n- **C:** Aumentou 50%, mas o tempo não caiu a **dois terços**.\n- **E:** Usou 2,**3** horas em vez de 2,5.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0030",
+  "topico": "PEMAT-03",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Se duas grandezas são inversamente proporcionais, o produto dos valores correspondentes é constante.\n\n( ) Se duas grandezas são diretamente proporcionais, a soma dos valores correspondentes é constante.\n\n( ) Toda grandeza que aumenta quando outra aumenta é diretamente proporcional a ela.",
+  "alternativas": {
+   "A": "V – V – F.",
+   "B": "F – F – V.",
+   "C": "V – F – V.",
+   "D": "V – F – F.",
+   "E": "F – V – F."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Na direta, constante é a **razão**, e não a soma. Aumentar junto não basta: o lado e a **área** do quadrado aumentam juntos, mas não na mesma proporção.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0031",
+  "topico": "PEMAT-03",
+  "enunciado": "Uma liga tem cobre e estanho na razão 7:3. Em uma peça, há 12 kg de cobre a mais que de estanho. A massa da peça é",
+  "alternativas": {
+   "A": "21 kg.",
+   "B": "9 kg.",
+   "C": "12 kg.",
+   "D": "40 kg.",
+   "E": "30 kg."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(7k - 3k = 12\\), \\(k = 3\\): \\(10k\\).\n\n- **A:** É a massa de **cobre**.\n- **B:** É a massa de **estanho**.\n- **C:** É a **diferença**.\n- **D:** Usou \\(k = 4\\), a diferença das **partes**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0032",
+  "topico": "PEMAT-03",
+  "enunciado": "Oito máquinas, em 6 horas por dia, fazem um serviço em 15 dias. Depois de 5 dias, 2 máquinas quebraram, e as demais passaram a trabalhar 8 horas por dia. O restante do serviço foi feito em",
+  "alternativas": {
+   "A": "7,5 dias.",
+   "B": "20 dias.",
+   "C": "10 dias.",
+   "D": "13,3 dias.",
+   "E": "15 dias."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Total: 720 máquinas-hora; feitas 240; restam 480. \\(480 \\div (6 \\times 8)\\).\n\n- **A:** Manteve as **8** máquinas.\n- **B:** Contou só **4** máquinas.\n- **D:** Manteve as **6** horas por dia.\n- **E:** Refez o serviço **inteiro**: \\(720 \\div 48\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0033",
+  "topico": "PEMAT-03",
+  "enunciado": "Dois sócios lucraram R$ 26.000. Ana aplicou R$ 5.000 por 12 meses, e Beto aplicou R$ 10.000 por 7 meses. A divisão é proporcional ao capital **e** ao tempo. É correto afirmar que",
+  "alternativas": {
+   "A": "Ana receberá R$ 14.000.",
+   "B": "Beto receberá o dobro de Ana.",
+   "C": "Ana e Beto receberão o mesmo valor.",
+   "D": "Beto receberá R$ 14.000.",
+   "E": "Ana receberá R$ 4.000 a menos que Beto."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Pesos 60.000 e 70.000, isto é, 6 e 7: \\(26.000 \\div 13 \\times 7\\).\n\n- **A:** Ana tem o peso **menor**: R$ 12.000.\n- **B:** Ignorou o **tempo** de aplicação.\n- **C:** Os pesos são **diferentes**: 6 e 7.\n- **E:** A diferença é de R$ **2.000**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0034",
+  "topico": "PEMAT-03",
+  "enunciado": "Um tanque tem 60 litros de uma mistura com 20% de álcool. A quantidade de álcool puro que se deve acrescentar para que ele passe a representar 40% da mistura é",
+  "alternativas": {
+   "A": "40 litros.",
+   "B": "20 litros.",
+   "C": "24 litros.",
+   "D": "10 litros.",
+   "E": "12 litros."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(12 + x = 0{,}4(60 + x)\\), logo \\(0{,}6x = 12\\).\n\n- **A:** Daria 52% de álcool.\n- **C:** É 40% do volume **inicial**.\n- **D:** Daria cerca de **31%**.\n- **E:** Calculou 40% de **60** e subtraiu 12: o total também aumenta.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0035",
+  "topico": "PEMAT-03",
+  "enunciado": "Uma torneira A enche um tanque em 6 horas; B, em 8 horas. As duas ficam abertas por 2 horas, e então A é fechada. B termina de encher o tanque em mais",
+  "alternativas": {
+   "A": "3h20min.",
+   "B": "2h30min.",
+   "C": "6h.",
+   "D": "3h33min.",
+   "E": "4h40min."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Em 2 h: \\(\\tfrac{7}{12}\\). Faltam \\(\\tfrac{5}{12}\\); \\(\\tfrac{5}{12} \\times 8 = \\tfrac{10}{3}\\) h.\n\n- **B:** Usou a vazão de **A**.\n- **C:** Ignorou o que **A** fez nas 2 horas.\n- **D:** Leu \\(3{,}33\\) h como 3h**33**min.\n- **E:** É o tempo de B para encher os \\(\\tfrac{7}{12}\\) já **cheios**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0036",
+  "topico": "PEMAT-03",
+  "enunciado": "As grandezas \\(x\\) e \\(y\\) são inversamente proporcionais. Quando \\(x\\) aumenta 25%, \\(y\\)",
+  "alternativas": {
+   "A": "diminui 75%.",
+   "B": "aumenta 25%.",
+   "C": "diminui 25%.",
+   "D": "aumenta 20%.",
+   "E": "diminui 20%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{1}{1{,}25} = 0{,}8\\).\n\n- **A:** Confundiu com o que **restaria**.\n- **B:** Isso seria proporção **direta**.\n- **C:** O produto \\(1{,}25 \\times 0{,}75\\) **não** é 1.\n- **D:** O sentido é **contrário**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0037",
+  "topico": "PEMAT-03",
+  "enunciado": "Três equipes dividiram 2.200 litros de combustível em partes inversamente proporcionais ao número de viaturas em manutenção: 1, 2 e 3. É correto afirmar que",
+  "alternativas": {
+   "A": "a equipe com 2 viaturas paradas recebeu 600 litros.",
+   "B": "a equipe com 3 viaturas paradas recebeu a maior parte.",
+   "C": "a equipe com 1 viatura parada recebeu 1.100 litros.",
+   "D": "a equipe com 3 viaturas paradas recebeu 600 litros.",
+   "E": "a equipe com 1 viatura parada recebeu o triplo da com 2."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pesos \\(1, \\tfrac12, \\tfrac13\\), ou 6, 3 e 2: \\(2.200 \\div 11 = 200\\).\n\n- **B:** Recebeu a **menor**: 400 litros.\n- **C:** Recebeu **1.200**.\n- **D:** Recebeu \\(2 \\times 200 = \\mathbf{400}\\).\n- **E:** Recebeu o **dobro**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0038",
+  "topico": "PEMAT-03",
+  "enunciado": "Se 4 bombeiros consomem 48 garrafas de água em 3 dias, o número de dias que 72 garrafas duram para 6 bombeiros, no mesmo ritmo, é",
+  "alternativas": {
+   "A": "6,75 dias.",
+   "B": "4,5 dias.",
+   "C": "12 dias.",
+   "D": "2 dias.",
+   "E": "3 dias."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cada um consome 4 por dia: \\(72 \\div 24\\).\n\n- **A:** Tratou as pessoas como grandeza **direta**.\n- **B:** Não considerou o aumento de **pessoas**.\n- **C:** Dividiu 72 por **6** e parou.\n- **D:** Não considerou o aumento de **garrafas**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0039",
+  "topico": "PEMAT-03",
+  "enunciado": "Em uma obra, 12 operários constroem 60 m de muro em 10 dias. Mantido o ritmo, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Cada operário constrói, em média, 0,5 m por dia.\n\nII. Com 20 operários, 60 m ficam prontos em 6 dias.\n\nIII. Com 6 operários, 90 m ficam prontos em 15 dias.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(60 \\div 120 = 0{,}5\\). \\(60 \\div (20 \\times 0{,}5) = 6\\) dias. \\(90 \\div (6 \\times 0{,}5) = \\mathbf{30}\\) dias: a III é falsa.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0040",
+  "topico": "PEMAT-03",
+  "enunciado": "A razão entre o número de vagas ocupadas e o de vagas livres em um pátio era de 5 para 3. Depois que 12 carros saíram, passou a ser de 1 para 1. O total de vagas do pátio é",
+  "alternativas": {
+   "A": "24",
+   "B": "96",
+   "C": "48",
+   "D": "60",
+   "E": "36"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(5k - 12 = 3k + 12\\), \\(k = 12\\): \\(8k\\).\n\n- **A:** **Dobrou** os 12 carros e parou.\n- **C:** Usou \\(k = 6\\): as vagas livres também **aumentam** em 12.\n- **D:** É o número de vagas **ocupadas** no início.\n- **E:** É o número de vagas **livres** no início.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

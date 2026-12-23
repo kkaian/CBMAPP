@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEMAT-15-0013",
+  "topico": "PEMAT-15",
+  "enunciado": "Se \\(f(x) = 4x - 7\\), então \\(f(3)\\) é",
+  "alternativas": {
+   "A": "−9",
+   "B": "19",
+   "C": "0",
+   "D": "36",
+   "E": "5"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(12 - 7\\).\n\n- **A:** Fez \\(4(3 - 7)\\) e **somou** 7.\n- **B:** **Somou** 7.\n- **C:** Fez \\(4 \\times 3 - 12\\).\n- **D:** Leu \\(4x - 7\\) como **43 − 7**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0014",
+  "topico": "PEMAT-15",
+  "enunciado": "A raiz da função \\(f(x) = 5x - 20\\) é",
+  "alternativas": {
+   "A": "4",
+   "B": "−4",
+   "C": "−20",
+   "D": "5",
+   "E": "15"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(5x = 20\\).\n\n- **B:** Errou o **sinal**.\n- **C:** É o **termo independente**.\n- **D:** É o **coeficiente** de x.\n- **E:** **Subtraiu** 5 de 20.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0015",
+  "topico": "PEMAT-15",
+  "enunciado": "O gráfico de \\(f(x) = 2x^2 - 8x + 3\\) corta o eixo \\(y\\) no ponto",
+  "alternativas": {
+   "A": "(0, −8).",
+   "B": "(0, 2).",
+   "C": "(3, 0).",
+   "D": "(0, 3).",
+   "E": "(2, 0)."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(f(0) = 3\\).\n\n- **A:** Usou o coeficiente de **x**.\n- **B:** Usou o coeficiente de \\(x^2\\).\n- **C:** **Trocou** as coordenadas.\n- **E:** Usou a abscissa do **vértice**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0016",
+  "topico": "PEMAT-15",
+  "enunciado": "O gráfico de uma função do 2º grau com coeficiente \\(a < 0\\) é uma parábola",
+  "alternativas": {
+   "A": "com concavidade para baixo e ponto de mínimo.",
+   "B": "que não corta o eixo \\(y\\).",
+   "C": "com concavidade para baixo e ponto de máximo.",
+   "D": "com concavidade para cima e ponto de mínimo.",
+   "E": "que se reduz a uma reta."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O sinal de \\(a\\) define a concavidade.\n\n- **A:** Concavidade para baixo tem **máximo**.\n- **B:** Toda parábola dessas corta o eixo \\(y\\) em \\((0, c)\\).\n- **D:** Isso ocorre com \\(a > \\mathbf0\\).\n- **E:** Reta é o gráfico do **1º** grau.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0017",
+  "topico": "PEMAT-15",
+  "enunciado": "A função \\(f(x) = x^2 - 25\\) tem como raízes",
+  "alternativas": {
+   "A": "−25 e 25.",
+   "B": "0 e 25.",
+   "C": "apenas 5.",
+   "D": "−5 e 5.",
+   "E": "nenhum número real."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(x^2 = 25\\).\n\n- **A:** Não extraiu a **raiz**.\n- **B:** São as de \\(x^2 - 25\\mathbf{x}\\).\n- **C:** Esqueceu a raiz **negativa**.\n- **E:** Seria com \\(x^2 \\mathbf{+} 25\\).",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0018",
+  "topico": "PEMAT-15",
+  "enunciado": "Um taxímetro cobra R$ 6,00 de bandeirada e R$ 3,50 por quilômetro. Uma corrida de 8 km custa",
+  "alternativas": {
+   "A": "R$ 34,00.",
+   "B": "R$ 76,00.",
+   "C": "R$ 17,50.",
+   "D": "R$ 28,00.",
+   "E": "R$ 51,50."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(6 + 3{,}5 \\times 8\\).\n\n- **B:** Multiplicou a soma **9,50** por 8.\n- **C:** **Somou** os números.\n- **D:** Esqueceu a **bandeirada**.\n- **E:** **Trocou** os valores.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0019",
+  "topico": "PEMAT-15",
+  "enunciado": "O vértice da parábola \\(y = x^2 - 6x + 11\\) é o ponto",
+  "alternativas": {
+   "A": "(6, 11).",
+   "B": "(3, 2).",
+   "C": "(2, 3).",
+   "D": "(−3, 38).",
+   "E": "(3, 20)."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(x_v = 3\\); \\(9 - 18 + 11\\).\n\n- **A:** Usou \\(-b\\) **sem** dividir por 2.\n- **C:** **Trocou** as coordenadas.\n- **D:** Errou o **sinal** de \\(x_v\\).\n- **E:** **Somou** 9 e 11.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0020",
+  "topico": "PEMAT-15",
+  "enunciado": "O número \\(y\\) de vítimas que uma equipe consegue atender depende linearmente do número \\(x\\) de socorristas: com 4, atende 10; com 7, 19. Com 12 socorristas, atenderá",
+  "alternativas": {
+   "A": "24 vítimas.",
+   "B": "36 vítimas.",
+   "C": "32,6 vítimas.",
+   "D": "30 vítimas.",
+   "E": "34 vítimas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(y = 3x - 2\\).\n\n- **A:** **Somou** a diferença de socorristas (5) a 19.\n- **B:** Esqueceu o **−2**.\n- **C:** Usou só a proporção **19 para 7**.\n- **D:** Usou só a proporção **10 para 4**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0021",
+  "topico": "PEMAT-15",
+  "enunciado": "Um tanque com 900 litros é esvaziado à razão de 15 litros por minuto. A função que dá o volume \\(V\\), em litros, após \\(t\\) minutos, e o tempo até esvaziar são",
+  "alternativas": {
+   "A": "\\(V = 900 + 15t\\) e 60 min.",
+   "B": "\\(V = 900 - 15t\\) e 15 min.",
+   "C": "\\(V = 15 - 900t\\) e 60 min.",
+   "D": "\\(V = 885t\\) e 1 min.",
+   "E": "\\(V = 900 - 15t\\) e 60 min."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(900 \\div 15\\).\n\n- **A:** O volume **diminui**.\n- **B:** 15 é a **vazão**.\n- **C:** **Trocou** os coeficientes.\n- **D:** **Subtraiu** os coeficientes.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0022",
+  "topico": "PEMAT-15",
+  "enunciado": "O lucro de um evento, em reais, é \\(L(x) = -2x^2 + 80x - 300\\), em que \\(x\\) é o preço do ingresso. O preço que dá o lucro máximo é",
+  "alternativas": {
+   "A": "R$ 20.",
+   "B": "R$ 10.",
+   "C": "R$ 80.",
+   "D": "R$ 40.",
+   "E": "R$ 500."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(x_v = \\tfrac{80}{4}\\).\n\n- **B:** Dividiu por **8**.\n- **C:** Usou o coeficiente de **x**.\n- **D:** Esqueceu de dividir por **2** no denominador.\n- **E:** É o **lucro** máximo.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0023",
+  "topico": "PEMAT-15",
+  "enunciado": "Para que \\(f(x) = (k - 3)x + 5\\) seja **decrescente**, é necessário que",
+  "alternativas": {
+   "A": "\\(k < 0\\)",
+   "B": "\\(k > 3\\)",
+   "C": "\\(k = 3\\)",
+   "D": "\\(k < 3\\)",
+   "E": "\\(k < -3\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O coeficiente de \\(x\\) deve ser negativo.\n\n- **A:** Com \\(k = 1\\), já é decrescente: a condição é **menos** exigente.\n- **B:** Seria **crescente**.\n- **C:** Seria **constante**.\n- **E:** Errou o **sinal**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0024",
+  "topico": "PEMAT-15",
+  "enunciado": "A soma e o produto das raízes de \\(f(x) = 3x^2 - 12x + 6\\) são, respectivamente,",
+  "alternativas": {
+   "A": "12 e 6.",
+   "B": "2 e 4.",
+   "C": "4 e 2.",
+   "D": "−4 e 2.",
+   "E": "4 e 6."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(-\\tfrac{b}{a}\\) e \\(\\tfrac{c}{a}\\).\n\n- **A:** Não **dividiu** por 3.\n- **B:** **Trocou** soma e produto.\n- **D:** Errou o **sinal** da soma.\n- **E:** Não dividiu o **produto** por 3.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0025",
+  "topico": "PEMAT-15",
+  "enunciado": "A função \\(f(x) = x^2 - 4x + m\\) tem **uma única** raiz real quando \\(m\\) vale",
+  "alternativas": {
+   "A": "−4",
+   "B": "4",
+   "C": "16",
+   "D": "0",
+   "E": "8"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\Delta = 16 - 4m = 0\\).\n\n- **A:** Errou o **sinal**.\n- **C:** Esqueceu o **4** de \\(4ac\\).\n- **D:** Teria **duas** raízes: 0 e 4.\n- **E:** Teria \\(\\Delta < 0\\): **nenhuma** raiz real.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0026",
+  "topico": "PEMAT-15",
+  "enunciado": "Uma pedra é lançada do alto de um prédio, e sua altura, em metros, é \\(h(t) = -5t^2 + 15t + 20\\). Ela atinge o solo em",
+  "alternativas": {
+   "A": "4 s.",
+   "B": "3 s.",
+   "C": "20 s.",
+   "D": "1,5 s.",
+   "E": "1 s."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(t^2 - 3t - 4 = 0\\): raízes 4 e −1.\n\n- **B:** É quando volta à altura do **lançamento**.\n- **C:** Usou a altura **inicial**.\n- **D:** É o instante da altura **máxima**.\n- **E:** Usou o módulo da raiz **negativa**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0027",
+  "topico": "PEMAT-15",
+  "enunciado": "O plano A custa R$ 40 mensais, mais R$ 0,20 por minuto. O plano B custa R$ 25 mensais, mais R$ 0,50 por minuto. Os dois têm o mesmo custo com",
+  "alternativas": {
+   "A": "5 minutos.",
+   "B": "50 minutos.",
+   "C": "15 minutos.",
+   "D": "93 minutos.",
+   "E": "21 minutos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(40 + 0{,}2x = 25 + 0{,}5x\\).\n\n- **A:** Errou a **vírgula**.\n- **C:** É a **diferença** entre os valores fixos.\n- **D:** **Somou** os valores fixos.\n- **E:** **Somou** as taxas por minuto: \\(15 \\div 0{,}7\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0028",
+  "topico": "PEMAT-15",
+  "enunciado": "A imagem da função \\(f(x) = x^2 - 2x - 8\\), nos números reais, é o conjunto dos valores",
+  "alternativas": {
+   "A": "\\(-2 \\le y \\le 4\\)",
+   "B": "\\(y \\le -9\\)",
+   "C": "\\(y \\ge -8\\)",
+   "D": "\\(y \\ge -9\\)",
+   "E": "\\(y \\ge 1\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mínimo em \\(x = 1\\): \\(1 - 2 - 8\\).\n\n- **A:** São as **raízes**.\n- **B:** A concavidade é para **cima**.\n- **C:** Usou o **termo independente**.\n- **E:** Usou a **abscissa** do vértice.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0029",
+  "topico": "PEMAT-15",
+  "enunciado": "A temperatura de um forno sobe de 25 °C para 145 °C em 8 minutos, de modo linear. A temperatura aos 5 minutos é",
+  "alternativas": {
+   "A": "90,6 °C.",
+   "B": "115 °C.",
+   "C": "85 °C.",
+   "D": "75 °C.",
+   "E": "100 °C."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 15 °C por minuto: \\(25 + 75\\).\n\n- **A:** Usou proporção direta com **145**.\n- **B:** Usou **6** minutos.\n- **C:** Fez a **média** das temperaturas.\n- **D:** É só o **aumento**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0030",
+  "topico": "PEMAT-15",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A reta \\(y = 3\\) é o gráfico de uma função constante.\n\n( ) Toda função do 2º grau tem duas raízes reais.\n\n( ) A função \\(f(x) = 7x\\) passa pela origem.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – F – V.",
+   "C": "F – F – V.",
+   "D": "V – V – F.",
+   "E": "F – V – F."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O número de raízes reais depende de \\(\\Delta\\): \\(x^2 + 1\\) **não** tem nenhuma.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0031",
+  "topico": "PEMAT-15",
+  "enunciado": "O conjunto solução da inequação \\(x^2 - 2x - 15 \\ge 0\\) é",
+  "alternativas": {
+   "A": "\\(-3 \\le x \\le 5\\)",
+   "B": "\\(x \\ge 15\\)",
+   "C": "\\(x \\le -3\\) ou \\(x \\ge 5\\)",
+   "D": "\\(x \\ge 5\\)",
+   "E": "\\(x \\le -5\\) ou \\(x \\ge 3\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Raízes −3 e 5; concavidade para cima: positiva **fora** das raízes.\n\n- **A:** É onde a função é **negativa** ou nula.\n- **B:** Isolou o termo independente **sem** resolver.\n- **D:** Esqueceu **metade** da solução.\n- **E:** Errou o **sinal** das raízes.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0032",
+  "topico": "PEMAT-15",
+  "enunciado": "Uma loja vende 100 camisas por mês a R$ 40. A cada R$ 1 de **aumento**, deixa de vender 2. O preço que maximiza a receita é",
+  "alternativas": {
+   "A": "R$ 50.",
+   "B": "R$ 40.",
+   "C": "R$ 90.",
+   "D": "R$ 5.",
+   "E": "R$ 45."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(R = (40 + x)(100 - 2x)\\): raízes −40 e 50; vértice em \\(x = 5\\).\n\n- **A:** Usou a **raiz** no lugar do vértice.\n- **B:** Um pequeno aumento ainda **eleva** a receita.\n- **C:** Com esse preço, não se vende **nada**.\n- **D:** É o **aumento**, e não o preço.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0033",
+  "topico": "PEMAT-15",
+  "enunciado": "A parábola de raízes 1 e 7 passa pelo ponto (0, −14). O valor **máximo** da função é",
+  "alternativas": {
+   "A": "9",
+   "B": "18",
+   "C": "4",
+   "D": "−18",
+   "E": "14"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(a \\cdot 7 = -14\\), \\(a = -2\\); \\(f(4) = -2 \\cdot 3 \\cdot (-3)\\).\n\n- **A:** Usou \\(a = -\\mathbf1\\).\n- **C:** É a **abscissa** do vértice.\n- **D:** Errou o **sinal**: a concavidade é para baixo.\n- **E:** Usou o módulo do ponto **dado**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0034",
+  "topico": "PEMAT-15",
+  "enunciado": "A reta \\(y = 2x + k\\) tem **um único** ponto em comum com a parábola \\(y = x^2\\) quando \\(k\\) é",
+  "alternativas": {
+   "A": "−4",
+   "B": "1",
+   "C": "−1",
+   "D": "0",
+   "E": "2"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(x^2 - 2x - k = 0\\), \\(\\Delta = 4 + 4k = 0\\).\n\n- **A:** Esqueceu de dividir por **4**.\n- **B:** Errou o **sinal**.\n- **D:** Há **dois** pontos: \\(x = 0\\) e \\(x = 2\\).\n- **E:** Usou o coeficiente da **reta**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0035",
+  "topico": "PEMAT-15",
+  "enunciado": "Um portal tem a forma de parábola, com 8 m de largura no solo e altura máxima de 4 m. A 2 m da extremidade do portal, medidos no solo, a altura é",
+  "alternativas": {
+   "A": "3 m.",
+   "B": "1 m.",
+   "C": "3,5 m.",
+   "D": "12 m.",
+   "E": "2 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(y = -\\tfrac14 x(x - 8)\\); \\(f(2) = \\tfrac14 \\cdot 2 \\cdot 6\\).\n\n- **B:** Calculou a altura a 2 m **do topo**, na vertical.\n- **C:** Fez uma **média** sem base.\n- **D:** Esqueceu o fator \\(\\tfrac14\\).\n- **E:** Supôs variação **linear**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0036",
+  "topico": "PEMAT-15",
+  "enunciado": "A função \\(f\\) do 1º grau satisfaz \\(f(2) = 3\\) e \\(f(f(2)) = 1\\). O valor de \\(f(0)\\) é",
+  "alternativas": {
+   "A": "−1",
+   "B": "3",
+   "C": "−2",
+   "D": "7",
+   "E": "5"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(f(3) = 1\\): coeficiente −2; \\(f(x) = -2x + 7\\).\n\n- **A:** Usou coeficiente **positivo**.\n- **B:** É \\(f(\\mathbf2)\\).\n- **C:** É o **coeficiente** angular.\n- **E:** Usou só **um** passo a partir de \\(f(2)\\): é \\(f(1)\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0037",
+  "topico": "PEMAT-15",
+  "enunciado": "Divide-se um fio de 20 cm em duas partes, e com cada uma se faz um quadrado. A **menor** soma possível das áreas é",
+  "alternativas": {
+   "A": "6,25 cm².",
+   "B": "13 cm².",
+   "C": "50 cm².",
+   "D": "12,5 cm².",
+   "E": "25 cm²."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Partes iguais: lados 2,5; \\(2 \\times 6{,}25\\).\n\n- **A:** É a área de **um** dos quadrados.\n- **B:** Vale para partes de 8 e 12: **não** é o mínimo.\n- **C:** Usou lados de **5** cm.\n- **E:** É a área com o fio **inteiro** em um só quadrado: o máximo.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0038",
+  "topico": "PEMAT-15",
+  "enunciado": "Para que \\(f(x) = x^2 + (k + 1)x + 4\\) seja **positiva** para todo \\(x\\) real, \\(k\\) deve satisfazer",
+  "alternativas": {
+   "A": "\\(-5 < k < 3\\)",
+   "B": "\\(-3 < k < 5\\)",
+   "C": "\\(-4 < k < 4\\)",
+   "D": "\\(k < -5\\) ou \\(k > 3\\)",
+   "E": "\\(k > 3\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\Delta = (k + 1)^2 - 16 < 0\\).\n\n- **B:** Errou o **sinal** ao isolar \\(k\\).\n- **C:** Esqueceu o **+1**.\n- **D:** Assim há **duas** raízes reais.\n- **E:** Assim \\(\\Delta\\) é **positivo**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0039",
+  "topico": "PEMAT-15",
+  "enunciado": "O custo de um evento é \\(C(x) = 600 + 10x\\), e a receita, \\(R(x) = 40x\\), em reais, para \\(x\\) participantes. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Com 20 participantes, não há lucro nem prejuízo.\n\nII. Com 50 participantes, o lucro é de R$ 900.\n\nIII. O lucro por participante é de R$ 30, qualquer que seja o número deles.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(L(x) = 30x - 600\\): \\(L(20) = 0\\) e \\(L(50) = 900\\). O lucro por pessoa é \\(30 - \\tfrac{600}{x}\\), que **varia**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0040",
+  "topico": "PEMAT-15",
+  "enunciado": "A altura de um jato de água, em metros, é \\(h(x) = -0{,}1x^2 + 2x\\), em que \\(x\\) é a distância horizontal, em metros. Um muro de 7,5 m de altura está a 15 m do bico. É correto afirmar que o jato",
+  "alternativas": {
+   "A": "atinge a altura máxima exatamente sobre o muro.",
+   "B": "passa 2,5 m acima do muro.",
+   "C": "não alcança a altura do muro.",
+   "D": "atinge o solo antes do muro.",
+   "E": "passa rente ao topo do muro."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(h(15) = -22{,}5 + 30 = 7{,}5\\).\n\n- **A:** O máximo ocorre em \\(x = \\mathbf{10}\\).\n- **B:** 10 m é a altura **máxima**, em \\(x = 10\\).\n- **C:** Em \\(x = 15\\), a altura é **igual** à do muro.\n- **D:** Toca o solo em \\(x = \\mathbf{20}\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

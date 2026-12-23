@@ -265,7 +265,7 @@
    "prova": "I",
    "itensProva": 10,
    "exatas": true,
-   "metaPorTopico": 50,
+   "metaPorTopico": 40,
    "topicos": [
     {
      "codigo": "PEMAT-01",
@@ -379,7 +379,7 @@
    "prova": "I",
    "itensProva": 5,
    "exatas": true,
-   "metaPorTopico": 50,
+   "metaPorTopico": 40,
    "topicos": [
     {
      "codigo": "PERLM-01",
@@ -437,7 +437,7 @@
    "prova": "I",
    "itensProva": 5,
    "exatas": false,
-   "metaPorTopico": 35,
+   "metaPorTopico": 40,
    "topicos": [
     {
      "codigo": "PEINF-01",
@@ -912,7 +912,7 @@
    "prova": "III",
    "itensProva": 5,
    "exatas": false,
-   "metaPorTopico": 30,
+   "metaPorTopico": 40,
    "topicos": [
     {
      "codigo": "PEATU-01",
@@ -954,7 +954,7 @@
    "prova": "III",
    "itensProva": 5,
    "exatas": false,
-   "metaPorTopico": 30,
+   "metaPorTopico": 40,
    "topicos": [
     {
      "codigo": "PEHIS-01",

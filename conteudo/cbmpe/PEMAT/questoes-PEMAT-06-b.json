@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEMAT-06-0013",
+  "topico": "PEMAT-06",
+  "enunciado": "A razão da progressão aritmética 17, 11, 5, −1, … é",
+  "alternativas": {
+   "A": "−6",
+   "B": "12",
+   "C": "6",
+   "D": "−5",
+   "E": "\\(\\tfrac{11}{17}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cada termo é o anterior menos 6.\n\n- **B:** É a diferença entre termos **alternados**.\n- **C:** A sequência é **decrescente**.\n- **D:** Errou a **subtração** \\(11 - 17\\).\n- **E:** Dividiu os termos: isso é para **PG**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0014",
+  "topico": "PEMAT-06",
+  "enunciado": "O quinto termo da PG 2, −6, 18, … é",
+  "alternativas": {
+   "A": "−14",
+   "B": "162",
+   "C": "486",
+   "D": "−54",
+   "E": "−162"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Razão −3: 2, −6, 18, −54, 162.\n\n- **A:** Somou −8, como se fosse **PA**.\n- **C:** É o módulo do **sexto** termo.\n- **D:** É o **quarto** termo.\n- **E:** Errou o **sinal**: expoente 4 é par.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0015",
+  "topico": "PEMAT-06",
+  "enunciado": "Se \\(x\\), 10 e 16 formam, nessa ordem, uma PA, o valor de \\(x\\) é",
+  "alternativas": {
+   "A": "22",
+   "B": "6,25",
+   "C": "13",
+   "D": "6",
+   "E": "4"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(10 - 6\\).\n\n- **A:** É o termo **seguinte**.\n- **B:** Calculou como **PG**.\n- **C:** É a média de **10 e 16**.\n- **D:** É a **razão**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0016",
+  "topico": "PEMAT-06",
+  "enunciado": "A soma \\(1 + 2 + 3 + \\dots + 50\\) é",
+  "alternativas": {
+   "A": "1.225",
+   "B": "2.500",
+   "C": "1.250",
+   "D": "2.550",
+   "E": "1.275"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{(1 + 50) \\cdot 50}{2}\\).\n\n- **A:** Somou só até **49**.\n- **B:** Calculou \\(50^2\\), a soma dos **ímpares**.\n- **C:** Multiplicou 50 por **25**.\n- **D:** Esqueceu de **dividir** por 2.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0017",
+  "topico": "PEMAT-06",
+  "enunciado": "Na sequência definida por \\(a_n = n^2 - 3\\), o termo \\(a_7\\) é",
+  "alternativas": {
+   "A": "16",
+   "B": "11",
+   "C": "46",
+   "D": "52",
+   "E": "33"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(49 - 3\\).\n\n- **A:** Calculou \\((7 - 3)^2\\).\n- **B:** Calculou \\(7 \\times \\mathbf{2} - 3\\).\n- **D:** **Somou** 3.\n- **E:** É o **sexto** termo.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0018",
+  "topico": "PEMAT-06",
+  "enunciado": "A razão da PG 81, 27, 9, … é",
+  "alternativas": {
+   "A": "9",
+   "B": "3",
+   "C": "−54",
+   "D": "\\(\\tfrac13\\)",
+   "E": "\\(-\\tfrac13\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(27 \\div 81\\).\n\n- **A:** É o **terceiro** termo.\n- **B:** **Inverteu**: a sequência é decrescente.\n- **C:** É a **diferença** entre os termos.\n- **E:** Não há alternância de **sinais**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0019",
+  "topico": "PEMAT-06",
+  "enunciado": "Em um treino, um recruta corre 2 km no primeiro dia e aumenta 300 m a cada dia. No 11º dia, ele correrá",
+  "alternativas": {
+   "A": "5,0 km.",
+   "B": "38,5 km.",
+   "C": "5,3 km.",
+   "D": "4,7 km.",
+   "E": "3,3 km."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(2 + 10 \\times 0{,}3\\).\n\n- **B:** É a **soma** dos 11 dias.\n- **C:** Usou **11** aumentos em vez de 10.\n- **D:** É o **décimo** dia.\n- **E:** Somou só os aumentos, e com **11** deles.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0020",
+  "topico": "PEMAT-06",
+  "enunciado": "Em uma PA, \\(a_3 = 11\\) e \\(a_8 = 31\\). O primeiro termo é",
+  "alternativas": {
+   "A": "−1",
+   "B": "3",
+   "C": "4",
+   "D": "7",
+   "E": "19"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(5r = 20\\), \\(r = 4\\); \\(11 - 2 \\times 4\\).\n\n- **A:** Subtraiu **três** razões.\n- **C:** É a **razão**.\n- **D:** É o **segundo** termo.\n- **E:** **Somou** duas razões.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0021",
+  "topico": "PEMAT-06",
+  "enunciado": "A soma dos múltiplos de 5 entre 1 e 101 é",
+  "alternativas": {
+   "A": "1.050",
+   "B": "2.100",
+   "C": "5.050",
+   "D": "950",
+   "E": "1.000"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 5, 10, …, 100: 20 termos; \\(\\tfrac{105 \\times 20}{2}\\).\n\n- **B:** Esqueceu de **dividir** por 2.\n- **C:** Somou **todos** os naturais até 100.\n- **D:** Deixou o **100** de fora.\n- **E:** Usou 100 em vez de **105** na soma dos extremos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0022",
+  "topico": "PEMAT-06",
+  "enunciado": "Uma pilha de toras tem 20 na base, 19 na segunda camada, 18 na terceira, e assim por diante, até a última, com 8. O total de toras é",
+  "alternativas": {
+   "A": "210",
+   "B": "196",
+   "C": "364",
+   "D": "168",
+   "E": "182"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 13 camadas: \\(\\tfrac{(20 + 8) \\cdot 13}{2}\\).\n\n- **A:** Somou até a camada com **1** tora.\n- **B:** Contou **14** camadas.\n- **C:** Esqueceu de **dividir** por 2.\n- **D:** Contou **12** camadas.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0023",
+  "topico": "PEMAT-06",
+  "enunciado": "Um boato chega a 5 pessoas na primeira hora, e, a cada hora, o número de **novas** pessoas alcançadas é o triplo do da hora anterior. Ao fim de 5 horas, terão sido alcançadas, no total,",
+  "alternativas": {
+   "A": "1.215 pessoas.",
+   "B": "405 pessoas.",
+   "C": "605 pessoas.",
+   "D": "75 pessoas.",
+   "E": "200 pessoas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(5 + 15 + 45 + 135 + 405\\).\n\n- **A:** São as da **sexta** hora.\n- **B:** São as alcançadas só na **quinta** hora.\n- **D:** Multiplicou \\(5 \\times 3 \\times 5\\), como se fosse **linear**.\n- **E:** Somou só **quatro** horas.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0024",
+  "topico": "PEMAT-06",
+  "enunciado": "Inserindo-se quatro meios aritméticos entre 6 e 31, a razão da PA é",
+  "alternativas": {
+   "A": "6,25",
+   "B": "5",
+   "C": "4",
+   "D": "7,4",
+   "E": "25"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São 6 termos e 5 intervalos: \\(25 \\div 5\\).\n\n- **A:** Dividiu por **4**, o número de meios.\n- **C:** Dividiu por **6**, o número de termos, e arredondou.\n- **D:** **Somou** os extremos antes de dividir.\n- **E:** É a **diferença** entre os extremos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0025",
+  "topico": "PEMAT-06",
+  "enunciado": "Um equipamento de R$ 16.000 perde, a cada ano, metade do valor que tinha. Depois de 4 anos, ele valerá",
+  "alternativas": {
+   "A": "R$ 2.000.",
+   "B": "R$ 500.",
+   "C": "R$ 0.",
+   "D": "R$ 1.000.",
+   "E": "R$ 4.000."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(16.000 \\div 2^4\\).\n\n- **A:** Contou **3** anos.\n- **B:** Contou **5** anos.\n- **C:** Tratou a perda como **constante**.\n- **E:** Dividiu por **4**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0026",
+  "topico": "PEMAT-06",
+  "enunciado": "A sequência \\(x\\), \\(x + 4\\), \\(3x\\) é uma PA. O valor de \\(x\\) é",
+  "alternativas": {
+   "A": "1",
+   "B": "12",
+   "C": "2",
+   "D": "8",
+   "E": "4"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(2(x + 4) = x + 3x\\), logo \\(8 = 2x\\).\n\n- **A:** Não satisfaz: 1, 5 e **3**.\n- **B:** É o **terceiro** termo.\n- **C:** Usou \\(x + 4 = x + 3x\\), **sem** dobrar o termo do meio.\n- **D:** Não **dividiu** por 2.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0027",
+  "topico": "PEMAT-06",
+  "enunciado": "Os números 4, \\(x\\) e 25, positivos, estão em PG nessa ordem. O valor de \\(x\\) é",
+  "alternativas": {
+   "A": "6,25",
+   "B": "100",
+   "C": "14,5",
+   "D": "10",
+   "E": "50"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(x^2 = 4 \\times 25\\).\n\n- **A:** É a **razão ao quadrado**.\n- **B:** Esqueceu a **raiz**.\n- **C:** Fez a média **aritmética**: isso é PA.\n- **E:** Dividiu 100 por **2**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0028",
+  "topico": "PEMAT-06",
+  "enunciado": "Uma vaquinha arrecadou R$ 100 no primeiro dia, R$ 150 no segundo, R$ 200 no terceiro, e assim por diante. É correto afirmar que",
+  "alternativas": {
+   "A": "os valores diários formam uma PG.",
+   "B": "em 10 dias foram arrecadados R$ 3.250.",
+   "C": "no quinto dia foram arrecadados R$ 350.",
+   "D": "no décimo dia foram arrecadados R$ 600.",
+   "E": "em 10 dias foram arrecadados R$ 5.500."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(a_{10} = 550\\); \\(\\tfrac{(100 + 550) \\cdot 10}{2}\\).\n\n- **A:** A **diferença** é constante: PA.\n- **C:** \\(100 + 200 = \\mathbf{300}\\).\n- **D:** \\(100 + \\mathbf{9} \\times 50 = 550\\).\n- **E:** Multiplicou o **último** valor por 10.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0029",
+  "topico": "PEMAT-06",
+  "enunciado": "A soma infinita \\(0{,}5 + 0{,}25 + 0{,}125 + \\dots\\) é igual a",
+  "alternativas": {
+   "A": "1",
+   "B": "0,875",
+   "C": "infinito",
+   "D": "2",
+   "E": "0,5"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\dfrac{0{,}5}{1 - 0{,}5}\\).\n\n- **B:** É a soma dos **três** primeiros.\n- **C:** Com razão entre −1 e 1, a soma é **finita**.\n- **D:** Usou primeiro termo igual a **1**.\n- **E:** É só o **primeiro** termo.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0030",
+  "topico": "PEMAT-06",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A sequência 7, 7, 7, … é PA de razão 0 e PG de razão 1.\n\n( ) Em toda PA, cada termo, a partir do segundo, é a média aritmética dos vizinhos.\n\n( ) Toda PG de razão positiva é crescente.",
+  "alternativas": {
+   "A": "V – F – V.",
+   "B": "F – V – F.",
+   "C": "V – V – F.",
+   "D": "V – V – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A última é falsa: com razão entre 0 e 1 e termos positivos, a PG é **decrescente**, como 8, 4, 2.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0031",
+  "topico": "PEMAT-06",
+  "enunciado": "A quantidade de números **ímpares** de três algarismos é",
+  "alternativas": {
+   "A": "900",
+   "B": "449",
+   "C": "450",
+   "D": "499",
+   "E": "500"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** De 101 a 999, de 2 em 2: \\(\\tfrac{999 - 101}{2} + 1\\).\n\n- **A:** É o total de números de três algarismos.\n- **B:** Esqueceu de somar **1**.\n- **D:** Errou o **primeiro** termo e o acréscimo.\n- **E:** Contou os ímpares de **1 a 999**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0032",
+  "topico": "PEMAT-06",
+  "enunciado": "As medidas dos ângulos internos de um quadrilátero formam uma PA de razão 20°. O maior ângulo mede",
+  "alternativas": {
+   "A": "120°.",
+   "B": "100°.",
+   "C": "90°.",
+   "D": "140°.",
+   "E": "60°."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(4x + 120 = 360\\), \\(x = 60\\); \\(60 + 60\\).\n\n- **B:** É o **segundo** maior.\n- **C:** É a **média** dos ângulos.\n- **D:** Somou **quatro** razões ao menor.\n- **E:** É o **menor**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0033",
+  "topico": "PEMAT-06",
+  "enunciado": "Em uma PA, a soma dos \\(n\\) primeiros termos é \\(S_n = 2n^2 + 3n\\). O décimo termo é",
+  "alternativas": {
+   "A": "230",
+   "B": "5",
+   "C": "23",
+   "D": "41",
+   "E": "45"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(S_{10} - S_9 = 230 - 189\\).\n\n- **A:** É a **soma** dos dez primeiros.\n- **B:** É o **primeiro** termo.\n- **C:** Dividiu a soma por **10**.\n- **E:** É o **décimo primeiro** termo.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0034",
+  "topico": "PEMAT-06",
+  "enunciado": "Um poço é cobrado assim: R$ 100 pelo primeiro metro e, a cada metro seguinte, R$ 20 a mais que o anterior. Com R$ 3.700, a profundidade máxima que se pode pagar é",
+  "alternativas": {
+   "A": "16 metros.",
+   "B": "14 metros.",
+   "C": "15 metros.",
+   "D": "37 metros.",
+   "E": "181 metros."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(S_n = 10n^2 + 90n\\); \\(S_{15} = 3.600\\) e \\(S_{16} = 4.000\\).\n\n- **A:** Custaria R$ **4.000**.\n- **B:** Custa R$ 3.220 e **sobra** dinheiro para mais um metro.\n- **D:** Ignorou os **aumentos**.\n- **E:** Igualou o **último** metro a 3.700.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0035",
+  "topico": "PEMAT-06",
+  "enunciado": "Três números em PG crescente têm produto 216 e soma 26. O maior deles é",
+  "alternativas": {
+   "A": "12",
+   "B": "18",
+   "C": "20",
+   "D": "6",
+   "E": "2"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O termo do meio é \\(\\sqrt[3]{216} = 6\\); os outros somam 20 e têm produto 36: 2 e 18.\n\n- **A:** 4, 6 e 9 têm produto 216, mas a soma é 19; **12** não fecha com nenhum par.\n- **C:** É a **soma** dos extremos.\n- **D:** É o termo do **meio**.\n- **E:** É o **menor**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0036",
+  "topico": "PEMAT-06",
+  "enunciado": "Uma bola cai de 9 m de altura e, a cada choque com o solo, sobe \\(\\tfrac23\\) da altura anterior. Até parar, a distância **vertical total** percorrida é",
+  "alternativas": {
+   "A": "54 m.",
+   "B": "27 m.",
+   "C": "15 m.",
+   "D": "18 m.",
+   "E": "45 m."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Desce 9 e, depois, sobe e desce: \\(9 + 2 \\times \\dfrac{6}{1 - \\frac23} = 9 + 36\\).\n\n- **A:** Dobrou **também** a primeira queda.\n- **B:** Somou só as **descidas**.\n- **C:** Considerou só a primeira queda e a primeira **subida**.\n- **D:** Somou só as **subidas**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0037",
+  "topico": "PEMAT-06",
+  "enunciado": "Duas PAs, 3, 7, 11, … e 5, 12, 19, …, têm termos em comum. O menor número maior que 50 que aparece nas duas é",
+  "alternativas": {
+   "A": "54",
+   "B": "47",
+   "C": "103",
+   "D": "51",
+   "E": "75"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Comuns: 19, 47, 75, … (de 28 em 28, o MMC de 4 e 7).\n\n- **A:** Pertence só à **segunda**: \\(5 + 7 \\times 7\\).\n- **B:** É comum, mas **não** é maior que 50.\n- **C:** É comum, mas **não** é o menor.\n- **D:** Pertence só à **primeira**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0038",
+  "topico": "PEMAT-06",
+  "enunciado": "Na PA \\(a_n = 50 - 4n\\), com \\(n\\) natural não nulo, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O primeiro termo é 46.\n\nII. O primeiro termo negativo é o 13º.\n\nIII. A soma dos 24 primeiros termos é zero.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas II e III.",
+   "D": "I, II e III.",
+   "E": "Apenas I e II."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(a_{12} = 2\\) e \\(a_{13} = -2\\). \\(a_{24} = -46\\), e \\(\\tfrac{(46 - 46) \\cdot 24}{2} = 0\\): os positivos e os negativos se **cancelam**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0039",
+  "topico": "PEMAT-06",
+  "enunciado": "Em uma PG de termos positivos, \\(a_2 = 6\\) e \\(a_4 = 54\\). A soma dos cinco primeiros termos é",
+  "alternativas": {
+   "A": "162",
+   "B": "80",
+   "C": "240",
+   "D": "242",
+   "E": "726"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(q^2 = 9\\), \\(q = 3\\), \\(a_1 = 2\\): \\(2 + 6 + 18 + 54 + 162\\).\n\n- **A:** É o **quinto** termo.\n- **B:** Somou só **quatro** termos.\n- **C:** Esqueceu o **primeiro** termo.\n- **E:** Usou primeiro termo igual a **6**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0040",
+  "topico": "PEMAT-06",
+  "enunciado": "Um funcionário pode escolher: receber R$ 1.000 por dia durante 10 dias, ou R$ 10 no primeiro dia, dobrando o valor a cada dia, durante os mesmos 10 dias. É correto afirmar que a segunda opção",
+  "alternativas": {
+   "A": "rende R$ 4.880 a menos.",
+   "B": "rende R$ 240 a mais.",
+   "C": "rende R$ 230 a mais.",
+   "D": "rende R$ 9.900 a menos.",
+   "E": "rende o mesmo valor."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(10 \\times (2^{10} - 1) = 10.230\\).\n\n- **A:** Comparou só com o **décimo** dia: R$ 5.120.\n- **B:** Esqueceu de subtrair **1** na soma da PG.\n- **D:** Multiplicou R$ 10 por **10**.\n- **E:** São 10.000 e **10.230**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

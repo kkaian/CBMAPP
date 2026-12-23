@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEMAT-13-0013",
+  "topico": "PEMAT-13",
+  "enunciado": "A moda do conjunto 4, 7, 7, 8, 9, 7, 4 é",
+  "alternativas": {
+   "A": "7",
+   "B": "9",
+   "C": "4",
+   "D": "3",
+   "E": "6,6"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o valor mais frequente: três vezes.\n\n- **B:** É o **maior** valor.\n- **C:** Aparece só **duas** vezes.\n- **D:** É a **frequência** da moda.\n- **E:** É a **média**, aproximadamente.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0014",
+  "topico": "PEMAT-13",
+  "enunciado": "A mediana do conjunto 12, 5, 9, 20, 7 é",
+  "alternativas": {
+   "A": "12",
+   "B": "9",
+   "C": "10,6",
+   "D": "20",
+   "E": "9,5"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Em ordem: 5, 7, **9**, 12, 20.\n\n- **A:** Errou a **posição** central.\n- **C:** É a **média**.\n- **D:** É o **maior**.\n- **E:** Fez a média dos extremos **sem** ordenar.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0015",
+  "topico": "PEMAT-13",
+  "enunciado": "A amplitude do conjunto 14, 22, 9, 31, 18 é",
+  "alternativas": {
+   "A": "4",
+   "B": "31",
+   "C": "40",
+   "D": "18,8",
+   "E": "22"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(31 - 9\\).\n\n- **A:** Subtraiu os **extremos da lista**, sem ordenar.\n- **B:** É o **maior** valor.\n- **C:** **Somou** os extremos.\n- **D:** É a **média**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0016",
+  "topico": "PEMAT-13",
+  "enunciado": "A média de quatro notas é 7. A soma das notas é",
+  "alternativas": {
+   "A": "28",
+   "B": "11",
+   "C": "7",
+   "D": "1,75",
+   "E": "14"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(7 \\times 4\\).\n\n- **B:** **Somou** 7 e 4.\n- **C:** Repetiu a **média**.\n- **D:** **Dividiu** 7 por 4.\n- **E:** Multiplicou por **2**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0017",
+  "topico": "PEMAT-13",
+  "enunciado": "Assinale a alternativa que apresenta uma variável **qualitativa**.",
+  "alternativas": {
+   "A": "Quantidade de viaturas.",
+   "B": "Tempo de prova.",
+   "C": "Altura.",
+   "D": "Tipo sanguíneo.",
+   "E": "Número de filhos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Expressa uma categoria, e não uma quantidade.\n\n- **A:** Quantitativa **discreta**.\n- **B:** Quantitativa **contínua**.\n- **C:** Quantitativa **contínua**.\n- **E:** Quantitativa **discreta**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0018",
+  "topico": "PEMAT-13",
+  "enunciado": "Em um gráfico de setores, uma categoria tem 25% dos dados. O ângulo do setor correspondente é",
+  "alternativas": {
+   "A": "100°.",
+   "B": "90°.",
+   "C": "25°.",
+   "D": "75°.",
+   "E": "45°."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(0{,}25 \\times 360°\\).\n\n- **A:** Usou o círculo de **400°**.\n- **C:** Trocou porcentagem por **graus**.\n- **D:** É o que **falta** para 100.\n- **E:** Usou **12,5%**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0019",
+  "topico": "PEMAT-13",
+  "enunciado": "A tabela mostra o número de resgates por mês: janeiro, 14; fevereiro, 9; março, 16; abril, 13. Para que a média dos cinco primeiros meses seja 14, em maio deve haver",
+  "alternativas": {
+   "A": "52 resgates.",
+   "B": "14 resgates.",
+   "C": "18 resgates.",
+   "D": "15 resgates.",
+   "E": "13 resgates."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(5 \\times 14 - 52\\).\n\n- **A:** É a **soma** dos quatro meses.\n- **B:** A média dos quatro é **13**, e não 14.\n- **D:** Somou só **1** à média desejada.\n- **E:** É a **média** dos quatro meses.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0020",
+  "topico": "PEMAT-13",
+  "enunciado": "As idades de um grupo são 22, 25, 25, 28, 30 e 50. É correto afirmar que",
+  "alternativas": {
+   "A": "a mediana é 25.",
+   "B": "a média e a mediana são iguais.",
+   "C": "a amplitude é 25.",
+   "D": "a moda é 50.",
+   "E": "a média é maior que a mediana."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Média 30; mediana 26,5. O 50 puxa a média para cima.\n\n- **A:** É a média dos dois centrais: **26,5**.\n- **B:** São **30** e 26,5.\n- **C:** \\(50 - 22 = \\mathbf{28}\\).\n- **D:** A moda é **25**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0021",
+  "topico": "PEMAT-13",
+  "enunciado": "Em uma turma, 12 alunos têm média 6, e 8 alunos têm média 8,5. A média da turma é",
+  "alternativas": {
+   "A": "7,5",
+   "B": "14,5",
+   "C": "7,0",
+   "D": "7,25",
+   "E": "6,8"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\((72 + 68) \\div 20\\).\n\n- **A:** **Trocou** os pesos.\n- **B:** **Somou** as médias.\n- **D:** Fez a média **simples** das médias.\n- **E:** Errou a **soma** total.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0022",
+  "topico": "PEMAT-13",
+  "enunciado": "Uma prova tem três partes, com pesos 1, 2 e 3. Um candidato tirou 9, 6 e 5. Se os pesos fossem iguais, a nota",
+  "alternativas": {
+   "A": "não mudaria.",
+   "B": "passaria a 20.",
+   "C": "aumentaria 1,0.",
+   "D": "aumentaria 0,67, aproximadamente.",
+   "E": "diminuiria 0,67, aproximadamente."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ponderada: \\(36 \\div 6 = 6\\). Simples: \\(20 \\div 3 \\approx 6{,}67\\).\n\n- **A:** A ponderada é **6,0**, e a simples, 6,67.\n- **B:** É a **soma** das notas.\n- **C:** Usou média simples igual a **7**.\n- **E:** A maior nota tem o **menor** peso: ela sobe.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0023",
+  "topico": "PEMAT-13",
+  "enunciado": "A variância populacional dos valores 1, 3, 5 e 7 é",
+  "alternativas": {
+   "A": "20",
+   "B": "5",
+   "C": "\\(\\sqrt5\\)",
+   "D": "0",
+   "E": "2"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Média 4; desvios ao quadrado: \\(9 + 1 + 1 + 9 = 20\\); \\(20 \\div 4\\).\n\n- **A:** Esqueceu de **dividir** por 4.\n- **C:** É o **desvio-padrão**.\n- **D:** Somou os desvios **sem** elevar ao quadrado.\n- **E:** É o desvio **médio**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0024",
+  "topico": "PEMAT-13",
+  "enunciado": "Se todos os valores de um conjunto forem multiplicados por 3, a média e o desvio-padrão ficarão, respectivamente,",
+  "alternativas": {
+   "A": "inalterados.",
+   "B": "multiplicados por 3 e inalterados.",
+   "C": "multiplicados por 3 e por 9.",
+   "D": "multiplicados por 9 e por 3.",
+   "E": "multiplicados por 3 e por 3."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As duas medidas acompanham a mudança de escala.\n\n- **A:** Os valores **mudaram**.\n- **B:** O desvio só não muda quando se **soma** uma constante.\n- **C:** Quem fica multiplicada por 9 é a **variância**.\n- **D:** A média acompanha o fator **3**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0025",
+  "topico": "PEMAT-13",
+  "enunciado": "Em 50 dias, uma central registrou: 0 alarmes falsos em 10 dias; 1, em 20 dias; 2, em 15 dias; e 4, em 5 dias. A mediana do número de alarmes falsos por dia é",
+  "alternativas": {
+   "A": "1",
+   "B": "1,5",
+   "C": "20",
+   "D": "2",
+   "E": "1,4"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O 25º e o 26º valores são iguais a 1 (posições 11 a 30).\n\n- **B:** Fez a média de **1 e 2**, que não são os centrais.\n- **C:** É a maior **frequência**.\n- **D:** Ordenou os **valores** 0, 1, 2 e 4, sem as frequências.\n- **E:** É a **média**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0026",
+  "topico": "PEMAT-13",
+  "enunciado": "A média de 10 números é 15. Retirado o número 24, a média dos nove restantes é",
+  "alternativas": {
+   "A": "9",
+   "B": "16",
+   "C": "12,6",
+   "D": "14",
+   "E": "15"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\((150 - 24) \\div 9\\).\n\n- **A:** **Subtraiu** 15 de 24.\n- **B:** A média **cai** ao retirar um valor alto.\n- **C:** Dividiu 126 por **10**.\n- **E:** O número retirado é **maior** que a média: ela muda.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0027",
+  "topico": "PEMAT-13",
+  "enunciado": "Para representar a **evolução** do número de chamadas ao longo de 12 meses, o gráfico mais adequado é o",
+  "alternativas": {
+   "A": "organograma.",
+   "B": "fluxograma.",
+   "C": "de setores.",
+   "D": "pictograma de um só mês.",
+   "E": "de linhas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Destaca a variação no tempo.\n\n- **A:** Mostra **hierarquia**, e não dados numéricos.\n- **B:** Mostra **etapas** de um processo.\n- **C:** Mostra **partes** de um todo.\n- **D:** Não mostra a **evolução**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0028",
+  "topico": "PEMAT-13",
+  "enunciado": "Um grupo de 5 pessoas tem salário médio de R$ 3.000. Se o maior salário, de R$ 6.000, passar a R$ 8.000, é correto afirmar que",
+  "alternativas": {
+   "A": "a média sobe para R$ 3.400.",
+   "B": "a média sobe para R$ 5.000.",
+   "C": "a mediana sobe R$ 400.",
+   "D": "a moda passa a ser R$ 8.000.",
+   "E": "a média não muda."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Acréscimo de 2.000 dividido por 5; o valor central é o mesmo.\n\n- **B:** O aumento se **reparte** entre os 5.\n- **C:** O valor **central** não foi alterado.\n- **D:** Um valor único não é, por isso, o mais **frequente**.\n- **E:** A **soma** mudou.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0029",
+  "topico": "PEMAT-13",
+  "enunciado": "Dois atletas fizeram cinco tempos, em segundos. A: 12, 12, 13, 12, 11. B: 10, 14, 12, 15, 9. É correto afirmar que",
+  "alternativas": {
+   "A": "A tem maior dispersão.",
+   "B": "B tem média menor.",
+   "C": "A é mais regular que B.",
+   "D": "B é mais regular.",
+   "E": "os dois têm a mesma amplitude."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** As médias são iguais a 12; A tem desvios bem menores.\n\n- **A:** Os tempos de B **variam** mais.\n- **B:** As médias são **iguais** a 12.\n- **D:** A amplitude de B é **6**, e a de A, 2.\n- **E:** São **2** e 6.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0030",
+  "topico": "PEMAT-13",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A mediana sofre menos influência de valores extremos que a média.\n\n( ) Um conjunto pode ter mais de uma moda.\n\n( ) O desvio-padrão pode ser negativo.",
+  "alternativas": {
+   "A": "F – V – F.",
+   "B": "V – V – V.",
+   "C": "V – V – F.",
+   "D": "V – F – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O desvio-padrão é a **raiz quadrada** da variância: nunca é negativo. É zero quando todos os valores são iguais.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0031",
+  "topico": "PEMAT-13",
+  "enunciado": "Em uma pesquisa, 40% das pessoas deram nota 10, 35% deram nota 8, e as demais, nota 4. A nota média foi",
+  "alternativas": {
+   "A": "7,4",
+   "B": "7,8",
+   "C": "8,0",
+   "D": "6,8",
+   "E": "7,3"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(4 + 2{,}8 + 1\\).\n\n- **A:** Errou a porcentagem da nota 4: são **25%**.\n- **C:** É a **mediana**.\n- **D:** Esqueceu a última **parcela**.\n- **E:** Fez a média **simples** de 10, 8 e 4.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0032",
+  "topico": "PEMAT-13",
+  "enunciado": "Cinco números inteiros positivos têm média 6, mediana 5 e moda única 3. O maior valor possível para um deles é",
+  "alternativas": {
+   "A": "30",
+   "B": "13",
+   "C": "12",
+   "D": "19",
+   "E": "14"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Soma 30. Para maximizar, os outros são os menores: 3, 3, 5, 6. \\(30 - 17\\).\n\n- **A:** É a **soma**.\n- **C:** Usou o quarto valor igual a **7**, que não é o menor.\n- **D:** Esqueceu de **ordenar** pela mediana.\n- **E:** Usou 3, 3, 5 e **5**: haveria duas modas.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0033",
+  "topico": "PEMAT-13",
+  "enunciado": "A média de um grupo é 20. Com a entrada de uma pessoa de 38 anos, passa a 22. O número **inicial** de pessoas é",
+  "alternativas": {
+   "A": "8",
+   "B": "9",
+   "C": "16",
+   "D": "18",
+   "E": "19"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(20n + 38 = 22(n + 1)\\), \\(2n = 16\\).\n\n- **B:** É o número **final**.\n- **C:** Esqueceu de dividir por **2**.\n- **D:** É a **diferença** entre 38 e 20.\n- **E:** Dividiu **38 por 2**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0034",
+  "topico": "PEMAT-13",
+  "enunciado": "O conjunto \\(\\{2, 4, 9, x\\}\\) tem média igual à mediana. Sabendo que \\(x > 9\\), o valor de \\(x\\) é",
+  "alternativas": {
+   "A": "26",
+   "B": "6,5",
+   "C": "11",
+   "D": "10",
+   "E": "13"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mediana: 6,5. Soma: \\(26 = 15 + x\\).\n\n- **A:** É a **soma** dos quatro.\n- **B:** É a **mediana**.\n- **D:** A média seria **6,25**.\n- **E:** Usou mediana igual a **7**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0035",
+  "topico": "PEMAT-13",
+  "enunciado": "O grupo A tem média 40 e desvio-padrão 6. O grupo B tem média 60 e coeficiente de variação de 10%. É correto afirmar que",
+  "alternativas": {
+   "A": "o desvio-padrão de B é 10.",
+   "B": "os coeficientes de variação são iguais.",
+   "C": "A é relativamente mais homogêneo.",
+   "D": "o desvio-padrão de B é igual ao de A.",
+   "E": "B tem dispersão absoluta maior."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(0{,}10 \\times 60 = 6\\).\n\n- **A:** 10 é a **porcentagem**.\n- **B:** São **15%** e 10%.\n- **C:** O coeficiente de A é **15%**, maior.\n- **E:** Os desvios são **iguais**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0036",
+  "topico": "PEMAT-13",
+  "enunciado": "Em 5 plantões, a média foi de 12 ocorrências, com mediana 11. Descobriu-se que o maior valor, 18, fora lançado errado: o certo é 23. Com a correção,",
+  "alternativas": {
+   "A": "a média e a mediana não mudam.",
+   "B": "a amplitude não muda.",
+   "C": "a mediana passa a 12.",
+   "D": "a média passa a 17.",
+   "E": "a média passa a 13."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\((60 + 5) \\div 5\\); a mediana continua 11.\n\n- **A:** A **soma** aumentou 5.\n- **B:** O **maior** valor mudou.\n- **C:** O valor **central** não mudou.\n- **D:** Somou 5 **direto** à média.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0037",
+  "topico": "PEMAT-13",
+  "enunciado": "O desvio-padrão populacional dos valores 10, 10, 10, 14 e 16 é",
+  "alternativas": {
+   "A": "6,4",
+   "B": "\\(\\sqrt{6{,}4}\\)",
+   "C": "2,4",
+   "D": "\\(\\sqrt{32}\\)",
+   "E": "\\(\\sqrt8\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Média 12; quadrados: \\(4 + 4 + 4 + 4 + 16 = 32\\); \\(32 \\div 5\\).\n\n- **A:** É a **variância**.\n- **C:** É o desvio **médio**.\n- **D:** Esqueceu de **dividir** por 5.\n- **E:** Dividiu por **4**: é o desvio amostral.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0038",
+  "topico": "PEMAT-13",
+  "enunciado": "Em um concurso, a média geral foi 5,6. A média dos homens foi 5,2, e a das mulheres, 6,2. A porcentagem de mulheres entre os candidatos é",
+  "alternativas": {
+   "A": "40%.",
+   "B": "56%.",
+   "C": "50%.",
+   "D": "60%.",
+   "E": "44%."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(6{,}2p + 5{,}2(1 - p) = 5{,}6\\), logo \\(p = 0{,}4\\).\n\n- **B:** Confundiu com a **média** geral.\n- **C:** Só se a média geral fosse **5,7**.\n- **D:** É a porcentagem de **homens**.\n- **E:** Fez \\(100\\% - 56\\%\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0039",
+  "topico": "PEMAT-13",
+  "enunciado": "Os tempos de resposta de uma equipe, em minutos, foram 5, 6, 6, 7, 8 e 10. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A média é 7 minutos.\n\nII. A mediana é 6 minutos.\n\nIII. Somente dois tempos superaram a média.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Soma 42, média 7. Mediana: \\((6 + 7) \\div 2 = \\mathbf{6{,}5}\\). Acima de 7: 8 e 10.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0040",
+  "topico": "PEMAT-13",
+  "enunciado": "Nove valores têm média 10. Acrescentam-se dois valores **iguais**, e a média passa a 12. Cada um deles vale",
+  "alternativas": {
+   "A": "30",
+   "B": "12",
+   "C": "42",
+   "D": "14",
+   "E": "21"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(12 \\times 11 = 132\\); \\((132 - 90) \\div 2\\).\n\n- **A:** Calculou como se entrasse só **um** valor.\n- **B:** Repetiu a nova **média**.\n- **C:** É a **soma** dos dois.\n- **D:** Somou só a **variação** da média duas vezes.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

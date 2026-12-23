@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEMAT-02-0013",
+  "topico": "PEMAT-02",
+  "enunciado": "O MDC de 48 e 72 é",
+  "alternativas": {
+   "A": "48",
+   "B": "24",
+   "C": "144",
+   "D": "12",
+   "E": "6"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(48 = 2^4 \\cdot 3\\) e \\(72 = 2^3 \\cdot 3^2\\): \\(2^3 \\cdot 3\\).\n\n- **A:** 48 não divide **72**.\n- **C:** É o **MMC**.\n- **D:** Divide os dois, mas não é o **maior**.\n- **E:** Divide os dois, mas não é o **maior**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0014",
+  "topico": "PEMAT-02",
+  "enunciado": "A decomposição de 360 em fatores primos é",
+  "alternativas": {
+   "A": "\\(2^2 \\cdot 3^3 \\cdot 5\\)",
+   "B": "\\(2^3 \\cdot 3 \\cdot 5\\)",
+   "C": "\\(2^2 \\cdot 3^2 \\cdot 10\\)",
+   "D": "\\(4 \\cdot 9 \\cdot 10\\)",
+   "E": "\\(2^3 \\cdot 3^2 \\cdot 5\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(8 \\times 9 \\times 5 = 360\\).\n\n- **A:** Vale **540**.\n- **B:** Vale **120**.\n- **C:** 10 **não** é primo.\n- **D:** Os fatores **não** são primos.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0015",
+  "topico": "PEMAT-02",
+  "enunciado": "Assinale a alternativa que apresenta um número divisível por 4 e por 9.",
+  "alternativas": {
+   "A": "1.746",
+   "B": "2.223",
+   "C": "3.114",
+   "D": "1.836",
+   "E": "1.924"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 36 é múltiplo de 4, e \\(1+8+3+6 = 18\\).\n\n- **A:** Soma 18, mas **46** não é múltiplo de 4.\n- **B:** É **ímpar**.\n- **C:** Soma 9, mas **14** não é múltiplo de 4.\n- **E:** 24 é múltiplo de 4, mas a soma é **16**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0016",
+  "topico": "PEMAT-02",
+  "enunciado": "O MMC de 15, 20 e 30 é",
+  "alternativas": {
+   "A": "9.000",
+   "B": "30",
+   "C": "120",
+   "D": "5",
+   "E": "60"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Menor número divisível pelos três.\n\n- **A:** É o **produto** dos três.\n- **B:** Não é múltiplo de **20**.\n- **C:** É múltiplo comum, mas não o **menor**.\n- **D:** É o **MDC**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0017",
+  "topico": "PEMAT-02",
+  "enunciado": "O resto da divisão de 1.000 por 7 é",
+  "alternativas": {
+   "A": "4",
+   "B": "1",
+   "C": "6",
+   "D": "0",
+   "E": "8"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(7 \\times 142 = 994\\).\n\n- **A:** Errou a última **subtração**.\n- **B:** \\(7 \\times 143 = 1.001\\): **falta** 1, e não sobra.\n- **D:** 1.000 **não** é múltiplo de 7.\n- **E:** O resto deve ser **menor** que 7.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0018",
+  "topico": "PEMAT-02",
+  "enunciado": "A soma dos números primos entre 10 e 20 é",
+  "alternativas": {
+   "A": "60",
+   "B": "49",
+   "C": "75",
+   "D": "41",
+   "E": "77"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(11 + 13 + 17 + 19\\).\n\n- **B:** Esqueceu o **11**.\n- **C:** Incluiu o **15**, que é divisível por 3.\n- **D:** Esqueceu o **19**.\n- **E:** Somou os primos de **2** a 20.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0019",
+  "topico": "PEMAT-02",
+  "enunciado": "Um farol pisca a cada 18 segundos, e outro, a cada 24 segundos. Piscaram juntos às 20h. Até as 20h10min, inclusive, eles piscaram juntos, contando a primeira vez,",
+  "alternativas": {
+   "A": "25 vezes.",
+   "B": "14 vezes.",
+   "C": "8 vezes.",
+   "D": "9 vezes.",
+   "E": "6 vezes."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** MMC = 72 s; \\(600 \\div 72 = 8{,}3\\): 8 vezes, mais a inicial.\n\n- **A:** Contou só pelo farol de **24** segundos.\n- **B:** Somou 18 e 24 para achar o **intervalo**.\n- **C:** Esqueceu de contar a **primeira**.\n- **E:** Usou o **MDC** ou uma conta errada do MMC.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0020",
+  "topico": "PEMAT-02",
+  "enunciado": "Um piso de 4,20 m por 3,60 m será coberto com placas quadradas iguais, do maior tamanho possível, sem cortes. O número de placas necessárias é",
+  "alternativas": {
+   "A": "7",
+   "B": "42",
+   "C": "13",
+   "D": "60",
+   "E": "168"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** MDC(420, 360) = 60 cm; \\(7 \\times 6\\).\n\n- **A:** Contou só as placas de um **lado**.\n- **C:** **Somou** 7 e 6.\n- **D:** É o **lado** da placa, em centímetros.\n- **E:** Usou lado de **30** cm, que não é o maior.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0021",
+  "topico": "PEMAT-02",
+  "enunciado": "O número \\(N = 2^3 \\cdot 3^2 \\cdot 7\\) tem, de divisores positivos,",
+  "alternativas": {
+   "A": "9",
+   "B": "504",
+   "C": "12",
+   "D": "6",
+   "E": "24"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\((3+1)(2+1)(1+1)\\).\n\n- **A:** **Somou** \\(4 + 3 + 2\\).\n- **B:** É o **valor** de \\(N\\).\n- **C:** Esqueceu o fator **7**.\n- **D:** **Multiplicou** os expoentes: \\(3 \\cdot 2 \\cdot 1\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0022",
+  "topico": "PEMAT-02",
+  "enunciado": "O número de cinco algarismos 34.A56 é divisível por 9. O algarismo A é",
+  "alternativas": {
+   "A": "0, apenas.",
+   "B": "0 ou 9.",
+   "C": "1 ou 8.",
+   "D": "9, apenas.",
+   "E": "3 ou 6."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A soma \\(18 + A\\) deve ser múltipla de 9.\n\n- **A:** Com **9**, a soma é 27, também múltipla.\n- **C:** A soma daria 19 ou 26: **não** são múltiplos de 9.\n- **D:** Com **0**, a soma é 18, também múltipla.\n- **E:** Esses servem para divisibilidade por **3**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0023",
+  "topico": "PEMAT-02",
+  "enunciado": "Um batalhão organiza 180 homens e 132 mulheres em equipes com o mesmo número de pessoas, sem misturar homens e mulheres, com o maior tamanho possível. É correto afirmar que",
+  "alternativas": {
+   "A": "serão formadas 26 equipes.",
+   "B": "haverá 11 equipes de homens.",
+   "C": "cada equipe terá 6 pessoas.",
+   "D": "sobrarão 4 mulheres.",
+   "E": "serão formadas 12 equipes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** MDC = 12; \\(15 + 11\\).\n\n- **B:** São **15**; as de mulheres são 11.\n- **C:** O maior tamanho é **12**.\n- **D:** \\(132 = 12 \\times 11\\): **não** sobra.\n- **E:** 12 é o **tamanho** da equipe.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0024",
+  "topico": "PEMAT-02",
+  "enunciado": "O menor número natural que, dividido por 4, por 5 e por 6, deixa sempre resto 3 é, além do próprio 3,",
+  "alternativas": {
+   "A": "123",
+   "B": "57",
+   "C": "33",
+   "D": "63",
+   "E": "60"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** MMC(4, 5, 6) = 60; \\(60 + 3\\).\n\n- **A:** Também deixa resto 3, mas **não** é o menor.\n- **B:** É \\(60 - 3\\): **faltam** 3 para o múltiplo.\n- **C:** \\(33 \\div 4\\) deixa resto **1**.\n- **E:** Deixa resto **0**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0025",
+  "topico": "PEMAT-02",
+  "enunciado": "O valor de \\(\\dfrac{35^2 - 25^2}{10}\\) é",
+  "alternativas": {
+   "A": "600",
+   "B": "1",
+   "C": "60",
+   "D": "10",
+   "E": "6"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\((35+25)(35-25) \\div 10\\).\n\n- **A:** Esqueceu de **dividir** por 10.\n- **B:** Fez apenas \\(35 - 25\\) dividido por 10.\n- **D:** Fez \\((35-25)^2 \\div 10\\).\n- **E:** Dividiu por **100**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0026",
+  "topico": "PEMAT-02",
+  "enunciado": "A fatoração correta de \\(x^2 - 9x + 20\\) é",
+  "alternativas": {
+   "A": "\\((x + 4)(x + 5)\\)",
+   "B": "\\((x - 4)(x + 5)\\)",
+   "C": "\\((x - 4)(x - 5)\\)",
+   "D": "\\((x - 1)(x - 20)\\)",
+   "E": "\\((x - 2)(x - 10)\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Soma 9 e produto 20.\n\n- **A:** Dá \\(x^2 + 9x + 20\\).\n- **B:** Dá \\(x^2 + x - 20\\).\n- **D:** A soma é **21**.\n- **E:** O produto é 20, mas a soma é **12**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0027",
+  "topico": "PEMAT-02",
+  "enunciado": "Três viaturas passam por revisão a cada 15, 20 e 45 dias. Se foram revisadas juntas hoje, uma **quarta-feira**, a próxima revisão conjunta cairá em",
+  "alternativas": {
+   "A": "uma sexta-feira.",
+   "B": "uma terça-feira.",
+   "C": "um domingo.",
+   "D": "uma quarta-feira.",
+   "E": "uma segunda-feira."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** MMC = 180 dias; \\(180 = 25 \\times 7 + 5\\): quarta mais 5 dias.\n\n- **A:** Contou 2 dias, e não os **5** do resto.\n- **B:** Contou 6 dias, e não **5**.\n- **C:** Contou 4 dias, e não **5**.\n- **D:** Só se 180 fosse múltiplo de **7**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0028",
+  "topico": "PEMAT-02",
+  "enunciado": "Para que o número 7.2K4 seja divisível por 6, K pode assumir",
+  "alternativas": {
+   "A": "5 valores.",
+   "B": "1 valor.",
+   "C": "4 valores.",
+   "D": "3 valores.",
+   "E": "10 valores."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Já é par; \\(13 + K\\) múltiplo de 3: 2, 5 ou 8.\n\n- **A:** Contou os algarismos **pares**.\n- **B:** Há **mais** de uma solução.\n- **C:** Contou os que servem quando a soma é múltipla de 3 a partir do **zero**.\n- **E:** Ser par não basta: falta a divisibilidade por **3**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0029",
+  "topico": "PEMAT-02",
+  "enunciado": "Se \\(a\\) e \\(b\\) são números naturais não nulos, é correto afirmar que",
+  "alternativas": {
+   "A": "MDC vezes MMC é igual a \\(a \\cdot b\\).",
+   "B": "o MMC deles é sempre menor que o maior número.",
+   "C": "o MMC deles é sempre igual a \\(a \\cdot b\\).",
+   "D": "o MDC deles é sempre 1.",
+   "E": "o MDC é sempre maior que o MMC."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Propriedade válida para dois números.\n\n- **B:** O MMC é **maior ou igual** ao maior.\n- **C:** Só quando são **primos entre si**.\n- **D:** Só quando são **primos entre si**.\n- **E:** É o **contrário**: o MDC não passa do menor deles.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0030",
+  "topico": "PEMAT-02",
+  "enunciado": "Um número dividido por 12 dá quociente 15 e o maior resto possível. Esse número é",
+  "alternativas": {
+   "A": "192",
+   "B": "191",
+   "C": "194",
+   "D": "181",
+   "E": "180"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(12 \\times 15 + 11\\).\n\n- **A:** Usou resto 12, que **não** é permitido.\n- **C:** Usou o maior resto da divisão por **15**.\n- **D:** Usou resto **1**.\n- **E:** Usou resto **zero**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0031",
+  "topico": "PEMAT-02",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O número 1 é primo.\n\n( ) O número 2 é o único primo par.\n\n( ) Se um número é divisível por 2 e por 6, é divisível por 12.",
+  "alternativas": {
+   "A": "F – V – F.",
+   "B": "V – V – F.",
+   "C": "F – V – V.",
+   "D": "V – F – V.",
+   "E": "F – F – F."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O 1 tem um só divisor: **não** é primo. Todo par maior que 2 é divisível por 2. O 18 é divisível por 2 e por 6, mas **não** por 12.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0032",
+  "topico": "PEMAT-02",
+  "enunciado": "O número de zeros no final do produto \\(2^5 \\cdot 5^3 \\cdot 7\\) é",
+  "alternativas": {
+   "A": "5",
+   "B": "2",
+   "C": "3",
+   "D": "15",
+   "E": "8"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cada par \\(2 \\cdot 5\\) gera um zero, e há só três fatores 5.\n\n- **A:** Contou os fatores **2**.\n- **B:** Contou a **sobra** de fatores 2.\n- **D:** **Multiplicou** os expoentes.\n- **E:** **Somou** os expoentes.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0033",
+  "topico": "PEMAT-02",
+  "enunciado": "O número de divisores positivos **pares** de 240 é",
+  "alternativas": {
+   "A": "4",
+   "B": "12",
+   "C": "20",
+   "D": "16",
+   "E": "8"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(240 = 2^4 \\cdot 3 \\cdot 5\\): 20 divisores, dos quais 4 são ímpares.\n\n- **A:** São os **ímpares**.\n- **B:** Contou só até \\(2^{\\mathbf{3}}\\).\n- **C:** É o total de divisores, **incluídos** os ímpares.\n- **E:** Considerou só **dois** expoentes para o 2.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0034",
+  "topico": "PEMAT-02",
+  "enunciado": "Em uma formatura, os alunos em filas de 5 deixam 2 de sobra; em filas de 7, deixam 3. Se há entre 40 e 60 alunos, o total é",
+  "alternativas": {
+   "A": "52",
+   "B": "59",
+   "C": "47",
+   "D": "57",
+   "E": "45"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(52 = 5 \\times 10 + 2 = 7 \\times 7 + 3\\).\n\n- **B:** Deixa 3 na divisão por 7, mas **4** na divisão por 5.\n- **C:** Deixa 2 na divisão por 5, mas **5** na divisão por 7.\n- **D:** Deixa 2 na divisão por 5, mas **1** na divisão por 7.\n- **E:** Deixa 3 na divisão por 7, mas **0** na divisão por 5.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0035",
+  "topico": "PEMAT-02",
+  "enunciado": "O menor número natural que, multiplicado por 72, resulta em um **cubo perfeito** é",
+  "alternativas": {
+   "A": "9",
+   "B": "27",
+   "C": "6",
+   "D": "2",
+   "E": "3"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(72 = 2^3 \\cdot 3^2\\); com mais um 3: \\(216 = 6^3\\).\n\n- **A:** \\(648\\) **não** é cubo.\n- **B:** \\(72 \\cdot 27 = 1.944\\) **não** é cubo.\n- **C:** \\(432\\) **não** é cubo.\n- **D:** \\(144 = 12^{\\mathbf2}\\): é **quadrado**, e não cubo.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0036",
+  "topico": "PEMAT-02",
+  "enunciado": "A soma de dois números naturais é 84, e o MDC deles é 12. Sabendo que nenhum deles é 12 nem 24, os números são",
+  "alternativas": {
+   "A": "42 e 42.",
+   "B": "36 e 48.",
+   "C": "33 e 51.",
+   "D": "30 e 54.",
+   "E": "40 e 44."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(12a + 12b = 84\\), com \\(a + b = 7\\): 3 e 4, primos entre si.\n\n- **A:** O MDC seria **42**.\n- **C:** O MDC é **3**.\n- **D:** O MDC é **6**.\n- **E:** O MDC é **4**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0037",
+  "topico": "PEMAT-02",
+  "enunciado": "Seja \\(n\\) um número natural. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. \\(n^2 + n\\) é sempre par.\n\nII. A soma de três números naturais consecutivos é múltipla de 3.\n\nIII. \\(n^2 + 1\\) é sempre primo.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(n^2 + n = n(n+1)\\), produto de consecutivos: **par**. \\(n + (n+1) + (n+2) = 3(n+1)\\). A III falha com \\(n = 3\\): \\(3^2 + 1 = \\mathbf{10}\\).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0038",
+  "topico": "PEMAT-02",
+  "enunciado": "O algarismo das unidades de \\(3^{50}\\) é",
+  "alternativas": {
+   "A": "1",
+   "B": "3",
+   "C": "7",
+   "D": "0",
+   "E": "9"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As unidades se repetem de 4 em 4: 3, 9, 7, 1. Como \\(50 = 4 \\times 12 + 2\\), vale o segundo.\n\n- **A:** Seria com expoente múltiplo de **4**.\n- **B:** Seria com resto **1**.\n- **C:** Seria com resto **3**.\n- **D:** Potência de 3 nunca é múltipla de **10**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0039",
+  "topico": "PEMAT-02",
+  "enunciado": "Simplificando \\(\\dfrac{x^2 - 4x + 4}{x^2 - 4}\\), para \\(x \\ne \\pm 2\\), obtém-se",
+  "alternativas": {
+   "A": "1",
+   "B": "\\(-4x - 1\\)",
+   "C": "\\(\\dfrac{x - 2}{x + 2}\\)",
+   "D": "\\(x - 2\\)",
+   "E": "\\(\\dfrac{x + 2}{x - 2}\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\dfrac{(x-2)^2}{(x-2)(x+2)}\\).\n\n- **A:** \\((x-2)^2\\) **não** é igual a \\(x^2 - 4\\).\n- **B:** \"Cortou\" termos de uma **soma**: só se cortam fatores.\n- **D:** Esqueceu o fator \\(x + 2\\) do **denominador**.\n- **E:** **Inverteu** o resultado.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0040",
+  "topico": "PEMAT-02",
+  "enunciado": "Uma caixa tem menos de 200 parafusos. Agrupados de 9 em 9 ou de 12 em 12, faltam sempre 2 para completar o último grupo; de 5 em 5, não sobra nenhum. É correto afirmar que",
+  "alternativas": {
+   "A": "a caixa tem 70 parafusos.",
+   "B": "a caixa tem 110 parafusos.",
+   "C": "a caixa tem 142 parafusos.",
+   "D": "há mais de uma quantidade possível.",
+   "E": "a caixa tem 180 parafusos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(n + 2\\) é múltiplo de 36: 34, 70, 106, 142, 178. Só 70 é múltiplo de 5.\n\n- **B:** \\(112\\) **não** é múltiplo de 36.\n- **C:** **Não** é múltiplo de 5.\n- **D:** Só **70** atende às três condições.\n- **E:** Não **faltariam** 2: 180 é múltiplo de 36.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
