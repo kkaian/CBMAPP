@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEFIS-07-0013",
+  "topico": "PEFIS-07",
+  "enunciado": "O **torque** (momento) de uma força mede",
+  "alternativas": {
+   "A": "sua tendência de causar aquecimento.",
+   "B": "a velocidade de rotação.",
+   "C": "sua tendência de causar rotação.",
+   "D": "a massa do corpo que gira.",
+   "E": "a energia do corpo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Depende da força e do braço.\n\n- **A:** Isso é **calor**.\n- **B:** É a **velocidade angular**.\n- **D:** Não mede **massa**.\n- **E:** É outra **grandeza**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0014",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma força de 50 N é aplicada perpendicularmente a 0,4 m do eixo. O torque é",
+  "alternativas": {
+   "A": "20 N·m.",
+   "B": "200 N·m.",
+   "C": "2 N·m.",
+   "D": "125 N·m.",
+   "E": "50,4 N·m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(50 \\times 0{,}4\\).\n\n- **B:** Errou **uma** casa.\n- **C:** Errou **uma** casa.\n- **D:** **Dividiu**.\n- **E:** **Somou**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0015",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma chave de roda com cabo mais **comprido** facilita soltar o parafuso porque",
+  "alternativas": {
+   "A": "elimina o atrito da rosca.",
+   "B": "diminui o torque necessário.",
+   "C": "aumenta o peso do parafuso.",
+   "D": "aumenta a energia fornecida por quem a usa.",
+   "E": "aumenta o braço da força."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mesmo torque com menos força.\n\n- **A:** O atrito **continua**.\n- **B:** O torque necessário é o **mesmo**.\n- **C:** O peso **não** muda.\n- **D:** O trabalho é o **mesmo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0016",
+  "topico": "PEFIS-07",
+  "enunciado": "O ponto em que se pode considerar aplicada toda a força peso de um corpo é o",
+  "alternativas": {
+   "A": "centro da Terra.",
+   "B": "centro de gravidade.",
+   "C": "foco.",
+   "D": "ponto de apoio.",
+   "E": "eixo de rotação."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Em campo uniforme, coincide com o centro de massa.\n\n- **A:** Para lá o peso **aponta**.\n- **C:** É da **óptica**.\n- **D:** É onde o corpo se **sustenta**.\n- **E:** Pode estar em **qualquer** ponto.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0017",
+  "topico": "PEFIS-07",
+  "enunciado": "Em uma gangorra, uma criança de 40 kg está a 1,5 m do apoio. Outra, de 30 kg, equilibra a gangorra se ficar a",
+  "alternativas": {
+   "A": "3 m.",
+   "B": "1,1 m.",
+   "C": "2 m.",
+   "D": "1,5 m.",
+   "E": "2,5 m."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(40 \\cdot 1{,}5 = 30x\\).\n\n- **A:** **Dobrou** a distância.\n- **B:** **Inverteu** a relação.\n- **D:** As massas são **diferentes**.\n- **E:** **Somou** 1 m.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0018",
+  "topico": "PEFIS-07",
+  "enunciado": "O carrinho de mão é exemplo de alavanca",
+  "alternativas": {
+   "A": "sem ponto de apoio.",
+   "B": "interpotente.",
+   "C": "interfixa.",
+   "D": "hidráulica.",
+   "E": "inter-resistente."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A carga fica entre o apoio (roda) e a força.\n\n- **A:** O apoio é a **roda**.\n- **B:** A força estaria **entre** o apoio e a carga, como na pinça.\n- **C:** O apoio estaria **entre** as forças, como na tesoura.\n- **D:** Não usa **fluido**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0019",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma tábua homogênea de 6 m e 30 kg está apoiada nas duas pontas. Um bombeiro de 90 kg fica a 2 m da ponta A. Com \\(g = 10\\) m/s², a força do apoio **A** é",
+  "alternativas": {
+   "A": "450 N.",
+   "B": "1.200 N.",
+   "C": "600 N.",
+   "D": "750 N.",
+   "E": "900 N."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Torques em B: \\(6A = 300 \\cdot 3 + 900 \\cdot 4\\).\n\n- **A:** É a força no apoio **B**.\n- **B:** É o peso **total**.\n- **C:** Dividiu o peso total **por 2**.\n- **E:** Usou só o peso do **bombeiro**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0020",
+  "topico": "PEFIS-07",
+  "enunciado": "Três massas, de 2 kg, 3 kg e 5 kg, estão nas posições 0, 4 m e 6 m. O centro de massa está em",
+  "alternativas": {
+   "A": "4,2 m.",
+   "B": "42 m.",
+   "C": "3,3 m.",
+   "D": "4 m.",
+   "E": "5 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\((0 + 12 + 30) \\div 10\\).\n\n- **B:** Esqueceu de **dividir**.\n- **C:** Fez a **média** das posições.\n- **D:** Usou a posição **do meio**.\n- **E:** Fez a média de **4 e 6**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0021",
+  "topico": "PEFIS-07",
+  "enunciado": "Um corpo apoiado no solo tomba quando a vertical que passa por seu centro de gravidade",
+  "alternativas": {
+   "A": "passa por qualquer ponto interno da base de apoio.",
+   "B": "passa pelo meio da base.",
+   "C": "cai fora da base de apoio.",
+   "D": "fica mais curta que a base.",
+   "E": "coincide com a força normal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O peso passa a produzir rotação sem equilíbrio.\n\n- **A:** Dentro da base, há **equilíbrio**.\n- **B:** É a situação mais **estável**.\n- **D:** Não há essa **condição**.\n- **E:** É situação de **equilíbrio**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0022",
+  "topico": "PEFIS-07",
+  "enunciado": "Para aumentar a estabilidade de uma viatura em curvas, deve-se",
+  "alternativas": {
+   "A": "abaixar o centro de gravidade e alargar a base.",
+   "B": "colocar a carga mais pesada no teto.",
+   "C": "elevar o centro de gravidade e estreitar a base.",
+   "D": "esvaziar um dos pneus.",
+   "E": "aumentar a velocidade na curva."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Dificulta o tombamento.\n\n- **B:** **Eleva** o centro de gravidade.\n- **C:** **Facilita** o tombamento.\n- **D:** **Prejudica** o equilíbrio.\n- **E:** **Aumenta** o risco.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0023",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma força de 60 N é aplicada na ponta de uma porta de 0,9 m, formando 30° com o **plano** da porta. O torque em relação às dobradiças é",
+  "alternativas": {
+   "A": "46,8 N·m.",
+   "B": "0 N·m.",
+   "C": "108 N·m.",
+   "D": "54 N·m.",
+   "E": "27 N·m."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(60 \\cdot 0{,}9 \\cdot \\operatorname{sen}30°\\).\n\n- **A:** Usou o **cosseno**.\n- **B:** Só se a força passasse pelo **eixo**.\n- **C:** **Dividiu** pelo seno.\n- **D:** Seria com força **perpendicular**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0024",
+  "topico": "PEFIS-07",
+  "enunciado": "Com um pé de cabra de 1,2 m, apoiado a 0,2 m da carga, uma força de 100 N na outra ponta ergue carga de até",
+  "alternativas": {
+   "A": "20 N.",
+   "B": "500 N.",
+   "C": "240 N.",
+   "D": "600 N.",
+   "E": "100 N."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(100 \\cdot 1{,}0 = 0{,}2C\\).\n\n- **A:** **Inverteu** a relação.\n- **C:** **Multiplicou** 1,2 por 200.\n- **D:** Usou o comprimento **total** como braço.\n- **E:** Os braços são **diferentes**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0025",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma força cuja linha de ação passa pelo eixo de rotação produz torque",
+  "alternativas": {
+   "A": "máximo.",
+   "B": "igual ao módulo da força.",
+   "C": "igual ao peso.",
+   "D": "nulo.",
+   "E": "negativo, sempre."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O braço é zero.\n\n- **A:** É máximo com força **perpendicular** e longe do eixo.\n- **B:** Só com braço de **1 m**.\n- **C:** Não há essa **relação**.\n- **E:** Com braço zero, é **zero**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0026",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma placa homogênea em L é formada por três quadrados iguais, de lado 2 m, com centros em (1, 1), (3, 1) e (1, 3). O centro de massa está em",
+  "alternativas": {
+   "A": "(3, 3).",
+   "B": "(2, 2).",
+   "C": "(5/3, 5/3).",
+   "D": "(1, 1).",
+   "E": "(5, 5)."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Média dos três centros.\n\n- **A:** É o centro da parte que **falta**.\n- **B:** Usou o quadrado **completo**, com quatro partes.\n- **D:** Usou só o quadrado do **canto**.\n- **E:** Esqueceu de **dividir** por 3.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0027",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma pessoa carrega uma mochila pesada nas costas e inclina o corpo para a frente. Ela faz isso para",
+  "alternativas": {
+   "A": "aumentar a força da gravidade.",
+   "B": "eliminar o atrito com o chão.",
+   "C": "diminuir o peso da mochila.",
+   "D": "manter o centro de gravidade sobre os pés.",
+   "E": "reduzir a massa do corpo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Compensa a massa que está atrás.\n\n- **A:** Ela é **constante**.\n- **B:** O atrito é **necessário**.\n- **C:** O peso **não** muda.\n- **E:** A massa **não** muda.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0028",
+  "topico": "PEFIS-07",
+  "enunciado": "Um letreiro de 80 N pende da ponta de uma haste horizontal leve de 2 m, presa à parede. Um cabo liga o **meio** da haste à parede, na vertical, para cima. A tração no cabo é",
+  "alternativas": {
+   "A": "160 N.",
+   "B": "240 N.",
+   "C": "40 N.",
+   "D": "80 N.",
+   "E": "120 N."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Torques na parede: \\(T \\cdot 1 = 80 \\cdot 2\\).\n\n- **B:** **Somou** o peso.\n- **C:** **Inverteu** a relação.\n- **D:** Os braços são **diferentes**.\n- **E:** Fez uma **média**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0029",
+  "topico": "PEFIS-07",
+  "enunciado": "Um binário é formado por duas forças de 25 N, opostas e paralelas, a 0,6 m uma da outra. O torque do binário é",
+  "alternativas": {
+   "A": "50 N·m.",
+   "B": "0 N·m.",
+   "C": "30 N·m.",
+   "D": "7,5 N·m.",
+   "E": "15 N·m."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(F \\cdot d\\), com a distância entre as forças.\n\n- **A:** **Somou** as forças.\n- **B:** A **resultante** é nula, mas o torque não.\n- **C:** Contou a distância **inteira** para cada força.\n- **D:** Usou só **uma** força com meio braço.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0030",
+  "topico": "PEFIS-07",
+  "enunciado": "Relacione as alavancas aos tipos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Interfixa\n\n2. Inter-resistente\n\n3. Interpotente\n\n( ) Quebra-nozes.\n\n( ) Pinça.\n\n( ) Alicate.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "3 – 2 – 1.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** No quebra-nozes, a noz fica **no meio**. Na pinça, a força é aplicada no meio. No alicate, o apoio está entre a mão e o objeto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0031",
+  "topico": "PEFIS-07",
+  "enunciado": "Um equilibrista usa uma vara longa e flexível, que se curva para baixo. A vara ajuda porque",
+  "alternativas": {
+   "A": "diminui o peso do equilibrista.",
+   "B": "abaixa o centro de gravidade do conjunto.",
+   "C": "elimina a força da gravidade nas pontas.",
+   "D": "aumenta o atrito do ar sob os pés.",
+   "E": "empurra o ar para cima."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Também torna a rotação mais lenta, o que facilita a correção.\n\n- **A:** O peso **aumenta** com a vara.\n- **C:** Ela **continua**.\n- **D:** O atrito é com o **cabo**.\n- **E:** O efeito é **desprezível**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0032",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma escada homogênea de 200 N está encostada em parede **lisa**, com o pé a 3 m da parede e o topo a 4 m de altura. A força da parede sobre a escada é",
+  "alternativas": {
+   "A": "133 N.",
+   "B": "200 N.",
+   "C": "75 N.",
+   "D": "150 N.",
+   "E": "100 N."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Torques no pé: \\(N \\cdot 4 = 200 \\cdot 1{,}5\\).\n\n- **A:** **Inverteu** os braços.\n- **B:** É o **peso**.\n- **D:** Usou o peso a **3 m** do pé.\n- **E:** Dividiu o peso **por 2**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0033",
+  "topico": "PEFIS-07",
+  "enunciado": "Um bombeiro de 800 N sobe uma prancha homogênea de 5 m e 400 N, que se projeta 2 m além da borda de uma laje. A distância máxima que ele pode andar **além da borda** sem a prancha tombar é",
+  "alternativas": {
+   "A": "1 m.",
+   "B": "0,5 m.",
+   "C": "1,25 m.",
+   "D": "0,25 m.",
+   "E": "2 m."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Centro da prancha a 0,5 m da borda: \\(400 \\cdot 0{,}5 = 800x\\).\n\n- **A:** **Inverteu** a relação entre os pesos.\n- **B:** É a distância do **centro** à borda.\n- **C:** Mediu a partir de **outro** ponto.\n- **E:** É todo o trecho em **balanço**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0034",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma barra homogênea de 100 N e 4 m está na horizontal, com uma ponta articulada na parede e a outra presa a um cabo que forma 30° com a barra. A tração no cabo é",
+  "alternativas": {
+   "A": "57,7 N.",
+   "B": "200 N.",
+   "C": "50 N.",
+   "D": "25 N.",
+   "E": "100 N."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(T\\operatorname{sen}30° \\cdot 4 = 100 \\cdot 2\\).\n\n- **A:** Usou o **cosseno**.\n- **B:** Usou o peso na **ponta**.\n- **C:** Esqueceu o **ângulo**.\n- **D:** **Multiplicou** pelo seno.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0035",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma pessoa de 60 kg anda de uma ponta à outra de uma prancha de 40 kg e 5 m, que desliza sem atrito. Em relação ao solo, a **prancha** se desloca",
+  "alternativas": {
+   "A": "3 m.",
+   "B": "0 m.",
+   "C": "3,3 m.",
+   "D": "5 m.",
+   "E": "2 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(60(5 - x) = 40x\\).\n\n- **B:** Ela **recua**, para manter o centro de massa.\n- **C:** Usou a razão \\(\\tfrac{40}{60}\\) de **5**.\n- **D:** É o deslocamento **relativo**.\n- **E:** É o deslocamento da **pessoa**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0036",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma ponte rolante tem viga homogênea de 10 m e 2.000 N, apoiada nas pontas A e B. Uma carga de 5.000 N está a 3 m de A. A força do apoio **B** é",
+  "alternativas": {
+   "A": "3.500 N.",
+   "B": "2.500 N.",
+   "C": "7.000 N.",
+   "D": "1.500 N.",
+   "E": "4.500 N."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Torques em A: \\(10B = 2.000 \\cdot 5 + 5.000 \\cdot 3\\).\n\n- **A:** Dividiu o total **por 2**.\n- **C:** É o peso **total**.\n- **D:** Esqueceu o peso da **viga**.\n- **E:** É a força no apoio **A**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0037",
+  "topico": "PEFIS-07",
+  "enunciado": "Um disco homogêneo de raio 6 cm tem um furo circular de raio 3 cm, tangente internamente à borda, com centro a 3 cm do centro do disco. O centro de massa da peça se afasta do centro do disco em",
+  "alternativas": {
+   "A": "3 cm.",
+   "B": "1 cm.",
+   "C": "0 cm.",
+   "D": "1,5 cm.",
+   "E": "0,75 cm."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Furo com \\(\\tfrac14\\) da massa: \\(\\tfrac34 x = \\tfrac14 \\cdot 3\\).\n\n- **A:** É a posição do **furo**.\n- **C:** O furo **desloca** o centro.\n- **D:** Tomou a **metade** da distância do furo.\n- **E:** Dividiu pela massa **total**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0038",
+  "topico": "PEFIS-07",
+  "enunciado": "Um caminhão-escada com a lança estendida para o lado está no limite do tombamento. A providência que **aumenta** a segurança é",
+  "alternativas": {
+   "A": "recolher a lança ou incliná-la mais para a vertical.",
+   "B": "elevar a cabine com macaco no lado oposto.",
+   "C": "estender mais a lança, para distribuir melhor o peso.",
+   "D": "recolher as sapatas de apoio.",
+   "E": "colocar mais um bombeiro na ponta."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Diminui o braço do peso da carga.\n\n- **B:** **Favorece** o tombamento.\n- **C:** **Aumenta** o braço.\n- **D:** **Reduz** a base.\n- **E:** **Aumenta** o torque.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0039",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma caixa homogênea tem base de 0,6 m e altura de 1,2 m. Em um plano que se inclina aos poucos, sem escorregar, ela tomba quando a tangente do ângulo passa de",
+  "alternativas": {
+   "A": "1",
+   "B": "0,25",
+   "C": "0,5",
+   "D": "0,72",
+   "E": "2"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Metade da base sobre metade da altura: \\(0{,}3 \\div 0{,}6\\).\n\n- **A:** Valeria para base **igual** à altura.\n- **B:** Usou metade da base sobre a altura **inteira**.\n- **D:** **Multiplicou** as medidas.\n- **E:** **Inverteu** a razão.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-07-0040",
+  "topico": "PEFIS-07",
+  "enunciado": "Uma régua homogênea de 1 m e 0,2 kg equilibra-se, na horizontal, com apoio na marca de 40 cm e um corpo pendurado na marca de 10 cm. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O centro de gravidade da régua está na marca de 50 cm.\n\nII. A massa do corpo é menor que a da régua.\n\nIII. O apoio sustenta só o peso do corpo.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(m \\cdot 30 = 0{,}2 \\cdot 10\\): cerca de 0,067 kg. O apoio sustenta a **soma** dos pesos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

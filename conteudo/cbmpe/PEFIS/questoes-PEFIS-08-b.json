@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEFIS-08-0013",
+  "topico": "PEFIS-08",
+  "enunciado": "Um objeto de 600 g ocupa 200 cm³. Sua densidade é",
+  "alternativas": {
+   "A": "3 g/cm³.",
+   "B": "400 g/cm³.",
+   "C": "0,33 g/cm³.",
+   "D": "0,3 g/cm³.",
+   "E": "120.000 g/cm³."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Massa por volume.\n\n- **B:** **Subtraiu**.\n- **C:** **Inverteu** a divisão.\n- **D:** Errou **uma** casa.\n- **E:** **Multiplicou**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0014",
+  "topico": "PEFIS-08",
+  "enunciado": "Uma força de 80 N age perpendicularmente em área de 0,2 m². A pressão é",
+  "alternativas": {
+   "A": "40 Pa.",
+   "B": "400 Pa.",
+   "C": "80,2 Pa.",
+   "D": "16 Pa.",
+   "E": "4.000 Pa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(80 \\div 0{,}2\\).\n\n- **A:** Errou **uma** casa.\n- **C:** **Somou**.\n- **D:** **Multiplicou**.\n- **E:** Errou **uma** casa.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0015",
+  "topico": "PEFIS-08",
+  "enunciado": "Um prego entra melhor pela ponta do que pela cabeça porque a ponta",
+  "alternativas": {
+   "A": "tem área maior e gera pressão menor.",
+   "B": "tem temperatura menor.",
+   "C": "tem área menor e gera pressão maior.",
+   "D": "recebe força maior do martelo.",
+   "E": "tem mais massa que a cabeça e pesa mais."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mesma força em área menor.\n\n- **A:** É o **contrário**.\n- **B:** Não há **relação**.\n- **D:** A força é a **mesma**.\n- **E:** A diferença está na **área**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0016",
+  "topico": "PEFIS-08",
+  "enunciado": "O princípio de **Pascal** é a base do funcionamento",
+  "alternativas": {
+   "A": "do balão de ar quente.",
+   "B": "do para-raios.",
+   "C": "da lupa.",
+   "D": "do termômetro.",
+   "E": "da prensa hidráulica."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A variação de pressão se transmite por todo o líquido.\n\n- **A:** Usa **empuxo**.\n- **B:** Usa o poder das **pontas**.\n- **C:** Usa **refração**.\n- **D:** Usa **dilatação**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0017",
+  "topico": "PEFIS-08",
+  "enunciado": "O empuxo é uma força",
+  "alternativas": {
+   "A": "vertical, de baixo para cima.",
+   "B": "vertical, de cima para baixo.",
+   "C": "que só existe na água.",
+   "D": "horizontal, no sentido da correnteza.",
+   "E": "que só existe em corpos que flutuam."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Igual ao peso do fluido deslocado.\n\n- **B:** Essa é a direção e o sentido do **peso**.\n- **C:** Existe em **qualquer** fluido, até no ar.\n- **D:** Ele é **vertical**.\n- **E:** Age também nos **submersos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0018",
+  "topico": "PEFIS-08",
+  "enunciado": "A pressão em um líquido parado depende",
+  "alternativas": {
+   "A": "do formato do recipiente que o contém.",
+   "B": "da profundidade, da densidade e da gravidade.",
+   "C": "da cor do líquido.",
+   "D": "da área do fundo.",
+   "E": "do volume total de líquido."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Teorema de Stevin.\n\n- **A:** Só a **altura** importa.\n- **C:** Não há **relação**.\n- **D:** A **força** depende da área.\n- **E:** Só a **profundidade** importa.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0019",
+  "topico": "PEFIS-08",
+  "enunciado": "Um mergulhador está a 20 m de profundidade, em água de densidade 1.000 kg/m³, com \\(g = 10\\) m/s² e pressão atmosférica de \\(1 \\times 10^5\\) Pa. A pressão **total** sobre ele é",
+  "alternativas": {
+   "A": "\\(2 \\times 10^4\\) Pa.",
+   "B": "\\(1 \\times 10^5\\) Pa.",
+   "C": "\\(3 \\times 10^5\\) Pa.",
+   "D": "\\(2 \\times 10^5\\) Pa.",
+   "E": "\\(21 \\times 10^5\\) Pa."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(1 \\times 10^5 + 2 \\times 10^5\\).\n\n- **A:** Errou **uma** casa.\n- **B:** Contou só a **atmosférica**.\n- **D:** Esqueceu a **atmosférica**.\n- **E:** Usou 1 atm por **metro**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0020",
+  "topico": "PEFIS-08",
+  "enunciado": "Uma prensa tem êmbolos com **raios** de 2 cm e 10 cm. Uma força de 40 N no menor produz, no maior, força de",
+  "alternativas": {
+   "A": "5.000 N.",
+   "B": "1,6 N.",
+   "C": "40 N.",
+   "D": "200 N.",
+   "E": "1.000 N."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As áreas estão na razão 1 : 25.\n\n- **A:** Elevou ao **cubo**.\n- **B:** **Inverteu** a razão.\n- **C:** A força é **multiplicada**.\n- **D:** Usou a razão dos **raios**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0021",
+  "topico": "PEFIS-08",
+  "enunciado": "Um cubo de 10 cm de aresta está totalmente submerso em água (1.000 kg/m³). Com \\(g = 10\\) m/s², o empuxo é",
+  "alternativas": {
+   "A": "10 N.",
+   "B": "1.000 N.",
+   "C": "1 N.",
+   "D": "6 N.",
+   "E": "100 N."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Volume \\(10^{-3}\\) m³.\n\n- **B:** Não converteu o **volume**.\n- **C:** Errou **uma** casa.\n- **D:** Usou a **área**.\n- **E:** Errou **uma** casa.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0022",
+  "topico": "PEFIS-08",
+  "enunciado": "Um corpo flutua com 80% do volume submerso em água (1,0 g/cm³). Sua densidade é",
+  "alternativas": {
+   "A": "1,25 g/cm³.",
+   "B": "0,8 g/cm³.",
+   "C": "1,0 g/cm³.",
+   "D": "0,2 g/cm³.",
+   "E": "8 g/cm³."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A fração submersa é a razão das densidades.\n\n- **A:** **Inverteu**: ele afundaria.\n- **C:** Ficaria **todo** submerso.\n- **D:** É a parte **fora**.\n- **E:** Errou **uma** casa.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0023",
+  "topico": "PEFIS-08",
+  "enunciado": "Um corpo totalmente submerso e **afundando** tem, em relação ao líquido,",
+  "alternativas": {
+   "A": "volume maior que o do recipiente.",
+   "B": "empuxo nulo.",
+   "C": "densidade igual.",
+   "D": "densidade menor.",
+   "E": "densidade maior."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O peso supera o empuxo.\n\n- **A:** Não **caberia**.\n- **B:** O empuxo **existe**, mas é menor que o peso.\n- **C:** Ficaria em **equilíbrio**.\n- **D:** Ele **subiria**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0024",
+  "topico": "PEFIS-08",
+  "enunciado": "Um navio de aço flutua, embora o aço seja mais denso que a água, porque",
+  "alternativas": {
+   "A": "a água do mar é mais densa que o aço.",
+   "B": "o aço perde peso na água.",
+   "C": "o motor o empurra para cima.",
+   "D": "sua densidade média, com os espaços de ar, é menor.",
+   "E": "a pressão atmosférica sobre o convés o sustenta na água."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O casco desloca grande volume de água.\n\n- **A:** O aço é cerca de **oito** vezes mais denso.\n- **B:** O **peso** é o mesmo.\n- **C:** Ele flutua até com o motor **desligado**.\n- **E:** Quem sustenta é o **empuxo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0025",
+  "topico": "PEFIS-08",
+  "enunciado": "Um manômetro indica 0,6 MPa na base de um hidrante. Com água de 1.000 kg/m³ e \\(g = 10\\) m/s², essa pressão equivale a uma coluna de água de",
+  "alternativas": {
+   "A": "6 m.",
+   "B": "600 m.",
+   "C": "60 m.",
+   "D": "0,6 m.",
+   "E": "160 m."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(6 \\times 10^5 \\div 10^4\\).\n\n- **A:** Errou **uma** casa.\n- **B:** Errou **uma** casa.\n- **D:** Repetiu o **número**.\n- **E:** **Somou** 100 m ao valor correto.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0026",
+  "topico": "PEFIS-08",
+  "enunciado": "Ao tomar suco com canudo, o líquido sobe porque",
+  "alternativas": {
+   "A": "o suco fica mais leve que o ar.",
+   "B": "a pressão dentro do canudo fica menor que a atmosférica.",
+   "C": "o canudo aquece o suco.",
+   "D": "a pressão dentro do canudo aumenta.",
+   "E": "a boca puxa o líquido com uma força de atração a distância."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A atmosfera empurra o líquido para cima.\n\n- **A:** A **densidade** não muda assim.\n- **C:** Não há **relação**.\n- **D:** Ela **diminui**.\n- **E:** Quem empurra é a **atmosfera**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0027",
+  "topico": "PEFIS-08",
+  "enunciado": "Um bloco pesa 80 N no ar e 60 N quando mergulhado em água. O empuxo e a densidade do bloco são (água: 1 g/cm³)",
+  "alternativas": {
+   "A": "140 N e 4 g/cm³.",
+   "B": "20 N e 0,25 g/cm³.",
+   "C": "20 N e 4 g/cm³.",
+   "D": "20 N e 3 g/cm³.",
+   "E": "60 N e 1,3 g/cm³."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Peso dividido pelo empuxo: \\(80 \\div 20\\).\n\n- **A:** **Somou** os pesos.\n- **B:** **Inverteu** a razão.\n- **D:** Usou o peso **aparente** na razão.\n- **E:** 60 N é o peso **aparente**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0028",
+  "topico": "PEFIS-08",
+  "enunciado": "Um tanque de 2 m × 3 m tem água até 1,5 m. Com \\(g = 10\\) m/s² e densidade de 1.000 kg/m³, a força da água sobre o fundo é",
+  "alternativas": {
+   "A": "900.000 N.",
+   "B": "45.000 N.",
+   "C": "9.000 N.",
+   "D": "15.000 N.",
+   "E": "90.000 N."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(15.000 \\times 6\\).\n\n- **A:** Errou **uma** casa.\n- **B:** Usou pressão **média**, que vale para as paredes.\n- **C:** Usou a **massa**.\n- **D:** É o valor da **pressão**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0029",
+  "topico": "PEFIS-08",
+  "enunciado": "Três corpos de mesmo **volume**, de ferro, vidro e chumbo, estão totalmente submersos em água. O empuxo é",
+  "alternativas": {
+   "A": "maior no de chumbo, por ser mais pesado.",
+   "B": "maior no de vidro, por ser mais leve.",
+   "C": "nulo nos que afundam.",
+   "D": "igual nos três.",
+   "E": "maior no que está mais fundo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Depende do volume deslocado e do líquido.\n\n- **A:** O peso do **corpo** não influi.\n- **B:** O **volume** é o mesmo.\n- **C:** Eles **recebem** empuxo.\n- **E:** Não depende da **profundidade**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0030",
+  "topico": "PEFIS-08",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Pontos de um mesmo líquido parado, no mesmo nível, têm a mesma pressão.\n\n( ) A pressão atmosférica aumenta com a altitude.\n\n( ) Vasos comunicantes com um só líquido têm o mesmo nível.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – V – F.",
+   "D": "V – F – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Quanto maior a altitude, menor a coluna de ar acima: a pressão **diminui**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0031",
+  "topico": "PEFIS-08",
+  "enunciado": "A massa de 0,5 m³ de um óleo de densidade 0,9 g/cm³ é",
+  "alternativas": {
+   "A": "450 kg.",
+   "B": "900 kg.",
+   "C": "0,45 kg.",
+   "D": "45 kg.",
+   "E": "555 kg."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 900 kg/m³ \\(\\times\\) 0,5.\n\n- **B:** Usou **1 m³**.\n- **C:** Não converteu a **densidade**.\n- **D:** Errou **uma** casa.\n- **E:** **Dividiu** 500 por 0,9.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0032",
+  "topico": "PEFIS-08",
+  "enunciado": "Uma boia de 0,05 m³ e 10 kg deve sustentar uma pessoa. Totalmente submersa em água (1.000 kg/m³), com \\(g = 10\\) m/s², ela pode suportar carga extra de até",
+  "alternativas": {
+   "A": "40 N.",
+   "B": "600 N.",
+   "C": "50 N.",
+   "D": "400 N.",
+   "E": "500 N."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Empuxo 500 N menos o peso, 100 N.\n\n- **A:** Usou a **massa**.\n- **B:** **Somou** o peso.\n- **C:** Errou **uma** casa.\n- **E:** Esqueceu o peso da **boia**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0033",
+  "topico": "PEFIS-08",
+  "enunciado": "Um bloco de madeira (0,6 g/cm³) de 1.000 cm³ é mantido totalmente submerso em água por um fio preso ao fundo. Com \\(g = 10\\) m/s², a tração no fio é",
+  "alternativas": {
+   "A": "16 N.",
+   "B": "4 N.",
+   "C": "10 N.",
+   "D": "6 N.",
+   "E": "0,4 N."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Empuxo 10 N; peso 6 N.\n\n- **A:** **Somou** as forças.\n- **C:** É o **empuxo**.\n- **D:** É o **peso**.\n- **E:** Errou **uma** casa.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0034",
+  "topico": "PEFIS-08",
+  "enunciado": "Em um tubo em U, com água (1,0 g/cm³), coloca-se em um ramo um líquido que não se mistura. A coluna dele tem 20 cm, e a água, no outro ramo, fica 14 cm acima da separação. A densidade do líquido é",
+  "alternativas": {
+   "A": "1,43 g/cm³.",
+   "B": "1,0 g/cm³.",
+   "C": "0,7 g/cm³.",
+   "D": "0,6 g/cm³.",
+   "E": "0,3 g/cm³."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(d \\cdot 20 = 1 \\cdot 14\\).\n\n- **A:** **Inverteu** a razão.\n- **B:** As colunas teriam a **mesma** altura.\n- **D:** Usou a **diferença** de 6 cm sobre 10.\n- **E:** Usou a diferença de **6 cm**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0035",
+  "topico": "PEFIS-08",
+  "enunciado": "Um balão de 500 m³ contém gás de densidade 0,2 kg/m³. O ar tem 1,2 kg/m³, e a cesta e o envoltório, 300 kg. A carga máxima que ele levanta é de",
+  "alternativas": {
+   "A": "200 kg.",
+   "B": "600 kg.",
+   "C": "500 kg.",
+   "D": "100 kg.",
+   "E": "300 kg."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(500 \\cdot (1{,}2 - 0{,}2) - 300\\).\n\n- **B:** É a massa de **ar** deslocado.\n- **C:** Esqueceu os **300 kg**.\n- **D:** É a massa do **gás**.\n- **E:** Esqueceu de descontar o **gás**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0036",
+  "topico": "PEFIS-08",
+  "enunciado": "Uma mangueira tem água a 2 m/s em um trecho de área 20 cm². No esguicho, de área 4 cm², a velocidade é de",
+  "alternativas": {
+   "A": "2 m/s.",
+   "B": "50 m/s.",
+   "C": "0,4 m/s.",
+   "D": "8 m/s.",
+   "E": "10 m/s."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Vazão constante: \\(20 \\cdot 2 = 4v\\).\n\n- **A:** A velocidade **muda** com a área.\n- **B:** Elevou a razão ao **quadrado**.\n- **C:** **Inverteu** a relação.\n- **D:** Usou só a **razão** e subtraiu.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0037",
+  "topico": "PEFIS-08",
+  "enunciado": "Um copo com água e um cubo de gelo flutuando está cheio até a borda. Quando o gelo derrete, a água",
+  "alternativas": {
+   "A": "transborda só se o copo for largo.",
+   "B": "diminui de nível, pois o gelo some.",
+   "C": "transborda, pois o gelo vira água líquida.",
+   "D": "transborda, pois a densidade do gelo é maior.",
+   "E": "não transborda, e o nível fica igual."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O gelo desloca volume de água igual ao que vai formar.\n\n- **A:** O **formato** não importa.\n- **B:** O nível **não** muda.\n- **C:** O volume final é o do espaço **já** deslocado.\n- **D:** Ela é **menor**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0038",
+  "topico": "PEFIS-08",
+  "enunciado": "Um cilindro flutua na água (1,0 g/cm³) com 12 cm submersos. Em óleo de 0,8 g/cm³, a parte submersa terá",
+  "alternativas": {
+   "A": "15 cm.",
+   "B": "12 cm.",
+   "C": "20 cm.",
+   "D": "9,6 cm.",
+   "E": "14,4 cm."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(1{,}0 \\cdot 12 = 0{,}8h\\).\n\n- **B:** Depende da **densidade** do líquido.\n- **C:** Somou **8 cm**.\n- **D:** **Multiplicou**: afundaria menos no óleo.\n- **E:** Somou **20%**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0039",
+  "topico": "PEFIS-08",
+  "enunciado": "Uma comporta vertical de 2 m de largura represa água até a altura de 3 m. Com \\(g = 10\\) m/s² e densidade de 1.000 kg/m³, a força da água sobre ela é",
+  "alternativas": {
+   "A": "45.000 N.",
+   "B": "60.000 N.",
+   "C": "30.000 N.",
+   "D": "90.000 N.",
+   "E": "180.000 N."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Pressão média 15.000 Pa \\(\\times\\) 6 m².\n\n- **A:** Dividiu por 2 uma vez a **mais**.\n- **B:** Esqueceu a **altura** da área.\n- **C:** É o valor da **pressão** no fundo.\n- **E:** Usou a pressão **do fundo** em toda a área.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-08-0040",
+  "topico": "PEFIS-08",
+  "enunciado": "Um corpo de 3 kg e volume de 4 L é solto dentro de um tanque com água (1.000 kg/m³), com \\(g = 10\\) m/s². Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Totalmente submerso, ele recebe empuxo de 40 N.\n\nII. Em equilíbrio, flutua com 75% do volume submerso.\n\nIII. Em equilíbrio, o empuxo é de 40 N.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas I e II.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Densidade 0,75 kg/L. Flutuando, o empuxo iguala o **peso**: 30 N.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

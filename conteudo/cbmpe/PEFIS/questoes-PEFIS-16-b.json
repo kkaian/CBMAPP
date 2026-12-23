@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEFIS-16-0013",
+  "topico": "PEFIS-16",
+  "enunciado": "O som é uma onda",
+  "alternativas": {
+   "A": "mecânica que se propaga no vácuo.",
+   "B": "eletromagnética e longitudinal, no ar.",
+   "C": "transversal que transporta matéria.",
+   "D": "eletromagnética e transversal.",
+   "E": "mecânica e longitudinal, no ar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Precisa de meio material.\n\n- **A:** Ele **não** se propaga no vácuo.\n- **B:** É **mecânica**.\n- **C:** Onda **não** transporta matéria.\n- **D:** Isso é a **luz**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0014",
+  "topico": "PEFIS-16",
+  "enunciado": "Uma onda de 10 Hz tem período de",
+  "alternativas": {
+   "A": "10 s.",
+   "B": "1 s.",
+   "C": "0,01 s.",
+   "D": "0,1 s.",
+   "E": "100 s."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(T = 1/f\\).\n\n- **A:** Repetiu a **frequência**.\n- **B:** Seria de **1 Hz**.\n- **C:** Errou **uma** casa.\n- **E:** Elevou ao **quadrado**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0015",
+  "topico": "PEFIS-16",
+  "enunciado": "Uma onda tem comprimento de 0,5 m e frequência de 680 Hz. Sua velocidade é",
+  "alternativas": {
+   "A": "340 m/s.",
+   "B": "1.360 m/s.",
+   "C": "34 m/s.",
+   "D": "3.400 m/s.",
+   "E": "680,5 m/s."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(v = \\lambda f\\).\n\n- **B:** **Dividiu**.\n- **C:** Errou **uma** casa.\n- **D:** Errou **uma** casa.\n- **E:** **Somou**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0016",
+  "topico": "PEFIS-16",
+  "enunciado": "A qualidade do som que permite distinguir um grave de um agudo é a",
+  "alternativas": {
+   "A": "duração.",
+   "B": "altura.",
+   "C": "intensidade.",
+   "D": "amplitude.",
+   "E": "timbre."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Depende da frequência.\n\n- **A:** É o **tempo** do som.\n- **C:** Distingue **forte** de fraco.\n- **D:** Liga-se à **intensidade**.\n- **E:** Distingue as **fontes**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0017",
+  "topico": "PEFIS-16",
+  "enunciado": "O fenômeno em que a onda sonora reflete e volta ao ouvinte, percebida em separado, é o",
+  "alternativas": {
+   "A": "efeito Doppler.",
+   "B": "batimento.",
+   "C": "infrassom.",
+   "D": "eco.",
+   "E": "timbre."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Usado também em sonares.\n\n- **A:** Muda a **frequência** percebida.\n- **B:** Vem da **soma** de frequências próximas.\n- **C:** É som abaixo de **20 Hz**.\n- **E:** É **qualidade** do som.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0018",
+  "topico": "PEFIS-16",
+  "enunciado": "A ordem **crescente** de frequência das ondas eletromagnéticas é",
+  "alternativas": {
+   "A": "raios X, luz visível, infravermelho, rádio.",
+   "B": "rádio, infravermelho, luz visível, raios X.",
+   "C": "rádio, luz visível, infravermelho, raios X.",
+   "D": "infravermelho, rádio, luz visível, raios X.",
+   "E": "luz visível, rádio, raios X, infravermelho."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Quanto maior a frequência, maior a energia.\n\n- **A:** Está **invertida**.\n- **C:** O infravermelho vem **antes** do visível.\n- **D:** Rádio tem a **menor**.\n- **E:** Está **fora** de ordem.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0019",
+  "topico": "PEFIS-16",
+  "enunciado": "Uma pessoa grita diante de um paredão e ouve o eco após 1,2 s. Com o som a 340 m/s, o paredão está a",
+  "alternativas": {
+   "A": "283 m.",
+   "B": "340 m.",
+   "C": "408 m.",
+   "D": "102 m.",
+   "E": "204 m."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(340 \\times 0{,}6\\).\n\n- **A:** **Dividiu** 340 por 1,2.\n- **B:** Usou **1 s** só de ida.\n- **C:** Esqueceu que o som **vai e volta**.\n- **D:** Dividiu por 2 uma vez a **mais**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0020",
+  "topico": "PEFIS-16",
+  "enunciado": "Ao passar do ar para a água, o som tem alterados",
+  "alternativas": {
+   "A": "velocidade e comprimento de onda.",
+   "B": "nenhuma característica.",
+   "C": "frequência e período.",
+   "D": "apenas a amplitude da onda, em qualquer situação.",
+   "E": "apenas a frequência."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A frequência depende da fonte.\n\n- **B:** A velocidade **muda**.\n- **C:** Eles **não** mudam.\n- **D:** A **velocidade** também muda.\n- **E:** Ela **não** muda.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0021",
+  "topico": "PEFIS-16",
+  "enunciado": "Uma ambulância se **aproxima** com a sirene ligada. O som percebido por quem está parado é",
+  "alternativas": {
+   "A": "mais agudo que o emitido.",
+   "B": "mais grave que o emitido.",
+   "C": "sem alteração, apenas mais forte.",
+   "D": "igual ao emitido.",
+   "E": "mais lento que o emitido."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Efeito Doppler: frequência maior.\n\n- **B:** Isso é no **afastamento**.\n- **C:** A **frequência** percebida muda.\n- **D:** Só sem movimento **relativo**.\n- **E:** A velocidade depende do **meio**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0022",
+  "topico": "PEFIS-16",
+  "enunciado": "A distância entre três cristas consecutivas de uma onda é 8 m, e o período é 2 s. A velocidade é",
+  "alternativas": {
+   "A": "4 m/s.",
+   "B": "1,3 m/s.",
+   "C": "2 m/s.",
+   "D": "16 m/s.",
+   "E": "8 m/s."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Três cristas: dois comprimentos; \\(\\lambda = 4\\) m.\n\n- **A:** Usou \\(\\lambda = \\mathbf8\\) m.\n- **B:** Dividiu 8 por **3**.\n- **D:** **Multiplicou** 8 por 2.\n- **E:** **Multiplicou** 4 por 2.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0023",
+  "topico": "PEFIS-16",
+  "enunciado": "A luz do forno de micro-ondas não sai pela porta, embora ela tenha furos, porque",
+  "alternativas": {
+   "A": "as micro-ondas não atravessam o ar.",
+   "B": "as micro-ondas são sonoras.",
+   "C": "o vidro absorve toda a radiação produzida dentro do forno.",
+   "D": "a porta está quente.",
+   "E": "os furos são bem menores que o comprimento da micro-onda."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ela mede cerca de 12 cm; a luz visível passa.\n\n- **A:** **Atravessam**.\n- **B:** São **eletromagnéticas**.\n- **C:** Quem bloqueia é a **grade** metálica.\n- **D:** Não há **relação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0024",
+  "topico": "PEFIS-16",
+  "enunciado": "Uma corda de 2 m, fixa nas pontas, vibra no **primeiro** harmônico, com ondas a 80 m/s. A frequência é",
+  "alternativas": {
+   "A": "10 Hz.",
+   "B": "80 Hz.",
+   "C": "160 Hz.",
+   "D": "20 Hz.",
+   "E": "40 Hz."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\lambda = 4\\) m.\n\n- **A:** Usou \\(\\lambda = \\mathbf8\\) m.\n- **B:** Usou \\(\\lambda = \\mathbf1\\) m.\n- **C:** **Multiplicou**.\n- **E:** Usou \\(\\lambda = \\mathbf2\\) m.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0025",
+  "topico": "PEFIS-16",
+  "enunciado": "Dois instrumentos tocam a mesma nota, com a mesma intensidade, e ainda assim são distinguidos. A causa é",
+  "alternativas": {
+   "A": "a velocidade do som.",
+   "B": "o timbre.",
+   "C": "a altura.",
+   "D": "o período.",
+   "E": "a intensidade."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Forma da onda, com harmônicos diferentes.\n\n- **A:** É a **mesma** no ar.\n- **C:** A nota é a **mesma**.\n- **D:** A nota tem o **mesmo**.\n- **E:** É a **mesma**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0026",
+  "topico": "PEFIS-16",
+  "enunciado": "A **polarização** é um fenômeno que",
+  "alternativas": {
+   "A": "muda a frequência da onda.",
+   "B": "ocorre com qualquer onda, inclusive o som no ar.",
+   "C": "só ocorre com ondas longitudinais.",
+   "D": "exige duas fontes.",
+   "E": "só ocorre com ondas transversais."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Por isso o som no ar não se polariza.\n\n- **A:** Ela **não** muda.\n- **B:** O som no ar é **longitudinal**.\n- **C:** É o **contrário**.\n- **D:** Isso é **interferência**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0027",
+  "topico": "PEFIS-16",
+  "enunciado": "Uma emissora de rádio transmite em 100 MHz. Com \\(c = 3 \\times 10^8\\) m/s, o comprimento de onda é",
+  "alternativas": {
+   "A": "3 m.",
+   "B": "30 m.",
+   "C": "3.000 m.",
+   "D": "300 m.",
+   "E": "0,33 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(3 \\times 10^8 \\div 10^8\\).\n\n- **B:** Errou **uma** casa.\n- **C:** Usou **kHz**.\n- **D:** Errou **duas** casas.\n- **E:** **Inverteu** a divisão.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0028",
+  "topico": "PEFIS-16",
+  "enunciado": "Duas ondas se encontram e, em um ponto, a crista de uma coincide com o **vale** da outra, de mesma amplitude. Nesse ponto ocorre",
+  "alternativas": {
+   "A": "reflexão total.",
+   "B": "interferência construtiva.",
+   "C": "ressonância.",
+   "D": "interferência destrutiva.",
+   "E": "refração."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** As amplitudes se cancelam.\n\n- **A:** Trata de mudança de **meio**.\n- **B:** Isso é crista com **crista**.\n- **C:** Trata de vibração **forçada**.\n- **E:** Não há mudança de **meio**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0029",
+  "topico": "PEFIS-16",
+  "enunciado": "O exame de ultrassom e o sonar de um barco têm em comum",
+  "alternativas": {
+   "A": "o uso de raios X.",
+   "B": "o uso da reflexão de ondas sonoras.",
+   "C": "a emissão de sons graves audíveis.",
+   "D": "a propagação no vácuo.",
+   "E": "o uso de ondas eletromagnéticas de baixa frequência."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O tempo de retorno indica a distância.\n\n- **A:** Ultrassom **não** é raio X.\n- **C:** As frequências são **altas**, acima de 20 kHz.\n- **D:** O som **exige** meio.\n- **E:** São ondas **mecânicas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0030",
+  "topico": "PEFIS-16",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O som se propaga mais rápido no aço do que no ar.\n\n( ) A luz precisa de um meio material para se propagar.\n\n( ) Na mesma onda, a amplitude está ligada à energia transportada.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A luz é **eletromagnética**: chega do Sol pelo vácuo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0031",
+  "topico": "PEFIS-16",
+  "enunciado": "Um alarme de 80 dB é trocado por outro com intensidade sonora **100 vezes** maior. O novo nível é",
+  "alternativas": {
+   "A": "90 dB.",
+   "B": "8.000 dB.",
+   "C": "100 dB.",
+   "D": "82 dB.",
+   "E": "180 dB."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cada fator 10 soma 10 dB.\n\n- **A:** Contou fator **10**.\n- **B:** A escala é **logarítmica**.\n- **D:** Somou só o **expoente**.\n- **E:** **Somou** 100.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0032",
+  "topico": "PEFIS-16",
+  "enunciado": "Um tubo aberto nas duas pontas tem 0,85 m. Com o som a 340 m/s, a frequência fundamental é",
+  "alternativas": {
+   "A": "400 Hz.",
+   "B": "100 Hz.",
+   "C": "800 Hz.",
+   "D": "200 Hz.",
+   "E": "289 Hz."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\lambda = 2L = 1{,}7\\) m.\n\n- **A:** Usou \\(\\lambda = \\mathbf{L}\\).\n- **B:** Usou \\(\\lambda = \\mathbf{4L}\\), de tubo fechado.\n- **C:** Usou \\(\\lambda = L/2\\).\n- **E:** **Multiplicou**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0033",
+  "topico": "PEFIS-16",
+  "enunciado": "Duas fontes em fase emitem ondas de \\(\\lambda = 2\\) m. Um ponto está a 7 m de uma e a 10 m da outra. Nele ocorre",
+  "alternativas": {
+   "A": "ausência de ondas, por estar longe demais das fontes.",
+   "B": "batimento.",
+   "C": "interferência destrutiva.",
+   "D": "interferência construtiva.",
+   "E": "refração."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Diferença de 3 m: 1,5 comprimento de onda.\n\n- **A:** As ondas **chegam** lá.\n- **B:** As frequências são **iguais**.\n- **D:** Exigiria múltiplo **inteiro** de \\(\\lambda\\).\n- **E:** Não há mudança de **meio**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0034",
+  "topico": "PEFIS-16",
+  "enunciado": "Um vigia vê um raio e ouve o trovão 5 s depois; outro, em ponto diferente, ouve 8 s depois. Com o som a 340 m/s, a diferença entre as distâncias deles ao raio é",
+  "alternativas": {
+   "A": "1.700 m.",
+   "B": "340 m.",
+   "C": "4.420 m.",
+   "D": "2.720 m.",
+   "E": "1.020 m."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(340 \\times 3\\).\n\n- **A:** É a distância do **primeiro**.\n- **B:** Usou **1 s**.\n- **C:** **Somou** as distâncias.\n- **D:** É a distância do **segundo**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0035",
+  "topico": "PEFIS-16",
+  "enunciado": "Duas cordas do mesmo material, com a mesma tração, têm comprimentos \\(L\\) e \\(2L\\). A frequência fundamental da mais longa é",
+  "alternativas": {
+   "A": "um quarto da outra.",
+   "B": "metade da outra.",
+   "C": "quatro vezes a outra.",
+   "D": "o dobro da outra.",
+   "E": "igual à da outra."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(f = v/2L\\).\n\n- **A:** Não há **quadrado**.\n- **C:** A relação é **inversa** e simples.\n- **D:** A relação é **inversa**.\n- **E:** **Depende** do comprimento.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0036",
+  "topico": "PEFIS-16",
+  "enunciado": "Soldados deixam de marchar no mesmo passo ao atravessar uma ponte para evitar",
+  "alternativas": {
+   "A": "a ressonância.",
+   "B": "a difração.",
+   "C": "a polarização.",
+   "D": "o efeito Doppler.",
+   "E": "a dispersão da luz."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A frequência dos passos pode coincidir com a natural da ponte.\n\n- **B:** Trata de **contornar** obstáculos.\n- **C:** Trata da **direção** de vibração.\n- **D:** Trata de movimento da **fonte**.\n- **E:** Não há **relação**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0037",
+  "topico": "PEFIS-16",
+  "enunciado": "Uma onda passa de uma corda para outra, em que sua velocidade é a **metade**. O comprimento de onda na segunda",
+  "alternativas": {
+   "A": "cai à metade, com a mesma frequência.",
+   "B": "não muda, e a frequência cai à metade.",
+   "C": "cai a um quarto.",
+   "D": "cai à metade, e a frequência dobra.",
+   "E": "dobra, com a mesma frequência da primeira."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\lambda = v/f\\).\n\n- **B:** A **frequência** é da fonte.\n- **C:** A relação é **direta**, sem quadrado.\n- **D:** A **frequência** não muda.\n- **E:** Ele **diminui**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0038",
+  "topico": "PEFIS-16",
+  "enunciado": "Uma câmera térmica encontra uma vítima no escuro e na fumaça porque detecta",
+  "alternativas": {
+   "A": "o som da respiração.",
+   "B": "o infravermelho emitido pelo corpo.",
+   "C": "ondas de rádio do celular.",
+   "D": "a luz visível emitida pela pele da vítima.",
+   "E": "raios X do corpo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Todo corpo aquecido emite radiação térmica.\n\n- **A:** É sensor de **radiação**.\n- **C:** Não é o que ela **mede**.\n- **D:** O corpo **não** emite luz visível nessa temperatura.\n- **E:** O corpo **não** os emite.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0039",
+  "topico": "PEFIS-16",
+  "enunciado": "Um feixe de luz de \\(\\lambda = 500\\) nm tem frequência de \\(6 \\times 10^{14}\\) Hz. Com \\(h = 6{,}6 \\times 10^{-34}\\) J·s, a energia de cada fóton é, aproximadamente,",
+  "alternativas": {
+   "A": "\\(3{,}3 \\times 10^{-31}\\) J.",
+   "B": "\\(1{,}1 \\times 10^{-48}\\) J.",
+   "C": "\\(4 \\times 10^{-19}\\) J.",
+   "D": "\\(4 \\times 10^{-20}\\) J.",
+   "E": "\\(6 \\times 10^{14}\\) J."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(E = hf\\).\n\n- **A:** **Multiplicou** h por 500.\n- **B:** **Dividiu**.\n- **D:** Errou **uma** casa.\n- **E:** É a **frequência**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-16-0040",
+  "topico": "PEFIS-16",
+  "enunciado": "Uma onda em corda é dada por amplitude de 5 cm, comprimento de 40 cm e frequência de 5 Hz. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A velocidade é de 2 m/s.\n\nII. A distância vertical entre crista e vale é de 10 cm.\n\nIII. O período é de 5 s.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(0{,}4 \\times 5 = 2\\). Duas amplitudes: 10 cm. O período é **0,2 s**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

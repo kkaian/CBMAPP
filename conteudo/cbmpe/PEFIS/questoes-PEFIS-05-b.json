@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEFIS-05-0013",
+  "topico": "PEFIS-05",
+  "enunciado": "A tendência de um corpo de manter seu estado de repouso ou de MRU chama-se",
+  "alternativas": {
+   "A": "atrito.",
+   "B": "aceleração.",
+   "C": "potência.",
+   "D": "impulso.",
+   "E": "inércia."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 1ª lei de Newton.\n\n- **A:** É **força** de contato.\n- **B:** É a **mudança** da velocidade.\n- **C:** É energia por **tempo**.\n- **D:** É força vezes **tempo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0014",
+  "topico": "PEFIS-05",
+  "enunciado": "A força resultante que dá a um corpo de 8 kg aceleração de 2,5 m/s² é",
+  "alternativas": {
+   "A": "20 N.",
+   "B": "10,5 N.",
+   "C": "0,31 N.",
+   "D": "3,2 N.",
+   "E": "200 N."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(F = ma\\).\n\n- **B:** **Somou**.\n- **C:** **Inverteu** a divisão.\n- **D:** **Dividiu**.\n- **E:** Usou também **g**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0015",
+  "topico": "PEFIS-05",
+  "enunciado": "O peso de um corpo de 45 kg, com \\(g = 10\\) m/s², é",
+  "alternativas": {
+   "A": "55 N.",
+   "B": "450 N.",
+   "C": "450 kg.",
+   "D": "4,5 N.",
+   "E": "45 N."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(P = mg\\).\n\n- **A:** **Somou**.\n- **C:** Peso é **força**: em newtons.\n- **D:** **Dividiu**.\n- **E:** Confundiu com a **massa**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0016",
+  "topico": "PEFIS-05",
+  "enunciado": "Ação e reação, segundo a 3ª lei de Newton,",
+  "alternativas": {
+   "A": "têm módulos diferentes.",
+   "B": "têm o mesmo sentido.",
+   "C": "atuam no mesmo corpo e se anulam.",
+   "D": "atuam em corpos diferentes.",
+   "E": "só existem em corpos em movimento."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Por isso não se equilibram.\n\n- **A:** São **iguais** em módulo.\n- **B:** Têm sentidos **opostos**.\n- **C:** São em corpos **diferentes**.\n- **E:** Existem **também** no repouso.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0017",
+  "topico": "PEFIS-05",
+  "enunciado": "A força de atrito **cinético** atua quando",
+  "alternativas": {
+   "A": "o corpo está no vácuo, em queda livre.",
+   "B": "há deslizamento entre as superfícies.",
+   "C": "o corpo flutua no ar parado.",
+   "D": "os corpos estão em repouso, um sobre o outro.",
+   "E": "não há contato."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Opõe-se ao deslizamento.\n\n- **A:** Não há **superfície**.\n- **C:** Não há superfície em **contato**.\n- **D:** Pode haver atrito **estático**.\n- **E:** Atrito **exige** contato.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0018",
+  "topico": "PEFIS-05",
+  "enunciado": "O cinto de segurança protege o ocupante de um carro em uma batida porque",
+  "alternativas": {
+   "A": "impede que ele siga em movimento por inércia.",
+   "B": "faz o carro parar mais depressa.",
+   "C": "diminui a velocidade do carro antes da batida.",
+   "D": "elimina a gravidade no interior do carro.",
+   "E": "aumenta a massa do ocupante."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O carro para; o corpo tende a continuar.\n\n- **B:** Age sobre a **pessoa**.\n- **C:** Isso é papel do **freio**.\n- **D:** A gravidade **continua**.\n- **E:** A massa **não** muda.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0019",
+  "topico": "PEFIS-05",
+  "enunciado": "Um bloco de 5 kg está em repouso em piso com coeficiente de atrito estático 0,4, com \\(g = 10\\) m/s². Uma força horizontal de 15 N é aplicada. O bloco",
+  "alternativas": {
+   "A": "move-se com velocidade constante.",
+   "B": "permanece em repouso, com atrito de 20 N.",
+   "C": "acelera a 1 m/s², para trás.",
+   "D": "acelera a 3 m/s².",
+   "E": "permanece em repouso, com atrito de 15 N."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O atrito estático máximo é 20 N.\n\n- **A:** Ele **não** sai do repouso.\n- **B:** O estático se **ajusta** à força aplicada.\n- **C:** O atrito **não** empurra o bloco.\n- **D:** Esqueceu o **atrito**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0020",
+  "topico": "PEFIS-05",
+  "enunciado": "Um elevador **desce acelerando** a 2 m/s². Uma pessoa de 60 kg, sobre uma balança, com \\(g = 10\\) m/s², lê uma força de",
+  "alternativas": {
+   "A": "720 N.",
+   "B": "600 N.",
+   "C": "0 N.",
+   "D": "480 N.",
+   "E": "120 N."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(60 \\cdot (10 - 2)\\).\n\n- **A:** Seria **subindo** acelerado.\n- **B:** É o **peso**.\n- **C:** Seria em **queda livre**.\n- **E:** É só a força **resultante**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0021",
+  "topico": "PEFIS-05",
+  "enunciado": "Uma força de 30 N puxa dois blocos ligados por fio, de 2 kg e 4 kg, em piso sem atrito. A força é aplicada no de 4 kg. A tração no fio é",
+  "alternativas": {
+   "A": "5 N.",
+   "B": "20 N.",
+   "C": "10 N.",
+   "D": "30 N.",
+   "E": "15 N."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Aceleração 5 m/s²; o fio puxa só o de 2 kg.\n\n- **A:** É o valor da **aceleração**.\n- **B:** É a resultante no bloco de **4 kg**.\n- **D:** É a força **total**.\n- **E:** Dividiu **por dois**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0022",
+  "topico": "PEFIS-05",
+  "enunciado": "Um corpo de 6 kg é puxado por 48 N na horizontal, com força de atrito de 18 N. Sua aceleração é",
+  "alternativas": {
+   "A": "5 m/s².",
+   "B": "3 m/s².",
+   "C": "30 m/s².",
+   "D": "8 m/s².",
+   "E": "11 m/s²."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\((48 - 18) \\div 6\\).\n\n- **B:** Usou só o **atrito**.\n- **C:** Esqueceu de dividir pela **massa**.\n- **D:** Esqueceu o **atrito**.\n- **E:** **Somou** o atrito.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0023",
+  "topico": "PEFIS-05",
+  "enunciado": "Uma viatura de 2.000 kg faz uma curva de raio 50 m a 20 m/s. A força centrípeta necessária é",
+  "alternativas": {
+   "A": "800 N.",
+   "B": "16.000 N.",
+   "C": "8.000 N.",
+   "D": "40.000 N.",
+   "E": "20.000 N."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac{2.000 \\cdot 400}{50}\\).\n\n- **A:** Não elevou a velocidade ao **quadrado**.\n- **C:** Usou fator **½**.\n- **D:** Calculou \\(m \\cdot v\\).\n- **E:** É o **peso**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0024",
+  "topico": "PEFIS-05",
+  "enunciado": "Um carro faz uma curva em pista plana e molhada e derrapa **para fora**. A explicação física é que",
+  "alternativas": {
+   "A": "a água aumentou o atrito dos pneus.",
+   "B": "uma força centrífuga real empurrou o carro para fora da pista.",
+   "C": "o peso do carro diminuiu com a água.",
+   "D": "a velocidade era constante.",
+   "E": "o atrito não bastou para fornecer a força centrípeta."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sem ela, o carro tende a seguir em linha reta.\n\n- **A:** Ela **reduz**.\n- **B:** Para quem está no solo, essa força **não** existe.\n- **C:** O peso é o **mesmo**.\n- **D:** Isso **não** explica a derrapagem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0025",
+  "topico": "PEFIS-05",
+  "enunciado": "Uma máquina simples (Atwood) tem blocos de 6 kg e 4 kg ligados por fio que passa por polia ideal. Com \\(g = 10\\) m/s², a aceleração é",
+  "alternativas": {
+   "A": "5 m/s².",
+   "B": "0,5 m/s².",
+   "C": "3,3 m/s².",
+   "D": "2 m/s².",
+   "E": "10 m/s²."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{(6 - 4) \\cdot 10}{10}\\).\n\n- **A:** Dividiu só por **4**.\n- **B:** **Inverteu** a divisão.\n- **C:** Dividiu só por **6**.\n- **E:** Seria **queda livre**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0026",
+  "topico": "PEFIS-05",
+  "enunciado": "Um astronauta tem massa de 80 kg na Terra. Na Lua, com gravidade seis vezes menor, ele terá",
+  "alternativas": {
+   "A": "a mesma massa e peso menor.",
+   "B": "massa menor e o mesmo peso.",
+   "C": "massa nula, por estar no espaço.",
+   "D": "massa e peso seis vezes menores.",
+   "E": "massa e peso iguais aos da Terra."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Massa não depende do lugar.\n\n- **B:** Está **invertido**.\n- **C:** A massa **não** muda.\n- **D:** A massa **não** muda.\n- **E:** O peso **diminui**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0027",
+  "topico": "PEFIS-05",
+  "enunciado": "Um bloco de 10 kg desce, com velocidade **constante**, um plano inclinado de 30°. Com \\(g = 10\\) m/s², a força de atrito é",
+  "alternativas": {
+   "A": "87 N.",
+   "B": "50 N.",
+   "C": "0 N.",
+   "D": "100 N.",
+   "E": "25 N."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Equilibra \\(P\\operatorname{sen}30°\\).\n\n- **A:** É a força **normal**, aproximadamente.\n- **C:** Sem atrito, ele **aceleraria**.\n- **D:** É o **peso**.\n- **E:** Dividiu por **4**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0028",
+  "topico": "PEFIS-05",
+  "enunciado": "Uma força de 12 N produz, em um corpo A, aceleração de 6 m/s² e, em um corpo B, de 3 m/s². Se A e B forem **unidos**, a mesma força produzirá",
+  "alternativas": {
+   "A": "1,5 m/s².",
+   "B": "3 m/s².",
+   "C": "9 m/s².",
+   "D": "4,5 m/s².",
+   "E": "2 m/s²."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Massas 2 kg e 4 kg: \\(12 \\div 6\\).\n\n- **A:** Usou massa de **8** kg.\n- **B:** Usou só o corpo **B**.\n- **C:** **Somou** as acelerações.\n- **D:** Fez a **média**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0029",
+  "topico": "PEFIS-05",
+  "enunciado": "Ao empurrar um armário pesado, ele não se move. Sobre o atrito, é correto afirmar que ele",
+  "alternativas": {
+   "A": "é nulo, pois não há movimento.",
+   "B": "tem o mesmo sentido da força aplicada.",
+   "C": "tem o mesmo módulo da força aplicada.",
+   "D": "é igual ao peso do armário.",
+   "E": "é maior que a força aplicada."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Resultante nula: atrito estático.\n\n- **A:** Há tendência de **deslizar**.\n- **B:** Tem sentido **oposto**.\n- **D:** Não há essa **regra**.\n- **E:** Se fosse, o armário **iria** para trás.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0030",
+  "topico": "PEFIS-05",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O atrito cinético depende do coeficiente e da força normal.\n\n( ) Força resultante constante e não nula produz velocidade constante.\n\n( ) O peso é a força com que a Terra atrai o corpo.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Resultante constante produz **aceleração** constante.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0031",
+  "topico": "PEFIS-05",
+  "enunciado": "Um bloco de 4 kg é pressionado contra uma parede vertical por força horizontal de 100 N. Com \\(g = 10\\) m/s², para que ele não caia, o coeficiente de atrito estático mínimo é",
+  "alternativas": {
+   "A": "4",
+   "B": "1",
+   "C": "2,5",
+   "D": "0,4",
+   "E": "0,04"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\mu \\cdot 100 = 40\\).\n\n- **A:** Errou **uma** casa.\n- **B:** Igualou o atrito à força **aplicada**.\n- **C:** **Inverteu** a divisão.\n- **E:** Usou a **massa** no lugar do peso.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0032",
+  "topico": "PEFIS-05",
+  "enunciado": "Um bloco de 10 kg, em piso horizontal com \\(\\mu_c = 0{,}2\\), é puxado por força de 50 N inclinada para cima, com \\(\\operatorname{sen}\\theta = 0{,}6\\) e \\(\\cos\\theta = 0{,}8\\). Com \\(g = 10\\) m/s², a aceleração é",
+  "alternativas": {
+   "A": "2,6 m/s².",
+   "B": "2,0 m/s².",
+   "C": "4,0 m/s².",
+   "D": "1,4 m/s².",
+   "E": "3,6 m/s²."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Normal: \\(100 - 30 = 70\\); atrito: 14; \\((40 - 14) \\div 10\\).\n\n- **B:** Usou normal igual ao **peso**.\n- **C:** Esqueceu o **atrito**.\n- **D:** **Somou** a componente vertical à normal.\n- **E:** Usou a força **inteira** na horizontal.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0033",
+  "topico": "PEFIS-05",
+  "enunciado": "Sobre uma mesa sem atrito, um bloco de 3 kg é ligado, por fio e polia ideais, a outro de 2 kg, que pende verticalmente. Com \\(g = 10\\) m/s², a aceleração e a tração são",
+  "alternativas": {
+   "A": "4 m/s² e 8 N.",
+   "B": "6,7 m/s² e 20 N.",
+   "C": "4 m/s² e 12 N.",
+   "D": "4 m/s² e 20 N.",
+   "E": "10 m/s² e 0 N."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(20 = 5a\\); \\(T = 3 \\cdot 4\\).\n\n- **A:** 8 N é a resultante no bloco de **2 kg**.\n- **B:** Dividiu 20 só por **3**.\n- **D:** Com tração igual ao peso, ele **não** desceria acelerado.\n- **E:** Seria **queda livre** do bloco pendente.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0034",
+  "topico": "PEFIS-05",
+  "enunciado": "Um carro passa por uma **depressão** de raio 25 m a 10 m/s. Um ocupante de 70 kg, com \\(g = 10\\) m/s², recebe do assento, no ponto mais baixo, força de",
+  "alternativas": {
+   "A": "280 N.",
+   "B": "700 N.",
+   "C": "728 N.",
+   "D": "980 N.",
+   "E": "420 N."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(N = 700 + \\tfrac{70 \\cdot 100}{25}\\).\n\n- **A:** É só a **centrípeta**.\n- **B:** É só o **peso**.\n- **C:** Não elevou a velocidade ao **quadrado**.\n- **E:** **Subtraiu**: isso vale para a lombada.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0035",
+  "topico": "PEFIS-05",
+  "enunciado": "Um bloco desce um plano de 37° (\\(\\operatorname{sen} = 0{,}6\\); \\(\\cos = 0{,}8\\)) com coeficiente de atrito 0,5. Com \\(g = 10\\) m/s², sua aceleração é",
+  "alternativas": {
+   "A": "5 m/s².",
+   "B": "6 m/s².",
+   "C": "1 m/s².",
+   "D": "10 m/s².",
+   "E": "2 m/s²."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(10(0{,}6 - 0{,}5 \\cdot 0{,}8)\\).\n\n- **A:** Usou só o **coeficiente**.\n- **B:** Esqueceu o **atrito**.\n- **C:** Usou a normal igual ao **peso**.\n- **D:** **Somou** o atrito.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0036",
+  "topico": "PEFIS-05",
+  "enunciado": "Na mesma curva plana, com o mesmo atrito, a velocidade máxima sem derrapar em pista seca é 20 m/s. Com chuva, o coeficiente de atrito cai para um **quarto**. A nova velocidade máxima é",
+  "alternativas": {
+   "A": "5 m/s.",
+   "B": "10 m/s.",
+   "C": "80 m/s.",
+   "D": "15 m/s.",
+   "E": "20 m/s."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(v = \\sqrt{\\mu g r}\\): cai à metade.\n\n- **A:** Tratou como proporção **direta**.\n- **C:** **Multiplicou** por 4.\n- **D:** **Subtraiu** um quarto.\n- **E:** Ela **depende** do atrito.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0037",
+  "topico": "PEFIS-05",
+  "enunciado": "Um helicóptero de 3.000 kg sobe na vertical com aceleração de 1,5 m/s². Com \\(g = 10\\) m/s², a força de sustentação é",
+  "alternativas": {
+   "A": "45.000 N.",
+   "B": "34.500 N.",
+   "C": "25.500 N.",
+   "D": "4.500 N.",
+   "E": "30.000 N."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(3.000 \\cdot 11{,}5\\).\n\n- **A:** **Multiplicou** peso por 1,5.\n- **C:** **Subtraiu** a aceleração.\n- **D:** É só a **resultante**.\n- **E:** Seria com velocidade **constante**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0038",
+  "topico": "PEFIS-05",
+  "enunciado": "Um balde com água é girado em círculo **vertical** e a água não cai no ponto mais alto. Isso ocorre porque, nesse ponto,",
+  "alternativas": {
+   "A": "o peso participa da força centrípeta.",
+   "B": "a água fica sem inércia.",
+   "C": "o peso da água desaparece durante a rotação do balde.",
+   "D": "a água está em repouso em relação ao solo.",
+   "E": "a força centrífuga anula o peso para quem está no solo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Com velocidade suficiente, o peso só curva a trajetória da água.\n\n- **B:** A inércia **continua**.\n- **C:** O peso é **constante**.\n- **D:** Ela tem **velocidade**.\n- **E:** Ela não existe no referencial do **solo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0039",
+  "topico": "PEFIS-05",
+  "enunciado": "Um corpo de 2 kg, sobre piso liso, recebe duas forças horizontais perpendiculares, de 6 N e 8 N. Partindo do repouso, em 3 s percorre",
+  "alternativas": {
+   "A": "7,5 m.",
+   "B": "31,5 m.",
+   "C": "15 m.",
+   "D": "22,5 m.",
+   "E": "45 m."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Resultante 10 N; \\(a = 5\\); \\(\\tfrac12 \\cdot 5 \\cdot 9\\).\n\n- **A:** Não elevou o tempo ao **quadrado**.\n- **B:** **Somou** as forças: 14 N.\n- **C:** É a **velocidade** final, em m/s.\n- **E:** Esqueceu o fator **½**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-05-0040",
+  "topico": "PEFIS-05",
+  "enunciado": "Um bloco de 5 kg desliza em piso horizontal com \\(\\mu_c = 0{,}2\\), sem outra força horizontal, com velocidade inicial de 8 m/s e \\(g = 10\\) m/s². Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A desaceleração é de 2 m/s².\n\nII. O bloco para após 4 s.\n\nIII. Se a massa fosse o dobro, ele pararia na metade da distância.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(a = \\mu g\\) **não** depende da massa: a distância seria a mesma, 16 m.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

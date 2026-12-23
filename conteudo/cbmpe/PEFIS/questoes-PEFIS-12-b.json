@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEFIS-12-0013",
+  "topico": "PEFIS-12",
+  "enunciado": "Duas cargas elétricas de **mesmo sinal**",
+  "alternativas": {
+   "A": "não interagem.",
+   "B": "transformam-se em massa.",
+   "C": "atraem-se.",
+   "D": "anulam-se ao se tocar.",
+   "E": "repelem-se."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sinais opostos se atraem.\n\n- **A:** Há sempre **força** entre elas.\n- **B:** A carga se **conserva**.\n- **C:** Isso ocorre com sinais **opostos**.\n- **D:** Isso ocorre com cargas opostas de mesmo **módulo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0014",
+  "topico": "PEFIS-12",
+  "enunciado": "Um corpo com **excesso de elétrons** está",
+  "alternativas": {
+   "A": "carregado negativamente.",
+   "B": "neutro.",
+   "C": "sem elétrons livres para se mover.",
+   "D": "carregado positivamente.",
+   "E": "magnetizado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O elétron tem carga negativa.\n\n- **B:** As quantidades seriam **iguais**.\n- **C:** Trata do tipo de **material**.\n- **D:** Seria com **falta** de elétrons.\n- **E:** É outro **fenômeno**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0015",
+  "topico": "PEFIS-12",
+  "enunciado": "São bons **condutores** elétricos",
+  "alternativas": {
+   "A": "plástico, cobre e lã.",
+   "B": "cobre, alumínio e prata.",
+   "C": "ar seco, ouro e cerâmica.",
+   "D": "borracha, vidro e madeira seca.",
+   "E": "vidro, ferro e papel."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Têm elétrons livres.\n\n- **A:** Plástico e lã são **isolantes**.\n- **C:** Ar seco e cerâmica são **isolantes**.\n- **D:** São **isolantes**.\n- **E:** Vidro e papel são **isolantes**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0016",
+  "topico": "PEFIS-12",
+  "enunciado": "Atritar um pente no cabelo e depois atrair pedacinhos de papel é exemplo de eletrização por",
+  "alternativas": {
+   "A": "atrito.",
+   "B": "radiação.",
+   "C": "contato.",
+   "D": "magnetismo.",
+   "E": "aquecimento."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O papel neutro é atraído por indução.\n\n- **B:** Não envolve **luz**.\n- **C:** Seria **encostar** um corpo carregado em outro.\n- **D:** É fenômeno **elétrico**.\n- **E:** Não é o **processo** principal.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0017",
+  "topico": "PEFIS-12",
+  "enunciado": "A unidade de carga elétrica no SI é o",
+  "alternativas": {
+   "A": "farad.",
+   "B": "volt.",
+   "C": "ampere.",
+   "D": "coulomb.",
+   "E": "ohm."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Símbolo C.\n\n- **A:** É de **capacitância**.\n- **B:** É de **potencial**.\n- **C:** É de **corrente**.\n- **E:** É de **resistência**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0018",
+  "topico": "PEFIS-12",
+  "enunciado": "Duas esferas condutoras idênticas, com cargas +8 µC e −2 µC, são encostadas e separadas. Cada uma fica com",
+  "alternativas": {
+   "A": "+6 µC",
+   "B": "+3 µC",
+   "C": "+5 µC",
+   "D": "0",
+   "E": "−3 µC"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\((8 - 2) \\div 2\\).\n\n- **A:** Esqueceu de dividir por **2**.\n- **C:** **Somou** os módulos.\n- **D:** As cargas **não** se anulam por completo.\n- **E:** Errou o **sinal**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0019",
+  "topico": "PEFIS-12",
+  "enunciado": "Duas cargas se atraem com força de 0,9 N a 20 cm uma da outra. A 60 cm, a força será",
+  "alternativas": {
+   "A": "0,45 N.",
+   "B": "8,1 N.",
+   "C": "0,1 N.",
+   "D": "2,7 N.",
+   "E": "0,3 N."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Distância 3 vezes maior: força 9 vezes menor.\n\n- **A:** Dividiu por **2**.\n- **B:** **Multiplicou** por 9.\n- **D:** A força **diminui**.\n- **E:** Esqueceu o **quadrado**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0020",
+  "topico": "PEFIS-12",
+  "enunciado": "Duas cargas de \\(3\\,\\mu\\)C e \\(4\\,\\mu\\)C estão a 0,6 m, no vácuo. Com \\(k = 9 \\times 10^9\\) N·m²/C², a força é",
+  "alternativas": {
+   "A": "0,108 N.",
+   "B": "3 N.",
+   "C": "0,18 N.",
+   "D": "0,03 N.",
+   "E": "0,3 N."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{9 \\times 10^9 \\cdot 12 \\times 10^{-12}}{0{,}36}\\).\n\n- **A:** Esqueceu de **dividir** pela distância.\n- **B:** Errou **uma** casa.\n- **C:** Não elevou a distância ao **quadrado**.\n- **D:** Errou **uma** casa.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0021",
+  "topico": "PEFIS-12",
+  "enunciado": "Uma carga de \\(2\\,\\mu\\)C sofre força de 0,06 N em um campo elétrico. O módulo do campo é",
+  "alternativas": {
+   "A": "30.000 N/C.",
+   "B": "0,12 N/C.",
+   "C": "300.000 N/C.",
+   "D": "0,03 N/C.",
+   "E": "3.000 N/C."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(E = F/q\\).\n\n- **B:** **Multiplicou** sem converter.\n- **C:** Errou **uma** casa.\n- **D:** Não converteu **µC**.\n- **E:** Errou **uma** casa.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0022",
+  "topico": "PEFIS-12",
+  "enunciado": "As linhas de campo elétrico",
+  "alternativas": {
+   "A": "ficam mais afastadas onde o campo é maior.",
+   "B": "são sempre circulares e fechadas.",
+   "C": "cruzam-se nos pontos de campo intenso.",
+   "D": "saem das cargas positivas e chegam às negativas.",
+   "E": "saem das cargas negativas e chegam às positivas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Nunca se cruzam.\n\n- **A:** Ficam mais **próximas**.\n- **B:** Isso é do campo **magnético** de um fio.\n- **C:** **Nunca** se cruzam.\n- **E:** É o **contrário**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0023",
+  "topico": "PEFIS-12",
+  "enunciado": "O trabalho da força elétrica para levar carga de \\(5\\,\\mu\\)C entre pontos com diferença de potencial de 200 V é, em módulo,",
+  "alternativas": {
+   "A": "\\(2{,}5 \\times 10^{-8}\\) J.",
+   "B": "\\(1 \\times 10^{3}\\) J.",
+   "C": "\\(4 \\times 10^{7}\\) J.",
+   "D": "\\(5 \\times 10^{-4}\\) J.",
+   "E": "\\(1 \\times 10^{-3}\\) J."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tau = qU\\).\n\n- **A:** **Dividiu** q por U.\n- **B:** Não converteu **µC**.\n- **C:** **Dividiu** U por q.\n- **D:** Usou fator **½**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0024",
+  "topico": "PEFIS-12",
+  "enunciado": "Um caminhão-tanque de combustível é aterrado antes da descarga. O objetivo é",
+  "alternativas": {
+   "A": "aumentar a massa do caminhão.",
+   "B": "carregar a bateria.",
+   "C": "escoar cargas acumuladas e evitar faíscas.",
+   "D": "impedir que o combustível conduza água.",
+   "E": "resfriar o combustível para que ele não evapore durante a descarga."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O atrito no transporte pode eletrizar o tanque.\n\n- **A:** Não altera a **massa**.\n- **B:** Não há essa **relação**.\n- **D:** Não há **relação**.\n- **E:** Não é a **função**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0025",
+  "topico": "PEFIS-12",
+  "enunciado": "Um corpo perdeu \\(2 \\times 10^{13}\\) elétrons. Com \\(e = 1{,}6 \\times 10^{-19}\\) C, sua carga é",
+  "alternativas": {
+   "A": "\\(-3{,}2 \\times 10^{-6}\\) C.",
+   "B": "\\(+3{,}2 \\times 10^{-6}\\) C.",
+   "C": "\\(+1{,}6 \\times 10^{-6}\\) C.",
+   "D": "\\(+1{,}25 \\times 10^{32}\\) C.",
+   "E": "\\(+3{,}2 \\times 10^{-32}\\) C."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Perder elétrons deixa o corpo positivo.\n\n- **A:** O sinal seria negativo se **ganhasse**.\n- **C:** Esqueceu o fator **2**.\n- **D:** **Dividiu**.\n- **E:** **Subtraiu** 13 de −19.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0026",
+  "topico": "PEFIS-12",
+  "enunciado": "Um capacitor de \\(20\\,\\mu\\)F é ligado a 50 V. A carga armazenada é",
+  "alternativas": {
+   "A": "1.000 C.",
+   "B": "\\(2{,}5 \\times 10^{-2}\\) C.",
+   "C": "\\(1 \\times 10^{-3}\\) C.",
+   "D": "\\(1 \\times 10^{-6}\\) C.",
+   "E": "0,4 C."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(Q = CU\\).\n\n- **A:** Não converteu **µF**.\n- **B:** Calculou a **energia**, em J, com \\(U^2\\).\n- **D:** Errou o **expoente**.\n- **E:** **Dividiu**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0027",
+  "topico": "PEFIS-12",
+  "enunciado": "Um condutor carregado e em equilíbrio tem uma ponta aguda. Na ponta,",
+  "alternativas": {
+   "A": "não há carga alguma.",
+   "B": "a densidade de carga é menor.",
+   "C": "o campo elétrico é nulo.",
+   "D": "o campo elétrico é mais intenso.",
+   "E": "o potencial é maior que no restante da superfície."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Poder das pontas.\n\n- **A:** As cargas se **concentram**.\n- **B:** É **maior**.\n- **C:** Isso é no **interior**.\n- **E:** É o **mesmo** em todo o condutor.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0028",
+  "topico": "PEFIS-12",
+  "enunciado": "Na eletrização por **indução**, com o condutor ligado à terra durante o processo, ele fica, ao final, com carga",
+  "alternativas": {
+   "A": "de mesmo sinal que o do indutor.",
+   "B": "igual, em módulo e sinal, à da Terra.",
+   "C": "nula, em qualquer caso.",
+   "D": "positiva, em qualquer caso.",
+   "E": "de sinal oposto ao do indutor."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A terra fornece ou recebe elétrons.\n\n- **A:** Isso é por **contato**.\n- **B:** Não há essa **regra**.\n- **C:** Fica **eletrizado**.\n- **D:** Depende do **indutor**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0029",
+  "topico": "PEFIS-12",
+  "enunciado": "Entre duas placas paralelas, a 4 cm uma da outra, há tensão de 120 V. O campo elétrico é",
+  "alternativas": {
+   "A": "300 V/m.",
+   "B": "3.000 V/m.",
+   "C": "480 V/m.",
+   "D": "30 V/m.",
+   "E": "4,8 V/m."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(120 \\div 0{,}04\\).\n\n- **A:** Errou **uma** casa.\n- **C:** **Multiplicou** em cm.\n- **D:** Usou a distância em **cm**.\n- **E:** **Multiplicou**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0030",
+  "topico": "PEFIS-12",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A carga elétrica total de um sistema isolado se conserva.\n\n( ) O campo elétrico no interior de um condutor em equilíbrio é nulo.\n\n( ) O potencial elétrico é grandeza vetorial.",
+  "alternativas": {
+   "A": "V – F – V.",
+   "B": "F – V – V.",
+   "C": "V – V – F.",
+   "D": "V – V – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Potencial é **escalar**; o campo é vetorial.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0031",
+  "topico": "PEFIS-12",
+  "enunciado": "Uma pessoa isolada sobre banco de borracha toca um gerador eletrostático, e seus cabelos se arrepiam. Isso ocorre porque os fios",
+  "alternativas": {
+   "A": "recebem cargas de mesmo sinal e se repelem.",
+   "B": "são aquecidos pela corrente.",
+   "C": "recebem cargas opostas e se atraem uns aos outros.",
+   "D": "perdem a massa.",
+   "E": "ficam magnetizados."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cada fio se afasta dos demais.\n\n- **B:** O efeito é **eletrostático**.\n- **C:** Eles se **afastam**.\n- **D:** A massa **não** muda.\n- **E:** Cabelo **não** é ferromagnético.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0032",
+  "topico": "PEFIS-12",
+  "enunciado": "Três cargas positivas iguais estão em linha, separadas por 1 m. A força sobre a do **meio** é",
+  "alternativas": {
+   "A": "nula.",
+   "B": "metade da força entre duas vizinhas.",
+   "C": "máxima.",
+   "D": "igual à força entre duas vizinhas.",
+   "E": "o dobro da força entre duas vizinhas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** As duas repulsões são iguais e opostas.\n\n- **B:** Elas se **cancelam**.\n- **C:** A resultante é **zero**.\n- **D:** São **duas** forças.\n- **E:** Os sentidos são **opostos**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0033",
+  "topico": "PEFIS-12",
+  "enunciado": "Cargas de \\(+4\\,\\mu\\)C e \\(+1\\,\\mu\\)C estão a 30 cm. O ponto entre elas em que o campo resultante é nulo fica a",
+  "alternativas": {
+   "A": "24 cm da carga maior.",
+   "B": "15 cm da carga maior.",
+   "C": "20 cm da carga maior.",
+   "D": "6 cm da carga maior.",
+   "E": "10 cm da carga maior."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tfrac{4}{x^2} = \\tfrac{1}{(30 - x)^2}\\), \\(x = 2(30 - x)\\).\n\n- **A:** Esqueceu a **raiz**.\n- **B:** Só com cargas **iguais**.\n- **D:** Usou razão **1 para 4** invertida.\n- **E:** É a distância à **menor**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0034",
+  "topico": "PEFIS-12",
+  "enunciado": "Uma partícula de massa \\(2 \\times 10^{-6}\\) kg e carga \\(4\\,\\mu\\)C flutua em repouso em campo elétrico vertical. Com \\(g = 10\\) m/s², o campo vale",
+  "alternativas": {
+   "A": "0,5 N/C.",
+   "B": "50 N/C.",
+   "C": "80 N/C.",
+   "D": "20 N/C.",
+   "E": "5 N/C."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(qE = mg\\).\n\n- **A:** Errou **uma** casa.\n- **B:** Errou **uma** casa.\n- **C:** **Multiplicou**.\n- **D:** **Inverteu** massa e carga.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0035",
+  "topico": "PEFIS-12",
+  "enunciado": "O potencial em um ponto entre as cargas \\(+6\\,\\mu\\)C e \\(-2\\,\\mu\\)C, a 0,3 m da primeira e 0,1 m da segunda, com \\(k = 9 \\times 10^9\\), é",
+  "alternativas": {
+   "A": "\\(-3{,}6 \\times 10^5\\) V.",
+   "B": "0 V.",
+   "C": "\\(3{,}6 \\times 10^5\\) V.",
+   "D": "\\(1{,}8 \\times 10^5\\) V.",
+   "E": "\\(9 \\times 10^4\\) V."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(1{,}8 \\times 10^5 - 1{,}8 \\times 10^5\\).\n\n- **A:** Errou os **sinais**.\n- **C:** **Somou** os módulos.\n- **D:** Usou só **uma** carga.\n- **E:** Fez a **média**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0036",
+  "topico": "PEFIS-12",
+  "enunciado": "Um elétron é acelerado por 500 V a partir do repouso. Com \\(e = 1{,}6 \\times 10^{-19}\\) C, sua energia cinética final é",
+  "alternativas": {
+   "A": "\\(3{,}2 \\times 10^{-22}\\) J.",
+   "B": "500 J.",
+   "C": "\\(4 \\times 10^{-17}\\) J.",
+   "D": "\\(8 \\times 10^{-17}\\) J.",
+   "E": "\\(8 \\times 10^{-19}\\) J."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(eU\\).\n\n- **A:** **Dividiu**.\n- **B:** São 500 **elétron-volts**.\n- **C:** Usou fator **½**.\n- **E:** Errou **duas** casas.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0037",
+  "topico": "PEFIS-12",
+  "enunciado": "Durante uma tempestade, uma pessoa está em campo aberto. A atitude **mais** segura é",
+  "alternativas": {
+   "A": "entrar no mar ou na piscina.",
+   "B": "ficar embaixo de uma árvore alta e isolada.",
+   "C": "abrigar-se em um carro fechado ou prédio.",
+   "D": "erguer um guarda-chuva metálico.",
+   "E": "deitar-se junto a uma cerca de arame."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A carcaça metálica funciona como blindagem.\n\n- **A:** A água **conduz** a corrente.\n- **B:** Ela **atrai** descargas.\n- **D:** Aumenta o **risco**.\n- **E:** O arame **conduz**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0038",
+  "topico": "PEFIS-12",
+  "enunciado": "Duas esferas idênticas, com cargas \\(+6Q\\) e \\(+2Q\\), repelem-se com força \\(F\\). Depois de se tocarem e voltarem à mesma distância, a força passa a ser",
+  "alternativas": {
+   "A": "\\(\\tfrac43F\\)",
+   "B": "\\(4F\\)",
+   "C": "\\(F\\)",
+   "D": "\\(\\tfrac34F\\)",
+   "E": "\\(2F\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** De \\(12Q^2\\) para \\(16Q^2\\).\n\n- **B:** Usou só a carga **final**.\n- **C:** O **produto** das cargas mudou.\n- **D:** **Inverteu** a razão.\n- **E:** Usou só a **soma**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0039",
+  "topico": "PEFIS-12",
+  "enunciado": "Uma esfera metálica neutra, suspensa por fio isolante, é atraída por um bastão carregado, toca nele e, em seguida, é **repelida**. A explicação é que",
+  "alternativas": {
+   "A": "o bastão ficou neutro.",
+   "B": "a esfera adquiriu carga oposta à do bastão.",
+   "C": "a gravidade mudou de sentido.",
+   "D": "no contato, a esfera adquiriu carga de mesmo sinal.",
+   "E": "a esfera perdeu toda a sua carga ao tocar o bastão carregado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Primeiro há indução; depois, contato.\n\n- **A:** Ele perde só **parte** da carga.\n- **B:** Seria **atraída**.\n- **C:** Não há **relação**.\n- **E:** Ela **ganhou** carga.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-12-0040",
+  "topico": "PEFIS-12",
+  "enunciado": "Uma carga \\(+Q\\), puntiforme, produz campo \\(E\\) e potencial \\(V\\) à distância \\(d\\). Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. À distância \\(2d\\), o campo é \\(E/4\\).\n\nII. À distância \\(2d\\), o potencial é \\(V/4\\).\n\nIII. O campo aponta para longe da carga.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O potencial é inversamente proporcional a \\(d\\), e não ao quadrado: \\(\\mathbf{V/2}\\).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

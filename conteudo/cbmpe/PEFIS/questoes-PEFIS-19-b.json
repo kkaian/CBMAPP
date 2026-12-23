@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEFIS-19-0013",
+  "topico": "PEFIS-19",
+  "enunciado": "O aumento das dimensões de um corpo quando aquecido chama-se",
+  "alternativas": {
+   "A": "inércia térmica.",
+   "B": "fusão.",
+   "C": "condução.",
+   "D": "dilatação térmica.",
+   "E": "compressão."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** As partículas vibram mais e se afastam.\n\n- **A:** É a resistência a **mudar** de temperatura.\n- **B:** É mudança de **estado**.\n- **C:** É **propagação** de calor.\n- **E:** É **redução** por força.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0014",
+  "topico": "PEFIS-19",
+  "enunciado": "Os fios elétricos são instalados com certa folga entre os postes porque",
+  "alternativas": {
+   "A": "esticam quando a temperatura cai.",
+   "B": "conduzem melhor quando curvos.",
+   "C": "ficam mais leves no calor.",
+   "D": "precisam balançar para resfriar a corrente elétrica.",
+   "E": "encolhem quando a temperatura cai."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sem folga, poderiam romper no frio.\n\n- **A:** Eles **encolhem**.\n- **B:** Não há **relação**.\n- **C:** O peso **não** muda.\n- **D:** Não é a **razão**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0015",
+  "topico": "PEFIS-19",
+  "enunciado": "Uma barra de 10 m, com \\(\\alpha = 2 \\times 10^{-5}\\) °C⁻¹, aquece 50 °C. Ela aumenta",
+  "alternativas": {
+   "A": "1 cm.",
+   "B": "1 m.",
+   "C": "2 cm.",
+   "D": "10 cm.",
+   "E": "1 mm."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(10 \\cdot 2 \\times 10^{-5} \\cdot 50 = 0{,}01\\) m.\n\n- **B:** Errou **duas** casas.\n- **C:** Usou coeficiente **superficial**.\n- **D:** Errou **uma** casa.\n- **E:** Errou **uma** casa.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0016",
+  "topico": "PEFIS-19",
+  "enunciado": "Para uma placa metálica, a dilatação estudada é a",
+  "alternativas": {
+   "A": "nula.",
+   "B": "superficial.",
+   "C": "linear.",
+   "D": "volumétrica.",
+   "E": "magnética."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Variação da área; \\(\\beta = 2\\alpha\\).\n\n- **A:** Placas **dilatam**.\n- **C:** É para **fios** e barras.\n- **D:** É para **blocos** e líquidos.\n- **E:** Não é **térmica**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0017",
+  "topico": "PEFIS-19",
+  "enunciado": "O termômetro de coluna de líquido funciona porque",
+  "alternativas": {
+   "A": "o vidro dilata mais que o líquido.",
+   "B": "a massa do líquido aumenta quando ele é aquecido.",
+   "C": "o líquido evapora por completo.",
+   "D": "o vidro encolhe no calor.",
+   "E": "o líquido dilata mais que o vidro."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Por isso sobe no tubo.\n\n- **A:** O nível **baixaria**.\n- **B:** A massa é a **mesma**.\n- **C:** Ele continua **líquido**.\n- **D:** Ele **dilata**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0018",
+  "topico": "PEFIS-19",
+  "enunciado": "Os coeficientes de dilatação superficial (\\(\\beta\\)) e volumétrica (\\(\\gamma\\)), em relação ao linear (\\(\\alpha\\)), são",
+  "alternativas": {
+   "A": "\\(\\beta = 3\\alpha\\) e \\(\\gamma = 2\\alpha\\).",
+   "B": "\\(\\beta = \\alpha\\) e \\(\\gamma = \\alpha\\).",
+   "C": "\\(\\beta = \\alpha/2\\) e \\(\\gamma = \\alpha/3\\).",
+   "D": "\\(\\beta = 2\\alpha\\) e \\(\\gamma = 3\\alpha\\).",
+   "E": "\\(\\beta = \\alpha^2\\) e \\(\\gamma = \\alpha^3\\)."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Relações válidas para sólidos.\n\n- **A:** Estão **trocados**.\n- **B:** São **diferentes**.\n- **C:** **Inverteu** a relação.\n- **E:** Não são **potências**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0019",
+  "topico": "PEFIS-19",
+  "enunciado": "Um trilho de 25 m, com \\(\\alpha = 1{,}2 \\times 10^{-5}\\) °C⁻¹, vai de 10 °C a 50 °C. A folga necessária é de, no mínimo,",
+  "alternativas": {
+   "A": "1,2 cm.",
+   "B": "12 cm.",
+   "C": "2,4 cm.",
+   "D": "1,5 cm.",
+   "E": "0,3 cm."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(25 \\cdot 1{,}2 \\times 10^{-5} \\cdot 40\\).\n\n- **B:** Errou **uma** casa.\n- **C:** Usou coeficiente **superficial**.\n- **D:** Usou a temperatura **final**.\n- **E:** Usou a **inicial**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0020",
+  "topico": "PEFIS-19",
+  "enunciado": "Um bloco de 1.000 cm³ tem \\(\\alpha = 2 \\times 10^{-5}\\) °C⁻¹. Aquecido em 100 °C, seu volume aumenta",
+  "alternativas": {
+   "A": "0,6 cm³.",
+   "B": "6 cm³.",
+   "C": "60 cm³.",
+   "D": "4 cm³.",
+   "E": "2 cm³."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\gamma = 6 \\times 10^{-5}\\).\n\n- **A:** Errou **uma** casa.\n- **C:** Errou **uma** casa.\n- **D:** Usou o coeficiente **superficial**.\n- **E:** Usou o coeficiente **linear**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0021",
+  "topico": "PEFIS-19",
+  "enunciado": "Uma chapa de 0,5 m² tem \\(\\alpha = 1 \\times 10^{-5}\\) °C⁻¹. Aquecida em 200 °C, sua área aumenta",
+  "alternativas": {
+   "A": "30 cm².",
+   "B": "20 cm².",
+   "C": "0,2 cm².",
+   "D": "2 cm².",
+   "E": "10 cm²."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(0{,}5 \\cdot 2 \\times 10^{-5} \\cdot 200 = 0{,}002\\) m².\n\n- **A:** Usou o coeficiente **volumétrico**.\n- **C:** Errou **duas** casas.\n- **D:** Errou **uma** casa.\n- **E:** Usou o coeficiente **linear**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0022",
+  "topico": "PEFIS-19",
+  "enunciado": "Um anel de metal não passa por um eixo por pouco. Para encaixá-lo, deve-se",
+  "alternativas": {
+   "A": "aquecer o eixo.",
+   "B": "pintar o anel.",
+   "C": "resfriar o anel.",
+   "D": "aquecer o anel.",
+   "E": "aquecer os dois por igual, se do mesmo material."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O furo aumenta junto com o anel.\n\n- **A:** Ele **aumenta**.\n- **B:** Não **dilata**.\n- **C:** O furo **diminui**.\n- **E:** As medidas crescem na **mesma** proporção.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0023",
+  "topico": "PEFIS-19",
+  "enunciado": "Um copo de vidro grosso pode trincar ao receber água fervente porque",
+  "alternativas": {
+   "A": "a parte externa dilata antes da interna.",
+   "B": "o vidro é ótimo condutor.",
+   "C": "a parte interna dilata antes da externa.",
+   "D": "a água fervente encolhe o vidro por igual em todas as partes.",
+   "E": "a água pesa mais quando quente."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O vidro conduz mal o calor: surgem tensões.\n\n- **A:** O calor chega primeiro por **dentro**.\n- **B:** É **mau** condutor.\n- **D:** Ele **dilata**, e de modo desigual.\n- **E:** A massa é a **mesma**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0024",
+  "topico": "PEFIS-19",
+  "enunciado": "Uma barra de 2,000 m passa a medir 2,003 m quando aquecida em 75 °C. Seu coeficiente linear é",
+  "alternativas": {
+   "A": "\\(2 \\times 10^{-5}\\) °C⁻¹.",
+   "B": "\\(6 \\times 10^{-5}\\) °C⁻¹.",
+   "C": "\\(1{,}5 \\times 10^{-3}\\) °C⁻¹.",
+   "D": "\\(2 \\times 10^{-4}\\) °C⁻¹.",
+   "E": "\\(4 \\times 10^{-5}\\) °C⁻¹."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac{0{,}003}{2 \\cdot 75}\\).\n\n- **B:** **Triplicou**.\n- **C:** Esqueceu a **temperatura**.\n- **D:** Errou **uma** casa.\n- **E:** Esqueceu o **comprimento**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0025",
+  "topico": "PEFIS-19",
+  "enunciado": "A água, entre 0 °C e 4 °C, tem comportamento anômalo: ao ser **aquecida** nesse intervalo, ela",
+  "alternativas": {
+   "A": "evapora por completo.",
+   "B": "congela.",
+   "C": "aumenta de volume.",
+   "D": "não muda de volume.",
+   "E": "diminui de volume."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A densidade máxima ocorre a 4 °C.\n\n- **A:** Não nessa **temperatura**.\n- **B:** Está sendo **aquecida**.\n- **C:** Isso é **acima** de 4 °C.\n- **D:** Ela **contrai**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0026",
+  "topico": "PEFIS-19",
+  "enunciado": "Um frasco de vidro de 500 mL, cheio de líquido, é aquecido em 40 °C. O líquido dilata 12 mL, e o frasco, 1 mL. Transbordam",
+  "alternativas": {
+   "A": "11 mL.",
+   "B": "0 mL.",
+   "C": "13 mL.",
+   "D": "12 mL.",
+   "E": "1 mL."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Dilatação aparente.\n\n- **B:** O líquido dilata **mais**.\n- **C:** **Somou**.\n- **D:** Esqueceu o **frasco**.\n- **E:** É a dilatação do **frasco**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0027",
+  "topico": "PEFIS-19",
+  "enunciado": "Em uma lâmina bimetálica **aquecida**, ela se curva para o lado do metal que",
+  "alternativas": {
+   "A": "tem cor mais escura.",
+   "B": "dilata mais.",
+   "C": "conduz melhor a corrente elétrica.",
+   "D": "dilata menos.",
+   "E": "é mais pesado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O que dilata mais fica por fora da curva.\n\n- **A:** Não é o **critério**.\n- **B:** Ele fica no arco **externo**, maior.\n- **C:** Não é o **critério**.\n- **E:** O peso **não** decide.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0028",
+  "topico": "PEFIS-19",
+  "enunciado": "A lâmina bimetálica é usada em",
+  "alternativas": {
+   "A": "lentes de óculos.",
+   "B": "cordas de instrumentos musicais afinados.",
+   "C": "bússolas.",
+   "D": "pilhas e baterias.",
+   "E": "termostatos e disjuntores térmicos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Curva-se e abre ou fecha o contato.\n\n- **A:** Usam **refração**.\n- **B:** Não é a **aplicação**.\n- **C:** Usam **magnetismo**.\n- **D:** Usam reações **químicas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0029",
+  "topico": "PEFIS-19",
+  "enunciado": "Dois fios de mesmo comprimento, com coeficientes \\(1 \\times 10^{-5}\\) e \\(3 \\times 10^{-5}\\) °C⁻¹, sofrem o mesmo aquecimento. A razão entre as dilatações do segundo e do primeiro é",
+  "alternativas": {
+   "A": "9",
+   "B": "3",
+   "C": "1",
+   "D": "1/3",
+   "E": "2"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Dilatação proporcional ao coeficiente.\n\n- **A:** Elevou ao **quadrado**.\n- **C:** Os coeficientes são **diferentes**.\n- **D:** **Inverteu**.\n- **E:** **Subtraiu** os coeficientes.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0030",
+  "topico": "PEFIS-19",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Um corpo aquecido dilata, e sua densidade, em geral, diminui.\n\n( ) Um furo em uma chapa aquecida diminui de tamanho.\n\n( ) Líquidos dilatam, em geral, mais que sólidos.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O furo dilata como se fosse feito do **mesmo** material.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0031",
+  "topico": "PEFIS-19",
+  "enunciado": "Um posto recebe combustível de madrugada, a 15 °C, e o vende ao meio-dia, a 30 °C. Em relação à compra, o **volume** disponível é",
+  "alternativas": {
+   "A": "maior, com massa maior.",
+   "B": "igual, pois líquidos não dilatam com o aumento de temperatura.",
+   "C": "maior, com a mesma massa.",
+   "D": "menor, com a mesma massa.",
+   "E": "igual, com massa maior."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O líquido dilatou; a densidade caiu.\n\n- **A:** A massa **não** muda.\n- **B:** **Dilatam**.\n- **D:** Ele **dilata**.\n- **E:** A massa **não** muda.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0032",
+  "topico": "PEFIS-19",
+  "enunciado": "Uma viga de aço de 10 m, com \\(\\alpha = 1{,}2 \\times 10^{-5}\\) °C⁻¹, em um incêndio, passa de 20 °C a 620 °C. Ela tende a aumentar",
+  "alternativas": {
+   "A": "7,2 cm.",
+   "B": "72 cm.",
+   "C": "0,72 cm.",
+   "D": "14,4 cm.",
+   "E": "7,44 cm."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(10 \\cdot 1{,}2 \\times 10^{-5} \\cdot 600\\).\n\n- **B:** Errou **uma** casa.\n- **C:** Errou **uma** casa.\n- **D:** Usou coeficiente **superficial**.\n- **E:** Usou a temperatura **final**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0033",
+  "topico": "PEFIS-19",
+  "enunciado": "Um recipiente de 2 L, de \\(\\gamma = 3 \\times 10^{-5}\\) °C⁻¹, está cheio de líquido de \\(\\gamma = 5 \\times 10^{-4}\\) °C⁻¹. Aquecidos em 50 °C, transbordam",
+  "alternativas": {
+   "A": "4,7 mL.",
+   "B": "53 mL.",
+   "C": "3 mL.",
+   "D": "50 mL.",
+   "E": "47 mL."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(2.000 \\cdot 4{,}7 \\times 10^{-4} \\cdot 50\\).\n\n- **A:** Errou **uma** casa.\n- **B:** **Somou** os coeficientes.\n- **C:** É a dilatação do **recipiente**.\n- **D:** Esqueceu o **recipiente**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0034",
+  "topico": "PEFIS-19",
+  "enunciado": "Duas barras, A de 1,00 m e B de 2,00 m, devem ter **sempre** a mesma diferença de comprimento. A razão \\(\\alpha_A/\\alpha_B\\) deve ser",
+  "alternativas": {
+   "A": "4",
+   "B": "2",
+   "C": "1",
+   "D": "3",
+   "E": "1/2"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(L_A\\alpha_A = L_B\\alpha_B\\).\n\n- **A:** Elevou ao **quadrado**.\n- **C:** Só com comprimentos **iguais**.\n- **D:** **Somou** os comprimentos.\n- **E:** **Inverteu** a relação.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0035",
+  "topico": "PEFIS-19",
+  "enunciado": "Um relógio de pêndulo metálico, no verão mais quente, tende a",
+  "alternativas": {
+   "A": "adiantar, pois o pêndulo fica mais longo.",
+   "B": "adiantar, pois o pêndulo fica mais curto.",
+   "C": "manter o ritmo, pois a temperatura não altera o pêndulo.",
+   "D": "atrasar, pois o pêndulo fica mais longo.",
+   "E": "atrasar, pois o pêndulo fica mais pesado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O período aumenta com o comprimento.\n\n- **A:** Pêndulo longo oscila mais **devagar**.\n- **B:** Ele **alonga** no calor.\n- **C:** **Altera** o comprimento.\n- **E:** O peso não muda, nem **influi**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0036",
+  "topico": "PEFIS-19",
+  "enunciado": "Uma esfera de aço tem raio de 5,000 cm, e um anel de latão tem raio interno de 4,995 cm, ambos a 20 °C. Com \\(\\alpha_{latão} = 2 \\times 10^{-5}\\) °C⁻¹, para a esfera (fria) passar, o anel deve chegar a, aproximadamente,",
+  "alternativas": {
+   "A": "50 °C.",
+   "B": "25 °C.",
+   "C": "70 °C.",
+   "D": "520 °C.",
+   "E": "120 °C."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\Delta T = \\tfrac{0{,}005}{4{,}995 \\cdot 2 \\times 10^{-5}} \\approx 50\\).\n\n- **A:** É a **variação**, e não a temperatura final.\n- **B:** Errou **uma** casa na variação.\n- **D:** Errou **uma** casa.\n- **E:** **Dobrou** a variação necessária.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0037",
+  "topico": "PEFIS-19",
+  "enunciado": "Um tanque de caminhão tem 20.000 L de combustível a 20 °C, com \\(\\gamma = 1 \\times 10^{-3}\\) °C⁻¹. A 35 °C, o volume do líquido será",
+  "alternativas": {
+   "A": "20.300 L.",
+   "B": "19.700 L.",
+   "C": "20.700 L.",
+   "D": "23.000 L.",
+   "E": "20.030 L."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(20.000 \\cdot 10^{-3} \\cdot 15 = 300\\).\n\n- **B:** Ele **dilata**.\n- **C:** Usou **35 °C** de variação.\n- **D:** Errou **uma** casa.\n- **E:** Errou **uma** casa.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0038",
+  "topico": "PEFIS-19",
+  "enunciado": "O gelo flutua na água, e canos podem estourar em regiões muito frias. Os dois fatos se explicam porque a água, ao congelar,",
+  "alternativas": {
+   "A": "mantém o volume e perde massa durante o processo.",
+   "B": "libera gases do interior do cano.",
+   "C": "aumenta de volume.",
+   "D": "diminui de volume e fica mais densa.",
+   "E": "aumenta de temperatura."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** As moléculas formam uma rede mais aberta.\n\n- **A:** A massa se **conserva**.\n- **B:** Não é a **causa**.\n- **D:** O gelo é **menos** denso.\n- **E:** Congela a **0 °C**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0039",
+  "topico": "PEFIS-19",
+  "enunciado": "Uma barra homogênea encolhe 0,06% quando resfriada em 40 °C. Seu coeficiente **volumétrico** é",
+  "alternativas": {
+   "A": "\\(1{,}5 \\times 10^{-5}\\) °C⁻¹.",
+   "B": "\\(3 \\times 10^{-5}\\) °C⁻¹.",
+   "C": "\\(4{,}5 \\times 10^{-3}\\) °C⁻¹.",
+   "D": "\\(5 \\times 10^{-6}\\) °C⁻¹.",
+   "E": "\\(4{,}5 \\times 10^{-5}\\) °C⁻¹."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\alpha = 6 \\times 10^{-4} \\div 40 = 1{,}5 \\times 10^{-5}\\).\n\n- **A:** É o **linear**.\n- **B:** É o **superficial**.\n- **C:** Não converteu a **porcentagem**.\n- **D:** **Dividiu** por 3.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-19-0040",
+  "topico": "PEFIS-19",
+  "enunciado": "Uma chapa quadrada de lado 1 m, com \\(\\alpha = 2 \\times 10^{-5}\\) °C⁻¹, é aquecida em 100 °C. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Cada lado aumenta 2 mm.\n\nII. A área aumenta cerca de 40 cm².\n\nIII. A massa da chapa aumenta.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(10^4 \\cdot 4 \\times 10^{-5} \\cdot 100 = 40\\). A massa **não** muda; a densidade diminui.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

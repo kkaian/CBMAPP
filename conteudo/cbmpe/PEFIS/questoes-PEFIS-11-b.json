@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEFIS-11-0013",
+  "topico": "PEFIS-11",
+  "enunciado": "A força que mantém a Lua em órbita da Terra é a",
+  "alternativas": {
+   "A": "de atrito.",
+   "B": "nuclear.",
+   "C": "magnética.",
+   "D": "elástica.",
+   "E": "gravitacional."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Atração entre as massas.\n\n- **A:** Não há **meio** que o cause.\n- **B:** Age dentro dos **núcleos**.\n- **C:** Não é a **responsável**.\n- **D:** Não há **mola** nem deformação.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0014",
+  "topico": "PEFIS-11",
+  "enunciado": "O modelo que coloca o Sol no centro do Sistema Solar é chamado de",
+  "alternativas": {
+   "A": "heliocêntrico.",
+   "B": "atômico.",
+   "C": "egocêntrico.",
+   "D": "galactocêntrico.",
+   "E": "geocêntrico."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Defendido por Copérnico.\n\n- **B:** Trata da **matéria**.\n- **C:** Não é termo da **astronomia**.\n- **D:** Toma o centro da **galáxia**.\n- **E:** Coloca a **Terra** no centro.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0015",
+  "topico": "PEFIS-11",
+  "enunciado": "O movimento da Terra em torno de si mesma, que causa os dias e as noites, é a",
+  "alternativas": {
+   "A": "translação.",
+   "B": "precessão.",
+   "C": "rotação.",
+   "D": "nutação.",
+   "E": "revolução lunar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Dura cerca de 24 horas.\n\n- **A:** É em torno do **Sol**, em um ano.\n- **B:** É o giro lento do **eixo**.\n- **D:** É pequena oscilação do **eixo**.\n- **E:** É da **Lua**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0016",
+  "topico": "PEFIS-11",
+  "enunciado": "O planeta mais próximo do Sol é",
+  "alternativas": {
+   "A": "Netuno.",
+   "B": "Mercúrio.",
+   "C": "Vênus.",
+   "D": "Marte.",
+   "E": "Terra."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Seguido de Vênus, Terra e Marte.\n\n- **A:** É o mais **distante**.\n- **C:** É o **segundo**.\n- **D:** É o **quarto**.\n- **E:** É o **terceiro**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0017",
+  "topico": "PEFIS-11",
+  "enunciado": "O Sol é classificado como",
+  "alternativas": {
+   "A": "estrela.",
+   "B": "planeta.",
+   "C": "galáxia.",
+   "D": "cometa.",
+   "E": "satélite."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Produz energia por fusão nuclear.\n\n- **B:** Planetas não têm **luz própria**.\n- **C:** É conjunto de **bilhões** de estrelas.\n- **D:** É corpo pequeno, de **gelo** e poeira.\n- **E:** Satélites orbitam **planetas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0018",
+  "topico": "PEFIS-11",
+  "enunciado": "Pela lei da gravitação universal, a força entre dois corpos é diretamente proporcional",
+  "alternativas": {
+   "A": "à distância entre eles.",
+   "B": "ao quadrado da distância.",
+   "C": "ao produto das massas.",
+   "D": "à soma das massas.",
+   "E": "à temperatura dos corpos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** E inversamente ao quadrado da distância.\n\n- **A:** É **inversa** ao quadrado.\n- **B:** A relação é **inversa**.\n- **D:** É o **produto**.\n- **E:** Ela **não** influi.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0019",
+  "topico": "PEFIS-11",
+  "enunciado": "A massa de um dos corpos dobra, e a distância entre eles também dobra. A força gravitacional",
+  "alternativas": {
+   "A": "não muda.",
+   "B": "dobra.",
+   "C": "quadruplica.",
+   "D": "cai a um quarto.",
+   "E": "cai à metade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{2}{2^2}\\).\n\n- **A:** A distância está ao **quadrado**.\n- **B:** Esqueceu a **distância**.\n- **C:** **Multiplicou** os efeitos.\n- **D:** Esqueceu a **massa**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0020",
+  "topico": "PEFIS-11",
+  "enunciado": "De acordo com a segunda lei de Kepler, a linha que une o planeta ao Sol",
+  "alternativas": {
+   "A": "varre distâncias iguais em tempos iguais.",
+   "B": "varre áreas iguais em tempos iguais.",
+   "C": "gira com velocidade angular constante.",
+   "D": "tem sempre o mesmo comprimento.",
+   "E": "aponta sempre para a mesma estrela."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Por isso, a velocidade varia.\n\n- **A:** São **áreas**.\n- **C:** Ela **varia**.\n- **D:** A órbita é **elíptica**.\n- **E:** A direção **muda**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0021",
+  "topico": "PEFIS-11",
+  "enunciado": "Um planeta A está a 1 unidade do Sol e tem período de 1 ano. Outro, B, está a 9 unidades. O período de B é",
+  "alternativas": {
+   "A": "81 anos.",
+   "B": "3 anos.",
+   "C": "27 anos.",
+   "D": "729 anos.",
+   "E": "9 anos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(T^2 = 9^3 = 729\\).\n\n- **A:** Usou só o **quadrado** da distância.\n- **B:** Usou só a **raiz**.\n- **D:** Esqueceu a **raiz**.\n- **E:** Tratou como proporção **direta**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0022",
+  "topico": "PEFIS-11",
+  "enunciado": "Em um eclipse **solar**, a ordem dos astros é",
+  "alternativas": {
+   "A": "Sol, Terra, Lua.",
+   "B": "Sol, Lua, Terra.",
+   "C": "Lua, Sol, Terra.",
+   "D": "Terra, Lua e Sol em triângulo.",
+   "E": "Terra, Sol, Lua."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A Lua encobre o Sol; ocorre na lua nova.\n\n- **A:** É o eclipse **lunar**.\n- **C:** O Sol **não** fica entre elas.\n- **D:** É preciso **alinhamento**.\n- **E:** O Sol **não** fica entre elas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0023",
+  "topico": "PEFIS-11",
+  "enunciado": "Um planeta tem a mesma massa da Terra e **metade** do raio. A gravidade em sua superfície é",
+  "alternativas": {
+   "A": "igual à da Terra.",
+   "B": "metade da terrestre.",
+   "C": "duas vezes maior.",
+   "D": "quatro vezes maior.",
+   "E": "quatro vezes menor."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(g \\propto M/R^2\\).\n\n- **A:** O **raio** é diferente.\n- **B:** O raio menor **aumenta** g.\n- **C:** O raio entra ao **quadrado**.\n- **E:** A relação é **inversa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0024",
+  "topico": "PEFIS-11",
+  "enunciado": "Um objeto pesa 720 N na superfície da Terra. A uma altura igual ao **raio** da Terra, pesará",
+  "alternativas": {
+   "A": "720 N.",
+   "B": "360 N.",
+   "C": "240 N.",
+   "D": "0 N.",
+   "E": "180 N."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Distância ao centro dobra: um quarto.\n\n- **A:** O peso **diminui** com a altura.\n- **B:** Tratou como **metade**.\n- **C:** Dividiu por **3**.\n- **D:** A gravidade **não** some.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0025",
+  "topico": "PEFIS-11",
+  "enunciado": "Um satélite **geoestacionário** é aquele que",
+  "alternativas": {
+   "A": "fica sobre o mesmo ponto do equador.",
+   "B": "não sofre atração da Terra.",
+   "C": "passa sobre os polos.",
+   "D": "completa uma volta em 90 minutos.",
+   "E": "está parado no espaço, sem orbitar a Terra."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Tem período de 24 h, no sentido da rotação da Terra.\n\n- **B:** É ela que o **mantém**.\n- **C:** Isso é órbita **polar**.\n- **D:** Isso é de órbita **baixa**.\n- **E:** Ele **orbita**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0026",
+  "topico": "PEFIS-11",
+  "enunciado": "A respeito da gravidade na superfície da Terra, é correto afirmar que ela é",
+  "alternativas": {
+   "A": "rigorosamente igual em todos os pontos do planeta.",
+   "B": "causada pela atmosfera.",
+   "C": "maior quanto maior a altitude.",
+   "D": "um pouco maior nos polos que no equador.",
+   "E": "nula no alto das montanhas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O raio polar é menor, e a rotação reduz o peso aparente no equador.\n\n- **A:** Há pequenas **variações**.\n- **B:** É causada pela **massa** da Terra.\n- **C:** Ela **diminui**.\n- **E:** É só um pouco **menor**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0027",
+  "topico": "PEFIS-11",
+  "enunciado": "A teoria do *Big Bang* afirma que o universo",
+  "alternativas": {
+   "A": "surgiu da explosão do Sol.",
+   "B": "sempre teve o mesmo tamanho e a mesma temperatura.",
+   "C": "teve origem em estado muito denso e quente e se expande.",
+   "D": "tem a Terra em seu centro.",
+   "E": "está em contração desde o início."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A radiação cósmica de fundo é uma das evidências.\n\n- **A:** O Sol é muito mais **jovem**.\n- **B:** Ele **evolui**.\n- **D:** Não há **centro** privilegiado.\n- **E:** Está em **expansão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0028",
+  "topico": "PEFIS-11",
+  "enunciado": "O verão no Hemisfério Sul ocorre quando",
+  "alternativas": {
+   "A": "a Terra gira mais devagar.",
+   "B": "esse hemisfério recebe os raios solares mais diretos.",
+   "C": "a Terra está mais longe do Sol do que nos outros meses.",
+   "D": "o Hemisfério Norte também está no verão.",
+   "E": "a Lua bloqueia parte do calor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Pela inclinação do eixo; em dezembro, inicia-se o verão.\n\n- **A:** A rotação é **constante**.\n- **C:** A distância **não** define as estações.\n- **D:** As estações são **opostas**.\n- **E:** Não há **relação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0029",
+  "topico": "PEFIS-11",
+  "enunciado": "Um satélite de órbita circular tem velocidade \\(v\\) à distância \\(r\\) do centro da Terra. À distância \\(4r\\), a velocidade orbital é",
+  "alternativas": {
+   "A": "\\(v\\)",
+   "B": "\\(2v\\)",
+   "C": "\\(v/4\\)",
+   "D": "\\(v/16\\)",
+   "E": "\\(v/2\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(v = \\sqrt{GM/r}\\).\n\n- **A:** **Depende** da distância.\n- **B:** Mais longe, é mais **lento**.\n- **C:** Esqueceu a **raiz**.\n- **D:** Elevou ao **quadrado**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0030",
+  "topico": "PEFIS-11",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O Sol ocupa um dos focos da órbita elíptica dos planetas.\n\n( ) A força da Terra sobre a Lua é maior que a da Lua sobre a Terra.\n\n( ) A Via Láctea é a galáxia em que está o Sistema Solar.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – V – F.",
+   "D": "V – F – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ação e reação: as forças têm o **mesmo** módulo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0031",
+  "topico": "PEFIS-11",
+  "enunciado": "A fase da Lua em que a face voltada para a Terra está toda iluminada é a",
+  "alternativas": {
+   "A": "cheia.",
+   "B": "crescente.",
+   "C": "minguante.",
+   "D": "nova.",
+   "E": "eclipsada."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Terra entre o Sol e a Lua, sem alinhamento exato.\n\n- **B:** Vemos **parte** iluminada.\n- **C:** Vemos **parte** iluminada.\n- **D:** A face voltada para nós está **escura**.\n- **E:** Não é **fase**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0032",
+  "topico": "PEFIS-11",
+  "enunciado": "Dois corpos de 100 kg estão a 1 m. Com \\(G = 6{,}7 \\times 10^{-11}\\) N·m²/kg², a força gravitacional entre eles é",
+  "alternativas": {
+   "A": "\\(6{,}7 \\times 10^{-15}\\) N.",
+   "B": "\\(6{,}7 \\times 10^{-9}\\) N.",
+   "C": "\\(6{,}7 \\times 10^{-7}\\) N.",
+   "D": "1.000 N.",
+   "E": "\\(6{,}7 \\times 10^{-11}\\) N."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(G \\cdot 10^4\\).\n\n- **A:** Errou o **sinal** do expoente.\n- **B:** Usou só **uma** das massas.\n- **D:** É o **peso** de um deles.\n- **E:** Esqueceu as **massas**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0033",
+  "topico": "PEFIS-11",
+  "enunciado": "Um planeta tem 8 vezes a massa da Terra e o dobro do raio. Uma pessoa que pesa 600 N na Terra pesaria, lá,",
+  "alternativas": {
+   "A": "600 N.",
+   "B": "4.800 N.",
+   "C": "300 N.",
+   "D": "2.400 N.",
+   "E": "1.200 N."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(8/2^2 = 2\\).\n\n- **A:** Elevou o raio ao **cubo**.\n- **B:** Esqueceu o **raio**.\n- **C:** **Inverteu** a razão.\n- **D:** Não elevou o raio ao **quadrado**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0034",
+  "topico": "PEFIS-11",
+  "enunciado": "Uma estrela está a 4 anos-luz. Com a luz a \\(3 \\times 10^8\\) m/s e 1 ano com \\(3{,}2 \\times 10^7\\) s, a distância é de, aproximadamente,",
+  "alternativas": {
+   "A": "\\(3{,}8 \\times 10^{13}\\) m.",
+   "B": "\\(3{,}8 \\times 10^{16}\\) m.",
+   "C": "\\(2{,}4 \\times 10^{15}\\) m.",
+   "D": "\\(1{,}2 \\times 10^9\\) m.",
+   "E": "\\(9{,}6 \\times 10^{15}\\) m."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(4 \\cdot 9{,}6 \\times 10^{15}\\).\n\n- **A:** Seria o valor em **quilômetros**.\n- **C:** **Dividiu** por 4.\n- **D:** Usou 4 **segundos**.\n- **E:** É **um** ano-luz.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0035",
+  "topico": "PEFIS-11",
+  "enunciado": "Um cometa em órbita muito alongada passa perto do Sol. Do afélio ao periélio, ocorre",
+  "alternativas": {
+   "A": "redução da energia cinética e aumento da potencial.",
+   "B": "aumento da energia mecânica total do cometa.",
+   "C": "velocidade constante.",
+   "D": "aumento da energia cinética e redução da potencial.",
+   "E": "redução da força gravitacional."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A energia mecânica total se conserva.\n\n- **A:** É o que ocorre na **volta**.\n- **B:** Ela se **conserva**.\n- **C:** Ela **varia**.\n- **E:** Ela **aumenta** ao se aproximar.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0036",
+  "topico": "PEFIS-11",
+  "enunciado": "A Terra leva 365 dias para dar a volta no Sol. Se um planeta tem órbita de raio médio 4 vezes maior, seu ano dura",
+  "alternativas": {
+   "A": "8 anos terrestres.",
+   "B": "4 anos terrestres.",
+   "C": "2 anos terrestres.",
+   "D": "16 anos terrestres.",
+   "E": "64 anos terrestres."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\sqrt{4^3}\\).\n\n- **B:** Tratou como proporção **direta**.\n- **C:** Usou só a **raiz** de 4.\n- **D:** Usou só o **quadrado**.\n- **E:** Esqueceu a **raiz**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0037",
+  "topico": "PEFIS-11",
+  "enunciado": "A luz de galáxias distantes chega à Terra com desvio para o **vermelho**. A interpretação aceita é que elas",
+  "alternativas": {
+   "A": "são feitas de gás vermelho.",
+   "B": "se afastam de nós.",
+   "C": "são todas mais frias que o Sol.",
+   "D": "se aproximam de nós.",
+   "E": "estão paradas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O comprimento de onda aumenta com a expansão do espaço.\n\n- **A:** Não se trata da **cor** do material.\n- **C:** O desvio não mede **temperatura** diretamente.\n- **D:** O desvio seria para o **azul**.\n- **E:** Não haveria **desvio**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0038",
+  "topico": "PEFIS-11",
+  "enunciado": "Entre a Terra e a Lua, a massa da Terra é 81 vezes maior. O ponto em que as atrações se equilibram fica a uma distância da Terra igual a",
+  "alternativas": {
+   "A": "\\(\\tfrac{81}{82}\\) da distância total.",
+   "B": "\\(\\tfrac12\\) da distância total.",
+   "C": "\\(\\tfrac{8}{9}\\) da distância total.",
+   "D": "\\(\\tfrac{9}{10}\\) da distância total.",
+   "E": "\\(\\tfrac{1}{10}\\) da distância total."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{81}{x^2} = \\tfrac{1}{(d - x)^2}\\), \\(x = 9(d - x)\\).\n\n- **A:** Esqueceu a **raiz**.\n- **B:** Só com massas **iguais**.\n- **C:** Errou a **soma** das partes.\n- **E:** É a distância até a **Lua**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0039",
+  "topico": "PEFIS-11",
+  "enunciado": "Uma pessoa afirma que na Estação Espacial \"não há gravidade\". A correção é que, a 400 km de altura,",
+  "alternativas": {
+   "A": "a gravidade é um pouco menor, e a estação está em queda contínua.",
+   "B": "a gravidade é zero, mas o ar sustenta a estação e os seus tripulantes.",
+   "C": "os motores ligados compensam o peso.",
+   "D": "a Lua anula a atração da Terra.",
+   "E": "a gravidade é maior que na superfície."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Por isso há sensação de falta de peso.\n\n- **B:** Praticamente **não** há ar.\n- **C:** Ela orbita com motores **desligados**.\n- **D:** O efeito da Lua é **mínimo**.\n- **E:** Ela é cerca de 10% **menor**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-11-0040",
+  "topico": "PEFIS-11",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A constante \\(G\\) tem o mesmo valor em qualquer planeta.\n\nII. O valor de \\(g\\) é o mesmo em qualquer planeta.\n\nIII. As marés dependem da atração da Lua e do Sol.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(G\\) é constante **universal**. \\(g\\) depende da massa e do raio do astro.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

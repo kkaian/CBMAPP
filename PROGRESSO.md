@@ -747,6 +747,7 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Física do CBMPE na meta: 840 questões, 40 em cada um dos 21 tópicos.** Lote b com 588 (126 fáceis, 273 médias, 189 difíceis), contas conferidas por script. Cerca de metade respondida na tela, sem erro; os 21 tópicos abrem 40 itens.
 - **23/12** — **Informática do CBMPE na meta: 440 questões, 40 em cada um dos 11 tópicos.** Lote b com 308 (66 fáceis, 143 médias, 99 difíceis). 438 das 440 respondidas na tela, sem erro.
 - **23/12** — **Raciocínio Lógico do CBMPE na meta: 280 questões, 40 em cada um dos 7 tópicos.** Lote b com 196; equivalências, negações e argumentos conferidos por tabela-verdade em script, contagem e probabilidade por enumeração. Testado na tela.
 - **23/12** — **Matemática do CBMPE na meta: 800 questões, 40 em cada um dos 20 tópicos.** Lote b com 560 (120 fáceis, 260 médias, 180 difíceis), cada conta conferida por script. `metaPorTopico` passou a 40 em todas as matérias, menos Redação, por decisão do usuário (povoar disciplina a disciplina e publicar cada uma ao fechar). Testado na tela: os 20 tópicos abrem 40 itens e 400 questões respondidas sem erro.

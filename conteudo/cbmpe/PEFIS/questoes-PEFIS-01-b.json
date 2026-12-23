@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEFIS-01-0013",
+  "topico": "PEFIS-01",
+  "enunciado": "A unidade de força no Sistema Internacional é o",
+  "alternativas": {
+   "A": "quilograma.",
+   "B": "watt.",
+   "C": "joule.",
+   "D": "pascal.",
+   "E": "newton."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Símbolo N.\n\n- **A:** É de **massa**.\n- **B:** É de **potência**.\n- **C:** É de **energia**.\n- **D:** É de **pressão**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0014",
+  "topico": "PEFIS-01",
+  "enunciado": "Assinale a alternativa que traz apenas unidades **de base** do SI.",
+  "alternativas": {
+   "A": "Metro, newton e segundo.",
+   "B": "Metro, segundo e quilograma.",
+   "C": "Litro, grama e hora.",
+   "D": "Quilograma, joule e metro.",
+   "E": "Segundo, watt e ampere."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Três das sete unidades de base.\n\n- **A:** O newton é **derivado**.\n- **C:** Nenhuma é unidade de **base**.\n- **D:** O joule é **derivado**.\n- **E:** O watt é **derivado**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0015",
+  "topico": "PEFIS-01",
+  "enunciado": "A distância de 0,45 km corresponde, em metros, a",
+  "alternativas": {
+   "A": "\\(4{,}5 \\times 10^4\\)",
+   "B": "\\(4{,}5 \\times 10^{-2}\\)",
+   "C": "\\(4{,}5 \\times 10^3\\)",
+   "D": "\\(4{,}5 \\times 10^2\\)",
+   "E": "\\(45 \\times 10^2\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 450 m.\n\n- **A:** São **45.000** m.\n- **B:** **Dividiu** por 10.\n- **C:** São **4.500** m.\n- **E:** São **4.500** m.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0016",
+  "topico": "PEFIS-01",
+  "enunciado": "São grandezas **escalares**:",
+  "alternativas": {
+   "A": "massa, tempo e temperatura.",
+   "B": "velocidade, tempo e energia.",
+   "C": "deslocamento, calor e tempo.",
+   "D": "aceleração, volume e massa.",
+   "E": "massa, força e tempo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Bastam o número e a unidade.\n\n- **B:** A **velocidade** é vetorial.\n- **C:** O **deslocamento** é vetorial.\n- **D:** A **aceleração** é vetorial.\n- **E:** A **força** é vetorial.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0017",
+  "topico": "PEFIS-01",
+  "enunciado": "O prefixo **mili** (m) significa",
+  "alternativas": {
+   "A": "\\(10^{6}\\)",
+   "B": "\\(10^{-2}\\)",
+   "C": "\\(10^{3}\\)",
+   "D": "\\(10^{-6}\\)",
+   "E": "\\(10^{-3}\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Um milésimo.\n\n- **A:** É o prefixo **mega**.\n- **B:** É o prefixo **centi**.\n- **C:** É o prefixo **quilo**.\n- **D:** É o prefixo **micro**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0018",
+  "topico": "PEFIS-01",
+  "enunciado": "O tempo de 2,5 minutos, no SI, vale",
+  "alternativas": {
+   "A": "125 s.",
+   "B": "250 s.",
+   "C": "170 s.",
+   "D": "150 s.",
+   "E": "25 s."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(2{,}5 \\times 60\\).\n\n- **A:** Leu como **2 min 5 s**.\n- **B:** Usou minuto de **100** segundos.\n- **C:** Leu como 2 min **50 s**.\n- **E:** Errou a **conversão**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0019",
+  "topico": "PEFIS-01",
+  "enunciado": "Uma força tem módulo de 3,2 kN. Em newtons e em notação científica, é",
+  "alternativas": {
+   "A": "\\(3{,}2 \\times 10^3\\) N",
+   "B": "\\(3{,}2 \\times 10^{-3}\\) N",
+   "C": "\\(3{,}2 \\times 10^6\\) N",
+   "D": "\\(3{,}2 \\times 10^2\\) N",
+   "E": "\\(32 \\times 10^3\\) N"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** quilo = \\(10^3\\).\n\n- **B:** **Dividiu** por mil.\n- **C:** Usou o prefixo **mega**.\n- **D:** **Dez** vezes menor.\n- **E:** **Dez** vezes maior.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0020",
+  "topico": "PEFIS-01",
+  "enunciado": "O produto \\((2{,}5 \\times 10^{-4}) \\cdot (4 \\times 10^{7})\\) é",
+  "alternativas": {
+   "A": "\\(1 \\times 10^{11}\\)",
+   "B": "\\(1 \\times 10^{4}\\)",
+   "C": "\\(1 \\times 10^{-28}\\)",
+   "D": "\\(1 \\times 10^{3}\\)",
+   "E": "\\(6{,}5 \\times 10^{3}\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(10 \\times 10^{3}\\).\n\n- **A:** **Subtraiu** o expoente negativo.\n- **C:** **Multiplicou** os expoentes.\n- **D:** Esqueceu que \\(2{,}5 \\times 4 = \\mathbf{10}\\).\n- **E:** **Somou** os coeficientes.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0021",
+  "topico": "PEFIS-01",
+  "enunciado": "O watt (W), unidade de potência, equivale a",
+  "alternativas": {
+   "A": "joule vezes segundo.",
+   "B": "newton por metro.",
+   "C": "quilograma por segundo.",
+   "D": "newton por segundo.",
+   "E": "joule por segundo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Energia por tempo.\n\n- **A:** **Multiplicou** em vez de dividir.\n- **B:** É unidade de **constante elástica**.\n- **C:** É **vazão** de massa.\n- **D:** Não é unidade de **potência**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0022",
+  "topico": "PEFIS-01",
+  "enunciado": "Uma torneira vaza 0,2 mL por segundo. A ordem de grandeza do volume perdido em um dia, em mL, é",
+  "alternativas": {
+   "A": "\\(10^3\\)",
+   "B": "\\(10^2\\)",
+   "C": "\\(10^6\\)",
+   "D": "\\(10^4\\)",
+   "E": "\\(10^5\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(0{,}2 \\times 86.400 = 17.280 = 1{,}7 \\times 10^4\\).\n\n- **A:** Errou a **quantidade** de segundos.\n- **B:** Usou uma **hora**, aproximadamente.\n- **C:** Esqueceu o fator **0,2** e arredondou.\n- **E:** O coeficiente 1,7 é **menor** que \\(\\sqrt{10}\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0023",
+  "topico": "PEFIS-01",
+  "enunciado": "A velocidade de 108 km/h, no SI, é",
+  "alternativas": {
+   "A": "30 m/s.",
+   "B": "108 m/s.",
+   "C": "10,8 m/s.",
+   "D": "388,8 m/s.",
+   "E": "1,8 m/s."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(108 \\div 3{,}6\\).\n\n- **B:** Só trocou a **unidade**.\n- **C:** Dividiu por **10**.\n- **D:** **Multiplicou** por 3,6.\n- **E:** Dividiu por **60**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0024",
+  "topico": "PEFIS-01",
+  "enunciado": "A massa de uma partícula é \\(8 \\times 10^{-4}\\) g. No SI, ela vale",
+  "alternativas": {
+   "A": "\\(8 \\times 10^{-4}\\) kg.",
+   "B": "\\(8 \\times 10^{-7}\\) kg.",
+   "C": "\\(8 \\times 10^{-12}\\) kg.",
+   "D": "\\(8 \\times 10^{-10}\\) kg.",
+   "E": "\\(8 \\times 10^{-1}\\) kg."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Dividir por \\(10^3\\).\n\n- **A:** Não **converteu**.\n- **C:** **Multiplicou** os expoentes.\n- **D:** Usou \\(10^{-\\mathbf{6}}\\).\n- **E:** **Multiplicou** por \\(10^3\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0025",
+  "topico": "PEFIS-01",
+  "enunciado": "A pressão pode ser expressa, em unidades de base do SI, por",
+  "alternativas": {
+   "A": "kg/m³.",
+   "B": "kg·m²/s³.",
+   "C": "kg/(m·s²).",
+   "D": "kg·m/s².",
+   "E": "kg·m²/s²."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** N/m² = (kg·m/s²)/m².\n\n- **A:** É a unidade de **densidade**.\n- **B:** É a unidade de **potência**.\n- **D:** É a unidade de **força**.\n- **E:** É a unidade de **energia**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0026",
+  "topico": "PEFIS-01",
+  "enunciado": "Uma mancha circular de óleo tem raio de \\(2 \\times 10^2\\) m e espessura de \\(1 \\times 10^{-3}\\) m. Com \\(\\pi = 3\\), o volume de óleo é",
+  "alternativas": {
+   "A": "1,2 m³.",
+   "B": "0,6 m³.",
+   "C": "120 m³.",
+   "D": "240 m³.",
+   "E": "480 m³."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(3 \\times 4 \\times 10^4 \\times 10^{-3}\\).\n\n- **A:** Errou **duas** casas.\n- **B:** Não elevou o raio ao **quadrado**.\n- **D:** Usou \\(2\\pi\\) no lugar de \\(\\pi\\).\n- **E:** Usou o **diâmetro** como raio.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0027",
+  "topico": "PEFIS-01",
+  "enunciado": "Entre \\(3 \\times 10^{-5}\\), \\(9 \\times 10^{-6}\\), \\(2 \\times 10^{-4}\\) e \\(5 \\times 10^{-5}\\), o **menor** número é",
+  "alternativas": {
+   "A": "\\(9 \\times 10^{-6}\\)",
+   "B": "dois deles são iguais",
+   "C": "\\(5 \\times 10^{-5}\\)",
+   "D": "\\(2 \\times 10^{-4}\\)",
+   "E": "\\(3 \\times 10^{-5}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O menor expoente decide.\n\n- **B:** Todos são **diferentes**.\n- **C:** É **maior** que \\(3 \\times 10^{-5}\\).\n- **D:** É o **maior**: olhou só o coeficiente.\n- **E:** Comparou só os menores **coeficientes** de mesmo expoente.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0028",
+  "topico": "PEFIS-01",
+  "enunciado": "Ao medir uma mangueira com fita graduada em milímetros, obteve-se 15,236 m. Sobre essa medida, é correto afirmar que",
+  "alternativas": {
+   "A": "equivale a 1.523,6 mm.",
+   "B": "não tem nenhuma incerteza.",
+   "C": "tem três algarismos significativos.",
+   "D": "tem cinco algarismos significativos.",
+   "E": "está expressa em unidade fora do SI, pois usa metro."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Todos os algarismos contam.\n\n- **A:** São **15.236** mm.\n- **B:** **Toda** medida tem incerteza.\n- **C:** Contou só os depois da **vírgula**.\n- **E:** O metro é unidade **de base**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0029",
+  "topico": "PEFIS-01",
+  "enunciado": "A área de 250 cm² corresponde, no SI, a",
+  "alternativas": {
+   "A": "\\(2{,}5 \\times 10^{-4}\\) m²",
+   "B": "\\(2{,}5 \\times 10^{-1}\\) m²",
+   "C": "\\(2{,}5 \\times 10^{6}\\) m²",
+   "D": "2,5 m²",
+   "E": "\\(2{,}5 \\times 10^{-2}\\) m²"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 1 m² = \\(10^4\\) cm².\n\n- **A:** Dividiu por \\(10^{\\mathbf6}\\).\n- **B:** Dividiu por **1.000**.\n- **C:** **Multiplicou**.\n- **D:** Dividiu por **100**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0030",
+  "topico": "PEFIS-01",
+  "enunciado": "Relacione as grandezas às unidades do SI e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Pressão\n\n2. Energia\n\n3. Carga elétrica\n\n( ) coulomb\n\n( ) pascal\n\n( ) joule",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 3 – 1.",
+   "C": "3 – 1 – 2.",
+   "D": "3 – 2 – 1.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** C, Pa e J são unidades **derivadas**. O coulomb equivale a ampere vezes segundo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0031",
+  "topico": "PEFIS-01",
+  "enunciado": "O kelvin (K), o mol e a candela (cd) são unidades, respectivamente, de",
+  "alternativas": {
+   "A": "pressão, quantidade de matéria e carga.",
+   "B": "temperatura, quantidade de matéria e intensidade luminosa.",
+   "C": "energia, volume e iluminação em lux.",
+   "D": "temperatura, massa e potência.",
+   "E": "calor, massa molecular e intensidade de corrente elétrica."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Três das sete unidades de base.\n\n- **A:** Kelvin é de **temperatura**.\n- **C:** Lux é unidade **derivada**.\n- **D:** Mol não é **massa**.\n- **E:** Calor é em **joule**; corrente, em ampere.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0032",
+  "topico": "PEFIS-01",
+  "enunciado": "A luz percorre \\(3 \\times 10^8\\) m por segundo. O tempo que ela leva do Sol à Terra, separados por \\(1{,}5 \\times 10^{11}\\) m, é",
+  "alternativas": {
+   "A": "500 s.",
+   "B": "5.000 s.",
+   "C": "200 s.",
+   "D": "50 s.",
+   "E": "0,002 s."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(1{,}5 \\times 10^{11} \\div 3 \\times 10^8\\).\n\n- **B:** Errou **uma** casa.\n- **C:** **Inverteu** 1,5 e 3.\n- **D:** Errou **uma** casa.\n- **E:** **Inverteu** a divisão.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0033",
+  "topico": "PEFIS-01",
+  "enunciado": "Na equação \\(F = k \\cdot v^2\\), em que \\(F\\) é força e \\(v\\), velocidade, a unidade de \\(k\\) no SI é",
+  "alternativas": {
+   "A": "adimensional.",
+   "B": "kg·m.",
+   "C": "kg/m.",
+   "D": "N·s.",
+   "E": "kg/s."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\((\\text{kg·m/s}^2) \\div (\\text{m}^2/\\text{s}^2)\\).\n\n- **A:** As unidades **não** se cancelam.\n- **B:** **Multiplicou** por m².\n- **D:** É unidade de **impulso**.\n- **E:** Seria para \\(F = k \\cdot v\\).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0034",
+  "topico": "PEFIS-01",
+  "enunciado": "Um cubo de gelo tem aresta de 20 cm. Com densidade de \\(9 \\times 10^2\\) kg/m³, sua massa é",
+  "alternativas": {
+   "A": "36 kg.",
+   "B": "7,2 kg.",
+   "C": "72 kg.",
+   "D": "18 kg.",
+   "E": "0,72 kg."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Volume: \\(8 \\times 10^{-3}\\) m³.\n\n- **A:** Usou a área de uma **face** (0,04 m²).\n- **C:** Errou **uma** casa.\n- **D:** Usou a aresta de 20 cm no lugar do **volume**.\n- **E:** Errou **uma** casa.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0035",
+  "topico": "PEFIS-01",
+  "enunciado": "O consumo de energia de uma casa é de 200 kWh por mês. Em joules, isso equivale a",
+  "alternativas": {
+   "A": "\\(7{,}2 \\times 10^{11}\\)",
+   "B": "\\(1{,}2 \\times 10^7\\)",
+   "C": "\\(2 \\times 10^5\\)",
+   "D": "\\(7{,}2 \\times 10^5\\)",
+   "E": "\\(7{,}2 \\times 10^8\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(2 \\times 10^5 \\times 3{,}6 \\times 10^3\\).\n\n- **A:** Usou **mega** no lugar de quilo.\n- **B:** Usou **60** segundos por hora.\n- **C:** Não converteu a **hora**.\n- **D:** Esqueceu o prefixo **quilo**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0036",
+  "topico": "PEFIS-01",
+  "enunciado": "Um coração bate, em média, 70 vezes por minuto. A ordem de grandeza do número de batimentos em 70 anos é",
+  "alternativas": {
+   "A": "\\(10^7\\)",
+   "B": "\\(10^{12}\\)",
+   "C": "\\(10^6\\)",
+   "D": "\\(10^9\\)",
+   "E": "\\(10^{10}\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(70 \\times 525.600 \\times 70 \\approx 2{,}6 \\times 10^9\\).\n\n- **A:** É a de **um** ano: \\(3{,}7 \\times 10^7\\).\n- **B:** Errou os **expoentes**.\n- **C:** Contou só alguns **dias**.\n- **E:** 2,6 é **menor** que \\(\\sqrt{10}\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0037",
+  "topico": "PEFIS-01",
+  "enunciado": "O valor de \\(\\dfrac{\\sqrt{1{,}6 \\times 10^{-7}}}{2 \\times 10^{3}}\\) é",
+  "alternativas": {
+   "A": "\\(2 \\times 10^{-10}\\)",
+   "B": "\\(8 \\times 10^{-1}\\)",
+   "C": "\\(2 \\times 10^{-1}\\)",
+   "D": "\\(8 \\times 10^{-7}\\)",
+   "E": "\\(2 \\times 10^{-7}\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\sqrt{16 \\times 10^{-8}} = 4 \\times 10^{-4}\\).\n\n- **A:** Não dividiu o **expoente** por 2.\n- **B:** **Multiplicou** por 2.\n- **C:** **Somou** os expoentes em vez de subtrair.\n- **D:** Usou \\(16 \\times 10^{\\mathbf{-8}}\\) sem tirar a **raiz** do 16.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0038",
+  "topico": "PEFIS-01",
+  "enunciado": "Uma pessoa afirma que o período de um pêndulo é \\(T = 2\\pi\\sqrt{\\tfrac{g}{L}}\\). A análise dimensional mostra que a equação está",
+  "alternativas": {
+   "A": "errada, pois não pode haver raiz em equação física.",
+   "B": "errada, pois o segundo membro resulta em 1/s.",
+   "C": "errada, pois falta a massa do corpo suspenso.",
+   "D": "correta, pois o segundo membro resulta em segundos.",
+   "E": "correta, pois \\(2\\pi\\) tem unidade de tempo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O correto é \\(\\sqrt{L/g}\\), que dá segundos.\n\n- **A:** **Pode** haver.\n- **C:** A massa **não** entra na fórmula.\n- **D:** \\(\\tfrac{\\text{m/s}^2}{\\text{m}} = \\tfrac{1}{\\text{s}^2}\\): a raiz dá **1/s**.\n- **E:** É número **puro**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0039",
+  "topico": "PEFIS-01",
+  "enunciado": "Uma fibra tem diâmetro de \\(50\\,\\mu\\)m. Colocadas lado a lado, as fibras que cabem em 1 cm são",
+  "alternativas": {
+   "A": "2.000",
+   "B": "20",
+   "C": "200",
+   "D": "50",
+   "E": "500"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(10^{-2} \\div 5 \\times 10^{-5}\\).\n\n- **A:** Usou **10** cm.\n- **B:** Errou **uma** casa.\n- **D:** Usou diâmetro de **200** \\(\\mu\\)m.\n- **E:** **Inverteu** parte da conta.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0040",
+  "topico": "PEFIS-01",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. N·m e J têm a mesma dimensão.\n\nII. \\(5 \\times 10^3 + 5 \\times 10^2 = 5{,}5 \\times 10^3\\).\n\nIII. 1 hectopascal equivale a 1.000 Pa.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Trabalho é força vezes distância. \\(5.000 + 500 = 5.500\\). Hecto é \\(10^2\\): **100 Pa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

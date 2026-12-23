@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEFIS-15-0013",
+  "topico": "PEFIS-15",
+  "enunciado": "O fenômeno em que a luz volta ao meio de origem ao atingir uma superfície é a",
+  "alternativas": {
+   "A": "reflexão.",
+   "B": "absorção.",
+   "C": "difração.",
+   "D": "dispersão.",
+   "E": "refração."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Base dos espelhos.\n\n- **B:** A energia fica no **material**.\n- **C:** A onda **contorna** obstáculos.\n- **D:** A luz se **separa** em cores.\n- **E:** A luz **muda** de meio.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0014",
+  "topico": "PEFIS-15",
+  "enunciado": "Um raio de luz atinge um espelho plano com ângulo de incidência de 35°. O ângulo de reflexão é",
+  "alternativas": {
+   "A": "55°",
+   "B": "90°",
+   "C": "70°",
+   "D": "35°",
+   "E": "145°"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** São iguais, medidos em relação à normal.\n\n- **A:** É o ângulo com o **espelho**.\n- **B:** Só na direção do **espelho**.\n- **C:** É o ângulo **entre** os raios.\n- **E:** É o **suplementar**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0015",
+  "topico": "PEFIS-15",
+  "enunciado": "A imagem formada por um espelho **plano** é",
+  "alternativas": {
+   "A": "real, invertida e menor.",
+   "B": "virtual, direita e do mesmo tamanho.",
+   "C": "real, direita e maior que o objeto.",
+   "D": "virtual, invertida e do mesmo tamanho.",
+   "E": "virtual, direita e menor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Simétrica ao objeto.\n\n- **A:** Isso é de espelho **côncavo**, em certas posições.\n- **C:** Imagem real é **invertida**.\n- **D:** Ela é **direita**.\n- **E:** Isso é de espelho **convexo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0016",
+  "topico": "PEFIS-15",
+  "enunciado": "A mudança de velocidade da luz ao passar do ar para o vidro chama-se",
+  "alternativas": {
+   "A": "polarização.",
+   "B": "ressonância.",
+   "C": "reflexão.",
+   "D": "interferência.",
+   "E": "refração."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Pode vir com desvio da direção.\n\n- **A:** Trata da **direção** de vibração.\n- **B:** Trata de **vibração** forçada.\n- **C:** A luz **não** muda de meio.\n- **D:** Trata da **soma** de ondas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0017",
+  "topico": "PEFIS-15",
+  "enunciado": "A lente que **converge** raios paralelos no ar é, em geral,",
+  "alternativas": {
+   "A": "mais espessa no centro que nas bordas.",
+   "B": "plana dos dois lados.",
+   "C": "mais fina no centro que nas bordas.",
+   "D": "feita de espelho.",
+   "E": "opaca."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Como a lupa.\n\n- **B:** Não **converge**.\n- **C:** Essa é **divergente**.\n- **D:** Lente usa **refração**.\n- **E:** Não deixa a luz **passar**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0018",
+  "topico": "PEFIS-15",
+  "enunciado": "Um ambiente com um objeto **vermelho** é iluminado só por luz verde. O objeto parece",
+  "alternativas": {
+   "A": "verde.",
+   "B": "preto.",
+   "C": "amarelo.",
+   "D": "branco.",
+   "E": "vermelho."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Absorve o verde e não tem vermelho para refletir.\n\n- **A:** Ele **absorve** o verde.\n- **C:** Não há **soma** de cores refletidas.\n- **D:** Refletiria **todas** as cores.\n- **E:** Falta luz **vermelha**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0019",
+  "topico": "PEFIS-15",
+  "enunciado": "Um objeto está a 60 cm de um espelho côncavo de foco 20 cm. A distância da imagem ao espelho é",
+  "alternativas": {
+   "A": "60 cm.",
+   "B": "20 cm.",
+   "C": "15 cm.",
+   "D": "30 cm.",
+   "E": "40 cm."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{1}{20} - \\tfrac{1}{60} = \\tfrac{1}{30}\\).\n\n- **A:** Só no **centro** de curvatura (40 cm).\n- **B:** É o **foco**.\n- **C:** **Somou** os inversos.\n- **E:** **Subtraiu** as distâncias.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0020",
+  "topico": "PEFIS-15",
+  "enunciado": "Uma lente convergente tem foco de 10 cm. Um objeto a 30 cm dela forma imagem a",
+  "alternativas": {
+   "A": "30 cm.",
+   "B": "20 cm.",
+   "C": "7,5 cm.",
+   "D": "10 cm.",
+   "E": "15 cm."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{1}{10} - \\tfrac{1}{30} = \\tfrac{1}{15}\\).\n\n- **A:** Só com objeto a **20 cm**.\n- **B:** **Subtraiu** as distâncias.\n- **C:** **Somou** os inversos.\n- **D:** Só com objeto no **infinito**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0021",
+  "topico": "PEFIS-15",
+  "enunciado": "A vergência de uma lente de distância focal +25 cm é",
+  "alternativas": {
+   "A": "+4 di.",
+   "B": "+0,04 di.",
+   "C": "−4 di.",
+   "D": "+0,25 di.",
+   "E": "+25 di."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(1 \\div 0{,}25\\).\n\n- **B:** Usou a distância em **cm**.\n- **C:** Lente convergente tem sinal **positivo**.\n- **D:** Não **inverteu**.\n- **E:** Repetiu a **distância**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0022",
+  "topico": "PEFIS-15",
+  "enunciado": "A luz passa do ar (\\(n = 1\\)) para um líquido com ângulo de incidência de 45° e de refração de 30°. O índice do líquido é",
+  "alternativas": {
+   "A": "\\(\\sqrt3\\)",
+   "B": "1,5",
+   "C": "\\(\\tfrac{\\sqrt2}{2}\\)",
+   "D": "\\(\\sqrt2\\)",
+   "E": "2"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{\\operatorname{sen}45°}{\\operatorname{sen}30°}\\).\n\n- **A:** Usou incidência de **60°**.\n- **B:** **Dividiu** os ângulos.\n- **C:** **Inverteu** a razão.\n- **E:** Usou \\(\\operatorname{sen}45° = 1\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0023",
+  "topico": "PEFIS-15",
+  "enunciado": "Quando a luz passa da água para o ar, o raio refratado",
+  "alternativas": {
+   "A": "volta para a água, em qualquer ângulo.",
+   "B": "afasta-se da normal.",
+   "C": "perde velocidade.",
+   "D": "aproxima-se da normal.",
+   "E": "não muda de direção, em nenhum caso."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Vai para meio menos refringente e ganha velocidade.\n\n- **A:** Só acima do ângulo **limite**.\n- **C:** Ele **ganha**.\n- **D:** Isso é do ar para a **água**.\n- **E:** Só na incidência **perpendicular**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0024",
+  "topico": "PEFIS-15",
+  "enunciado": "A fibra óptica conduz a luz por grandes distâncias graças",
+  "alternativas": {
+   "A": "ao efeito Doppler.",
+   "B": "à difração.",
+   "C": "à reflexão total.",
+   "D": "à absorção.",
+   "E": "à refração para fora da fibra a cada desvio."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A luz incide acima do ângulo limite na parede interna.\n\n- **A:** Não há **relação**.\n- **B:** Não é o **princípio**.\n- **D:** **Perderia** o sinal.\n- **E:** A luz **escaparia**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0025",
+  "topico": "PEFIS-15",
+  "enunciado": "O arco-íris se forma porque as gotas de água",
+  "alternativas": {
+   "A": "produzem luz própria de várias cores depois da chuva.",
+   "B": "aquecem o ar.",
+   "C": "são coloridas.",
+   "D": "absorvem todas as cores.",
+   "E": "refratam, dispersam e refletem a luz do Sol."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cada cor sofre desvio diferente.\n\n- **A:** A luz é do **Sol**.\n- **B:** Não é a **causa**.\n- **C:** A água é **transparente**.\n- **D:** Não haveria **arco**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0026",
+  "topico": "PEFIS-15",
+  "enunciado": "Um espelho côncavo tem raio de curvatura de 40 cm. Sua distância focal é",
+  "alternativas": {
+   "A": "20 cm.",
+   "B": "80 cm.",
+   "C": "4 cm.",
+   "D": "40 cm.",
+   "E": "10 cm."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Metade do raio.\n\n- **B:** **Dobrou**.\n- **C:** Dividiu por **10**.\n- **D:** É o **raio**.\n- **E:** Dividiu por **4**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0027",
+  "topico": "PEFIS-15",
+  "enunciado": "Uma pessoa com **hipermetropia** tem dificuldade para ver",
+  "alternativas": {
+   "A": "cores, e usa lente cilíndrica.",
+   "B": "de perto, e usa lente convergente.",
+   "C": "só à noite, e usa lente escura.",
+   "D": "de longe, e usa lente divergente.",
+   "E": "de perto, e usa lente divergente."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A imagem se formaria atrás da retina.\n\n- **A:** Daltonismo **não** se corrige assim.\n- **C:** Não é o **caso**.\n- **D:** Isso é a **miopia**.\n- **E:** A lente é **convergente**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0028",
+  "topico": "PEFIS-15",
+  "enunciado": "Um objeto de 4 cm está diante de uma lente. A imagem, invertida, tem 12 cm. O aumento linear é",
+  "alternativas": {
+   "A": "−1/3",
+   "B": "+3",
+   "C": "−16",
+   "D": "−3",
+   "E": "8"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Módulo 3; sinal negativo para imagem invertida.\n\n- **A:** **Inverteu** a razão.\n- **B:** Imagem invertida tem sinal **negativo**.\n- **C:** **Somou** os tamanhos.\n- **E:** **Subtraiu** os tamanhos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0029",
+  "topico": "PEFIS-15",
+  "enunciado": "O espelho usado por dentistas para ver o dente **ampliado** é",
+  "alternativas": {
+   "A": "côncavo, com o dente além do centro.",
+   "B": "convexo, com o dente no foco.",
+   "C": "convexo, com o dente bem próximo da superfície.",
+   "D": "plano, bem próximo do dente.",
+   "E": "côncavo, com o dente entre o foco e o espelho."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Imagem virtual, direita e maior.\n\n- **A:** A imagem seria **menor** e invertida.\n- **B:** O foco do convexo é **atrás** dele.\n- **C:** O convexo sempre **reduz**.\n- **D:** O plano **não** amplia.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0030",
+  "topico": "PEFIS-15",
+  "enunciado": "Relacione os instrumentos aos princípios e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Retrovisor externo\n\n2. Lupa\n\n3. Periscópio simples\n\n( ) Reflexão em espelhos planos.\n\n( ) Espelho convexo.\n\n( ) Lente convergente.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "3 – 2 – 1.",
+   "C": "3 – 1 – 2.",
+   "D": "2 – 1 – 3.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O convexo **amplia o campo** visual. O periscópio usa dois espelhos a 45°.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0031",
+  "topico": "PEFIS-15",
+  "enunciado": "Uma pessoa de 1,80 m quer se ver por inteiro em um espelho plano vertical. A altura **mínima** do espelho é",
+  "alternativas": {
+   "A": "1,80 m.",
+   "B": "3,60 m.",
+   "C": "0,90 m.",
+   "D": "1,20 m.",
+   "E": "0,45 m."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Metade da altura da pessoa, em qualquer distância.\n\n- **A:** Basta a **metade**.\n- **B:** **Dobrou**.\n- **D:** Usou dois **terços**.\n- **E:** É um **quarto**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0032",
+  "topico": "PEFIS-15",
+  "enunciado": "A luz passa de um vidro (\\(n = 2\\)) para o ar (\\(n = 1\\)). O ângulo limite é",
+  "alternativas": {
+   "A": "45°",
+   "B": "30°",
+   "C": "90°",
+   "D": "60°",
+   "E": "26,6°"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\operatorname{sen}L = \\tfrac12\\).\n\n- **A:** Seria com \\(n = \\sqrt2\\).\n- **C:** É o ângulo de **refração** no limite.\n- **D:** Usou o **cosseno**.\n- **E:** Usou a **tangente**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0033",
+  "topico": "PEFIS-15",
+  "enunciado": "Um peixe está a 1,2 m de profundidade em água de índice \\(\\tfrac43\\). Visto do alto, na vertical, parece estar a",
+  "alternativas": {
+   "A": "0,3 m.",
+   "B": "0,4 m.",
+   "C": "1,6 m.",
+   "D": "1,2 m.",
+   "E": "0,9 m."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(1{,}2 \\div \\tfrac43\\).\n\n- **A:** É a **diferença** entre as profundidades.\n- **B:** Dividiu por **3**.\n- **C:** **Multiplicou** pelo índice.\n- **D:** Há **refração**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0034",
+  "topico": "PEFIS-15",
+  "enunciado": "Um objeto está a 10 cm de uma lente **divergente** de distância focal −15 cm. A imagem está a",
+  "alternativas": {
+   "A": "30 cm, real.",
+   "B": "25 cm, virtual.",
+   "C": "6 cm, virtual.",
+   "D": "6 cm, real.",
+   "E": "5 cm, virtual."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tfrac{1}{p'} = -\\tfrac{1}{15} - \\tfrac{1}{10} = -\\tfrac16\\).\n\n- **A:** Usou foco **positivo**.\n- **B:** **Somou** as distâncias.\n- **D:** Lente divergente forma imagem **virtual**.\n- **E:** **Subtraiu** as distâncias.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0035",
+  "topico": "PEFIS-15",
+  "enunciado": "Dois espelhos planos formam ângulo de 60°. O número de imagens de um objeto entre eles é",
+  "alternativas": {
+   "A": "3",
+   "B": "7",
+   "C": "6",
+   "D": "5",
+   "E": "2"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{360}{60} - 1\\).\n\n- **A:** Seria com **90°**.\n- **B:** **Somou** 1.\n- **C:** Esqueceu de subtrair **1**.\n- **E:** Contou uma por **espelho**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0036",
+  "topico": "PEFIS-15",
+  "enunciado": "A luz tem velocidade de \\(3 \\times 10^8\\) m/s no vácuo e comprimento de onda de 600 nm. Em um vidro de índice 1,5, o comprimento de onda é",
+  "alternativas": {
+   "A": "400 nm.",
+   "B": "900 nm.",
+   "C": "300 nm.",
+   "D": "200 nm.",
+   "E": "600 nm."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A frequência é constante: \\(600 \\div 1{,}5\\).\n\n- **B:** **Multiplicou**.\n- **C:** Usou índice **2**.\n- **D:** É a **diferença**.\n- **E:** Ele **muda** com a velocidade.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0037",
+  "topico": "PEFIS-15",
+  "enunciado": "Um objeto está exatamente no **foco** de uma lente convergente. A imagem",
+  "alternativas": {
+   "A": "não se forma a distância finita.",
+   "B": "é virtual e menor.",
+   "C": "é real e do mesmo tamanho do objeto observado.",
+   "D": "forma-se no próprio foco.",
+   "E": "é real e menor."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Os raios saem paralelos: imagem imprópria.\n\n- **B:** Isso é da lente **divergente**.\n- **C:** Isso é no dobro da **distância focal**.\n- **D:** Isso é com objeto no **infinito**.\n- **E:** Isso é além do **dobro** da distância focal.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0038",
+  "topico": "PEFIS-15",
+  "enunciado": "Um projetor forma imagem 20 vezes maior que o slide, em tela a 4 m da lente. A distância do slide à lente é",
+  "alternativas": {
+   "A": "80 cm.",
+   "B": "19 cm.",
+   "C": "20 cm.",
+   "D": "5 cm.",
+   "E": "4 cm."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(p = p'/20\\).\n\n- **A:** **Dividiu** por 5.\n- **B:** É, aproximadamente, a distância **focal**.\n- **D:** **Inverteu** a conta.\n- **E:** Dividiu por **100**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0039",
+  "topico": "PEFIS-15",
+  "enunciado": "Uma lente biconvexa de vidro (\\(n = 1{,}5\\)) é mergulhada em líquido de índice 1,7. Nesse meio, ela passa a ser",
+  "alternativas": {
+   "A": "convergente, com foco mais curto.",
+   "B": "plana.",
+   "C": "um espelho.",
+   "D": "divergente.",
+   "E": "opaca."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O meio é mais refringente que a lente.\n\n- **A:** O comportamento se **inverte**.\n- **B:** A **forma** não muda.\n- **C:** Continua a **refratar**.\n- **E:** Continua **transparente**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-15-0040",
+  "topico": "PEFIS-15",
+  "enunciado": "Um objeto está a 12 cm de um espelho côncavo de distância focal 18 cm. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A imagem é virtual.\n\nII. A imagem é três vezes maior que o objeto.\n\nIII. A imagem é invertida.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tfrac{1}{p'} = \\tfrac{1}{18} - \\tfrac{1}{12} = -\\tfrac{1}{36}\\). Aumento: \\(\\tfrac{36}{12} = 3\\), **direita**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

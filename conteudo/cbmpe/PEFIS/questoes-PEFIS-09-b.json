@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEFIS-09-0013",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma força de 25 N desloca um corpo 8 m, na mesma direção e sentido. O trabalho é",
+  "alternativas": {
+   "A": "3,1 J.",
+   "B": "33 J.",
+   "C": "200 J.",
+   "D": "2.000 J.",
+   "E": "100 J."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tau = Fd\\).\n\n- **A:** **Dividiu**.\n- **B:** **Somou**.\n- **D:** Errou **uma** casa.\n- **E:** Usou fator **½**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0014",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma máquina realiza 6.000 J em 20 s. Sua potência é",
+  "alternativas": {
+   "A": "0,0033 W.",
+   "B": "120.000 W.",
+   "C": "5.980 W.",
+   "D": "30 W.",
+   "E": "300 W."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Trabalho por tempo.\n\n- **A:** **Inverteu**.\n- **B:** **Multiplicou**.\n- **C:** **Subtraiu**.\n- **D:** Errou **uma** casa.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0015",
+  "topico": "PEFIS-09",
+  "enunciado": "O trabalho de uma força **perpendicular** ao deslocamento é",
+  "alternativas": {
+   "A": "nulo.",
+   "B": "máximo.",
+   "C": "igual ao peso do corpo.",
+   "D": "negativo.",
+   "E": "igual ao módulo da força."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\cos90° = 0\\).\n\n- **B:** É máximo na direção do **deslocamento**.\n- **C:** Trabalho **não** é força.\n- **D:** Seria com componente **contrária**.\n- **E:** Depende também do **deslocamento**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0016",
+  "topico": "PEFIS-09",
+  "enunciado": "A unidade de trabalho no SI é a mesma de",
+  "alternativas": {
+   "A": "energia.",
+   "B": "força.",
+   "C": "pressão.",
+   "D": "potência.",
+   "E": "impulso."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O joule.\n\n- **B:** É o **newton**.\n- **C:** É o **pascal**.\n- **D:** É o **watt**.\n- **E:** É o **N·s**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0017",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma máquina com **maior** potência é aquela que",
+  "alternativas": {
+   "A": "exerce a maior força, mesmo sem deslocamento.",
+   "B": "gasta menos energia por segundo.",
+   "C": "faz mais trabalho, em qualquer tempo.",
+   "D": "faz o mesmo trabalho em menos tempo.",
+   "E": "tem mais massa."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Potência é rapidez na transferência de energia.\n\n- **A:** Sem deslocamento, não há **trabalho**.\n- **B:** Gasta **mais** por segundo.\n- **C:** O **tempo** importa.\n- **E:** Não há essa **relação**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0018",
+  "topico": "PEFIS-09",
+  "enunciado": "O trabalho para erguer, com velocidade constante, um corpo de 20 kg a 3 m, com \\(g = 10\\) m/s², é",
+  "alternativas": {
+   "A": "200 J.",
+   "B": "60 J.",
+   "C": "600 J.",
+   "D": "67 J.",
+   "E": "300 J."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(mgh\\).\n\n- **A:** É o valor do **peso**.\n- **B:** Esqueceu **g**.\n- **D:** **Dividiu** 200 por 3.\n- **E:** Usou fator **½**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0019",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma força de 40 N, com \\(\\cos\\theta = 0{,}8\\) em relação ao deslocamento, move um corpo por 5 m. O trabalho é",
+  "alternativas": {
+   "A": "250 J.",
+   "B": "200 J.",
+   "C": "120 J.",
+   "D": "32 J.",
+   "E": "160 J."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(40 \\cdot 5 \\cdot 0{,}8\\).\n\n- **A:** **Dividiu** pelo cosseno.\n- **B:** Esqueceu o **cosseno**.\n- **C:** Usou o **seno**.\n- **D:** Esqueceu a **distância**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0020",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma bomba de 2 kW, com rendimento de 80%, funciona por 1 minuto. O trabalho **útil** é",
+  "alternativas": {
+   "A": "1.600 J.",
+   "B": "96.000 J.",
+   "C": "150.000 J.",
+   "D": "24.000 J.",
+   "E": "120.000 J."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(1.600 \\times 60\\).\n\n- **A:** Contou **1 s**.\n- **C:** **Dividiu** pelo rendimento.\n- **D:** É a energia **perdida**.\n- **E:** Esqueceu o **rendimento**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0021",
+  "topico": "PEFIS-09",
+  "enunciado": "No gráfico força × deslocamento, a força é de 20 N por 4 m e, depois, cai em linha reta até zero em mais 6 m. O trabalho é",
+  "alternativas": {
+   "A": "140 J.",
+   "B": "200 J.",
+   "C": "60 J.",
+   "D": "80 J.",
+   "E": "100 J."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(80 + 60\\).\n\n- **B:** Tratou tudo como **retângulo**.\n- **C:** Contou só o **triângulo**.\n- **D:** Esqueceu o **triângulo**.\n- **E:** Tratou tudo como **triângulo**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0022",
+  "topico": "PEFIS-09",
+  "enunciado": "Um guincho ergue 300 kg a 12 m em 40 s, com velocidade constante e \\(g = 10\\) m/s². A potência útil é",
+  "alternativas": {
+   "A": "3.600 W.",
+   "B": "75 W.",
+   "C": "36.000 W.",
+   "D": "900 W.",
+   "E": "90 W."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(36.000 \\div 40\\).\n\n- **A:** Errou a **divisão**.\n- **B:** Esqueceu a **altura**.\n- **C:** É o **trabalho**.\n- **E:** Esqueceu **g**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0023",
+  "topico": "PEFIS-09",
+  "enunciado": "O trabalho do **peso** quando um corpo sobe é",
+  "alternativas": {
+   "A": "maior quanto mais longo for o caminho até lá.",
+   "B": "igual ao tempo de subida.",
+   "C": "negativo.",
+   "D": "positivo.",
+   "E": "nulo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O peso aponta para baixo, contra o deslocamento.\n\n- **A:** Só a **altura** importa.\n- **B:** Não depende do **tempo**.\n- **D:** Seria na **descida**.\n- **E:** Seria em deslocamento **horizontal**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0024",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma lâmpada de 9 W substitui uma de 60 W, ligada 5 horas por dia. Em 30 dias, a economia é de",
+  "alternativas": {
+   "A": "76,5 kWh.",
+   "B": "9 kWh.",
+   "C": "0,255 kWh.",
+   "D": "1,35 kWh.",
+   "E": "7,65 kWh."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(51 \\times 150 = 7.650\\) Wh.\n\n- **A:** Errou **uma** casa.\n- **B:** É o consumo da **antiga**.\n- **C:** Contou só **um** dia.\n- **D:** É o consumo da **nova**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0025",
+  "topico": "PEFIS-09",
+  "enunciado": "Um motor consome 5.000 J e realiza 3.500 J de trabalho útil. O rendimento e a energia dissipada são",
+  "alternativas": {
+   "A": "70% e 3.500 J.",
+   "B": "70% e 1.500 J.",
+   "C": "30% e 1.500 J.",
+   "D": "143% e 1.500 J.",
+   "E": "35% e 8.500 J."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(3.500 \\div 5.000\\).\n\n- **A:** 3.500 J é a parte **útil**.\n- **C:** 30% é a parte **dissipada**.\n- **D:** **Inverteu**: rendimento não passa de 100%.\n- **E:** **Somou** as energias.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0026",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma pessoa sobe ao 5º andar pela escada e outra, de mesma massa, pelo elevador. O trabalho do **peso** sobre elas é",
+  "alternativas": {
+   "A": "diferente, pois os caminhos são diferentes.",
+   "B": "maior para quem vai de elevador, por ser mais rápido.",
+   "C": "maior para quem vai de escada, pelo cansaço.",
+   "D": "igual nos dois casos.",
+   "E": "nulo para quem vai de elevador."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O peso é força conservativa: depende só do desnível.\n\n- **A:** O **caminho** não importa.\n- **B:** Tempo afeta a **potência**.\n- **C:** O cansaço envolve **outras** energias.\n- **E:** Há **desnível**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0027",
+  "topico": "PEFIS-09",
+  "enunciado": "Um carro de 1.000 kg a 20 m/s freia até parar. O trabalho da força de atrito é",
+  "alternativas": {
+   "A": "0 J.",
+   "B": "−20.000 J.",
+   "C": "−400.000 J.",
+   "D": "200.000 J.",
+   "E": "−200.000 J."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Variação da energia cinética: \\(0 - \\tfrac12 \\cdot 1.000 \\cdot 400\\).\n\n- **A:** A velocidade **mudou**.\n- **B:** Não elevou a velocidade ao **quadrado**.\n- **C:** Esqueceu o fator **½**.\n- **D:** O atrito retira energia: **sinal** negativo.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0028",
+  "topico": "PEFIS-09",
+  "enunciado": "Um trator puxa carga com força de 5.000 N a 7,2 km/h. A potência é",
+  "alternativas": {
+   "A": "100 kW.",
+   "B": "36 kW.",
+   "C": "10 kW.",
+   "D": "2,5 kW.",
+   "E": "1 kW."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(7{,}2\\) km/h = 2 m/s.\n\n- **A:** Errou **uma** casa.\n- **B:** Não converteu a **velocidade**.\n- **D:** **Dividiu** pela velocidade.\n- **E:** Errou **uma** casa.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0029",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma bomba deve elevar 600 L de água a 20 m em 2 minutos, com \\(g = 10\\) m/s². A potência útil mínima é",
+  "alternativas": {
+   "A": "1.000 W.",
+   "B": "60.000 W.",
+   "C": "100 W.",
+   "D": "500 W.",
+   "E": "2.000 W."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(120.000 \\div 120\\).\n\n- **B:** Dividiu por **2** minutos.\n- **C:** Esqueceu **g**.\n- **D:** Usou **4** minutos.\n- **E:** Usou **1** minuto.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0030",
+  "topico": "PEFIS-09",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Trabalho é grandeza escalar.\n\n( ) O trabalho da força normal em piso horizontal é nulo.\n\n( ) O rendimento de uma máquina real pode ser de 100%.",
+  "alternativas": {
+   "A": "V – F – V.",
+   "B": "V – V – F.",
+   "C": "F – V – V.",
+   "D": "V – V – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sempre há **dissipação**, por atrito ou aquecimento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0031",
+  "topico": "PEFIS-09",
+  "enunciado": "Um aparelho de 1.500 W é usado 20 minutos por dia. Com a energia a R$ 0,80 por kWh, o custo em 30 dias é",
+  "alternativas": {
+   "A": "R$ 36,00.",
+   "B": "R$ 12,00.",
+   "C": "R$ 0,40.",
+   "D": "R$ 15,00.",
+   "E": "R$ 24,00."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(1{,}5 \\times 10\\) h = 15 kWh.\n\n- **A:** Usou **1 hora** por dia.\n- **C:** Contou **um** dia.\n- **D:** É o **consumo**, em kWh.\n- **E:** Usou **40** minutos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0032",
+  "topico": "PEFIS-09",
+  "enunciado": "Um bloco de 8 kg é puxado por 10 m, em piso com \\(\\mu_c = 0{,}25\\), por força horizontal de 50 N. Com \\(g = 10\\) m/s², o trabalho da força **resultante** é",
+  "alternativas": {
+   "A": "30 J.",
+   "B": "300 J.",
+   "C": "500 J.",
+   "D": "700 J.",
+   "E": "−200 J."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\((50 - 20) \\cdot 10\\).\n\n- **A:** Esqueceu a **distância**.\n- **C:** É só o da força **aplicada**.\n- **D:** **Somou** os módulos.\n- **E:** É só o do **atrito**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0033",
+  "topico": "PEFIS-09",
+  "enunciado": "Um elevador de 800 kg, com contrapeso de 500 kg, sobe a 2 m/s constantes. Com \\(g = 10\\) m/s², a potência do motor é",
+  "alternativas": {
+   "A": "26 kW.",
+   "B": "1,5 kW.",
+   "C": "10 kW.",
+   "D": "16 kW.",
+   "E": "6 kW."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Força: \\(8.000 - 5.000 = 3.000\\) N.\n\n- **A:** **Somou** o contrapeso.\n- **B:** **Dividiu** pela velocidade.\n- **C:** Usou só o **contrapeso**.\n- **D:** Esqueceu o **contrapeso**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0034",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma força varia segundo \\(F = 4x\\) (SI). O trabalho para mover o corpo de \\(x = 1\\) m a \\(x = 3\\) m é",
+  "alternativas": {
+   "A": "16 J.",
+   "B": "32 J.",
+   "C": "8 J.",
+   "D": "18 J.",
+   "E": "24 J."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Trapézio: \\(\\tfrac{(4 + 12) \\cdot 2}{2}\\).\n\n- **B:** Esqueceu de dividir por **2**.\n- **C:** Usou a força **inicial** constante.\n- **D:** Mediu a partir de **zero**.\n- **E:** Usou a força **final** constante.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0035",
+  "topico": "PEFIS-09",
+  "enunciado": "Um carro de 1.200 kg acelera de 10 m/s para 20 m/s em 6 s. A potência média da força resultante é",
+  "alternativas": {
+   "A": "180 kW.",
+   "B": "40 kW.",
+   "C": "30 kW.",
+   "D": "60 kW.",
+   "E": "10 kW."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tfrac{600 \\cdot (400 - 100)}{6}\\).\n\n- **A:** Esqueceu o **tempo**.\n- **B:** Esqueceu a energia **inicial**.\n- **D:** Esqueceu o fator **½**.\n- **E:** Usou \\((20 - 10)^2\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0036",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma cachoeira tem 50 m de altura e vazão de 4 m³/s. Uma usina aproveita 60% da potência. Com \\(g = 10\\) m/s² e água de 1.000 kg/m³, a potência gerada é",
+  "alternativas": {
+   "A": "3,3 MW.",
+   "B": "0,8 MW.",
+   "C": "2 MW.",
+   "D": "1,2 MW.",
+   "E": "12 MW."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(4.000 \\cdot 10 \\cdot 50 = 2\\) MW; \\(\\times\\ 0{,}6\\).\n\n- **A:** **Dividiu** pelo rendimento.\n- **B:** É a parte **perdida**.\n- **C:** Esqueceu o **rendimento**.\n- **E:** Errou **uma** casa.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0037",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma pessoa de 75 kg sobe correndo 40 degraus de 20 cm em 10 s. Com \\(g = 10\\) m/s², a potência média é",
+  "alternativas": {
+   "A": "6.000 W.",
+   "B": "600 W.",
+   "C": "60 W.",
+   "D": "15 W.",
+   "E": "300 W."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(750 \\cdot 8 \\div 10\\).\n\n- **A:** É o **trabalho**, em J.\n- **C:** Esqueceu **g**.\n- **D:** Usou **um** degrau.\n- **E:** Usou fator **½**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0038",
+  "topico": "PEFIS-09",
+  "enunciado": "Dois guinchos erguem cargas iguais à mesma altura: A em 10 s; B em 25 s. Com rendimentos iguais, em relação a B, A tem",
+  "alternativas": {
+   "A": "mesma potência e trabalho útil menor.",
+   "B": "potência menor e mesmo trabalho útil.",
+   "C": "potência maior e mesmo trabalho útil.",
+   "D": "potência e consumo total de energia menores.",
+   "E": "potência maior e trabalho útil maior."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Potência 2,5 vezes maior.\n\n- **A:** O trabalho é o **mesmo**.\n- **B:** Menos tempo exige **mais** potência.\n- **D:** O consumo total é o **mesmo**.\n- **E:** O trabalho é o **mesmo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0039",
+  "topico": "PEFIS-09",
+  "enunciado": "Uma bomba de motor de 1,5 kW enche um reservatório de 9.000 L a 10 m de altura em 15 minutos. Com \\(g = 10\\) m/s², o rendimento é de, aproximadamente,",
+  "alternativas": {
+   "A": "10%.",
+   "B": "33%.",
+   "C": "150%.",
+   "D": "100%.",
+   "E": "67%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Útil: \\(900.000 \\div 900 = 1.000\\) W.\n\n- **A:** Esqueceu de converter o tempo e **g**.\n- **B:** É a parte **perdida**.\n- **C:** **Inverteu** a razão.\n- **D:** Supôs **sem** perda.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-09-0040",
+  "topico": "PEFIS-09",
+  "enunciado": "Um corpo de 4 kg, em repouso, recebe força horizontal constante de 20 N em piso liso por 10 m. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O trabalho da força é de 200 J.\n\nII. A velocidade final é de 10 m/s.\n\nIII. A potência média é de 200 W.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e III.",
+   "D": "Apenas I e II.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac12 \\cdot 4 \\cdot v^2 = 200\\). Tempo: \\(10 \\div 5 = 2\\) s; potência média: **100 W**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

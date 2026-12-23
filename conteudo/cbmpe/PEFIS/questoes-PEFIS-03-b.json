@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEFIS-03-0013",
+  "topico": "PEFIS-03",
+  "enunciado": "Um ciclista percorre 9 km em 30 minutos. Sua velocidade média é",
+  "alternativas": {
+   "A": "0,3 km/h.",
+   "B": "27 km/h.",
+   "C": "270 km/h.",
+   "D": "18 km/h.",
+   "E": "4,5 km/h."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(9 \\div 0{,}5\\).\n\n- **A:** Dividiu por **30**.\n- **B:** Usou **20** minutos.\n- **C:** **Multiplicou** por 30.\n- **E:** **Multiplicou** por 0,5.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0014",
+  "topico": "PEFIS-03",
+  "enunciado": "No movimento retilíneo uniforme,",
+  "alternativas": {
+   "A": "a aceleração é constante e diferente de zero.",
+   "B": "a velocidade é constante.",
+   "C": "a trajetória é circular.",
+   "D": "a posição não muda.",
+   "E": "a velocidade aumenta sempre."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Distâncias iguais em tempos iguais.\n\n- **A:** Ela é **nula**.\n- **C:** É **reta**.\n- **D:** Isso é **repouso**.\n- **E:** Isso é movimento **acelerado**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0015",
+  "topico": "PEFIS-03",
+  "enunciado": "Um carro parte do repouso com aceleração de 3 m/s². Após 6 s, sua velocidade é",
+  "alternativas": {
+   "A": "108 m/s.",
+   "B": "54 m/s.",
+   "C": "2 m/s.",
+   "D": "9 m/s.",
+   "E": "18 m/s."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(v = at\\).\n\n- **A:** Elevou o tempo ao **quadrado**.\n- **B:** Calculou a **distância**.\n- **C:** **Dividiu**.\n- **D:** **Somou**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0016",
+  "topico": "PEFIS-03",
+  "enunciado": "Um objeto cai livremente, a partir do repouso, com \\(g = 10\\) m/s². Após 2 s, sua velocidade é",
+  "alternativas": {
+   "A": "5 m/s.",
+   "B": "12 m/s.",
+   "C": "20 m/s.",
+   "D": "40 m/s.",
+   "E": "10 m/s."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(v = gt\\).\n\n- **A:** **Dividiu**.\n- **B:** **Somou**.\n- **D:** Elevou o tempo ao **quadrado**.\n- **E:** Usou **1 s**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0017",
+  "topico": "PEFIS-03",
+  "enunciado": "O gráfico da posição em função do tempo, no movimento **uniforme**, é",
+  "alternativas": {
+   "A": "uma hipérbole.",
+   "B": "uma reta inclinada.",
+   "C": "uma parábola.",
+   "D": "uma circunferência.",
+   "E": "uma reta horizontal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A inclinação é a velocidade.\n\n- **A:** A posição varia de modo **linear**.\n- **C:** Isso é no movimento **uniformemente variado**.\n- **D:** Não é **função** do tempo.\n- **E:** Isso é **repouso**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0018",
+  "topico": "PEFIS-03",
+  "enunciado": "A 20 m/s, um veículo percorre 1,2 km em",
+  "alternativas": {
+   "A": "24 s.",
+   "B": "6 s.",
+   "C": "600 s.",
+   "D": "0,06 s.",
+   "E": "60 s."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(1.200 \\div 20\\).\n\n- **A:** **Multiplicou** 1,2 por 20.\n- **B:** Errou **uma** casa.\n- **C:** Errou **uma** casa.\n- **D:** Não converteu **km** em m.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0019",
+  "topico": "PEFIS-03",
+  "enunciado": "Um carro a 10 m/s acelera a 2 m/s² durante 5 s. A distância percorrida nesse tempo é",
+  "alternativas": {
+   "A": "75 m.",
+   "B": "100 m.",
+   "C": "50 m.",
+   "D": "20 m.",
+   "E": "25 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(10 \\cdot 5 + \\tfrac12 \\cdot 2 \\cdot 25\\).\n\n- **B:** Esqueceu o fator **½**.\n- **C:** Esqueceu a **aceleração**.\n- **D:** É o valor da velocidade **final**.\n- **E:** Esqueceu a velocidade **inicial**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0020",
+  "topico": "PEFIS-03",
+  "enunciado": "Um carro passa de 54 km/h para 90 km/h em 5 s. Sua aceleração média é",
+  "alternativas": {
+   "A": "7,2 m/s².",
+   "B": "5 m/s².",
+   "C": "0,5 m/s².",
+   "D": "2 m/s².",
+   "E": "8 m/s²."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{25 - 15}{5}\\).\n\n- **A:** Não converteu para **m/s**.\n- **B:** Dividiu **25** por 5.\n- **C:** **Inverteu** a divisão.\n- **E:** **Somou** as velocidades.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0021",
+  "topico": "PEFIS-03",
+  "enunciado": "Uma pedra é solta de 80 m de altura, com \\(g = 10\\) m/s² e sem resistência do ar. O tempo de queda é",
+  "alternativas": {
+   "A": "2,8 s.",
+   "B": "8 s.",
+   "C": "40 s.",
+   "D": "4 s.",
+   "E": "16 s."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(80 = 5t^2\\).\n\n- **A:** Esqueceu o fator **½**.\n- **B:** **Dividiu** 80 por 10.\n- **C:** Dividiu 80 por **2**.\n- **E:** Esqueceu a **raiz**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0022",
+  "topico": "PEFIS-03",
+  "enunciado": "Um motorista a 72 km/h vê um obstáculo e reage após 1 s, freando com 5 m/s². A distância total até parar é",
+  "alternativas": {
+   "A": "100 m.",
+   "B": "60 m.",
+   "C": "40 m.",
+   "D": "20 m.",
+   "E": "72 m."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Reação: 20 m. Freada: \\(400 \\div 10 = 40\\) m.\n\n- **A:** Esqueceu o fator **2** na freada.\n- **C:** Esqueceu a distância de **reação**.\n- **D:** Contou só a **reação**.\n- **E:** Usou a velocidade em **km/h**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0023",
+  "topico": "PEFIS-03",
+  "enunciado": "Dois carros andam no mesmo sentido, a 25 m/s e a 20 m/s. O mais rápido está 100 m atrás. Ele alcança o outro em",
+  "alternativas": {
+   "A": "50 s.",
+   "B": "5 s.",
+   "C": "2,2 s.",
+   "D": "4 s.",
+   "E": "20 s."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Velocidade relativa: 5 m/s.\n\n- **A:** Usou velocidade relativa de **2** m/s.\n- **B:** Usou só a velocidade do **mais lento**.\n- **C:** **Somou** as velocidades.\n- **D:** Usou só a velocidade do **mais rápido**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0024",
+  "topico": "PEFIS-03",
+  "enunciado": "Pela equação \\(v = 30 - 6t\\) (SI), o móvel para no instante",
+  "alternativas": {
+   "A": "5 s.",
+   "B": "24 s.",
+   "C": "6 s.",
+   "D": "30 s.",
+   "E": "0,2 s."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(0 = 30 - 6t\\).\n\n- **B:** **Subtraiu** 6 de 30.\n- **C:** Usou a **aceleração**.\n- **D:** Usou a velocidade **inicial**.\n- **E:** **Inverteu** a divisão.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0025",
+  "topico": "PEFIS-03",
+  "enunciado": "No gráfico velocidade × tempo, a velocidade sobe, em linha reta, de 0 a 12 m/s em 4 s e depois fica constante até 10 s. A distância total é",
+  "alternativas": {
+   "A": "60 m.",
+   "B": "48 m.",
+   "C": "96 m.",
+   "D": "120 m.",
+   "E": "72 m."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Triângulo: 24. Retângulo: \\(12 \\times 6 = 72\\).\n\n- **A:** Tratou tudo como **triângulo**.\n- **B:** Contou só os **4 s** como retângulo.\n- **D:** Tratou tudo como **retângulo**.\n- **E:** Esqueceu o **triângulo**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0026",
+  "topico": "PEFIS-03",
+  "enunciado": "Um corpo é lançado para cima a 40 m/s, com \\(g = 10\\) m/s². Depois de 3 s, sua velocidade e o sentido do movimento são",
+  "alternativas": {
+   "A": "70 m/s, para cima.",
+   "B": "30 m/s, para baixo.",
+   "C": "10 m/s, para cima.",
+   "D": "0 m/s, no ponto mais alto.",
+   "E": "10 m/s, para baixo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(40 - 30\\).\n\n- **A:** **Somou** o efeito da gravidade.\n- **B:** É a **variação** da velocidade.\n- **D:** Isso ocorre aos **4 s**.\n- **E:** Ele só desce após **4 s**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0027",
+  "topico": "PEFIS-03",
+  "enunciado": "Em um lançamento vertical para cima, sem resistência do ar, durante a **subida**",
+  "alternativas": {
+   "A": "a aceleração é nula até o ponto mais alto.",
+   "B": "a velocidade é constante, pois não há ar.",
+   "C": "a aceleração e a velocidade apontam para cima.",
+   "D": "a aceleração aponta para baixo, e a velocidade, para cima.",
+   "E": "a aceleração aumenta com a altura atingida."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Por isso o corpo perde velocidade.\n\n- **A:** Ela é **constante** e igual a g.\n- **B:** Ela **diminui**.\n- **C:** A gravidade aponta para **baixo**.\n- **E:** Ela é **constante**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0028",
+  "topico": "PEFIS-03",
+  "enunciado": "Uma viatura freia de 30 m/s até parar em 90 m. O módulo da desaceleração é",
+  "alternativas": {
+   "A": "3 m/s².",
+   "B": "5 m/s².",
+   "C": "2,5 m/s².",
+   "D": "10 m/s².",
+   "E": "0,33 m/s²."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(900 = 2a \\cdot 90\\).\n\n- **A:** Dividiu **90 por 30**.\n- **C:** Usou fator **4**.\n- **D:** Esqueceu o fator **2**.\n- **E:** Dividiu **30 por 90**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0029",
+  "topico": "PEFIS-03",
+  "enunciado": "Um trem percorre 120 km a 60 km/h e mais 120 km a 40 km/h. A velocidade média no percurso total é",
+  "alternativas": {
+   "A": "48 km/h.",
+   "B": "50 km/h.",
+   "C": "45 km/h.",
+   "D": "100 km/h.",
+   "E": "52 km/h."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(240 \\div 5\\) h.\n\n- **B:** Fez a **média simples**.\n- **C:** Usou tempo **errado**.\n- **D:** **Somou**.\n- **E:** Deu mais peso à velocidade **maior**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0030",
+  "topico": "PEFIS-03",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A inclinação da reta no gráfico velocidade × tempo é a aceleração.\n\n( ) Velocidade negativa significa que o corpo está freando.\n\n( ) Na queda livre, corpos de massas diferentes têm a mesma aceleração.",
+  "alternativas": {
+   "A": "V – F – V.",
+   "B": "V – V – F.",
+   "C": "F – V – V.",
+   "D": "V – V – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Velocidade negativa indica só o **sentido** contrário ao da trajetória.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0031",
+  "topico": "PEFIS-03",
+  "enunciado": "O tempo para um som, a 340 m/s, ir até um paredão a 510 m e voltar é",
+  "alternativas": {
+   "A": "6 s.",
+   "B": "1,5 s.",
+   "C": "2 s.",
+   "D": "0,67 s.",
+   "E": "3 s."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(1.020 \\div 340\\).\n\n- **A:** Contou **duas** idas e voltas.\n- **B:** Contou só a **ida**.\n- **C:** Usou 340 m de **distância**.\n- **D:** **Inverteu** a divisão.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0032",
+  "topico": "PEFIS-03",
+  "enunciado": "Uma pedra cai de um prédio e, no **último** segundo, percorre 35 m. Com \\(g = 10\\) m/s², a altura do prédio é",
+  "alternativas": {
+   "A": "35 m.",
+   "B": "125 m.",
+   "C": "45 m.",
+   "D": "80 m.",
+   "E": "61 m."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(5t^2 - 5(t-1)^2 = 35\\), \\(t = 4\\) s.\n\n- **A:** É só o **último** segundo.\n- **B:** Usou \\(t = \\mathbf5\\) s.\n- **C:** É a altura percorrida até os **3 s**.\n- **E:** Usou \\(35^2 \\div 20\\), como se fosse velocidade.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0033",
+  "topico": "PEFIS-03",
+  "enunciado": "Um caminhão passa a 15 m/s por um carro parado, que parte no mesmo instante com aceleração de 3 m/s². O carro o alcança a uma distância de",
+  "alternativas": {
+   "A": "150 m.",
+   "B": "100 m.",
+   "C": "75 m.",
+   "D": "300 m.",
+   "E": "45 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(1{,}5t^2 = 15t\\), \\(t = 10\\) s.\n\n- **B:** Usou aceleração de **4,5** m/s².\n- **C:** Usou \\(t = \\mathbf5\\) s, quando as velocidades se igualam.\n- **D:** Esqueceu o fator **½** na posição.\n- **E:** **Multiplicou** 15 por 3.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0034",
+  "topico": "PEFIS-03",
+  "enunciado": "Uma bola é lançada do solo para cima e volta ao solo após 6 s. Com \\(g = 10\\) m/s², a altura máxima foi",
+  "alternativas": {
+   "A": "60 m.",
+   "B": "180 m.",
+   "C": "45 m.",
+   "D": "30 m.",
+   "E": "90 m."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Subida em 3 s: \\(5 \\cdot 9\\).\n\n- **A:** **Multiplicou** 10 por 6.\n- **B:** Usou os **6 s** na queda.\n- **D:** É o valor da velocidade **inicial**.\n- **E:** Esqueceu o fator **½**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0035",
+  "topico": "PEFIS-03",
+  "enunciado": "Um corpo parte do repouso com aceleração constante e percorre 4 m no primeiro segundo. No **terceiro** segundo, ele percorre",
+  "alternativas": {
+   "A": "4 m.",
+   "B": "36 m.",
+   "C": "12 m.",
+   "D": "16 m.",
+   "E": "20 m."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Distâncias na razão 1 : 3 : 5.\n\n- **A:** Tratou como movimento **uniforme**.\n- **B:** É a distância **total** em 3 s.\n- **C:** É a do **segundo** segundo.\n- **D:** É a distância **total** em 2 s.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0036",
+  "topico": "PEFIS-03",
+  "enunciado": "Dois trens de 100 m e 140 m cruzam-se em sentidos opostos, a 14 m/s e 10 m/s. O tempo de cruzamento, da frente à traseira, é",
+  "alternativas": {
+   "A": "24 s.",
+   "B": "10 s.",
+   "C": "60 s.",
+   "D": "5,8 s.",
+   "E": "4,2 s."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(240 \\div 24\\).\n\n- **A:** É a velocidade **relativa**.\n- **C:** **Subtraiu** as velocidades.\n- **D:** Usou só o trem de **140** m.\n- **E:** Usou só o trem de **100** m.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0037",
+  "topico": "PEFIS-03",
+  "enunciado": "A posição de um móvel é \\(s = 5 - 8t + 2t^2\\) (SI). O instante em que inverte o sentido e a posição nesse instante são",
+  "alternativas": {
+   "A": "2 s e 3 m.",
+   "B": "8 s e 69 m.",
+   "C": "2 s e 5 m.",
+   "D": "2 s e −3 m.",
+   "E": "4 s e 5 m."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(v = -8 + 4t = 0\\); \\(5 - 16 + 8\\).\n\n- **A:** Errou o **sinal**.\n- **B:** Usou o **coeficiente** de t.\n- **C:** 5 m é a posição **inicial**.\n- **E:** É quando volta à posição **inicial**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0038",
+  "topico": "PEFIS-03",
+  "enunciado": "Um elevador parte do repouso, acelera a 1 m/s² por 4 s, sobe com velocidade constante por 10 s e freia a 2 m/s² até parar. A altura total percorrida é",
+  "alternativas": {
+   "A": "48 m.",
+   "B": "56 m.",
+   "C": "52 m.",
+   "D": "64 m.",
+   "E": "40 m."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(8 + 40 + 4\\).\n\n- **A:** Esqueceu a **freada**.\n- **B:** Usou **4 s** também na freada.\n- **D:** Tratou tudo como movimento **uniforme**.\n- **E:** Contou só o trecho **uniforme**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0039",
+  "topico": "PEFIS-03",
+  "enunciado": "Um paraquedista desce com velocidade constante de 5 m/s e solta uma ferramenta a 60 m do solo. Com \\(g = 10\\) m/s² e sem ar sobre a ferramenta, ela chega ao solo em",
+  "alternativas": {
+   "A": "6 s.",
+   "B": "3 s.",
+   "C": "3,5 s.",
+   "D": "4 s.",
+   "E": "12 s."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(60 = 5t + 5t^2\\).\n\n- **A:** **Dividiu** 60 por 10.\n- **C:** Desprezou a velocidade **inicial**.\n- **D:** Considerou a velocidade inicial para **cima**.\n- **E:** Usou velocidade **constante**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-03-0040",
+  "topico": "PEFIS-03",
+  "enunciado": "A velocidade de um móvel, em m/s, é \\(v = 12 - 3t\\). Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Entre 0 e 4 s, o movimento é retardado.\n\nII. O deslocamento entre 0 e 4 s é de 24 m.\n\nIII. Aos 6 s, o móvel está parado.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A área do triângulo é \\(\\tfrac{4 \\cdot 12}{2} = 24\\). Aos 6 s, \\(v = \\mathbf{-6}\\) m/s: ele para aos 4 s e volta.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

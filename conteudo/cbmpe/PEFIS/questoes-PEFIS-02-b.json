@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEFIS-02-0013",
+  "topico": "PEFIS-02",
+  "enunciado": "Uma grandeza vetorial fica completamente definida por",
+  "alternativas": {
+   "A": "massa e velocidade.",
+   "B": "módulo e unidade, apenas.",
+   "C": "ponto de partida e de chegada no tempo.",
+   "D": "direção e sentido, apenas.",
+   "E": "módulo, direção e sentido."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Além da unidade.\n\n- **A:** São **grandezas**, e não características do vetor.\n- **B:** Isso basta para as **escalares**.\n- **C:** Não é a **definição**.\n- **D:** Falta o **módulo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0014",
+  "topico": "PEFIS-02",
+  "enunciado": "Duas forças de 7 N e 3 N, de mesma direção e **mesmo sentido**, têm resultante de",
+  "alternativas": {
+   "A": "10 N.",
+   "B": "5 N.",
+   "C": "21 N.",
+   "D": "7,6 N.",
+   "E": "4 N."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Somam-se.\n\n- **B:** Fez a **média**.\n- **C:** **Multiplicou**.\n- **D:** Seria com forças **perpendiculares**.\n- **E:** Seria com sentidos **opostos**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0015",
+  "topico": "PEFIS-02",
+  "enunciado": "Duas forças de 15 N e 6 N, de mesma direção e sentidos **opostos**, têm resultante de",
+  "alternativas": {
+   "A": "21 N.",
+   "B": "0 N.",
+   "C": "9 N.",
+   "D": "16,2 N.",
+   "E": "2,5 N."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Subtraem-se; o sentido é o da maior.\n\n- **A:** Seria com o **mesmo** sentido.\n- **B:** Só com módulos **iguais**.\n- **D:** Seria com forças **perpendiculares**.\n- **E:** **Dividiu**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0016",
+  "topico": "PEFIS-02",
+  "enunciado": "Um bombeiro anda 6 m para o leste e 8 m para o norte. O módulo do deslocamento é",
+  "alternativas": {
+   "A": "48 m.",
+   "B": "10 m.",
+   "C": "14 m.",
+   "D": "7 m.",
+   "E": "2 m."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\sqrt{36 + 64}\\).\n\n- **A:** **Multiplicou**.\n- **C:** É a **distância** percorrida.\n- **D:** Fez a **média**.\n- **E:** **Subtraiu**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0017",
+  "topico": "PEFIS-02",
+  "enunciado": "Dois vetores são **opostos** quando têm",
+  "alternativas": {
+   "A": "módulos nulos.",
+   "B": "mesmo sentido e mesmo módulo.",
+   "C": "mesmo módulo, mesma direção e sentidos contrários.",
+   "D": "módulos diferentes, mesma direção e mesmo sentido.",
+   "E": "mesmo módulo e direções perpendiculares entre si."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A soma deles é nula.\n\n- **A:** Não é **necessário**.\n- **B:** Seriam **iguais**.\n- **D:** Os módulos devem ser **iguais**.\n- **E:** A direção deve ser a **mesma**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0018",
+  "topico": "PEFIS-02",
+  "enunciado": "É exemplo de grandeza **vetorial**",
+  "alternativas": {
+   "A": "a densidade.",
+   "B": "a aceleração.",
+   "C": "a potência.",
+   "D": "a energia.",
+   "E": "o volume."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Tem direção e sentido.\n\n- **A:** É **escalar**.\n- **C:** É **escalar**.\n- **D:** É **escalar**.\n- **E:** É **escalar**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0019",
+  "topico": "PEFIS-02",
+  "enunciado": "Uma força de 100 N forma ângulo \\(\\theta\\) com a horizontal, com \\(\\operatorname{sen}\\theta = 0{,}6\\) e \\(\\cos\\theta = 0{,}8\\). As componentes horizontal e vertical valem, respectivamente,",
+  "alternativas": {
+   "A": "80 N e 60 N.",
+   "B": "60 N e 80 N.",
+   "C": "40 N e 60 N.",
+   "D": "125 N e 167 N.",
+   "E": "100 N e 100 N."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Horizontal com cosseno; vertical com seno.\n\n- **B:** **Trocou** seno e cosseno.\n- **C:** A soma das componentes **não** precisa dar 100.\n- **D:** **Dividiu** em vez de multiplicar.\n- **E:** Não **decompôs**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0020",
+  "topico": "PEFIS-02",
+  "enunciado": "Duas forças de 10 N formam entre si ângulo de 60°. O módulo da resultante é",
+  "alternativas": {
+   "A": "20 N.",
+   "B": "15 N.",
+   "C": "10 N.",
+   "D": "\\(10\\sqrt2\\) N.",
+   "E": "\\(10\\sqrt3\\) N."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\sqrt{100 + 100 + 2 \\cdot 100 \\cdot 0{,}5}\\).\n\n- **A:** Seria com ângulo de **0°**.\n- **B:** **Multiplicou** por 1,5.\n- **C:** Seria com ângulo de **120°**.\n- **D:** Seria com ângulo de **90°**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0021",
+  "topico": "PEFIS-02",
+  "enunciado": "A resultante de duas forças de módulos 6 N e 10 N está, necessariamente, entre",
+  "alternativas": {
+   "A": "0 N e 16 N.",
+   "B": "6 N e 16 N.",
+   "C": "4 N e 10 N.",
+   "D": "4 N e 16 N.",
+   "E": "6 N e 10 N."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mínimo: diferença. Máximo: soma.\n\n- **A:** Só seria zero com módulos **iguais**.\n- **B:** O mínimo é a **diferença**.\n- **C:** O máximo é a **soma**.\n- **E:** São os **módulos** das forças.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0022",
+  "topico": "PEFIS-02",
+  "enunciado": "Um barco tem velocidade própria de 8 m/s e desce um rio cuja correnteza é de 3 m/s. Depois, sobe o mesmo rio. As velocidades em relação à margem são, respectivamente,",
+  "alternativas": {
+   "A": "11 m/s e 8 m/s.",
+   "B": "11 m/s e 5 m/s.",
+   "C": "5 m/s e 11 m/s.",
+   "D": "8,5 m/s e 8,5 m/s.",
+   "E": "8 m/s e 8 m/s."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Soma na descida; subtração na subida.\n\n- **A:** Na subida, a correnteza **atrapalha**.\n- **C:** Estão **trocadas**.\n- **D:** Vale para a **travessia** perpendicular.\n- **E:** Ignorou a **correnteza**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0023",
+  "topico": "PEFIS-02",
+  "enunciado": "A soma de três vetores, colocados um após o outro, formou um triângulo **fechado**. A resultante é",
+  "alternativas": {
+   "A": "impossível de determinar sem os módulos.",
+   "B": "a soma dos três módulos.",
+   "C": "igual ao maior deles.",
+   "D": "igual ao perímetro do triângulo.",
+   "E": "nula."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O fim do último coincide com o início do primeiro.\n\n- **A:** O fechamento **já** responde.\n- **B:** Só se tivessem o **mesmo** sentido.\n- **C:** Seria preciso um lado **aberto**.\n- **D:** A soma é **vetorial**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0024",
+  "topico": "PEFIS-02",
+  "enunciado": "Um avião voa para o norte a 240 km/h em relação ao ar, e o vento sopra para o leste a 70 km/h. A velocidade em relação ao solo tem módulo de",
+  "alternativas": {
+   "A": "250 km/h.",
+   "B": "310 km/h.",
+   "C": "240 km/h.",
+   "D": "155 km/h.",
+   "E": "170 km/h."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\sqrt{57.600 + 4.900}\\).\n\n- **B:** **Somou** os módulos.\n- **C:** Ignorou o **vento**.\n- **D:** Fez a **média**.\n- **E:** **Subtraiu** os módulos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0025",
+  "topico": "PEFIS-02",
+  "enunciado": "Dados \\(\\vec a = (3, -2)\\) e \\(\\vec b = (1, 5)\\), o vetor \\(2\\vec a + \\vec b\\) é",
+  "alternativas": {
+   "A": "(8, 6).",
+   "B": "(7, 9).",
+   "C": "(7, 1).",
+   "D": "(4, 3).",
+   "E": "(5, −9)."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\((6 + 1, -4 + 5)\\).\n\n- **A:** Dobrou a **soma**.\n- **B:** Errou o **sinal** de −4.\n- **D:** Esqueceu o fator **2**.\n- **E:** **Subtraiu** b.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0026",
+  "topico": "PEFIS-02",
+  "enunciado": "Um bloco de peso 200 N está sobre um plano inclinado de 30°. A componente do peso **paralela** ao plano é",
+  "alternativas": {
+   "A": "173 N.",
+   "B": "400 N.",
+   "C": "100 N.",
+   "D": "200 N.",
+   "E": "50 N."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(P\\operatorname{sen}30°\\).\n\n- **A:** Usou o **cosseno**: é a perpendicular ao plano.\n- **B:** **Dividiu** pelo seno.\n- **D:** É o peso **total**.\n- **E:** Dividiu por **4**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0027",
+  "topico": "PEFIS-02",
+  "enunciado": "Ao multiplicar um vetor por −2, obtém-se um vetor",
+  "alternativas": {
+   "A": "perpendicular ao original.",
+   "B": "de módulo negativo.",
+   "C": "com metade do módulo e sentido oposto.",
+   "D": "com o dobro do módulo e sentido oposto.",
+   "E": "com o dobro do módulo e o mesmo sentido."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O sinal inverte o sentido.\n\n- **A:** A **direção** é a mesma.\n- **B:** Módulo **nunca** é negativo.\n- **C:** O fator é **2**, e não ½.\n- **E:** O **sinal** foi ignorado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0028",
+  "topico": "PEFIS-02",
+  "enunciado": "Uma pessoa anda 5 m para o norte, 12 m para o leste e 5 m para o sul. O módulo do deslocamento e a distância percorrida são, respectivamente,",
+  "alternativas": {
+   "A": "22 m e 12 m.",
+   "B": "13 m e 22 m.",
+   "C": "22 m e 22 m.",
+   "D": "12 m e 12 m.",
+   "E": "12 m e 22 m."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Norte e sul se cancelam.\n\n- **A:** Estão **trocados**.\n- **B:** Esqueceu o trecho para o **sul** no deslocamento.\n- **C:** O deslocamento é **vetorial**.\n- **D:** A distância soma **todos** os trechos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0029",
+  "topico": "PEFIS-02",
+  "enunciado": "Se a resultante das forças sobre um corpo é nula, é correto afirmar que",
+  "alternativas": {
+   "A": "o corpo está, com certeza, em repouso.",
+   "B": "as forças se equilibram, mesmo que haja várias.",
+   "C": "não há nenhuma força aplicada sobre o corpo.",
+   "D": "o corpo está acelerando.",
+   "E": "todas as forças têm o mesmo módulo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A soma vetorial é zero.\n\n- **A:** Pode estar em **MRU**.\n- **C:** Pode haver **várias**, em equilíbrio.\n- **D:** A aceleração é **nula**.\n- **E:** Não é **necessário**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0030",
+  "topico": "PEFIS-02",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A soma de dois vetores não nulos pode ser nula.\n\n( ) O módulo da soma é sempre igual à soma dos módulos.\n\n( ) Vetores de mesmo módulo podem ser diferentes.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "F – F – V.",
+   "D": "V – F – V.",
+   "E": "F – V – F."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A igualdade dos módulos só vale para vetores de **mesma direção e sentido**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0031",
+  "topico": "PEFIS-02",
+  "enunciado": "O módulo do vetor \\(\\vec v = (-5, 12)\\) é",
+  "alternativas": {
+   "A": "13",
+   "B": "17",
+   "C": "10,9",
+   "D": "169",
+   "E": "7"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\sqrt{25 + 144}\\).\n\n- **B:** Somou os **módulos**.\n- **C:** **Subtraiu** 25 de 144.\n- **D:** Esqueceu a **raiz**.\n- **E:** **Somou** −5 e 12.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0032",
+  "topico": "PEFIS-02",
+  "enunciado": "Três cordas puxam um poste, em um plano horizontal: 30 N para o leste, 30 N para o norte e \\(30\\sqrt2\\) N para o sudoeste. A resultante é",
+  "alternativas": {
+   "A": "60 N.",
+   "B": "\\(60\\sqrt2\\) N.",
+   "C": "102 N.",
+   "D": "\\(30\\sqrt2\\) N.",
+   "E": "nula."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As duas primeiras somam \\(30\\sqrt2\\) N para o nordeste.\n\n- **A:** Somou só as duas **primeiras**, sem usar vetores.\n- **B:** **Somou** a terceira, que é oposta.\n- **C:** **Somou** os três módulos.\n- **D:** Ignorou a **terceira**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0033",
+  "topico": "PEFIS-02",
+  "enunciado": "Uma lanterna de 40 N está suspensa por dois cabos simétricos, cada um formando 60° com a **vertical**. A tração em cada cabo é",
+  "alternativas": {
+   "A": "40 N.",
+   "B": "20 N.",
+   "C": "80 N.",
+   "D": "23 N.",
+   "E": "34,6 N."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(2T\\cos60° = 40\\).\n\n- **B:** Só se os cabos fossem **verticais**.\n- **C:** Esqueceu que são **dois** cabos.\n- **D:** Usou o **seno** de 60°.\n- **E:** **Multiplicou** pelo cosseno de 30°.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0034",
+  "topico": "PEFIS-02",
+  "enunciado": "Um nadador, com velocidade própria de 5 m/s, quer atravessar um rio **perpendicularmente** às margens, com correnteza de 3 m/s. Em um rio de 80 m de largura, ele leva",
+  "alternativas": {
+   "A": "10 s.",
+   "B": "20 s.",
+   "C": "13,7 s.",
+   "D": "40 s.",
+   "E": "16 s."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Velocidade resultante: \\(\\sqrt{25 - 9} = 4\\) m/s.\n\n- **A:** **Somou**: 8 m/s.\n- **C:** Usou \\(\\sqrt{25 \\mathbf{+} 9}\\).\n- **D:** **Subtraiu**: 2 m/s.\n- **E:** Usou a velocidade **própria**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0035",
+  "topico": "PEFIS-02",
+  "enunciado": "Duas forças perpendiculares têm resultante de 25 N. Se uma vale 7 N, a outra vale",
+  "alternativas": {
+   "A": "16 N.",
+   "B": "18 N.",
+   "C": "24 N.",
+   "D": "26 N.",
+   "E": "32 N."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\sqrt{625 - 49}\\).\n\n- **A:** Fez a **média**.\n- **B:** **Subtraiu** os módulos.\n- **D:** Usou \\(\\sqrt{625 \\mathbf{+} 49}\\).\n- **E:** **Somou** os módulos.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0036",
+  "topico": "PEFIS-02",
+  "enunciado": "A velocidade de uma viatura muda de 20 m/s para o norte para 20 m/s para o leste em 4 s. O módulo da aceleração média é",
+  "alternativas": {
+   "A": "5 m/s².",
+   "B": "0",
+   "C": "\\(20\\sqrt2\\) m/s².",
+   "D": "\\(5\\sqrt2\\) m/s².",
+   "E": "10 m/s²."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(|\\Delta\\vec v| = 20\\sqrt2\\) m/s.\n\n- **A:** Dividiu **20** por 4.\n- **B:** O módulo não mudou, mas a **direção** mudou.\n- **C:** Esqueceu de dividir pelo **tempo**.\n- **E:** **Somou** os módulos.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0037",
+  "topico": "PEFIS-02",
+  "enunciado": "Para que \\(\\vec a = (k, 6)\\) e \\(\\vec b = (4, 12)\\) tenham a **mesma direção**, \\(k\\) deve ser",
+  "alternativas": {
+   "A": "4",
+   "B": "2",
+   "C": "−18",
+   "D": "−2",
+   "E": "8"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac{k}{4} = \\tfrac{6}{12}\\).\n\n- **A:** Assim, só a primeira **coordenada** seria igual.\n- **C:** Seriam **perpendiculares**.\n- **D:** Errou a **subtração**: \\(4 - 6\\).\n- **E:** **Inverteu** a proporção.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0038",
+  "topico": "PEFIS-02",
+  "enunciado": "A chuva cai na vertical a 9 m/s, e um carro anda a 12 m/s. Para o motorista, a velocidade das gotas tem módulo de",
+  "alternativas": {
+   "A": "3 m/s.",
+   "B": "12 m/s.",
+   "C": "15 m/s.",
+   "D": "9 m/s.",
+   "E": "21 m/s."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Composição: \\(\\sqrt{81 + 144}\\).\n\n- **A:** **Subtraiu** os módulos.\n- **B:** É a velocidade do **carro**.\n- **D:** É a velocidade em relação ao **solo**.\n- **E:** **Somou** os módulos.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0039",
+  "topico": "PEFIS-02",
+  "enunciado": "Quatro forças agem em um ponto: 12 N para o norte, 4 N para o sul, 9 N para o leste e 3 N para o oeste. A resultante tem módulo de",
+  "alternativas": {
+   "A": "10 N.",
+   "B": "14 N.",
+   "C": "2 N.",
+   "D": "28 N.",
+   "E": "15 N."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 8 N para o norte e 6 N para o leste.\n\n- **B:** Somou 8 e 6 **sem** usar Pitágoras.\n- **C:** **Subtraiu** 6 de 8.\n- **D:** **Somou** os módulos.\n- **E:** Ignorou as forças **contrárias**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-02-0040",
+  "topico": "PEFIS-02",
+  "enunciado": "Uma força \\(\\vec F\\) de 50 N é decomposta em componentes perpendiculares, uma delas de 30 N. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A outra componente vale 40 N.\n\nII. A soma dos módulos das componentes é 50 N.\n\nIII. As componentes, juntas, substituem a força original.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\sqrt{2.500 - 900} = 40\\). A soma dos módulos é **70 N**; é a soma **vetorial** que dá 50 N.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

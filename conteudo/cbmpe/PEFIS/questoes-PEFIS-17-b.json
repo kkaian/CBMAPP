@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEFIS-17-0013",
+  "topico": "PEFIS-17",
+  "enunciado": "Calor é",
+  "alternativas": {
+   "A": "energia térmica em trânsito, por diferença de temperatura.",
+   "B": "uma substância dentro dos corpos.",
+   "C": "a quantidade de fogo de um corpo.",
+   "D": "o mesmo que temperatura alta.",
+   "E": "a medida da agitação das partículas de um corpo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Passa do mais quente para o mais frio.\n\n- **B:** Teoria **abandonada**.\n- **C:** Não é conceito **físico**.\n- **D:** São grandezas **diferentes**.\n- **E:** Isso é **temperatura**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0014",
+  "topico": "PEFIS-17",
+  "enunciado": "A temperatura de 27 °C, em kelvin, é",
+  "alternativas": {
+   "A": "246 K.",
+   "B": "273 K.",
+   "C": "300 K.",
+   "D": "80,6 K.",
+   "E": "327 K."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(27 + 273\\).\n\n- **A:** **Subtraiu**.\n- **B:** É **0 °C**.\n- **D:** É o valor em **°F**.\n- **E:** Somou **300**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0015",
+  "topico": "PEFIS-17",
+  "enunciado": "Dois corpos em contato estão em **equilíbrio térmico** quando têm",
+  "alternativas": {
+   "A": "a mesma massa.",
+   "B": "a mesma temperatura.",
+   "C": "a mesma quantidade de energia.",
+   "D": "o mesmo calor específico.",
+   "E": "o mesmo volume."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Cessa a troca de calor.\n\n- **A:** Não é a **condição**.\n- **C:** Podem ter energias **diferentes**.\n- **D:** Não é a **condição**.\n- **E:** Não é a **condição**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0016",
+  "topico": "PEFIS-17",
+  "enunciado": "A passagem do estado líquido para o sólido chama-se",
+  "alternativas": {
+   "A": "fusão.",
+   "B": "sublimação.",
+   "C": "solidificação.",
+   "D": "condensação.",
+   "E": "vaporização."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Libera calor.\n\n- **A:** É do **sólido** para o líquido.\n- **B:** É do sólido **direto** para o gasoso.\n- **D:** É do **gasoso** para o líquido.\n- **E:** É do líquido para o **gasoso**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0017",
+  "topico": "PEFIS-17",
+  "enunciado": "Para aquecer 200 g de água de 25 °C a 35 °C, com \\(c = 1\\) cal/(g·°C), são necessárias",
+  "alternativas": {
+   "A": "20 cal.",
+   "B": "2.000 cal.",
+   "C": "5.000 cal.",
+   "D": "7.000 cal.",
+   "E": "200 cal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(200 \\cdot 1 \\cdot 10\\).\n\n- **A:** **Dividiu** 200 por 10.\n- **C:** Usou a temperatura **inicial**.\n- **D:** Usou a temperatura **final**.\n- **E:** Usou variação de **1 °C**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0018",
+  "topico": "PEFIS-17",
+  "enunciado": "Um pico de febre de 40 °C corresponde, em Fahrenheit, a",
+  "alternativas": {
+   "A": "129,6 °F.",
+   "B": "72 °F.",
+   "C": "313 °F.",
+   "D": "54,2 °F.",
+   "E": "104 °F."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(1{,}8 \\cdot 40 + 32\\).\n\n- **A:** Somou 32 **antes** de multiplicar.\n- **B:** Esqueceu de somar **32**.\n- **C:** É o valor em **kelvin**.\n- **D:** **Dividiu** por 1,8.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0019",
+  "topico": "PEFIS-17",
+  "enunciado": "Misturam-se 100 g de água a 90 °C e 200 g de água a 30 °C, sem perdas. A temperatura final é",
+  "alternativas": {
+   "A": "50 °C.",
+   "B": "60 °C.",
+   "C": "70 °C.",
+   "D": "120 °C.",
+   "E": "40 °C."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac{9.000 + 6.000}{300}\\).\n\n- **B:** Fez a média **simples**.\n- **C:** **Trocou** os pesos.\n- **D:** **Somou**.\n- **E:** Deu peso **demais** à fria.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0020",
+  "topico": "PEFIS-17",
+  "enunciado": "Um metal de 500 g recebe 3.000 cal e aquece 60 °C. Seu calor específico é, em cal/(g·°C),",
+  "alternativas": {
+   "A": "1",
+   "B": "0,01",
+   "C": "10",
+   "D": "0,1",
+   "E": "6"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(3.000 \\div 30.000\\).\n\n- **A:** É o da **água**.\n- **B:** Errou **uma** casa.\n- **C:** **Inverteu** a divisão.\n- **E:** Dividiu só pela **massa**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0021",
+  "topico": "PEFIS-17",
+  "enunciado": "Para vaporizar 20 g de água já a 100 °C, com \\(L_v = 540\\) cal/g, são necessárias",
+  "alternativas": {
+   "A": "2.000 cal.",
+   "B": "1.600 cal.",
+   "C": "27 cal.",
+   "D": "10.800 cal.",
+   "E": "12.800 cal."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(20 \\cdot 540\\).\n\n- **A:** Calculou calor **sensível** de 100 °C.\n- **B:** Usou o calor latente de **fusão**.\n- **C:** **Dividiu**.\n- **E:** **Somou** o aquecimento desde 0 °C.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0022",
+  "topico": "PEFIS-17",
+  "enunciado": "Durante a fusão do gelo puro, a pressão constante,",
+  "alternativas": {
+   "A": "a temperatura não muda, embora haja absorção de calor.",
+   "B": "o gelo libera calor.",
+   "C": "não há troca de calor.",
+   "D": "a temperatura aumenta de modo uniforme até a água ferver.",
+   "E": "a massa total diminui."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O calor é latente.\n\n- **B:** Ele **absorve**.\n- **C:** Há **absorção**.\n- **D:** Ela fica em **0 °C** durante a fusão.\n- **E:** Ela se **conserva**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0023",
+  "topico": "PEFIS-17",
+  "enunciado": "A água é usada para combater incêndios, sobretudo, porque",
+  "alternativas": {
+   "A": "aumenta a temperatura do combustível.",
+   "B": "não conduz eletricidade em nenhuma hipótese.",
+   "C": "tem baixo calor específico.",
+   "D": "é menos densa que o ar.",
+   "E": "absorve muito calor ao aquecer e vaporizar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Alto calor específico e alto calor latente.\n\n- **A:** Ela **reduz**.\n- **B:** A água comum **conduz**.\n- **C:** Ele é **alto**.\n- **D:** É mais **densa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0024",
+  "topico": "PEFIS-17",
+  "enunciado": "Uma variação de 45 °F corresponde, em graus Celsius, a uma variação de",
+  "alternativas": {
+   "A": "13 °C.",
+   "B": "45 °C.",
+   "C": "25 °C.",
+   "D": "81 °C.",
+   "E": "7,2 °C."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(45 \\div 1{,}8\\).\n\n- **A:** **Subtraiu** 32.\n- **B:** As escalas têm graus **diferentes**.\n- **D:** **Multiplicou**.\n- **E:** Subtraiu **32**: isso é para temperatura, não para variação.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0025",
+  "topico": "PEFIS-17",
+  "enunciado": "Comparando areia e água do mar ao sol, a areia esquenta mais depressa porque",
+  "alternativas": {
+   "A": "tem temperatura de fusão menor que a da água do mar.",
+   "B": "tem menor calor específico.",
+   "C": "está mais perto do Sol.",
+   "D": "tem maior calor específico.",
+   "E": "recebe mais luz do Sol que a água."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Precisa de menos calor para o mesmo aquecimento.\n\n- **A:** É muito **maior**.\n- **C:** A diferença é **desprezível**.\n- **D:** É o **contrário**.\n- **E:** Recebem quase o **mesmo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0026",
+  "topico": "PEFIS-17",
+  "enunciado": "Um bloco de gelo de 50 g, a −20 °C, é aquecido até 0 °C, sem derreter. Com \\(c_{gelo} = 0{,}5\\) cal/(g·°C), o calor absorvido é",
+  "alternativas": {
+   "A": "4.000 cal.",
+   "B": "1.000 cal.",
+   "C": "4.500 cal.",
+   "D": "25 cal.",
+   "E": "500 cal."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(50 \\cdot 0{,}5 \\cdot 20\\).\n\n- **A:** Calculou a **fusão**.\n- **B:** Usou o calor específico da **água**.\n- **C:** **Somou** a fusão.\n- **D:** Esqueceu a **variação**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0027",
+  "topico": "PEFIS-17",
+  "enunciado": "Em uma cidade de grande altitude, a água ferve a menos de 100 °C porque",
+  "alternativas": {
+   "A": "a pressão atmosférica é maior.",
+   "B": "o ar é mais quente.",
+   "C": "a gravidade é muito menor.",
+   "D": "a pressão atmosférica é menor.",
+   "E": "a água tem outra composição química em lugares altos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O vapor vence a pressão externa mais cedo.\n\n- **A:** É **menor**.\n- **B:** Em geral, é mais **frio**.\n- **C:** A diferença é **mínima**.\n- **E:** É a **mesma** substância.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0028",
+  "topico": "PEFIS-17",
+  "enunciado": "A capacidade térmica de um corpo de 400 g com calor específico de 0,2 cal/(g·°C) é",
+  "alternativas": {
+   "A": "400,2 cal/°C.",
+   "B": "2.000 cal/°C.",
+   "C": "80 cal/°C.",
+   "D": "8 cal/°C.",
+   "E": "0,0005 cal/°C."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(C = mc\\).\n\n- **A:** **Somou**.\n- **B:** **Dividiu**.\n- **D:** Errou **uma** casa.\n- **E:** **Inverteu** a divisão.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0029",
+  "topico": "PEFIS-17",
+  "enunciado": "O orvalho se forma sobre as plantas, de madrugada, pela",
+  "alternativas": {
+   "A": "evaporação da água das folhas.",
+   "B": "condensação do vapor de água do ar.",
+   "C": "fusão do gelo do solo.",
+   "D": "chuva fina que cai de madrugada.",
+   "E": "sublimação da água."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A superfície fria fica abaixo do ponto de orvalho.\n\n- **A:** É o processo **inverso**.\n- **C:** Não há **gelo**.\n- **D:** Não é **precipitação**.\n- **E:** Não há passagem **direta** ao gasoso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0030",
+  "topico": "PEFIS-17",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A evaporação ocorre em qualquer temperatura do líquido.\n\n( ) O calor flui espontaneamente do corpo frio para o quente.\n\n( ) 1 cal equivale a, aproximadamente, 4,2 J.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – F – V.",
+   "C": "F – V – V.",
+   "D": "V – F – V.",
+   "E": "V – V – F."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O fluxo espontâneo é do **quente** para o frio.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0031",
+  "topico": "PEFIS-17",
+  "enunciado": "Um aquecedor de 420 W aquece 1 kg de água, com \\(c = 4.200\\) J/(kg·°C). Sem perdas, em 100 s a temperatura sobe",
+  "alternativas": {
+   "A": "10 °C.",
+   "B": "0,1 °C.",
+   "C": "42 °C.",
+   "D": "100 °C.",
+   "E": "1 °C."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(42.000 \\div 4.200\\).\n\n- **B:** Usou **1 s**.\n- **C:** Leu 42.000 J como **42** °C.\n- **D:** Errou **uma** casa.\n- **E:** Errou **uma** casa.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0032",
+  "topico": "PEFIS-17",
+  "enunciado": "Colocam-se 100 g de gelo a 0 °C em 300 g de água a 40 °C, sem perdas. Com \\(L_f = 80\\) cal/g, a temperatura final é",
+  "alternativas": {
+   "A": "20 °C.",
+   "B": "30 °C.",
+   "C": "0 °C.",
+   "D": "13,3 °C.",
+   "E": "10 °C."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(12.000 - 8.000 = 4.000\\); \\(4.000 \\div 400\\).\n\n- **A:** Fez a média **simples**.\n- **B:** Esqueceu o calor de **fusão**.\n- **C:** A água tem calor de **sobra**.\n- **D:** Dividiu por **300**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0033",
+  "topico": "PEFIS-17",
+  "enunciado": "Colocam-se 200 g de gelo a 0 °C em 200 g de água a 50 °C, sem perdas. Com \\(L_f = 80\\) cal/g, ao final há",
+  "alternativas": {
+   "A": "só água, a uma temperatura entre 0 °C e 25 °C.",
+   "B": "só água, a 25 °C.",
+   "C": "só gelo, a 0 °C.",
+   "D": "gelo e água, a 0 °C.",
+   "E": "só água, a 0 °C."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 10.000 cal derretem só 125 g.\n\n- **A:** O calor **não** basta para derreter tudo.\n- **B:** Esqueceu a **fusão**.\n- **C:** Parte **derrete**.\n- **E:** Seriam precisas **16.000** cal.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0034",
+  "topico": "PEFIS-17",
+  "enunciado": "Para levar 10 g de gelo a −10 °C até vapor a 100 °C, com \\(c_{gelo} = 0{,}5\\), \\(c_{água} = 1\\), \\(L_f = 80\\) e \\(L_v = 540\\) (cal e g), são necessárias",
+  "alternativas": {
+   "A": "7.200 cal.",
+   "B": "7.250 cal.",
+   "C": "6.250 cal.",
+   "D": "1.850 cal.",
+   "E": "6.450 cal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(50 + 800 + 1.000 + 5.400\\).\n\n- **A:** Esqueceu o aquecimento do **gelo**.\n- **C:** Esqueceu o aquecimento da **água**.\n- **D:** Esqueceu a **vaporização**.\n- **E:** Esqueceu a **fusão**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0035",
+  "topico": "PEFIS-17",
+  "enunciado": "Uma peça de 200 g a 300 °C é mergulhada em 500 g de água a 20 °C. O equilíbrio ocorre a 30 °C, sem perdas. O calor específico da peça, em cal/(g·°C), é, aproximadamente,",
+  "alternativas": {
+   "A": "0,93",
+   "B": "0,25",
+   "C": "0,093",
+   "D": "10,8",
+   "E": "0,083"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(200c \\cdot 270 = 5.000\\).\n\n- **A:** Errou **uma** casa.\n- **B:** Usou variação de **100** °C.\n- **D:** **Inverteu** a divisão.\n- **E:** Usou variação de **300** °C.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0036",
+  "topico": "PEFIS-17",
+  "enunciado": "Uma escala X marca 10 °X no gelo fundente e 90 °X na água em ebulição. A temperatura de 50 °C corresponde a",
+  "alternativas": {
+   "A": "50 °X.",
+   "B": "60 °X.",
+   "C": "45 °X.",
+   "D": "40 °X.",
+   "E": "62,5 °X."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Metade do intervalo: \\(10 + 40\\).\n\n- **B:** **Somou** 10 a 50.\n- **C:** Fez **metade** de 90.\n- **D:** Esqueceu os **10** iniciais.\n- **E:** Usou a razão **100 para 80**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0037",
+  "topico": "PEFIS-17",
+  "enunciado": "Um copo com água e gelo, sobre a mesa, permanece a 0 °C por muito tempo, embora receba calor do ambiente. Isso ocorre porque o calor",
+  "alternativas": {
+   "A": "transforma água em gelo.",
+   "B": "é usado para derreter o gelo.",
+   "C": "é destruído dentro do copo.",
+   "D": "não atravessa o vidro do copo.",
+   "E": "é devolvido ao ar na mesma quantidade em que entra."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Enquanto houver gelo, a temperatura não sobe.\n\n- **A:** O gelo **derrete**.\n- **C:** Energia se **conserva**.\n- **D:** **Atravessa**.\n- **E:** O fluxo líquido é para **dentro**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0038",
+  "topico": "PEFIS-17",
+  "enunciado": "Um radiador usa 5 L de água por minuto, que se aquece de 30 °C a 80 °C. Com \\(c = 1\\) cal/(g·°C), o calor retirado por minuto é",
+  "alternativas": {
+   "A": "25 kcal.",
+   "B": "0,25 kcal.",
+   "C": "250 kcal.",
+   "D": "550 kcal.",
+   "E": "400 kcal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(5.000 \\cdot 50\\) cal.\n\n- **A:** Errou **uma** casa.\n- **B:** Usou **5 g**.\n- **D:** **Somou** as temperaturas.\n- **E:** Usou a temperatura **final**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0039",
+  "topico": "PEFIS-17",
+  "enunciado": "Um jato lança 50 kg de água a 25 °C. Se só metade vaporiza a 100 °C e o restante sai a 100 °C, com \\(c = 1\\) e \\(L_v = 540\\) kcal/kg, o calor absorvido é",
+  "alternativas": {
+   "A": "30.750 kcal.",
+   "B": "13.500 kcal.",
+   "C": "3.750 kcal.",
+   "D": "17.250 kcal.",
+   "E": "15.375 kcal."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(50 \\cdot 75 + 25 \\cdot 540\\).\n\n- **A:** Vaporizou **tudo**.\n- **B:** Esqueceu o **aquecimento**.\n- **C:** Esqueceu a **vaporização**.\n- **E:** Aqueceu só **metade**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-17-0040",
+  "topico": "PEFIS-17",
+  "enunciado": "Massas iguais de água e de óleo, com \\(c_{óleo}\\) igual à metade do da água, recebem a mesma quantidade de calor. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O óleo tem variação de temperatura duas vezes maior.\n\nII. A capacidade térmica da água é maior.\n\nIII. Partindo da mesma temperatura, o óleo, depois de aquecido, cede calor à água, se misturados.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Menor calor específico, maior variação. O óleo fica **mais quente** e, por isso, cede calor.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
