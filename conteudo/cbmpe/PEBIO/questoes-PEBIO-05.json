@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-05-0001",
+  "topico": "PEBIO-05",
+  "enunciado": "Na técnica do DNA recombinante, o gene humano da insulina é inserido em um plasmídeo de bactéria. O gene e o plasmídeo são chamados, respectivamente, de",
+  "alternativas": {
+   "A": "vetor e clone.",
+   "B": "inserto e vetor.",
+   "C": "vetor e inserto.",
+   "D": "príon e plasma.",
+   "E": "códon e anticódon."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O inserto é o DNA de interesse; o vetor o carrega.\n\n- **A:** O gene é o inserto.\n- **C:** Está invertido.\n- **D:** Príon é proteína infecciosa.\n- **E:** São trincas de RNA.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0002",
+  "topico": "PEBIO-05",
+  "enunciado": "As enzimas usadas para cortar o DNA em pontos específicos, na engenharia genética, são as",
+  "alternativas": {
+   "A": "ligases.",
+   "B": "polimerases.",
+   "C": "enzimas de restrição.",
+   "D": "lipases.",
+   "E": "amilases."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Funcionam como \"tesouras\" moleculares.\n\n- **A:** Elas **colam** os pedaços.\n- **B:** Montam fitas novas.\n- **D:** Digerem gorduras.\n- **E:** Digerem amido.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0003",
+  "topico": "PEBIO-05",
+  "enunciado": "Sobre organismos geneticamente modificados (OGM) e transgênicos, é correto afirmar que",
+  "alternativas": {
+   "A": "transgênicos são obtidos por cruzamento comum.",
+   "B": "todo OGM é transgênico, mas nem todo transgênico é OGM.",
+   "C": "só plantas podem ser transgênicas.",
+   "D": "todo transgênico é OGM, mas nem todo OGM é transgênico.",
+   "E": "os dois termos têm sempre o mesmo significado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O transgênico recebeu gene de **outra espécie**.\n\n- **A:** Exigem engenharia genética.\n- **B:** A relação está invertida.\n- **C:** Há bactérias e animais transgênicos.\n- **E:** O OGM pode ter genes só da própria espécie.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0004",
+  "topico": "PEBIO-05",
+  "enunciado": "Em um desabamento, restaram apenas ossos muito degradados de uma vítima. Para comparar o material com o de um parente da linhagem materna, é especialmente útil o DNA",
+  "alternativas": {
+   "A": "mitocondrial.",
+   "B": "do cromossomo Y.",
+   "C": "do plasma sanguíneo dos ossos.",
+   "D": "dos ribossomos.",
+   "E": "das hemácias."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Vem só da mãe e existe em muitas cópias por célula, o que ajuda em material degradado.\n\n- **B:** Segue a linhagem **paterna**, entre homens.\n- **C:** O plasma é líquido e não é a fonte indicada.\n- **D:** Eles têm RNA e proteínas.\n- **E:** Elas não têm núcleo nem mitocôndrias.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0005",
+  "topico": "PEBIO-05",
+  "enunciado": "A PCR dobra a quantidade de um trecho de DNA a cada ciclo. Partindo de uma única molécula, depois de 5 ciclos haverá",
+  "alternativas": {
+   "A": "16 moléculas.",
+   "B": "25 moléculas.",
+   "C": "64 moléculas.",
+   "D": "10 moléculas.",
+   "E": "32 moléculas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(2^5 = 32\\).\n\n- **A:** Contou quatro ciclos.\n- **B:** Calculou \\(5^2\\).\n- **C:** Contou seis ciclos.\n- **D:** Multiplicou 2 por 5.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0006",
+  "topico": "PEBIO-05",
+  "enunciado": "Para clonar a ovelha Dolly, usou-se o núcleo de uma célula da ovelha A, o óvulo sem núcleo da ovelha B e o útero da ovelha C. O DNA nuclear de Dolly era igual ao da ovelha",
+  "alternativas": {
+   "A": "B.",
+   "B": "B e C, em partes iguais.",
+   "C": "A.",
+   "D": "A e B, em partes iguais.",
+   "E": "C."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O clone é cópia de quem doou o **núcleo**.\n\n- **A:** Ela forneceu o citoplasma e o DNA mitocondrial.\n- **B:** Nenhuma das duas forneceu o núcleo.\n- **D:** Isso ocorreria em uma fecundação comum entre dois genitores.\n- **E:** Ela apenas gestou.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0007",
+  "topico": "PEBIO-05",
+  "enunciado": "As células-tronco da medula óssea de um adulto são classificadas como multipotentes porque",
+  "alternativas": {
+   "A": "não conseguem se dividir.",
+   "B": "originam apenas alguns tipos de células.",
+   "C": "originam um organismo completo, inclusive a placenta.",
+   "D": "originam todos os tecidos do corpo.",
+   "E": "já terminaram a diferenciação."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Formam as células do sangue. São usadas contra leucemias.\n\n- **A:** A renovação é uma marca das células-tronco.\n- **C:** É a célula **totipotente**.\n- **D:** É a célula **pluripotente**.\n- **E:** Ainda podem se diferenciar.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0008",
+  "topico": "PEBIO-05",
+  "enunciado": "As células iPS são de grande interesse para a medicina porque são",
+  "alternativas": {
+   "A": "células embrionárias retiradas do útero.",
+   "B": "células que perderam o DNA.",
+   "C": "bactérias que produzem hormônios humanos.",
+   "D": "células adultas reprogramadas para se tornarem pluripotentes.",
+   "E": "óvulos fecundados em laboratório e congelados para uso posterior."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Podem vir do próprio paciente e dispensam embriões.\n\n- **A:** Não vêm de embriões.\n- **B:** O DNA é mantido.\n- **C:** Isso é o uso de DNA recombinante.\n- **E:** Isso é fertilização in vitro.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0009",
+  "topico": "PEBIO-05",
+  "enunciado": "Em um exame de paternidade, constatou-se que uma das marcas genéticas da criança não está na mãe nem no suposto pai, e isso se repetiu em várias regiões do DNA. A conclusão mais adequada é que",
+  "alternativas": {
+   "A": "o homem não é o pai biológico.",
+   "B": "a mãe não é a mãe biológica.",
+   "C": "o exame é inútil, pois o DNA muda com a idade.",
+   "D": "a criança é um clone.",
+   "E": "o homem é o pai, pois sempre surgem marcas novas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Toda marca que não veio da mãe tem de estar no pai.\n\n- **B:** A outra metade das marcas é compatível com ela.\n- **C:** O DNA usado no exame é estável.\n- **D:** Um clone teria o DNA igual ao do doador.\n- **E:** Mutações são raras e não explicam várias diferenças.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0010",
+  "topico": "PEBIO-05",
+  "enunciado": "O uso de microrganismos para degradar o petróleo derramado no mar é um exemplo de",
+  "alternativas": {
+   "A": "terapia gênica.",
+   "B": "biorremediação.",
+   "C": "clonagem reprodutiva.",
+   "D": "eutrofização.",
+   "E": "xenotransplante."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os micróbios usam o poluente como alimento.\n\n- **A:** Trata doenças com genes.\n- **C:** Gera um organismo inteiro.\n- **D:** É um problema ambiental.\n- **E:** É o transplante entre espécies.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0011",
+  "topico": "PEBIO-05",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre biotecnologia.",
+  "alternativas": {
+   "A": "A terapia gênica somática altera o DNA de todos os descendentes do paciente.",
+   "B": "A eletroforese separa fragmentos de DNA pelo tamanho.",
+   "C": "Gêmeos idênticos podem ser considerados clones naturais.",
+   "D": "O milho Bt recebeu um gene de bactéria que o protege de lagartas.",
+   "E": "A clonagem terapêutica busca obter células para tratamento."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A terapia gênica **somática** só afeta o paciente. Para passar aos descendentes, teria de atingir células germinativas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0012",
+  "topico": "PEBIO-05",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O DNA de uma amostra de sangue é obtido dos leucócitos.\n\nII. A técnica CRISPR permite cortar o DNA em um ponto escolhido.\n\nIII. Na eletroforese, os fragmentos menores percorrem distâncias maiores.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I**: as hemácias não têm núcleo. **II**: a enzima Cas9 é guiada até o ponto. **III**: os menores passam com mais facilidade pelo gel.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

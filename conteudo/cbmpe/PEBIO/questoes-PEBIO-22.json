@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-22-0001",
+  "topico": "PEBIO-22",
+  "enunciado": "Entre as infecções sexualmente transmissíveis a seguir, existem vacinas contra",
+  "alternativas": {
+   "A": "HPV e hepatite B.",
+   "B": "clamídia e tricomoníase.",
+   "C": "hepatite C e HIV.",
+   "D": "HIV e herpes genital.",
+   "E": "sífilis e gonorreia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** As duas estão no calendário do SUS.\n\n- **B:** Não há vacina.\n- **C:** Não há vacina.\n- **D:** Ainda não há vacina de uso geral.\n- **E:** Tratam-se com antibiótico; não têm vacina no calendário como prevenção.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0002",
+  "topico": "PEBIO-22",
+  "enunciado": "Na sífilis primária, a lesão característica é uma ferida",
+  "alternativas": {
+   "A": "com bolhas que voltam sempre no mesmo lugar.",
+   "B": "com corrimento amarelado e purulento.",
+   "C": "sem dor, que desaparece sozinha, embora a infecção continue.",
+   "D": "em forma de verruga.",
+   "E": "muito dolorosa, que só desaparece com o uso de antibiótico."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Por isso muita gente acha que sarou.\n\n- **A:** É o **herpes**.\n- **B:** É a **gonorreia**.\n- **D:** É o **HPV**.\n- **E:** Ferida dolorosa lembra o **cancro mole**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0003",
+  "topico": "PEBIO-22",
+  "enunciado": "Um profissional se feriu com uma agulha usada e procurou o serviço de saúde duas horas depois. Para prevenir o HIV, avalia-se o uso da",
+  "alternativas": {
+   "A": "antitetânica, que também age no HIV.",
+   "B": "PEP, iniciada em até 72 horas após a exposição.",
+   "C": "PrEP, iniciada em até 72 horas após a exposição.",
+   "D": "penicilina, em dose única.",
+   "E": "vacina contra o HIV."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O uso dura 28 dias; quanto antes, melhor.\n\n- **A:** Protege apenas do tétano.\n- **C:** PrEP é **antes**.\n- **D:** Trata a sífilis.\n- **E:** Não existe vacina em uso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0004",
+  "topico": "PEBIO-22",
+  "enunciado": "A diferença entre HIV e aids é que",
+  "alternativas": {
+   "A": "os termos significam a mesma coisa.",
+   "B": "o HIV é a doença, e a aids é o vírus.",
+   "C": "a aids tem cura, e o HIV não tem.",
+   "D": "o HIV é o vírus, e a aids é a fase avançada da infecção, com queda da imunidade.",
+   "E": "a aids é causada por uma bactéria oportunista, e o HIV é um vírus que a acompanha."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Com tratamento, a pessoa pode nunca chegar à aids.\n\n- **A:** Há pessoas com HIV e sem aids.\n- **B:** Está invertido.\n- **C:** As duas situações são controladas com tratamento.\n- **E:** A aids é causada pelo HIV.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0005",
+  "topico": "PEBIO-22",
+  "enunciado": "Uma pessoa com HIV que mantém o tratamento e tem carga viral indetectável",
+  "alternativas": {
+   "A": "já desenvolveu aids.",
+   "B": "não transmite o vírus por via sexual.",
+   "C": "transmite o vírus pelo abraço.",
+   "D": "transmite com mais facilidade.",
+   "E": "está curada e pode parar o tratamento."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É o conceito indetectável = intransmissível.\n\n- **A:** A situação mostra o controle da infecção.\n- **C:** O abraço não transmite.\n- **D:** É o contrário.\n- **E:** Se parar, o vírus volta a se multiplicar.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0006",
+  "topico": "PEBIO-22",
+  "enunciado": "O HIV pode ser transmitido",
+  "alternativas": {
+   "A": "pelo compartilhamento de agulhas.",
+   "B": "pelo uso do mesmo banheiro.",
+   "C": "pelo beijo no rosto.",
+   "D": "pela picada de mosquito.",
+   "E": "pelo aperto de mão."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O sangue contaminado é uma das vias.\n\n- **B:** Não há risco.\n- **C:** Não há risco.\n- **D:** O vírus não sobrevive nem se multiplica no inseto.\n- **E:** Não há risco.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0007",
+  "topico": "PEBIO-22",
+  "enunciado": "Uma mulher com infecção por clamídia não tratada, mesmo sem sintomas, corre maior risco de",
+  "alternativas": {
+   "A": "raquitismo.",
+   "B": "cirrose do fígado.",
+   "C": "câncer do colo do útero causado pela bactéria.",
+   "D": "queda dos linfócitos CD4.",
+   "E": "infertilidade e gravidez na tuba."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A inflamação deixa cicatrizes na tuba uterina.\n\n- **A:** É falta de vitamina D.\n- **B:** Está ligada às hepatites B e C.\n- **C:** O principal causador é o **HPV**.\n- **D:** É efeito do **HIV**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0008",
+  "topico": "PEBIO-22",
+  "enunciado": "Relacione as infecções aos agentes e assinale a alternativa com a sequência correta.\n\nI. Vírus.\n\nII. Bactéria.\n\nIII. Protozoário.\n\n( ) Tricomoníase.\n\n( ) Gonorreia.\n\n( ) Herpes genital.\n\n( ) Sífilis.",
+  "alternativas": {
+   "A": "III – I – II – II.",
+   "B": "II – III – I – II.",
+   "C": "III – II – I – II.",
+   "D": "III – II – I – I.",
+   "E": "I – II – III – II."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O nome *Trichomonas* é de protozoário; sífilis e gonorreia são bacterianas.\n\n- **A:** Trocou gonorreia e herpes.\n- **B:** Trocou tricomoníase e gonorreia.\n- **D:** A sífilis é bacteriana.\n- **E:** Trocou tricomoníase e herpes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0009",
+  "topico": "PEBIO-22",
+  "enunciado": "Mesmo vacinadas contra o HPV, as mulheres devem seguir com o rastreamento do câncer do colo do útero porque",
+  "alternativas": {
+   "A": "a vacina perde o efeito depois da primeira gravidez.",
+   "B": "o câncer do colo é causado por bactéria.",
+   "C": "o exame substitui a vacina.",
+   "D": "a vacina causa câncer.",
+   "E": "a vacina não protege contra todos os tipos do vírus."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O exame encontra lesões cedo, quando o tratamento é simples.\n\n- **A:** A gravidez não anula a proteção.\n- **B:** É causado, na grande maioria, pelo HPV.\n- **C:** Um **complementa** o outro.\n- **D:** Ela **previne**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0010",
+  "topico": "PEBIO-22",
+  "enunciado": "Uma pessoa teve relação de risco há cinco dias, e o teste de HIV deu negativo. A orientação correta é que",
+  "alternativas": {
+   "A": "o teste só funciona em quem tem sintomas.",
+   "B": "a infecção está descartada, pois o vírus aparece em poucas horas.",
+   "C": "ela deve começar a PEP naquele dia.",
+   "D": "o teste deve ser repetido, pois pode estar na janela imunológica.",
+   "E": "ela está imune ao vírus."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Leva algum tempo para a infecção aparecer no exame.\n\n- **A:** Ele detecta infecção sem sintoma.\n- **B:** Ainda é cedo.\n- **C:** O prazo de 72 horas já passou.\n- **E:** O teste não mostra imunidade.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0011",
+  "topico": "PEBIO-22",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre as infecções sexualmente transmissíveis.",
+  "alternativas": {
+   "A": "Uma pessoa sem sintomas pode transmitir a infecção.",
+   "B": "O tratamento dos parceiros evita a reinfecção.",
+   "C": "A sífilis pode passar da gestante para o bebê.",
+   "D": "A camisinha reduz o risco de transmissão.",
+   "E": "Quem já tratou a sífilis fica imune e não a adquire de novo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A sífilis **não deixa imunidade** duradoura: é possível pegar outra vez. As demais afirmações estão corretas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-22-0012",
+  "topico": "PEBIO-22",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A PrEP protege contra todas as infecções sexualmente transmissíveis.\n\nII. O HIV usa a transcriptase reversa para produzir DNA a partir de RNA.\n\nIII. A hepatite C pode ser curada com medicamentos.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** está errada: a PrEP protege do **HIV**, não das demais. **II** e **III** estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

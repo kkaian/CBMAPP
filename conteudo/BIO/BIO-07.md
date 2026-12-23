@@ -122,7 +122,7 @@ O ar expirado ainda tem **16% de O₂**: por isso a **ventilação boca a boca**
 | Situação | Conduta |
 |---|---|
 | obstrução **leve** (tosse, fala) | **estimular a tosse**, sem bater nas costas |
-| obstrução **grave**, adulto ou criança consciente | **compressões abdominais** (manobra de **Heimlich**): por trás, punho acima do umbigo, para dentro e para cima. Em **gestantes** e obesos, compressões **torácicas** |
+| obstrução **grave**, adulto ou criança consciente | **5 golpes nas costas** + **5 compressões abdominais** (manobra de **Heimlich**: por trás, punho acima do umbigo, para dentro e para cima), alternados. É a regra da AHA desde outubro de 2025; antes, ia-se direto ao Heimlich, e as provas antigas trazem assim. No **fim da gravidez**, compressões **torácicas** |
 | **lactente** (bebê) | **5 golpes nas costas** + **5 compressões torácicas**, alternados (sem Heimlich) |
 | vítima fica **inconsciente** | iniciar **RCP**; ao abrir a via aérea, olhar a boca e retirar o objeto **só se estiver visível** |
 

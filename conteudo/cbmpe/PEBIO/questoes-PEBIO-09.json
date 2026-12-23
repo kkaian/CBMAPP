@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-09-0001",
+  "topico": "PEBIO-09",
+  "enunciado": "O grupo de plantas que produz sementes, mas não produz frutos, é o das",
+  "alternativas": {
+   "A": "gimnospermas.",
+   "B": "briófitas.",
+   "C": "angiospermas.",
+   "D": "pteridófitas.",
+   "E": "algas verdes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O pinheiro é exemplo; o pinhão é a semente \"nua\".\n\n- **B:** Não têm sementes nem vasos.\n- **C:** Têm semente dentro do fruto.\n- **D:** Têm vasos, mas não sementes.\n- **E:** Não têm sementes.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0002",
+  "topico": "PEBIO-09",
+  "enunciado": "Os musgos são plantas pequenas e vivem em locais úmidos, principalmente porque",
+  "alternativas": {
+   "A": "têm sementes que germinam na água.",
+   "B": "não fazem fotossíntese.",
+   "C": "têm grãos de pólen levados pelo vento e dispensam a fecundação na água.",
+   "D": "têm raízes muito profundas.",
+   "E": "não têm vasos condutores e dependem da água para a fecundação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A água passa de célula a célula, o que limita a altura.\n\n- **A:** Não produzem sementes.\n- **B:** São autótrofos.\n- **C:** Os gametas masculinos nadam.\n- **D:** Têm apenas rizoides.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0003",
+  "topico": "PEBIO-09",
+  "enunciado": "Depois da fecundação em uma angiosperma, o ovário e os óvulos transformam-se, respectivamente, em",
+  "alternativas": {
+   "A": "caule e raiz.",
+   "B": "sementes e fruto.",
+   "C": "fruto e sementes.",
+   "D": "pétalas e sépalas.",
+   "E": "flor e pólen."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O ovário protege; o óvulo leva o embrião.\n\n- **A:** Eles se formam a partir do embrião.\n- **B:** Está invertido.\n- **D:** São partes da flor.\n- **E:** A flor existe antes da fecundação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0004",
+  "topico": "PEBIO-09",
+  "enunciado": "Para amadurecer bananas mais depressa, é comum embrulhá-las em jornal. O método funciona porque concentra",
+  "alternativas": {
+   "A": "a clorofila da casca.",
+   "B": "o oxigênio produzido pela casca.",
+   "C": "a auxina das sementes.",
+   "D": "o vapor que resfria a fruta.",
+   "E": "o gás etileno liberado pelas frutas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O etileno é o hormônio do amadurecimento.\n\n- **A:** Ela se degrada durante o processo.\n- **B:** Não é ele que desencadeia o processo.\n- **C:** A auxina atua no crescimento.\n- **D:** O frio **atrasa** o amadurecimento.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0005",
+  "topico": "PEBIO-09",
+  "enunciado": "Na dupla fecundação das angiospermas, formam-se o embrião e o endosperma. Quanto ao número de conjuntos de cromossomos, eles são, respectivamente,",
+  "alternativas": {
+   "A": "2n e 3n.",
+   "B": "n e 3n.",
+   "C": "3n e 2n.",
+   "D": "2n e 2n.",
+   "E": "n e 2n."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O endosperma vem de um núcleo espermático com dois núcleos polares.\n\n- **B:** O embrião é diploide.\n- **C:** Está invertido.\n- **D:** O endosperma é triploide.\n- **E:** O embrião resulta da união de dois gametas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0006",
+  "topico": "PEBIO-09",
+  "enunciado": "Durante uma seca, a planta fecha os estômatos. A consequência direta para a fotossíntese é a sua redução, porque diminui",
+  "alternativas": {
+   "A": "a entrada de luz nas folhas.",
+   "B": "a temperatura da folha.",
+   "C": "a entrada de gás carbônico.",
+   "D": "a quantidade de clorofila.",
+   "E": "a saída de glicose pelos estômatos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A planta economiza água, mas recebe menos CO₂.\n\n- **A:** A luz não passa pelos estômatos.\n- **B:** Sem transpiração, a folha **esquenta**.\n- **D:** Não é o efeito imediato.\n- **E:** A glicose segue pelo floema.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0007",
+  "topico": "PEBIO-09",
+  "enunciado": "Relacione as estruturas às funções e assinale a alternativa com a sequência correta.\n\nI. Raiz.\n\nII. Caule.\n\nIII. Folha.\n\nIV. Flor.\n\n( ) Reprodução.\n\n( ) Absorção de água e sais.\n\n( ) Sustentação e condução.\n\n( ) Principal local da fotossíntese.",
+  "alternativas": {
+   "A": "III – I – II – IV.",
+   "B": "IV – I – II – III.",
+   "C": "IV – II – I – III.",
+   "D": "IV – I – III – II.",
+   "E": "I – IV – II – III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Cada órgão com sua função principal.\n\n- **A:** Trocou folha e flor.\n- **C:** Trocou raiz e caule.\n- **D:** Trocou caule e folha.\n- **E:** Trocou raiz e flor.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0008",
+  "topico": "PEBIO-09",
+  "enunciado": "A batata-inglesa que comemos é",
+  "alternativas": {
+   "A": "um fruto.",
+   "B": "uma raiz.",
+   "C": "uma semente.",
+   "D": "um caule subterrâneo.",
+   "E": "uma folha modificada."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É um **tubérculo**: tem gemas, os \"olhos\", que brotam.\n\n- **A:** Não vem do ovário da flor.\n- **B:** Raiz é a batata-**doce**.\n- **C:** Não resulta do óvulo.\n- **E:** As escamas da cebola são folhas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0009",
+  "topico": "PEBIO-09",
+  "enunciado": "Plantas do manguezal, como a siriúba, têm raízes que crescem para cima e saem do solo encharcado. Essa adaptação serve para",
+  "alternativas": {
+   "A": "captar luz para a flor.",
+   "B": "afastar o sal pela folha.",
+   "C": "captar oxigênio do ar.",
+   "D": "absorver o nitrogênio gasoso.",
+   "E": "produzir sementes."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** São os pneumatóforos; a lama quase não tem O₂.\n\n- **A:** Raízes não fazem isso.\n- **B:** Há plantas que fazem isso, mas não com a raiz.\n- **D:** As plantas não usam o N₂ do ar diretamente.\n- **E:** As sementes vêm da flor.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0010",
+  "topico": "PEBIO-09",
+  "enunciado": "A curvatura do caule em direção à luz deve-se",
+  "alternativas": {
+   "A": "à maior concentração de auxina no lado sombreado.",
+   "B": "à ação do etileno nas raízes.",
+   "C": "à morte das células iluminadas.",
+   "D": "à falta de água no lado sombreado.",
+   "E": "à maior concentração de auxina no lado iluminado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Esse lado cresce mais e inclina o caule para a luz.\n\n- **B:** O etileno atua no amadurecimento.\n- **C:** As células seguem vivas.\n- **D:** A causa é hormonal.\n- **E:** A auxina migra para a sombra.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0011",
+  "topico": "PEBIO-09",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre as plantas.",
+  "alternativas": {
+   "A": "O tomate é um fruto.",
+   "B": "As pteridófitas não possuem vasos condutores.",
+   "C": "As angiospermas são o grupo com maior número de espécies.",
+   "D": "O grão de pólen dispensa a água para a fecundação.",
+   "E": "Flores abertas à noite podem ser polinizadas por morcegos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** As **pteridófitas** (samambaias) foram as primeiras com **vasos**. Quem não tem são as **briófitas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-09-0012",
+  "topico": "PEBIO-09",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. No caju, a castanha é o fruto verdadeiro.\n\nII. Nas briófitas, a fase dominante é o gametófito.\n\nIII. A polinização é o transporte de sementes.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas III.",
+   "D": "Apenas I e II.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** e **II** estão corretas. **III** está errada: polinização é o transporte de **pólen**. Levar sementes é **dispersão**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

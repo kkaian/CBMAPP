@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-04-0001",
+  "topico": "PEBIO-04",
+  "enunciado": "O processo em que a informação do DNA é copiada para uma molécula de RNA chama-se",
+  "alternativas": {
+   "A": "transcrição.",
+   "B": "diferenciação.",
+   "C": "replicação.",
+   "D": "mutação.",
+   "E": "tradução."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Nos eucariontes, ocorre no núcleo.\n\n- **B:** É a especialização da célula.\n- **C:** É a cópia do DNA em DNA.\n- **D:** É uma alteração na sequência.\n- **E:** É a montagem da proteína no ribossomo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0002",
+  "topico": "PEBIO-04",
+  "enunciado": "Um trecho da fita molde do DNA tem a sequência TAC CGA. O RNA mensageiro correspondente será",
+  "alternativas": {
+   "A": "UAC CGA.",
+   "B": "AUG GCU.",
+   "C": "AUG CGA.",
+   "D": "ATG GCT.",
+   "E": "TAC CGA."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** T→A, A→U, C→G; C→G, G→C, A→U.\n\n- **A:** Repetiu a fita molde com U no lugar de T.\n- **C:** Não fez o par da segunda trinca.\n- **D:** Usou timina, que não existe no RNA.\n- **E:** É a própria sequência do DNA.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0003",
+  "topico": "PEBIO-04",
+  "enunciado": "Em uma molécula de DNA de fita dupla, 20% das bases são de adenina. A porcentagem de citosina é",
+  "alternativas": {
+   "A": "80%.",
+   "B": "40%.",
+   "C": "20%.",
+   "D": "60%.",
+   "E": "30%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A = T = 20%. Sobram 60%, divididos entre C e G.\n\n- **A:** É tudo o que não é adenina.\n- **B:** É a soma de A e T.\n- **C:** É a porcentagem de **timina**.\n- **D:** É a soma de C e G.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0004",
+  "topico": "PEBIO-04",
+  "enunciado": "O códon é uma trinca de bases presente no RNA",
+  "alternativas": {
+   "A": "viral, exclusivamente.",
+   "B": "transportador.",
+   "C": "mensageiro.",
+   "D": "polimerase.",
+   "E": "ribossômico."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cada códon indica um aminoácido ou uma parada.\n\n- **A:** Todo ser vivo tem códons.\n- **B:** Nele está o **anticódon**.\n- **D:** É uma enzima, não um RNA.\n- **E:** Ele forma o ribossomo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0005",
+  "topico": "PEBIO-04",
+  "enunciado": "Dizer que o código genético é degenerado significa que",
+  "alternativas": {
+   "A": "ele se deteriora com a idade da célula.",
+   "B": "um mesmo códon pode indicar vários aminoácidos.",
+   "C": "um mesmo aminoácido pode ser codificado por mais de um códon.",
+   "D": "ele só funciona em células doentes.",
+   "E": "cada espécie tem um código próprio, diferente do das demais espécies."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Há 61 códons para 20 aminoácidos.\n\n- **A:** O termo não tem esse sentido.\n- **B:** Isso seria **ambiguidade**, que não ocorre.\n- **D:** Vale para todas.\n- **E:** Ele é quase universal.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0006",
+  "topico": "PEBIO-04",
+  "enunciado": "Uma proteína é formada por 150 aminoácidos. O número de bases do RNA mensageiro que codificam esses aminoácidos, sem contar o códon de parada, é",
+  "alternativas": {
+   "A": "453 bases.",
+   "B": "300 bases.",
+   "C": "150 bases.",
+   "D": "50 bases.",
+   "E": "450 bases."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Três bases para cada aminoácido.\n\n- **A:** Incluiu o códon de parada.\n- **B:** Considerou duas bases.\n- **C:** Considerou uma base por aminoácido.\n- **D:** Dividiu em vez de multiplicar.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0007",
+  "topico": "PEBIO-04",
+  "enunciado": "Bactérias conseguem produzir insulina humana quando recebem o gene correspondente. Isso é possível porque",
+  "alternativas": {
+   "A": "os mesmos códons indicam os mesmos aminoácidos em quase todos os seres.",
+   "B": "as bactérias têm pâncreas rudimentar.",
+   "C": "o DNA da bactéria tem a mesma sequência de genes encontrada no DNA humano.",
+   "D": "o gene humano se transforma em bacteriano.",
+   "E": "a insulina não é uma proteína."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o caráter quase universal (semiuniversal) do código genético.\n\n- **B:** São unicelulares.\n- **C:** As sequências são muito diferentes.\n- **D:** Ele mantém sua sequência.\n- **E:** É uma proteína.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0008",
+  "topico": "PEBIO-04",
+  "enunciado": "Um neurônio e uma célula da pele da mesma pessoa são diferentes porque",
+  "alternativas": {
+   "A": "vieram de zigotos diferentes.",
+   "B": "têm genes diferentes ativos, embora o DNA seja o mesmo.",
+   "C": "um sofreu mitose, e o outro, meiose.",
+   "D": "têm códigos genéticos diferentes.",
+   "E": "cada um guarda apenas os genes de que precisa e perde os outros."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É o resultado da diferenciação celular.\n\n- **A:** Vieram do mesmo zigoto.\n- **C:** As células do corpo vêm de mitoses.\n- **D:** O código é o mesmo.\n- **E:** O genoma fica completo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0009",
+  "topico": "PEBIO-04",
+  "enunciado": "A exposição sem proteção à radiação ionizante causou uma mutação nas células do pulmão de um bombeiro. É correto afirmar que essa mutação",
+  "alternativas": {
+   "A": "surgiu para adaptá-lo à radiação.",
+   "B": "será transmitida a todos os filhos.",
+   "C": "alterará o DNA de todas as células do corpo.",
+   "D": "não será transmitida aos filhos dele.",
+   "E": "só passará às filhas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É somática. Só mutações nas células que formam gametas passam adiante.\n\n- **A:** Mutações ocorrem ao acaso.\n- **B:** Seria preciso atingir células germinativas.\n- **C:** Fica nas células atingidas e em suas descendentes.\n- **E:** O sexo não importa nesse caso.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0010",
+  "topico": "PEBIO-04",
+  "enunciado": "A perda de **uma** única base no início de um gene costuma ser mais grave do que a troca de uma base por outra, porque a perda",
+  "alternativas": {
+   "A": "desloca a leitura das trincas seguintes.",
+   "B": "impede a célula de se dividir.",
+   "C": "apaga o cromossomo inteiro.",
+   "D": "é sempre corrigida pelo ribossomo.",
+   "E": "transforma o DNA em RNA."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Quase todos os aminoácidos seguintes mudam.\n\n- **B:** Não é consequência direta.\n- **C:** Afeta só aquele gene.\n- **D:** O ribossomo não corrige o DNA.\n- **E:** Não há essa transformação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0011",
+  "topico": "PEBIO-04",
+  "enunciado": "A replicação do DNA é chamada de semiconservativa porque cada molécula nova tem",
+  "alternativas": {
+   "A": "duas fitas antigas.",
+   "B": "uma fita antiga e uma fita nova.",
+   "C": "duas fitas novas.",
+   "D": "uma fita de DNA e outra de RNA.",
+   "E": "metade dos genes da original."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Cada fita original serve de molde.\n\n- **A:** A molécula original se separa.\n- **C:** Seria a hipótese conservativa.\n- **D:** As duas são de DNA.\n- **E:** A cópia é completa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-04-0012",
+  "topico": "PEBIO-04",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O RNA transportador leva aminoácidos ao ribossomo.\n\nII. Os códons de parada codificam o último aminoácido da proteína.\n\nIII. A uracila substitui a timina no RNA.",
+  "alternativas": {
+   "A": "Apenas II.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** e **III** estão corretas. **II** está errada: o códon de parada **não** codifica aminoácido; ele encerra a tradução.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-24-0001",
+  "topico": "PEBIO-24",
+  "enunciado": "A abordagem chamada Saúde Única considera que",
+  "alternativas": {
+   "A": "as saúdes humana, animal e ambiental estão ligadas.",
+   "B": "existe um único tratamento para todas as doenças.",
+   "C": "os animais devem ser retirados das cidades.",
+   "D": "cada pessoa deve cuidar sozinha da sua saúde.",
+   "E": "só a saúde humana deve orientar as políticas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Por isso exige trabalho de várias áreas.\n\n- **B:** Não é o sentido.\n- **C:** Não é o que propõe.\n- **D:** O nome não se refere a isso.\n- **E:** A proposta é integrar as três.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0002",
+  "topico": "PEBIO-24",
+  "enunciado": "O álcool é classificado, quanto à ação no sistema nervoso central, como substância",
+  "alternativas": {
+   "A": "perturbadora.",
+   "B": "neutra.",
+   "C": "estimulante.",
+   "D": "depressora.",
+   "E": "alucinógena."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A desinibição inicial vem da redução do controle do cérebro.\n\n- **A:** É o caso do LSD.\n- **B:** Ele altera o funcionamento do cérebro.\n- **C:** É o caso da cocaína, da nicotina e da cafeína.\n- **E:** É sinônimo de perturbadora.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0003",
+  "topico": "PEBIO-24",
+  "enunciado": "Um usuário passou a precisar de doses cada vez maiores para sentir o mesmo efeito. Esse fenômeno é a",
+  "alternativas": {
+   "A": "imunidade.",
+   "B": "tolerância.",
+   "C": "overdose.",
+   "D": "remissão.",
+   "E": "abstinência."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O cérebro se adaptou à presença da droga.\n\n- **A:** É do sistema de defesa contra agentes infecciosos.\n- **C:** É a intoxicação por excesso.\n- **D:** É a melhora do quadro.\n- **E:** São os sintomas na **falta** da droga.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0004",
+  "topico": "PEBIO-24",
+  "enunciado": "Uma pessoa adulta tem 90 kg e 1,80 m de altura. Seu índice de massa corporal (IMC) é de aproximadamente",
+  "alternativas": {
+   "A": "32,4, faixa de obesidade.",
+   "B": "22,5, faixa adequada.",
+   "C": "27,8, faixa de obesidade.",
+   "D": "50, faixa de obesidade.",
+   "E": "27,8, faixa de sobrepeso."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(90 \\div 3{,}24 \\approx 27{,}8\\).\n\n- **A:** Confundiu com o quadrado da altura (3,24).\n- **B:** Usou altura de 2 m.\n- **C:** Obesidade começa em 30.\n- **D:** Dividiu por 1,80 sem elevar ao quadrado.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0005",
+  "topico": "PEBIO-24",
+  "enunciado": "A resistência das bactérias aos antibióticos é um tema de Saúde Única porque",
+  "alternativas": {
+   "A": "é causada por vírus que passam dos animais silvestres às pessoas.",
+   "B": "só ocorre em hospitais.",
+   "C": "se resolve com doses maiores para todos.",
+   "D": "envolve o uso em pessoas e em animais, além de resíduos no ambiente.",
+   "E": "afeta apenas animais de criação."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os três lados selecionam bactérias resistentes.\n\n- **A:** Trata-se de bactérias.\n- **B:** Ocorre também na comunidade e na criação.\n- **C:** O uso excessivo **agrava** o problema.\n- **E:** Afeta também as pessoas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0006",
+  "topico": "PEBIO-24",
+  "enunciado": "A vacinação é um exemplo de prevenção",
+  "alternativas": {
+   "A": "terciária.",
+   "B": "primária.",
+   "C": "curativa.",
+   "D": "secundária.",
+   "E": "tardia."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Evita que a doença apareça.\n\n- **A:** É a reabilitação.\n- **C:** A vacina não trata quem já adoeceu, em regra.\n- **D:** É a detecção precoce.\n- **E:** Não é um nível de prevenção.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0007",
+  "topico": "PEBIO-24",
+  "enunciado": "Segundo o entendimento atual, a obesidade é",
+  "alternativas": {
+   "A": "uma doença crônica, com causas genéticas, ambientais e sociais.",
+   "B": "um problema apenas estético.",
+   "C": "resultado exclusivo da genética.",
+   "D": "uma doença infecciosa.",
+   "E": "uma escolha individual, que depende apenas de força de vontade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Tratar como falta de vontade afasta a pessoa do cuidado.\n\n- **B:** Aumenta o risco de várias doenças.\n- **C:** A genética é uma das causas.\n- **D:** Não é transmitida por agente.\n- **E:** O ambiente pesa muito.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0008",
+  "topico": "PEBIO-24",
+  "enunciado": "Um jovem é encontrado inconsciente, com respiração muito lenta e pupilas muito pequenas. O quadro é mais compatível com intoxicação por",
+  "alternativas": {
+   "A": "anfetaminas.",
+   "B": "nicotina do cigarro.",
+   "C": "opioides.",
+   "D": "cafeína.",
+   "E": "cocaína."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Deprimem a respiração. O cuidado imediato é a via aérea e o socorro.\n\n- **A:** São estimulantes.\n- **B:** Não é o quadro típico.\n- **D:** É estimulante.\n- **E:** Causa agitação e pupilas **grandes**.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0009",
+  "topico": "PEBIO-24",
+  "enunciado": "O IMC de um fisiculturista indica sobrepeso, mas ele tem pouca gordura. Isso mostra que o IMC",
+  "alternativas": {
+   "A": "só vale para crianças.",
+   "B": "não depende da altura.",
+   "C": "não serve para nenhuma avaliação.",
+   "D": "não distingue massa muscular de gordura.",
+   "E": "mede apenas a quantidade de músculos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É útil para populações, mas precisa de outras medidas no indivíduo.\n\n- **A:** Nelas, usam-se curvas próprias.\n- **B:** A altura entra ao quadrado.\n- **C:** É um indicador inicial útil.\n- **E:** Só relaciona massa e altura.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0010",
+  "topico": "PEBIO-24",
+  "enunciado": "Os Centros de Atenção Psicossocial (CAPS) têm como característica",
+  "alternativas": {
+   "A": "o tratamento só de doenças infecciosas.",
+   "B": "a separação definitiva da família.",
+   "C": "o cuidado contínuo no território, sem afastar a pessoa da comunidade.",
+   "D": "o atendimento apenas particular.",
+   "E": "a internação de longa duração como primeira medida para os casos novos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É a direção da reforma psiquiátrica.\n\n- **A:** Atendem saúde mental e uso de drogas.\n- **B:** A família participa do cuidado.\n- **D:** São do **SUS**.\n- **E:** A internação é exceção.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0011",
+  "topico": "PEBIO-24",
+  "enunciado": "Um colega de guarnição está há semanas sem dormir direito, isolado e revive com frequência uma ocorrência com mortes. A atitude mais adequada é",
+  "alternativas": {
+   "A": "dizer que isso faz parte da profissão.",
+   "B": "evitar o assunto para não o deixar pior.",
+   "C": "ouvi-lo sem julgar e incentivá-lo a buscar apoio profissional.",
+   "D": "recomendar bebida para relaxar.",
+   "E": "fazer piada para aliviar o clima."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Os sinais podem indicar **estresse pós-traumático**. Escutar e aproximar do cuidado ajuda. Minimizar, evitar ou sugerir álcool aumenta o risco.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-24-0012",
+  "topico": "PEBIO-24",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Para a Organização Mundial da Saúde, saúde é apenas a ausência de doença.\n\nII. A nicotina causa dependência.\n\nIII. Café e banho frio não aceleram a eliminação do álcool.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "I, II e III.",
+   "E": "Apenas II e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I** está errada: a definição inclui bem-estar **físico, mental e social**. **II** e **III** estão corretas; o fígado elimina o álcool em ritmo próprio.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-18-0001",
+  "topico": "PEBIO-18",
+  "enunciado": "O problema ambiental ligado ao excesso de gases como CO₂ e metano na atmosfera é",
+  "alternativas": {
+   "A": "a intensificação do efeito estufa.",
+   "B": "a eutrofização.",
+   "C": "a destruição da camada de ozônio.",
+   "D": "a salinização.",
+   "E": "a inversão térmica."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Retém mais calor e altera o clima.\n\n- **B:** Ocorre em rios e lagos.\n- **C:** Está ligada sobretudo aos CFCs.\n- **D:** Ocorre no solo.\n- **E:** É a camada de ar frio presa perto do solo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0002",
+  "topico": "PEBIO-18",
+  "enunciado": "Depois do lançamento de esgoto em uma lagoa, a água ficou verde, e muitos peixes morreram. A causa mais direta da morte dos peixes foi",
+  "alternativas": {
+   "A": "o aumento do sal na lagoa.",
+   "B": "a falta de oxigênio na água.",
+   "C": "o excesso de oxigênio produzido pelas algas.",
+   "D": "a queda da temperatura da água.",
+   "E": "a falta de nitrogênio e fósforo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Bactérias que decompõem as algas mortas consomem o O₂.\n\n- **A:** Esgoto não causa isso.\n- **C:** No final do processo, falta oxigênio.\n- **D:** Não é a causa típica.\n- **E:** O problema é o **excesso** deles.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0003",
+  "topico": "PEBIO-18",
+  "enunciado": "O mercúrio lançado em um rio contamina toda a cadeia alimentar. A maior concentração costuma ser encontrada",
+  "alternativas": {
+   "A": "nas algas.",
+   "B": "nos peixes herbívoros.",
+   "C": "igualmente em todos os seres.",
+   "D": "na água do rio, perto do ponto do despejo.",
+   "E": "nos peixes carnívoros do topo da cadeia."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É a magnificação trófica: o metal se acumula a cada nível.\n\n- **A:** São a base e têm a menor concentração.\n- **B:** Têm mais que as algas e menos que os carnívoros.\n- **C:** Há aumento a cada nível.\n- **D:** Nela, a concentração é bem baixa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0004",
+  "topico": "PEBIO-18",
+  "enunciado": "O plantio de feijão entre dois cultivos de milho enriquece o solo com nitrogênio porque as leguminosas",
+  "alternativas": {
+   "A": "liberam nitrogênio pelas folhas durante a fotossíntese.",
+   "B": "abrigam nas raízes bactérias que fixam o nitrogênio do ar.",
+   "C": "transformam fósforo em nitrogênio.",
+   "D": "eliminam as bactérias do solo.",
+   "E": "absorvem o N₂ diretamente pelas folhas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São os *Rhizobium*, em relação de mutualismo.\n\n- **A:** A fotossíntese libera O₂.\n- **C:** São elementos diferentes.\n- **D:** Dependem delas.\n- **E:** Nenhuma planta faz isso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0005",
+  "topico": "PEBIO-18",
+  "enunciado": "São chamadas de microplásticos as partículas de plástico",
+  "alternativas": {
+   "A": "menores que 5 mm.",
+   "B": "que se dissolvem na água.",
+   "C": "menores que 5 cm.",
+   "D": "entre 5 cm e 10 cm.",
+   "E": "menores que 5 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Podem ser fabricadas assim ou vir da quebra de peças maiores.\n\n- **B:** O plástico não se dissolve.\n- **C:** É grande demais para a definição.\n- **D:** São pedaços comuns de lixo.\n- **E:** Não é a definição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0006",
+  "topico": "PEBIO-18",
+  "enunciado": "A lavagem de roupas de poliéster libera fibras plásticas que chegam ao mar. Essas fibras são consideradas microplásticos",
+  "alternativas": {
+   "A": "orgânicos naturais, como o algodão.",
+   "B": "biodegradáveis, por serem finas.",
+   "C": "secundários, por virem do desgaste de um produto maior.",
+   "D": "inofensivos, por serem invisíveis.",
+   "E": "primários, por terem sido fabricadas nesse tamanho."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Pneus e sacolas também geram secundários.\n\n- **A:** Poliéster é sintético.\n- **B:** O tamanho não as torna biodegradáveis.\n- **D:** Podem ser ingeridas por animais.\n- **E:** Primárias são as microesferas de cosméticos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0007",
+  "topico": "PEBIO-18",
+  "enunciado": "A polinização de lavouras por abelhas e o fornecimento de água por uma nascente são serviços ecossistêmicos, respectivamente, de",
+  "alternativas": {
+   "A": "regulação e cultura.",
+   "B": "provisão e regulação.",
+   "C": "cultura e provisão.",
+   "D": "suporte e cultura.",
+   "E": "regulação e provisão."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A água é um produto direto; a polinização é um processo que a natureza regula.\n\n- **A:** A água é provisão.\n- **B:** Está invertido.\n- **C:** A polinização não é serviço cultural.\n- **D:** Cultura é lazer, turismo e espiritualidade.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0008",
+  "topico": "PEBIO-18",
+  "enunciado": "Para enfrentar a mudança do clima, uma prefeitura trocou ônibus a diesel por elétricos e construiu canais contra enchentes. Essas ações são, respectivamente, de",
+  "alternativas": {
+   "A": "compensação e negação.",
+   "B": "mitigação, nos dois casos.",
+   "C": "adaptação e mitigação.",
+   "D": "mitigação e adaptação.",
+   "E": "adaptação, nos dois casos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A primeira reduz a causa; a segunda lida com o efeito.\n\n- **A:** Não são os termos adequados.\n- **B:** Os canais não reduzem emissões.\n- **C:** Está invertido.\n- **E:** Os ônibus elétricos reduzem emissões.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0009",
+  "topico": "PEBIO-18",
+  "enunciado": "A retirada da mata ciliar de um rio favorece",
+  "alternativas": {
+   "A": "a redução da erosão nas margens.",
+   "B": "o aumento da profundidade do rio.",
+   "C": "o assoreamento, pelo acúmulo de terra no leito.",
+   "D": "o aumento da biodiversidade aquática.",
+   "E": "a melhora da água, por receber mais luz do sol."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sem raízes, a margem desaba e a chuva leva o solo.\n\n- **A:** A erosão **aumenta**.\n- **B:** Ele fica mais **raso**.\n- **D:** Ela diminui.\n- **E:** A água fica mais turva.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0010",
+  "topico": "PEBIO-18",
+  "enunciado": "Os corredores ecológicos são importantes para a conservação porque",
+  "alternativas": {
+   "A": "substituem as unidades de conservação.",
+   "B": "ligam fragmentos de mata e permitem o fluxo de animais e genes.",
+   "C": "isolam as populações umas das outras.",
+   "D": "permitem abrir estradas na mata e facilitam o acesso de visitantes.",
+   "E": "são áreas de plantio de espécies exóticas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Reduzem o isolamento das populações.\n\n- **A:** Eles as **complementam**.\n- **C:** O objetivo é o contrário.\n- **D:** Estradas fragmentam o ambiente.\n- **E:** Prioriza-se a vegetação nativa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0011",
+  "topico": "PEBIO-18",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre os ciclos biogeoquímicos.",
+  "alternativas": {
+   "A": "A respiração e a combustão devolvem carbono à atmosfera.",
+   "B": "O ciclo do fósforo não tem fase gasosa importante.",
+   "C": "As plantas absorvem o nitrogênio diretamente do ar, na forma de N₂.",
+   "D": "Os decompositores devolvem nutrientes ao solo.",
+   "E": "A evaporação faz parte do ciclo da água."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** As plantas absorvem o nitrogênio do **solo**, principalmente como **nitrato** e amônio. Quem usa o N₂ do ar são bactérias fixadoras.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0012",
+  "topico": "PEBIO-18",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Na gestão de resíduos, não gerar vem antes de reciclar.\n\nII. Um banco de sementes é exemplo de conservação in situ.\n\nIII. Óxidos de enxofre e de nitrogênio contribuem para a chuva ácida.",
+  "alternativas": {
+   "A": "Apenas II.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** e **III** estão corretas. **II** está errada: banco de sementes é conservação **ex situ**, fora do ambiente natural.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

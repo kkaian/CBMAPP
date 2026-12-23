@@ -747,6 +747,11 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Biologia do CBMPE: 24 tópicos e 288 questões** (12 por tópico; meta 40). **Fecha o Bloco II.**
+  - **Conteúdo:** 10 tópicos escritos do zero (02 a 05, 11, 19, 20, 22, 23 e 24); os outros 14 mantêm a teoria do CBMAL com complemento.
+  - **CBMAL também mudou:** BIO-07 passou a ensinar o desengasgo da AHA de 2025 (5 golpes nas costas + 5 compressões abdominais), com nota em BIO-07-0036 e BIO-07-0053. Os gabaritos não mudaram.
+  - **Conferido em fonte:** desengasgo (AHA), IDH (PNUD, dez/2026), filariose (OMS), Código Florestal, SNUC e Lei das Águas (pontos usados nas questões). O resto do PEBIO-19 (saneamento, resíduos, crimes ambientais, patrimônio genético) foi escrito sem o texto oficial em mãos.
+  - **Próxima:** Bloco III. História de Pernambuco e Atualidades não dependem de ninguém; Constitucional, ECA, Juventude e Maria da Penha dependem dos textos oficiais em `conteudo/_fontes/leis/` (o shell não acessa o Planalto, e a leitura de páginas só devolve resumo).
 - **23/12** — **Física do CBMPE: 21 tópicos e 252 questões** (12 por tópico; meta 40).
   - **Conteúdo:** PEFIS-01 (SI e ordem de grandeza), PEFIS-06 (impulso e colisões) e PEFIS-20 (gases e termodinâmica) são novos. Os outros 18 mantêm a teoria do CBMAL com complemento; as lacunas do edital foram cobertas nele (referenciais não inerciais, centro de massa, marés e origem do universo, potencial e capacitores, espelhos esféricos e instrumentos, fenômenos ondulatórios, ciclo da água). Três figuras: espelho côncavo, onda e ciclo no gráfico p × V.
   - **Conferência:** questões de conta conferidas por programa; as conceituais dependem de leitura.

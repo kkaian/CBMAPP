@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-10-0001",
+  "topico": "PEBIO-10",
+  "enunciado": "Aranhas e escorpiões pertencem ao grupo dos",
+  "alternativas": {
+   "A": "aracnídeos.",
+   "B": "insetos.",
+   "C": "crustáceos.",
+   "D": "moluscos.",
+   "E": "anelídeos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Têm quatro pares de pernas e nenhuma antena.\n\n- **B:** Têm três pares de pernas e um par de antenas.\n- **C:** Têm dois pares de antenas.\n- **D:** Têm corpo mole, sem pernas articuladas.\n- **E:** Têm corpo em anéis, como a minhoca.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0002",
+  "topico": "PEBIO-10",
+  "enunciado": "O coração dos anfíbios adultos e o dos mamíferos têm, respectivamente,",
+  "alternativas": {
+   "A": "duas e quatro câmaras.",
+   "B": "três e quatro câmaras.",
+   "C": "duas e três câmaras.",
+   "D": "quatro e três câmaras.",
+   "E": "três e duas câmaras."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** No anfíbio, os sangues se misturam no ventrículo.\n\n- **A:** Duas são dos **peixes**.\n- **C:** Mamíferos têm quatro.\n- **D:** Está invertido.\n- **E:** Mamíferos têm quatro.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0003",
+  "topico": "PEBIO-10",
+  "enunciado": "Os insetos levam o oxigênio diretamente às células por meio de",
+  "alternativas": {
+   "A": "pulmões.",
+   "B": "brânquias.",
+   "C": "pele úmida.",
+   "D": "traqueias.",
+   "E": "cloroplastos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O sangue deles não transporta O₂.\n\n- **A:** São de vertebrados terrestres.\n- **B:** São de peixes e crustáceos.\n- **C:** É a respiração cutânea.\n- **E:** São de plantas e algas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0004",
+  "topico": "PEBIO-10",
+  "enunciado": "Os répteis foram os primeiros vertebrados independentes da água para se reproduzir. Contribuiu para isso",
+  "alternativas": {
+   "A": "a presença de glândulas mamárias.",
+   "B": "o ovo com casca e a fecundação interna.",
+   "C": "o ovo sem casca e a fecundação externa.",
+   "D": "a respiração pela pele.",
+   "E": "a presença de penas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O embrião se desenvolve protegido do ressecamento.\n\n- **A:** É característica dos mamíferos.\n- **C:** É o caso comum entre os **anfíbios**.\n- **D:** Exigiria pele úmida.\n- **E:** É característica das aves.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0005",
+  "topico": "PEBIO-10",
+  "enunciado": "A estrela-do-mar é evolutivamente mais próxima dos vertebrados do que o besouro. Uma razão é que equinodermos e cordados",
+  "alternativas": {
+   "A": "são deuterostômios.",
+   "B": "têm exoesqueleto de quitina.",
+   "C": "têm sistema nervoso ventral.",
+   "D": "não possuem celoma.",
+   "E": "têm simetria radial quando adultos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** No embrião, o blastóporo origina o ânus.\n\n- **B:** É dos artrópodes.\n- **C:** Nos cordados, ele é **dorsal**.\n- **D:** Os dois são celomados.\n- **E:** Os cordados são bilaterais.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0006",
+  "topico": "PEBIO-10",
+  "enunciado": "Relacione os animais aos filos e assinale a alternativa com a sequência correta.\n\nI. Platelmintos.\n\nII. Nematódeos.\n\nIII. Anelídeos.\n\nIV. Moluscos.\n\n( ) Lombriga.\n\n( ) Caramujo.\n\n( ) Minhoca.\n\n( ) Tênia.",
+  "alternativas": {
+   "A": "I – IV – III – II.",
+   "B": "II – III – IV – I.",
+   "C": "II – I – III – IV.",
+   "D": "III – IV – II – I.",
+   "E": "II – IV – III – I."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Lombriga é cilíndrica; tênia é achatada; minhoca tem anéis.\n\n- **A:** Trocou lombriga e tênia.\n- **B:** Trocou caramujo e minhoca.\n- **C:** Trocou caramujo e tênia.\n- **D:** Trocou lombriga e minhoca.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0007",
+  "topico": "PEBIO-10",
+  "enunciado": "São características exclusivas dos mamíferos",
+  "alternativas": {
+   "A": "coração com quatro câmaras e endotermia.",
+   "B": "fecundação interna e pulmões.",
+   "C": "coluna vertebral e crânio.",
+   "D": "pelos e glândulas mamárias.",
+   "E": "pele com escamas e ovos com casca."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os pelos isolam; o leite nutre os filhotes.\n\n- **A:** As **aves** também têm.\n- **B:** Aves e répteis também têm.\n- **C:** São de vertebrados em geral.\n- **E:** São de répteis.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0008",
+  "topico": "PEBIO-10",
+  "enunciado": "Uma criança encontrou no quintal um animal com seis pernas, um par de antenas e corpo dividido em cabeça, tórax e abdome. Trata-se de um",
+  "alternativas": {
+   "A": "aracnídeo.",
+   "B": "crustáceo.",
+   "C": "inseto.",
+   "D": "miriápode.",
+   "E": "anelídeo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** As três partes e as seis pernas o definem.\n\n- **A:** Teria oito pernas.\n- **B:** Teria mais pernas e dois pares de antenas.\n- **D:** Teria muitas pernas, como a lacraia.\n- **E:** Não teria pernas articuladas.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0009",
+  "topico": "PEBIO-10",
+  "enunciado": "A borboleta passa por ovo, larva, pupa e adulto. A barata passa por ovo, ninfa e adulto. Esses insetos são, respectivamente,",
+  "alternativas": {
+   "A": "holometábolo e ametábolo.",
+   "B": "ametábolo e holometábolo.",
+   "C": "holometábolo e hemimetábolo.",
+   "D": "hemimetábolo e holometábolo.",
+   "E": "hemimetábolo e ametábolo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Metamorfose completa e incompleta.\n\n- **A:** A barata tem metamorfose incompleta.\n- **B:** Os dois sofrem metamorfose.\n- **D:** Está invertido.\n- **E:** A borboleta tem metamorfose completa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0010",
+  "topico": "PEBIO-10",
+  "enunciado": "Animais ectotérmicos, como as serpentes,",
+  "alternativas": {
+   "A": "dependem do ambiente para regular a temperatura do corpo.",
+   "B": "precisam comer mais do que os endotérmicos.",
+   "C": "mantêm a temperatura constante pelo metabolismo.",
+   "D": "não sobrevivem em lugares quentes.",
+   "E": "têm sempre o corpo gelado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Por isso tomam sol e ficam menos ativos no frio.\n\n- **B:** Precisam de **menos** alimento.\n- **C:** São os **endotérmicos**: aves e mamíferos.\n- **D:** São comuns em regiões quentes.\n- **E:** Podem ficar bem quentes ao sol.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0011",
+  "topico": "PEBIO-10",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre os animais.",
+  "alternativas": {
+   "A": "O morcego é um mamífero.",
+   "B": "As esponjas não possuem tecidos verdadeiros.",
+   "C": "A minhoca tem circulação fechada.",
+   "D": "O jacaré tem coração com quatro câmaras.",
+   "E": "O tubarão tem esqueleto formado por ossos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Tubarões e raias são peixes **cartilaginosos**. As demais afirmações estão corretas; o jacaré é a exceção entre os répteis.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-10-0012",
+  "topico": "PEBIO-10",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Os cnidários têm células urticantes usadas na defesa e na captura de presas.\n\nII. O exoesqueleto obriga os artrópodes a fazer mudas para crescer.\n\nIII. Os marsupiais são mamíferos que põem ovos.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I** e **II** estão corretas. **III** está errada: quem põe ovos são os **monotremados** (ornitorrinco). O marsupial nasce muito pequeno e termina de se desenvolver no marsúpio.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

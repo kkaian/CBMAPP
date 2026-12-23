@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-13-0001",
+  "topico": "PEBIO-13",
+  "enunciado": "Em um acidente de moto, a vítima apresenta fratura exposta em um osso longo da coxa. O osso fraturado é",
+  "alternativas": {
+   "A": "a tíbia.",
+   "B": "a escápula.",
+   "C": "o úmero.",
+   "D": "o fêmur.",
+   "E": "a ulna."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É o único osso da coxa e o maior do corpo.\n\n- **A:** Fica na **perna**, abaixo do joelho.\n- **B:** Fica no ombro e é um osso plano.\n- **C:** Fica no braço.\n- **E:** Fica no antebraço.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0002",
+  "topico": "PEBIO-13",
+  "enunciado": "Entre os ossos da face, o único que é móvel é",
+  "alternativas": {
+   "A": "o zigomático.",
+   "B": "o nasal.",
+   "C": "a maxila.",
+   "D": "o vômer.",
+   "E": "a mandíbula."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Permite mastigar e falar.\n\n- **A:** É fixo; forma a maçã do rosto.\n- **B:** É fixo.\n- **C:** É fixa.\n- **D:** É fixo; faz parte do septo nasal.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0003",
+  "topico": "PEBIO-13",
+  "enunciado": "No antebraço, os dois ossos longos são o rádio e a ulna. O rádio localiza-se",
+  "alternativas": {
+   "A": "do lado do polegar.",
+   "B": "do lado do dedo mínimo.",
+   "C": "na mão, junto ao carpo.",
+   "D": "acima do cotovelo.",
+   "E": "atrás da ulna."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Na posição anatômica, é o osso lateral.\n\n- **B:** É a posição da **ulna**.\n- **C:** Ele termina no punho.\n- **D:** Ali fica o úmero.\n- **E:** Eles ficam lado a lado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0004",
+  "topico": "PEBIO-13",
+  "enunciado": "Durante a contração do músculo esquelético,",
+  "alternativas": {
+   "A": "não há consumo de ATP.",
+   "B": "os filamentos de actina e miosina encurtam.",
+   "C": "os filamentos de actina e miosina deslizam uns sobre os outros.",
+   "D": "a fibra se divide em duas.",
+   "E": "o cálcio é retirado da fibra pelo sangue, o que aproxima os ossos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Eles não encurtam; o que encurta é o sarcômero.\n\n- **A:** O consumo é alto.\n- **B:** O comprimento deles não muda.\n- **D:** Não há divisão celular.\n- **E:** Ele sai do retículo para o citoplasma da fibra.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0005",
+  "topico": "PEBIO-13",
+  "enunciado": "Relacione as lesões às descrições e assinale a alternativa com a sequência correta.\n\nI. Entorse.\n\nII. Luxação.\n\nIII. Fratura.\n\nIV. Distensão.\n\n( ) Quebra do osso.\n\n( ) Saída do osso de sua posição na articulação.\n\n( ) Lesão de fibras musculares.\n\n( ) Lesão de ligamentos.",
+  "alternativas": {
+   "A": "III – I – IV – II.",
+   "B": "II – III – IV – I.",
+   "C": "III – II – I – IV.",
+   "D": "III – II – IV – I.",
+   "E": "IV – II – III – I."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Luxação desloca; entorse torce ligamentos; distensão atinge músculo.\n\n- **A:** Trocou entorse e luxação.\n- **B:** Trocou fratura e luxação.\n- **C:** Trocou entorse e distensão.\n- **E:** Trocou fratura e distensão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0006",
+  "topico": "PEBIO-13",
+  "enunciado": "A coluna vertebral humana possui, nas regiões cervical, torácica e lombar, respectivamente,",
+  "alternativas": {
+   "A": "5, 12 e 7 vértebras.",
+   "B": "7, 12 e 5 vértebras.",
+   "C": "12, 7 e 5 vértebras.",
+   "D": "7, 10 e 5 vértebras.",
+   "E": "7, 12 e 4 vértebras."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** As torácicas se articulam com os 12 pares de costelas.\n\n- **A:** Trocou a cervical com a lombar.\n- **C:** Trocou a cervical com a torácica.\n- **D:** As torácicas são 12.\n- **E:** As lombares são 5.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0007",
+  "topico": "PEBIO-13",
+  "enunciado": "A rigidez cadavérica ocorre algumas horas após a morte porque",
+  "alternativas": {
+   "A": "o sangue coagulado endurece os tendões.",
+   "B": "os músculos se transformam em tecido ósseo.",
+   "C": "os ossos se unem nas articulações.",
+   "D": "o excesso de ATP mantém o músculo contraído.",
+   "E": "sem ATP, a miosina não se solta da actina."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O ATP é necessário para o relaxamento.\n\n- **A:** A causa está nas fibras.\n- **B:** Não há essa transformação.\n- **C:** O fenômeno é muscular.\n- **D:** O ATP **acaba** depois da morte.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0008",
+  "topico": "PEBIO-13",
+  "enunciado": "As células que produzem a matriz óssea e as que a reabsorvem são, respectivamente,",
+  "alternativas": {
+   "A": "osteoblastos e osteoclastos.",
+   "B": "osteócitos e condrócitos.",
+   "C": "fibroblastos e osteócitos.",
+   "D": "osteoclastos e osteoblastos.",
+   "E": "condrócitos e osteoclastos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O equilíbrio entre elas mantém o osso. Na osteoporose, a perda vence.\n\n- **B:** Condrócitos são da cartilagem.\n- **C:** Fibroblastos produzem colágeno no conjuntivo.\n- **D:** Está invertido.\n- **E:** Condrócitos não produzem osso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0009",
+  "topico": "PEBIO-13",
+  "enunciado": "Ao imobilizar uma fratura fechada no meio do antebraço, o socorrista deve",
+  "alternativas": {
+   "A": "apertar até o pulso desaparecer.",
+   "B": "fixar apenas o ponto da fratura.",
+   "C": "puxar o membro até sentir o osso encaixar e só então fixar o punho.",
+   "D": "fixar o punho e o cotovelo, sem tentar alinhar o osso à força.",
+   "E": "massagear o local para reduzir o inchaço."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Imobilizam-se as articulações acima e abaixo.\n\n- **A:** O pulso deve ser **mantido**.\n- **B:** O membro continuaria se movendo.\n- **C:** Pode lesar vasos e nervos.\n- **E:** Agrava a lesão.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0010",
+  "topico": "PEBIO-13",
+  "enunciado": "Um maratonista de elite costuma ter, em seus músculos das pernas, grande proporção de fibras",
+  "alternativas": {
+   "A": "lisas, de contração involuntária.",
+   "B": "vermelhas, ricas em mioglobina e mitocôndrias.",
+   "C": "cardíacas, com discos intercalares.",
+   "D": "elásticas, sem capacidade de contração.",
+   "E": "brancas, pobres em mitocôndrias."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São lentas e resistentes à fadiga.\n\n- **A:** O músculo da perna é estriado esquelético.\n- **C:** Só existem no coração.\n- **D:** Não são fibras musculares.\n- **E:** São de força e explosão e cansam rápido.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0011",
+  "topico": "PEBIO-13",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o sistema esquelético.",
+  "alternativas": {
+   "A": "A medula óssea vermelha produz células do sangue.",
+   "B": "As falanges são classificadas como ossos longos.",
+   "C": "A patela localiza-se no cotovelo.",
+   "D": "O esqueleto armazena cálcio.",
+   "E": "O crânio faz parte do esqueleto axial."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A **patela** fica no **joelho**. As falanges são longas pela **forma**, e não pelo tamanho.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0012",
+  "topico": "PEBIO-13",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O músculo cardíaco é estriado e involuntário.\n\nII. Os tendões unem músculos a ossos.\n\nIII. Uma fratura de fêmur não causa perda importante de sangue se a pele estiver íntegra.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** **I** e **II** estão corretas. **III** está errada: mesmo sem ferida, a coxa pode acumular **mais de 1 litro** de sangue.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

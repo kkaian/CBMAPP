@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-03-0001",
+  "topico": "PEBIO-03",
+  "enunciado": "As enzimas são substâncias que",
+  "alternativas": {
+   "A": "atuam sobre qualquer molécula.",
+   "B": "aceleram as reações ao reduzir a energia de ativação.",
+   "C": "funcionam melhor quanto maior a temperatura.",
+   "D": "são consumidas a cada reação e precisam ser repostas em seguida.",
+   "E": "fornecem a energia que a reação consome."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Elas não são consumidas e podem agir de novo.\n\n- **A:** São específicas.\n- **C:** O calor excessivo as desnatura.\n- **D:** São recuperadas ao final.\n- **E:** A energia vem dos reagentes ou do ATP.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0002",
+  "topico": "PEBIO-03",
+  "enunciado": "A primeira etapa da respiração celular, comum também à fermentação, é a glicólise. Ela ocorre",
+  "alternativas": {
+   "A": "no núcleo, com formação de água.",
+   "B": "no cloroplasto, com liberação de oxigênio.",
+   "C": "nas cristas mitocondriais, sem consumo de oxigênio.",
+   "D": "na matriz mitocondrial, com consumo de oxigênio.",
+   "E": "no citoplasma, sem consumo de oxigênio."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Forma dois piruvatos, com saldo de 2 ATP.\n\n- **A:** Não há glicólise no núcleo.\n- **B:** Isso é a fotossíntese.\n- **C:** Nas cristas fica a cadeia respiratória, que usa O₂.\n- **D:** Na matriz ocorre o ciclo de Krebs.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0003",
+  "topico": "PEBIO-03",
+  "enunciado": "Na primeira reação da glicólise, a glicose recebe um grupo fosfato vindo do ATP e se transforma em",
+  "alternativas": {
+   "A": "glicose 6-fosfato.",
+   "B": "etanol.",
+   "C": "ácido lático.",
+   "D": "glicogênio.",
+   "E": "acetil-CoA."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O nome já diz: glicose com um fosfato no carbono 6. A reação prende a glicose na célula.\n\n- **B:** É produto da fermentação alcoólica.\n- **C:** É produto **final** da fermentação lática.\n- **D:** É a reserva formada por muitas glicoses.\n- **E:** Forma-se do piruvato, antes do ciclo de Krebs.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0004",
+  "topico": "PEBIO-03",
+  "enunciado": "O oxigênio liberado na fotossíntese tem origem",
+  "alternativas": {
+   "A": "no ATP formado nos tilacoides.",
+   "B": "na água, quebrada com a energia da luz.",
+   "C": "no gás carbônico, durante o ciclo de Calvin.",
+   "D": "na glicose, produzida no estroma.",
+   "E": "na clorofila, ao absorver a luz."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É a fotólise, na etapa clara.\n\n- **A:** O ATP fornece energia à etapa seguinte.\n- **C:** O CO₂ fornece o carbono do açúcar.\n- **D:** A glicose é produto, não fonte de O₂.\n- **E:** A clorofila não se decompõe para liberar O₂.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0005",
+  "topico": "PEBIO-03",
+  "enunciado": "Em um incêndio com espumas e plásticos, a fumaça pode conter cianeto. Esse gás é perigoso porque",
+  "alternativas": {
+   "A": "bloqueia a cadeia respiratória, impedindo a célula de usar o oxigênio.",
+   "B": "transforma a hemoglobina em glicogênio.",
+   "C": "impede a glicólise no núcleo da célula, deixando sobrar oxigênio no sangue.",
+   "D": "acelera a produção de ATP até romper a célula.",
+   "E": "dissolve a gordura do tecido adiposo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O O₂ chega, mas não é aproveitado.\n\n- **B:** Não existe essa transformação.\n- **C:** A glicólise ocorre no citoplasma.\n- **D:** A produção de ATP **cai**.\n- **E:** Não é esse o efeito.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0006",
+  "topico": "PEBIO-03",
+  "enunciado": "Durante uma corrida intensa, o músculo pode obter energia sem oxigênio suficiente, por meio da",
+  "alternativas": {
+   "A": "quimiossíntese.",
+   "B": "fosforilação na cadeia respiratória.",
+   "C": "fermentação alcoólica.",
+   "D": "fotossíntese.",
+   "E": "fermentação lática."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Rende 2 ATP por glicose e forma lactato.\n\n- **A:** É feita por certas bactérias.\n- **B:** Essa depende do oxigênio.\n- **C:** É feita por leveduras.\n- **D:** Não ocorre em animais.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0007",
+  "topico": "PEBIO-03",
+  "enunciado": "A principal reserva de carboidrato do organismo humano, armazenada no fígado e nos músculos, é",
+  "alternativas": {
+   "A": "a quitina.",
+   "B": "a sacarose.",
+   "C": "o glicogênio.",
+   "D": "a celulose.",
+   "E": "o amido."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O fígado o quebra para manter a glicose do sangue.\n\n- **A:** Está em fungos e no exoesqueleto dos insetos.\n- **B:** É o açúcar da cana.\n- **D:** Forma a parede vegetal.\n- **E:** É a reserva das **plantas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0008",
+  "topico": "PEBIO-03",
+  "enunciado": "Assinale a alternativa que apresenta um par de substâncias que, em meio aquoso, forma uma solução-tampão.",
+  "alternativas": {
+   "A": "Glicose e água.",
+   "B": "Hidróxido de potássio e cloreto de potássio.",
+   "C": "Ácido clorídrico e cloreto de sódio.",
+   "D": "Ácido acético e acetato de sódio.",
+   "E": "Cloreto de sódio e hidróxido de sódio."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ácido **fraco** com seu sal.\n\n- **A:** Não há ácido nem base com seu sal.\n- **B:** A base é **forte**.\n- **C:** O ácido é **forte**.\n- **E:** A base é **forte**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0009",
+  "topico": "PEBIO-03",
+  "enunciado": "A desnaturação de uma proteína pelo calor provoca",
+  "alternativas": {
+   "A": "o aumento permanente de sua atividade.",
+   "B": "a troca de seus aminoácidos por outros.",
+   "C": "a perda da forma e da função, com a sequência de aminoácidos mantida.",
+   "D": "a quebra das ligações peptídicas, liberando aminoácidos.",
+   "E": "a transformação da proteína em carboidrato."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** As ligações peptídicas não se quebram.\n\n- **A:** A função se perde.\n- **B:** A sequência não muda.\n- **D:** Isso é a digestão (hidrólise).\n- **E:** Não ocorre.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0010",
+  "topico": "PEBIO-03",
+  "enunciado": "Relacione a vitamina ou o mineral à consequência de sua falta e assinale a sequência correta.\n\nI. Vitamina C.\n\nII. Vitamina D.\n\nIII. Iodo.\n\nIV. Ferro.\n\n( ) Raquitismo.\n\n( ) Anemia.\n\n( ) Escorbuto.\n\n( ) Bócio.",
+  "alternativas": {
+   "A": "IV – II – I – III.",
+   "B": "I – IV – II – III.",
+   "C": "III – IV – I – II.",
+   "D": "II – IV – I – III.",
+   "E": "II – III – I – IV."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** D: osso; ferro: hemoglobina; C: colágeno e gengiva; iodo: tireoide.\n\n- **A:** Trocou a vitamina D e o ferro.\n- **B:** Trocou as vitaminas C e D.\n- **C:** Trocou a vitamina D e o iodo.\n- **E:** Trocou iodo e ferro.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0011",
+  "topico": "PEBIO-03",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre fotossíntese e respiração.",
+  "alternativas": {
+   "A": "A fotossíntese ocorre nos cloroplastos.",
+   "B": "A respiração aeróbica libera gás carbônico.",
+   "C": "O ciclo de Calvin usa ATP e NADPH da etapa clara.",
+   "D": "As plantas respiram somente à noite.",
+   "E": "A etapa clara depende diretamente da luz."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** As plantas respiram **o tempo todo**. Só a fotossíntese depende de luz. As demais afirmações estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0012",
+  "topico": "PEBIO-03",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A lactose é formada por glicose e galactose.\n\nII. Os lipídios fornecem menos energia por grama do que os carboidratos.\n\nIII. O oxigênio é o aceptor final de elétrons da cadeia respiratória.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I** e **III** estão corretas. **II** está errada: lipídios fornecem **mais que o dobro** (cerca de 9 kcal por grama, contra 4).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

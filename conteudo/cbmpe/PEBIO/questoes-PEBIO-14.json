@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-14-0001",
+  "topico": "PEBIO-14",
+  "enunciado": "Uma vítima retirada de um quarto com fumaça tem dor de cabeça e confusão, mas o oxímetro de dedo mostra 99%. A melhor interpretação é que",
+  "alternativas": {
+   "A": "pode haver intoxicação por CO, e deve-se oferecer oxigênio.",
+   "B": "o CO foi eliminado, pois a leitura é alta.",
+   "C": "a vítima tem anemia.",
+   "D": "o aparelho indica excesso de CO₂, e deve-se reduzir o oxigênio.",
+   "E": "a oxigenação está normal, e o oxigênio é dispensável."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O oxímetro comum confunde a carboxi-hemoglobina com a oxi-hemoglobina.\n\n- **B:** A leitura não garante isso.\n- **C:** O exame não mostra isso.\n- **D:** Ele não mede CO₂.\n- **E:** O aparelho pode enganar.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0002",
+  "topico": "PEBIO-14",
+  "enunciado": "Na inspiração, o diafragma",
+  "alternativas": {
+   "A": "não participa, pois o ar entra pelos músculos do pescoço.",
+   "B": "contrai e sobe, reduzindo o volume do tórax.",
+   "C": "contrai e desce, aumentando o volume do tórax.",
+   "D": "relaxa e desce, reduzindo a pressão do tórax.",
+   "E": "relaxa e sobe, aumentando o volume do tórax."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A pressão interna cai, e o ar entra.\n\n- **A:** Ele é o principal músculo da inspiração.\n- **B:** Ao contrair, ele desce.\n- **D:** Relaxado, ele sobe.\n- **E:** Isso é a **expiração**, que reduz o volume.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0003",
+  "topico": "PEBIO-14",
+  "enunciado": "As trocas gasosas entre o ar e o sangue ocorrem",
+  "alternativas": {
+   "A": "na traqueia.",
+   "B": "nos alvéolos pulmonares.",
+   "C": "na laringe.",
+   "D": "na pleura.",
+   "E": "nos brônquios."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A parede é fina e cercada de capilares.\n\n- **A:** Só conduz o ar.\n- **C:** Conduz o ar e abriga as pregas vocais.\n- **D:** Envolve os pulmões.\n- **E:** Só conduzem o ar.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0004",
+  "topico": "PEBIO-14",
+  "enunciado": "A artéria pulmonar transporta sangue",
+  "alternativas": {
+   "A": "pobre em oxigênio, do ventrículo direito aos pulmões.",
+   "B": "rico em oxigênio, dos pulmões ao átrio esquerdo.",
+   "C": "pobre em oxigênio, do corpo ao átrio direito.",
+   "D": "rico em oxigênio, do ventrículo direito aos pulmões.",
+   "E": "rico em oxigênio, do ventrículo esquerdo ao corpo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É a exceção entre as artérias do adulto.\n\n- **B:** São as **veias pulmonares**.\n- **C:** São as **veias cavas**.\n- **D:** O lado direito recebe sangue venoso.\n- **E:** É a **aorta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0005",
+  "topico": "PEBIO-14",
+  "enunciado": "Um adulto engasga em um restaurante, não consegue tossir nem falar e está consciente. Segundo as diretrizes da American Heart Association de 2025, deve-se",
+  "alternativas": {
+   "A": "iniciar a RCP com a pessoa ainda consciente e em pé.",
+   "B": "deitar a pessoa e aguardar que ela tussa.",
+   "C": "oferecer água para empurrar o alimento.",
+   "D": "alternar cinco golpes nas costas e cinco compressões abdominais.",
+   "E": "passar o dedo às cegas na garganta até encontrar e puxar o objeto."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Repete-se até o objeto sair ou a pessoa desmaiar.\n\n- **A:** A RCP começa se ela ficar **inconsciente**.\n- **B:** Na obstrução total, ela não consegue tossir.\n- **C:** A via aérea está fechada.\n- **E:** Pode empurrar o objeto.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0006",
+  "topico": "PEBIO-14",
+  "enunciado": "Em condições normais, o ritmo da respiração é ajustado principalmente",
+  "alternativas": {
+   "A": "pela quantidade de oxigênio no ar, medida pelo cerebelo.",
+   "B": "pela quantidade de glicose no sangue.",
+   "C": "pela vontade, sem controle automático.",
+   "D": "pela quantidade de nitrogênio no ar.",
+   "E": "pela quantidade de CO₂ no sangue, percebida pelo bulbo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mais CO₂ deixa o sangue mais ácido e acelera a respiração.\n\n- **A:** O cerebelo cuida do equilíbrio.\n- **B:** Não é o sinal principal.\n- **C:** Ela continua durante o sono.\n- **D:** O nitrogênio não regula a respiração.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0007",
+  "topico": "PEBIO-14",
+  "enunciado": "Uma pessoa ansiosa respira muito rápido e sente tontura e formigamento nas mãos. No sangue dela, ocorre",
+  "alternativas": {
+   "A": "nenhuma mudança no pH.",
+   "B": "aumento do CO₂ e aumento do pH.",
+   "C": "queda do CO₂ e aumento do pH.",
+   "D": "aumento do CO₂ e queda do pH.",
+   "E": "queda do CO₂ e queda do pH."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É a alcalose respiratória.\n\n- **A:** A respiração altera o pH em minutos.\n- **B:** Mais CO₂ acidifica.\n- **D:** Ocorre quando se respira **pouco**.\n- **E:** Menos CO₂ deixa o sangue menos ácido.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0008",
+  "topico": "PEBIO-14",
+  "enunciado": "As células do sangue responsáveis pelo transporte de oxigênio são",
+  "alternativas": {
+   "A": "os neurônios.",
+   "B": "as hemácias.",
+   "C": "os leucócitos.",
+   "D": "as plaquetas.",
+   "E": "os linfócitos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Contêm hemoglobina.\n\n- **A:** Não são do sangue.\n- **C:** Fazem a defesa.\n- **D:** Atuam na coagulação.\n- **E:** São um tipo de leucócito.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0009",
+  "topico": "PEBIO-14",
+  "enunciado": "Uma pessoa com sangue do tipo O negativo pode receber, em transfusão, hemácias do tipo",
+  "alternativas": {
+   "A": "O negativo, apenas.",
+   "B": "O positivo e O negativo, sem restrição.",
+   "C": "qualquer tipo, por ser receptor universal.",
+   "D": "A negativo e B negativo.",
+   "E": "AB positivo, apenas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ela tem anticorpos contra A e B e pode se sensibilizar ao fator Rh.\n\n- **B:** O fator Rh positivo pode sensibilizá-la.\n- **C:** Receptor universal é o **AB positivo**.\n- **D:** Ela tem anticorpos anti-A e anti-B.\n- **E:** Causaria reação grave.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0010",
+  "topico": "PEBIO-14",
+  "enunciado": "Um montanhista passa semanas em grande altitude. O número de hemácias aumenta porque",
+  "alternativas": {
+   "A": "as hemácias passam a se dividir na circulação.",
+   "B": "o pulmão fabrica hemácias novas.",
+   "C": "o fígado deixa de produzir bile.",
+   "D": "o rim libera mais eritropoetina em resposta à falta de oxigênio.",
+   "E": "a pressão do ar, mais alta na montanha, concentra o sangue nas veias."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O hormônio estimula a medula óssea.\n\n- **A:** Elas não têm núcleo.\n- **B:** Elas são feitas na medula óssea.\n- **C:** Não tem relação.\n- **E:** Na altitude, a pressão é **menor**.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0011",
+  "topico": "PEBIO-14",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o monóxido de carbono.",
+  "alternativas": {
+   "A": "É incolor e sem cheiro.",
+   "B": "Liga-se à hemoglobina com afinidade muito maior que a do oxigênio.",
+   "C": "Pode causar hipóxia nos tecidos.",
+   "D": "É produzido na combustão incompleta.",
+   "E": "Sua ligação com a hemoglobina é irreversível."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A ligação é **estável**, mas **reversível**: o O₂ em alta concentração desloca o CO aos poucos. Por isso ele é o tratamento.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0012",
+  "topico": "PEBIO-14",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Na coagulação, o fibrinogênio se transforma em fibrina.\n\nII. O ventrículo esquerdo tem a parede mais espessa do coração.\n\nIII. As veias possuem valvas que evitam o refluxo do sangue.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "I, II e III.",
+   "E": "Apenas II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I**: a trombina faz essa conversão. **II**: ele bombeia para o corpo todo. **III**: as valvas ajudam sobretudo nas pernas; quando falham, surgem varizes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

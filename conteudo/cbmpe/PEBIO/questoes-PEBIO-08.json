@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-08-0001",
+  "topico": "PEBIO-08",
+  "enunciado": "No nome científico *Aedes aegypti*, a palavra *Aedes* indica",
+  "alternativas": {
+   "A": "a ordem.",
+   "B": "o epíteto específico.",
+   "C": "o gênero.",
+   "D": "o reino.",
+   "E": "a família."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Vem com inicial maiúscula. O conjunto das duas palavras é o nome da espécie.\n\n- **A:** É uma categoria mais ampla.\n- **B:** É *aegypti*, com minúscula.\n- **D:** É Animalia.\n- **E:** Nomes de família de animais terminam em -idae.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0002",
+  "topico": "PEBIO-08",
+  "enunciado": "Os vírus não são classificados em nenhum dos cinco reinos porque",
+  "alternativas": {
+   "A": "são bactérias muito simples.",
+   "B": "não possuem material genético.",
+   "C": "fazem fotossíntese.",
+   "D": "são visíveis a olho nu.",
+   "E": "não são formados por células."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Dependem de uma célula para se multiplicar.\n\n- **A:** Bactérias são células.\n- **B:** Têm DNA ou RNA.\n- **C:** Não têm metabolismo próprio.\n- **D:** São muito menores que as células.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0003",
+  "topico": "PEBIO-08",
+  "enunciado": "Relacione os reinos às características e assinale a alternativa com a sequência correta.\n\nI. Monera.\n\nII. Fungi.\n\nIII. Plantae.\n\nIV. Animalia.\n\n( ) Heterótrofos por ingestão, sem parede celular.\n\n( ) Procariontes.\n\n( ) Heterótrofos por absorção, com quitina na parede.\n\n( ) Autótrofos, com celulose na parede.",
+  "alternativas": {
+   "A": "IV – I – II – III.",
+   "B": "IV – I – III – II.",
+   "C": "I – IV – II – III.",
+   "D": "IV – III – II – I.",
+   "E": "II – I – IV – III."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Animais ingerem; Monera não tem núcleo; fungos absorvem; plantas fazem fotossíntese.\n\n- **B:** Trocou fungos e plantas.\n- **C:** Animais são eucariontes.\n- **D:** Plantas são eucariontes.\n- **E:** Trocou fungos e animais.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0004",
+  "topico": "PEBIO-08",
+  "enunciado": "A ordem correta das categorias taxonômicas, da mais ampla para a mais específica, é",
+  "alternativas": {
+   "A": "reino, filo, ordem, classe, família, gênero, espécie.",
+   "B": "reino, filo, classe, ordem, família, gênero, espécie.",
+   "C": "espécie, gênero, família, ordem, classe, filo, reino.",
+   "D": "reino, filo, classe, família, ordem, gênero, espécie.",
+   "E": "reino, classe, filo, ordem, família, gênero, espécie."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Rei Filipe Chegou, Ordenou: Façam Guerra Então\".\n\n- **A:** Classe vem antes de ordem.\n- **C:** Está da mais específica para a mais ampla.\n- **D:** Ordem vem antes de família.\n- **E:** Filo vem antes de classe.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0005",
+  "topico": "PEBIO-08",
+  "enunciado": "Dois animais são considerados da mesma espécie, pelo conceito biológico, quando",
+  "alternativas": {
+   "A": "geram descendentes, ainda que estéreis.",
+   "B": "têm a mesma cor e o mesmo tamanho.",
+   "C": "vivem no mesmo ambiente e se alimentam das mesmas presas.",
+   "D": "pertencem à mesma família.",
+   "E": "cruzam em condições naturais e geram descendentes férteis."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O burro, filho de égua com jumento, é estéril.\n\n- **A:** Falta a **fertilidade**.\n- **B:** Há variação dentro da espécie.\n- **C:** Espécies diferentes podem fazer isso.\n- **D:** Uma família reúne várias espécies.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0006",
+  "topico": "PEBIO-08",
+  "enunciado": "Em um cladograma, as espécies X e Y compartilham um nó que não inclui a espécie Z. Isso indica que",
+  "alternativas": {
+   "A": "Z não tem parentesco com X e Y.",
+   "B": "X é ancestral de Y.",
+   "C": "X e Y são da mesma espécie.",
+   "D": "X e Y têm entre si um ancestral comum mais recente do que com Z.",
+   "E": "Z é menos evoluída que X e Y, por ter se separado antes delas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Cada nó é um ancestral comum.\n\n- **A:** Todas têm ancestral comum mais antigo.\n- **B:** As duas estão nas pontas: nenhuma é ancestral da outra.\n- **C:** São espécies distintas.\n- **E:** O cladograma não mede \"grau de evolução\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0007",
+  "topico": "PEBIO-08",
+  "enunciado": "A conjugação bacteriana é um processo em que há",
+  "alternativas": {
+   "A": "transferência de genes de uma bactéria para outra.",
+   "B": "produção de esporos resistentes ao calor.",
+   "C": "fusão definitiva das duas células.",
+   "D": "formação de quatro bactérias diferentes por meiose.",
+   "E": "divisão de uma bactéria em duas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Aumenta a variabilidade e pode espalhar resistência a antibióticos.\n\n- **B:** É a esporulação.\n- **C:** Elas se separam depois.\n- **D:** Bactérias não fazem meiose.\n- **E:** É a **divisão binária**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0008",
+  "topico": "PEBIO-08",
+  "enunciado": "Líquens são usados como indicadores da qualidade do ar. Eles são formados pela associação entre",
+  "alternativas": {
+   "A": "fungos e raízes de plantas.",
+   "B": "vírus e bactérias.",
+   "C": "fungos e algas ou cianobactérias.",
+   "D": "bactérias e protozoários.",
+   "E": "musgos e insetos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O fungo dá proteção e água; a alga, alimento. São sensíveis à poluição.\n\n- **A:** É a micorriza.\n- **B:** Não formam líquen.\n- **D:** Não formam líquen.\n- **E:** Não formam líquen.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0009",
+  "topico": "PEBIO-08",
+  "enunciado": "Aves e répteis eliminam o nitrogênio principalmente na forma de ácido úrico. A vantagem é",
+  "alternativas": {
+   "A": "produzir mais glicose.",
+   "B": "aumentar a perda de calor.",
+   "C": "economizar água.",
+   "D": "facilitar a natação.",
+   "E": "gastar mais água para diluir."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O ácido úrico é pouco solúvel e pouco tóxico.\n\n- **A:** Não é sua função.\n- **B:** Não tem relação direta.\n- **D:** Não tem relação.\n- **E:** É o que exige a **amônia**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0010",
+  "topico": "PEBIO-08",
+  "enunciado": "Uma bactéria em forma de bastão e outra em forma esférica são chamadas, respectivamente, de",
+  "alternativas": {
+   "A": "coco e bacilo.",
+   "B": "bacilo e vibrião.",
+   "C": "espirilo e coco.",
+   "D": "bacilo e coco.",
+   "E": "vibrião e espirilo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Vibrião tem forma de vírgula; espirilo, de espiral.\n\n- **A:** Está invertido.\n- **B:** O vibrião não é esférico.\n- **C:** O espirilo é espiralado.\n- **E:** São vírgula e espiral.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0011",
+  "topico": "PEBIO-08",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre a diversidade dos seres vivos.",
+  "alternativas": {
+   "A": "As cianobactérias são procariontes que fazem fotossíntese.",
+   "B": "Os fungos produzem seu alimento por fotossíntese.",
+   "C": "As leveduras são fungos unicelulares.",
+   "D": "O paramécio é um protozoário que se move por cílios.",
+   "E": "Muitas bactérias são úteis ao ser humano."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Fungos são **heterótrofos**: absorvem matéria orgânica do meio. Nenhum tem clorofila.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-08-0012",
+  "topico": "PEBIO-08",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Antibióticos são eficazes contra gripes e resfriados.\n\nII. A biodiversidade inclui a variedade de genes dentro de uma espécie.\n\nIII. O bacteriófago é um vírus que infecta bactérias.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** está errada: gripe e resfriado são causados por **vírus**, e antibiótico age em bactérias. **II** e **III** estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

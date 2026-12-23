@@ -32,5 +32,11 @@ Lido em quatro provas de 2023 enviadas pelo usuário: CBMPE Soldado, CBMPE 2º T
 - **Alternativas erradas:** nome trocado do fenômeno (condução × convecção), relação invertida (periélio × afélio, distância e força), unidade de uso comum no lugar da do SI, etapa intermediária da conta.
 - Há resposta literal (\(\mu_0\), \(i\), \(\pi\)) e com raiz: não aproximar.
 
+## Biologia
+- **Relacionar colunas** (mitose × meiose), completar a frase com o termo certo (inserto e vetor; glicose 6-fosfato) e **ocorrência de bombeiro** com pergunta de conteúdo (qual osso é longo e do membro inferior; o que o CO faz no sangue; sucessão depois da queimada).
+- **Alternativas erradas:** termo técnico verdadeiro no lugar errado (fosforilação oxidativa na frase da hemoglobina), par trocado, etapa certa no local errado.
+- Cobra detalhe de nível superior em prova de oficial (solução-tampão, receptores tônicos e fásicos); na de soldado, o nível é de ensino médio.
+- **Conteúdo que envelhece:** desengasgo (AHA mudou em outubro de 2025), IDH (relatório todo ano), licenciamento ambiental (Lei 15.190/2025, em vigor desde fevereiro de 2026 e questionada no STF). Conferir antes da prova.
+
 ## Outras matérias
 A preencher quando cada uma for produzida (as mesmas quatro provas trazem as demais matérias).

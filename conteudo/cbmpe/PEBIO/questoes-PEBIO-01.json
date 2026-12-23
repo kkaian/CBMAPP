@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-01-0001",
+  "topico": "PEBIO-01",
+  "enunciado": "A organela responsável pela produção da maior parte do ATP nas células eucarióticas aeróbicas é",
+  "alternativas": {
+   "A": "a mitocôndria.",
+   "B": "o lisossomo.",
+   "C": "o centríolo.",
+   "D": "o complexo golgiense.",
+   "E": "o ribossomo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É nela que ocorrem o ciclo de Krebs e a cadeia respiratória.\n\n- **B:** Faz a digestão dentro da célula.\n- **C:** Participa da formação de cílios, flagelos e fuso.\n- **D:** Modifica, empacota e secreta.\n- **E:** Fabrica proteínas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0002",
+  "topico": "PEBIO-01",
+  "enunciado": "Uma vítima recebeu, por engano, água destilada diretamente na veia. O efeito esperado sobre suas hemácias é",
+  "alternativas": {
+   "A": "a saída de água, com murchamento.",
+   "B": "a saída de sais por transporte ativo.",
+   "C": "a plasmólise, com descolamento da parede celular.",
+   "D": "a entrada de água, com inchaço e possível rompimento.",
+   "E": "a manutenção do volume, pois o meio é isotônico."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A água destilada é hipotônica: a água entra por osmose, e a hemácia não tem parede que a proteja.\n\n- **A:** Ocorreria em meio **hipertônico**.\n- **B:** O efeito principal é a osmose, que não gasta energia.\n- **C:** Plasmólise é de célula **vegetal**; a hemácia não tem parede.\n- **E:** Isotônico é o soro fisiológico.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0003",
+  "topico": "PEBIO-01",
+  "enunciado": "Sobre a bomba de sódio e potássio, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Transporta sódio e potássio para fora, sem gasto de ATP.",
+   "B": "Transporta sódio para fora e potássio para dentro, com gasto de ATP.",
+   "C": "Transporta sódio para dentro e potássio para fora, com gasto de ATP.",
+   "D": "Transporta os dois íons a favor do gradiente de concentração.",
+   "E": "Transporta água para igualar as concentrações."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São 3 Na⁺ que saem e 2 K⁺ que entram.\n\n- **A:** O potássio entra, e há gasto de energia.\n- **C:** Os sentidos estão invertidos.\n- **D:** É **contra** o gradiente; por isso gasta energia.\n- **E:** Isso é osmose.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0004",
+  "topico": "PEBIO-01",
+  "enunciado": "O transporte da glicose para dentro da célula por meio de uma proteína da membrana, a favor do gradiente de concentração e sem gasto de ATP, é denominado",
+  "alternativas": {
+   "A": "pinocitose.",
+   "B": "osmose.",
+   "C": "difusão facilitada.",
+   "D": "transporte ativo.",
+   "E": "difusão simples."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Usa proteína, mas não gasta energia.\n\n- **A:** Engloba líquidos e gasta energia.\n- **B:** É a passagem de **água**.\n- **D:** Vai contra o gradiente e gasta ATP.\n- **E:** Não depende de proteína, como no caso do O₂.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0005",
+  "topico": "PEBIO-01",
+  "enunciado": "Relacione as organelas às suas funções e assinale a alternativa com a sequência correta.\n\nI. Retículo endoplasmático rugoso.\n\nII. Complexo golgiense.\n\nIII. Lisossomo.\n\nIV. Peroxissomo.\n\n( ) Digestão intracelular.\n\n( ) Síntese de proteínas para exportação.\n\n( ) Decomposição da água oxigenada.\n\n( ) Empacotamento e secreção.",
+  "alternativas": {
+   "A": "III – I – IV – II.",
+   "B": "III – I – II – IV.",
+   "C": "III – II – IV – I.",
+   "D": "IV – I – III – II.",
+   "E": "I – III – IV – II."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Lisossomo digere; o rugoso tem ribossomos; o peroxissomo tem catalase; o Golgi empacota.\n\n- **B:** O Golgi não decompõe a água oxigenada.\n- **C:** Trocou o rugoso com o Golgi.\n- **D:** Trocou o lisossomo com o peroxissomo.\n- **E:** O rugoso não faz digestão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0006",
+  "topico": "PEBIO-01",
+  "enunciado": "Uma evidência a favor da teoria da endossimbiose é o fato de as mitocôndrias",
+  "alternativas": {
+   "A": "terem sido observadas em bactérias atuais.",
+   "B": "estarem ausentes das células vegetais.",
+   "C": "serem visíveis apenas durante a divisão celular.",
+   "D": "dependerem do Golgi para se dividir.",
+   "E": "terem DNA próprio, semelhante ao das bactérias."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O DNA circular, os ribossomos próprios e a dupla membrana indicam origem bacteriana.\n\n- **A:** Bactérias não têm mitocôndrias.\n- **B:** As plantas têm mitocôndrias e cloroplastos.\n- **C:** Existem em todo o ciclo.\n- **D:** Dividem-se por conta própria.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0007",
+  "topico": "PEBIO-01",
+  "enunciado": "Está presente tanto em células procarióticas quanto em células eucarióticas",
+  "alternativas": {
+   "A": "o retículo endoplasmático.",
+   "B": "o ribossomo.",
+   "C": "a mitocôndria.",
+   "D": "o núcleo organizado.",
+   "E": "o nucléolo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Toda célula fabrica proteínas.\n\n- **A:** Só em eucariontes.\n- **C:** Só em eucariontes.\n- **D:** Só em eucariontes.\n- **E:** Fica no núcleo, que o procarionte não tem.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0008",
+  "topico": "PEBIO-01",
+  "enunciado": "O nucléolo é a região do núcleo em que ocorre, principalmente,",
+  "alternativas": {
+   "A": "a síntese de ATP para a célula.",
+   "B": "a tradução do RNA em proteína.",
+   "C": "a digestão de moléculas vindas do citoplasma.",
+   "D": "a produção de RNA ribossômico.",
+   "E": "a produção de lipídios da membrana."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ali também se montam as partes dos ribossomos.\n\n- **A:** Ocorre na mitocôndria.\n- **B:** Ocorre no ribossomo, no citoplasma.\n- **C:** Isso ocorre nos lisossomos.\n- **E:** É função do retículo liso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0009",
+  "topico": "PEBIO-01",
+  "enunciado": "Células de um tecido vegetal foram colocadas em solução muito concentrada de sal. Ao microscópio, espera-se observar",
+  "alternativas": {
+   "A": "a célula inchada, pressionando a parede.",
+   "B": "a entrada de sal até a célula estourar.",
+   "C": "nenhuma mudança, pois a parede impede a saída de água.",
+   "D": "o rompimento da parede celular.",
+   "E": "a membrana plasmática se afastando da parede celular."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O meio é hipertônico: a célula perde água. É a plasmólise.\n\n- **A:** É a turgescência, em meio **hipotônico**.\n- **B:** O que se move, sobretudo, é a água, e para **fora**.\n- **C:** A parede é permeável.\n- **D:** A parede resiste; a célula apenas murcha por dentro.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0010",
+  "topico": "PEBIO-01",
+  "enunciado": "Uma célula com retículo endoplasmático liso muito desenvolvido, como a do fígado, está adaptada para",
+  "alternativas": {
+   "A": "armazenar a informação genética.",
+   "B": "movimentar o muco das vias aéreas por meio de cílios.",
+   "C": "produzir proteínas de exportação.",
+   "D": "produzir lipídios e neutralizar substâncias tóxicas.",
+   "E": "realizar fotossíntese."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Uso frequente de álcool e remédios aumenta esse retículo.\n\n- **A:** É função do núcleo.\n- **B:** Depende de microtúbulos.\n- **C:** É função do retículo **rugoso**.\n- **E:** Exige cloroplasto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0011",
+  "topico": "PEBIO-01",
+  "enunciado": "Sobre a membrana plasmática, assinale a alternativa **INCORRETA**.",
+  "alternativas": {
+   "A": "É formada por uma bicamada de fosfolipídios com proteínas.",
+   "B": "Tem permeabilidade seletiva.",
+   "C": "É rígida, e suas proteínas ocupam posições fixas.",
+   "D": "Nas células animais, contém colesterol.",
+   "E": "Participa do reconhecimento entre células."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A membrana é **fluida**: lipídios e proteínas se deslocam (modelo do **mosaico fluido**). As demais afirmações estão corretas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0012",
+  "topico": "PEBIO-01",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A osmose é um transporte passivo.\n\nII. A fagocitose é exemplo de transporte que gasta energia.\n\nIII. Cromatina e cromossomo são formados por materiais diferentes.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas II e III.",
+   "D": "I, II e III.",
+   "E": "Apenas I e II."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I** e **II** estão corretas. **III** está errada: cromatina e cromossomo são o **mesmo material** (DNA e proteínas), em graus diferentes de compactação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-15-0001",
+  "topico": "PEBIO-15",
+  "enunciado": "A bile é produzida e armazenada, respectivamente,",
+  "alternativas": {
+   "A": "na vesícula biliar e no fígado.",
+   "B": "no fígado e na vesícula biliar.",
+   "C": "no baço e na vesícula biliar.",
+   "D": "no estômago e no duodeno.",
+   "E": "no pâncreas e no fígado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ela age no intestino delgado.\n\n- **A:** Está invertido.\n- **C:** O baço filtra o sangue.\n- **D:** O estômago produz o suco gástrico.\n- **E:** O pâncreas produz o suco pancreático.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0002",
+  "topico": "PEBIO-15",
+  "enunciado": "A digestão química das proteínas começa",
+  "alternativas": {
+   "A": "no estômago, pela ação da pepsina.",
+   "B": "no intestino grosso, pela ação da lipase.",
+   "C": "no esôfago, pela ação do muco.",
+   "D": "na boca, pela ação da amilase.",
+   "E": "no fígado, pela ação da bile."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ela funciona em meio ácido.\n\n- **B:** A lipase digere gordura e age no delgado.\n- **C:** O esôfago só conduz.\n- **D:** A amilase digere **amido**.\n- **E:** A bile não tem enzimas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0003",
+  "topico": "PEBIO-15",
+  "enunciado": "A bile auxilia a digestão das gorduras porque",
+  "alternativas": {
+   "A": "contém a enzima que quebra a gordura em ácidos graxos livres.",
+   "B": "absorve a gordura para o sangue.",
+   "C": "transforma gordura em glicose.",
+   "D": "torna o intestino ácido.",
+   "E": "as separa em gotas menores, facilitando a ação da lipase."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É a emulsificação, um efeito de detergente.\n\n- **A:** Quem quebra é a lipase, do pâncreas.\n- **B:** A absorção ocorre no intestino.\n- **C:** Não há essa transformação.\n- **D:** O meio do intestino é básico.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0004",
+  "topico": "PEBIO-15",
+  "enunciado": "Um exame de urina mostrou presença de glicose. Em condições normais, isso não ocorre porque a glicose",
+  "alternativas": {
+   "A": "é filtrada, mas o rim a transforma em ureia nos túbulos.",
+   "B": "é destruída na bexiga.",
+   "C": "é toda consumida pelo coração.",
+   "D": "não passa pelo glomérulo.",
+   "E": "é filtrada, mas volta toda para o sangue nos túbulos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Se há glicose demais, como no diabetes, a reabsorção não dá conta.\n\n- **A:** A ureia vem do fígado, a partir de aminoácidos.\n- **B:** A bexiga só armazena.\n- **C:** Ela circula no sangue de todos.\n- **D:** Ela passa, por ser pequena.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0005",
+  "topico": "PEBIO-15",
+  "enunciado": "Em um dia quente, com pouca ingestão de água, o hormônio ADH aumenta. O resultado é uma urina",
+  "alternativas": {
+   "A": "em maior volume e mais concentrada.",
+   "B": "em menor volume e mais concentrada.",
+   "C": "em menor volume e mais diluída.",
+   "D": "em maior volume e mais diluída.",
+   "E": "com glicose e proteínas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O ADH faz a água voltar ao sangue.\n\n- **A:** O ADH reduz o volume.\n- **C:** Com menos água, ela fica concentrada.\n- **D:** Ocorre quando o ADH **diminui**.\n- **E:** Não é efeito do ADH.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0006",
+  "topico": "PEBIO-15",
+  "enunciado": "Entre os métodos a seguir, o único que previne a gravidez e também reduz o risco de infecções sexualmente transmissíveis é",
+  "alternativas": {
+   "A": "a laqueadura.",
+   "B": "a pílula anticoncepcional.",
+   "C": "a camisinha.",
+   "D": "a vasectomia.",
+   "E": "o DIU de cobre."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Funciona como barreira nos dois casos.\n\n- **A:** Só interrompe a passagem do óvulo.\n- **B:** Só impede a ovulação.\n- **D:** Só interrompe a passagem dos espermatozoides.\n- **E:** Não protege contra infecções.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0007",
+  "topico": "PEBIO-15",
+  "enunciado": "Em um ciclo menstrual regular, a ovulação é desencadeada pelo pico do hormônio",
+  "alternativas": {
+   "A": "insulina.",
+   "B": "prolactina.",
+   "C": "folículo-estimulante (FSH).",
+   "D": "luteinizante (LH).",
+   "E": "progesterona."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ocorre cerca de 14 dias antes da menstruação seguinte.\n\n- **A:** Regula a glicose.\n- **B:** Estimula a produção de leite.\n- **C:** Ele **amadurece** o folículo.\n- **E:** Aumenta **depois** da ovulação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0008",
+  "topico": "PEBIO-15",
+  "enunciado": "O tubo que leva a urina de cada rim até a bexiga é",
+  "alternativas": {
+   "A": "o ureter.",
+   "B": "o néfron.",
+   "C": "a tuba.",
+   "D": "a veia renal.",
+   "E": "a uretra."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** São dois, um para cada rim.\n\n- **B:** É a unidade que forma a urina.\n- **C:** É do sistema genital feminino.\n- **D:** Leva sangue filtrado.\n- **E:** Leva da bexiga para fora.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0009",
+  "topico": "PEBIO-15",
+  "enunciado": "O soro de reidratação oral contém sal e açúcar. A presença do açúcar é importante porque",
+  "alternativas": {
+   "A": "o sal só tem efeito em meio doce.",
+   "B": "o açúcar substitui a água perdida.",
+   "C": "a glicose impede a formação de urina.",
+   "D": "o açúcar elimina as bactérias que causam a diarreia.",
+   "E": "a glicose ajuda o intestino a absorver sódio e água."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O transporte dos dois é conjunto.\n\n- **A:** A razão é a absorção.\n- **B:** A água é que repõe o volume.\n- **C:** Não impede.\n- **D:** Não tem essa ação.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0010",
+  "topico": "PEBIO-15",
+  "enunciado": "A ureia, principal resíduo nitrogenado do ser humano, é",
+  "alternativas": {
+   "A": "produzida nos rins e eliminada pelo fígado.",
+   "B": "produzida no fígado e eliminada pelos rins.",
+   "C": "produzida no intestino e eliminada nas fezes.",
+   "D": "produzida na bexiga e eliminada pela pele.",
+   "E": "produzida no pulmão e eliminada no ar."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Vem da quebra de aminoácidos.\n\n- **A:** Está invertido.\n- **C:** Fezes são, sobretudo, restos não digeridos.\n- **D:** A bexiga só armazena.\n- **E:** O pulmão elimina CO₂.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0011",
+  "topico": "PEBIO-15",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o sistema digestório.",
+  "alternativas": {
+   "A": "A maior parte da absorção de nutrientes ocorre no intestino delgado.",
+   "B": "As vilosidades aumentam a superfície de absorção.",
+   "C": "O suco pancreático contém bicarbonato.",
+   "D": "A celulose é digerida pelas enzimas do estômago humano.",
+   "E": "A epiglote evita que o alimento entre na via respiratória."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O ser humano **não digere** celulose. Ela funciona como fibra e ajuda o trânsito intestinal.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0012",
+  "topico": "PEBIO-15",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A vasectomia interrompe a produção de testosterona.\n\nII. A filtração do sangue ocorre no glomérulo.\n\nIII. O corpo lúteo produz progesterona.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I** está errada: a vasectomia só corta a passagem dos **espermatozoides**; a testosterona continua indo pelo sangue. **II** e **III** estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

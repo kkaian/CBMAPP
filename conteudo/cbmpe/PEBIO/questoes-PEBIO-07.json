@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-07-0001",
+  "topico": "PEBIO-07",
+  "enunciado": "Segundo Darwin, as girafas de pescoço longo são comuns hoje porque",
+  "alternativas": {
+   "A": "cruzaram com outras espécies de pescoço longo.",
+   "B": "esticaram o pescoço e passaram a mudança aos filhotes.",
+   "C": "foram criadas com essa forma e nunca mudaram.",
+   "D": "já existiam variações, e as de pescoço maior deixaram mais descendentes.",
+   "E": "precisaram crescer e por isso sofreram mutação."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É a seleção natural.\n\n- **A:** Não é a explicação de Darwin.\n- **B:** É a ideia de **Lamarck**.\n- **C:** É a ideia fixista.\n- **E:** A mutação não ocorre por necessidade.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0002",
+  "topico": "PEBIO-07",
+  "enunciado": "O experimento de Miller e Urey demonstrou que, nas condições supostas para a Terra primitiva,",
+  "alternativas": {
+   "A": "células completas surgem em poucos dias.",
+   "B": "moléculas orgânicas podem se formar sem seres vivos.",
+   "C": "os seres vivos surgem de carne em decomposição.",
+   "D": "a vida veio de outros planetas.",
+   "E": "o oxigênio era o gás mais abundante."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Obtiveram aminoácidos a partir de gases e descargas elétricas.\n\n- **A:** Nenhuma célula se formou.\n- **C:** É a geração espontânea, já refutada.\n- **D:** É a hipótese da panspermia.\n- **E:** Supunha-se uma atmosfera quase sem O₂.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0003",
+  "topico": "PEBIO-07",
+  "enunciado": "A asa de um morcego e o braço humano têm os mesmos ossos, mas funções diferentes. Esses órgãos são",
+  "alternativas": {
+   "A": "homólogos, por terem a mesma origem evolutiva.",
+   "B": "vestigiais, por não terem função.",
+   "C": "homólogos, por resultarem de convergência.",
+   "D": "análogos, por terem a mesma função.",
+   "E": "análogos, por terem origens diferentes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Indicam ancestral comum.\n\n- **B:** Os dois são funcionais.\n- **C:** A convergência gera órgãos **análogos**.\n- **D:** As funções são diferentes, e a origem é a mesma.\n- **E:** A origem é a mesma.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0004",
+  "topico": "PEBIO-07",
+  "enunciado": "O golfinho, que é mamífero, e o tubarão, que é peixe, têm corpo de forma semelhante. Isso é exemplo de",
+  "alternativas": {
+   "A": "convergência evolutiva.",
+   "B": "deriva genética.",
+   "C": "geração espontânea.",
+   "D": "herança de caracteres adquiridos.",
+   "E": "irradiação adaptativa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O mesmo ambiente favoreceu formas parecidas em grupos distantes.\n\n- **B:** É mudança ao acaso.\n- **C:** Trata da origem da vida e foi refutada.\n- **D:** É ideia de Lamarck.\n- **E:** É um ancestral que origina formas diferentes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0005",
+  "topico": "PEBIO-07",
+  "enunciado": "O uso incorreto de antibióticos em um hospital fez aumentar o número de bactérias resistentes. A explicação evolutiva correta é que o antibiótico",
+  "alternativas": {
+   "A": "causou em cada bactéria a mutação de que ela precisava para sobreviver.",
+   "B": "transformou as bactérias em vírus.",
+   "C": "fortaleceu as bactérias sensíveis.",
+   "D": "fez cada bactéria aprender a se defender.",
+   "E": "eliminou as sensíveis, e as que já eram resistentes se multiplicaram."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ele seleciona; não cria a resistência.\n\n- **A:** A mutação é ao acaso.\n- **B:** Não existe essa transformação.\n- **C:** Elas morreram.\n- **D:** Bactéria não aprende por necessidade.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0006",
+  "topico": "PEBIO-07",
+  "enunciado": "Uma enchente matou, ao acaso, quase toda a população de um pequeno lagarto. As frequências dos genes entre os sobreviventes ficaram bem diferentes das originais. Esse é um exemplo de",
+  "alternativas": {
+   "A": "especiação completa.",
+   "B": "seleção natural.",
+   "C": "deriva genética.",
+   "D": "mutação dirigida.",
+   "E": "convergência evolutiva."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mudança ao acaso, mais forte em populações pequenas.\n\n- **A:** Ainda não há nova espécie.\n- **B:** A sobrevivência não dependeu de adaptação.\n- **D:** Mutações não são dirigidas.\n- **E:** Envolve grupos distantes.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0007",
+  "topico": "PEBIO-07",
+  "enunciado": "De acordo com a hipótese mais aceita, a grande quantidade de oxigênio na atmosfera surgiu depois",
+  "alternativas": {
+   "A": "da queima das florestas primitivas.",
+   "B": "da fotossíntese das cianobactérias.",
+   "C": "da respiração dos primeiros animais.",
+   "D": "da fermentação feita por leveduras.",
+   "E": "do aparecimento das plantas com flores."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O O₂ permitiu a respiração aeróbica e a camada de ozônio.\n\n- **A:** A queima consome O₂.\n- **C:** Respirar **consome** O₂.\n- **D:** A fermentação não libera O₂.\n- **E:** Elas são muito mais recentes.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0008",
+  "topico": "PEBIO-07",
+  "enunciado": "Os experimentos de Redi e, mais tarde, de Pasteur contribuíram para derrubar a teoria da",
+  "alternativas": {
+   "A": "endossimbiose.",
+   "B": "evolução química.",
+   "C": "deriva continental.",
+   "D": "geração espontânea.",
+   "E": "seleção natural."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mostraram que a vida atual vem de outra vida (biogênese).\n\n- **A:** É bem posterior e continua aceita.\n- **B:** É de Oparin e Haldane.\n- **C:** Trata dos continentes.\n- **E:** É de Darwin e continua aceita.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0009",
+  "topico": "PEBIO-07",
+  "enunciado": "A contribuição do neodarwinismo que faltava à teoria original de Darwin foi explicar",
+  "alternativas": {
+   "A": "a transmissão de características adquiridas pelo uso.",
+   "B": "a origem da variação, por mutação e recombinação gênica.",
+   "C": "a imutabilidade das espécies.",
+   "D": "a existência de luta pela sobrevivência.",
+   "E": "a sobrevivência dos mais adaptados."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Darwin não conhecia os genes.\n\n- **A:** É ideia de Lamarck.\n- **C:** É a ideia que Darwin combateu.\n- **D:** Darwin já tratava disso.\n- **E:** Já estava em Darwin.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0010",
+  "topico": "PEBIO-07",
+  "enunciado": "Duas populações de uma espécie foram separadas por um rio e, depois de muito tempo, já não geram descendentes férteis entre si. Ocorreu",
+  "alternativas": {
+   "A": "clonagem natural.",
+   "B": "convergência evolutiva entre grupos.",
+   "C": "sucessão ecológica.",
+   "D": "especiação por isolamento geográfico.",
+   "E": "mutualismo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Sem troca de genes, elas acumularam diferenças.\n\n- **A:** Clones são geneticamente iguais.\n- **B:** Aproxima formas de grupos distantes.\n- **C:** É a mudança de uma comunidade no tempo.\n- **E:** É uma relação ecológica.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0011",
+  "topico": "PEBIO-07",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre evolução.",
+  "alternativas": {
+   "A": "Os fósseis são evidências da evolução.",
+   "B": "Quem evolui é a população, e não o indivíduo.",
+   "C": "Espécies diferentes podem ter um ancestral comum.",
+   "D": "A seleção natural depende do ambiente.",
+   "E": "O ser humano descende dos chimpanzés atuais."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Humanos e chimpanzés têm um **ancestral comum**. Um não descende do outro. As demais afirmações estão corretas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0012",
+  "topico": "PEBIO-07",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A mutação é a fonte primária de variabilidade genética.\n\nII. O indivíduo mais forte é sempre o mais adaptado.\n\nIII. A presença de ossos vestigiais de pernas em algumas serpentes é evidência de evolução.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I** e **III** estão corretas. **II** está errada: a adaptação depende do **ambiente**. Ser pequeno, ou gastar pouca energia, pode ser a vantagem.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

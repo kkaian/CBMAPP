@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-20-0001",
+  "topico": "PEBIO-20",
+  "enunciado": "O Índice de Desenvolvimento Humano (IDH) considera três dimensões, que são",
+  "alternativas": {
+   "A": "educação, moradia e transporte.",
+   "B": "educação, meio ambiente e democracia.",
+   "C": "renda, emprego e inflação.",
+   "D": "saúde, educação e renda.",
+   "E": "saúde, segurança e renda."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Medidas por expectativa de vida, anos de estudo e renda por pessoa.\n\n- **A:** Moradia e transporte não entram.\n- **B:** Meio ambiente e democracia não entram no IDH comum.\n- **C:** Só a renda entra.\n- **E:** A segurança não entra.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0002",
+  "topico": "PEBIO-20",
+  "enunciado": "O índice de Gini de um país subiu de 0,45 para 0,52. Isso indica que",
+  "alternativas": {
+   "A": "a desigualdade de renda aumentou.",
+   "B": "a expectativa de vida aumentou.",
+   "C": "todos passaram a ter a mesma renda.",
+   "D": "a desigualdade de renda diminuiu.",
+   "E": "a renda média aumentou."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Quanto mais perto de 1, mais desigual.\n\n- **B:** O Gini não mede saúde.\n- **C:** Nesse caso, o índice seria 0.\n- **D:** Seria o caso se o índice **caísse**.\n- **E:** O Gini não mede a média.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0003",
+  "topico": "PEBIO-20",
+  "enunciado": "Em um município, nasceram vivas 4.000 crianças em um ano, e 60 morreram antes de completar 1 ano. A taxa de mortalidade infantil foi de",
+  "alternativas": {
+   "A": "150 por mil nascidos vivos.",
+   "B": "60 por mil nascidos vivos.",
+   "C": "15 por mil nascidos vivos.",
+   "D": "24 por mil nascidos vivos.",
+   "E": "1,5 por mil nascidos vivos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(60 \\div 4000 \\times 1000 = 15\\).\n\n- **A:** Multiplicou por 10.000.\n- **B:** Usou o número de mortes sem dividir.\n- **D:** Multiplicou 60 por 0,4.\n- **E:** Multiplicou por 100 em vez de 1.000: é a porcentagem.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0004",
+  "topico": "PEBIO-20",
+  "enunciado": "Em epidemiologia, a incidência e a prevalência de uma doença referem-se, respectivamente,",
+  "alternativas": {
+   "A": "a todos os casos existentes e aos casos novos.",
+   "B": "aos casos novos e a todos os casos existentes.",
+   "C": "aos casos urbanos e aos rurais.",
+   "D": "às mortes e às curas.",
+   "E": "aos casos graves e aos casos leves."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Doença crônica tende a ter prevalência alta.\n\n- **A:** Está invertido.\n- **C:** Não é o critério.\n- **D:** Mortes entre doentes medem a letalidade.\n- **E:** Não é o critério.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0005",
+  "topico": "PEBIO-20",
+  "enunciado": "O PIB per capita de um município é alto, mas a maioria da população é pobre. Isso é possível porque o PIB per capita",
+  "alternativas": {
+   "A": "só existe para países.",
+   "B": "é calculado pela expectativa de vida.",
+   "C": "mede apenas a renda dos mais pobres.",
+   "D": "soma toda a produção, sem considerar os habitantes.",
+   "E": "é uma média e não mostra como a renda é distribuída."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Poucas empresas ou pessoas podem concentrar a riqueza.\n\n- **A:** Também se calcula para municípios.\n- **B:** Isso faz parte do IDH.\n- **C:** Considera toda a produção.\n- **D:** \"Per capita\" é dividido pela população.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0006",
+  "topico": "PEBIO-20",
+  "enunciado": "O IDH ajustado à desigualdade de um país é bem menor que o seu IDH. A conclusão correta é que",
+  "alternativas": {
+   "A": "há grande desigualdade em saúde, educação ou renda.",
+   "B": "o país está entre os que têm a menor renda do mundo.",
+   "C": "a população do país diminuiu.",
+   "D": "o país emite muito gás carbônico.",
+   "E": "o cálculo do IDH está errado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sem desigualdade, os dois valores seriam iguais.\n\n- **B:** A diferença não informa isso.\n- **C:** Não é o que se mede.\n- **D:** Isso aparece na versão ajustada às pressões planetárias.\n- **E:** São índices diferentes.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0007",
+  "topico": "PEBIO-20",
+  "enunciado": "Desenvolvimento sustentável é aquele que",
+  "alternativas": {
+   "A": "proíbe o uso dos recursos naturais que não se renovam em curto prazo.",
+   "B": "depende só de ações dos governos.",
+   "C": "atende às necessidades do presente sem comprometer as gerações futuras.",
+   "D": "prioriza o consumo atual.",
+   "E": "busca apenas o aumento do PIB."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É a definição do Relatório Brundtland, de 1987.\n\n- **A:** Permite o uso com responsabilidade.\n- **B:** Envolve toda a sociedade.\n- **D:** Leva em conta o futuro.\n- **E:** Inclui os aspectos social e ambiental.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0008",
+  "topico": "PEBIO-20",
+  "enunciado": "A Agenda 2030, adotada pela ONU em 2015, é composta por",
+  "alternativas": {
+   "A": "30 metas de crescimento econômico dos países.",
+   "B": "8 Objetivos do Milênio.",
+   "C": "3 convenções sobre o clima.",
+   "D": "17 Objetivos de Desenvolvimento Sustentável.",
+   "E": "5 biomas mundiais."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O ODS 6 trata de água e saneamento.\n\n- **A:** O número vem do ano 2030.\n- **B:** Vigoraram de 2000 a 2015.\n- **C:** Não é a composição da Agenda.\n- **E:** Não tem relação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0009",
+  "topico": "PEBIO-20",
+  "enunciado": "Uma criança tem o ventre inchado e edema nas pernas, embora coma farinha e açúcar em quantidade razoável. O quadro sugere",
+  "alternativas": {
+   "A": "marasmo, por falta de calorias.",
+   "B": "bócio, por falta de iodo.",
+   "C": "kwashiorkor, por falta de proteínas.",
+   "D": "obesidade, por excesso de proteína.",
+   "E": "escorbuto, por falta de vitamina C."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A pouca albumina no sangue faz a água sair dos vasos.\n\n- **A:** Causaria magreza extrema, sem edema.\n- **B:** Aumenta a tireoide, no pescoço.\n- **D:** Não é o caso.\n- **E:** Causa sangramento da gengiva.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0010",
+  "topico": "PEBIO-20",
+  "enunciado": "No processo de transição epidemiológica, observa-se",
+  "alternativas": {
+   "A": "aumento do número de filhos por mulher.",
+   "B": "aumento das infecciosas e queda das crônicas.",
+   "C": "queda da expectativa de vida.",
+   "D": "desaparecimento de todas as doenças.",
+   "E": "queda das doenças infecciosas e aumento das crônicas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** No Brasil, as duas ainda convivem: é a dupla carga.\n\n- **A:** Ele costuma **cair**.\n- **B:** Está invertido.\n- **C:** Ela costuma **aumentar**.\n- **D:** Muda o perfil, não acaba a doença.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0011",
+  "topico": "PEBIO-20",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre indicadores sociais.",
+  "alternativas": {
+   "A": "O IDH varia de 0 a 1.",
+   "B": "A mortalidade infantil considera as mortes até os 5 anos de idade.",
+   "C": "O saneamento influencia a mortalidade infantil.",
+   "D": "O IDHM permite comparar municípios brasileiros.",
+   "E": "A expectativa de vida é um dos componentes do IDH."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A taxa de mortalidade **infantil** considera menores de **1 ano**. Até 5 anos, fala-se em mortalidade **na infância**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0012",
+  "topico": "PEBIO-20",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Uma pessoa pode ter obesidade e, ao mesmo tempo, falta de vitaminas e minerais.\n\nII. O IDH mede diretamente a desigualdade de renda.\n\nIII. A pobreza pode favorecer doenças, e as doenças podem agravar a pobreza.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "I, II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I**: é a chamada **fome oculta**. **II** está errada: quem mede é o **Gini**. **III**: é o ciclo entre doença e pobreza.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

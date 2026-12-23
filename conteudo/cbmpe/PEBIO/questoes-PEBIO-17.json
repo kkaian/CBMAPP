@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-17-0001",
+  "topico": "PEBIO-17",
+  "enunciado": "Cinco anos depois de um incêndio florestal, uma área volta a ter gramíneas, arbustos e árvores jovens. O solo não foi destruído. Trata-se de sucessão",
+  "alternativas": {
+   "A": "primária, pois as gramíneas chegaram primeiro.",
+   "B": "secundária, pois a área nunca teve vegetação.",
+   "C": "primária, pois o fogo eliminou as plantas, e a vegetação voltou do zero.",
+   "D": "terciária, pois é o terceiro estágio da vegetação.",
+   "E": "secundária, pois a área já tinha uma comunidade e o solo foi mantido."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sementes e raízes que restaram aceleram o processo.\n\n- **A:** As pioneiras existem nos dois tipos.\n- **B:** Isso descreveria a **primária**.\n- **C:** Na primária, não há solo formado.\n- **D:** Esse termo não é usado nessa classificação.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0002",
+  "topico": "PEBIO-17",
+  "enunciado": "O conjunto formado pelos seres vivos de um local e pelos fatores não vivos com os quais interagem é chamado de",
+  "alternativas": {
+   "A": "nicho ecológico.",
+   "B": "ecossistema.",
+   "C": "comunidade.",
+   "D": "espécie.",
+   "E": "população."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Reúne fatores bióticos e abióticos.\n\n- **A:** É o papel da espécie no ambiente.\n- **C:** Inclui só os seres vivos.\n- **D:** É um grupo que gera descendentes férteis.\n- **E:** São indivíduos da mesma espécie.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0003",
+  "topico": "PEBIO-17",
+  "enunciado": "Habitat e nicho ecológico de uma espécie correspondem, respectivamente,",
+  "alternativas": {
+   "A": "ao lugar onde vive e ao seu modo de vida.",
+   "B": "ao seu modo de vida e ao lugar onde vive.",
+   "C": "ao clima e ao relevo.",
+   "D": "ao alimento e ao predador.",
+   "E": "ao número de indivíduos e à densidade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Endereço\" e \"profissão\".\n\n- **B:** Está invertido.\n- **C:** São fatores abióticos.\n- **D:** Fazem parte do nicho.\n- **E:** São medidas de população.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0004",
+  "topico": "PEBIO-17",
+  "enunciado": "Relacione os exemplos às relações ecológicas e assinale a alternativa com a sequência correta.\n\nI. Mutualismo.\n\nII. Parasitismo.\n\nIII. Comensalismo.\n\nIV. Inquilinismo.\n\n( ) Rêmora que aproveita os restos do tubarão.\n\n( ) Bromélia apoiada no galho de uma árvore.\n\n( ) Lombriga no intestino humano.\n\n( ) Cupim e o protozoário que digere a celulose em seu intestino.",
+  "alternativas": {
+   "A": "III – II – IV – I.",
+   "B": "I – IV – II – III.",
+   "C": "III – IV – I – II.",
+   "D": "III – IV – II – I.",
+   "E": "IV – III – II – I."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Alimento sem prejuízo; apoio; prejuízo ao hospedeiro; dependência mútua.\n\n- **A:** A bromélia não retira alimento da árvore.\n- **B:** Trocou mutualismo e comensalismo.\n- **C:** Trocou mutualismo e parasitismo.\n- **E:** Trocou comensalismo e inquilinismo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0005",
+  "topico": "PEBIO-17",
+  "enunciado": "Em uma cadeia alimentar, a quantidade de energia disponível",
+  "alternativas": {
+   "A": "volta aos produtores pelos decompositores.",
+   "B": "é maior nos consumidores terciários.",
+   "C": "diminui a cada nível trófico.",
+   "D": "aumenta a cada nível trófico.",
+   "E": "é a mesma em todos os níveis."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Parte dela é gasta e se perde como calor. A pirâmide de energia nunca é invertida.\n\n- **A:** O que volta é a **matéria**.\n- **B:** Neles é menor.\n- **D:** É o que ocorre com certos **poluentes**.\n- **E:** Há perda em cada passagem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0006",
+  "topico": "PEBIO-17",
+  "enunciado": "Uma floresta madura, em estágio clímax, não aumenta de forma relevante o oxigênio da atmosfera porque",
+  "alternativas": {
+   "A": "libera o oxigênio apenas à noite, quando ele se dissolve.",
+   "B": "só os animais produzem oxigênio nela.",
+   "C": "suas árvores deixam de fazer fotossíntese.",
+   "D": "a sombra impede a respiração das plantas.",
+   "E": "consome na respiração quase todo o oxigênio que produz."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** No clímax, fotossíntese e respiração quase se equilibram.\n\n- **A:** O oxigênio é liberado de **dia**, com a luz.\n- **B:** Animais **consomem**.\n- **C:** Elas continuam fazendo.\n- **D:** As plantas respiram o tempo todo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0007",
+  "topico": "PEBIO-17",
+  "enunciado": "Em uma ilha com 200 lagartos, houve, em um ano, 50 nascimentos, 30 mortes, 10 chegadas e 5 saídas. Ao final do ano, a população era de",
+  "alternativas": {
+   "A": "235 lagartos.",
+   "B": "225 lagartos.",
+   "C": "220 lagartos.",
+   "D": "295 lagartos.",
+   "E": "215 lagartos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 200 + (50 + 10) − (30 + 5) = 225.\n\n- **A:** Somou as saídas.\n- **C:** Ignorou as migrações.\n- **D:** Somou tudo.\n- **E:** Inverteu chegadas e saídas.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0008",
+  "topico": "PEBIO-17",
+  "enunciado": "O bioma exclusivamente brasileiro, que ocupa a maior parte de Pernambuco, é",
+  "alternativas": {
+   "A": "a Caatinga.",
+   "B": "a Mata Atlântica.",
+   "C": "o Pampa.",
+   "D": "o Cerrado.",
+   "E": "o Pantanal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Tem clima semiárido e plantas adaptadas à seca.\n\n- **B:** No Estado, fica na faixa leste.\n- **C:** Fica no Rio Grande do Sul.\n- **D:** Predomina no Brasil Central.\n- **E:** Fica em Mato Grosso e Mato Grosso do Sul.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0009",
+  "topico": "PEBIO-17",
+  "enunciado": "Um rio novo dividiu uma população de roedores em duas, que ficaram isoladas. Esse processo, estudado pela biogeografia, chama-se",
+  "alternativas": {
+   "A": "dispersão.",
+   "B": "sucessão primária.",
+   "C": "amensalismo.",
+   "D": "migração sazonal.",
+   "E": "vicariância."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A **barreira** surge e separa quem já estava ali.\n\n- **A:** Nela, os indivíduos **atravessam** uma barreira que já existia.\n- **B:** É a ocupação de um lugar sem vida.\n- **C:** É uma relação ecológica.\n- **D:** É ida e volta conforme a estação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0010",
+  "topico": "PEBIO-17",
+  "enunciado": "Quando duas espécies com o mesmo nicho ecológico ocupam o mesmo lugar, o mais provável é",
+  "alternativas": {
+   "A": "haver competição, até uma ser eliminada ou mudar seus hábitos.",
+   "B": "uma passar a parasitar a outra, para não disputar o alimento.",
+   "C": "haver cooperação, com aumento das duas populações.",
+   "D": "os recursos aumentarem para as duas.",
+   "E": "as duas formarem uma nova espécie."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o princípio da exclusão competitiva.\n\n- **B:** Não é o esperado.\n- **C:** Elas disputam os mesmos recursos.\n- **D:** Os recursos são limitados.\n- **E:** Não é consequência.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0011",
+  "topico": "PEBIO-17",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre a sucessão ecológica.",
+  "alternativas": {
+   "A": "Líquens podem ser pioneiros sobre rochas.",
+   "B": "A biodiversidade tende a aumentar ao longo do processo.",
+   "C": "A comunidade clímax é relativamente estável.",
+   "D": "As espécies clímax preparam o ambiente para as espécies pioneiras.",
+   "E": "Clareiras na mata são ocupadas primeiro por espécies que gostam de sol."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É o contrário: as **pioneiras** modificam o ambiente e permitem a chegada das demais.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0012",
+  "topico": "PEBIO-17",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A capacidade de suporte é o tamanho máximo de população que o ambiente sustenta.\n\nII. A temperatura e a luz são fatores bióticos.\n\nIII. Uma espécie endêmica ocorre apenas em determinada região.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I** e **III** estão corretas. **II** está errada: temperatura e luz são fatores **abióticos** (não vivos).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

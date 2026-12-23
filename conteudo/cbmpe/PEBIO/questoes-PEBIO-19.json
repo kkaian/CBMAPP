@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-19-0001",
+  "topico": "PEBIO-19",
+  "enunciado": "O saneamento básico compreende abastecimento de água, esgotamento sanitário, limpeza urbana com manejo de resíduos sólidos e",
+  "alternativas": {
+   "A": "drenagem das águas das chuvas.",
+   "B": "atendimento médico de urgência.",
+   "C": "transporte público.",
+   "D": "iluminação pública.",
+   "E": "fornecimento de energia elétrica."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o quarto serviço, e o mais esquecido.\n\n- **B:** É serviço de saúde.\n- **C:** É mobilidade urbana.\n- **D:** Não faz parte do saneamento.\n- **E:** Não faz parte do saneamento.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0002",
+  "topico": "PEBIO-19",
+  "enunciado": "Em uma estação de tratamento de água, a etapa em que os flocos de sujeira se depositam no fundo do tanque chama-se",
+  "alternativas": {
+   "A": "fluoretação.",
+   "B": "decantação.",
+   "C": "filtração.",
+   "D": "floculação.",
+   "E": "desinfecção."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Vem depois da floculação e antes da filtração.\n\n- **A:** Previne cárie.\n- **C:** É a passagem por areia e carvão.\n- **D:** É a **formação** dos flocos.\n- **E:** É a adição de cloro.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0003",
+  "topico": "PEBIO-19",
+  "enunciado": "A principal diferença entre um aterro sanitário e um lixão é que o aterro sanitário",
+  "alternativas": {
+   "A": "recebe somente lixo reciclável, já separado.",
+   "B": "não produz gases.",
+   "C": "deixa o lixo exposto por mais tempo.",
+   "D": "queima todo o lixo a céu aberto.",
+   "E": "protege o solo e coleta o chorume e os gases."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Isso evita a contaminação do lençol freático.\n\n- **A:** Ele recebe rejeitos.\n- **B:** Produz, mas há controle.\n- **C:** O lixo é coberto.\n- **D:** A queima a céu aberto é proibida.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0004",
+  "topico": "PEBIO-19",
+  "enunciado": "A área localizada dentro de um imóvel rural, destinada ao uso sustentável dos recursos naturais e à conservação da biodiversidade, é a",
+  "alternativas": {
+   "A": "Terra Indígena.",
+   "B": "Reserva Legal.",
+   "C": "Reserva Biológica.",
+   "D": "Área de Preservação Permanente.",
+   "E": "Estação Ecológica."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Permite manejo sustentável.\n\n- **A:** Não é categoria do Código Florestal com essa finalidade.\n- **C:** É unidade de conservação de proteção integral.\n- **D:** Protege nascente, margem e encosta, em área rural ou urbana.\n- **E:** É unidade de conservação de proteção integral.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0005",
+  "topico": "PEBIO-19",
+  "enunciado": "De acordo com o Sistema Nacional de Unidades de Conservação, são unidades de proteção integral",
+  "alternativas": {
+   "A": "a Floresta Nacional e a Estação Ecológica.",
+   "B": "o Monumento Natural e a Reserva de Fauna.",
+   "C": "o Parque Nacional e a Reserva Biológica.",
+   "D": "a Reserva Extrativista e o Parque Nacional.",
+   "E": "a Área de Proteção Ambiental e a Reserva Extrativista."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Admitem apenas uso indireto dos recursos, em regra.\n\n- **A:** A Floresta Nacional é de uso sustentável.\n- **B:** A Reserva de Fauna é de uso sustentável.\n- **D:** A Reserva Extrativista é de uso sustentável.\n- **E:** As duas são de **uso sustentável**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0006",
+  "topico": "PEBIO-19",
+  "enunciado": "Um sítio localizado no Agreste de Pernambuco deve manter, em regra, como Reserva Legal, uma área correspondente a",
+  "alternativas": {
+   "A": "80% do imóvel.",
+   "B": "10% do imóvel.",
+   "C": "50% do imóvel.",
+   "D": "20% do imóvel.",
+   "E": "35% do imóvel."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É o percentual das regiões fora da Amazônia Legal.\n\n- **A:** Vale para floresta na **Amazônia Legal**.\n- **B:** Fica abaixo da regra.\n- **C:** Não é percentual previsto como regra.\n- **E:** Vale para cerrado na **Amazônia Legal**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0007",
+  "topico": "PEBIO-19",
+  "enunciado": "Segundo a Política Nacional de Recursos Hídricos, em situação de escassez, o uso prioritário da água é para",
+  "alternativas": {
+   "A": "o consumo humano e a dessedentação de animais.",
+   "B": "a mineração e a pesca.",
+   "C": "a geração de energia elétrica.",
+   "D": "a navegação e o lazer.",
+   "E": "a irrigação de lavouras e a produção industrial."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É um dos fundamentos da Lei 9.433/1997.\n\n- **B:** Não são prioridade.\n- **C:** Não é a prioridade.\n- **D:** Não são prioridade.\n- **E:** São usos importantes, mas não prioritários na escassez.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0008",
+  "topico": "PEBIO-19",
+  "enunciado": "Há dúvida científica sobre os danos de um novo produto, e o poder público decide restringi-lo até haver mais estudos. A decisão se baseia no princípio",
+  "alternativas": {
+   "A": "da anterioridade.",
+   "B": "da prevenção.",
+   "C": "do poluidor-pagador.",
+   "D": "da livre concorrência.",
+   "E": "da precaução."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Vale para risco **incerto**.\n\n- **A:** É do direito penal e do tributário.\n- **B:** Vale para risco **conhecido**.\n- **C:** Trata de quem arca com os custos.\n- **D:** É princípio econômico.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0009",
+  "topico": "PEBIO-19",
+  "enunciado": "O chorume, produzido nos depósitos de lixo, é",
+  "alternativas": {
+   "A": "um líquido escuro, resultado da decomposição da matéria orgânica.",
+   "B": "um plástico biodegradável.",
+   "C": "um adubo líquido pronto para uso, resultado da compostagem do lixo.",
+   "D": "um produto usado para desinfetar a água.",
+   "E": "um gás inflamável, usado como combustível."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pode contaminar o solo e as águas subterrâneas.\n\n- **B:** Não é plástico.\n- **C:** Adubo vem da compostagem.\n- **D:** Quem desinfeta é o cloro.\n- **E:** É o **metano**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0010",
+  "topico": "PEBIO-19",
+  "enunciado": "Uma loja recebe de volta pilhas usadas dos clientes e as devolve ao fabricante. Essa prática é chamada de",
+  "alternativas": {
+   "A": "outorga.",
+   "B": "compostagem.",
+   "C": "logística reversa.",
+   "D": "incineração.",
+   "E": "eutrofização."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Está na Política Nacional de Resíduos Sólidos e vale também para pneus, lâmpadas e eletrônicos.\n\n- **A:** É a autorização para usar água.\n- **B:** É a transformação de lixo orgânico em adubo.\n- **D:** É a queima controlada.\n- **E:** É um problema de rios e lagos.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0011",
+  "topico": "PEBIO-19",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre a legislação ambiental brasileira.",
+  "alternativas": {
+   "A": "O meio ambiente equilibrado é bem de uso comum do povo.",
+   "B": "A água é um recurso natural limitado, dotado de valor econômico.",
+   "C": "A pessoa jurídica pode responder por crime ambiental.",
+   "D": "Somente o poder público tem o dever de defender o meio ambiente.",
+   "E": "A bacia hidrográfica é a unidade territorial de planejamento dos recursos hídricos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O art. 225 da Constituição atribui esse dever ao poder público **e à coletividade**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0012",
+  "topico": "PEBIO-19",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A Área de Proteção Ambiental pode incluir terras particulares.\n\nII. O Cadastro Ambiental Rural serve como prova de propriedade do imóvel.\n\nIII. As encostas muito íngremes podem ser Áreas de Preservação Permanente.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I** e **III** estão corretas. **II** está errada: o CAR é um registro **ambiental** e não vale como título de propriedade ou posse.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

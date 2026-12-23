@@ -661,13 +661,11 @@
     },
     {
      "codigo": "PEBIO-02",
-     "nome": "Divisão celular",
-     "falta": "o tópico completo (há uma noção em Célula)"
+     "nome": "Divisão celular"
     },
     {
      "codigo": "PEBIO-03",
-     "nome": "Bioquímica e metabolismo energético",
-     "falta": "o tópico completo (há uma noção em Célula)"
+     "nome": "Bioquímica e metabolismo energético"
     },
     {
      "codigo": "PEBIO-04",
@@ -682,8 +680,7 @@
      "nome": "Tecidos animais e vegetais",
      "reaproveita": [
       "BIO-12"
-     ],
-     "falta": "tecidos vegetais e diferenciação celular"
+     ]
     },
     {
      "codigo": "PEBIO-07",
@@ -763,16 +760,14 @@
      "nome": "Ecologia: ecossistemas, relações, sucessão e biomas",
      "reaproveita": [
       "BIO-21"
-     ],
-     "falta": "biogeografia"
+     ]
     },
     {
      "codigo": "PEBIO-18",
      "nome": "Ciclos biogeoquímicos, problemas ambientais e conservação",
      "reaproveita": [
       "BIO-22"
-     ],
-     "falta": "microplásticos, serviços ecossistêmicos e tecnologias ambientais"
+     ]
     },
     {
      "codigo": "PEBIO-19",
@@ -793,8 +788,7 @@
     },
     {
      "codigo": "PEBIO-22",
-     "nome": "Infecções sexualmente transmissíveis",
-     "falta": "o tópico completo (AIDS e sífilis estão em Doenças)"
+     "nome": "Infecções sexualmente transmissíveis"
     },
     {
      "codigo": "PEBIO-23",

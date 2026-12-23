@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-16-0001",
+  "topico": "PEBIO-16",
+  "enunciado": "A parte do sistema nervoso responsável principalmente pelo equilíbrio e pela coordenação dos movimentos é",
+  "alternativas": {
+   "A": "a medula espinal.",
+   "B": "o bulbo.",
+   "C": "o hipotálamo.",
+   "D": "o cerebelo.",
+   "E": "o tálamo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É afetado pelo álcool: por isso o andar cambaleante.\n\n- **A:** Conduz impulsos e comanda reflexos.\n- **B:** Controla respiração e batimentos.\n- **C:** Regula temperatura, fome e sede.\n- **E:** Retransmite informações sensoriais.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0002",
+  "topico": "PEBIO-16",
+  "enunciado": "A maioria das informações sensoriais passa pelo tálamo antes de chegar ao córtex cerebral. A exceção é a informação",
+  "alternativas": {
+   "A": "olfatória.",
+   "B": "visual.",
+   "C": "auditiva.",
+   "D": "tátil.",
+   "E": "dolorosa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Vai da mucosa nasal ao córtex olfatório sem passar primeiro pelo tálamo.\n\n- **B:** Passa pelo tálamo e segue ao lobo occipital.\n- **C:** Passa pelo tálamo e segue ao lobo temporal.\n- **D:** Passa pelo tálamo e segue ao lobo parietal.\n- **E:** Passa pelo tálamo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0003",
+  "topico": "PEBIO-16",
+  "enunciado": "Receptores que continuam disparando enquanto o estímulo dura, como os que medem a pressão arterial, são chamados de receptores",
+  "alternativas": {
+   "A": "fásicos, de adaptação lenta.",
+   "B": "fásicos, de adaptação rápida.",
+   "C": "tônicos, de adaptação lenta.",
+   "D": "tônicos, de adaptação rápida.",
+   "E": "motores, de resposta voluntária."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O corpo não pode deixar de monitorar a pressão.\n\n- **A:** Fásico é de adaptação **rápida**.\n- **B:** Respondem à mudança e param, como no caso do cheiro.\n- **D:** Tônico é de adaptação **lenta**.\n- **E:** Receptores são sensoriais.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0004",
+  "topico": "PEBIO-16",
+  "enunciado": "Ao encostar a mão em uma panela quente, a pessoa a retira antes mesmo de sentir dor. Isso ocorre porque a resposta é comandada",
+  "alternativas": {
+   "A": "pela medula espinal.",
+   "B": "pelo hipotálamo.",
+   "C": "pelo cerebelo.",
+   "D": "pelo coração.",
+   "E": "pelo córtex frontal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o arco reflexo; a informação chega ao cérebro logo depois.\n\n- **B:** Regula funções internas.\n- **C:** Ele coordena movimentos.\n- **D:** Não comanda movimentos.\n- **E:** Comandaria um movimento voluntário.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0005",
+  "topico": "PEBIO-16",
+  "enunciado": "Ao ouvir a sirene de emergência, o sistema nervoso simpático do bombeiro provoca",
+  "alternativas": {
+   "A": "relaxamento e sono.",
+   "B": "aumento da digestão e da saliva.",
+   "C": "redução dos batimentos e contração das pupilas.",
+   "D": "contração dos brônquios.",
+   "E": "aceleração do coração e dilatação das pupilas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É a reação de luta ou fuga.\n\n- **A:** É o oposto do alerta.\n- **B:** É ação do parassimpático.\n- **C:** É ação do **parassimpático**.\n- **D:** O simpático os **dilata**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0006",
+  "topico": "PEBIO-16",
+  "enunciado": "Um agricultor foi picado por uma jararaca e recebeu soro no hospital. O soro",
+  "alternativas": {
+   "A": "estimula o corpo a produzir anticorpos, com ação lenta e duradoura.",
+   "B": "fornece anticorpos prontos, com ação rápida e temporária.",
+   "C": "protege a pessoa por toda a vida.",
+   "D": "destrói a serpente dentro do corpo.",
+   "E": "fornece antígenos enfraquecidos do veneno."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É imunidade passiva artificial.\n\n- **A:** É a **vacina**.\n- **C:** O efeito é passageiro.\n- **D:** O soro neutraliza a **toxina**.\n- **E:** Isso é princípio de vacina.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0007",
+  "topico": "PEBIO-16",
+  "enunciado": "O HIV enfraquece as defesas do organismo porque destrói principalmente",
+  "alternativas": {
+   "A": "as plaquetas.",
+   "B": "as hemácias.",
+   "C": "os neurônios motores.",
+   "D": "os linfócitos T CD4.",
+   "E": "as células do fígado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Eles coordenam a resposta imune.\n\n- **A:** Atuam na coagulação.\n- **B:** Não são células de defesa.\n- **C:** Não são o alvo principal.\n- **E:** São o alvo das hepatites.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0008",
+  "topico": "PEBIO-16",
+  "enunciado": "Os anticorpos são produzidos",
+  "alternativas": {
+   "A": "pelas plaquetas.",
+   "B": "pelos neurônios.",
+   "C": "pelos plasmócitos, derivados dos linfócitos B.",
+   "D": "pelas hemácias.",
+   "E": "pelos neutrófilos, derivados das plaquetas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** São proteínas específicas para cada antígeno.\n\n- **A:** Atuam na coagulação.\n- **B:** Conduzem impulsos.\n- **D:** Transportam oxigênio.\n- **E:** Fazem fagocitose.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0009",
+  "topico": "PEBIO-16",
+  "enunciado": "Uma vítima de mergulho em água rasa sofreu lesão da medula na altura das primeiras vértebras cervicais. O risco imediato mais grave é",
+  "alternativas": {
+   "A": "a surdez.",
+   "B": "a perda da visão.",
+   "C": "a falta de digestão das gorduras.",
+   "D": "a parada da respiração.",
+   "E": "a perda da memória."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O nervo do diafragma sai da medula cervical (C3 a C5).\n\n- **A:** Não depende da medula.\n- **B:** A visão depende de olhos, nervo óptico e lobo occipital.\n- **C:** Não é consequência imediata.\n- **E:** Está ligada ao cérebro.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0010",
+  "topico": "PEBIO-16",
+  "enunciado": "Na maioria das sinapses, a passagem da informação de um neurônio para outro é feita por",
+  "alternativas": {
+   "A": "anticorpos produzidos pelo axônio.",
+   "B": "hemácias que transportam o sinal.",
+   "C": "neurotransmissores, liberados no espaço entre as células.",
+   "D": "contato direto entre os núcleos.",
+   "E": "hormônios lançados no sangue pelo primeiro dos neurônios."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A passagem é química e tem um só sentido.\n\n- **A:** São do sistema imune.\n- **B:** Transportam gases.\n- **D:** Os núcleos não participam.\n- **E:** É a comunicação endócrina.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0011",
+  "topico": "PEBIO-16",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o impulso nervoso e os sentidos.",
+  "alternativas": {
+   "A": "A bainha de mielina aumenta a velocidade do impulso.",
+   "B": "Quanto mais forte o estímulo, maior o tamanho de cada impulso nervoso.",
+   "C": "Um estímulo mais intenso pode ativar mais receptores.",
+   "D": "Os cones permitem a visão das cores.",
+   "E": "A percepção consciente do tato ocorre no córtex cerebral."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Cada impulso segue a lei do **tudo ou nada**: o tamanho não muda. O que aumenta é a **frequência** de impulsos e o número de receptores ativados.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0012",
+  "topico": "PEBIO-16",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A amamentação fornece imunidade passiva natural ao bebê.\n\nII. A resposta imune secundária é mais rápida que a primária.\n\nIII. Lesões no lado direito do cérebro costumam afetar os movimentos do lado direito do corpo.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas II e III.",
+   "D": "I, II e III.",
+   "E": "Apenas I e II."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I** e **II** estão corretas. **III** está errada: as vias motoras se cruzam, e a lesão à direita afeta o lado **esquerdo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

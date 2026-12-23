@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-06-0001",
+  "topico": "PEBIO-06",
+  "enunciado": "O tecido vegetal que conduz a seiva bruta, formado por células mortas, é o",
+  "alternativas": {
+   "A": "meristema.",
+   "B": "xilema.",
+   "C": "floema.",
+   "D": "colênquima.",
+   "E": "parênquima."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Leva água e sais da raiz às folhas.\n\n- **A:** É o tecido que se divide.\n- **C:** Leva a seiva **elaborada** e tem células vivas.\n- **D:** É de sustentação e tem células vivas.\n- **E:** Preenche, armazena e faz fotossíntese.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-06-0002",
+  "topico": "PEBIO-06",
+  "enunciado": "O tecido animal que reveste superfícies, tem células muito unidas e não possui vasos sanguíneos é o",
+  "alternativas": {
+   "A": "nervoso.",
+   "B": "conjuntivo.",
+   "C": "ósseo.",
+   "D": "muscular.",
+   "E": "epitelial."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É nutrido pelo tecido conjuntivo logo abaixo.\n\n- **A:** Conduz impulsos.\n- **B:** Tem muita substância entre as células.\n- **C:** É conjuntivo e tem vasos.\n- **D:** É especializado em contração.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-06-0003",
+  "topico": "PEBIO-06",
+  "enunciado": "O sangue é classificado como um tecido",
+  "alternativas": {
+   "A": "conjuntivo.",
+   "B": "epitelial.",
+   "C": "nervoso.",
+   "D": "glandular.",
+   "E": "muscular."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Tem células espalhadas em uma substância líquida, o plasma.\n\n- **B:** Epitélio tem células unidas.\n- **C:** Não conduz impulsos.\n- **D:** As glândulas são de origem epitelial.\n- **E:** Não tem função de contração.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-06-0004",
+  "topico": "PEBIO-06",
+  "enunciado": "Retirou-se um anel completo da casca do tronco de uma árvore. Semanas depois, a região logo acima do corte inchou, e a árvore morreu meses mais tarde. Isso ocorreu porque o corte removeu",
+  "alternativas": {
+   "A": "o esclerênquima, deixando o tronco sem sustentação.",
+   "B": "o floema, impedindo o açúcar de chegar às raízes.",
+   "C": "o xilema, impedindo a água de chegar às folhas.",
+   "D": "os estômatos, impedindo a transpiração.",
+   "E": "o meristema apical, impedindo o crescimento em altura."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É o anel de Malpighi. O açúcar se acumula acima do corte.\n\n- **A:** O tronco permaneceu de pé.\n- **C:** O xilema fica mais para dentro e continuou no lugar. As folhas murchariam em poucos dias.\n- **D:** Eles ficam principalmente nas folhas.\n- **E:** Ele fica nas pontas.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-06-0005",
+  "topico": "PEBIO-06",
+  "enunciado": "O crescimento em comprimento da raiz e do caule depende do tecido chamado",
+  "alternativas": {
+   "A": "floema.",
+   "B": "súber.",
+   "C": "câmbio.",
+   "D": "esclerênquima.",
+   "E": "meristema apical."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Fica nas pontas e se divide sem parar.\n\n- **A:** Conduz seiva elaborada.\n- **B:** Reveste e protege; é morto.\n- **C:** É meristema **secundário**: faz crescer em espessura.\n- **D:** É de sustentação e tem células mortas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-06-0006",
+  "topico": "PEBIO-06",
+  "enunciado": "Em uma queda, um bombeiro rompeu a estrutura que liga o osso da perna ao osso da coxa, no joelho. A estrutura lesada é um",
+  "alternativas": {
+   "A": "epitélio.",
+   "B": "nervo.",
+   "C": "vaso.",
+   "D": "ligamento.",
+   "E": "tendão."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Une **osso a osso**.\n\n- **A:** Reveste superfícies.\n- **B:** Conduz impulsos.\n- **C:** Transporta sangue.\n- **E:** Une **músculo a osso**.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-06-0007",
+  "topico": "PEBIO-06",
+  "enunciado": "Colênquima e esclerênquima são tecidos vegetais de sustentação. A diferença entre eles é que",
+  "alternativas": {
+   "A": "o colênquima tem células mortas e é rígido; o esclerênquima tem células vivas e flexíveis.",
+   "B": "o colênquima conduz água, e o esclerênquima, açúcar.",
+   "C": "o colênquima tem células vivas e é flexível; o esclerênquima tem células mortas e rígidas.",
+   "D": "os dois têm células mortas, mas só o colênquima tem lignina.",
+   "E": "os dois fazem fotossíntese como função principal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A rigidez vem da lignina.\n\n- **A:** Está invertido.\n- **B:** São funções do xilema e do floema.\n- **D:** A lignina é típica do esclerênquima.\n- **E:** Essa é função do parênquima clorofiliano.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-06-0008",
+  "topico": "PEBIO-06",
+  "enunciado": "Após um infarto, o músculo cardíaco perdido é substituído por tecido conjuntivo de cicatriz. Isso ocorre porque as fibras do coração",
+  "alternativas": {
+   "A": "têm capacidade muito limitada de se renovar.",
+   "B": "dependem da vontade para se dividir.",
+   "C": "são tecido epitelial.",
+   "D": "não possuem DNA.",
+   "E": "são formadas por células mortas, sem metabolismo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A cicatriz não se contrai, e o coração perde força.\n\n- **B:** A divisão celular não é voluntária.\n- **C:** São tecido muscular.\n- **D:** Têm núcleo.\n- **E:** São vivas e ativas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-06-0009",
+  "topico": "PEBIO-06",
+  "enunciado": "As estruturas da epiderme das folhas que controlam a troca de gases e a perda de água são",
+  "alternativas": {
+   "A": "as sementes.",
+   "B": "os estômatos.",
+   "C": "os espinhos.",
+   "D": "os pelos absorventes.",
+   "E": "os vasos do xilema."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Abrem para a entrada de CO₂ e fecham na seca.\n\n- **A:** Contêm o embrião.\n- **C:** Protegem e reduzem a transpiração.\n- **D:** Ficam na raiz.\n- **E:** Conduzem seiva bruta.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-06-0010",
+  "topico": "PEBIO-06",
+  "enunciado": "Muitas árvores do Cerrado sobrevivem a queimadas rápidas por terem casca espessa, rica em",
+  "alternativas": {
+   "A": "súber, que funciona como isolante térmico.",
+   "B": "parênquima aquífero, que apaga o fogo.",
+   "C": "colênquima, que é inflamável.",
+   "D": "meristema, que é um tecido morto.",
+   "E": "floema, que conduz água fria."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É tecido morto, cheio de ar: a cortiça.\n\n- **B:** A proteção vem do isolamento da casca.\n- **C:** Não explica a proteção.\n- **D:** Meristema é vivo.\n- **E:** Ele leva seiva elaborada.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-06-0011",
+  "topico": "PEBIO-06",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre os tecidos animais.",
+  "alternativas": {
+   "A": "A cartilagem não tem vasos sanguíneos.",
+   "B": "O tecido adiposo armazena energia e isola do frio.",
+   "C": "O músculo liso tem contração voluntária.",
+   "D": "A neuróglia sustenta e nutre os neurônios.",
+   "E": "O tecido ósseo é rico em cálcio e fosfato."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O músculo liso é **involuntário**: está no intestino, nos vasos e no útero. Voluntário é o estriado **esquelético**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-06-0012",
+  "topico": "PEBIO-06",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Na diferenciação, as células perdem os genes que não usam.\n\nII. Em geral, quanto mais especializada a célula, menor sua capacidade de se dividir.\n\nIII. O floema é formado por células vivas.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** está errada: os genes permanecem, e muda quais ficam **ativos**. **II** e **III** estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-02-0001",
+  "topico": "PEBIO-02",
+  "enunciado": "Ao final da mitose de uma célula humana com 46 cromossomos, formam-se",
+  "alternativas": {
+   "A": "duas células com 46 cromossomos cada.",
+   "B": "uma célula com 92 cromossomos.",
+   "C": "quatro células com 23 cromossomos cada.",
+   "D": "duas células com 23 cromossomos cada.",
+   "E": "quatro células com 46 cromossomos cada."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A mitose conserva o número de cromossomos.\n\n- **B:** A célula se divide.\n- **C:** É o resultado da **meiose**.\n- **D:** A mitose não reduz.\n- **E:** A mitose forma só duas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0002",
+  "topico": "PEBIO-02",
+  "enunciado": "Relacione as colunas e assinale a alternativa com a sequência correta.\n\nI. Mitose.\n\nII. Meiose.\n\n( ) Cicatrização da pele.\n\n( ) Formação de espermatozoides.\n\n( ) Troca de segmentos entre cromossomos homólogos.\n\n( ) Crescimento do corpo.",
+  "alternativas": {
+   "A": "II – I – I – II.",
+   "B": "II – II – II – I.",
+   "C": "I – I – II – II.",
+   "D": "I – II – I – I.",
+   "E": "I – II – II – I."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Reposição e crescimento são mitoses; gametas e crossing-over são da meiose.\n\n- **A:** Está tudo invertido.\n- **B:** A cicatrização é por mitose.\n- **C:** Gametas vêm da meiose; crescimento, da mitose.\n- **D:** O crossing-over é da meiose.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0003",
+  "topico": "PEBIO-02",
+  "enunciado": "A duplicação do DNA que antecede a divisão celular ocorre na",
+  "alternativas": {
+   "A": "anáfase, com a separação das cromátides.",
+   "B": "telófase, com a volta da carioteca.",
+   "C": "prófase, junto com a condensação dos cromossomos.",
+   "D": "interfase, na fase S.",
+   "E": "metáfase, com os cromossomos no meio da célula."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Quando a prófase começa, o DNA já está duplicado.\n\n- **A:** Nela, as cópias se separam.\n- **B:** Nela, a divisão está terminando.\n- **C:** Nela, o DNA só se compacta.\n- **E:** Nela, eles apenas se alinham.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0004",
+  "topico": "PEBIO-02",
+  "enunciado": "A fase da mitose em que os cromossomos ficam alinhados no plano equatorial da célula é a",
+  "alternativas": {
+   "A": "anáfase.",
+   "B": "interfase.",
+   "C": "metáfase.",
+   "D": "prófase.",
+   "E": "telófase."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **M**etáfase, no **m**eio. É a melhor fase para montar o cariótipo.\n\n- **A:** Nela, as cromátides se afastam.\n- **B:** Não é fase da mitose.\n- **D:** Nela, os cromossomos se condensam.\n- **E:** Nela, o núcleo se refaz.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0005",
+  "topico": "PEBIO-02",
+  "enunciado": "A redução do número de cromossomos à metade ocorre",
+  "alternativas": {
+   "A": "na fecundação, com a união dos gametas.",
+   "B": "na mitose, com a separação dos homólogos.",
+   "C": "na meiose I, com a separação dos cromossomos homólogos.",
+   "D": "na meiose II, com a separação das cromátides-irmãs.",
+   "E": "na prófase I, com o crossing-over."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Por isso ela é chamada de reducional.\n\n- **A:** A fecundação **dobra** o número.\n- **B:** A mitose separa cromátides e não reduz.\n- **D:** A meiose II é equacional.\n- **E:** Nele há troca de pedaços, sem redução.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0006",
+  "topico": "PEBIO-02",
+  "enunciado": "O crossing-over é importante porque",
+  "alternativas": {
+   "A": "garante gametas idênticos entre si.",
+   "B": "duplica o material genético da célula.",
+   "C": "corrige os erros de duplicação do DNA.",
+   "D": "aumenta a variabilidade genética dos gametas.",
+   "E": "reduz à metade o número de cromossomos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mistura genes de origem materna e paterna no mesmo cromossomo.\n\n- **A:** É o contrário.\n- **B:** Isso ocorre na fase S.\n- **C:** Não é sua função.\n- **E:** Isso resulta da separação dos homólogos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0007",
+  "topico": "PEBIO-02",
+  "enunciado": "A célula somática de uma espécie tem 2n = 38 cromossomos. Um gameta dessa espécie terá",
+  "alternativas": {
+   "A": "19 cromossomos.",
+   "B": "9 cromossomos.",
+   "C": "23 cromossomos.",
+   "D": "76 cromossomos.",
+   "E": "38 cromossomos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Metade de 38.\n\n- **B:** Dividiu mais de uma vez.\n- **C:** É o número do gameta **humano**.\n- **D:** Dobrou em vez de dividir.\n- **E:** É o número da célula somática.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0008",
+  "topico": "PEBIO-02",
+  "enunciado": "Uma célula humana em G1 tem 46 moléculas de DNA nuclear. Na metáfase da mitose, essa mesma célula terá",
+  "alternativas": {
+   "A": "23 cromossomos e 92 moléculas de DNA.",
+   "B": "23 cromossomos e 46 moléculas de DNA.",
+   "C": "46 cromossomos e 46 moléculas de DNA.",
+   "D": "92 cromossomos e 92 moléculas de DNA.",
+   "E": "46 cromossomos e 92 moléculas de DNA."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cada cromossomo tem duas cromátides, mas continua sendo um só.\n\n- **A:** Não há redução na mitose.\n- **B:** É a célula depois da meiose I.\n- **C:** O DNA foi duplicado na fase S.\n- **D:** O número de cromossomos só aumenta na anáfase, quando os centrômeros se separam.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0009",
+  "topico": "PEBIO-02",
+  "enunciado": "A quimioterapia age sobre células que se dividem com frequência. Isso explica por que o tratamento costuma causar",
+  "alternativas": {
+   "A": "aumento da massa muscular.",
+   "B": "queda de cabelo e redução das células do sangue.",
+   "C": "crescimento acelerado das unhas.",
+   "D": "perda imediata dos neurônios e das fibras do coração.",
+   "E": "desaparecimento das fibras do coração."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A raiz do cabelo e a medula óssea se dividem muito.\n\n- **A:** Não é efeito do tratamento.\n- **C:** Ocorre o contrário.\n- **D:** A maioria dos neurônios não se divide.\n- **E:** Elas quase não se dividem.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0010",
+  "topico": "PEBIO-02",
+  "enunciado": "A síndrome de Down, na maioria dos casos, resulta",
+  "alternativas": {
+   "A": "da não separação do par 21 na formação de um gameta.",
+   "B": "de uma infecção durante a gravidez.",
+   "C": "da perda de um cromossomo sexual.",
+   "D": "da falta de ácido fólico na gestante.",
+   "E": "da presença de um cromossomo X a mais em homens."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O gameta leva dois cromossomos 21, e o zigoto fica com três.\n\n- **B:** A causa é cromossômica.\n- **C:** É a síndrome de Turner.\n- **D:** Está ligada a defeitos do tubo neural.\n- **E:** É a síndrome de Klinefelter.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0011",
+  "topico": "PEBIO-02",
+  "enunciado": "A citocinese da célula vegetal difere da que ocorre na célula animal porque, na vegetal,",
+  "alternativas": {
+   "A": "ocorre um estrangulamento da membrana, de fora para dentro.",
+   "B": "o citoplasma não se divide.",
+   "C": "formam-se quatro células.",
+   "D": "ela acontece antes da mitose.",
+   "E": "forma-se uma parede no centro, que cresce para fora."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É a citocinese **centrífuga**, com a lamela média.\n\n- **A:** É o que ocorre na célula **animal**.\n- **B:** Ele se divide.\n- **C:** Formam-se duas.\n- **D:** Vem ao final.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0012",
+  "topico": "PEBIO-02",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. As fases prófase, metáfase, anáfase e telófase ocorrem tanto na mitose quanto na meiose.\n\nII. Entre a meiose I e a meiose II, o DNA é duplicado novamente.\n\nIII. Na interfase, a célula tem intensa atividade metabólica.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e III.",
+   "C": "Apenas II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** **I** e **III** estão corretas. **II** está errada: o DNA se duplica uma vez só, antes da meiose I. É por isso que o número cai pela metade.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

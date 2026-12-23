@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-12-0001",
+  "topico": "PEBIO-12",
+  "enunciado": "Depois de uma refeição rica em carboidratos, o pâncreas libera um hormônio que facilita a entrada da glicose nas células. Esse hormônio é",
+  "alternativas": {
+   "A": "o glucagon.",
+   "B": "a adrenalina.",
+   "C": "a insulina.",
+   "D": "a tiroxina.",
+   "E": "o cortisol."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ela **baixa** a glicose do sangue.\n\n- **A:** Age em jejum e **sobe** a glicose.\n- **B:** Prepara para o alerta e sobe a glicose.\n- **D:** Regula o metabolismo; é da tireoide.\n- **E:** Tende a subir a glicose.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0002",
+  "topico": "PEBIO-12",
+  "enunciado": "A camada mais externa da pele, sem vasos sanguíneos, é a",
+  "alternativas": {
+   "A": "derme.",
+   "B": "mucosa.",
+   "C": "hipoderme.",
+   "D": "epiderme.",
+   "E": "fáscia."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É formada por epitélio com queratina.\n\n- **A:** Tem vasos, nervos e glândulas.\n- **B:** Reveste cavidades internas.\n- **C:** É rica em gordura e fica abaixo da derme.\n- **E:** Envolve os músculos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0003",
+  "topico": "PEBIO-12",
+  "enunciado": "Depois de horas em um combate a incêndio com roupa de proteção, um bombeiro está confuso, com pele muito quente e temperatura elevada. O quadro sugere",
+  "alternativas": {
+   "A": "cãibra, e basta alongar a perna.",
+   "B": "insolação, e o resfriamento deve começar imediatamente.",
+   "C": "hipoglicemia, e a pele estaria quente e seca.",
+   "D": "exaustão leve, e ele pode voltar ao trabalho.",
+   "E": "hipotermia, e ele deve ser aquecido."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Alteração da consciência com calor extremo é emergência.\n\n- **A:** Não explica a confusão.\n- **C:** Nela, o comum é suor **frio**.\n- **D:** A confusão indica gravidade.\n- **E:** A temperatura está **alta**.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0004",
+  "topico": "PEBIO-12",
+  "enunciado": "Em relação aos termos anatômicos, é correto afirmar que o cotovelo é",
+  "alternativas": {
+   "A": "posterior ao joelho.",
+   "B": "medial em relação ao ombro.",
+   "C": "proximal em relação ao punho.",
+   "D": "cranial em relação ao pescoço.",
+   "E": "distal em relação ao punho."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Está mais perto da raiz do membro.\n\n- **A:** Não é a relação adequada.\n- **B:** Compara-se o eixo do membro: proximal e distal.\n- **D:** Está abaixo.\n- **E:** Distal é mais **longe** da raiz.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0005",
+  "topico": "PEBIO-12",
+  "enunciado": "O suor ajuda a reduzir a temperatura do corpo porque",
+  "alternativas": {
+   "A": "aumenta a produção de gordura.",
+   "B": "é produzido em temperatura mais baixa que a do ar.",
+   "C": "fecha os vasos da pele.",
+   "D": "retira calor da pele ao evaporar.",
+   "E": "impede a entrada de calor pelos poros."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Em ar muito úmido, evapora menos e resfria pouco.\n\n- **A:** Não tem relação.\n- **B:** O efeito vem da evaporação.\n- **C:** No calor, os vasos se **dilatam**.\n- **E:** Não é esse o mecanismo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0006",
+  "topico": "PEBIO-12",
+  "enunciado": "O controle da glicose no sangue e o trabalho de parto são exemplos, respectivamente, de",
+  "alternativas": {
+   "A": "realimentação negativa e realimentação positiva.",
+   "B": "dois casos de realimentação positiva.",
+   "C": "dois casos de realimentação negativa.",
+   "D": "ausência de regulação hormonal.",
+   "E": "realimentação positiva e realimentação negativa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Na glicose, o desvio é corrigido. No parto, a contração gera mais ocitocina e mais contração.\n\n- **B:** A glicose é corrigida de volta ao normal.\n- **C:** No parto, o estímulo se amplia.\n- **D:** Os dois são regulados por hormônios.\n- **E:** Está invertido.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0007",
+  "topico": "PEBIO-12",
+  "enunciado": "Uma queimadura com formação de bolhas e muita dor é classificada, em geral, como de",
+  "alternativas": {
+   "A": "primeiro grau.",
+   "B": "segundo grau.",
+   "C": "grau indefinido.",
+   "D": "quarto grau.",
+   "E": "terceiro grau."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Atinge a epiderme e parte da derme.\n\n- **A:** Só há vermelhidão e dor.\n- **C:** A bolha é um sinal típico.\n- **D:** Chega a músculo e osso.\n- **E:** Atinge toda a pele e dói pouco no centro.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0008",
+  "topico": "PEBIO-12",
+  "enunciado": "O apêndice inflamado costuma causar dor em um quadrante específico do abdome, que é o",
+  "alternativas": {
+   "A": "inferior esquerdo.",
+   "B": "superior esquerdo.",
+   "C": "superior direito.",
+   "D": "superior central.",
+   "E": "inferior direito."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É onde fica o início do intestino grosso, com o apêndice.\n\n- **A:** Ali está o fim do intestino grosso.\n- **B:** Ali estão baço e estômago.\n- **C:** Ali estão fígado e vesícula.\n- **D:** Região do estômago.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0009",
+  "topico": "PEBIO-12",
+  "enunciado": "O pâncreas é considerado uma glândula mista porque",
+  "alternativas": {
+   "A": "existe apenas em homens.",
+   "B": "é formado por tecido muscular e ósseo.",
+   "C": "lança hormônios no sangue e suco digestivo no intestino.",
+   "D": "só produz hormônios quando estimulado pela bile do fígado.",
+   "E": "produz dois hormônios."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Tem parte endócrina e parte exócrina.\n\n- **A:** Existe nos dois sexos.\n- **B:** É tecido glandular.\n- **D:** Funciona por conta própria.\n- **E:** O termo não se refere a isso.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0010",
+  "topico": "PEBIO-12",
+  "enunciado": "A calcitonina e o paratormônio têm efeitos opostos sobre o cálcio no sangue. O paratormônio",
+  "alternativas": {
+   "A": "é produzido pelo pâncreas.",
+   "B": "aumenta o cálcio do sangue, retirando-o dos ossos.",
+   "C": "regula o sono.",
+   "D": "reduz o cálcio do sangue, depositando-o nos ossos.",
+   "E": "aumenta a glicose do sangue."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A calcitonina faz o contrário.\n\n- **A:** É das paratireoides.\n- **C:** Isso é da melatonina.\n- **D:** É o efeito da calcitonina.\n- **E:** Isso é do glucagon.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0011",
+  "topico": "PEBIO-12",
+  "enunciado": "Uma pessoa com diabetes, consciente e capaz de engolir, está trêmula, suando frio e confusa depois de tomar insulina sem comer. A conduta inicial adequada é",
+  "alternativas": {
+   "A": "oferecer açúcar por via oral.",
+   "B": "aplicar mais insulina.",
+   "C": "dar um comprimido contra a dor.",
+   "D": "deixá-la dormir.",
+   "E": "provocar vômito."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O quadro é de **hipoglicemia**. Consciente e engolindo, a pessoa pode receber açúcar. **Inconsciente**, nada pela boca. Mais insulina pioraria muito a situação.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0012",
+  "topico": "PEBIO-12",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A melanina protege as células contra a radiação ultravioleta.\n\nII. A posição anatômica considera as palmas das mãos voltadas para trás.\n\nIII. A pele participa da produção de vitamina D.",
+  "alternativas": {
+   "A": "Apenas II.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "I, II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I** e **III** estão corretas. **II** está errada: na posição anatômica, as palmas ficam voltadas para a **frente**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

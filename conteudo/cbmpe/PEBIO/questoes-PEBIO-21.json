@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-21-0001",
+  "topico": "PEBIO-21",
+  "enunciado": "O *Aedes aegypti*, em relação à dengue, é o",
+  "alternativas": {
+   "A": "vetor.",
+   "B": "hospedeiro definitivo humano.",
+   "C": "agente causador.",
+   "D": "antídoto.",
+   "E": "antígeno."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Transmite, mas não causa a doença.\n\n- **B:** É um inseto.\n- **C:** É o **vírus** da dengue.\n- **D:** Não tem esse papel.\n- **E:** Antígeno é o que provoca a resposta imune.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0002",
+  "topico": "PEBIO-21",
+  "enunciado": "Um morador com suspeita de dengue pergunta o que tomar para a dor. Um medicamento que ele deve **evitar**, pelo risco de sangramento, é",
+  "alternativas": {
+   "A": "o soro de reidratação oral.",
+   "B": "a água de coco.",
+   "C": "a vacina contra a dengue em dose futura.",
+   "D": "a água filtrada.",
+   "E": "o ácido acetilsalicílico."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A aspirina atrapalha a ação das plaquetas. Anti-inflamatórios também devem ser evitados.\n\n- **A:** Hidratar é parte central do tratamento.\n- **B:** Ajuda na hidratação.\n- **C:** Não é remédio para a dor nem causa esse risco.\n- **D:** É recomendada.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0003",
+  "topico": "PEBIO-21",
+  "enunciado": "A doença de Chagas costuma ser transmitida pelo barbeiro por meio",
+  "alternativas": {
+   "A": "da ingestão de carne de porco crua.",
+   "B": "da água com caramujos.",
+   "C": "do contato da pele com a urina de ratos infectados.",
+   "D": "das fezes, que entram pela ferida ou pela mucosa.",
+   "E": "da saliva, no momento da picada."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ao coçar, a pessoa leva o parasita para dentro. Há também a via oral, por alimento contaminado.\n\n- **A:** É a teníase.\n- **B:** É a esquistossomose.\n- **C:** É a leptospirose.\n- **E:** É o caso da **malária**, com outro inseto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0004",
+  "topico": "PEBIO-21",
+  "enunciado": "Uma pessoa adquire cisticercose ao",
+  "alternativas": {
+   "A": "nadar em lagoa com caramujos.",
+   "B": "comer carne de porco crua ou malpassada que contenha cisticercos.",
+   "C": "ingerir ovos de *Taenia solium* em água ou alimento contaminado.",
+   "D": "ser picada por um mosquito infectado.",
+   "E": "andar descalça em solo contaminado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ela ocupa o lugar do porco no ciclo, e a larva pode ir ao cérebro.\n\n- **A:** É a esquistossomose.\n- **B:** Assim se adquire a **teníase**.\n- **D:** Não há inseto nesse ciclo.\n- **E:** É a ancilostomose.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0005",
+  "topico": "PEBIO-21",
+  "enunciado": "Relacione as doenças aos agentes e assinale a alternativa com a sequência correta.\n\nI. Vírus.\n\nII. Bactéria.\n\nIII. Protozoário.\n\nIV. Verme.\n\n( ) Malária.\n\n( ) Sarampo.\n\n( ) Esquistossomose.\n\n( ) Tuberculose.",
+  "alternativas": {
+   "A": "III – I – II – IV.",
+   "B": "III – I – IV – II.",
+   "C": "III – II – IV – I.",
+   "D": "IV – I – III – II.",
+   "E": "I – III – IV – II."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** *Plasmodium*; vírus do sarampo; *Schistosoma*; bacilo de Koch.\n\n- **A:** Trocou esquistossomose e tuberculose.\n- **C:** Trocou sarampo e tuberculose.\n- **D:** Trocou malária e esquistossomose.\n- **E:** Trocou malária e sarampo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0006",
+  "topico": "PEBIO-21",
+  "enunciado": "Depois de trabalhar em uma enchente, um bombeiro teve febre, dor forte na panturrilha e olhos amarelados. A doença mais provável é a",
+  "alternativas": {
+   "A": "leptospirose.",
+   "B": "hanseníase.",
+   "C": "malária.",
+   "D": "caxumba.",
+   "E": "raiva."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É causada por bactéria da urina de ratos, que entra pela pele em contato com a água.\n\n- **B:** Causa manchas sem sensibilidade e evolui devagar.\n- **C:** Depende do mosquito *Anopheles*.\n- **D:** Causa inchaço das glândulas salivares.\n- **E:** Vem da mordida de mamífero infectado.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0007",
+  "topico": "PEBIO-21",
+  "enunciado": "A esquistossomose é adquirida quando a larva do verme",
+  "alternativas": {
+   "A": "é ingerida com carne bovina crua.",
+   "B": "passa pelo aperto de mão.",
+   "C": "é injetada pela picada de um mosquito infectado.",
+   "D": "penetra na pele de quem entra em água contaminada.",
+   "E": "é inalada com a poeira."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O caramujo é o hospedeiro intermediário.\n\n- **A:** É a teníase.\n- **B:** Não é transmitida assim.\n- **C:** É o caso da filariose.\n- **E:** Não é a via.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0008",
+  "topico": "PEBIO-21",
+  "enunciado": "A morte de macacos em uma região de mata é um sinal de alerta para a febre amarela porque os macacos",
+  "alternativas": {
+   "A": "são imunes ao vírus.",
+   "B": "são os causadores da doença.",
+   "C": "eliminam os mosquitos da região.",
+   "D": "transmitem o vírus às pessoas pela mordida ou saliva.",
+   "E": "também adoecem e indicam que o vírus circula ali."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Quem transmite é o mosquito. Matar macacos é crime e prejudica a vigilância.\n\n- **A:** Vários morrem da doença.\n- **B:** A causa é um vírus.\n- **C:** Não têm esse papel.\n- **D:** Eles não transmitem diretamente.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0009",
+  "topico": "PEBIO-21",
+  "enunciado": "Uma pessoa que já teve dengue pode adoecer de novo porque",
+  "alternativas": {
+   "A": "o mosquito cria imunidade.",
+   "B": "o corpo não produz anticorpos contra vírus.",
+   "C": "o vírus fica adormecido nos nervos.",
+   "D": "o antibiótico usado contra a dengue destrói os anticorpos formados na primeira vez.",
+   "E": "existem quatro sorotipos, e a proteção duradoura é contra o tipo que ela teve."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A segunda infecção, por outro tipo, pode ser mais grave.\n\n- **A:** Não é a explicação.\n- **B:** Produz.\n- **C:** Isso ocorre com o herpes.\n- **D:** Antibiótico não trata dengue.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0010",
+  "topico": "PEBIO-21",
+  "enunciado": "A hepatite A e a hepatite C diferem quanto à principal forma de transmissão, que é, respectivamente,",
+  "alternativas": {
+   "A": "pelo contato com a pele, nas duas.",
+   "B": "por mosquito e pelo ar.",
+   "C": "pelo ar e por mosquito.",
+   "D": "fecal-oral e pelo sangue.",
+   "E": "pelo sangue e fecal-oral."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A A tem vacina; a C não tem, mas tem cura.\n\n- **A:** Não é a via principal.\n- **B:** Nenhuma das duas.\n- **C:** Nenhuma das duas.\n- **E:** Está invertido.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0011",
+  "topico": "PEBIO-21",
+  "enunciado": "Assinale a alternativa **INCORRETA**, considerando a prevenção de doenças.",
+  "alternativas": {
+   "A": "A vacinação previne o tétano.",
+   "B": "O uso de repelente ajuda a prevenir a malária.",
+   "C": "Os antibióticos previnem e curam a gripe.",
+   "D": "Lavar as mãos reduz a transmissão de verminoses.",
+   "E": "Eliminar água parada reduz os casos de dengue."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A gripe é causada por **vírus**, e os antibióticos agem em **bactérias**. A prevenção é a vacina anual e a higiene respiratória.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-21-0012",
+  "topico": "PEBIO-21",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A hanseníase tem cura e, em tratamento, não exige isolamento.\n\nII. O tétano é transmitido de pessoa a pessoa.\n\nIII. A leishmaniose é transmitida pela picada do mosquito-palha.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e III.",
+   "C": "Apenas II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** **I** e **III** estão corretas. **II** está errada: o tétano entra por **ferimento** contaminado com esporos da bactéria e não passa entre pessoas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

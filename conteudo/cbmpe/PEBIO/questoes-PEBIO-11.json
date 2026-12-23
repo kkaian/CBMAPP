@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEBIO-11-0001",
+  "topico": "PEBIO-11",
+  "enunciado": "Na espécie humana, a fecundação e a fixação do embrião ocorrem normalmente, nesta ordem,",
+  "alternativas": {
+   "A": "no endométrio e na tuba uterina.",
+   "B": "no ovário e na vagina.",
+   "C": "na tuba uterina e no endométrio.",
+   "D": "na vagina e no endométrio.",
+   "E": "no colo do útero e no ovário."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O embrião leva cerca de uma semana para chegar e se fixar.\n\n- **A:** Está invertido.\n- **B:** Não são os locais normais.\n- **D:** Os espermatozoides sobem até a tuba.\n- **E:** Não são os locais normais.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0002",
+  "topico": "PEBIO-11",
+  "enunciado": "O sistema nervoso e a epiderme têm origem no mesmo folheto embrionário, que é",
+  "alternativas": {
+   "A": "a ectoderme.",
+   "B": "o trofoblasto.",
+   "C": "a endoderme.",
+   "D": "a notocorda.",
+   "E": "a mesoderme."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É a camada externa do embrião.\n\n- **B:** Participa da placenta.\n- **C:** Origina o revestimento do tubo digestório.\n- **D:** Orienta a formação do tubo neural.\n- **E:** Origina músculos, ossos e sangue.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0003",
+  "topico": "PEBIO-11",
+  "enunciado": "Gêmeos dizigóticos resultam",
+  "alternativas": {
+   "A": "da divisão de um único zigoto.",
+   "B": "da divisão incompleta de um embrião.",
+   "C": "da duplicação do DNA do óvulo antes da fecundação.",
+   "D": "da fecundação de um óvulo por dois espermatozoides.",
+   "E": "da fecundação de dois óvulos por dois espermatozoides."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Podem ter sexos diferentes e são tão parecidos quanto irmãos comuns.\n\n- **A:** São os **monozigóticos**.\n- **B:** Origina os siameses.\n- **C:** Não é o que ocorre.\n- **D:** A entrada do segundo é bloqueada.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0004",
+  "topico": "PEBIO-11",
+  "enunciado": "Em relação à determinação do sexo cromossômico na espécie humana, é correto afirmar que",
+  "alternativas": {
+   "A": "é definida depois do nascimento.",
+   "B": "depende do óvulo, que leva o cromossomo X ou o Y.",
+   "C": "depende dos hormônios que a mãe produz durante a gravidez.",
+   "D": "depende do espermatozoide, que leva o cromossomo X ou o Y.",
+   "E": "depende da temperatura do útero."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O óvulo sempre leva X.\n\n- **A:** Define-se na fecundação.\n- **B:** O óvulo só leva X.\n- **C:** Hormônios não mudam os cromossomos.\n- **E:** Isso ocorre em algumas tartarugas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0005",
+  "topico": "PEBIO-11",
+  "enunciado": "No cordão umbilical, o sangue rico em oxigênio chega ao feto pela",
+  "alternativas": {
+   "A": "artéria pulmonar da mãe.",
+   "B": "veia cava da mãe.",
+   "C": "artéria umbilical.",
+   "D": "aorta da mãe.",
+   "E": "veia umbilical."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Leva sangue da placenta em direção ao coração do feto.\n\n- **A:** Não faz parte do cordão.\n- **B:** Não faz parte do cordão.\n- **C:** Leva sangue **pobre** em O₂ do feto à placenta.\n- **D:** Os sangues não se misturam.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0006",
+  "topico": "PEBIO-11",
+  "enunciado": "Uma mulher com atraso menstrual tem dor forte de um lado do abdome, tontura e pele pálida. Uma hipótese grave, ligada à fixação do embrião fora do útero, é a",
+  "alternativas": {
+   "A": "gravidez ectópica.",
+   "B": "gravidez de gêmeos.",
+   "C": "menopausa.",
+   "D": "nidação normal.",
+   "E": "espinha bífida."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A tuba pode se romper e causar hemorragia interna. É emergência.\n\n- **B:** Não explica esses sinais.\n- **C:** É o fim da vida reprodutiva.\n- **D:** Ocorre no endométrio, sem esse quadro.\n- **E:** É malformação do embrião.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0007",
+  "topico": "PEBIO-11",
+  "enunciado": "A ingestão de ácido fólico antes e no início da gravidez reduz o risco de",
+  "alternativas": {
+   "A": "troca do sexo do bebê.",
+   "B": "defeitos no fechamento do tubo neural.",
+   "C": "gravidez de gêmeos.",
+   "D": "daltonismo.",
+   "E": "síndrome de Down."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Como espinha bífida e anencefalia.\n\n- **A:** O sexo não muda.\n- **C:** Não previne.\n- **D:** É de origem genética.\n- **E:** A causa é cromossômica.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0008",
+  "topico": "PEBIO-11",
+  "enunciado": "As células-tronco embrionárias usadas em pesquisas são retiradas",
+  "alternativas": {
+   "A": "do trofoblasto do blastocisto.",
+   "B": "do óvulo não fecundado.",
+   "C": "da massa celular interna do blastocisto.",
+   "D": "do cordão umbilical do recém-nascido.",
+   "E": "da placenta ao final da gravidez."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** São pluripotentes.\n\n- **A:** Ele forma parte da placenta.\n- **B:** Não é um embrião.\n- **D:** São multipotentes, chamadas de adultas.\n- **E:** Nela há células, mas não embrionárias pluripotentes.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0009",
+  "topico": "PEBIO-11",
+  "enunciado": "O exame de gravidez de farmácia detecta na urina o hormônio",
+  "alternativas": {
+   "A": "ocitocina.",
+   "B": "FSH.",
+   "C": "insulina.",
+   "D": "hCG.",
+   "E": "testosterona."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É produzido pelo embrião e mantém o corpo lúteo.\n\n- **A:** Atua no parto e na saída do leite.\n- **B:** Amadurece o folículo.\n- **C:** Regula a glicose.\n- **E:** É o hormônio sexual masculino.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0010",
+  "topico": "PEBIO-11",
+  "enunciado": "A mórula difere da blástula porque a mórula",
+  "alternativas": {
+   "A": "é maciça, e a blástula tem uma cavidade.",
+   "B": "já tem o tubo neural.",
+   "C": "já tem os três folhetos.",
+   "D": "é formada antes da fecundação.",
+   "E": "tem cavidade, e a blástula é maciça."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Na blástula, a cavidade se chama blastocele.\n\n- **B:** Ele surge na nêurula.\n- **C:** Eles surgem na gástrula.\n- **D:** Vem depois.\n- **E:** Está invertido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0011",
+  "topico": "PEBIO-11",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre a gestação humana.",
+  "alternativas": {
+   "A": "O âmnio protege o embrião contra choques.",
+   "B": "A placenta impede a passagem de álcool e de vírus para o feto.",
+   "C": "As primeiras oito semanas são as mais sensíveis à ação de agentes que causam malformações.",
+   "D": "A progesterona mantém o endométrio.",
+   "E": "A mãe transmite anticorpos ao feto."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A placenta **deixa passar** álcool, nicotina, drogas e vários vírus, como os da rubéola e da zika. As demais afirmações estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0012",
+  "topico": "PEBIO-11",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Durante a clivagem, o embrião aumenta muito de tamanho.\n\nII. O coração e o sangue têm origem na mesoderme.\n\nIII. Os sangues da mãe e do feto circulam separados.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** está errada: na clivagem, as células se dividem e ficam **menores**, e o conjunto quase não cresce. **II** e **III** estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
