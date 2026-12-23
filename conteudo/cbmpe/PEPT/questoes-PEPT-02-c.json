@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-02-0023",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T17",
+  "enunciado": "Sobre o gênero e a construção do texto, é correto afirmar que se trata de",
+  "alternativas": {
+   "A": "crônica, com fatos do cotidiano e final sugestivo.",
+   "B": "propaganda, com apelo para que o leitor compre fiado.",
+   "C": "artigo de opinião, com tese explícita contra os supermercados.",
+   "D": "relatório, com registro técnico das dívidas dos moradores.",
+   "E": "notícia, com data, fonte e dados sobre o comércio local."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Situação simples de bairro, tom leve e um desfecho que diz muito com uma pergunta.\n\n- **B:** Não há **apelo** ao leitor.\n- **C:** Não há **tese** declarada nem argumentos.\n- **D:** A linguagem é **literária**.\n- **E:** Não há **data** nem fonte.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0024",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T18",
+  "enunciado": "Sobre a tipologia e a linguagem do texto, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O texto é predominantemente expositivo, pois explica um fenômeno.\n\nII. O autor dirige-se ao leitor, como em \"É possível, aliás, que você boceje\".\n\nIII. O texto dispensa qualquer traço de humor, por tratar de ciência.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** I: apresenta hipóteses e resultados de pesquisa. II: o uso de \"você\" **aproxima** o leitor. III é falsa: o final brinca com \"**esfriando a cabeça**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0025",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T19",
+  "enunciado": "O texto é uma carta aberta porque",
+  "alternativas": {
+   "A": "apresenta ingredientes e modo de preparo.",
+   "B": "registra o que foi decidido em uma reunião.",
+   "C": "conta um segredo a uma única pessoa.",
+   "D": "trata de tema coletivo e se dirige publicamente a um grupo.",
+   "E": "narra, em ordem, uma história com personagens inventados."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Destina-se aos motoristas, mas pode ser lida por todos.\n\n- **A:** Isso seria uma **receita**.\n- **B:** Isso seria uma **ata**.\n- **C:** Isso seria uma carta **pessoal**.\n- **E:** Isso seria um **conto**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0026",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T20",
+  "enunciado": "O primeiro parágrafo responde a perguntas como \"o que aconteceu?\", \"onde?\", \"quem?\" e \"quando?\". Na notícia, essa parte inicial chama-se",
+  "alternativas": {
+   "A": "moral.",
+   "B": "lide.",
+   "C": "clímax.",
+   "D": "refrão.",
+   "E": "epílogo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O lide reúne as informações principais logo na abertura.\n\n- **A:** É própria da **fábula**.\n- **C:** É o ponto de maior tensão da **narrativa** literária.\n- **D:** É próprio de **canções**.\n- **E:** É a parte **final** de uma obra.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0027",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T21",
+  "enunciado": "No segundo parágrafo, os exemplos do médico, do engenheiro e do juiz têm a função de",
+  "alternativas": {
+   "A": "ensinar o leitor a exercer essas profissões.",
+   "B": "descrever as características físicas dos profissionais.",
+   "C": "narrar três histórias em sequência no tempo.",
+   "D": "apresentar a opinião contrária à do autor.",
+   "E": "sustentar a tese de que a dúvida protege."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** São argumentos por exemplificação.\n\n- **A:** Não há **instruções**.\n- **B:** Não há **descrição**.\n- **C:** Não há **enredo**.\n- **D:** Eles **confirmam** a opinião do autor.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0028",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T22",
+  "enunciado": "Sobre a construção narrativa do conto, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O narrador é observador, em terceira pessoa, mas conhece pensamentos das personagens.\n\nII. O diálogo entre Odete e Nestor aparece em discurso direto.\n\nIII. O último parágrafo faz um salto no tempo, até o presente.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** I: o narrador sabe o que Odete \"**pensou**\". II: há **travessões** e falas. III: \"**Hoje** há uma farmácia no lugar\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0029",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T23",
+  "enunciado": "O trecho \"Quem precisa plantar retira uma quantidade e, depois da colheita, devolve um pouco mais do que levou\" tem a finalidade de",
+  "alternativas": {
+   "A": "dar ordens a quem lê a reportagem.",
+   "B": "narrar um fato ocorrido em um dia certo.",
+   "C": "descrever a aparência das sementes.",
+   "D": "explicar como funciona o banco de sementes.",
+   "E": "defender a opinião de que a troca é injusta."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É um trecho expositivo, introduzido por \"O funcionamento é simples\".\n\n- **A:** Não há **imperativo** dirigido ao leitor.\n- **B:** Os verbos indicam **regra geral**, e não fato único.\n- **C:** Não há **características** físicas.\n- **E:** Não há essa **opinião**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0030",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T24",
+  "enunciado": "O texto é narrado em primeira pessoa, com humor e a partir de um fato banal. Essas características são próprias",
+  "alternativas": {
+   "A": "da bula.",
+   "B": "do verbete.",
+   "C": "da crônica.",
+   "D": "do edital.",
+   "E": "da ata."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O cronista transforma o cotidiano em reflexão ou riso.\n\n- **A:** Traz **informações** sobre medicamento.\n- **B:** Traz a **definição** de um termo.\n- **D:** Traz **regras** de um processo.\n- **E:** Traz o **registro** de uma reunião.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0031",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T25",
+  "enunciado": "A tipologia predominante no texto é a",
+  "alternativas": {
+   "A": "injuntiva, pois orienta o comportamento do leitor.",
+   "B": "argumentativa, pois discute uma polêmica.",
+   "C": "descritiva, pois mostra a aparência da cozinha.",
+   "D": "dialogal, pois reproduz uma conversa.",
+   "E": "narrativa, pois conta um incêndio do início até o fim."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Não se afaste\", \"Vire os cabos\", \"Feche o registro\".\n\n- **B:** Não há **debate** de opiniões.\n- **C:** Não há **descrição**.\n- **D:** Não há **troca** de falas.\n- **E:** Não há **história**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0032",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T26",
+  "enunciado": "O último parágrafo do texto tem a função de",
+  "alternativas": {
+   "A": "negar a tese defendida antes.",
+   "B": "introduzir o assunto que será discutido no texto.",
+   "C": "definir o conceito de multitarefa.",
+   "D": "apresentar propostas para o problema discutido.",
+   "E": "narrar a história de um personagem."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Proponho desligar os avisos [...], reservar horários [...] e deixar o celular em outro cômodo\".\n\n- **A:** As propostas **decorrem** da tese.\n- **B:** O assunto foi introduzido no **primeiro** parágrafo.\n- **C:** A definição está no **segundo** parágrafo.\n- **E:** Não há **enredo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0033",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T27",
+  "enunciado": "O objetivo principal do texto é",
+  "alternativas": {
+   "A": "informar sobre as abelhas sem ferrão e sua importância.",
+   "B": "narrar a aventura de um apicultor.",
+   "C": "ensinar o leitor a criar abelhas em casa, com segurança.",
+   "D": "vender mel de jataí.",
+   "E": "criticar a abelha-europeia por ferroar."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É um texto de divulgação científica.\n\n- **B:** Não há **personagem**.\n- **C:** Não há **instruções** de criação.\n- **D:** Não há **apelo** comercial.\n- **E:** Ela é citada só para **comparação**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0034",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T28",
+  "enunciado": "O texto é um relato de memória. Assinale a alternativa que apresenta um trecho em que o narrador fala do **presente**.",
+  "alternativas": {
+   "A": "\"quem a costurava era minha avó\"",
+   "B": "\"Jogávamos na ladeira da Rua do Sol\"",
+   "C": "\"Zeca, filho do dono do armazém, ganhou no Natal uma bola de couro\"",
+   "D": "\"Descemos todos para vê-la\"",
+   "E": "\"quando vejo meu neto escolher, na tela, a cor da chuteira\""
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O verbo no presente e o advérbio \"Hoje\" marcam a passagem para a atualidade.\n\n- **A:** Costume do **passado**.\n- **B:** O imperfeito indica **costume** do passado.\n- **C:** Fato **concluído** no passado.\n- **D:** Fato **concluído** no passado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0035",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T29",
+  "enunciado": "O texto pertence ao gênero",
+  "alternativas": {
+   "A": "manual, com regras de uso.",
+   "B": "entrevista, com perguntas e respostas.",
+   "C": "biografia, com a vida inteira de uma pessoa.",
+   "D": "conto, com personagens inventados.",
+   "E": "editorial, com a opinião do jornal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** As perguntas aparecem em destaque, seguidas da fala da entrevistada.\n\n- **A:** Não há **instruções** em etapas.\n- **C:** O foco é a **profissão**.\n- **D:** Não há **ficção** narrada.\n- **E:** Quem fala é a **intérprete**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0036",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T30",
+  "enunciado": "Quanto ao foco narrativo, o conto é narrado",
+  "alternativas": {
+   "A": "por vários narradores, um por parágrafo.",
+   "B": "em segunda pessoa, com conselhos ao leitor.",
+   "C": "em primeira pessoa, pelo neto do pescador.",
+   "D": "em primeira pessoa, pelo avô.",
+   "E": "em terceira pessoa, por um observador distante."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Quando perguntei\", \"levei-lhe\", \"saí sozinho com o barco\".\n\n- **A:** A voz é a **mesma** do início ao fim.\n- **B:** Não há **conselhos**.\n- **D:** O avô é **personagem**, chamado de \"meu avô\".\n- **E:** O narrador é o **neto**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0037",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T31",
+  "enunciado": "O editorial se caracteriza por apresentar",
+  "alternativas": {
+   "A": "o relato neutro de um fato do dia.",
+   "B": "a opinião de um leitor, com assinatura.",
+   "C": "a sequência de passos de uma tarefa.",
+   "D": "a história de um personagem.",
+   "E": "a opinião do veículo de comunicação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"**Este jornal defende** três medidas\".\n\n- **A:** Isso seria **notícia**.\n- **B:** Isso seria **carta do leitor**.\n- **C:** Isso seria texto **instrucional**.\n- **D:** Isso seria **conto** ou crônica.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0038",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T32",
+  "enunciado": "O texto é uma fábula porque",
+  "alternativas": {
+   "A": "foi escrita em versos com rimas.",
+   "B": "apresenta a opinião de um especialista em drones.",
+   "C": "traz seres não humanos que falam e uma moral.",
+   "D": "ensina a usar um equipamento.",
+   "E": "informa um fato real ocorrido em um sítio."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Personagens não humanas agem como gente, e a história termina com um ensinamento.\n\n- **A:** O texto está em **prosa**.\n- **B:** Não há **especialista**.\n- **D:** Não há **instruções**.\n- **E:** A história é **inventada**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0039",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T33",
+  "enunciado": "Sobre o gênero do texto, informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Resume parte do enredo e avalia a obra.\n\n( ) Aponta qualidades e também um defeito do livro.\n\n( ) Tem a finalidade principal de narrar a vida da autora.",
+  "alternativas": {
+   "A": "V – F – V.",
+   "B": "V – V – F.",
+   "C": "F – V – V.",
+   "D": "F – F – V.",
+   "E": "V – F – F."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A resenha combina **resumo e avaliação**. O texto elogia a narração pelos objetos e critica o **capítulo final**. Sobre a autora, diz apenas que é estreante: a terceira é falsa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0040",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T34",
+  "enunciado": "O segundo parágrafo é predominantemente expositivo. Um recurso que comprova isso é o uso",
+  "alternativas": {
+   "A": "de explicações com dados e verbos no presente.",
+   "B": "de opiniões do autor, sempre em primeira pessoa.",
+   "C": "de verbos no imperativo.",
+   "D": "de falas marcadas por travessão.",
+   "E": "de personagens em conflito."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Resultam\", \"exerce\", \"assiste\": presente com valor de verdade geral.\n\n- **B:** A exposição é **impessoal**.\n- **C:** Não há **ordens**.\n- **D:** Não há **diálogo**.\n- **E:** Não há **enredo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

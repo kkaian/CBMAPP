@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-14-0023",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T17",
+  "enunciado": "Assinale a alternativa em que a regência do verbo está de acordo com a norma-padrão.",
+  "alternativas": {
+   "A": "Os vizinhos precisavam o caderno.",
+   "B": "Os vizinhos simpatizavam-se com o comerciante.",
+   "C": "Os vizinhos confiavam o comerciante.",
+   "D": "Os vizinhos pagavam a dívida ao comerciante.",
+   "E": "Os vizinhos pagavam o comerciante pela dívida antiga."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Paga-se algo (objeto direto) **a** alguém (objeto indireto).\n\n- **A:** No sentido de necessitar: precisar **de**.\n- **B:** \"Simpatizar\" **não** é pronominal.\n- **C:** Confia-se **em** alguém.\n- **E:** A pessoa é objeto indireto: \"**ao** comerciante\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0024",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T18",
+  "enunciado": "O verbo \"levar\" apresenta, no texto, dois empregos: \"**levar** mais oxigênio ao sangue\" e \"**levou** pesquisadores a relacioná-lo à empatia\". É correto afirmar que ele significa, respectivamente,",
+  "alternativas": {
+   "A": "transportar algo a um lugar, nos dois empregos.",
+   "B": "transportar algo a um lugar e induzir alguém a fazer algo.",
+   "C": "induzir alguém a fazer algo e transportar algo a um lugar.",
+   "D": "durar certo tempo e receber algo de alguém.",
+   "E": "retirar algo de alguém e induzir alguém a fazer algo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Nos dois casos há objeto direto e um termo com \"a\", mas o sentido muda.\n\n- **A:** No segundo, ninguém é **transportado**.\n- **C:** Está **invertido**.\n- **D:** Nenhum dos dois indica **tempo** nem recebimento.\n- **E:** O oxigênio é **entregue** ao sangue, e não retirado.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0025",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T19",
+  "enunciado": "Em \"**Agradecemos àqueles** que já param\", a regência do verbo está de acordo com a norma-padrão. O mesmo ocorre em:",
+  "alternativas": {
+   "A": "Agradecemos os motoristas pela gentileza.",
+   "B": "Agradecemos dos motoristas a gentileza.",
+   "C": "Agradecemos aos motoristas a gentileza.",
+   "D": "Agradecemos com os motoristas a gentileza.",
+   "E": "Agradecemos nos motoristas a gentileza."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Agradece-se algo (OD) **a** alguém (OI).\n\n- **A:** A pessoa é objeto **indireto**: \"aos motoristas\".\n- **B:** Não se usa \"**de**\".\n- **D:** Não se usa \"**com**\".\n- **E:** Não se usa \"**em**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0026",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T20",
+  "enunciado": "O verbo \"precisar\", em \"entre quem trabalha e quem **precisa**\", foi usado sem complemento. Se o complemento fosse expresso, a forma correta seria:",
+  "alternativas": {
+   "A": "quem precisa de alimentos.",
+   "B": "quem precisa à alimentos.",
+   "C": "quem precisa por alimentos.",
+   "D": "quem precisa a alimentos.",
+   "E": "quem precisa em alimentos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** No sentido de necessitar, \"precisar\" pede \"de\".\n\n- **B:** Não rege \"**a**\", nem há crase antes de masculino.\n- **C:** Não rege \"**por**\".\n- **D:** Não rege \"**a**\".\n- **E:** Não rege \"**em**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0027",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T21",
+  "enunciado": "Em \"O engenheiro que **duvida do cálculo**\", o verbo rege a preposição \"de\". Assinale a alternativa em que a regência está **incorreta**.",
+  "alternativas": {
+   "A": "O juiz concorda com o advogado.",
+   "B": "O médico desconfia do diagnóstico.",
+   "C": "O engenheiro confia na equipe.",
+   "D": "O médico insiste no exame.",
+   "E": "O juiz discorda com o advogado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Discorda-se **de** alguém.\n\n- **A:** **Correta**: concordar com.\n- **B:** **Correta**: desconfiar de.\n- **C:** **Correta**: confiar em.\n- **D:** **Correta**: insistir em.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0028",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T22",
+  "enunciado": "Se, no lugar de \"olho você mexer\", o conto trouxesse o verbo \"assistir\", com sentido de ver, a frase correta seria:",
+  "alternativas": {
+   "A": "Assisto no seu trabalho há trinta anos.",
+   "B": "Assisto o seu trabalho há trinta anos.",
+   "C": "Assisto-o trabalhar há trinta anos.",
+   "D": "Assisto ao seu trabalho há trinta anos.",
+   "E": "Assisto do seu trabalho há trinta anos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** No sentido de ver, \"assistir\" pede \"**a**\".\n\n- **A:** Muda o **sentido** e a regência.\n- **B:** Falta a **preposição**.\n- **C:** \"**O**\" é objeto direto.\n- **E:** Não rege \"**de**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0029",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T23",
+  "enunciado": "O trecho \"essas variedades se adaptaram **ao clima**\" foi reescrito com outros verbos. Assinale a alternativa em que a regência está correta.",
+  "alternativas": {
+   "A": "Essas variedades sobrevivem da seca.",
+   "B": "Essas variedades resistem à seca.",
+   "C": "Essas variedades dependem ao solo.",
+   "D": "Essas variedades resistem da seca.",
+   "E": "Essas variedades pertencem da região."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Resistir **a**: a + a seca.\n\n- **A:** No sentido de escapar, \"sobreviver\" pede \"**a**\".\n- **C:** Depende-se **de**.\n- **D:** Não rege \"**de**\".\n- **E:** Pertence-se **a**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0030",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T24",
+  "enunciado": "A frase \"Comprei um amarelo, que ninguém **esqueceria**\" foi reescrita com o verbo pronominal. A forma correta é:",
+  "alternativas": {
+   "A": "Comprei um amarelo, que ninguém se esqueceria.",
+   "B": "Comprei um amarelo, a que ninguém se esqueceria.",
+   "C": "Comprei um amarelo, de que ninguém se esqueceria.",
+   "D": "Comprei um amarelo, do qual ninguém esqueceria-se.",
+   "E": "Comprei um amarelo, de que ninguém esqueceria."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Esquecer-se **de** algo: a preposição vem antes do relativo.\n\n- **A:** Falta a preposição \"**de**\".\n- **B:** A preposição é \"**de**\".\n- **D:** \"Ninguém\" exige **próclise**.\n- **E:** Com \"de\", o verbo é **pronominal**: \"se esqueceria\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0031",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T25",
+  "enunciado": "Em \"Não se **afaste do** fogão\", o verbo pede a preposição \"de\". A regência também está correta em:",
+  "alternativas": {
+   "A": "Obedeça as orientações do manual.",
+   "B": "Atente com os sinais da rede.",
+   "C": "Previna-se com incêndios em casa.",
+   "D": "Obedeça nas orientações do manual.",
+   "E": "Obedeça às orientações do manual."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Obedecer **a**: a + as orientações.\n\n- **A:** Falta a preposição \"**a**\".\n- **B:** Atenta-se **a**, para ou em algo.\n- **C:** Quem se previne se previne **contra** algo.\n- **D:** Não rege \"**em**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0032",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T26",
+  "enunciado": "O trecho \"Os aplicativos **sabem disso**\" foi reescrito. Assinale a alternativa em que a regência está correta.",
+  "alternativas": {
+   "A": "Os aplicativos se aproveitam disso.",
+   "B": "Os aplicativos se interessam disso.",
+   "C": "Os aplicativos dependem a isso.",
+   "D": "Os aplicativos têm consciência a isso.",
+   "E": "Os aplicativos estão atentos disso."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Aproveitar-se **de** algo.\n\n- **B:** Interessar-se **por** algo.\n- **C:** Depende-se **de** algo.\n- **D:** Consciência **de** algo.\n- **E:** Atento **a** algo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0033",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T27",
+  "enunciado": "Em \"Exige apenas que **nos lembremos de que** elas existem\", a regência está correta porque",
+  "alternativas": {
+   "A": "\"existir\" pede a preposição \"de\".",
+   "B": "\"lembrar\" sempre pede a preposição \"de\", com ou sem pronome.",
+   "C": "\"lembrar-se\", pronominal, pede a preposição \"de\".",
+   "D": "\"que\" pede preposição em qualquer frase.",
+   "E": "\"exigir\" pede a preposição \"de\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Lembrar-se **de** algo; \"lembrar\" algo, sem pronome, dispensa a preposição.\n\n- **A:** \"Existir\" é **intransitivo**.\n- **B:** Sem pronome, é transitivo **direto**: \"lembrar algo\".\n- **D:** A preposição vem do **verbo**.\n- **E:** Exigir **algo**, sem preposição.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0034",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T28",
+  "enunciado": "Em \"minha avó, que não entendia **de** futebol\", a preposição é exigida por \"entender\" no sentido de ter conhecimento. Em qual alternativa a preposição também é exigida pelo verbo?",
+  "alternativas": {
+   "A": "Ela comprou bola de couro.",
+   "B": "Ela usava linha de algodão.",
+   "C": "Ela saiu de manhã.",
+   "D": "Ela gostava de costurar.",
+   "E": "Ela morava na casa de esquina."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Gostar **de** algo.\n\n- **A:** \"De couro\" caracteriza \"**bola**\".\n- **B:** \"De algodão\" caracteriza \"**linha**\".\n- **C:** Expressão de **tempo**.\n- **E:** \"De esquina\" caracteriza \"**casa**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0035",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T29",
+  "enunciado": "A resposta da paciente é \"Pergunte **a mim**\". Assinale a alternativa em que o verbo \"perguntar\" foi usado de acordo com a norma-padrão.",
+  "alternativas": {
+   "A": "O médico perguntou à paciente onde doía.",
+   "B": "O médico perguntou-a onde doía.",
+   "C": "O médico perguntou com a paciente onde doía.",
+   "D": "O médico perguntou a paciente onde doía.",
+   "E": "O médico perguntou na paciente onde doía."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Perguntar algo **a** alguém.\n\n- **B:** A pessoa é objeto **indireto**: \"lhe\".\n- **C:** Não rege \"**com**\".\n- **D:** Falta a **crase**: a + a paciente.\n- **E:** Não rege \"**em**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0036",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T30",
+  "enunciado": "Em \"**Demorei a entender**\", o verbo \"demorar\" rege a preposição \"a\". Assinale a alternativa em que a regência está de acordo com a norma-padrão.",
+  "alternativas": {
+   "A": "O neto aspirava do respeito do avô.",
+   "B": "O neto aspirava-lhe, falando do respeito.",
+   "C": "O neto aspirava o respeito do avô.",
+   "D": "O neto aspirava em respeito do avô.",
+   "E": "O neto aspirava ao respeito do avô."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** No sentido de desejar, \"aspirar\" pede \"**a**\".\n\n- **A:** Não rege \"**de**\".\n- **B:** Nesse sentido, usa-se \"**a ele**\", e não \"lhe\".\n- **C:** Sem preposição, \"aspirar\" é **sorver** o ar.\n- **D:** Não rege \"**em**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0037",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T31",
+  "enunciado": "Em \"Isso não **exime ninguém**\", se fosse acrescentado o complemento \"a responsabilidade\", a forma correta seria:",
+  "alternativas": {
+   "A": "Isso não exime ninguém na responsabilidade.",
+   "B": "Isso não exime ninguém da responsabilidade.",
+   "C": "Isso não exime ninguém com a responsabilidade.",
+   "D": "Isso não exime a ninguém a responsabilidade.",
+   "E": "Isso não exime ninguém à responsabilidade."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Eximir alguém **de** algo.\n\n- **A:** Não rege \"**em**\".\n- **C:** Não rege \"**com**\".\n- **D:** A pessoa é objeto **direto**; a coisa pede \"de\".\n- **E:** Não rege \"**a**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0038",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T32",
+  "enunciado": "Em \"as galinhas chegaram a **sofrer do** pescoço\", o verbo \"sofrer\" foi usado com a preposição \"de\". O mesmo verbo está adequado em:",
+  "alternativas": {
+   "A": "O jumento sofria à cansaço.",
+   "B": "O jumento sofria de cansaço.",
+   "C": "O jumento sofria em cansaço.",
+   "D": "O jumento sofria ao cansaço.",
+   "E": "O jumento sofria por de cansaço."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sofrer **de** algo: padecer de um mal.\n\n- **A:** Não há crase antes de palavra **masculina**.\n- **C:** Não rege \"**em**\" nesse sentido.\n- **D:** Não rege \"**a**\" nesse sentido.\n- **E:** Há duas **preposições** seguidas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0039",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T33",
+  "enunciado": "Em \"**A quem passou** duzentas páginas aprendendo a ler silêncios, **bastaria** uma porta fechada\", o termo \"A quem passou [...]\" completa o verbo \"bastar\", que rege a preposição",
+  "alternativas": {
+   "A": "\"sobre\".",
+   "B": "\"de\".",
+   "C": "\"com\".",
+   "D": "\"a\".",
+   "E": "\"em\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Algo basta **a** alguém.\n\n- **A:** Não rege \"**sobre**\".\n- **B:** Não se diz \"bastar **de** alguém\" nesse sentido.\n- **C:** \"Bastar com\" é uso de outra **língua**.\n- **E:** Não rege \"**em**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0040",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T34",
+  "enunciado": "Em \"a maior parte do litoral brasileiro **assiste**, a cada dia, **a duas marés altas**\", o verbo \"assistir\" foi usado com o sentido de",
+  "alternativas": {
+   "A": "faltar a algum compromisso, e por isso rege a preposição \"de\".",
+   "B": "ajudar, e por isso dispensa a preposição.",
+   "C": "morar, e por isso rege a preposição \"em\".",
+   "D": "caber, e por isso rege a preposição \"a\".",
+   "E": "ver, presenciar, e por isso rege a preposição \"a\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Assiste **a** duas marés.\n\n- **A:** O verbo não tem esse **sentido**.\n- **B:** No sentido de ajudar: \"assistir **o** doente\".\n- **C:** Sentido raro: \"assistir **em** Recife\".\n- **D:** Sentido de direito: \"**assiste-lhe** razão\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

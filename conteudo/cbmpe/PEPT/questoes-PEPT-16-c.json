@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-16-0023",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T17",
+  "enunciado": "A palavra \"supermercado\" é formada pelo mesmo processo que",
+  "alternativas": {
+   "A": "planalto.",
+   "B": "anoitecer.",
+   "C": "estacionamento.",
+   "D": "sobremesa.",
+   "E": "passatempo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Prefixação: sobre- + mesa, como super- + mercado.\n\n- **A:** **Composição** por aglutinação: plano + alto.\n- **B:** **Parassíntese**: a- + noite + -ecer.\n- **C:** **Sufixação**: estacionar + -mento.\n- **E:** **Composição** por justaposição: passa + tempo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0024",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T18",
+  "enunciado": "A palavra \"bocejo\" é formada a partir do verbo \"bocejar\", com perda da terminação. Esse processo, chamado de derivação regressiva, ocorre também em",
+  "alternativas": {
+   "A": "pedreiro, de pedra.",
+   "B": "entardecer, de tarde.",
+   "C": "refazer, de fazer.",
+   "D": "felizmente, de feliz.",
+   "E": "ataque, de atacar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Substantivo de ação que perde a terminação verbal.\n\n- **A:** **Sufixação**: pedra + -eiro.\n- **B:** **Parassíntese**: en- + tarde + -ecer.\n- **C:** **Prefixação**: re- + fazer.\n- **D:** **Sufixação**: feliz + -mente.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0025",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T19",
+  "enunciado": "Na palavra \"motoristas\", o sufixo \"-ista\" indica",
+  "alternativas": {
+   "A": "diminuição de tamanho.",
+   "B": "ação ou resultado de ação.",
+   "C": "quem exerce uma atividade.",
+   "D": "negação.",
+   "E": "lugar onde se guarda algo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Motorista, dentista, eletricista.\n\n- **A:** Esse é o sentido de \"-**inho**\".\n- **B:** Esse é o sentido de \"-**ção**\" e \"-mento\".\n- **D:** A negação vem de **prefixos**, como \"in-\".\n- **E:** Esse é o sentido de \"-**eiro**\" em \"cinzeiro\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0026",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T20",
+  "enunciado": "A palavra \"merendeira\" é formada por derivação sufixal. Assinale a alternativa em que a palavra é formada por **composição**.",
+  "alternativas": {
+   "A": "guarda-roupa",
+   "B": "alimentação",
+   "C": "mosquito",
+   "D": "colheita",
+   "E": "aposentada"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** União de dois radicais: guarda + roupa.\n\n- **B:** **Sufixação**: alimentar + -ção.\n- **C:** Diminutivo de \"**mosca**\", já incorporado à língua.\n- **D:** Derivada de **colher**.\n- **E:** Derivada de **aposentar**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0027",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T21",
+  "enunciado": "Em \"ingênuo\", \"incerteza\" e \"incapaz\", apenas duas palavras têm o prefixo \"in-\" com sentido de negação. São elas:",
+  "alternativas": {
+   "A": "apenas ingênuo, nas duas ocorrências.",
+   "B": "incerteza e incapaz.",
+   "C": "ingênuo e incapaz.",
+   "D": "ingênuo e incerteza.",
+   "E": "nenhuma delas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Não certeza\" e \"não capaz\"; em \"ingênuo\", \"in-\" não nega um radical existente em português.\n\n- **A:** Há uma só **ocorrência**, e sem valor de negação.\n- **C:** \"Gênuo\" **não existe** como palavra da língua.\n- **D:** \"Gênuo\" **não existe** como palavra da língua.\n- **E:** \"Incerteza\" e \"incapaz\" indicam **negação**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0028",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T22",
+  "enunciado": "Em \"na **janelinha** da cabine\", o diminutivo \"-inha\" expressa, principalmente,",
+  "alternativas": {
+   "A": "quantidade elevada.",
+   "B": "tamanho reduzido.",
+   "C": "profissão.",
+   "D": "desprezo pelo objeto.",
+   "E": "origem."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Trata-se da pequena abertura da cabine de projeção.\n\n- **A:** Diminutivo não indica **quantidade**.\n- **C:** Esse sentido é de \"-**eiro**\" ou \"-ista\".\n- **D:** O tom do trecho é **afetivo**, e não de desprezo.\n- **E:** Esse sentido é de \"-**ês**\" ou \"-ano\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0029",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T23",
+  "enunciado": "A palavra \"conhecimento\" é formada a partir de \"conhecer\" com o sufixo \"-mento\", que indica",
+  "alternativas": {
+   "A": "tamanho reduzido de alguma coisa.",
+   "B": "profissão.",
+   "C": "ação ou resultado da ação.",
+   "D": "negação.",
+   "E": "lugar de origem."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Como em \"nascimento\" e \"casamento\".\n\n- **A:** Esse sentido é de \"-**inho**\".\n- **B:** Esse sentido é de \"-**eiro**\" e \"-ista\".\n- **D:** Negação se faz com **prefixos**.\n- **E:** Esse sentido é de \"-**ense**\" e \"-ano\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0030",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T24",
+  "enunciado": "A palavra \"guarda-chuva\" é formada por",
+  "alternativas": {
+   "A": "composição por justaposição.",
+   "B": "composição por aglutinação.",
+   "C": "derivação prefixal.",
+   "D": "derivação regressiva.",
+   "E": "derivação sufixal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Os dois radicais se unem sem perda de som: guarda + chuva.\n\n- **B:** Nela há **perda** de som, como em \"planalto\".\n- **C:** \"Guarda\" é **radical**, e não prefixo.\n- **D:** A palavra **não** foi reduzida.\n- **E:** Não há **sufixo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0031",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T25",
+  "enunciado": "A palavra \"desligar\" tem o prefixo \"des-\" com sentido de ação contrária. O mesmo sentido ocorre em",
+  "alternativas": {
+   "A": "destino.",
+   "B": "descuido.",
+   "C": "descer.",
+   "D": "desonesto.",
+   "E": "desfazer."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ação contrária à de fazer.\n\n- **A:** \"Des-\" **não** é prefixo nessa palavra.\n- **B:** Aqui, \"des-\" indica **ausência**: falta de cuidado.\n- **C:** \"Des-\" **não** é prefixo nessa palavra.\n- **D:** Indica **negação**: não honesto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0032",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T26",
+  "enunciado": "Em \"multitarefa\", o elemento \"multi-\" tem o sentido de",
+  "alternativas": {
+   "A": "metade.",
+   "B": "contra.",
+   "C": "antes.",
+   "D": "muitos.",
+   "E": "pequeno."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Várias tarefas ao mesmo tempo; como em \"multicolorido\".\n\n- **A:** Esse é o sentido de \"**semi-**\".\n- **B:** Esse é o sentido de \"**anti-**\".\n- **C:** Esse é o sentido de \"**pré-**\".\n- **E:** Esse é o sentido de \"**mini-**\" ou \"micro-\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0033",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T27",
+  "enunciado": "Em \"desmatamento\" e \"indefesas\", os prefixos \"des-\" e \"in-\" indicam, respectivamente,",
+  "alternativas": {
+   "A": "retirada e negação.",
+   "B": "anterioridade e oposição.",
+   "C": "intensidade e lugar.",
+   "D": "negação e repetição.",
+   "E": "repetição e retirada."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Desmatar é tirar a mata; indefesa é a que não tem defesa.\n\n- **B:** Anterioridade é o sentido de \"**pré-**\".\n- **C:** Nenhum dos dois tem esse **sentido** aqui.\n- **D:** \"In-\" não indica **repetição**; quem indica é \"re-\".\n- **E:** \"Des-\" não indica **repetição**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0034",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T28",
+  "enunciado": "A palavra \"remendo\", no texto, é substantivo derivado do verbo \"remendar\". Assinale a alternativa em que o substantivo é formado pelo mesmo processo.",
+  "alternativas": {
+   "A": "jogador, de \"jogar\"",
+   "B": "enfileirar, de \"fila\"",
+   "C": "chuteira, de \"chute\"",
+   "D": "costureira, de \"costura\"",
+   "E": "chute, de \"chutar\""
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Derivação regressiva: o verbo perde a terminação e vira nome de ação.\n\n- **A:** **Sufixação**: \"-dor\".\n- **B:** **Parassíntese**, e o resultado é verbo.\n- **C:** **Sufixação**: \"-eira\".\n- **D:** **Sufixação**: \"-eira\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0035",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T29",
+  "enunciado": "A palavra \"intraduzível\" é formada por",
+  "alternativas": {
+   "A": "radical e sufixo, apenas.",
+   "B": "prefixo, radical e sufixo.",
+   "C": "redução de palavra maior.",
+   "D": "dois radicais.",
+   "E": "prefixo e radical, apenas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** in- + traduz + -ível: que não pode ser traduzido.\n\n- **A:** Há também o **prefixo** \"in-\".\n- **C:** Não houve **abreviação**.\n- **D:** Há um só **radical**: \"traduz\".\n- **E:** Há também o **sufixo** \"-ível\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0036",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T30",
+  "enunciado": "A sigla \"GPS\" passou a nomear, na fala comum, o próprio aparelho. Assinale a alternativa em que a palavra se formou por **redução** (abreviação) de outra.",
+  "alternativas": {
+   "A": "coqueiro, de \"coco\"",
+   "B": "anteontem, de \"ontem\"",
+   "C": "desenhar, de \"desenho\"",
+   "D": "moto, de \"motocicleta\"",
+   "E": "pescador, de \"pescar\""
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Toma-se parte da palavra pelo todo.\n\n- **A:** **Sufixação**: \"-eiro\".\n- **B:** **Prefixação**: \"ante-\".\n- **C:** **Sufixação** verbal: \"-ar\".\n- **E:** **Sufixação**: \"-dor\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0037",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T31",
+  "enunciado": "A palavra \"irregular\", em \"descarte irregular\", tem o prefixo \"ir-\", que indica",
+  "alternativas": {
+   "A": "posição superior.",
+   "B": "repetição.",
+   "C": "negação.",
+   "D": "movimento para fora.",
+   "E": "anterioridade."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Irregular: que não é regular, não segue a regra.\n\n- **A:** É o sentido de \"**sobre-**\".\n- **B:** Repetição é \"**re-**\".\n- **D:** É o sentido de \"**ex-**\" ou \"e-\".\n- **E:** É o sentido de \"**pré-**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0038",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T32",
+  "enunciado": "A palavra \"recém-chegado\" traz o elemento \"recém\", sempre seguido de hífen. Assinale a alternativa em que o prefixo ou elemento também pede hífen.",
+  "alternativas": {
+   "A": "re-ver",
+   "B": "anti-social",
+   "C": "super-mercado",
+   "D": "auto-escola",
+   "E": "ex-diretor"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Ex-\" com sentido de estado anterior sempre leva hífen.\n\n- **A:** O certo é \"**rever**\".\n- **B:** O certo é \"**antissocial**\": o \"s\" dobra.\n- **C:** O certo é \"**supermercado**\".\n- **D:** O certo é \"**autoescola**\": vogais diferentes.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0039",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T33",
+  "enunciado": "A palavra \"esvaziar\" é formada por parassíntese, com prefixo e sufixo acrescentados ao mesmo tempo a \"vazio\". O mesmo ocorre em",
+  "alternativas": {
+   "A": "engavetar.",
+   "B": "apressado.",
+   "C": "lealmente.",
+   "D": "infeliz.",
+   "E": "reconstituir."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** en- + gaveta + -ar: não existem \"engaveta\" (nome) nem \"gavetar\".\n\n- **B:** Derivado de \"**apressar**\", por sufixação.\n- **C:** **Sufixação**: leal + -mente.\n- **D:** **Prefixação**: in- + feliz.\n- **E:** **Prefixação**: re- + constituir.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0040",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T34",
+  "enunciado": "A palavra \"preciosismo\" é formada de \"precioso\" mais o sufixo \"-ismo\". No texto, esse derivado indica",
+  "alternativas": {
+   "A": "origem de uma pessoa.",
+   "B": "doença.",
+   "C": "excesso de cuidado.",
+   "D": "doutrina religiosa.",
+   "E": "prática esportiva."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Não é preciosismo\": não é exagero, é necessidade.\n\n- **A:** Origem se indica com \"-**ês**\", \"-ano\".\n- **B:** Como em \"**reumatismo**\".\n- **D:** É outro valor de \"-**ismo**\", como em \"budismo\".\n- **E:** Como em \"**ciclismo**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

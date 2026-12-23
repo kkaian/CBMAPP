@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-05-0023",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T17",
+  "enunciado": "O narrador diz que seu Biu \"não perguntou **por onde** haviam andado\". Assinale a alternativa em que a lacuna também deve ser preenchida com \"por onde\".",
+  "alternativas": {
+   "A": "O bairro _____ eles moravam era pequeno.",
+   "B": "A rua _____ eles passaram ficou alagada.",
+   "C": "A esquina _____ eles ficavam era movimentada.",
+   "D": "A cidade _____ eles vieram era distante.",
+   "E": "O mercado _____ eles foram tinha estacionamento."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Quem passa, passa **por** algum lugar.\n\n- **A:** Quem mora, mora **em**: \"onde\" ou \"em que\".\n- **C:** Quem fica, fica **em**: \"onde\".\n- **D:** Quem vem, vem **de**: \"de onde\".\n- **E:** Quem vai, vai **a**: \"aonde\" ou \"a que\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0024",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T18",
+  "enunciado": "Em \"**E o contágio?**\", a palavra \"contágio\" é escrita com \"g\". Assinale a alternativa em que todas as palavras também estão corretas quanto ao uso de \"g\" ou \"j\".",
+  "alternativas": {
+   "A": "pajem – magestade – canjica",
+   "B": "trage – sargento – berinjela",
+   "C": "tijela – jeito – ferrugem",
+   "D": "viagem (substantivo) – laje – gorjeta",
+   "E": "viajem (substantivo) – lage – gorjeta"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"A viagem\" leva \"g\"; \"que eles viajem\", \"j\".\n\n- **A:** O certo é \"**majestade**\".\n- **B:** O certo é \"**traje**\".\n- **C:** O certo é \"**tigela**\".\n- **E:** O substantivo é \"**viagem**\"; o certo é \"**laje**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0025",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T19",
+  "enunciado": "A palavra \"atravessa\" é escrita com \"ss\". Assinale a alternativa em que todas as palavras estão grafadas corretamente.",
+  "alternativas": {
+   "A": "travessia – exceço – pretensão",
+   "B": "travessia – excesso – pretenção",
+   "C": "travesia – ecesso – pretensão",
+   "D": "travecia – excesso – pretenção",
+   "E": "travessia – excesso – pretensão"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Excesso\" tem \"xc\" e \"ss\"; \"pretensão\" vem de \"pretender\".\n\n- **A:** O certo é \"**excesso**\".\n- **B:** O certo é \"**pretensão**\".\n- **C:** O certo é \"**travessia**\" e \"**excesso**\".\n- **D:** O certo é \"**travessia**\" e \"**pretensão**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0026",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T20",
+  "enunciado": "A primeira frase do texto diz que o terreno acumulou entulho \"**durante** onze anos\". Assinale a alternativa em que a expressão de tempo está grafada corretamente.",
+  "alternativas": {
+   "A": "O terreno será entregue há onze dias.",
+   "B": "O terreno estava, acerca de onze anos, vazio.",
+   "C": "O terreno foi abandonado há onze anos.",
+   "D": "O terreno foi abandonado a onze anos.",
+   "E": "O terreno está abandonado à onze anos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Há\" indica tempo decorrido.\n\n- **A:** Tempo futuro pede \"**a**\": \"daqui a onze dias\".\n- **B:** \"Acerca de\" é \"**sobre**\"; o certo é \"havia cerca de\".\n- **D:** Tempo passado pede \"**há**\".\n- **E:** Não há **crase** antes de numeral masculino, e o certo é \"há\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0027",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T21",
+  "enunciado": "A palavra \"hesitar\", usada no texto, é escrita com \"h\" e \"s\". Assinale a alternativa em que todas as palavras estão corretas.",
+  "alternativas": {
+   "A": "hesitação – êxito – exceção",
+   "B": "hezitação – êxito – exceção",
+   "C": "hesitação – hêxito – exceção",
+   "D": "hesitação – êsito – esceção",
+   "E": "exitação – êxito – excessão"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Êxito\" não tem \"h\"; \"exceção\" tem \"xc\" e \"ç\".\n\n- **B:** O certo é \"**hesitação**\".\n- **C:** O certo é \"**êxito**\".\n- **D:** O certo é \"**êxito**\" e \"**exceção**\".\n- **E:** \"Hesitação\", de dúvida, leva \"h\"; o certo é \"**exceção**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0028",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T22",
+  "enunciado": "A palavra \"sessão\", do título, foi grafada corretamente. Assinale a alternativa em que o termo destacado também está adequado ao contexto.",
+  "alternativas": {
+   "A": "O Senado realizou uma **sessão** extraordinária.",
+   "B": "Chegamos atrasados à **cessão** de cinema.",
+   "C": "O jornal tem uma **cessão** de cultura.",
+   "D": "O dono fez a **seção** do prédio do cinema à farmácia.",
+   "E": "Comprei remédios na **sessão** de xaropes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Sessão\" é reunião ou exibição, com duração.\n\n- **B:** Exibição: \"**sessão**\".\n- **C:** Parte, divisão: \"**seção**\".\n- **D:** Ato de ceder: \"**cessão**\".\n- **E:** Setor, divisão: \"**seção**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0029",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T23",
+  "enunciado": "O trecho \"o cheiro da terra pronta\" usa \"cheiro\" com \"ch\". Assinale a alternativa em que todas as palavras estão grafadas corretamente.",
+  "alternativas": {
+   "A": "enchada – moxila – enxente",
+   "B": "enxada – mochila – enxente",
+   "C": "enxada – moxila – enchente",
+   "D": "enxada – mochila – enchente",
+   "E": "enchada – mochila – enchente"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Enxada\" leva \"x\" depois de \"en-\"; \"enchente\" vem de \"cheio\" e conserva o \"ch\".\n\n- **A:** As três estão **incorretas**.\n- **B:** O certo é \"**enchente**\", de \"cheio\".\n- **C:** O certo é \"**mochila**\".\n- **E:** O certo é \"**enxada**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0030",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T24",
+  "enunciado": "O plural de \"guarda-chuva\", \"guarda-chuvas\", segue a regra de que o verbo não varia no composto. Assinale a alternativa em que o plural também está correto.",
+  "alternativas": {
+   "A": "os beijas-flores",
+   "B": "os porta-voz",
+   "C": "os guarda-roupas",
+   "D": "os guardas-roupas",
+   "E": "os guardas-noturno"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Guarda\", de guardar, não varia; só o substantivo vai ao plural.\n\n- **A:** O certo é \"**beija-flores**\".\n- **B:** O certo é \"**porta-vozes**\".\n- **D:** Verbo **não** varia no composto.\n- **E:** \"Guarda\", aqui, é substantivo: \"**guardas-noturnos**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0031",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T25",
+  "enunciado": "A expressão \"a fim de\" foi usada corretamente no texto. Assinale a alternativa em que a escolha entre \"a fim\" e \"afim\" também está correta.",
+  "alternativas": {
+   "A": "Chegou cedo afim de ajudar a equipe.",
+   "B": "São áreas afins, como Física e Engenharia.",
+   "C": "São áreas a fins, como Física e Engenharia.",
+   "D": "Leu tudo afim de que nada faltasse.",
+   "E": "Os dois têm gostos a fins."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Afim\" é adjetivo: semelhante, com afinidade.\n\n- **A:** Finalidade: \"**a fim** de\".\n- **C:** Afinidade: \"**afins**\".\n- **D:** Finalidade: \"**a fim** de que\".\n- **E:** Afinidade: \"**afins**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0032",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T26",
+  "enunciado": "A palavra \"atenção\" é escrita com \"ç\", assim como o substantivo derivado de",
+  "alternativas": {
+   "A": "\"suspender\": suspenção.",
+   "B": "\"discutir\": discução.",
+   "C": "\"compreender\": compreenção.",
+   "D": "\"admitir\": admição.",
+   "E": "\"deter\": detenção."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Verbos em \"-ter\" formam substantivos em \"-tenção\": conter, contenção.\n\n- **A:** O certo é \"**suspensão**\": verbos em \"-ender\", \"-ensão\".\n- **B:** O certo é \"**discussão**\".\n- **C:** O certo é \"**compreensão**\".\n- **D:** O certo é \"**admissão**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0033",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T27",
+  "enunciado": "A palavra \"abelha-europeia\" é escrita com hífen, como os nomes compostos de espécies animais e vegetais. A regra foi aplicada corretamente em:",
+  "alternativas": {
+   "A": "couve flor – bem-te-vi – erva-doce",
+   "B": "couveflor – bemtevi – erva-doce",
+   "C": "couve-flor – bem te vi – erva-doce",
+   "D": "couve-flor – bem-te-vi – erva-doce",
+   "E": "couve-flor – bem-te-vi – ervadoce"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Nomes compostos de plantas e de animais levam hífen.\n\n- **A:** O certo é \"**couve-flor**\".\n- **B:** Faltam os **hifens** nas duas primeiras.\n- **C:** O certo é \"**bem-te-vi**\".\n- **E:** O certo é \"**erva-doce**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0034",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T28",
+  "enunciado": "A palavra \"impasse\" é escrita com \"ss\" e com \"m\" antes de \"p\". Assinale a alternativa em que todas as palavras estão corretas.",
+  "alternativas": {
+   "A": "assombro – paceata – empenho",
+   "B": "assonbro – passeata – enpenho",
+   "C": "assombro – passeata – enpenho",
+   "D": "asombro – passeata – empenho",
+   "E": "assombro – passeata – empenho"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"M\" antes de \"p\" e \"b\"; \"ss\" entre vogais com som de \"s\".\n\n- **A:** O certo é \"**passeata**\".\n- **B:** Antes de \"b\" e de \"p\", usa-se \"**m**\".\n- **C:** Antes de \"p\", usa-se \"**m**\".\n- **D:** O certo é \"**assombro**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0035",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T29",
+  "enunciado": "Em \"**Mesmo assim**, há quem precise levar um parente à consulta\", a palavra \"consulta\" é escrita com \"s\". Assinale a alternativa em que todas as palavras estão corretas.",
+  "alternativas": {
+   "A": "ancioso – cansasso – pretensioso",
+   "B": "ansioso – cançaço – pretensioso",
+   "C": "ansioso – cansaço – pretensioso",
+   "D": "ancioso – cansaço – pretensioso",
+   "E": "ansioso – cansaço – pretencioso"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Ansioso\" e \"pretensioso\" têm \"s\"; \"cansaço\" tem \"s\" e \"ç\".\n\n- **A:** O certo é \"**ansioso**\" e \"**cansaço**\".\n- **B:** O certo é \"**cansaço**\".\n- **D:** O certo é \"**ansioso**\".\n- **E:** O certo é \"**pretensioso**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0036",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T30",
+  "enunciado": "Em \"**atrás** de um prédio\", a palavra é escrita com \"s\" e acento. Assinale a alternativa em que o termo destacado também está correto.",
+  "alternativas": {
+   "A": "O barco vinha logo **atrás**.",
+   "B": "A demora **atraz** prejuízo ao pescador.",
+   "C": "O barco **atráz** da torre é novo.",
+   "D": "A torre fica por **traz** do prédio.",
+   "E": "Ele **trás** a rede no barco."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Advérbio de lugar: com \"s\" final.\n\n- **B:** O verbo é \"**traz**\"; \"atraz\" não existe.\n- **C:** O certo é \"**atrás**\".\n- **D:** Lugar: \"por **trás**\".\n- **E:** Forma do verbo \"trazer\": \"**traz**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0037",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T31",
+  "enunciado": "O texto diz que a responsabilidade \"não pode servir de esconderijo\". Assinale a alternativa em que \"por que\", \"porque\", \"por quê\" ou \"porquê\" está empregado corretamente.",
+  "alternativas": {
+   "A": "Ninguém explicou o por que da demora.",
+   "B": "O jornal quer saber por que o plano parou.",
+   "C": "O jornal ainda quer saber porque o plano parou.",
+   "D": "O plano parou, mas ninguém disse porque.",
+   "E": "O plano parou por que faltou verba."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Pergunta indireta: \"por que motivo\".\n\n- **A:** Substantivo: \"o **porquê**\".\n- **C:** Em pergunta **indireta**, escreve-se separado.\n- **D:** No fim da frase: \"**por quê**\".\n- **E:** Causa: \"**porque**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0038",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T32",
+  "enunciado": "A palavra \"espinheiro\" é grafada com \"nh\" e \"ei\". Assinale a alternativa em que todas as palavras estão corretas.",
+  "alternativas": {
+   "A": "manteiga – prazeroso – bandeija",
+   "B": "mantega – prazeroso – bandeja",
+   "C": "manteiga – prazeiroso – bandeja",
+   "D": "manteiga – prazeroso – bandeja",
+   "E": "mantega – prazeiroso – bandeija"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Atenção a grafias que a fala costuma reduzir ou trocar.\n\n- **A:** O certo é \"**bandeja**\".\n- **B:** O certo é \"**manteiga**\".\n- **C:** O certo é \"**prazeroso**\".\n- **E:** As três estão **incorretas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0039",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T33",
+  "enunciado": "Parônimos são palavras parecidas na forma e diferentes no sentido. Assinale a alternativa em que o termo destacado está adequado ao contexto.",
+  "alternativas": {
+   "A": "O fim do prazo era **eminente**: faltava um dia.",
+   "B": "A venda da casa era **iminente**: ocorreria em horas.",
+   "C": "O irmão **infligiu** a regra da casa.",
+   "D": "A **descrição** da autora evita que ela fale de si.",
+   "E": "A autora é uma escritora **iminente**, muito respeitada."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Iminente\": que está para acontecer.\n\n- **A:** Prestes a ocorrer: \"**iminente**\".\n- **C:** Desrespeitar: \"**infringiu**\".\n- **D:** Qualidade de quem é discreto: \"**discrição**\".\n- **E:** Ilustre: \"**eminente**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0040",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T34",
+  "enunciado": "A expressão \"cerca de\", em \"está **a cerca de** 384 mil quilômetros dali\", indica distância aproximada. Assinale a alternativa em que a expressão destacada também está correta.",
+  "alternativas": {
+   "A": "O navio saiu **acerca de** uma hora.",
+   "B": "O barco partiu **a cerca de** dois dias.",
+   "C": "O professor falou **acerca de** marés.",
+   "D": "O professor falou **a cerca de** marés.",
+   "E": "O porto fica **acerca de** dois quilômetros."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Acerca de\": sobre, a respeito de.\n\n- **A:** Tempo passado aproximado: \"**há cerca de**\".\n- **B:** Tempo passado: \"**há cerca de**\".\n- **D:** Assunto: \"**acerca de**\".\n- **E:** Distância aproximada: \"**a cerca de**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

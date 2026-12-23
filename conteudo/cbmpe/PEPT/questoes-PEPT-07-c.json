@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-07-0023",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T17",
+  "enunciado": "Em \"três velas para quem **tivera** a luz cortada\", a forma verbal destacada indica",
+  "alternativas": {
+   "A": "ordem dada a uma terceira pessoa.",
+   "B": "ação que ainda vai acontecer.",
+   "C": "ação repetida, que era costume no passado.",
+   "D": "ação anterior a outra ação também passada.",
+   "E": "ação possível, dependente de uma condição."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Pretérito mais-que-perfeito: \"tinha tido\" a luz cortada antes de pedir as velas.\n\n- **A:** Não há **imperativo**.\n- **B:** O tempo é **passado**.\n- **C:** Para isso se usaria o **imperfeito**: \"tinha\".\n- **E:** Não há **hipótese**; o fato é dado como certo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0024",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T18",
+  "enunciado": "Em \"**Alguns** estudos observaram que o contágio é mais frequente entre parentes\", o termo destacado é",
+  "alternativas": {
+   "A": "artigo definido, que particulariza os estudos.",
+   "B": "pronome demonstrativo, que aponta para o texto.",
+   "C": "numeral, que informa a quantidade exata.",
+   "D": "advérbio de quantidade, que modifica \"observaram\".",
+   "E": "pronome indefinido, que não precisa a quantidade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Refere-se aos estudos de modo vago.\n\n- **A:** Artigos definidos são **o, a, os, as**.\n- **B:** Demonstrativos são \"**este**\", \"esse\", \"aquele\".\n- **C:** Não há número **definido**.\n- **D:** Varia e acompanha **substantivo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0025",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T19",
+  "enunciado": "As formas \"Reduzam\", \"Parem\" e \"Guardem\", no quinto parágrafo, estão no",
+  "alternativas": {
+   "A": "imperativo e expressam pedidos.",
+   "B": "infinitivo e expressam nomes de ações.",
+   "C": "futuro do presente e expressam previsão.",
+   "D": "pretérito perfeito e expressam ações concluídas.",
+   "E": "presente do indicativo e expressam fatos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A carta diz: \"pedimos três coisas\".\n\n- **B:** Seria \"**reduzir**, parar, guardar\".\n- **C:** Seria \"**reduzirão**, pararão, guardarão\".\n- **D:** Seria \"**reduziram**, pararam, guardaram\".\n- **E:** No indicativo: \"**reduzem**, param, guardam\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0026",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T20",
+  "enunciado": "Em \"**A** aposentada Lindalva Reis [...] conta\" e \"a Secretaria [...] passou **a** oferecer mudas\", os termos destacados são, respectivamente,",
+  "alternativas": {
+   "A": "artigo nos dois casos.",
+   "B": "preposição e artigo.",
+   "C": "artigo e preposição.",
+   "D": "pronome e preposição.",
+   "E": "artigo e pronome."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O primeiro determina \"aposentada\"; o segundo liga os verbos \"passou\" e \"oferecer\".\n\n- **A:** Antes de **verbo**, não há artigo.\n- **B:** Está **invertido**.\n- **D:** O primeiro acompanha **substantivo**.\n- **E:** Depois de \"passou\", \"a\" **liga** verbos: é preposição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0027",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T21",
+  "enunciado": "Em \"Vivemos **cercados** de certezas\" e \"**Perigoso** é quem nunca se pergunta\", os termos destacados funcionam como",
+  "alternativas": {
+   "A": "pronomes.",
+   "B": "adjetivos.",
+   "C": "conjunções.",
+   "D": "advérbios.",
+   "E": "substantivos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Caracterizam \"nós\" e \"quem nunca se pergunta\".\n\n- **A:** Não substituem nem acompanham como **determinantes**.\n- **C:** Não ligam **orações**.\n- **D:** Eles **variam** em gênero e número.\n- **E:** Não **nomeiam** seres; atribuem característica.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0028",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T22",
+  "enunciado": "Em \"Dali **vira** passarem naufrágios, beijos, cavalos e guerras; nunca **vira**, porém, um filme inteiro\", a forma \"vira\" é do verbo",
+  "alternativas": {
+   "A": "\"virar\", na 3ª pessoa do presente do indicativo.",
+   "B": "\"vir\", no pretérito perfeito.",
+   "C": "\"ver\", no pretérito mais-que-perfeito.",
+   "D": "\"ver\", no presente do indicativo.",
+   "E": "\"virar\", no imperativo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Equivale a \"tinha visto\".\n\n- **A:** O contexto é de quem **enxerga** da cabine.\n- **B:** Seria \"**veio**\".\n- **D:** Seria \"**vê**\".\n- **E:** Não há **ordem**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0029",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T23",
+  "enunciado": "Em \"Severino, que **mal** frequentou a escola, acha graça\", o termo destacado significa",
+  "alternativas": {
+   "A": "\"assim que\".",
+   "B": "\"de modo errado\".",
+   "C": "\"com maldade\".",
+   "D": "\"quase não\".",
+   "E": "\"doença\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Advérbio que indica quantidade mínima: frequentou muito pouco.\n\n- **A:** Seria conjunção de **tempo**.\n- **B:** O sentido é de **pouca** frequência, e não de erro.\n- **C:** Não há ideia de **má intenção**.\n- **E:** Seria **substantivo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0030",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T24",
+  "enunciado": "Em \"há um **táxi**, um **banco** ou uma **padaria** que se mantém à custa do meu esquecimento\", a palavra \"esquecimento\" é",
+  "alternativas": {
+   "A": "advérbio de modo.",
+   "B": "adjetivo, pois caracteriza a palavra \"custa\".",
+   "C": "substantivo próprio.",
+   "D": "verbo no particípio.",
+   "E": "substantivo abstrato, derivado de verbo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Nomeia a ação de esquecer.\n\n- **A:** Vem determinado por \"**meu**\": é nome.\n- **B:** É núcleo de \"**do meu esquecimento**\".\n- **C:** Não nomeia ser **específico**.\n- **D:** O particípio é \"**esquecido**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0031",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T25",
+  "enunciado": "Em \"Fio aquecido, cheiro de queimado e disjuntor que desarma **com frequência** são avisos\", a expressão destacada equivale ao advérbio",
+  "alternativas": {
+   "A": "\"frequentemente\".",
+   "B": "\"raramente\".",
+   "C": "\"imediatamente\".",
+   "D": "\"atualmente\".",
+   "E": "\"certamente\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Locução adverbial de tempo, com ideia de repetição.\n\n- **B:** É o **oposto**.\n- **C:** Indicaria **velocidade**.\n- **D:** Indicaria o tempo **presente**.\n- **E:** Indicaria **certeza**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0032",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T26",
+  "enunciado": "Em \"o cérebro gasta **muito** mais tempo\" e \"o celular em **outro** cômodo\", os termos destacados são, respectivamente,",
+  "alternativas": {
+   "A": "pronome indefinido e adjetivo.",
+   "B": "advérbio e pronome indefinido.",
+   "C": "advérbio e numeral.",
+   "D": "substantivo e pronome demonstrativo.",
+   "E": "adjetivo e advérbio."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Muito\" intensifica \"mais\"; \"outro\" acompanha \"cômodo\" de modo vago.\n\n- **A:** \"Muito\" não acompanha **substantivo** diretamente.\n- **C:** \"Outro\" não indica **quantidade**.\n- **D:** \"Muito\" não **nomeia** nada.\n- **E:** \"Muito\" modifica **advérbio** e não varia aqui.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0033",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T27",
+  "enunciado": "Em \"**Algumas** se enroscam nos cabelos do intruso; **outras** fecham a entrada do ninho\", os termos destacados são",
+  "alternativas": {
+   "A": "artigos indefinidos que acompanham verbos.",
+   "B": "pronomes indefinidos.",
+   "C": "numerais que indicam quantidade exata.",
+   "D": "adjetivos que caracterizam \"cabelos\".",
+   "E": "advérbios de lugar."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Substituem \"espécies\" ou \"abelhas\" e indicam, de modo vago, parte delas.\n\n- **A:** Artigo acompanha **substantivo**.\n- **C:** A quantidade é **vaga**.\n- **D:** Não se referem a **cabelos**.\n- **E:** Não indicam **lugar**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0034",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T28",
+  "enunciado": "Em \"**Ninguém** disse **nada**\", as duas palavras destacadas são",
+  "alternativas": {
+   "A": "pronomes demonstrativos.",
+   "B": "advérbios de negação.",
+   "C": "conjunções aditivas.",
+   "D": "substantivos próprios.",
+   "E": "pronomes indefinidos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Indicam pessoa e coisa de modo vago, com sentido negativo.\n\n- **A:** Não **apontam** para um ser.\n- **B:** Exercem a função de **sujeito** e de objeto.\n- **C:** Não ligam **termos**.\n- **D:** Não **nomeiam** ser específico.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0035",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T29",
+  "enunciado": "Em \"Muita gente acha que **a gente** troca palavra por gesto\", a expressão destacada equivale a",
+  "alternativas": {
+   "A": "\"vocês\", e pede verbo no plural.",
+   "B": "\"nós\", e pede verbo na 1ª pessoa do plural.",
+   "C": "\"as pessoas em geral\", sem incluir quem fala.",
+   "D": "\"nós\", e pede verbo na 3ª pessoa do singular.",
+   "E": "\"eles\", e pede verbo no plural."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"A gente troca\", mas \"nós trocamos\".\n\n- **A:** A entrevistada **se inclui**.\n- **B:** Na norma-padrão, \"a gente **trocamos**\" é incorreto.\n- **C:** Esse é o sentido de \"**muita gente**\".\n- **E:** Refere-se aos **intérpretes**, com quem fala incluída.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0036",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T30",
+  "enunciado": "Em \"O coqueiro **tinha caído**\", a forma verbal composta pode ser substituída, sem mudança de sentido, por",
+  "alternativas": {
+   "A": "\"caíra\".",
+   "B": "\"cairia\".",
+   "C": "\"caía\".",
+   "D": "\"caísse\".",
+   "E": "\"cairá\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pretérito mais-que-perfeito simples.\n\n- **B:** Futuro do pretérito: ação **hipotética**.\n- **C:** Imperfeito: ação **habitual** ou em andamento.\n- **D:** Imperfeito do **subjuntivo**.\n- **E:** Futuro do **presente**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0037",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T31",
+  "enunciado": "Em \"Falta o caminhão que **os** recolha separadamente\" e \"**o** descarte irregular\", os termos destacados são, respectivamente,",
+  "alternativas": {
+   "A": "pronome demonstrativo e artigo definido.",
+   "B": "pronome oblíquo nos dois casos.",
+   "C": "pronome oblíquo e artigo definido.",
+   "D": "artigo definido nos dois casos.",
+   "E": "artigo definido e pronome oblíquo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O primeiro substitui \"plástico\" e \"papel\"; o segundo acompanha \"descarte\".\n\n- **A:** Antes de verbo, como objeto, é **oblíquo**.\n- **B:** O segundo acompanha **substantivo**.\n- **D:** O primeiro acompanha **verbo**: é pronome.\n- **E:** Está **invertido**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0038",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T32",
+  "enunciado": "Em \"O drone [...] viu a tempestade antes de todos, **o** que é uma vantagem, e caiu no meio dela, **o** que não é\", os termos destacados são",
+  "alternativas": {
+   "A": "preposições exigidas pelo verbo \"ser\".",
+   "B": "artigos definidos que acompanham \"que\".",
+   "C": "pronomes pessoais que substituem a palavra \"drone\".",
+   "D": "pronomes demonstrativos, equivalentes a \"isso\".",
+   "E": "interjeições de espanto."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"O que é uma vantagem\": isso é uma vantagem.\n\n- **A:** \"O\" **não** é preposição.\n- **B:** Artigo acompanha **substantivo**.\n- **C:** Retomam a **ideia** anterior, e não o drone.\n- **E:** Não expressam **emoção**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0039",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T33",
+  "enunciado": "Em \"o que o romance inteiro **calara**\", a forma verbal pode ser substituída, sem prejuízo do sentido, por",
+  "alternativas": {
+   "A": "\"tinha calado\".",
+   "B": "\"calaria\".",
+   "C": "\"estava calado\".",
+   "D": "\"calasse\".",
+   "E": "\"calará\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mais-que-perfeito composto, equivalente ao simples.\n\n- **B:** Futuro do **pretérito**.\n- **C:** Indica **estado**, e não a ação concluída antes.\n- **D:** Imperfeito do **subjuntivo**.\n- **E:** Futuro do **presente**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0040",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T34",
+  "enunciado": "Em \"**Este último**, quando se distrai, descobre tarde demais\", a expressão destacada refere-se",
+  "alternativas": {
+   "A": "ao navio.",
+   "B": "ao banhista.",
+   "C": "ao pescador.",
+   "D": "ao mar.",
+   "E": "ao leitor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Último citado em \"o pescador, o navio [...] e o banhista\".\n\n- **A:** Navio não se **distrai**.\n- **C:** Foi o **primeiro** citado.\n- **D:** Não está na **enumeração**.\n- **E:** O texto não o **inclui** na lista.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

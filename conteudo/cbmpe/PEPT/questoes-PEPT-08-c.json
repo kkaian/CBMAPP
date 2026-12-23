@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-08-0023",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T17",
+  "enunciado": "O trecho \"chegou **à esquina** um supermercado\" foi reescrito. Assinale a alternativa em que o emprego do acento grave está correto.",
+  "alternativas": {
+   "A": "Chegou à um bairro pobre um supermercado.",
+   "B": "Chegou à esta esquina um supermercado.",
+   "C": "Chegou à Olinda um supermercado.",
+   "D": "Chegou à rua principal um supermercado.",
+   "E": "Chegou à cidades pequenas um supermercado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Chegar **a** + **a** rua principal.\n\n- **A:** Não há crase antes de \"**um**\".\n- **B:** \"**Esta**\" não admite artigo.\n- **C:** \"**Olinda**\" não admite artigo: \"venho de Olinda\".\n- **E:** \"A\" no singular antes de **plural**: só preposição.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0024",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T18",
+  "enunciado": "Em \"o que levou pesquisadores a relacioná-lo **à empatia**\", a crase resulta da união do artigo com a preposição exigida por",
+  "alternativas": {
+   "A": "\"relacionar\".",
+   "B": "\"frequente\".",
+   "C": "\"levou\".",
+   "D": "\"contágio\".",
+   "E": "\"pesquisadores\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Relacionar algo **a** alguma coisa.\n\n- **B:** Pertence a outra **oração**.\n- **C:** \"Levou\" rege o \"**a**\" de \"a relacioná-lo\", sem crase.\n- **D:** O termo é retomado por \"**-lo**\", mas não rege a preposição.\n- **E:** O substantivo não rege esse **termo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0025",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T19",
+  "enunciado": "Em \"**À prefeitura**, a quem enviaremos uma cópia desta carta, **solicitamos** a pintura da faixa\", o acento grave se justifica porque",
+  "alternativas": {
+   "A": "\"prefeitura\" é um nome próprio.",
+   "B": "quem solicita solicita algo \"a\" alguém.",
+   "C": "a expressão inicia o período.",
+   "D": "a expressão é uma locução adverbial de modo.",
+   "E": "a expressão indica lugar onde."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Solicitamos a pintura **a** + **a** prefeitura; o termo só foi deslocado.\n\n- **A:** Aqui é substantivo **comum**.\n- **C:** A **posição** não determina a crase.\n- **D:** É **objeto indireto**.\n- **E:** Indica o **destinatário** do pedido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0026",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T20",
+  "enunciado": "Em \"Cada família dedica **à horta**, no mínimo, três horas por semana\", a crase desapareceria se \"a horta\" fosse trocada por",
+  "alternativas": {
+   "A": "\"a plantação\".",
+   "B": "\"a limpeza\".",
+   "C": "\"a colheita\".",
+   "D": "\"a lavoura\".",
+   "E": "\"o plantio\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Dedica **ao** plantio: sem artigo feminino, não há crase.\n\n- **A:** Dedica **à** plantação.\n- **B:** Dedica **à** limpeza.\n- **C:** Dedica **à** colheita.\n- **D:** Dedica **à** lavoura.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0027",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T21",
+  "enunciado": "Em \"na escola, no trabalho, **à mesa**\", a expressão destacada recebe acento grave por ser locução adverbial feminina. Isso também ocorre em:",
+  "alternativas": {
+   "A": "Assistiu à palestra.",
+   "B": "Referiu-se à equipe.",
+   "C": "Falou às claras com a equipe.",
+   "D": "É favorável à dúvida.",
+   "E": "Entregou o laudo à médica do setor."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Às claras\" é locução adverbial de modo.\n\n- **A:** Vem da **regência** de \"assistir\".\n- **B:** A crase vem da **regência** de \"referir-se\".\n- **D:** Vem da **regência** nominal de \"favorável\".\n- **E:** Vem da **regência** de \"entregar\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0028",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T22",
+  "enunciado": "Em \"parou **à porta** da cabine\", se \"porta\" fosse trocada por outra palavra, o acento grave **não** seria usado em:",
+  "alternativas": {
+   "A": "parou à frente da cabine.",
+   "B": "parou à direita da cabine.",
+   "C": "parou a poucos metros da cabine.",
+   "D": "parou à entrada da antiga cabine.",
+   "E": "parou à beira da escada."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Metros\" é masculino, e o \"a\" indica distância indeterminada.\n\n- **A:** **Locução** feminina.\n- **B:** **Locução** feminina.\n- **D:** Substantivo feminino com **artigo**.\n- **E:** **Locução** feminina.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0029",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T23",
+  "enunciado": "Na frase \"cada qual com uma etiqueta escrita **à mão**\", a expressão destacada é locução adverbial feminina. Assinale a alternativa em que o acento grave também está correto.",
+  "alternativas": {
+   "A": "As garrafas foram enchidas gota à gota.",
+   "B": "Os visitantes foram recebidos à porta.",
+   "C": "As sementes foram levadas à pé.",
+   "D": "O agricultor respondeu à todos.",
+   "E": "Ele começou à separar os grãos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Locução adverbial de lugar com substantivo feminino.\n\n- **A:** Palavras **repetidas** não levam crase.\n- **C:** \"**Pé**\" é masculino.\n- **D:** \"**Todos**\" é pronome masculino: não há artigo \"a\".\n- **E:** Não há crase antes de **verbo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0030",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T24",
+  "enunciado": "Em \"que se mantém **à custa do** meu esquecimento\", o acento grave ocorre porque se trata de locução com núcleo feminino. O mesmo acontece em:",
+  "alternativas": {
+   "A": "Vivia à procura de seu guarda-chuva.",
+   "B": "Ligou à cobrar para o senhor.",
+   "C": "Ficou à esperar a chuva passar.",
+   "D": "Entregou-o à ela pela manhã.",
+   "E": "Voltou à consultório do dentista na sexta."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"À procura de\": locução prepositiva feminina.\n\n- **B:** Não há crase antes de **verbo**.\n- **C:** Não há crase antes de **verbo**.\n- **D:** Não há crase antes de \"**ela**\".\n- **E:** \"Consultório\" é **masculino**: \"ao\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0031",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T25",
+  "enunciado": "Em \"se houver uma saída **às suas costas**\", o acento grave se mantém se a expressão for trocada por",
+  "alternativas": {
+   "A": "\"a poucos metros\".",
+   "B": "\"a cada lado\".",
+   "C": "\"a seu lado\".",
+   "D": "\"à sua direita\".",
+   "E": "\"a dois passos\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Locução com núcleo feminino.\n\n- **A:** Substantivo **masculino** e \"a\" sem artigo.\n- **B:** Não há crase antes de \"**cada**\".\n- **C:** \"Lado\" é **masculino**.\n- **E:** \"Passos\" é **masculino**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0032",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T26",
+  "enunciado": "Preencha as lacunas e assinale a alternativa correta.\n\n\"O leitor voltou _____ tarefa, mas, _____ cada aviso, perdia o fio. Só _____ noite conseguiu terminar.\"",
+  "alternativas": {
+   "A": "a / à / à",
+   "B": "à / a / a",
+   "C": "à / à / a",
+   "D": "a / a / à",
+   "E": "à / a / à"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Voltar **a** + **a** tarefa; sem crase antes de \"cada\"; \"à noite\" é locução feminina.\n\n- **A:** \"Voltou à tarefa\" tem **crase**, e \"a cada\" não tem.\n- **B:** \"**À noite**\" leva acento grave.\n- **C:** Não há crase antes de \"**cada**\"; \"à noite\" tem.\n- **D:** \"Voltou **à** tarefa\" leva acento grave.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0033",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T27",
+  "enunciado": "Em \"ele é atrofiado e não serve **para a defesa**\", se \"serve para\" fosse trocado por \"é útil a\", o trecho ficaria:",
+  "alternativas": {
+   "A": "não é útil à seu ninho.",
+   "B": "não é útil à defesa.",
+   "C": "não é útil a defesa.",
+   "D": "não é útil à qualquer defesa.",
+   "E": "não é útil à defender-se."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Útil **a** + **a** defesa.\n\n- **A:** \"Ninho\" é **masculino**.\n- **C:** Falta o acento da **fusão**.\n- **D:** Não há crase antes de \"**qualquer**\".\n- **E:** Não há crase antes de **verbo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0034",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T28",
+  "enunciado": "Em \"**Ao meio-dia**, sozinho na calçada\" e \"Assomou **à janela**\", o acento grave só ocorre no segundo caso porque",
+  "alternativas": {
+   "A": "\"meio-dia\" tem hífen.",
+   "B": "\"assomou\" está no passado.",
+   "C": "\"janela\" está no fim da frase.",
+   "D": "\"meio-dia\" indica tempo, e \"janela\" indica lugar.",
+   "E": "\"meio-dia\" é masculino, e \"janela\" é feminino."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** a + o = ao; a + a = à.\n\n- **A:** O **hífen** não interfere.\n- **B:** O **tempo** verbal não interfere.\n- **C:** A **posição** não determina a crase.\n- **D:** Expressões de tempo também podem ter crase: \"**às** duas horas\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0035",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T29",
+  "enunciado": "Em \"levar um parente **à consulta**\", o acento grave permanece se \"consulta\" for trocada por",
+  "alternativas": {
+   "A": "\"clínica\".",
+   "B": "\"uma consulta\".",
+   "C": "\"consultório\".",
+   "D": "\"hospital\".",
+   "E": "\"consultas\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Levar à clínica: substantivo feminino com artigo.\n\n- **B:** Não há crase antes de \"**uma**\".\n- **C:** **Masculino**: \"ao consultório\".\n- **D:** **Masculino**: \"ao hospital\".\n- **E:** Com \"a\" no singular antes de **plural**, não há crase.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0036",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T30",
+  "enunciado": "Em \"junto do título de eleitor e de uma concha\", se \"junto de\" fosse trocado por \"junto a\", a continuação correta seria:",
+  "alternativas": {
+   "A": "junto à título de eleitor.",
+   "B": "junto à documentos antigos.",
+   "C": "junto à carteira de pescador.",
+   "D": "junto à uma concha.",
+   "E": "junto à ele."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Junto **a** + **a** carteira.\n\n- **A:** \"Título\" é **masculino**.\n- **B:** \"Documentos\" é **masculino** e plural.\n- **D:** Não há crase antes de \"**uma**\".\n- **E:** Não há crase antes de pronome **pessoal**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0037",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T31",
+  "enunciado": "Em \"cooperativas de catadores, **a quem a cidade deve** muito\", o \"a\" não leva acento grave porque",
+  "alternativas": {
+   "A": "a expressão vem depois de vírgula.",
+   "B": "\"cidade\" é o sujeito da oração.",
+   "C": "\"catadores\" é masculino, o que sempre impede a crase.",
+   "D": "antes de \"quem\" não há artigo.",
+   "E": "o verbo \"dever\" não pede preposição."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Deve **a** quem\": só existe a preposição.\n\n- **A:** A pontuação **não** interfere.\n- **B:** O sujeito **não** interfere no caso.\n- **C:** O \"a\" está diante de \"**quem**\", que não admite artigo.\n- **E:** Dever algo **a** alguém: pede.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0038",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T32",
+  "enunciado": "A expressão \"Ao anoitecer\" foi trocada por outras. Assinale a alternativa em que o emprego do acento grave está correto.",
+  "alternativas": {
+   "A": "À certa hora, ouviu passos.",
+   "B": "Às seis horas, ouviu passos.",
+   "C": "De seis à sete horas, ouviu passos.",
+   "D": "À alguns metros dali, ouviu passos.",
+   "E": "À partir das seis, ouviu passos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Hora determinada leva crase.\n\n- **A:** Antes de \"**certa**\", sem artigo, não há crase.\n- **C:** \"De... a\" sem artigo: **a sete** horas.\n- **D:** \"**Alguns**\" é masculino e plural: não há artigo \"a\".\n- **E:** Não há crase antes de **verbo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0039",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T33",
+  "enunciado": "Em \"Recomenda-se a leitura **a quem gosta** de histórias de família\", se \"quem gosta\" fosse trocado por \"as pessoas que gostam\", o trecho seria:",
+  "alternativas": {
+   "A": "às pessoas que gostam",
+   "B": "há as pessoas que gostam",
+   "C": "à as pessoas que gostam",
+   "D": "à pessoas que gostam",
+   "E": "as pessoas que gostam"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Recomendar algo **a** + **as** pessoas.\n\n- **B:** \"**Há**\" é forma do verbo \"haver\".\n- **C:** A fusão se escreve \"**às**\".\n- **D:** \"A\" no singular antes de **plural** não leva crase.\n- **E:** Falta a preposição do verbo \"**recomendar**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0040",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T34",
+  "enunciado": "No último período, \"a que horas ele fala\", o \"a\" não leva acento grave. Em qual alternativa o acento grave deve ser usado?",
+  "alternativas": {
+   "A": "O mar fala daqui a três horas.",
+   "B": "O mar fala a cada seis horas.",
+   "C": "O mar fala a qualquer hora.",
+   "D": "O mar fala a partir das três.",
+   "E": "O mar fala as três da tarde."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Hora determinada: \"**às** três da tarde\".\n\n- **A:** Tempo futuro: só **preposição**.\n- **B:** Não há crase antes de \"**cada**\".\n- **C:** Não há crase antes de \"**qualquer**\".\n- **D:** Não há crase antes de **verbo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

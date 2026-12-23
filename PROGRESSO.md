@@ -747,6 +747,11 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Português do CBMPE fechado na meta: 720 questões, 40 em cada um dos 18 tópicos** (CBMPE: 2.124). O usuário aprovou o lote anterior e pediu para chegar aos 40.
+  - **Lote c:** 324 questões em 18 textos inéditos (T17 a T34), uma por tópico em cada texto: crônica, conto, fábula, carta aberta, notícia, reportagem, entrevista, editorial, resenha, artigo, instrução e divulgação científica. Arquivos `questoes-PEPT-NN-c.json` e `grupos-c.json`.
+  - **Equilíbrio do lote:** 82 fáceis, 146 médias, 96 difíceis; 62 a 67 gabaritos por letra; a certa é a alternativa mais longa em 57 de 324.
+  - **Testado em largura de celular:** os 18 tópicos abrem 40 itens; completo em "só difíceis" e "equilibrado"; 330 questões diferentes de Português conferidas na tela. **Não testado:** conta real.
+  - **Próxima:** povoar Matemática ou Constitucional (10 questões cada na prova), no mesmo padrão. `cobraMetas` do CBMPE segue desligado: só Português está na meta.
 - **23/12** — **Simulado por nível e 1º povoamento de Português do CBMPE.** Português foi de 216 para **396 questões** (22 por tópico; meta 40) e o CBMPE, de 1.620 para **1.800**.
   - **Nível das questões** (`lib/nivel.ts`, tela Simulados): Livre, Leve 50/40/10, Equilibrado 20/50/30, Puxado 0/40/60, Só difíceis e "Montar", de 10 em 10. Vale para completo, mini, pontos fracos e mini por matérias, nos dois concursos. Fica salvo no aparelho. Se faltar questão do nível, o simulado encolhe em vez de trocar de nível. O resultado mostra "Acerto por nível".
   - **Texto-base recolhível** (`TextoBase.tsx`): abre sozinho no começo do bloco e quando o enunciado fala do texto.

@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-12-0023",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T17",
+  "enunciado": "As vírgulas em \"dois quilos de feijão para Dona Zuleide, um sabão para a casa do sapateiro, três velas para quem tivera a luz cortada\" foram usadas para",
+  "alternativas": {
+   "A": "isolar um vocativo.",
+   "B": "separar os itens de uma enumeração.",
+   "C": "isolar uma oração intercalada.",
+   "D": "separar o sujeito do predicado.",
+   "E": "marcar a omissão de um verbo entre sujeito e objeto."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São as compras anotadas no caderno.\n\n- **A:** Ninguém é **chamado** no trecho.\n- **C:** Os itens são termos da **mesma função**.\n- **D:** Esse uso seria **incorreto**.\n- **E:** Trata-se de uma **lista** de compras.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0024",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T18",
+  "enunciado": "As aspas em \"só passam a “**pegar**” o bocejo dos outros\" indicam que a palavra foi usada",
+  "alternativas": {
+   "A": "como citação da fala de um pesquisador.",
+   "B": "como título de um estudo científico.",
+   "C": "em sentido figurado e informal.",
+   "D": "por ser de origem estrangeira.",
+   "E": "por estar escrita de forma errada."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Pegar\" lembra a ideia de pegar uma doença, aplicada ao bocejo.\n\n- **A:** Não há **autor** da fala.\n- **B:** Não se cita **título**.\n- **D:** É palavra do **português**.\n- **E:** A grafia está **correta**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0025",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T19",
+  "enunciado": "Em \"a mensagem espera; a criança que atravessa, não\", a vírgula antes de \"não\" marca",
+  "alternativas": {
+   "A": "o isolamento de um aposto.",
+   "B": "o início de uma oração adversativa.",
+   "C": "o isolamento de um vocativo.",
+   "D": "a separação obrigatória entre sujeito e verbo.",
+   "E": "a omissão do verbo \"espera\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A criança que atravessa não [espera]: vírgula de elipse.\n\n- **A:** \"Não\" não **explica** termo.\n- **B:** Não há **conjunção** nem novo verbo expresso.\n- **C:** Ninguém é **chamado**.\n- **D:** Essa separação é **proibida**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0026",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T20",
+  "enunciado": "Em \"Segundo a aposentada Lindalva Reis, **de 71 anos**, a ideia nasceu do cansaço\", a retirada apenas da segunda vírgula destacada, depois de \"anos\",",
+  "alternativas": {
+   "A": "deixaria incorreto o isolamento do termo.",
+   "B": "mudaria a idade da entrevistada.",
+   "C": "transformaria \"a ideia\" em vocativo.",
+   "D": "manteria a frase correta, pois a vírgula é opcional ali.",
+   "E": "obrigaria o uso de ponto e vírgula."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O termo ficaria aberto: intercalado se isola com **duas** vírgulas ou nenhuma.\n\n- **B:** A pontuação não altera o **dado**.\n- **C:** \"A ideia\" continuaria **sujeito**.\n- **D:** Isoladamente, ela **não** é opcional.\n- **E:** O termo se isola com **vírgulas**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0027",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T21",
+  "enunciado": "O ponto e vírgula em \"a dúvida não paralisa; ela protege\" poderia ser substituído, sem prejuízo do sentido, por",
+  "alternativas": {
+   "A": "vírgula seguida de \"se\".",
+   "B": "vírgula seguida de \"porque\".",
+   "C": "nenhum sinal, unindo as orações.",
+   "D": "vírgula seguida de \"mas\".",
+   "E": "dois-pontos seguidos de \"embora\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Há contraste: não paralisa, mas protege.\n\n- **A:** A relação não é de **condição**.\n- **B:** A relação não é de **causa**.\n- **C:** As orações ficariam **coladas**, sem separação.\n- **E:** \"Embora\" exigiria **subjuntivo** e mudaria a relação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0028",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T22",
+  "enunciado": "Na fala \"— Desça <b>— disse ela. —</b> Eu cuido da máquina\", os travessões do meio foram usados para",
+  "alternativas": {
+   "A": "destacar uma palavra estrangeira.",
+   "B": "marcar a troca da personagem que está falando.",
+   "C": "isolar a intervenção do narrador na fala.",
+   "D": "substituir o ponto de interrogação.",
+   "E": "indicar dúvida da personagem."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O trecho \"disse ela\" não pertence à fala de Odete.\n\n- **A:** Não há **estrangeirismo**.\n- **B:** As duas partes são da **mesma** personagem.\n- **D:** A frase é uma **ordem**.\n- **E:** Ela fala com **firmeza**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0029",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T23",
+  "enunciado": "Em \"Os jovens vão embora, e com eles se perde parte do conhecimento que não cabe em etiquetas<b>:</b> a lua certa, o cheiro da terra pronta, o sinal da formiga\", os dois-pontos introduzem",
+  "alternativas": {
+   "A": "a fala de Severino, reproduzida em discurso direto.",
+   "B": "uma enumeração que exemplifica o conhecimento.",
+   "C": "a consequência da saída dos jovens.",
+   "D": "uma ideia contrária à anterior.",
+   "E": "uma ressalva do repórter."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os três itens detalham aquilo que \"não cabe em etiquetas\".\n\n- **A:** Não há **aspas** nem verbo de dizer.\n- **C:** Os itens são **exemplos** de saber.\n- **D:** Não há **oposição**.\n- **E:** Não há **ressalva**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0030",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T24",
+  "enunciado": "Em \"Daí a mão<b>,</b> que não é boba<b>,</b> o encosta discretamente numa parede\", as vírgulas isolam",
+  "alternativas": {
+   "A": "um vocativo.",
+   "B": "uma oração adjetiva restritiva.",
+   "C": "um adjunto adverbial de tempo.",
+   "D": "uma oração adjetiva explicativa.",
+   "E": "uma oração coordenada."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Acrescenta um comentário sobre \"a mão\".\n\n- **A:** Ninguém é **chamado**.\n- **B:** A restritiva **não** vem entre vírgulas.\n- **C:** Não indica **tempo**.\n- **E:** O \"que\" é **relativo** e retoma \"mão\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0031",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T25",
+  "enunciado": "Em \"**Sentiu cheiro de gás?** Feche o registro\", o ponto de interrogação introduz",
+  "alternativas": {
+   "A": "a fala de um morador citado no texto.",
+   "B": "um pedido de desculpas.",
+   "C": "uma dúvida real, que o leitor deve responder ao autor.",
+   "D": "uma crítica irônica ao leitor.",
+   "E": "uma situação hipotética, seguida de orientação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Equivale a \"Se sentir cheiro de gás, feche o registro\".\n\n- **A:** Não há **personagem**.\n- **B:** Não há essa **ideia**.\n- **C:** Não se espera **resposta**.\n- **D:** Não há **ironia**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0032",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T26",
+  "enunciado": "As vírgulas em \"Você olha, responde, devolve o aparelho à mesa\" separam",
+  "alternativas": {
+   "A": "orações coordenadas em sequência.",
+   "B": "termos deslocados de lugar.",
+   "C": "o sujeito do predicado.",
+   "D": "vocativos dirigidos ao leitor do texto.",
+   "E": "apostos de \"aparelho\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** São três ações sucessivas, sem conjunção entre elas.\n\n- **B:** As orações estão na ordem **direta**.\n- **C:** Essa separação seria **incorreta**.\n- **D:** \"Você\" é **sujeito**, e não há chamamento.\n- **E:** As vírgulas separam **verbos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0033",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T27",
+  "enunciado": "Em \"O maior serviço prestado por esses insetos<b>, todavia,</b> não cabe em potes\", as vírgulas são obrigatórias porque a conjunção",
+  "alternativas": {
+   "A": "está intercalada.",
+   "B": "está no início da frase.",
+   "C": "foi repetida no período.",
+   "D": "indica causa.",
+   "E": "liga dois substantivos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Deslocada para entre o sujeito e o verbo, a conjunção adversativa fica entre vírgulas.\n\n- **B:** Está no **meio**.\n- **C:** Aparece uma só **vez**.\n- **D:** Indica **oposição**.\n- **E:** Liga **ideias** de períodos diferentes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0034",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T28",
+  "enunciado": "Em \"a justiça, para nós, era isto<b>:</b> cada um subir a sua vez\", os dois-pontos",
+  "alternativas": {
+   "A": "marcam uma pausa sem função.",
+   "B": "separam sujeito e verbo.",
+   "C": "indicam a fala de uma personagem.",
+   "D": "substituem uma conjunção de tempo.",
+   "E": "introduzem a explicação de \"isto\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O pronome anuncia o que virá depois.\n\n- **A:** Eles **anunciam** um esclarecimento.\n- **B:** O sujeito é \"**a justiça**\", já separado antes.\n- **C:** Não há **discurso direto**.\n- **D:** Não há relação de **tempo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0035",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T29",
+  "enunciado": "Em \"Sinalizei: “Ele contou uma piada intraduzível; por favor, riam”\", as aspas e os dois-pontos indicam",
+  "alternativas": {
+   "A": "discurso indireto.",
+   "B": "discurso direto.",
+   "C": "citação de um livro.",
+   "D": "enumeração de itens.",
+   "E": "palavra usada em sentido irônico."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Reproduz-se a mensagem tal como foi sinalizada.\n\n- **A:** No indireto: \"Sinalizei **que** ele contara uma piada\".\n- **C:** A frase é da própria **intérprete**.\n- **D:** Não há **lista**.\n- **E:** As aspas delimitam uma **fala**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0036",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T30",
+  "enunciado": "Em \"ele apontou três coisas: a torre da igreja, o coqueiro torto e o morro que parecia um boi deitado\", **não** há vírgula depois de \"torto\" porque",
+  "alternativas": {
+   "A": "os itens são sinônimos entre si.",
+   "B": "o último item é um vocativo.",
+   "C": "a vírgula nunca aparece antes de \"e\".",
+   "D": "a conjunção \"e\" liga o último item da enumeração.",
+   "E": "o autor cometeu um erro de pontuação ao enumerar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Antes do último item, \"e\" substitui a vírgula.\n\n- **A:** São três coisas **diferentes**.\n- **B:** É item da **lista**.\n- **C:** Ela **pode** aparecer, como entre orações de sujeitos diferentes.\n- **E:** A pontuação está **correta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0037",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T31",
+  "enunciado": "As aspas na palavra \"Fora\", em \"“Fora” é sempre o quintal de alguém\", foram usadas para",
+  "alternativas": {
+   "A": "corrigir a grafia usada por outras pessoas.",
+   "B": "marcar a fala de um morador.",
+   "C": "destacar o termo que está sendo discutido.",
+   "D": "indicar o nome de um bairro.",
+   "E": "indicar palavra estrangeira."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O autor comenta o sentido da própria palavra.\n\n- **A:** A grafia está **correta**.\n- **B:** Não há **fala** reproduzida.\n- **D:** Não é nome **próprio**.\n- **E:** É palavra do **português**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0038",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T32",
+  "enunciado": "Em \"O jumento atravessou a água, abocanhou-o com cuidado e o pôs sobre a cangalha\", a vírgula separa",
+  "alternativas": {
+   "A": "orações coordenadas com o mesmo sujeito.",
+   "B": "o sujeito do verbo.",
+   "C": "um vocativo.",
+   "D": "um aposto de \"água\".",
+   "E": "um adjunto adverbial de lugar deslocado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Três ações do jumento, em sequência.\n\n- **B:** Essa vírgula seria **incorreta**.\n- **C:** Ninguém é **chamado**.\n- **D:** \"Abocanhou\" é **verbo** de nova oração.\n- **E:** Não há **deslocamento**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0039",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T33",
+  "enunciado": "Os parênteses em \"Cada capítulo parte de um deles (um dedal, uma chave sem porta, um rádio que só pega chuva)\" foram usados para",
+  "alternativas": {
+   "A": "citar o título de outra obra.",
+   "B": "marcar o que deve ser retirado do texto.",
+   "C": "inserir exemplos na frase.",
+   "D": "indicar a fala de um personagem.",
+   "E": "corrigir uma informação errada."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Os itens ilustram os objetos citados.\n\n- **A:** Não há **título**.\n- **B:** Os exemplos **enriquecem** a frase.\n- **D:** Não há **fala**.\n- **E:** Não há **correção**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0040",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T34",
+  "enunciado": "Em \"O responsável por essa transformação está a cerca de 384 mil quilômetros dali<b>:</b> a Lua\", os dois-pontos",
+  "alternativas": {
+   "A": "indicam a fala de um cientista.",
+   "B": "criam expectativa e revelam a resposta.",
+   "C": "separam o verbo \"estar\" do seu objeto direto.",
+   "D": "introduzem uma lista de astros.",
+   "E": "mostram uma oposição de ideias."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O nome do \"responsável\" só aparece no fim.\n\n- **A:** Não há **citação**.\n- **C:** \"Estar\" **não** pede objeto direto.\n- **D:** Há um só **item**.\n- **E:** Há **esclarecimento**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

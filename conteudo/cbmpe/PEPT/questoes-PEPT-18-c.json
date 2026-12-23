@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-18-0023",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T17",
+  "enunciado": "A forma \"seu\", em \"seu Biu\", e o apelido \"Biu\", comum em Pernambuco para quem se chama Severino, dão ao texto",
+  "alternativas": {
+   "A": "desrespeito, pois o apelido diminui a personagem.",
+   "B": "formalidade, própria de documentos oficiais.",
+   "C": "tom arcaico, já incompreensível no português atual.",
+   "D": "proximidade com a fala e com a cultura local.",
+   "E": "caráter técnico, ligado à contabilidade."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Tratamento e apelido situam a história em um ambiente familiar ao leitor da região.\n\n- **A:** O tratamento é **afetuoso**.\n- **B:** Um documento traria \"**senhor Severino**\".\n- **C:** As formas são **correntes**.\n- **E:** Não são termos **especializados**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0024",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T18",
+  "enunciado": "O texto usa palavras como \"ventoinha\", \"barriga\" e \"esfriando a cabeça\". Em um artigo de divulgação científica, essa escolha",
+  "alternativas": {
+   "A": "caracteriza gíria usada somente por jovens.",
+   "B": "mostra que o autor desconhece os termos técnicos da área.",
+   "C": "torna o texto inadequado para ser publicado.",
+   "D": "restringe a leitura a médicos e biólogos.",
+   "E": "facilita o entendimento do leitor não especialista."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Vocabulário simples e comparações do cotidiano aproximam ciência e público.\n\n- **A:** São palavras de uso **geral**.\n- **B:** A escolha é **adequada** ao público.\n- **C:** O registro é típico da **divulgação** científica.\n- **D:** O efeito é o **contrário**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0025",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T19",
+  "enunciado": "A carta combina marcas de formalidade, como \"Prezados motoristas\" e \"Atenciosamente\", com frases leves, como \"O estojo dela, não\". Essa combinação",
+  "alternativas": {
+   "A": "é adequada, pois une respeito e a voz das crianças.",
+   "B": "é inadequada, pois cartas não admitem humor.",
+   "C": "mostra que o texto foi escrito, na verdade, por um advogado.",
+   "D": "revela desconhecimento das saudações formais.",
+   "E": "torna o texto exclusivamente informal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O gênero pede tratamento cortês, e o tom leve revela quem escreve.\n\n- **B:** Não há essa **proibição**.\n- **C:** Quem assina é a **turma do 5º ano**.\n- **D:** Elas foram usadas **corretamente**.\n- **E:** Há também marcas de **formalidade**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0026",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T20",
+  "enunciado": "A palavra \"macaxeira\", usada no texto, recebe em outras regiões do Brasil os nomes de \"aipim\" e \"mandioca\". Trata-se de variação",
+  "alternativas": {
+   "A": "de idade.",
+   "B": "regional.",
+   "C": "histórica.",
+   "D": "profissional.",
+   "E": "de gravidade, entre certo e errado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O nome muda conforme o lugar.\n\n- **A:** Não separa **jovens** e idosos.\n- **C:** As três formas são usadas **hoje**.\n- **D:** Não é **jargão**.\n- **E:** Nenhuma das formas é **erro**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0027",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T21",
+  "enunciado": "O nível de linguagem predominante no texto é",
+  "alternativas": {
+   "A": "arcaico, com palavras fora de uso.",
+   "B": "informal, com gírias e abreviações.",
+   "C": "formal, mas acessível, próprio de artigo de jornal.",
+   "D": "técnico, com termos exclusivos da medicina.",
+   "E": "regional, com expressões típicas do sertão nordestino."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Segue a norma-padrão e usa vocabulário claro.\n\n- **A:** O vocabulário é **atual**.\n- **B:** Não há **gírias** nem abreviações.\n- **D:** Os exemplos são **gerais**.\n- **E:** Não há marcas de **região**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0028",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T22",
+  "enunciado": "A frase \"Faz trinta anos que olho **você** mexer\" segue o uso falado do português brasileiro. Na escrita formal mais rigorosa, a forma seria",
+  "alternativas": {
+   "A": "Faz trinta anos que o olho mexer.",
+   "B": "Faz trinta anos que olho-o mexer.",
+   "C": "Faz trinta anos que lhe olho mexer.",
+   "D": "Fazem trinta anos que o olho mexer.",
+   "E": "Faz trinta anos que olho ele mexer."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O pronome oblíquo \"o\" assume o lugar de objeto do verbo \"olhar\".\n\n- **B:** \"**Que**\" exige próclise.\n- **C:** \"Olhar\", aqui, pede objeto **direto**.\n- **D:** \"Fazer\", com tempo, fica no **singular**.\n- **E:** \"Ele\" como objeto também é uso **coloquial**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0029",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T23",
+  "enunciado": "O termo \"inverno\", usado no sertão para indicar a estação das chuvas, e não necessariamente a mais fria do ano, exemplifica a variação",
+  "alternativas": {
+   "A": "estrangeira, por vir de outro idioma.",
+   "B": "de grafia, por ter duas formas escritas.",
+   "C": "de registro, por ser termo jurídico.",
+   "D": "regional, no sentido da palavra.",
+   "E": "histórica, por ter caído em desuso."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A mesma palavra ganha outro significado conforme a região.\n\n- **A:** É palavra do **português**.\n- **B:** Há uma só **grafia**.\n- **C:** Não pertence a essa **área**.\n- **E:** O uso é **atual**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0030",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T24",
+  "enunciado": "A frase \"Daí a mão, **que não é boba**\" retoma um jeito popular de dizer que alguém é esperto. Seu uso confere ao texto um tom",
+  "alternativas": {
+   "A": "solene.",
+   "B": "coloquial e bem-humorado.",
+   "C": "arcaico.",
+   "D": "ofensivo, próprio de discussão.",
+   "E": "técnico."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É típico da crônica conversar com o leitor.\n\n- **A:** O tom é de **brincadeira**.\n- **C:** A expressão é **atual**.\n- **D:** Não há **insulto**.\n- **E:** Não há termo **especializado**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0031",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T25",
+  "enunciado": "O texto usa frases curtas, verbos no imperativo e palavras comuns. Essa escolha de linguagem se deve",
+  "alternativas": {
+   "A": "ao uso de linguagem regional.",
+   "B": "ao desconhecimento das regras da norma-padrão pelo autor.",
+   "C": "à necessidade de ser entendido rapidamente por todos.",
+   "D": "ao objetivo de emocionar o leitor.",
+   "E": "à intenção de falar apenas com especialistas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Em orientação de segurança, clareza é essencial.\n\n- **A:** Não há marcas de **região**.\n- **B:** O texto **segue** a norma.\n- **D:** O objetivo é **orientar**.\n- **E:** O público é **geral**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0032",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T26",
+  "enunciado": "O uso de \"você\" em \"Você olha, responde, devolve o aparelho à mesa\" tem o efeito de",
+  "alternativas": {
+   "A": "mostrar respeito a uma autoridade.",
+   "B": "dar ao texto linguagem jurídica.",
+   "C": "marcar uso regional do Nordeste.",
+   "D": "indicar que o texto é uma carta pessoal.",
+   "E": "aproximar o leitor da situação descrita."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O autor faz o leitor reconhecer-se na cena.\n\n- **A:** Para isso, haveria outro **tratamento**.\n- **B:** Não há marcas dessa **área**.\n- **C:** \"Você\" é usado em **quase todo** o País.\n- **D:** É um **artigo** dirigido ao público.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0033",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T27",
+  "enunciado": "O texto usa os nomes \"jataí\", \"uruçu\" e \"mandaçaia\". Sobre eles, é correto afirmar que",
+  "alternativas": {
+   "A": "são estrangeirismos ingleses recentes.",
+   "B": "são nomes científicos em latim.",
+   "C": "são termos incorretos, que devem ser evitados na escrita.",
+   "D": "são gírias usadas por jovens.",
+   "E": "são de origem indígena e integram o português do Brasil."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Muitas palavras da fauna e da flora brasileiras vieram do tupi.\n\n- **A:** São nomes **indígenas** e antigos na língua.\n- **B:** Os nomes científicos são **outros**.\n- **C:** São formas **registradas** e corretas.\n- **D:** São nomes **comuns** de espécies.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0034",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T28",
+  "enunciado": "A fala \"— Menino, bola guardada não faz gol!\" lembra um provérbio porque",
+  "alternativas": {
+   "A": "foi escrita em verso, com métrica e rima.",
+   "B": "é curta e traz um ensinamento geral.",
+   "C": "está em português antigo.",
+   "D": "cita um autor conhecido.",
+   "E": "usa linguagem científica."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Provérbios resumem uma lição em poucas palavras.\n\n- **A:** Não há **rima**.\n- **C:** A linguagem é **atual**.\n- **D:** A frase é da **avó**.\n- **E:** As palavras são **comuns**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0035",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T29",
+  "enunciado": "O exemplo de \"macaxeira\" e \"aipim\" foi usado pela entrevistada para mostrar que a Libras",
+  "alternativas": {
+   "A": "não tem sinais para alimentos.",
+   "B": "só é usada no Nordeste.",
+   "C": "também apresenta variação regional.",
+   "D": "é igual em todos os países.",
+   "E": "é apenas uma versão gestual do português."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Assim como no português, há sinais que mudam de um estado para outro.\n\n- **A:** O exemplo trata de **palavras** do português.\n- **B:** O texto fala de **estados** diferentes.\n- **D:** \"**Cada país** tem a sua língua de sinais\".\n- **E:** Ela diz que é \"**uma língua**, com gramática própria\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0036",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T30",
+  "enunciado": "A comparação \"como se examina o relógio de **um doutor**\" usa \"doutor\" no sentido popular de",
+  "alternativas": {
+   "A": "personagem de novela conhecida.",
+   "B": "pessoa doente, em tratamento.",
+   "C": "profissional que conserta relógios e outras máquinas.",
+   "D": "pessoa instruída ou de posição social elevada.",
+   "E": "pessoa que concluiu doutorado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Na fala comum, o tratamento não exige título acadêmico.\n\n- **A:** Não há essa **referência**.\n- **B:** Seria \"**paciente**\".\n- **C:** Seria \"**relojoeiro**\".\n- **E:** É o sentido **acadêmico**, mais restrito.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0037",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T31",
+  "enunciado": "Em \"Há comerciantes que pagam caro pela fachada e **nada pela lixeira**\", a linguagem do editorial é",
+  "alternativas": {
+   "A": "clara e formal, com toque de ironia.",
+   "B": "informal, com gírias de jovens.",
+   "C": "técnica, restrita a engenheiros ambientais.",
+   "D": "regional, com expressões do sertão.",
+   "E": "infantil, dirigida a crianças."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A norma-padrão convive com a crítica bem-humorada.\n\n- **B:** Não há **gírias**.\n- **C:** Não há termos **exclusivos** da área.\n- **D:** Não há marcas de **região**.\n- **E:** O texto fala a moradores e ao **poder público**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0038",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T32",
+  "enunciado": "As palavras \"lombo\", \"cangalha\" e \"açude\" ajudam a compor, na fábula, um ambiente",
+  "alternativas": {
+   "A": "rural, ligado ao sertão nordestino.",
+   "B": "hospitalar, ligado à saúde.",
+   "C": "urbano, ligado às grandes cidades.",
+   "D": "científico, ligado à tecnologia.",
+   "E": "marítimo, ligado à pesca."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O vocabulário situa a história no campo.\n\n- **B:** Não há essa **relação**.\n- **C:** Os termos são da vida no **campo**.\n- **D:** O único elemento tecnológico é o **drone**.\n- **E:** \"Açude\" é represa de água **doce**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0039",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T33",
+  "enunciado": "O nível de linguagem da resenha é adequado porque",
+  "alternativas": {
+   "A": "usa gírias para atrair os jovens.",
+   "B": "evita qualquer opinião sobre o livro.",
+   "C": "emprega termos incompreensíveis da crítica literária.",
+   "D": "combina norma-padrão e imagens que envolvem o leitor.",
+   "E": "imita a fala dos personagens."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Publicada para leitores em geral, avalia o livro com clareza e estilo.\n\n- **A:** Não há **gírias**.\n- **B:** A **avaliação** é parte do gênero.\n- **C:** O vocabulário é **acessível**.\n- **E:** Não há **falas** reproduzidas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0040",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T34",
+  "enunciado": "O texto apresenta o termo técnico \"marés de sizígia\" logo depois de explicar o fenômeno com palavras simples. Essa estratégia",
+  "alternativas": {
+   "A": "indica que o termo é uma gíria.",
+   "B": "ajuda o leitor leigo a entender o termo.",
+   "C": "mostra que o termo está errado.",
+   "D": "substitui a norma-padrão pela fala popular.",
+   "E": "afasta o leitor que não é cientista."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Primeiro a ideia, depois o nome: recurso de divulgação científica.\n\n- **A:** É termo **técnico**.\n- **C:** O termo está **correto**.\n- **D:** O texto **mantém** a norma-padrão.\n- **E:** O efeito é o **contrário**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

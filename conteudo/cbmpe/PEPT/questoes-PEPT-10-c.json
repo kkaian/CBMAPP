@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-10-0023",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T17",
+  "enunciado": "Em \"**Foi** então **que** choveu por nove dias\", as palavras destacadas formam uma expressão de realce. O mesmo ocorre em:",
+  "alternativas": {
+   "A": "Era tão atento que anotava tudo.",
+   "B": "Era ali que ele anotava tudo.",
+   "C": "Era certo que ele anotava tudo.",
+   "D": "Era ele o homem que anotava tudo.",
+   "E": "Era melhor que anotasse tudo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sem o realce: \"Ali ele anotava tudo\".\n\n- **A:** \"Que\" indica **consequência**.\n- **C:** \"Que\" é **conjunção integrante**: isso era certo.\n- **D:** \"Que\" é **pronome relativo**: retoma \"homem\".\n- **E:** \"Que\" é **conjunção integrante**: isso era melhor.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0024",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T18",
+  "enunciado": "Em \"Por muito tempo, **ensinou-se** que ele serviria para levar mais oxigênio ao sangue\", a construção com \"se\" permite ao autor",
+  "alternativas": {
+   "A": "indicar que a ação foi recíproca.",
+   "B": "indicar uma condição para o ensino.",
+   "C": "não dizer quem ensinava.",
+   "D": "expressar dúvida sobre o que era ensinado.",
+   "E": "mostrar que os professores ensinavam a si mesmos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A voz passiva sintética omite o agente: \"foi ensinado que...\".\n\n- **A:** Não há troca **mútua**.\n- **B:** O \"se\" não é **conjunção** nesse caso.\n- **D:** A dúvida vem **depois**; o \"se\" não a marca.\n- **E:** O \"se\" **não** é reflexivo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0025",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T19",
+  "enunciado": "Em \"solicitamos a pintura da faixa, **que se** apagou\", os termos destacados são, respectivamente,",
+  "alternativas": {
+   "A": "conjunção explicativa e pronome recíproco.",
+   "B": "conjunção integrante e partícula apassivadora.",
+   "C": "pronome relativo e conjunção condicional.",
+   "D": "pronome relativo e índice de indeterminação do sujeito.",
+   "E": "pronome relativo e parte integrante do verbo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Que\" retoma \"faixa\"; \"apagar-se\" é verbo pronominal: a faixa perdeu a cor.\n\n- **A:** Não há **explicação** nem troca mútua.\n- **B:** \"Que\" retoma um **nome**: é relativo.\n- **C:** O \"se\" acompanha o **verbo** e não indica condição.\n- **D:** O sujeito é \"**que**\" (a faixa).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0026",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T20",
+  "enunciado": "Considere os trechos: \"a análise do solo não encontrou contaminação **que** impedisse o plantio\" e \"a comer o **que** plantaram\". Nos dois casos, o \"que\" é pronome relativo e exerce, respectivamente, a função de",
+  "alternativas": {
+   "A": "objeto direto e sujeito.",
+   "B": "objeto direto nos dois casos.",
+   "C": "objeto indireto e sujeito.",
+   "D": "sujeito e objeto direto.",
+   "E": "sujeito nos dois casos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A contaminação impedisse o plantio; plantaram **o que** comem.\n\n- **A:** Está **invertido**.\n- **B:** No primeiro, \"que\" **pratica** a ação de impedir.\n- **C:** Não há **preposição** antes do primeiro \"que\".\n- **E:** No segundo, o sujeito é **elas** (as crianças).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0027",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T21",
+  "enunciado": "Assinale a alternativa em que o \"se\" destacado tem a mesma classificação que em \"O médico não sabe **se** o diagnóstico está certo\".",
+  "alternativas": {
+   "A": "quem nunca se pergunta **se** pode estar errado",
+   "B": "quem nunca **se** pergunta se pode estar errado",
+   "C": "**Se** duvidou, foi por prudência",
+   "D": "**Se** a conta estiver errada, a ponte cai",
+   "E": "Mas isso, como **se** vê, só reforça o argumento"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pergunta-se **isso**: conjunção integrante, como em \"não sabe se\".\n\n- **B:** É pronome **reflexivo**: pergunta a si mesmo.\n- **C:** Não introduz **complemento** de verbo; indica causa ou condição.\n- **D:** É conjunção **condicional**.\n- **E:** É partícula **apassivadora**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0028",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T22",
+  "enunciado": "Em \"Faz trinta anos **que** olho você mexer\", a frase poderia ser reescrita, com o mesmo sentido, como:",
+  "alternativas": {
+   "A": "Olho você mexer durante trinta anos seguidos, sem parar.",
+   "B": "Olharei você mexer daqui a trinta anos.",
+   "C": "Olho você mexer há trinta anos.",
+   "D": "Olho você mexer a trinta anos.",
+   "E": "Fazem trinta anos que olho você mexer."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Faz... que\" indica tempo decorrido, como \"há\".\n\n- **A:** Acrescenta uma ideia que **não** está na frase.\n- **B:** Muda para o **futuro**.\n- **D:** Tempo passado pede \"**há**\".\n- **E:** \"Fazer\", com tempo, é **impessoal**: singular.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0029",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T23",
+  "enunciado": "Em \"Aceita, todavia, o título com uma condição: **que** os alunos venham plantar\", o termo destacado é",
+  "alternativas": {
+   "A": "partícula de realce, que pode ser retirada.",
+   "B": "conjunção integrante, ligada a \"condição\".",
+   "C": "pronome relativo, que retoma \"condição\".",
+   "D": "conjunção consecutiva, que indica resultado.",
+   "E": "advérbio de intensidade, que modifica \"venham\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A oração explica \"condição\", que é **isto**: oração substantiva apositiva.\n\n- **A:** Sem ela, a frase fica **incompleta**.\n- **C:** Não se diz \"a condição **a qual** os alunos venham\".\n- **D:** Não há \"**tão**\" ou \"tanto\" antes.\n- **E:** Não indica **intensidade**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0030",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T24",
+  "enunciado": "Em \"querendo saber **se** eu vendia guarda-chuvas\", o termo destacado é",
+  "alternativas": {
+   "A": "partícula de realce.",
+   "B": "pronome reflexivo.",
+   "C": "conjunção condicional.",
+   "D": "conjunção integrante.",
+   "E": "partícula apassivadora."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Saber **isso**: introduz objeto direto oracional.\n\n- **A:** Não pode ser **retirada**.\n- **B:** Não retoma o **sujeito**.\n- **C:** Não equivale a \"**caso**\".\n- **E:** Não acompanha verbo em voz **passiva**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0031",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T25",
+  "enunciado": "Em \"Caso contrário, retire todos [...]. Nunca volte para buscar objetos: documentos **se refazem**\", o \"se\" é",
+  "alternativas": {
+   "A": "partícula apassivadora.",
+   "B": "pronome reflexivo.",
+   "C": "conjunção condicional.",
+   "D": "índice de indeterminação do sujeito.",
+   "E": "pronome recíproco."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Documentos são refeitos: verbo transitivo direto com sujeito paciente.\n\n- **B:** Os documentos não refazem a si **mesmos**.\n- **C:** Não introduz **condição**.\n- **D:** O sujeito está **expresso**, e o verbo concorda com ele.\n- **E:** Não há ação **mútua**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0032",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T26",
+  "enunciado": "Em \"**Costuma-se** chamar de multitarefa a habilidade\" e \"algo que **se** julgava extinto\", o uso do \"se\" tem em comum",
+  "alternativas": {
+   "A": "o sentido reflexivo, de agir sobre si mesmo.",
+   "B": "a ideia de condição.",
+   "C": "a ideia de ação recíproca entre pessoas.",
+   "D": "a função de sujeito dos verbos.",
+   "E": "o fato de não dizer quem pratica a ação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Quem costuma chamar? Quem julgava? O agente fica em aberto.\n\n- **A:** Ninguém age sobre **si**.\n- **B:** Não são **conjunções**.\n- **C:** Não há troca **mútua**.\n- **D:** O \"se\" **não** é sujeito.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0033",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T27",
+  "enunciado": "Em \"O mel **que** produzem é mais líquido\" e \"Exige apenas **que** nos lembremos\", os termos destacados são, respectivamente,",
+  "alternativas": {
+   "A": "conjunção integrante nos dois casos.",
+   "B": "conjunção integrante e pronome relativo.",
+   "C": "pronome relativo nos dois casos.",
+   "D": "partícula de realce nos dois casos.",
+   "E": "pronome relativo e conjunção integrante."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O primeiro retoma \"mel\"; o segundo introduz o complemento de \"exige\".\n\n- **A:** O primeiro **retoma** \"mel\".\n- **B:** Está **invertido**.\n- **C:** No segundo, não há **antecedente**.\n- **D:** Nenhum pode ser **retirado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0034",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T28",
+  "enunciado": "Em \"**Foi** minha avó **quem** resolveu o impasse\", a frase foi reescrita com \"que\". Assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Foi minha avó que resolveu o impasse.",
+   "B": "Foram minha avó que resolveu o impasse.",
+   "C": "Foi minha avó cuja resolveu o impasse.",
+   "D": "Foi minha avó de que resolveu o impasse.",
+   "E": "Foi minha avó que resolveram o impasse."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Com \"que\", o verbo concorda com o antecedente \"avó\".\n\n- **B:** \"Avó\" pede \"**foi**\".\n- **C:** \"**Cuja**\" indica posse e exige substantivo depois.\n- **D:** Não há verbo que peça \"**de**\".\n- **E:** O antecedente é **singular**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0035",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T29",
+  "enunciado": "Em \"contou uma piada **que** dependia de um trocadilho\" e \"Falta **que** a presença do intérprete deixe de ser favor\", os termos destacados introduzem, respectivamente, oração",
+  "alternativas": {
+   "A": "adverbial causal e adjetiva.",
+   "B": "adjetiva e substantiva objetiva direta.",
+   "C": "substantiva subjetiva e adjetiva.",
+   "D": "adjetiva e substantiva subjetiva.",
+   "E": "substantiva objetiva direta e adverbial final."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Que\" retoma \"piada\"; no segundo caso, falta **isso**: a oração é o sujeito.\n\n- **A:** O primeiro \"que\" **retoma** um nome.\n- **B:** O que falta é **sujeito** de \"falta\".\n- **C:** Está **invertido**.\n- **E:** Não há ideia de **finalidade**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0036",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T30",
+  "enunciado": "Em \"Quis saber **se** a máquina conhecia o boi. Respondi **que** ela conhecia números\", os termos destacados são",
+  "alternativas": {
+   "A": "partículas de realce.",
+   "B": "conjunções integrantes.",
+   "C": "pronomes reflexivos.",
+   "D": "pronomes relativos.",
+   "E": "conjunções condicionais."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Saber **isso**; responder **isso**.\n\n- **A:** Não podem ser **retiradas**.\n- **C:** Não retomam o **sujeito**.\n- **D:** Não **retomam** nomes.\n- **E:** Não expressam **condição**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0037",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T31",
+  "enunciado": "Em \"Quando **se** joga algo fora, ele não desaparece\", o termo destacado é",
+  "alternativas": {
+   "A": "pronome reflexivo.",
+   "B": "conjunção condicional.",
+   "C": "partícula apassivadora.",
+   "D": "parte integrante do verbo.",
+   "E": "conjunção integrante."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Algo **é jogado** fora: verbo transitivo direto, com sujeito paciente \"algo\".\n\n- **A:** Ninguém joga a **si mesmo**.\n- **B:** A ideia de circunstância está em \"**quando**\".\n- **D:** \"Jogar\" **não** é verbo pronominal nesse uso.\n- **E:** Não introduz **oração** substantiva.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0038",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T32",
+  "enunciado": "Em \"ele informava **que** havia caminho mais curto\" e \"O drone, **que** voava longe\", os termos destacados são, respectivamente,",
+  "alternativas": {
+   "A": "pronome relativo e conjunção integrante.",
+   "B": "conjunção causal e pronome interrogativo.",
+   "C": "conjunção integrante e pronome relativo.",
+   "D": "conjunção integrante nos dois casos.",
+   "E": "pronome relativo nos dois casos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Informava **isso**; o segundo retoma \"o drone\".\n\n- **A:** Está **invertido**.\n- **B:** Não há **causa** nem pergunta.\n- **D:** O segundo **retoma** \"drone\".\n- **E:** O primeiro não tem **antecedente**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0039",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T33",
+  "enunciado": "Em \"dois irmãos que mal **se** falam\", o pronome destacado indica",
+  "alternativas": {
+   "A": "realce.",
+   "B": "condição.",
+   "C": "sujeito indeterminado.",
+   "D": "ação recíproca.",
+   "E": "voz passiva."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Um fala com o outro.\n\n- **A:** Sem ele, o **sentido** muda.\n- **B:** Não é **conjunção**.\n- **C:** O sujeito é \"**que**\" (os irmãos).\n- **E:** Os irmãos **praticam** a ação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0040",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T34",
+  "enunciado": "Em \"Sol, Terra e Lua **se** alinham\" e \"**Se**, além disso, chover forte\", os termos destacados são, respectivamente,",
+  "alternativas": {
+   "A": "índice de indeterminação do sujeito e conjunção integrante.",
+   "B": "partícula apassivadora e pronome reflexivo.",
+   "C": "conjunção condicional e pronome ligado ao verbo.",
+   "D": "conjunção condicional nos dois casos.",
+   "E": "pronome ligado ao verbo e conjunção condicional."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Alinhar-se\" é verbo pronominal; o segundo equivale a \"caso\".\n\n- **A:** O primeiro tem sujeito **expresso**.\n- **B:** O segundo introduz **condição**.\n- **C:** Está **invertido**.\n- **D:** O primeiro acompanha o **verbo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

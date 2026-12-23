@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-17-0023",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T17",
+  "enunciado": "A expressão \"comprar fiado\" significa",
+  "alternativas": {
+   "A": "comprar produtos de segunda mão.",
+   "B": "comprar sem intenção de pagar.",
+   "C": "comprar com desconto.",
+   "D": "comprar em grande quantidade.",
+   "E": "comprar para pagar depois."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O vendedor confia que será pago.\n\n- **A:** Não se refere ao **estado** do produto.\n- **B:** O pagamento é **combinado**: \"volte com o dinheiro\".\n- **C:** Não se trata de **preço** menor.\n- **D:** Não se refere à **quantidade**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0024",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T18",
+  "enunciado": "Em \"dois fenômenos **distintos**\", o adjetivo pode ser substituído, sem mudança de sentido, por",
+  "alternativas": {
+   "A": "semelhantes.",
+   "B": "elegantes.",
+   "C": "extintos.",
+   "D": "diferentes.",
+   "E": "raros."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Distinto\", aqui, é o que não se confunde com outro.\n\n- **A:** É o **oposto**.\n- **B:** É outro sentido de \"distinto\", aplicado a **pessoas**.\n- **C:** Significa \"que **deixou de existir**\".\n- **E:** O texto diz que o bocejo é **comum**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0025",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T19",
+  "enunciado": "No trecho \"o portão fecha **às sete e dez**. [...] o máximo que acontece é um joelho **ralado**\", o termo \"ralado\" significa",
+  "alternativas": {
+   "A": "rarefeito.",
+   "B": "esfolado.",
+   "C": "quebrado.",
+   "D": "dobrado.",
+   "E": "triturado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Machucado leve na pele, por atrito.\n\n- **A:** É o que está pouco **denso**.\n- **C:** É lesão **grave**, e o texto fala em algo pequeno.\n- **D:** Não indica **ferimento**.\n- **E:** É o sentido usado para **alimentos**, como queijo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0026",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T20",
+  "enunciado": "Em \"a **carcaça** de uma motocicleta\", a palavra destacada indica",
+  "alternativas": {
+   "A": "a capa que protege o veículo do sol.",
+   "B": "a embalagem original do veículo.",
+   "C": "a estrutura que restou do veículo.",
+   "D": "o documento de registro do veículo.",
+   "E": "o motor em funcionamento."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O esqueleto do objeto, sem as peças que o faziam funcionar.\n\n- **A:** Seria **cobertura** ou capa.\n- **B:** Não se fala em veículo **novo**.\n- **D:** Não há essa **relação**.\n- **E:** Tratava-se de **lixo** abandonado.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0027",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T21",
+  "enunciado": "Em \"Uma sociedade que não admite o “talvez” acaba **refém** do primeiro que grita\", o termo destacado foi usado com o sentido de",
+  "alternativas": {
+   "A": "dominada por.",
+   "B": "sequestrada por criminosos.",
+   "C": "inspirada em.",
+   "D": "protegida por.",
+   "E": "indiferente a."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Uso figurado: fica nas mãos de quem se impõe.\n\n- **B:** É o sentido **literal**.\n- **C:** Não há ideia de **exemplo** a seguir.\n- **D:** É quase o **oposto**.\n- **E:** Ela sofre a **influência**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0028",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T22",
+  "enunciado": "A palavra \"cubículo\", em \"naquele cubículo quente\", significa",
+  "alternativas": {
+   "A": "aparelho de projeção.",
+   "B": "lugar de vender ingressos.",
+   "C": "espaço muito pequeno.",
+   "D": "sala ampla e arejada.",
+   "E": "figura de seis lados."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Refere-se à cabine apertada.\n\n- **A:** É o \"**projetor**\".\n- **B:** É a \"**bilheteria**\".\n- **D:** É o **oposto**.\n- **E:** É a definição de \"**cubo**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0029",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T23",
+  "enunciado": "Em \"A frase tem **fundamento**\", a palavra destacada pode ser substituída, sem mudança de sentido, por",
+  "alternativas": {
+   "A": "justificativa.",
+   "B": "alicerce de construção.",
+   "C": "humor.",
+   "D": "defeito.",
+   "E": "continuação."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ter fundamento é ter base, razão de ser.\n\n- **B:** É o sentido **literal**, de obra.\n- **C:** O trecho explica a **razão** da frase.\n- **D:** É quase o **oposto** do elogio feito à frase.\n- **E:** Não há essa **ideia**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0030",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T24",
+  "enunciado": "Em \"não se trata de distração, mas de **vocação**\", a mulher do narrador usa a palavra destacada para sugerir que ele",
+  "alternativas": {
+   "A": "perde os guarda-chuvas por maldade.",
+   "B": "deseja trabalhar em uma loja de guarda-chuvas.",
+   "C": "foi chamado por alguém.",
+   "D": "precisa de tratamento médico.",
+   "E": "tem talento natural para perder guarda-chuvas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O uso é irônico: vocação costuma ser algo positivo.\n\n- **A:** A ideia é de **tendência**, e não de má intenção.\n- **B:** Não há esse **desejo**.\n- **C:** É a **origem** da palavra, mas não o sentido no texto.\n- **D:** Não há essa **sugestão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0031",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T25",
+  "enunciado": "Em \"**abafe** a panela com uma tampa\", o verbo significa",
+  "alternativas": {
+   "A": "lavar com água fria.",
+   "B": "esconder uma notícia desagradável.",
+   "C": "balançar com força.",
+   "D": "cobrir, impedindo a entrada de ar.",
+   "E": "aquecer o ambiente."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Sem oxigênio, o fogo se apaga.\n\n- **A:** O texto **proíbe** água no óleo quente.\n- **B:** É sentido **figurado**, de \"abafar o caso\".\n- **C:** Espalharia o **fogo**.\n- **E:** É outro **sentido**, ligado a \"abafado\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0032",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T26",
+  "enunciado": "Em \"**O nome é generoso**\", referindo-se à palavra \"multitarefa\", o autor quer dizer que o nome",
+  "alternativas": {
+   "A": "homenageia quem trabalha muito.",
+   "B": "promete mais do que a realidade entrega.",
+   "C": "é comprido demais.",
+   "D": "tem origem estrangeira.",
+   "E": "foi criado por pessoas caridosas e gentis."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O que se faz é apenas alternar entre tarefas.\n\n- **A:** Não há **homenagem**.\n- **C:** Não se fala da **extensão** da palavra.\n- **D:** O texto **não** trata da origem.\n- **E:** O sentido é **figurado**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0033",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T27",
+  "enunciado": "Em \"A quantidade é **modesta**\", o adjetivo significa",
+  "alternativas": {
+   "A": "variável.",
+   "B": "tímida.",
+   "C": "humilde.",
+   "D": "pequena.",
+   "E": "exagerada."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Um ninho rende \"um ou dois\" quilos por ano.\n\n- **A:** Não indica **variação**.\n- **B:** Também se aplica a **pessoas**.\n- **C:** É o sentido aplicado a **pessoas**.\n- **E:** É o **oposto**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0034",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T28",
+  "enunciado": "Em \"**Assomou** à janela e gritou\", o verbo destacado significa",
+  "alternativas": {
+   "A": "encostou.",
+   "B": "assustou-se.",
+   "C": "saltou.",
+   "D": "somou.",
+   "E": "apareceu."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Assomar é surgir, mostrar-se em lugar alto ou visível.\n\n- **A:** O sentido é de **surgir**, e não de apoiar-se.\n- **B:** Não há **susto** no trecho.\n- **C:** Ela continuou **costurando**.\n- **D:** Tem **som** parecido, mas outro sentido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0035",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T29",
+  "enunciado": "Em \"Já passou por algum **aperto**?\", a palavra destacada foi usada com o mesmo sentido que em:",
+  "alternativas": {
+   "A": "Deu um aperto no parafuso.",
+   "B": "Ficou em aperto quando o som falhou.",
+   "C": "Despediu-se com um forte aperto de mão.",
+   "D": "Faltou aperto na tampa.",
+   "E": "O aperto do cinto incomodava."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Situação difícil, apuro.\n\n- **A:** Ação de **apertar** algo.\n- **C:** Ato de **segurar** a mão.\n- **D:** Ação de **fechar** com força.\n- **E:** **Pressão** física.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0036",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T30",
+  "enunciado": "Em \"guardou o presente na gaveta das coisas **importantes**, junto do título de eleitor e de uma concha\", a presença da concha mostra que, para o avô, \"importante\" era",
+  "alternativas": {
+   "A": "o que seria jogado fora.",
+   "B": "o que não tinha utilidade alguma.",
+   "C": "também o que tinha valor afetivo.",
+   "D": "somente o que era exigido por lei.",
+   "E": "somente o que custava caro."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Um documento e uma lembrança do mar ocupam o mesmo lugar.\n\n- **A:** Ele **guardou** os objetos.\n- **B:** O título de eleitor **tem** utilidade.\n- **D:** A concha **não** é documento.\n- **E:** Uma concha **não** custa caro.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0037",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T31",
+  "enunciado": "Em \"uma parte **ínfima** é reciclada\", o adjetivo significa",
+  "alternativas": {
+   "A": "mínima.",
+   "B": "enorme.",
+   "C": "infinita.",
+   "D": "íntima.",
+   "E": "importante."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ínfimo é muito pequeno.\n\n- **B:** É o **oposto**.\n- **C:** Tem som próximo, mas sentido **contrário**.\n- **D:** É palavra **parecida** na forma, com outro sentido.\n- **E:** Refere-se à **quantidade**, e não ao valor.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0038",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T32",
+  "enunciado": "Em \"Os outros bichos, **deslumbrados**, passaram a olhar somente para o alto\", o adjetivo significa",
+  "alternativas": {
+   "A": "desconfiados.",
+   "B": "encantados.",
+   "C": "irritados.",
+   "D": "cegos.",
+   "E": "assustados."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Estavam fascinados com a novidade.\n\n- **A:** É quase o **oposto**.\n- **C:** O texto mostra **admiração**.\n- **D:** É ligado a \"**deslumbrar**\" no sentido de ofuscar, mas não cabe aqui.\n- **E:** Não há **medo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0039",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T33",
+  "enunciado": "Em \"feito raro mesmo entre **veteranos**\", o antônimo da palavra destacada, no contexto literário, é",
+  "alternativas": {
+   "A": "estreantes.",
+   "B": "experientes.",
+   "C": "leitores.",
+   "D": "soldados.",
+   "E": "idosos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Veterano é quem tem longa experiência; Alencastro publica o \"romance de estreia\".\n\n- **B:** É **sinônimo**.\n- **C:** Não há **oposição**.\n- **D:** É outro **uso**, o militar.\n- **E:** Veterano se refere à **experiência**, e não à idade.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0040",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T34",
+  "enunciado": "Em \"Nas fases de quarto crescente e de quarto minguante, a diferença entre os extremos **diminui**\", o antônimo do verbo destacado é",
+  "alternativas": {
+   "A": "continua.",
+   "B": "encurta.",
+   "C": "desaparece.",
+   "D": "aumenta.",
+   "E": "reduz."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Diminuir e aumentar têm sentidos contrários.\n\n- **A:** Indica **permanência**.\n- **B:** É próximo de **sinônimo**.\n- **C:** Indica fim, e não o **oposto**.\n- **E:** É **sinônimo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-09-0023",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T17",
+  "enunciado": "Em \"Foi então que choveu **por nove dias**\", o termo destacado exerce a função de",
+  "alternativas": {
+   "A": "agente da passiva.",
+   "B": "complemento nominal.",
+   "C": "adjunto adverbial de tempo.",
+   "D": "sujeito de \"choveu\".",
+   "E": "objeto indireto de \"choveu\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Indica a duração da chuva.\n\n- **A:** Não há **voz passiva**.\n- **B:** O termo se liga a **verbo**, e não a nome.\n- **D:** A oração **não tem** sujeito: fenômeno da natureza.\n- **E:** \"Chover\", aqui, **não** pede complemento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0024",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T18",
+  "enunciado": "Em \"**Basta** que alguém boceje no ônibus\", o sujeito do verbo destacado é",
+  "alternativas": {
+   "A": "oculto, \"ele\".",
+   "B": "\"alguém\", que pratica a ação de bocejar.",
+   "C": "indeterminado, pois não se sabe quem boceja.",
+   "D": "\"o ônibus\", lugar em que o fato ocorre.",
+   "E": "a oração \"que alguém boceje no ônibus\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Isso basta: sujeito oracional, por isso o verbo fica no singular.\n\n- **A:** O sujeito está **expresso** em forma de oração.\n- **B:** É sujeito de \"**boceje**\".\n- **C:** O sujeito de \"basta\" é a **oração** inteira.\n- **D:** É núcleo do **adjunto adverbial**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0025",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T19",
+  "enunciado": "Em \"À prefeitura, [...] solicitamos **a pintura da faixa**, que se apagou, e **a presença de um agente**\", os termos destacados formam",
+  "alternativas": {
+   "A": "um objeto direto composto.",
+   "B": "um predicativo do sujeito.",
+   "C": "um sujeito composto.",
+   "D": "um aposto de \"prefeitura\".",
+   "E": "um objeto indireto composto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Solicitamos o quê? A pintura e a presença: dois núcleos.\n\n- **B:** O verbo não é de **ligação**.\n- **C:** O sujeito é \"**nós**\", oculto.\n- **D:** Não **explicam** esse termo.\n- **E:** O objeto indireto é \"**à prefeitura**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0026",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T20",
+  "enunciado": "Em \"**Foram necessários** dezoito dias para retirar o lixo\", o termo \"dezoito dias\" exerce a função de",
+  "alternativas": {
+   "A": "predicativo do sujeito.",
+   "B": "sujeito.",
+   "C": "agente da passiva.",
+   "D": "objeto direto.",
+   "E": "adjunto adverbial de tempo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Dezoito dias foram necessários: sujeito posposto.\n\n- **A:** O predicativo é \"**necessários**\".\n- **C:** Não há **agente** introduzido por \"por\".\n- **D:** O verbo \"ser\" não tem **objeto**.\n- **E:** O que foi necessário? **Dezoito dias**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0027",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T21",
+  "enunciado": "Em \"**Seria ingênuo** esperar que as redes premiassem quem hesita\", o sujeito de \"Seria\" é",
+  "alternativas": {
+   "A": "\"as redes\".",
+   "B": "\"quem hesita\".",
+   "C": "\"ingênuo\".",
+   "D": "a oração iniciada por \"esperar\".",
+   "E": "inexistente, pois \"ser\" é impessoal."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Esperar isso seria ingênuo: sujeito oracional.\n\n- **A:** É sujeito de \"**premiassem**\".\n- **B:** É objeto direto de \"**premiassem**\".\n- **C:** É **predicativo** do sujeito.\n- **E:** \"Ser\" só é impessoal ao indicar **tempo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0028",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T22",
+  "enunciado": "Em \"Dali vira passarem **naufrágios, beijos, cavalos e guerras**\", os termos destacados são",
+  "alternativas": {
+   "A": "adjunto adverbial de lugar.",
+   "B": "sujeito de \"passarem\".",
+   "C": "vocativo.",
+   "D": "objeto direto de \"passarem\".",
+   "E": "aposto de \"cabine\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Quem passava na tela eram os naufrágios, os beijos, os cavalos e as guerras.\n\n- **A:** O lugar é \"**dali**\".\n- **C:** Ninguém é **chamado**.\n- **D:** \"Passar\", aqui, é **intransitivo**.\n- **E:** Não **explicam** esse termo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0029",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T23",
+  "enunciado": "Em \"**Quem precisa plantar** retira uma quantidade\", a oração destacada exerce a função de",
+  "alternativas": {
+   "A": "predicativo do sujeito.",
+   "B": "objeto indireto de \"retira\".",
+   "C": "sujeito de \"retira\".",
+   "D": "objeto direto de \"retira\".",
+   "E": "adjunto adverbial de tempo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Alguém retira: quem precisa plantar.\n\n- **A:** \"Retira\" não é verbo de **ligação**.\n- **B:** Não há **preposição** nem complemento indireto.\n- **D:** O objeto é \"**uma quantidade**\".\n- **E:** Não indica **tempo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0030",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T24",
+  "enunciado": "Em \"**Ligaram-me**, de fato: era um senhor querendo saber se eu vendia guarda-chuvas\", o pronome \"me\" exerce a função de",
+  "alternativas": {
+   "A": "objeto indireto.",
+   "B": "predicativo do sujeito.",
+   "C": "sujeito.",
+   "D": "objeto direto.",
+   "E": "adjunto adnominal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ligar **para** alguém: \"ligaram para mim\".\n\n- **B:** Não há verbo de **ligação**.\n- **C:** Quem recebe a ligação **não** pratica a ação.\n- **D:** O verbo pede **preposição**: ligar para ou a.\n- **E:** Não **determina** nome.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0031",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T25",
+  "enunciado": "Em \"**Evite** ligar vários aparelhos à mesma tomada\", o sujeito do verbo destacado é",
+  "alternativas": {
+   "A": "\"vários aparelhos\".",
+   "B": "inexistente.",
+   "C": "\"a mesma tomada\".",
+   "D": "oculto, \"você\".",
+   "E": "indeterminado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O imperativo se dirige ao leitor: \"evite [você]\".\n\n- **A:** É objeto direto de \"**ligar**\".\n- **B:** \"Evitar\" **não** é impessoal.\n- **C:** Integra o complemento de \"**ligar**\".\n- **E:** O texto se dirige **ao leitor**, que é identificável.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0032",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T26",
+  "enunciado": "Em \"a atenção do usuário é o produto que se vende **aos anunciantes**\", o termo destacado exerce a função de",
+  "alternativas": {
+   "A": "adjunto adverbial de lugar.",
+   "B": "agente da passiva.",
+   "C": "complemento nominal.",
+   "D": "sujeito paciente.",
+   "E": "objeto indireto."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Vende-se algo **a** alguém.\n\n- **A:** Não indica **lugar**.\n- **B:** Os anunciantes **recebem**, e não praticam a venda.\n- **C:** O termo completa o **verbo** \"vender\".\n- **D:** O sujeito paciente é \"**que**\" (o produto).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0033",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T27",
+  "enunciado": "Em \"as matas do País já eram habitadas **por centenas de espécies**\", o termo destacado é",
+  "alternativas": {
+   "A": "adjunto adverbial de lugar.",
+   "B": "agente da passiva.",
+   "C": "complemento nominal.",
+   "D": "sujeito paciente.",
+   "E": "objeto indireto."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Na voz ativa: \"Centenas de espécies já habitavam as matas\".\n\n- **A:** Indica **quem** habitava.\n- **C:** O termo se liga à **locução verbal**.\n- **D:** O sujeito paciente é \"**as matas do País**\".\n- **E:** Em voz passiva, o \"por\" introduz o **agente**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0034",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T28",
+  "enunciado": "Em \"Zeca, **filho do dono do armazém**, ganhou no Natal uma bola de couro\", o termo destacado é",
+  "alternativas": {
+   "A": "adjunto adverbial de lugar.",
+   "B": "vocativo.",
+   "C": "sujeito composto.",
+   "D": "aposto.",
+   "E": "predicativo do objeto."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Explica quem é Zeca.\n\n- **A:** Não indica **lugar**.\n- **B:** Ninguém é **chamado**.\n- **C:** O sujeito é só \"**Zeca**\".\n- **E:** Não caracteriza a **bola**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0035",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T29",
+  "enunciado": "Em \"Não havia como traduzi-lo a tempo\", a oração \"**Não havia**\" é",
+  "alternativas": {
+   "A": "de sujeito simples, \"tempo\".",
+   "B": "de sujeito indeterminado, pois não se sabe quem traduz.",
+   "C": "de sujeito oculto, \"ele\".",
+   "D": "de sujeito composto, \"palestrante e piada\".",
+   "E": "sem sujeito, pois \"haver\" indica existência."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Não havia [modo] como traduzi-lo: verbo impessoal.\n\n- **A:** \"A tempo\" é **adjunto adverbial**.\n- **B:** O verbo \"haver\", aqui, **não tem** sujeito.\n- **C:** Ninguém **pratica** a ação de haver.\n- **D:** Não há dois **núcleos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0036",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T30",
+  "enunciado": "Em \"**levei-lhe** de presente um aparelho de GPS\", os termos \"lhe\" e \"um aparelho de GPS\" são, respectivamente,",
+  "alternativas": {
+   "A": "adjunto adnominal e predicativo.",
+   "B": "objeto indireto e sujeito.",
+   "C": "objeto indireto e objeto direto.",
+   "D": "objeto direto e objeto indireto.",
+   "E": "sujeito e objeto direto."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Levei algo **a ele**.\n\n- **A:** Os dois **completam** o verbo.\n- **B:** O aparelho foi **levado**: é objeto.\n- **D:** Está **invertido**.\n- **E:** O sujeito é \"**eu**\", oculto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0037",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T31",
+  "enunciado": "Em \"**Falta** o caminhão que os recolha separadamente\", o termo \"o caminhão\" é",
+  "alternativas": {
+   "A": "sujeito de \"falta\".",
+   "B": "predicativo do sujeito.",
+   "C": "objeto direto de \"falta\".",
+   "D": "objeto indireto de \"falta\".",
+   "E": "adjunto adverbial."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O caminhão falta: sujeito posposto.\n\n- **B:** O verbo não é de **ligação**.\n- **C:** \"Faltar\", aqui, é **intransitivo**.\n- **D:** Não há **preposição**.\n- **E:** Não indica **circunstância**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0038",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T32",
+  "enunciado": "Em \"— Afaste-se, **antiguidade** — disse o drone\", o termo destacado é",
+  "alternativas": {
+   "A": "vocativo.",
+   "B": "predicativo do sujeito.",
+   "C": "sujeito.",
+   "D": "aposto.",
+   "E": "objeto direto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O drone chama o jumento por esse nome, em tom de zombaria.\n\n- **B:** Não há verbo de **ligação**.\n- **C:** O sujeito de \"afaste-se\" é \"**você**\", oculto.\n- **D:** Não **explica** um termo anterior.\n- **E:** O verbo é pronominal, e o termo é um **chamamento**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0039",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T33",
+  "enunciado": "Em \"dois irmãos que mal se falam **precisam esvaziar a casa em que cresceram**\", o trecho destacado é",
+  "alternativas": {
+   "A": "um adjunto adverbial de lugar.",
+   "B": "o predicado da oração principal.",
+   "C": "um aposto de \"irmãos\".",
+   "D": "uma oração adjetiva.",
+   "E": "o sujeito composto da oração principal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O sujeito é \"dois irmãos que mal se falam\".\n\n- **A:** Contém **verbo** e complemento.\n- **C:** Contém o verbo **principal**.\n- **D:** A adjetiva é só \"**em que cresceram**\".\n- **E:** O sujeito vem **antes**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0040",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T34",
+  "enunciado": "Em \"Surgem, então, **as marés mais altas e as mais baixas do mês**, conhecidas como marés de sizígia\", o termo destacado é",
+  "alternativas": {
+   "A": "predicativo do sujeito.",
+   "B": "aposto de \"Lua\".",
+   "C": "objeto direto de \"surgem\".",
+   "D": "adjunto adverbial de tempo.",
+   "E": "sujeito composto de \"surgem\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As marés mais altas e as mais baixas surgem: sujeito posposto.\n\n- **A:** O verbo não é de **ligação**.\n- **B:** Não **explica** esse termo.\n- **C:** \"Surgir\" é **intransitivo**.\n- **D:** O tempo é indicado por \"**do mês**\" e \"então\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

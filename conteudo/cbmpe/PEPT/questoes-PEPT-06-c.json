@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-06-0023",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T17",
+  "enunciado": "As palavras \"câmera\" e \"sábado\" recebem acento gráfico porque são",
+  "alternativas": {
+   "A": "oxítonas terminadas em \"a\" e \"o\".",
+   "B": "monossílabos tônicos.",
+   "C": "proparoxítonas.",
+   "D": "paroxítonas terminadas em vogal.",
+   "E": "palavras com hiato tônico."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Câ-me-ra, sá-ba-do: todas as proparoxítonas são acentuadas.\n\n- **A:** A tônica não é a **última** sílaba.\n- **B:** As duas têm **três** sílabas.\n- **D:** A sílaba tônica é a **antepenúltima**.\n- **E:** Não há **hiato** nelas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0024",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T18",
+  "enunciado": "A palavra \"ônibus\" é acentuada por ser proparoxítona. Assinale a alternativa em que as três palavras do texto seguem essa mesma regra.",
+  "alternativas": {
+   "A": "lógica – hipóteses – fenômenos",
+   "B": "oxigênio – sangue – lógica",
+   "C": "está – hipóteses – além",
+   "D": "convivência – empatia – cérebro",
+   "E": "cérebro – contágio – você"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ló-gi-ca, hi-pó-te-ses, fe-nô-me-nos.\n\n- **B:** \"Oxigênio\" é **paroxítona** em ditongo; \"sangue\" não tem acento.\n- **C:** \"Está\" e \"além\" são **oxítonas**.\n- **D:** \"Convivência\" é **paroxítona** em ditongo; \"empatia\" não tem acento.\n- **E:** \"Contágio\" é **paroxítona** em ditongo; \"você\", **oxítona**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0025",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T19",
+  "enunciado": "Em \"Sabemos que muitos de vocês **têm** pressa\", se \"muitos de vocês\" fosse trocado por \"o motorista\", o verbo seria escrito",
+  "alternativas": {
+   "A": "\"tém\", com acento agudo.",
+   "B": "\"teem\", com vogal dobrada.",
+   "C": "\"tens\", sem acento.",
+   "D": "\"têm\", com o mesmo acento.",
+   "E": "\"tem\", sem acento."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Ele tem\" (singular) e \"eles têm\" (plural).\n\n- **A:** Essa forma **não existe**.\n- **B:** A forma **não existe** no verbo \"ter\".\n- **C:** É a forma de \"**tu**\".\n- **D:** O circunflexo marca o **plural**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0026",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T20",
+  "enunciado": "Assinale a alternativa em que a palavra do texto é acentuada por ser oxítona terminada em \"-em\".",
+  "alternativas": {
+   "A": "técnica",
+   "B": "ninguém",
+   "C": "município",
+   "D": "alface",
+   "E": "família"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Nin-**guém**: oxítona terminada em \"-em\".\n\n- **A:** **Proparoxítona**.\n- **C:** **Paroxítona** terminada em ditongo.\n- **D:** **Não** leva acento.\n- **E:** **Paroxítona** terminada em ditongo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0027",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T21",
+  "enunciado": "A palavra \"dúvida\", sem o acento, passa a ser forma do verbo \"duvidar\": \"ele duvida\". Assinale a alternativa em que a retirada do acento também forma um verbo conjugado.",
+  "alternativas": {
+   "A": "ingênuo",
+   "B": "ciência",
+   "C": "fraqueza",
+   "D": "prática",
+   "E": "família"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Ele **pratica**\": verbo \"praticar\", com a sílaba tônica em \"ti\".\n\n- **A:** \"Ingenuo\" **não existe**.\n- **B:** \"Ciencia\" **não existe** em português.\n- **C:** A palavra **não tem** acento gráfico.\n- **E:** \"Familia\" **não existe**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0028",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T22",
+  "enunciado": "A palavra \"farmácia\" é acentuada por ser paroxítona terminada em ditongo. A mesma regra explica o acento de",
+  "alternativas": {
+   "A": "\"além\".",
+   "B": "\"ninguém\".",
+   "C": "\"última\".",
+   "D": "\"comédia\".",
+   "E": "\"máquina\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Co-**mé**-dia: paroxítona terminada em ditongo.\n\n- **A:** **Oxítona** terminada em \"-em\".\n- **B:** **Oxítona** terminada em \"-em\".\n- **C:** **Proparoxítona**.\n- **E:** **Proparoxítona**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0029",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T23",
+  "enunciado": "As palavras \"décadas\" e \"indústria\", do texto, recebem acento gráfico por serem, respectivamente,",
+  "alternativas": {
+   "A": "proparoxítona e palavra com hiato tônico.",
+   "B": "proparoxítona e oxítona terminada em \"-a\".",
+   "C": "proparoxítona e paroxítona terminada em ditongo.",
+   "D": "paroxítona terminada em ditongo e proparoxítona.",
+   "E": "paroxítona terminada em \"-as\" e proparoxítona."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **Dé**-ca-das; in-**dús**-tria.\n\n- **A:** Em \"indústria\", \"-**ia**\" é ditongo átono.\n- **B:** A tônica de \"indústria\" é \"**dús**\".\n- **D:** Está **invertido**.\n- **E:** Em \"décadas\", a tônica é a **antepenúltima** sílaba.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0030",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T24",
+  "enunciado": "A palavra \"táxi\" recebe acento gráfico pela mesma regra que",
+  "alternativas": {
+   "A": "próximo.",
+   "B": "júri.",
+   "C": "está.",
+   "D": "padaria.",
+   "E": "lá."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Paroxítonas terminadas em \"-i\" são acentuadas.\n\n- **A:** **Proparoxítona**.\n- **C:** **Oxítona** terminada em \"-a\".\n- **D:** **Não** leva acento.\n- **E:** **Monossílabo** tônico.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0031",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T25",
+  "enunciado": "Em \"Só tente **apagá-lo** se for pequeno\", o acento gráfico permanece quando o verbo é unido ao pronome porque \"apagá\" é",
+  "alternativas": {
+   "A": "paroxítona terminada em \"-a\".",
+   "B": "proparoxítona, contado o pronome.",
+   "C": "palavra com ditongo aberto.",
+   "D": "monossílabo tônico.",
+   "E": "oxítona terminada em \"-a\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Contada sem o pronome: a-pa-**gá**.\n\n- **A:** Paroxítona em \"-a\" **não** leva acento.\n- **B:** O pronome **não** entra na contagem.\n- **C:** Não há **ditongo**.\n- **D:** Tem **três** sílabas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0032",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T26",
+  "enunciado": "Em \"desfazê-la e arrumá-la\", os verbos recebem acento gráfico porque, sem o pronome, são",
+  "alternativas": {
+   "A": "oxítonas terminadas em \"-e\" e em \"-a\".",
+   "B": "proparoxítonas.",
+   "C": "paroxítonas terminadas em vogal.",
+   "D": "palavras com hiato tônico.",
+   "E": "verbos no infinitivo, sempre acentuados."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Des-fa-**zê** e ar-ru-**má**.\n\n- **B:** O pronome **não** conta como sílaba.\n- **C:** A tônica é a **última** sílaba.\n- **D:** Não há acento em \"**i**\" ou \"u\" de hiato.\n- **E:** \"Desfazer\" e \"arrumar\" **não** têm acento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0033",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T27",
+  "enunciado": "As palavras \"pólen\" e \"possível\" recebem acento por serem paroxítonas terminadas, respectivamente, em \"-n\" e em \"-l\". Assinale a alternativa em que a palavra **não** deve ser acentuada.",
+  "alternativas": {
+   "A": "túnel",
+   "B": "hífen",
+   "C": "útil",
+   "D": "polens",
+   "E": "abdômen"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O plural termina em \"-ens\", e essas paroxítonas não levam acento.\n\n- **A:** **Leva** acento: paroxítona em \"-l\".\n- **B:** **Leva** acento: paroxítona em \"-n\".\n- **C:** **Leva** acento: paroxítona em \"-l\".\n- **E:** **Leva** acento: paroxítona em \"-n\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0034",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T28",
+  "enunciado": "Em \"**Jogávamos** na ladeira\" e \"**Trocávamos** de lado\", os verbos recebem acento porque",
+  "alternativas": {
+   "A": "são proparoxítonas.",
+   "B": "são paroxítonas terminadas em \"-os\".",
+   "C": "são oxítonas terminadas em \"-os\".",
+   "D": "estão no plural.",
+   "E": "indicam fatos passados."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Jo-**gá**-va-mos, tro-**cá**-va-mos.\n\n- **B:** A tônica é a **antepenúltima** sílaba.\n- **C:** A última sílaba é **átona**.\n- **D:** O número **não** determina o acento.\n- **E:** O tempo verbal **não** determina o acento.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0035",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T29",
+  "enunciado": "A palavra \"gramática\" segue a mesma regra de acentuação de",
+  "alternativas": {
+   "A": "também.",
+   "B": "português.",
+   "C": "país.",
+   "D": "língua.",
+   "E": "médico."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As duas são proparoxítonas.\n\n- **A:** **Oxítona** terminada em \"-em\".\n- **B:** **Oxítona** terminada em \"-es\".\n- **C:** Hiato com \"**i**\" tônico.\n- **D:** **Paroxítona** terminada em ditongo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0036",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T30",
+  "enunciado": "A palavra \"baú\" leva acento pelo mesmo motivo de \"saí\", em \"**saí** sozinho com o barco\", isto é, porque o \"u\" e o \"i\" são",
+  "alternativas": {
+   "A": "terminações de proparoxítona.",
+   "B": "vogais átonas em ditongo.",
+   "C": "vogais tônicas em hiato.",
+   "D": "parte de ditongo aberto.",
+   "E": "terminações de paroxítona."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ba-ú, sa-í: ficam sozinhas na sílaba.\n\n- **A:** Não há três **sílabas**.\n- **B:** Elas são **tônicas** e formam hiato.\n- **D:** Ditongos abertos são \"**éi**\", \"éu\" e \"ói\".\n- **E:** As palavras são **oxítonas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0037",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T31",
+  "enunciado": "Assinale a alternativa em que a palavra do texto é acentuada por ser proparoxítona.",
+  "alternativas": {
+   "A": "lixeira",
+   "B": "ínfima",
+   "C": "prevista",
+   "D": "três",
+   "E": "resíduos"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** **Ín**-fi-ma.\n\n- **A:** **Não** leva acento.\n- **C:** **Não** leva acento.\n- **D:** **Monossílabo** tônico.\n- **E:** **Paroxítona** terminada em ditongo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0038",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T32",
+  "enunciado": "Das palavras \"açude\" e \"hélices\", do texto, só a segunda recebe acento gráfico. Isso ocorre porque \"hélices\" é",
+  "alternativas": {
+   "A": "paroxítona em \"-es\", e \"açude\" é oxítona.",
+   "B": "oxítona em \"-es\", e \"açude\" é paroxítona.",
+   "C": "palavra com hiato, e \"açude\" tem ditongo.",
+   "D": "proparoxítona, e \"açude\" é paroxítona em \"-e\".",
+   "E": "proparoxítona, e \"açude\" é oxítona."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **Hé**-li-ces; a-**çu**-de: paroxítona em \"-e\" não leva acento.\n\n- **A:** \"Hélices\" tem a tônica na **antepenúltima** sílaba.\n- **B:** A última sílaba de \"hélices\" é **átona**.\n- **C:** Não há **hiato** nem ditongo nesses casos.\n- **E:** A tônica de \"açude\" é \"**çu**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0039",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T33",
+  "enunciado": "A palavra \"mágoas\" é acentuada por ser paroxítona terminada em ditongo. A mesma regra justifica o acento em",
+  "alternativas": {
+   "A": "família.",
+   "B": "páginas.",
+   "C": "vê.",
+   "D": "alguém.",
+   "E": "após."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Fa-**mí**-lia.\n\n- **B:** **Proparoxítona**.\n- **C:** **Monossílabo** tônico.\n- **D:** **Oxítona** terminada em \"-em\".\n- **E:** **Oxítona** terminada em \"-os\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0040",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T34",
+  "enunciado": "As palavras \"marés\" e \"tábua\" recebem acento gráfico por serem, respectivamente,",
+  "alternativas": {
+   "A": "proparoxítona e palavra com hiato tônico.",
+   "B": "paroxítona terminada em \"-es\" e proparoxítona.",
+   "C": "oxítona terminada em \"-es\" e paroxítona em ditongo.",
+   "D": "monossílabo tônico e paroxítona terminada em ditongo.",
+   "E": "oxítona terminada em \"-es\" e oxítona terminada em \"-a\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ma-**rés**; **tá**-bua.\n\n- **A:** \"-**ua**\" é ditongo átono, e \"marés\" é oxítona.\n- **B:** A tônica de \"marés\" é a **última** sílaba.\n- **D:** \"Marés\" tem **duas** sílabas.\n- **E:** A tônica de \"tábua\" é \"**tá**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

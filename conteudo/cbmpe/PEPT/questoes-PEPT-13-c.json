@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-13-0023",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T17",
+  "enunciado": "Se o trecho \"Tinha um caderno\" fosse reescrito com o verbo \"haver\", no mesmo tempo, e com o termo no plural, o resultado correto seria:",
+  "alternativas": {
+   "A": "Havia cadernos.",
+   "B": "Haviam cadernos.",
+   "C": "Houveram cadernos.",
+   "D": "Hão cadernos.",
+   "E": "Haveriam cadernos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Haver\", no sentido de existir, é impessoal: singular.\n\n- **B:** \"Haver\" com sentido de existir **não** vai ao plural.\n- **C:** Além do plural indevido, muda o **tempo**.\n- **D:** Muda o tempo e usa o **plural**.\n- **E:** Plural indevido e tempo **futuro do pretérito**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0024",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T18",
+  "enunciado": "Em \"voluntários que respiraram ar com mais oxigênio **bocejaram** tanto quanto os demais\", o verbo destacado concorda com",
+  "alternativas": {
+   "A": "\"testes\".",
+   "B": "\"os demais\".",
+   "C": "\"ar\".",
+   "D": "\"oxigênio\".",
+   "E": "\"voluntários\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Os voluntários bocejaram.\n\n- **A:** Está na oração **anterior**.\n- **B:** É o segundo termo da **comparação**.\n- **C:** É objeto de \"**respiraram**\" e está no singular.\n- **D:** Está no **singular** e integra o adjunto de \"ar\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0025",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T19",
+  "enunciado": "Em \"De cada dez carros que passaram em frente à escola, apenas quatro **pararam** na faixa\", se \"apenas quatro\" fosse trocado por \"a maioria\", o verbo",
+  "alternativas": {
+   "A": "iria para o infinitivo: \"parar\".",
+   "B": "ficaria, corretamente, no singular: \"parou\".",
+   "C": "concordaria com \"faixa\", no feminino.",
+   "D": "ficaria no plural por causa de \"dez carros\".",
+   "E": "continuaria obrigatoriamente no plural."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sem especificador depois, \"a maioria\" leva o verbo ao singular.\n\n- **A:** Não há motivo para o **infinitivo**.\n- **C:** Verbo não varia em **gênero**.\n- **D:** O sujeito é \"**a maioria**\".\n- **E:** \"A maioria\", sozinha, pede **singular**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0026",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T20",
+  "enunciado": "A frase \"seis moradoras decidiram limpar o local\" foi reescrita. Assinale a alternativa correta quanto à concordância.",
+  "alternativas": {
+   "A": "Nenhuma das moradoras deixaram de limpar o local.",
+   "B": "Mais de uma moradora decidiram limpar o local.",
+   "C": "Um grupo decidiram limpar o local.",
+   "D": "Mais de uma moradora decidiu limpar o local.",
+   "E": "Cada uma das moradoras decidiram limpar o local."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Com \"mais de um(a)\", o verbo fica no singular, apesar da ideia de plural.\n\n- **A:** O núcleo é \"**nenhuma**\": \"deixou\".\n- **B:** O verbo concorda com o numeral \"**uma**\".\n- **C:** Coletivo sem especificador pede **singular**.\n- **E:** O núcleo é \"**cada uma**\": \"decidiu\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0027",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T21",
+  "enunciado": "Em \"**Cabe** a nós, portanto, **criar** espaços\", o verbo \"cabe\" está no singular porque",
+  "alternativas": {
+   "A": "seu sujeito é \"espaços\".",
+   "B": "\"caber\" é verbo impessoal e nunca tem sujeito.",
+   "C": "seu sujeito é a oração \"criar espaços [...]\".",
+   "D": "\"portanto\" exige singular.",
+   "E": "seu sujeito é \"a nós\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Criar espaços cabe a nós: sujeito oracional pede singular.\n\n- **A:** É objeto direto de \"**criar**\".\n- **B:** Ele tem sujeito: \"Os livros **cabem** na mala\".\n- **D:** Conjunção **não** determina concordância.\n- **E:** É **objeto indireto**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0028",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T22",
+  "enunciado": "Em \"**Eram** quarenta anos naquele cubículo quente\", o verbo \"ser\" está no plural porque",
+  "alternativas": {
+   "A": "é impessoal e deveria estar no singular.",
+   "B": "concorda com \"naquele cubículo\".",
+   "C": "concorda com a expressão numérica.",
+   "D": "concorda com \"Nestor e Odete\".",
+   "E": "está no futuro do presente."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Na indicação de tempo, \"ser\" concorda com o numeral: \"eram quarenta anos\".\n\n- **A:** \"Ser\" é exceção: concorda com o **número**.\n- **B:** O termo está no **singular**.\n- **D:** Eles não são **sujeito** da frase.\n- **E:** Está no **pretérito imperfeito**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0029",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T23",
+  "enunciado": "No trecho \"com eles **se perde** parte do conhecimento\", se \"parte do conhecimento\" fosse trocado por \"muitos saberes\", a frase correta seria:",
+  "alternativas": {
+   "A": "com eles se perderam-se muitos saberes",
+   "B": "com eles se perde muitos saberes",
+   "C": "com eles perdem-se-á muitos saberes",
+   "D": "com eles se perdido muitos saberes",
+   "E": "com eles se perdem muitos saberes"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Voz passiva sintética: o verbo concorda com o sujeito plural.\n\n- **A:** O pronome está **repetido**.\n- **B:** O sujeito \"muitos saberes\" pede **plural**.\n- **C:** Essa forma verbal **não existe**.\n- **D:** Falta verbo **conjugado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0030",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T24",
+  "enunciado": "Em \"**Perdi**, até hoje, dezessete guarda-chuvas\", se o sujeito fosse \"Minha mulher e eu\", o verbo seria",
+  "alternativas": {
+   "A": "\"perdestes\".",
+   "B": "\"perderam\".",
+   "C": "\"perdeu\".",
+   "D": "\"perdemos\".",
+   "E": "\"perdi\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Eu + ela = nós.\n\n- **A:** É a forma de \"**vós**\".\n- **B:** A 1ª pessoa **prevalece** sobre a 3ª.\n- **C:** O sujeito é **plural**.\n- **E:** O sujeito passou a ser **composto**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0031",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T25",
+  "enunciado": "Em \"**A maioria dos incêndios domésticos começa** com um descuido pequeno\", a concordância está correta. Também estaria correta a forma:",
+  "alternativas": {
+   "A": "A maioria dos incêndios doméstico começa.",
+   "B": "A maioria dos incêndios domésticos começam.",
+   "C": "A maioria do incêndios domésticos começam.",
+   "D": "A maioria dos incêndios domésticos começamos.",
+   "E": "As maiorias dos incêndio domésticos começa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Com \"a maioria de\" + plural, o verbo pode concordar com o núcleo ou com o especificador.\n\n- **A:** O adjetivo concorda com \"**incêndios**\".\n- **C:** O artigo concorda com \"**incêndios**\": \"dos\".\n- **D:** Não há **1ª pessoa** no sujeito.\n- **E:** O sujeito está mal **flexionado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0032",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T26",
+  "enunciado": "Em \"**Foram** apenas vinte segundos\", o verbo \"ser\" concorda com",
+  "alternativas": {
+   "A": "a expressão \"vinte segundos\".",
+   "B": "\"o celular\", citado no início.",
+   "C": "\"mesa\", termo mais próximo.",
+   "D": "o sujeito oculto \"você\".",
+   "E": "nenhum termo, pois deveria estar no singular."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Em indicação de tempo, \"ser\" acompanha o numeral.\n\n- **B:** Está no **singular**.\n- **C:** Está em outra **frase** e no singular.\n- **D:** Você não **é** segundos.\n- **E:** O plural é o **correto**: \"foram vinte segundos\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0033",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T27",
+  "enunciado": "Em \"**Muitas** árvores **nativas dependem** dessa visita\", se \"árvores\" fosse trocada por \"vegetação\", com os ajustes necessários, a frase seria:",
+  "alternativas": {
+   "A": "Muita vegetação nativas depende dessa visita.",
+   "B": "Muitas vegetação nativa depende dessa visita.",
+   "C": "Muita vegetação nativa dependem dessa visita.",
+   "D": "Muita vegetação nativa depende dessa visita.",
+   "E": "Muito vegetação nativa depende dessa visita."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Pronome, adjetivo e verbo passam ao singular.\n\n- **A:** O adjetivo concorda no **singular**.\n- **B:** \"Muita\" deve ficar no **singular**.\n- **C:** O verbo concorda no **singular**.\n- **E:** \"Vegetação\" é **feminino**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0034",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T28",
+  "enunciado": "Em \"O time que **atacava** para cima **cansava**\", os dois verbos estão no singular porque concordam, respectivamente, com",
+  "alternativas": {
+   "A": "\"nós\" e \"o time\".",
+   "B": "\"cima\", termo mais próximo, e \"o time\".",
+   "C": "\"que\" (o time) e \"o time\".",
+   "D": "\"o time\" e \"cima\".",
+   "E": "\"ladeira\" e \"que\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O relativo retoma \"time\", e \"o time\" é o sujeito da oração principal.\n\n- **A:** Com \"nós\", seria \"**atacávamos**\".\n- **B:** \"Para cima\" é **adjunto adverbial**.\n- **D:** Adjunto adverbial **não** determina concordância.\n- **E:** \"Ladeira\" está em outra **frase**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0035",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T29",
+  "enunciado": "O título \"Minha voz **são as mãos** dos outros\" traz o verbo \"ser\" no plural. Isso está de acordo com a norma-padrão porque o verbo",
+  "alternativas": {
+   "A": "é impessoal.",
+   "B": "concorda com um sujeito composto.",
+   "C": "concorda com \"outros\", seu sujeito.",
+   "D": "deve sempre concordar com o último termo da frase.",
+   "E": "pode concordar com o predicativo no plural."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Entre um termo singular e outro plural que nomeiam coisas, o \"ser\" tende ao plural.\n\n- **A:** Há sujeito: \"**minha voz**\".\n- **B:** O sujeito é **simples**.\n- **C:** \"Outros\" integra \"**dos outros**\".\n- **D:** O último termo é \"**outros**\", e essa regra não existe.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0036",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T30",
+  "enunciado": "Em \"**Havia** um único ponto [...] em que as três coisas se alinhavam\", se \"um único ponto\" passasse a \"dois pontos\", o verbo",
+  "alternativas": {
+   "A": "continuaria no singular: \"havia\".",
+   "B": "iria para o plural: \"haviam\".",
+   "C": "iria para \"existia\".",
+   "D": "iria para \"tinham\".",
+   "E": "iria para \"houveram\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Haver\", com sentido de existir, é impessoal.\n\n- **B:** O verbo impessoal **não** varia.\n- **C:** Com \"existir\", seria \"**existiam**\".\n- **D:** \"Ter\" com sentido de existir é uso **informal** e não vai ao plural.\n- **E:** Também é **plural** indevido.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0037",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T31",
+  "enunciado": "Em \"Não **faltam** campanhas que **peçam** ao morador\", se \"campanhas\" fosse trocado por \"campanha\", a frase correta seria:",
+  "alternativas": {
+   "A": "Não falta campanha que pede-se ao morador.",
+   "B": "Não falta campanha que peça ao morador.",
+   "C": "Não falta campanha que peçam ao morador.",
+   "D": "Não faltam campanha que peça ao morador.",
+   "E": "Não faltaram campanha que pedisse ao morador."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os dois verbos passam ao singular: \"campanha\" é sujeito do primeiro, e \"que\" a retoma no segundo.\n\n- **A:** O \"se\" **muda** a construção, e \"que\" exige próclise.\n- **C:** \"Que\" retoma \"**campanha**\", no singular.\n- **D:** O verbo concorda com o sujeito **posposto**.\n- **E:** Mudam o **tempo** e a concordância.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0038",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T32",
+  "enunciado": "Em \"**Os outros bichos**, deslumbrados, **passaram** a olhar somente para o alto\", se o sujeito fosse \"A bicharada\", a frase correta seria:",
+  "alternativas": {
+   "A": "A bicharada, deslumbrados, passaram a olhar para o alto.",
+   "B": "As bicharada, deslumbrada, passou a olhar para o alto.",
+   "C": "A bicharada, deslumbrados, passou a olhar para o alto.",
+   "D": "A bicharada, deslumbrada, passou a olhar para o alto.",
+   "E": "A bicharada, deslumbrada, passaram a olhar para o alto."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Coletivo singular: verbo e adjetivo no singular feminino.\n\n- **A:** O coletivo pede **singular**.\n- **B:** O artigo concorda no **singular**.\n- **C:** O adjetivo concorda com \"**bicharada**\".\n- **E:** O verbo concorda com o **singular**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0039",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T33",
+  "enunciado": "Em \"**Recomenda-se** a leitura\", se \"a leitura\" fosse trocado por \"outros romances da autora\", a frase correta seria:",
+  "alternativas": {
+   "A": "Recomendaram-se-á outros romances da autora.",
+   "B": "São recomendado outros romances da autora.",
+   "C": "Recomendam-se outros romances da autora.",
+   "D": "Recomendam outros romances-se da autora.",
+   "E": "Recomenda-se outros romances da autora."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Voz passiva sintética: outros romances são recomendados.\n\n- **A:** A forma **não existe**.\n- **B:** O particípio concorda: \"**recomendados**\".\n- **D:** O pronome se liga ao **verbo**.\n- **E:** O sujeito é **plural**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0040",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T34",
+  "enunciado": "Em \"**Dela dependem** o pescador, o navio que entra no porto e o banhista\", o verbo poderia ficar também no singular, \"depende\", porque o sujeito composto",
+  "alternativas": {
+   "A": "tem três núcleos, e não dois.",
+   "B": "vem posposto ao verbo.",
+   "C": "vem depois de ponto-final.",
+   "D": "está ligado por \"e\", que sempre permite o singular.",
+   "E": "é formado por seres de naturezas diferentes."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sujeito composto depois do verbo: plural ou concordância com \"o pescador\".\n\n- **A:** O **número** de núcleos não autoriza o singular.\n- **C:** A **pontuação** não interfere.\n- **D:** Antes do verbo, a regra é o **plural**.\n- **E:** Isso **não** é critério de concordância.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

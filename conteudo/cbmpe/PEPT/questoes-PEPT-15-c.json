@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-15-0023",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T17",
+  "enunciado": "Em \"O bairro, que nunca precisara de mais de uma, **encantou-se**\", a ênclise pode ser trocada por próclise, sem erro, porque",
+  "alternativas": {
+   "A": "o verbo está no futuro do presente.",
+   "B": "\"bairro\" é substantivo masculino.",
+   "C": "a próclise é a única posição correta após vírgula.",
+   "D": "não há palavra que obrigue a uma das posições.",
+   "E": "\"nunca\" atrai o pronome do verbo \"encantar\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Com sujeito expresso e sem palavra atrativa junto ao verbo, as duas posições são aceitas.\n\n- **A:** \"Encantou\" está no **pretérito perfeito**.\n- **B:** O gênero **não** interfere.\n- **C:** Se fosse, a frase do texto estaria **errada**.\n- **E:** \"Nunca\" pertence à **oração intercalada**, e não a \"encantou\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0024",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T18",
+  "enunciado": "Em \"**Hoje**, uma das hipóteses mais estudadas afirma [...]. Outra sugere que ele **nos mantém** alertas\", o pronome \"nos\" está antes do verbo porque",
+  "alternativas": {
+   "A": "a conjunção integrante \"que\" exerce atração.",
+   "B": "o advérbio \"hoje\" atrai o pronome.",
+   "C": "\"alertas\" está no plural.",
+   "D": "o verbo \"manter\" nunca aceita pronome em ênclise.",
+   "E": "a frase é interrogativa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Em orações subordinadas com \"que\", a próclise é obrigatória.\n\n- **B:** Está em **outra** frase e seguido de vírgula.\n- **C:** O plural **não** interfere.\n- **D:** Aceita: \"Mantém-nos alertas\".\n- **E:** É **declarativa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0025",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T19",
+  "enunciado": "A frase \"Vocês são poucos, mas nós **os conhecemos** pelo nome\" foi reescrita. Assinale a alternativa em que a colocação do pronome está **incorreta**.",
+  "alternativas": {
+   "A": "Conhecemo-los pelo nome.",
+   "B": "Já os conhecemos pelo nome.",
+   "C": "Queremos conhecê-los pelo nome.",
+   "D": "Não os conhecemos pelo nome.",
+   "E": "Não conhecemos-os pelo nome."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Não\" atrai o pronome; além disso, a ênclise seria \"conhecemo-los\".\n\n- **A:** **Correta**: cai o \"s\" e o pronome vira \"-los\".\n- **B:** **Correta**: \"já\" atrai o pronome.\n- **C:** **Correta**: ênclise ao infinitivo.\n- **D:** **Correta**: próclise com palavra negativa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0026",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T20",
+  "enunciado": "Se o trecho \"Ele pediu um canteiro\" fosse continuado com um pronome, a colocação correta seria:",
+  "alternativas": {
+   "A": "Elas deram-o o canteiro com alegria.",
+   "B": "Elas lhe deram o canteiro com alegria.",
+   "C": "Lhe deram o canteiro com alegria.",
+   "D": "Não deram-lhe o canteiro com alegria.",
+   "E": "Elas dariam-lhe o canteiro com alegria."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sujeito expresso: a próclise é aceita, e \"lhe\" é objeto indireto.\n\n- **A:** Dar algo **a** alguém: \"lhe\".\n- **C:** Não se inicia frase com pronome **átono**.\n- **D:** \"Não\" exige **próclise**.\n- **E:** No futuro do pretérito, não há **ênclise**: \"dar-lhe-iam\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0027",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T21",
+  "enunciado": "Em \"quem nunca **se pergunta**\", a próclise é obrigatória. Se a palavra \"nunca\" fosse retirada, a construção",
+  "alternativas": {
+   "A": "dispensaria o pronome por ser reflexivo.",
+   "B": "ficaria incorreta com qualquer colocação.",
+   "C": "continuaria com próclise, por causa de \"quem\".",
+   "D": "passaria a exigir ênclise: \"quem pergunta-se\".",
+   "E": "passaria a exigir mesóclise."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Pronomes relativos e interrogativos, como \"quem\", também atraem o pronome átono.\n\n- **A:** Sem ele, o **sentido** muda.\n- **B:** \"Quem se pergunta\" é **correta**.\n- **D:** \"**Quem**\" atrai o pronome.\n- **E:** A mesóclise só ocorre no **futuro**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0028",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T22",
+  "enunciado": "Em \"**Sentou-se** na sexta fila\", a ênclise é obrigatória porque",
+  "alternativas": {
+   "A": "o verbo está no futuro.",
+   "B": "há palavra negativa antes do verbo.",
+   "C": "o pronome átono não pode iniciar a frase.",
+   "D": "\"fila\" é substantivo feminino.",
+   "E": "o verbo está no pretérito perfeito do indicativo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Na norma-padrão, não se começa período com \"se\".\n\n- **A:** Está no **passado**.\n- **B:** Não há **negação**.\n- **D:** O gênero **não** interfere.\n- **E:** O tempo **não** é o motivo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0029",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T23",
+  "enunciado": "Em \"a diversidade funciona como seguro: se uma praga atinge um tipo de feijão, outro pode resistir\", a segunda parte foi reescrita com pronome. Assinale a alternativa correta.",
+  "alternativas": {
+   "A": "se uma praga atingir-lo-á, outro pode resistir",
+   "B": "se uma praga atinge-lhe, outro pode resistir",
+   "C": "se uma praga lhe atinge, outro pode resistir",
+   "D": "se uma praga o atinge, outro pode resistir",
+   "E": "se uma praga atinge ele, outro pode resistir"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Se\", conjunção, atrai o pronome.\n\n- **A:** A forma **não existe**.\n- **B:** Erro de **regência** e de colocação.\n- **C:** \"Atingir\" pede objeto **direto**: \"o\".\n- **E:** \"Ele\" como objeto é uso **coloquial**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0030",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T24",
+  "enunciado": "Em \"**esqueci-o** no mesmo dia\", a forma \"-o\" é usada porque o verbo termina em vogal. Assinale a alternativa em que a forma do pronome está correta.",
+  "alternativas": {
+   "A": "Resolvi comprá-lo de novo.",
+   "B": "Ele comprou-no de novo.",
+   "C": "Nós compramos-o de novo.",
+   "D": "Elas compraram-lo de novo.",
+   "E": "Resolvi comprar-o de novo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Verbo em \"-r\": cai o \"r\" e o pronome vira \"-lo\".\n\n- **B:** Verbo em ditongo oral: \"**comprou-o**\".\n- **C:** Verbo em \"-s\": \"**compramo-lo**\".\n- **D:** Verbo em som nasal: \"**compraram-no**\".\n- **E:** Com verbo em \"-r\", usa-se \"-**lo**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0031",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T25",
+  "enunciado": "Em \"**Não se afaste** do fogão\", o pronome vem antes do verbo por causa",
+  "alternativas": {
+   "A": "do início da frase.",
+   "B": "da palavra negativa.",
+   "C": "da vírgula.",
+   "D": "do verbo no imperativo.",
+   "E": "da palavra \"fogão\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Não\" atrai o pronome átono.\n\n- **A:** O início **impede** a próclise sem palavra atrativa.\n- **C:** Não há **vírgula** no trecho.\n- **D:** Sem \"não\", seria \"**Afaste-se**\".\n- **E:** Substantivo **não** atrai pronome.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0032",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T26",
+  "enunciado": "Em \"para que ele **não desligue**\", se fosse acrescentado o pronome que substitui \"o celular\", o resultado correto seria:",
+  "alternativas": {
+   "A": "para que ele não desligue-lhe",
+   "B": "para que ele não desligue-o",
+   "C": "para que ele não lhe desligue",
+   "D": "para que ele não desligá-lo",
+   "E": "para que ele não o desligue"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Não\" e \"que\" atraem o pronome.\n\n- **A:** Erro de **colocação** e de regência.\n- **B:** Palavra negativa exige **próclise**.\n- **C:** \"Desligar\" pede objeto **direto**.\n- **D:** O verbo deve ficar no **subjuntivo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0033",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T27",
+  "enunciado": "Em \"**Protegê-las** não exige coragem\", a ênclise está correta. Se a frase começasse com \"Para\", as duas formas aceitas seriam:",
+  "alternativas": {
+   "A": "Para protegê-las / Para lhes proteger",
+   "B": "Para protegê-las / Para as proteger",
+   "C": "Para proteger-as / Para as proteger",
+   "D": "Para proteger-lhes / Para as proteger",
+   "E": "Para protegê-las / Para proteger elas"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Com infinitivo precedido de preposição, admitem-se as duas posições.\n\n- **A:** \"Proteger\" pede objeto **direto**.\n- **C:** Verbo em \"-r\": \"**protegê-las**\".\n- **D:** O pronome é \"**as**\".\n- **E:** \"Elas\" como objeto é uso **coloquial**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0034",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T28",
+  "enunciado": "Em \"O couro **riscou-se** logo no primeiro lance\", se a frase começasse com \"Logo\", a forma correta, sem vírgula, seria:",
+  "alternativas": {
+   "A": "Logo riscar-se-á o couro.",
+   "B": "Logo riscou o couro-se.",
+   "C": "Logo se riscou o couro.",
+   "D": "Se logo riscou o couro.",
+   "E": "Logo riscou-se o couro."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Advérbio sem vírgula atrai o pronome.\n\n- **A:** Muda o **tempo** verbal.\n- **B:** Pronome átono se liga ao **verbo**.\n- **D:** Não se inicia frase com pronome **átono**.\n- **E:** O advérbio, sem pausa, exige **próclise**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0035",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T29",
+  "enunciado": "Em \"Não havia como **traduzi-lo** a tempo\", o pronome poderia vir antes do verbo principal, na forma:",
+  "alternativas": {
+   "A": "Não havia como o traduzir a tempo.",
+   "B": "Não havia como traduzir ele a tempo.",
+   "C": "Não havia como lhe traduzir a tempo.",
+   "D": "Não o havia como traduzir a tempo.",
+   "E": "Não havia como lo traduzir a tempo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Como\" atrai o pronome, que volta à forma \"o\".\n\n- **B:** \"Ele\" como objeto é uso **coloquial**.\n- **C:** O objeto é **direto**: traduzir algo.\n- **D:** O pronome completa \"**traduzir**\", e não \"haver\".\n- **E:** A forma \"**lo**\" só aparece depois do verbo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0036",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T30",
+  "enunciado": "Em \"Liguei o aparelho, que **me levou**, com precisão, até o ponto\", a próclise é exigida",
+  "alternativas": {
+   "A": "pela vírgula depois de \"aparelho\".",
+   "B": "pela expressão \"com precisão\".",
+   "C": "pelo substantivo \"aparelho\".",
+   "D": "pelo pronome relativo \"que\".",
+   "E": "pelo verbo no passado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Palavra atrativa em oração subordinada adjetiva.\n\n- **A:** A vírgula **não** atrai pronome.\n- **B:** Vem **depois** do verbo.\n- **C:** Substantivo **não** atrai pronome.\n- **E:** O **tempo** não interfere.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0037",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T31",
+  "enunciado": "A frase \"a pilha atirada no lixo comum contamina o solo\" foi reescrita com o pronome adequado. Assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Essa pilha sempre contamina-o.",
+   "B": "Essa pilha sempre lhe contamina.",
+   "C": "Essa pilha sempre contamina ele.",
+   "D": "Essa pilha sempre contamina-lhe.",
+   "E": "Essa pilha sempre o contamina."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Sempre\" atrai o pronome, e \"contaminar\" pede objeto direto.\n\n- **A:** O advérbio exige **próclise**.\n- **B:** O verbo pede objeto **direto**.\n- **C:** \"Ele\" como objeto é uso **coloquial**.\n- **D:** Erro de **regência** e de colocação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0038",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T32",
+  "enunciado": "Em \"**abocanhou-o** com cuidado e **o pôs** sobre a cangalha\", o pronome aparece depois do primeiro verbo e antes do segundo. Sobre isso, é correto afirmar que",
+  "alternativas": {
+   "A": "a próclise em \"o pôs\" está errada.",
+   "B": "o verbo \"pôr\" não admite ênclise.",
+   "C": "\"e\" é palavra negativa e, por isso, exige próclise.",
+   "D": "as duas posições são aceitas nesse contexto.",
+   "E": "a ênclise em \"abocanhou-o\" está errada."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Não há palavra atrativa forte; a ênclise e a próclise são possíveis depois de \"e\".\n\n- **A:** Depois da conjunção \"e\", ela é **aceita**.\n- **B:** Admite: \"**pô-lo**\", \"pôs-no\".\n- **C:** \"E\" é conjunção **aditiva**.\n- **E:** O verbo inicia a **oração**: a ênclise é adequada.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0039",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T33",
+  "enunciado": "Em \"O recurso [...] **sustenta-se** porque os objetos sabem menos\", se a palavra \"não\" fosse colocada antes do verbo, o trecho seria:",
+  "alternativas": {
+   "A": "se não sustenta",
+   "B": "não sustenta-se",
+   "C": "não sustentar-se-ia",
+   "D": "não sustenta se",
+   "E": "não se sustenta"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Palavra negativa exige próclise.\n\n- **A:** Muda o **sentido**: parece condição.\n- **B:** O advérbio \"**não**\" atrai o pronome.\n- **C:** Muda o **tempo** e ignora a atração.\n- **D:** Falta a **ligação** correta do pronome.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0040",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T34",
+  "enunciado": "Em \"já que a Lua também **se desloca**\", a próclise se justifica",
+  "alternativas": {
+   "A": "pelas palavras \"que\" e \"também\".",
+   "B": "pelo fim do período.",
+   "C": "pelo substantivo \"Lua\".",
+   "D": "pela vírgula antes de \"já que\".",
+   "E": "pelo verbo no presente."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** As duas palavras atraem o pronome.\n\n- **B:** A **posição** na frase não interfere.\n- **C:** Substantivo **não** atrai pronome.\n- **D:** A **vírgula** não atrai pronome.\n- **E:** O **tempo** não interfere.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

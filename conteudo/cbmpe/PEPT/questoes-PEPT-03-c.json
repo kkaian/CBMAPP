@@ -1,0 +1,362 @@
+[
+ {
+  "id": "PEPT-03-0023",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T17",
+  "enunciado": "Em \"Ali, em letra miúda, **cabia o bairro inteiro**\", a figura de linguagem presente é a",
+  "alternativas": {
+   "A": "metonímia, pois \"bairro\" está no lugar dos moradores.",
+   "B": "antítese, pois \"miúda\" se opõe a \"cabia\".",
+   "C": "eufemismo, pois se suaviza uma notícia ruim.",
+   "D": "onomatopeia, pois se imita o som do lápis.",
+   "E": "pleonasmo, pois a mesma ideia aparece duas vezes na frase."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Toma-se o lugar pelas pessoas que vivem nele e por suas compras.\n\n- **B:** Os termos não têm sentidos **opostos**.\n- **C:** Não há fato **desagradável** suavizado.\n- **D:** Não há imitação de **som**.\n- **E:** Não há **repetição** de sentido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0024",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T18",
+  "enunciado": "Em \"o bocejo ajuda a resfriar o cérebro, **como a ventoinha de um computador**\", há",
+  "alternativas": {
+   "A": "hipérbole.",
+   "B": "comparação.",
+   "C": "antítese.",
+   "D": "metáfora.",
+   "E": "eufemismo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Dois elementos são aproximados com o conectivo \"como\".\n\n- **A:** Não há **exagero**.\n- **C:** Não há ideias **opostas**.\n- **D:** O conectivo está **expresso**.\n- **E:** Nada é **suavizado**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0025",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T19",
+  "enunciado": "Em \"Ela está bem. O estojo dela, não.\", o efeito de humor resulta, principalmente,",
+  "alternativas": {
+   "A": "da imitação do som do carro freando.",
+   "B": "da repetição do nome da colega nas duas frases.",
+   "C": "do exagero ao descrever os ferimentos da colega.",
+   "D": "da quebra de expectativa causada pela frase curta.",
+   "E": "do uso de palavras em sentido oposto ao que dizem."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Depois da notícia tranquilizadora, surge um dano inesperado e pequeno.\n\n- **A:** Não há **onomatopeia**.\n- **B:** O nome **não** é repetido.\n- **C:** Ela **não** se feriu.\n- **E:** Não há **ironia**: o estojo, de fato, não ficou bem.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0026",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T20",
+  "enunciado": "Em \"Um terreno [...] **abastece**, hoje, **a cozinha de quarenta famílias**\", o termo \"cozinha\" está empregado por",
+  "alternativas": {
+   "A": "onomatopeia, pois lembra o barulho das panelas.",
+   "B": "hipérbole, pois quarenta é número exagerado.",
+   "C": "antítese, pois \"cozinha\" se opõe a \"terreno\".",
+   "D": "ironia, pois as famílias não têm cozinha.",
+   "E": "metonímia, pois o lugar representa a alimentação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Abastecer a cozinha é abastecer de alimentos as famílias.\n\n- **A:** Não há imitação de **som**.\n- **B:** O número é **informação** da notícia.\n- **C:** Não são ideias **contrárias**.\n- **D:** O texto não diz isso nem sugere o **contrário**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0027",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T21",
+  "enunciado": "Em \"**especialistas de cinco minutos**\", o autor emprega",
+  "alternativas": {
+   "A": "comparação, pois aproxima duas ideias por meio de conectivo.",
+   "B": "eufemismo, pois suaviza a morte de alguém.",
+   "C": "ironia, pois sugere que não são especialistas de verdade.",
+   "D": "sinestesia, pois mistura sentidos do corpo.",
+   "E": "sentido literal, pois informa o tempo de um curso."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ninguém se torna especialista em cinco minutos: diz-se o contrário do que se pensa.\n\n- **A:** Não há **conectivo** comparativo.\n- **B:** Não há esse **assunto**.\n- **D:** Não há mistura de **sensações**.\n- **E:** O sentido é **crítico**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0028",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T22",
+  "enunciado": "Em \"o cinema, **como certos doentes**, melhorava um pouco antes do fim\", há",
+  "alternativas": {
+   "A": "comparação que atribui ao cinema uma melhora enganosa.",
+   "B": "metonímia, pois \"doentes\" representa os médicos.",
+   "C": "hipérbole, pois o público foi enorme.",
+   "D": "metáfora, pois não há conectivo entre os termos.",
+   "E": "ironia, pois Odete estava feliz com o fechamento do local."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ligada por \"como\", ela antecipa o encerramento.\n\n- **B:** Não há essa **troca**.\n- **C:** Foram só **onze** ingressos.\n- **D:** O conectivo \"**como**\" aparece.\n- **E:** Não há sinal de **felicidade**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0029",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T23",
+  "enunciado": "Em \"Se o inverno falha, **a dívida espera**\", a figura de linguagem é a",
+  "alternativas": {
+   "A": "comparação, pois há conectivo entre os termos.",
+   "B": "onomatopeia, pois se imita o som da chuva.",
+   "C": "antítese, pois \"inverno\" se opõe a \"dívida\".",
+   "D": "personificação, pois a dívida age como pessoa.",
+   "E": "hipérbole, pois a dívida é exagerada."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Esperar\" é ação humana atribuída à dívida.\n\n- **A:** Não há **conectivo** comparativo.\n- **B:** Não há imitação de **som**.\n- **C:** Não são ideias **contrárias**.\n- **E:** Não há **exagero**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0030",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T24",
+  "enunciado": "Em \"Sob o temporal, **é uma pluma**; no sol, **vira uma âncora**\", as expressões destacadas formam",
+  "alternativas": {
+   "A": "sentidos literais, comprovados pela Física.",
+   "B": "comparações com a mesma ideia de leveza.",
+   "C": "personificações do temporal e do sol.",
+   "D": "eufemismos para falar do mau tempo.",
+   "E": "metáforas em contraste entre leve e pesado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A pluma representa a leveza; a âncora, o peso, sem conectivo de comparação.\n\n- **A:** O narrador **brinca** com a Física.\n- **B:** Não há **conectivo**, e as ideias se opõem.\n- **C:** As imagens se referem ao **guarda-chuva**.\n- **D:** Nada é **suavizado**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0031",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T25",
+  "enunciado": "A última frase, \"E não faz barulho de sirene\", sugere, de modo indireto, que",
+  "alternativas": {
+   "A": "a prevenção deve ser feita em silêncio.",
+   "B": "os bombeiros deveriam desligar a sirene à noite.",
+   "C": "prevenir evita a chegada dos bombeiros à casa.",
+   "D": "os incêndios pequenos não fazem barulho.",
+   "E": "a sirene atrapalha o combate ao fogo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A sirene representa a emergência que a prevenção impede.\n\n- **A:** O sentido é **figurado**.\n- **B:** Não há essa **crítica**.\n- **D:** A frase fala da **prevenção**.\n- **E:** O texto **não** diz isso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0032",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T26",
+  "enunciado": "Em \"É como arrumar a mala, desfazê-la e arrumá-la de novo a cada chamada: **a viagem até acontece, mas o avião não espera**\", a imagem representa",
+  "alternativas": {
+   "A": "a rapidez de quem faz várias coisas ao mesmo tempo.",
+   "B": "o tempo perdido a cada troca de tarefa.",
+   "C": "a alegria de chegar cedo ao destino.",
+   "D": "o cansaço de quem viaja a trabalho.",
+   "E": "a necessidade de levar o celular na viagem."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A tarefa até sai, mas o prazo não aguarda quem se interrompe.\n\n- **A:** A imagem mostra o **contrário**.\n- **C:** O avião \"**não espera**\": há perda.\n- **D:** A viagem é **figurada**.\n- **E:** Não se fala de viagem **real**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0033",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T27",
+  "enunciado": "Em \"A jataí mantém sentinelas que pairam diante da porta, **como porteiros que nunca tiram férias**\", a comparação ressalta",
+  "alternativas": {
+   "A": "a preguiça das sentinelas.",
+   "B": "a vigilância constante do ninho.",
+   "C": "o cansaço das abelhas.",
+   "D": "o tamanho reduzido da entrada do ninho.",
+   "E": "a agressividade da espécie."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** As sentinelas ficam sempre a postos.\n\n- **A:** A ideia é o **oposto**.\n- **C:** O texto não fala em **cansaço**.\n- **D:** Não há referência a **tamanho**.\n- **E:** Elas são \"**mansas**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0034",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T28",
+  "enunciado": "Em \"**com cheiro de loja**\", ao falar da bola de couro, o narrador",
+  "alternativas": {
+   "A": "informa que a bola estava estragada.",
+   "B": "critica os donos de loja.",
+   "C": "indica que ela era recém-comprada.",
+   "D": "afirma que a bola não tinha cheiro.",
+   "E": "exagera o tamanho da bola."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O cheiro sugere novidade e diferença em relação à bola de meia.\n\n- **A:** A ideia é de coisa **nova**.\n- **B:** Não há **crítica**.\n- **D:** O trecho **menciona** cheiro.\n- **E:** Não se trata de **tamanho**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0035",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T29",
+  "enunciado": "O título \"Minha voz são as mãos dos outros\" associa \"voz\" e \"mãos\" para indicar que",
+  "alternativas": {
+   "A": "a intérprete perdeu a voz e usa gestos.",
+   "B": "os ouvintes devem aprender a cantar.",
+   "C": "a intérprete imita a voz de outras pessoas.",
+   "D": "a intérprete fala em português o que surdos sinalizam.",
+   "E": "as mãos das pessoas surdas produzem sons ao sinalizar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** As mãos das pessoas surdas se tornam a voz dela.\n\n- **A:** Ela **ouve e fala** português.\n- **B:** Não há essa **ideia**.\n- **C:** O sentido é **figurado**.\n- **E:** A língua é **visual**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0036",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T30",
+  "enunciado": "Em \"o mar **não gosta de ser desenhado**\", a figura de linguagem presente é",
+  "alternativas": {
+   "A": "hipérbole.",
+   "B": "comparação explícita.",
+   "C": "pleonasmo.",
+   "D": "eufemismo.",
+   "E": "personificação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Atribui-se gosto, sentimento humano, ao mar.\n\n- **A:** Não há **exagero** de quantidade.\n- **B:** Não há **conectivo** comparativo.\n- **C:** Não há **repetição** de ideia.\n- **D:** Nada **desagradável** é suavizado.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0037",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T31",
+  "enunciado": "Em \"“Fora” é sempre **o quintal de alguém**\", o autor emprega uma metáfora para dizer que",
+  "alternativas": {
+   "A": "o lixo descartado sempre atinge alguma pessoa.",
+   "B": "todos os moradores da cidade têm quintal em casa.",
+   "C": "cada um deve cuidar só do seu quintal.",
+   "D": "o lixo deve ser enterrado no quintal.",
+   "E": "quintais são lugares sujos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Não existe lugar vazio: o que sai de um lugar chega a outro.\n\n- **B:** O sentido é **figurado**.\n- **C:** A ideia é de responsabilidade **coletiva**.\n- **D:** Não há essa **orientação**.\n- **E:** Não é o **tema** da frase.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0038",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T32",
+  "enunciado": "Em \"um bicho de quatro hélices, que zumbia **feito marimbondo**\", a palavra \"feito\" introduz",
+  "alternativas": {
+   "A": "eufemismo, para suavizar o barulho.",
+   "B": "metáfora, sem palavra de ligação.",
+   "C": "metonímia, com a parte no lugar do todo.",
+   "D": "comparação, com o sentido de \"como\".",
+   "E": "hipérbole, pelo exagero no número de hélices."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Uso comum na fala: \"feito\" = \"igual a\".\n\n- **A:** A imagem **reforça** o barulho.\n- **B:** A ligação é feita por \"**feito**\".\n- **C:** Não há essa **troca**.\n- **E:** Quatro hélices **não** é exagero.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0039",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T33",
+  "enunciado": "Em \"Há livros que **gritam** na vitrine. [...] prefere **sussurrar**\", os verbos destacados formam, em relação ao romance,",
+  "alternativas": {
+   "A": "personificação com ideias opostas.",
+   "B": "metonímia do autor pela obra.",
+   "C": "eufemismo com ideias iguais.",
+   "D": "onomatopeia do barulho da loja.",
+   "E": "comparação com conectivo expresso."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Livros não têm voz: gritar e sussurrar opõem o chamativo ao discreto.\n\n- **B:** Fala-se dos **livros**, e não do autor.\n- **C:** As ideias são **opostas**.\n- **D:** Não há imitação de **som**.\n- **E:** Não há \"**como**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0040",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T34",
+  "enunciado": "O título \"O mar que respira\" constrói uma figura de linguagem ao",
+  "alternativas": {
+   "A": "comparar o mar com a Lua por meio de \"como\".",
+   "B": "atribuir ao mar uma ação de ser vivo.",
+   "C": "imitar o som das ondas.",
+   "D": "exagerar o tamanho do mar.",
+   "E": "opor o mar à terra."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Personificação: o vaivém das marés lembra a respiração.\n\n- **A:** Não há **conectivo** no título.\n- **C:** Não há **onomatopeia**.\n- **D:** Não se trata de **tamanho**.\n- **E:** Não há **antítese**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
