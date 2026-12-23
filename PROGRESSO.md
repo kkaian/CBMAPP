@@ -747,6 +747,14 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Português do CBMPE: conteúdo nos 18 tópicos e primeiro lote de questões.**
+  - **Banca:** padrão da AOCP tirado de quatro provas de 2023 (CBMPE e PMPE, soldado e 2º tenente), em `docs/AOCP.md`. Os cadernos não têm gabarito, então só o estilo foi usado.
+  - **Conteúdo:** 8 tópicos com texto próprio completo (PEPT-01, 03, 04, 05, 06, 10, 16 e 18); os outros 10 mantêm resumo e teoria do CBMAL e ganharam um complemento sobre a AOCP. Os 18 têm "Manias da banca".
+  - **Questões:** 216 inéditas, 12 por tópico (meta: 40 por tópico, 720). De A a E, com o motivo de cada alternativa no comentário; gabarito dividido entre as letras; 6 textos-base próprios. Sem revisão humana: conferir pelo uso e pelo botão de reporte.
+  - **Ferramentas:** `scripts/montar-multipla.mjs` converte rascunho em JSON; o build passou a combinar o `.md` próprio com o aproveitado, seção por seção.
+  - **Banco parcial:** a missão das 7 matérias e a do simulado completo, e os simulados Completo e Mini, só aparecem quando há questões suficientes (`coberturaDoBanco`). No CBMAL nada muda.
+  - **Testado:** os 18 tópicos e 48 questões na tela, em largura de celular, sem erro no console. **Não testado:** conta real.
+  - **Próximos passos:** segundo lote de Português (+28 por tópico) ou a próxima matéria, à escolha do usuário.
 - **23/12** — **Segundo concurso: CBMPE Soldado (AOCP).** Só a funcionalidade; as questões serão feitas aos poucos, com provas de exemplo que o usuário vai mandar.
   - **Troca:** Mais › Concurso abre o outro concurso (recarrega o app) e define o **principal**, que abre sempre. O principal fica nos metadados da conta (`concurso_principal`), então vale em todos os aparelhos; feito sem internet, sobe depois. O cadastro pergunta o concurso. Contas antigas continuam no CBMAL sem fazer nada.
   - **Conteúdo:** 144 tópicos do Anexo II; 81 aproveitam resumo e teoria do CBMAL e 2 de redação foram escritos do edital. Os outros 61 estão vazios. As lacunas de cada tópico aparecem na tela ("Ainda falta"). As manias da banca não foram aproveitadas.

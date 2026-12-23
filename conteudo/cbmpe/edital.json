@@ -31,16 +31,6 @@
  ],
  "minimoTotal": 18,
  "ajustes": {
-  "PT-01": [
-   [
-    "Em Cebraspe, extrapolação = **ERRADO**.",
-    "Na múltipla escolha, a alternativa que extrapola é a errada mais comum."
-   ],
-   [
-    "Na dúvida real, lembre que na Cebraspe **um item errado anula um certo**: deixar em branco é estratégia legítima.",
-    "Na dúvida real, elimine as alternativas que extrapolam e marque a que sobrar: na AOCP, errar não tira ponto."
-   ]
-  ],
   "PT-08": [
    [
     "a questão de reescrita mais clássica da Cebraspe sobre o assunto",
@@ -115,10 +105,7 @@
    "topicos": [
     {
      "codigo": "PEPT-01",
-     "nome": "Compreensão e interpretação de textos",
-     "reaproveita": [
-      "PT-01"
-     ]
+     "nome": "Compreensão e interpretação de textos"
     },
     {
      "codigo": "PEPT-02",
@@ -133,25 +120,15 @@
     },
     {
      "codigo": "PEPT-04",
-     "nome": "Relações semânticas entre orações, períodos e parágrafos",
-     "reaproveita": [
-      "PT-07"
-     ],
-     "falta": "as relações de subordinação (por enquanto, em Sintaxe)"
+     "nome": "Relações semânticas entre orações, períodos e parágrafos"
     },
     {
      "codigo": "PEPT-05",
-     "nome": "Ortografia oficial",
-     "reaproveita": [
-      "PT-03"
-     ]
+     "nome": "Ortografia oficial"
     },
     {
      "codigo": "PEPT-06",
-     "nome": "Acentuação gráfica",
-     "reaproveita": [
-      "PT-03"
-     ]
+     "nome": "Acentuação gráfica"
     },
     {
      "codigo": "PEPT-07",
@@ -178,8 +155,7 @@
     },
     {
      "codigo": "PEPT-10",
-     "nome": "Funções do “que” e do “se”",
-     "falta": "o tópico completo (há uma introdução em Classes de palavras)"
+     "nome": "Funções do “que” e do “se”"
     },
     {
      "codigo": "PEPT-11",
@@ -229,11 +205,7 @@
     },
     {
      "codigo": "PEPT-18",
-     "nome": "Variação linguística",
-     "reaproveita": [
-      "PT-15"
-     ],
-     "falta": "as variações regional, social e histórica (só a parte de formalidade foi aproveitada)"
+     "nome": "Variação linguística"
     }
    ]
   },

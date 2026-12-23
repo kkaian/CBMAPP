@@ -1,0 +1,231 @@
+[
+ {
+  "id": "PEPT-14-0001",
+  "topico": "PEPT-14",
+  "enunciado": "Assinale a alternativa em que a regência verbal está de acordo com a norma-padrão.",
+  "alternativas": {
+   "A": "Obedeça o regulamento.",
+   "B": "Prefiro café do que chá.",
+   "C": "Assistimos o jogo na praça.",
+   "D": "Assistimos ao jogo na praça.",
+   "E": "Cheguei no quartel cedo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Assistir\", no sentido de ver, pede a preposição \"a\".\n\n- **A:** \"Obedecer\" pede \"a\": **ao** regulamento.\n- **B:** Prefere-se uma coisa **a** outra: café **a** chá.\n- **C:** Falta a preposição: **ao** jogo.\n- **E:** \"Chegar\" pede \"a\": **ao** quartel.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0002",
+  "topico": "PEPT-14",
+  "enunciado": "O verbo \"aspirar\" foi empregado com o sentido de **desejar**, e com regência correta, em:",
+  "alternativas": {
+   "A": "Ela aspirou o pó da sala.",
+   "B": "Ela aspira ao posto de sargento.",
+   "C": "Ela aspirou a fumaça do incêndio.",
+   "D": "Ela aspira o posto de sargento.",
+   "E": "Ela lhe aspira há anos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Aspirar **a** = desejar, pretender.\n\n- **A:** O sentido é de sugar, inalar.\n- **C:** O \"a\" é só artigo: o sentido é de inalar.\n- **D:** Sem preposição, significaria inalar.\n- **E:** \"Aspirar\" não aceita \"lhe\": usa-se \"a ele\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0003",
+  "topico": "PEPT-14",
+  "enunciado": "Em \"Este é o cargo _____ sempre aspirei\", a lacuna é corretamente preenchida por",
+  "alternativas": {
+   "A": "que",
+   "B": "cujo",
+   "C": "em que",
+   "D": "de que",
+   "E": "a que"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Aspirei **ao cargo** → o cargo **a que** aspirei. A preposição vai para antes do relativo.\n\n- **A:** Falta a preposição pedida por \"aspirar\".\n- **B:** Não há relação de posse.\n- **C:** \"Aspirar\" não pede \"em\".\n- **D:** \"Aspirar\" não pede \"de\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0004",
+  "topico": "PEPT-14",
+  "enunciado": "Quanto à regência nominal, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Ele tem aversão a barulho.",
+   "B": "Moramos próximo com a praia.",
+   "C": "Ela é favorável do projeto.",
+   "D": "O caso é análogo com o anterior.",
+   "E": "Ele está apto com o serviço."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Aversão\" pede \"a\" (também se aceita \"por\").\n\n- **B:** Próximo **da** ou **à** praia.\n- **C:** Favorável **ao** projeto.\n- **D:** Análogo **ao** anterior.\n- **E:** Apto **a** ou **para** o serviço.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0005",
+  "topico": "PEPT-14",
+  "enunciado": "Assinale a alternativa em que o pronome destacado está de acordo com a regência do verbo.",
+  "alternativas": {
+   "A": "Chamei a médica e **lhe** levei até a sala.",
+   "B": "Encontrei meu tio e **lhe** abracei.",
+   "C": "Encontrei meu tio e **o** abracei.",
+   "D": "O filho obedece ao pai: obedece-**o** sempre.",
+   "E": "Entreguei-**os** as chaves."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Abraçar é transitivo direto: abracei **o tio** → o abracei.\n\n- **A:** Levar alguém é transitivo direto: **a** levei.\n- **B:** \"Lhe\" é para objeto indireto.\n- **D:** \"Obedecer\" pede \"a\": obedece-**lhe**.\n- **E:** Entregar algo **a** alguém: entreguei-**lhes** as chaves.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0006",
+  "topico": "PEPT-14",
+  "enunciado": "O verbo \"implicar\" foi empregado com o sentido de **acarretar**, conforme a norma-padrão, em:",
+  "alternativas": {
+   "A": "O delator implicou dois sócios.",
+   "B": "O vizinho implica com as crianças.",
+   "C": "O atraso implica em multa.",
+   "D": "O atraso implica multa.",
+   "E": "A testemunha se implicou no caso."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Com esse sentido, é transitivo direto: sem preposição.\n\n- **A:** O sentido é de envolver alguém em algo.\n- **B:** O sentido é de provocar, ter implicância.\n- **C:** O uso com \"em\" é comum, mas a norma-padrão tradicional o rejeita.\n- **E:** O sentido é de envolver-se.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0007",
+  "topico": "PEPT-14",
+  "enunciado": "A substituição de \"precisar de\" por \"exigir\" em \"A obra precisa de reparos urgentes\" resulta, corretamente, em:",
+  "alternativas": {
+   "A": "A obra exige-lhe reparos urgentes.",
+   "B": "A obra exige reparos urgentes.",
+   "C": "A obra exige por reparos urgentes.",
+   "D": "A obra exige a reparos urgentes.",
+   "E": "A obra exige de reparos urgentes."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Exigir\" é transitivo direto: a preposição sai.\n\n- **A:** \"Lhe\" acrescenta alguém que não existe na frase original.\n- **C:** \"Exigir\" não pede \"por\".\n- **D:** \"Exigir\" não pede \"a\" antes do objeto.\n- **E:** Mantém a preposição do verbo antigo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0008",
+  "topico": "PEPT-14",
+  "enunciado": "A regência do verbo \"visar\" está **incorreta** em:",
+  "alternativas": {
+   "A": "O projeto visa o bem-estar da população.",
+   "B": "As medidas visam à segurança de todos.",
+   "C": "O projeto visa a reduzir acidentes.",
+   "D": "O atirador visou o alvo.",
+   "E": "O gerente visou o cheque."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** No sentido de ter por objetivo, a norma-padrão pede \"a\": visa **ao** bem-estar.\n\n- **B:** Visar **a** + **a** segurança. Correto.\n- **C:** Sentido de objetivo, com \"a\". Correto.\n- **D:** Sentido de mirar: transitivo direto. Correto.\n- **E:** Sentido de pôr visto: transitivo direto. Correto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0009",
+  "topico": "PEPT-14",
+  "enunciado": "Preencha as lacunas e assinale a alternativa correta: \"Lembrei-me _____ reunião, mas esqueci _____ documentos.\"",
+  "alternativas": {
+   "A": "a / os",
+   "B": "da / dos",
+   "C": "a / dos",
+   "D": "na / os",
+   "E": "da / os"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Com pronome, \"lembrar-**se de**\". Sem pronome, \"esquecer\" é transitivo direto.\n\n- **A:** \"Lembrar-se\" pede \"de\".\n- **B:** \"Esquecer dos\" só com pronome: esqueci-**me** dos.\n- **C:** As duas regências estão trocadas.\n- **D:** \"Lembrar-se\" não pede \"em\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0010",
+  "topico": "PEPT-14",
+  "enunciado": "Em \"Paguei _____ pedreiro _____ conserto do muro\", as lacunas são preenchidas, conforme a norma-padrão, por",
+  "alternativas": {
+   "A": "ao / do",
+   "B": "pelo / o",
+   "C": "o / o",
+   "D": "o / pelo",
+   "E": "ao / o"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Pagar **algo** (OD) **a alguém** (OI): paguei o conserto ao pedreiro.\n\n- **A:** A coisa paga é objeto direto, sem \"de\".\n- **B:** \"Paguei pelo pedreiro\" mudaria o sentido: pagaria no lugar dele.\n- **C:** A pessoa pede \"a\": **ao** pedreiro.\n- **D:** A pessoa é objeto indireto: **ao** pedreiro.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0011",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T2",
+  "enunciado": "No fim do texto, em \"comunidades inteiras de pescadores e marisqueiras dependem **delas**\", se o verbo fosse trocado por \"recorrer\", a expressão destacada passaria a",
+  "alternativas": {
+   "A": "\"à elas\", pois o pronome é feminino.",
+   "B": "\"delas\", pois os dois verbos têm a mesma regência.",
+   "C": "\"a elas\", pois \"recorrer\" pede a preposição \"a\".",
+   "D": "\"com elas\", pois \"recorrer\" indica companhia.",
+   "E": "\"as\", pois \"recorrer\" é transitivo direto."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Recorrer **a** algo ou a alguém: recorrem a elas.\n\n- **A:** Não há crase antes de pronome pessoal.\n- **B:** Depender **de**; recorrer **a**.\n- **D:** O verbo não pede \"com\".\n- **E:** Nesse sentido, \"recorrer\" é transitivo indireto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0012",
+  "topico": "PEPT-14",
+  "enunciado": "Sobre a frase \"O filme a que assisti e de que gostei saiu de cartaz\", analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O \"a\" antes de \"que\" é exigido pelo verbo \"assistir\".\n\nII. O \"de\" antes de \"que\" é exigido pelo verbo \"gostar\".\n\nIII. A frase também estaria correta na forma \"O filme que assisti e gostei saiu de cartaz\", segundo a norma-padrão.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I** e **II** estão certas: assistir **a**, gostar **de**. **III** está errada: sem as preposições, a frase segue o uso informal, e não a norma-padrão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -70,6 +70,15 @@ export function itensNoBanco(ind: IndiceConteudo): number {
   return Object.values(ind.resumo).reduce((s, r) => s + r.itens, 0)
 }
 
+// Matérias com questões, e se já dá para montar uma prova inteira (cada matéria com itens para o seu bloco)
+export function coberturaDoBanco(ind: IndiceConteudo) {
+  const itens = (m: IndiceConteudo['edital']['materias'][number]) => m.topicos.reduce((s, t) => s + (ind.resumo[t.codigo]?.itens ?? 0) - (ind.resumo[t.codigo]?.revisar ?? 0), 0)
+  return {
+    materias: ind.edital.materias.filter((m) => itens(m) > 0),
+    provaInteira: ind.edital.materias.every((m) => itens(m) >= m.itensProva),
+  }
+}
+
 export function useIndice() {
   return useAsync(carregarIndice, [])
 }

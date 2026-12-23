@@ -1,0 +1,12 @@
+# Como a AOCP cobra
+
+Lido em quatro provas de 2023 enviadas pelo usuário: CBMPE Soldado, CBMPE 2º Tenente, PMPE Soldado e PMPE 2º Tenente. Os cadernos vieram **sem gabarito oficial**: servem de modelo de estilo, e não de fonte de respostas. Não copiar textos nem questões deles.
+
+## Língua Portuguesa
+- **Um texto-base** jornalístico e atual, de 350 a 700 palavras, para a prova toda. As questões citam trechos entre aspas e destacam uma palavra.
+- **Comandos frequentes:** "assinale a alternativa correta" (cada alternativa analisa um trecho diferente); assertivas I, II e III; sequência de V e F; "EXCETO"; lacunas com três palavras; reescrita que mantém sentido e norma; função sintática de oração; valor do conectivo; referente do pronome; uso da vírgula e das aspas.
+- **Alternativas erradas:** termo técnico certo com justificativa falsa; sujeito trocado por adjunto ou objeto; conectivo com valor trocado; antônimo no meio de sinônimos; interpretação que exagera, inverte causa e consequência ou traz informação de fora.
+- **Duas afirmações na mesma alternativa**, das quais uma é falsa.
+
+## Outras matérias
+A preencher quando cada uma for produzida (as mesmas quatro provas trazem as demais matérias).

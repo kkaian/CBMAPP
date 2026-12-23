@@ -1,0 +1,231 @@
+[
+ {
+  "id": "PEPT-10-0001",
+  "topico": "PEPT-10",
+  "enunciado": "Em \"O alarme **que** disparou à noite foi trocado\", o termo destacado é",
+  "alternativas": {
+   "A": "pronome interrogativo, pois introduz uma pergunta.",
+   "B": "pronome relativo, pois retoma \"o alarme\".",
+   "C": "conjunção integrante, pois introduz o complemento de um verbo.",
+   "D": "conjunção explicativa, pois equivale a \"pois\".",
+   "E": "partícula de realce, pois pode ser retirada."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Cabe \"o qual\": o alarme, **o qual** disparou à noite.\n\n- **A:** Não há pergunta.\n- **C:** A oração se liga ao nome \"alarme\", e não a um verbo.\n- **D:** \"O alarme pois disparou\" não faz sentido.\n- **E:** Sem ele, a frase se desfaz.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0002",
+  "topico": "PEPT-10",
+  "enunciado": "Assinale a alternativa em que \"que\" é **conjunção integrante**.",
+  "alternativas": {
+   "A": "O elevador que parou é antigo.",
+   "B": "Que elevador lento!",
+   "C": "O técnico avisou que o elevador parou.",
+   "D": "Que aconteceu no elevador?",
+   "E": "Foi ele que chamou o técnico."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Avisou **isso**. O \"que\" só liga, sem retomar nada.\n\n- **A:** = o qual: pronome relativo.\n- **B:** Acompanha o nome em exclamação: pronome indefinido.\n- **D:** Pronome interrogativo.\n- **E:** Partícula de realce: \"ele chamou o técnico\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0003",
+  "topico": "PEPT-10",
+  "enunciado": "Em \"**Vendem-se** ingressos na portaria\", o termo \"se\" é",
+  "alternativas": {
+   "A": "índice de indeterminação do sujeito, e \"ingressos\" é objeto direto.",
+   "B": "parte integrante do verbo, que não existe sem ele.",
+   "C": "conjunção condicional, e pode ser trocada por \"caso\".",
+   "D": "pronome reflexivo, pois os ingressos praticam e recebem a ação.",
+   "E": "partícula apassivadora, e \"ingressos\" é o sujeito."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Vender\" é transitivo direto: ingressos **são vendidos**. Por isso o verbo está no plural.\n\n- **A:** Com transitivo direto, o \"se\" apassiva, e o termo é sujeito.\n- **B:** \"Vender\" existe sem pronome.\n- **C:** Não há hipótese.\n- **D:** Os ingressos não vendem a si mesmos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0004",
+  "topico": "PEPT-10",
+  "enunciado": "Assinale a alternativa em que a concordância está de acordo com a norma-padrão.",
+  "alternativas": {
+   "A": "Precisam-se de voluntários para o abrigo.",
+   "B": "Tratam-se de casos muito graves.",
+   "C": "Aluga-se quartos perto da praia.",
+   "D": "Precisa-se de voluntários para o abrigo.",
+   "E": "Consertou-se os hidrantes da rua."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Verbo com preposição + \"se\": sujeito indeterminado, verbo no singular.\n\n- **A:** \"De voluntários\" é objeto indireto e não leva o verbo ao plural.\n- **B:** \"Tratar-se de\" fica sempre no singular.\n- **C:** Transitivo direto: quartos **são alugados** → alugam-se.\n- **E:** Hidrantes **foram consertados** → consertaram-se.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0005",
+  "topico": "PEPT-10",
+  "enunciado": "Em \"Verifique **se** o registro está fechado; **se** estiver aberto, feche-o\", as duas ocorrências do termo destacado são, respectivamente,",
+  "alternativas": {
+   "A": "conjunção integrante e conjunção condicional.",
+   "B": "conjunção integrante e pronome reflexivo.",
+   "C": "conjunção condicional e conjunção integrante.",
+   "D": "pronome apassivador e conjunção condicional.",
+   "E": "conjunção condicional e conjunção condicional."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Verifique **isso** (integrante); **caso** esteja aberto (condicional).\n\n- **B:** A segunda não é pronome: equivale a \"caso\".\n- **C:** Está invertido.\n- **D:** A primeira não acompanha verbo na passiva.\n- **E:** A primeira introduz o objeto direto de \"verifique\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0006",
+  "topico": "PEPT-10",
+  "enunciado": "Em \"O cargo **a que** ela aspira exige curso superior\", o pronome relativo exerce a função de",
+  "alternativas": {
+   "A": "sujeito.",
+   "B": "complemento nominal.",
+   "C": "objeto indireto.",
+   "D": "objeto direto.",
+   "E": "adjunto adverbial."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ela aspira **ao cargo**. O relativo ocupa o lugar de \"ao cargo\" na oração dele.\n\n- **A:** O sujeito de \"aspira\" é \"ela\".\n- **B:** Quem pede a preposição é um verbo, e não um nome.\n- **D:** \"Aspirar\" (desejar) pede a preposição \"a\".\n- **E:** Não indica lugar, tempo ou outra circunstância.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0007",
+  "topico": "PEPT-10",
+  "enunciado": "Em \"Os relatos **que** ouvimos indicam **que** a barragem cedeu\", é correto afirmar que",
+  "alternativas": {
+   "A": "só o segundo \"que\" retoma um termo antecedente.",
+   "B": "só o primeiro \"que\" retoma um termo antecedente.",
+   "C": "os dois termos retomam \"relatos\", pois têm a mesma função na frase.",
+   "D": "os dois termos podem ser retirados sem prejuízo.",
+   "E": "os dois termos introduzem complementos de verbos, sem retomar nomes."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O primeiro = \"os quais\" (os relatos). O segundo introduz \"isso\", o que os relatos indicam.\n\n- **A:** O segundo é integrante e não retoma nada.\n- **C:** O segundo não retoma \"relatos\".\n- **D:** Nenhum é de realce.\n- **E:** O primeiro introduz oração adjetiva.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0008",
+  "topico": "PEPT-10",
+  "enunciado": "Assinale a alternativa em que \"se\" indica **ação recíproca**.",
+  "alternativas": {
+   "A": "O morador se queixou do barulho.",
+   "B": "A criança se cortou com o papel.",
+   "C": "Se chover, o jogo será adiado.",
+   "D": "As duas amigas se abraçaram na estação.",
+   "E": "Não se sabe a causa da queda."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Uma abraçou a outra.\n\n- **A:** Parte integrante do verbo \"queixar-se\".\n- **B:** Reflexivo: cortou a si mesma.\n- **C:** Conjunção condicional.\n- **E:** Partícula apassivadora: a causa não é sabida.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0009",
+  "topico": "PEPT-10",
+  "enunciado": "Em \"Choveu **tanto que** a ponte cedeu\" e \"Entre logo, **que** vai chover\", o termo \"que\" introduz, respectivamente, ideia de",
+  "alternativas": {
+   "A": "consequência e explicação.",
+   "B": "explicação e condição.",
+   "C": "comparação e explicação.",
+   "D": "causa e consequência.",
+   "E": "consequência e finalidade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Tanto… que\" marca o efeito. Depois do imperativo, \"que\" = pois.\n\n- **B:** Não há hipótese na segunda frase.\n- **C:** Comparação seria \"mais… que\".\n- **D:** A primeira oração traz a causa, mas o \"que\" introduz o efeito. A segunda explica.\n- **E:** \"Vai chover\" é o motivo do conselho, e não o objetivo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0010",
+  "topico": "PEPT-10",
+  "enunciado": "O termo \"que\" pode ser retirado, sem prejuízo do sentido, por ser partícula de realce, em:",
+  "alternativas": {
+   "A": "O homem que apareceu é meu tio.",
+   "B": "Há dias que são inesquecíveis.",
+   "C": "Quero que ele apareça.",
+   "D": "Ele fala tanto que cansa.",
+   "E": "Há dias que ele não aparece."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Há dias ele não aparece\": o \"que\" só dá ênfase.\n\n- **A:** Relativo com função de sujeito: não pode sair.\n- **B:** Relativo (= os quais são inesquecíveis): não pode sair.\n- **C:** Integrante: não pode sair.\n- **D:** Consecutiva: não pode sair.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0011",
+  "topico": "PEPT-10",
+  "enunciado": "Assinale a alternativa em que o \"se\" é **índice de indeterminação do sujeito**.",
+  "alternativas": {
+   "A": "Não sei se ela volta do mar.",
+   "B": "Viam-se barcos perto do mar.",
+   "C": "Ouviu-se um estrondo perto do mar.",
+   "D": "Ela se arrependeu da viagem.",
+   "E": "Vive-se melhor perto do mar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Viver\" é intransitivo: não há termo que sofra a ação, e o sujeito fica indeterminado.\n\n- **A:** Conjunção integrante.\n- **B:** Barcos **eram vistos**: apassivadora.\n- **C:** Um estrondo **foi ouvido**: apassivadora.\n- **D:** Parte integrante do verbo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0012",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T4",
+  "enunciado": "No texto, em \"estuda-**se** o uso de sirenes\", se \"o uso\" fosse trocado por \"os usos\", a forma verbal",
+  "alternativas": {
+   "A": "passaria a \"estudam-se\", pois \"os usos\" seria o sujeito.",
+   "B": "continuaria \"estuda-se\", pois o sujeito é indeterminado.",
+   "C": "continuaria \"estuda-se\", pois \"os usos\" seria objeto direto.",
+   "D": "passaria a \"estudam-se\", pois o verbo concordaria com \"sirenes\".",
+   "E": "deveria perder o \"se\", que só acompanha verbos no singular."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Os usos **são estudados**: \"se\" é apassivador, e o verbo concorda com o sujeito.\n\n- **B:** \"Estudar\" é transitivo direto: a construção é passiva e tem sujeito.\n- **C:** Na passiva com \"se\", o termo é sujeito, e não objeto.\n- **D:** O verbo concorda com o núcleo \"usos\". \"Sirenes\" vem depois de preposição.\n- **E:** O \"se\" apassivador acompanha verbos no singular e no plural.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

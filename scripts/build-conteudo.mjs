@@ -14,7 +14,8 @@
 //
 // Dois concursos: CBMAL (conteudo/edital.json, pastas FIS, QUI…) e CBMPE (conteudo/cbmpe/edital.json, pastas PEFIS, PEPT…).
 // No CBMPE as questões são de múltipla escolha (campo "alternativas" com A a E, gabarito "A" a "E") e cada tópico pode
-// reaproveitar o resumo e a teoria de tópicos do CBMAL ("reaproveita"); um .md próprio, na pasta do CBMPE, tem prioridade.
+// reaproveitar o resumo e a teoria de tópicos do CBMAL ("reaproveita"); um .md próprio, na pasta do CBMPE, tem prioridade seção
+// por seção, e a seção "## Complemento" é somada ao fim da teoria aproveitada.
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import { join } from 'node:path'
@@ -36,7 +37,7 @@ const normalizar = (t) => t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '
 
 function secoesMarkdown(md) {
   const secoes = {}
-  const mapa = { resumo: 'resumo', teoria: 'teoria', 'manias da banca': 'manias' }
+  const mapa = { resumo: 'resumo', teoria: 'teoria', 'manias da banca': 'manias', complemento: 'complemento' }
   let atual = null
   for (const linha of md.split(/\r?\n/)) {
     const m = linha.match(/^##\s+(.+?)\s*$/)
@@ -119,10 +120,13 @@ for (const { id, edital, pasta: base, multipla } of CONCURSOS) {
       }
     }
 
-    // CBMPE: o que não tem texto próprio aproveita o resumo e a teoria do CBMAL (sem as manias, que são do Cebraspe)
+    // CBMPE: com "reaproveita", o resumo e a teoria vêm do CBMAL (sem as manias, que são do Cebraspe).
+    // O .md próprio do tópico entra por cima: a seção que ele traz substitui a aproveitada, e "## Complemento" vai para o fim da teoria.
     if (id === 'cbmpe') for (const t of materia.topicos) {
-      if (conteudos[t.codigo] || !t.reaproveita) continue
-      conteudos[t.codigo] = reaproveitar(t)
+      const { complemento, ...proprio } = conteudos[t.codigo] ?? {}
+      const c = { ...(t.reaproveita ? reaproveitar(t) : {}), ...proprio }
+      if (complemento) c.teoria = [c.teoria, complemento].filter(Boolean).join('\n\n')
+      if (Object.keys(c).length) conteudos[t.codigo] = c
     }
 
     for (const [i, q] of questoes.entries()) {

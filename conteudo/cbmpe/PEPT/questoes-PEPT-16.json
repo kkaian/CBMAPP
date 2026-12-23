@@ -1,0 +1,231 @@
+[
+ {
+  "id": "PEPT-16-0001",
+  "topico": "PEPT-16",
+  "enunciado": "A palavra \"infelizmente\" é formada por",
+  "alternativas": {
+   "A": "derivação prefixal e sufixal.",
+   "B": "composição por aglutinação.",
+   "C": "derivação parassintética.",
+   "D": "composição por justaposição.",
+   "E": "derivação regressiva."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** in- + feliz + -mente. Existem \"infeliz\" e \"felizmente\": os afixos não são simultâneos.\n\n- **B:** Prefixo e sufixo não são radicais.\n- **C:** Na parassíntese, as formas com um só afixo não existem.\n- **D:** Há um só radical: \"feliz\".\n- **E:** A palavra ganhou partes. Não perdeu.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0002",
+  "topico": "PEPT-16",
+  "enunciado": "Assinale a alternativa em que a palavra é formada por **parassíntese**.",
+  "alternativas": {
+   "A": "deslealdade",
+   "B": "refazer",
+   "C": "inutilidade",
+   "D": "tristeza",
+   "E": "entristecer"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** en- + triste + -ecer. Não existem \"entriste\" nem \"tristecer\": os dois afixos entraram juntos.\n\n- **A:** Existem \"desleal\" e \"lealdade\": prefixal e sufixal.\n- **B:** Só prefixo: re- + fazer.\n- **C:** Existem \"inútil\" e \"utilidade\": prefixal e sufixal.\n- **D:** Só sufixo: triste + -eza.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0003",
+  "topico": "PEPT-16",
+  "enunciado": "O substantivo \"resgate\", em \"O resgate durou seis horas\", forma-se a partir do verbo \"resgatar\" por derivação",
+  "alternativas": {
+   "A": "parassintética.",
+   "B": "sufixal.",
+   "C": "regressiva.",
+   "D": "prefixal.",
+   "E": "imprópria."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O verbo perde a terminação e dá origem ao nome da ação.\n\n- **A:** Nada foi acrescentado.\n- **B:** O \"-e\" não é sufixo formador: é a vogal que resta com a perda de \"-ar\".\n- **D:** O \"res-\" faz parte do radical.\n- **E:** Há mudança de forma. Na imprópria, a forma não muda.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0004",
+  "topico": "PEPT-16",
+  "enunciado": "Em \"O **olhar** da criança dizia tudo\", a palavra destacada passou de verbo a substantivo por",
+  "alternativas": {
+   "A": "composição por justaposição.",
+   "B": "derivação imprópria.",
+   "C": "derivação regressiva.",
+   "D": "hibridismo.",
+   "E": "derivação sufixal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A forma é a mesma. O artigo e a posição na frase mudaram a classe (conversão).\n\n- **A:** Há um só radical.\n- **C:** A palavra não perdeu nenhuma parte.\n- **D:** Não há elementos de línguas diferentes.\n- **E:** O \"-ar\" é a terminação do verbo, e não foi acrescentado agora.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0005",
+  "topico": "PEPT-16",
+  "enunciado": "Assinale a alternativa em que as duas palavras são formadas por **justaposição**.",
+  "alternativas": {
+   "A": "girassol e pernalta",
+   "B": "passatempo e aguardente",
+   "C": "passatempo e guarda-chuva",
+   "D": "planalto e guarda-chuva",
+   "E": "fidalgo e embora"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Os radicais se unem sem perda de som, com ou sem hífen.\n\n- **A:** \"Pernalta\" (perna + alta) perdeu som: aglutinação.\n- **B:** \"Aguardente\" (água + ardente) perdeu som: aglutinação.\n- **D:** \"Planalto\" (plano + alto) perdeu som: aglutinação.\n- **E:** As duas perderam som: aglutinação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0006",
+  "topico": "PEPT-16",
+  "enunciado": "O prefixo da palavra \"**inter**estadual\" tem o sentido de",
+  "alternativas": {
+   "A": "posição interna, dentro de.",
+   "B": "posição intermediária, relação entre.",
+   "C": "posição superior, acima de.",
+   "D": "negação, ausência de.",
+   "E": "repetição, outra vez."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Interestadual: entre estados. O mesmo valor está em \"intermunicipal\".\n\n- **A:** Seria \"intra-\": intraestadual, dentro do mesmo estado.\n- **C:** Seria \"super-\" ou \"sobre-\".\n- **D:** Seria \"in-\" ou \"des-\".\n- **E:** Seria \"re-\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0007",
+  "topico": "PEPT-16",
+  "enunciado": "Assinale a alternativa em que o \"in-\" (ou \"im-\") **não** tem valor de negação.",
+  "alternativas": {
+   "A": "impróprio",
+   "B": "incomum",
+   "C": "invisível",
+   "D": "impaciente",
+   "E": "importar"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** im- + portar: trazer **para dentro**. Indica movimento.\n\n- **A:** Não próprio: negação.\n- **B:** Não comum: negação.\n- **C:** Não visível: negação.\n- **D:** Não paciente: negação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0008",
+  "topico": "PEPT-16",
+  "enunciado": "Assinale a alternativa em que todas as palavras pertencem à mesma família (são cognatas).",
+  "alternativas": {
+   "A": "terra, terreno, enterrar",
+   "B": "terra, terreno, terror",
+   "C": "terreno, terrível, enterro",
+   "D": "terra, térreo, térmico",
+   "E": "terraço, enterrar, aterrorizar"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** As três têm o radical \"terr-\" com o mesmo sentido.\n\n- **B:** \"Terror\" vem de outro radical, ligado a medo.\n- **C:** \"Terrível\" liga-se a \"terror\".\n- **D:** \"Térmico\" liga-se a calor.\n- **E:** \"Aterrorizar\" vem de \"terror\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0009",
+  "topico": "PEPT-16",
+  "enunciado": "Sobre as formas \"gatas\" e \"casas\", é correto afirmar que",
+  "alternativas": {
+   "A": "o \"s\" faz parte do radical nas duas palavras.",
+   "B": "o \"s\" é sufixo que forma palavras novas.",
+   "C": "o \"a\" é desinência de gênero nas duas palavras, já que ambas são femininas.",
+   "D": "o \"a\" de \"gata\" é desinência de gênero, e o \"a\" de \"casa\" é vogal temática.",
+   "E": "o \"a\" é vogal temática nas duas palavras."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Existe \"gato\", que se opõe a \"gata\". Não existe \"caso\" como masculino de \"casa\".\n\n- **A:** O radical é \"gat-\" e \"cas-\".\n- **B:** É desinência de número: só flexiona.\n- **C:** Ser feminina não basta: é preciso haver a oposição com o masculino.\n- **E:** Em \"gata\", ele marca o feminino.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0010",
+  "topico": "PEPT-16",
+  "enunciado": "O verbo \"maratonar\", em \"maratonar uma série\", é um neologismo formado por",
+  "alternativas": {
+   "A": "parassíntese, com prefixo e sufixo simultâneos.",
+   "B": "composição, pela união de \"mar\" e \"tonar\".",
+   "C": "derivação regressiva, a partir do substantivo \"maratona\".",
+   "D": "derivação sufixal, a partir do substantivo \"maratona\".",
+   "E": "abreviação de uma palavra estrangeira."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** maratona + -ar: o verbo nasce do nome, com terminação verbal.\n\n- **A:** Não há prefixo.\n- **B:** Não há dois radicais.\n- **C:** Na regressiva, o nome vem do verbo e perde partes.\n- **E:** A palavra foi ampliada, e não reduzida.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0011",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T2",
+  "enunciado": "No texto, a palavra \"encharcado\", em \"solo encharcado\", relaciona-se ao verbo \"encharcar\", que é formado por",
+  "alternativas": {
+   "A": "parassíntese, pois não existem as formas \"encharco\" (nome) nem \"charcar\".",
+   "B": "composição, pois une as palavras \"em\" e \"charco\".",
+   "C": "derivação prefixal, pois \"charcar\" existe isoladamente.",
+   "D": "derivação imprópria, pois muda apenas a classe.",
+   "E": "derivação regressiva, pois vem de \"charco\" com perda de som."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** en- + charco + -ar: prefixo e sufixo entram ao mesmo tempo.\n\n- **B:** \"En-\" é prefixo, e não radical.\n- **C:** \"Charcar\" não é verbo corrente na língua.\n- **D:** A forma também mudou.\n- **E:** Houve acréscimo de partes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0012",
+  "topico": "PEPT-16",
+  "enunciado": "Relacione as palavras aos processos de formação e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Hibridismo\n2. Abreviação\n3. Onomatopeia\n\n( ) moto\n\n( ) tique-taque\n\n( ) automóvel",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "1 – 3 – 2.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "3 – 2 – 1."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"**Moto**\" é a redução de motocicleta: abreviação (2). \"**Tique-taque**\" imita o som do relógio: onomatopeia (3). \"**Automóvel**\" une \"auto\" (grego) e \"móvel\" (latim): hibridismo (1).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

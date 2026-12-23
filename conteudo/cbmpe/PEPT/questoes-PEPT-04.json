@@ -1,0 +1,233 @@
+[
+ {
+  "id": "PEPT-04-0001",
+  "topico": "PEPT-04",
+  "enunciado": "Em \"**Embora** a obra esteja pronta, o hospital ainda não foi inaugurado\", o termo destacado estabelece relação de",
+  "alternativas": {
+   "A": "condição.",
+   "B": "concessão.",
+   "C": "causa.",
+   "D": "finalidade.",
+   "E": "conclusão."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A obra pronta deveria permitir a inauguração, mas não permitiu. \"Embora\" admite o fato que não impediu o outro.\n\n- **A:** Não há hipótese: a obra **está** pronta.\n- **C:** A obra pronta não é o motivo de não inaugurar.\n- **D:** Não se indica objetivo.\n- **E:** A segunda oração não é deduzida da primeira.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0002",
+  "topico": "PEPT-04",
+  "enunciado": "Assinale a alternativa em que o termo destacado pode ser substituído por \"porquanto\", sem prejuízo do sentido.",
+  "alternativas": {
+   "A": "O texto é curto; **portanto**, será lido hoje.",
+   "B": "Falou **para que** todos entendessem.",
+   "C": "Viajará amanhã, **desde que** haja vaga.",
+   "D": "Todos saíram cedo, **pois** a estrada estava interditada.",
+   "E": "**Embora** cansado, terminou o relatório."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Porquanto\" equivale a \"porque, pois\": indica causa ou explicação.\n\n- **A:** \"Portanto\" é conclusão.\n- **B:** \"Para que\" é finalidade.\n- **C:** \"Desde que\" é condição (\"contanto que\").\n- **E:** \"Embora\" é concessão. O equivalente é \"conquanto\", parecido só no som.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0003",
+  "topico": "PEPT-04",
+  "grupo": "PEPT-T3",
+  "enunciado": "No trecho \"Defender a biblioteca, **portanto**, não é nostalgia\", o termo destacado",
+  "alternativas": {
+   "A": "introduz uma causa e pode ser substituído por \"porquanto\".",
+   "B": "introduz uma oposição e pode ser substituído por \"entretanto\".",
+   "C": "introduz uma conclusão e pode ser substituído por \"por conseguinte\".",
+   "D": "introduz uma concessão e pode ser substituído por \"não obstante\".",
+   "E": "introduz uma adição e pode ser substituído por \"outrossim\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O parágrafo fecha o raciocínio dos anteriores. \"Por conseguinte\" também é conclusivo.\n\n- **A:** \"Porquanto\" explica, e não conclui.\n- **B:** O trecho não contraria o que veio antes: conclui.\n- **D:** Não há obstáculo admitido.\n- **E:** Não se soma um novo argumento: fecha-se o raciocínio.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0004",
+  "topico": "PEPT-04",
+  "enunciado": "A oração destacada em \"Instalaram barreiras **para conter a lama**\" expressa circunstância de",
+  "alternativas": {
+   "A": "finalidade.",
+   "B": "conformidade.",
+   "C": "tempo.",
+   "D": "consequência.",
+   "E": "comparação."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Conter a lama é o objetivo da instalação (= a fim de conter).\n\n- **B:** Não há \"de acordo com\".\n- **C:** Não se diz quando ocorreu.\n- **D:** O resultado não é apresentado como fato alcançado, e sim como objetivo.\n- **E:** Não há dois termos comparados.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0005",
+  "topico": "PEPT-04",
+  "enunciado": "Em \"A correnteza era **tão** forte **que** arrastou a ponte\", a segunda oração expressa",
+  "alternativas": {
+   "A": "uma ressalva ao que se afirma na primeira.",
+   "B": "a finalidade do que se afirma na primeira.",
+   "C": "a consequência do que se afirma na primeira.",
+   "D": "a condição para o que se afirma na primeira.",
+   "E": "a causa do que se afirma na primeira."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A construção \"tão… que\" marca o efeito: a ponte foi arrastada **por causa** da força.\n\n- **A:** Uma oração confirma a outra.\n- **B:** A correnteza não tem objetivo.\n- **D:** Não há hipótese.\n- **E:** Inverte: a causa é a força da correnteza.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0006",
+  "topico": "PEPT-04",
+  "enunciado": "Assinale a alternativa em que \"como\" tem valor **causal**.",
+  "alternativas": {
+   "A": "Fez tudo como o manual indicava.",
+   "B": "Como faltou energia, a aula foi suspensa.",
+   "C": "Tanto o pai como o filho são bombeiros.",
+   "D": "Não sei como ele conseguiu entrar.",
+   "E": "Nadava como um peixe."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** No início do período, \"como\" equivale a \"já que\": a falta de energia é o motivo.\n\n- **A:** Conformidade: de acordo com o manual.\n- **C:** Adição: \"tanto… como\" soma os dois.\n- **D:** Advérbio interrogativo de modo.\n- **E:** Comparação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0007",
+  "topico": "PEPT-04",
+  "enunciado": "O período \"O equipamento é caro, mas dura muitos anos\" mantém o sentido e a correção gramatical em:",
+  "alternativas": {
+   "A": "O equipamento é caro, portanto dura muitos anos.",
+   "B": "O equipamento é caro, embora dura muitos anos.",
+   "C": "Como é caro, o equipamento dura muitos anos.",
+   "D": "O equipamento é caro, porque dura muitos anos.",
+   "E": "Embora seja caro, o equipamento dura muitos anos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A concessão mantém o contraste, com o verbo no subjuntivo, e a ideia principal continua sendo a durabilidade.\n\n- **A:** Transforma o contraste em conclusão.\n- **B:** \"Embora\" exige subjuntivo (\"dure\"), e a ênfase muda de lugar.\n- **C:** Transforma o preço em causa da durabilidade.\n- **D:** Troca o contraste por causa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0008",
+  "topico": "PEPT-04",
+  "enunciado": "O termo destacado em \"O trânsito parou; **no entanto**, ninguém buzinou\" pode ser substituído, com o mesmo sentido, por qualquer das opções a seguir, EXCETO:",
+  "alternativas": {
+   "A": "por isso.",
+   "B": "porém.",
+   "C": "contudo.",
+   "D": "entretanto.",
+   "E": "todavia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Indica conclusão ou consequência. As outras quatro são adversativas.\n\n- **B:** Adversativa, com o mesmo valor.\n- **C:** Adversativa, com o mesmo valor.\n- **D:** Adversativa, com o mesmo valor.\n- **E:** Adversativa, com o mesmo valor.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0009",
+  "topico": "PEPT-04",
+  "enunciado": "Em \"**Desde que** respeite o horário, você poderá usar a sala\", a expressão destacada",
+  "alternativas": {
+   "A": "tem valor causal e pode ser trocada por \"uma vez que\", com o verbo no indicativo.",
+   "B": "tem valor proporcional e pode ser trocada por \"à medida que\".",
+   "C": "tem valor temporal e pode ser trocada por \"assim que\".",
+   "D": "tem valor condicional e pode ser trocada por \"contanto que\".",
+   "E": "tem valor concessivo e pode ser trocada por \"ainda que\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Com o verbo no subjuntivo (\"respeite\"), \"desde que\" impõe uma condição.\n\n- **A:** Não se apresenta motivo, e sim exigência.\n- **B:** Não há duas ações que crescem juntas.\n- **C:** Seria tempo com o indicativo: \"desde que **chegou**\".\n- **E:** \"Ainda que\" diria o oposto: poderia usar mesmo com desrespeito.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0010",
+  "topico": "PEPT-04",
+  "grupo": "PEPT-T1",
+  "enunciado": "No primeiro parágrafo do texto, a relação entre \"não culpa a idade nem a falta de atenção\" e \"culpa os próprios nomes\" é de",
+  "alternativas": {
+   "A": "oposição, marcada pelos dois-pontos e sem conectivo expresso.",
+   "B": "finalidade, marcada pelo verbo \"culpar\".",
+   "C": "tempo, marcada pela ordem das orações.",
+   "D": "condição, marcada pela palavra \"nem\".",
+   "E": "proporção, marcada pela repetição do verbo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cabe um \"mas\" ou \"e sim\" entre as partes: não culpa isto; culpa aquilo.\n\n- **B:** Nenhum objetivo é indicado.\n- **C:** Uma ação não acontece depois da outra.\n- **D:** \"Nem\" soma duas negações. Não cria hipótese.\n- **E:** Não há variação conjunta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0011",
+  "topico": "PEPT-04",
+  "enunciado": "Sobre os elementos destacados, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Em \"**À medida que** a maré baixa, a lama aparece\", há relação de proporção.\n\nII. Em \"Não corra, **que** o piso está molhado\", o termo destacado introduz uma explicação.\n\nIII. Em \"**Mesmo** ferido, ele voltou ao resgate\", a relação é de causa.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas II e III.",
+   "D": "I, II e III.",
+   "E": "Apenas I e II."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I**: \"à medida que\" indica dois fatos que avançam juntos. **II**: depois de imperativo, \"que\" equivale a \"pois\". **III** está errada: \"mesmo ferido\" (= embora ferido) é **concessão**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0012",
+  "topico": "PEPT-04",
+  "grupo": "PEPT-T4",
+  "enunciado": "No trecho \"corrigir falhas de comunicação, **já que** parte da zona rural não tem sinal de celular\", a locução destacada introduz",
+  "alternativas": {
+   "A": "uma comparação entre a zona rural e a urbana.",
+   "B": "a causa da medida citada antes.",
+   "C": "a finalidade da medida citada antes.",
+   "D": "uma condição para que a medida ocorra.",
+   "E": "uma consequência da medida citada antes."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A falta de sinal é o motivo de corrigir a comunicação. \"Já que\" = \"porque\", \"visto que\".\n\n- **A:** As duas áreas não são comparadas.\n- **C:** Finalidade seria \"para que\".\n- **D:** A falta de sinal é fato, e não hipótese.\n- **E:** A falta de sinal existe antes da medida.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,234 @@
+[
+ {
+  "id": "PEPT-11-0001",
+  "topico": "PEPT-11",
+  "grupo": "PEPT-T1",
+  "enunciado": "No primeiro parágrafo do texto, em \"Lembra-se da mesa que **ela** ocupava\", o pronome destacado retoma",
+  "alternativas": {
+   "A": "\"a psicologia\".",
+   "B": "\"a cena\".",
+   "C": "\"da mesa\".",
+   "D": "\"Você\".",
+   "E": "\"uma antiga colega de trabalho\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É a pessoa reencontrada, citada na primeira frase.\n\n- **A:** Aparece adiante, em outra ideia.\n- **B:** Só aparece depois e não ocupa mesas.\n- **C:** A mesa é o que a pessoa ocupava. Está ligada ao \"que\".\n- **D:** \"Você\" é o leitor, que lembra.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-11-0002",
+  "topico": "PEPT-11",
+  "grupo": "PEPT-T2",
+  "enunciado": "No terceiro parágrafo do texto, em \"Fungos e bactérias **as** decompõem\", o pronome destacado",
+  "alternativas": {
+   "A": "é artigo e determina o substantivo que vem depois.",
+   "B": "retoma \"as folhas que caem\" e é objeto direto do verbo.",
+   "C": "retoma \"Fungos e bactérias\" e é sujeito do verbo.",
+   "D": "retoma \"as raízes\" e é objeto indireto do verbo.",
+   "E": "antecipa \"o material resultante\", citado em seguida."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Decompõem **as folhas**. O referente está na frase anterior.\n\n- **A:** Depois vem um verbo, e não um substantivo.\n- **C:** \"Fungos e bactérias\" é o sujeito. \"As\" é o que se decompõe.\n- **D:** As raízes não são decompostas no texto, e não há preposição.\n- **E:** Retoma algo já dito: é anafórico.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-11-0003",
+  "topico": "PEPT-11",
+  "grupo": "PEPT-T3",
+  "enunciado": "No segundo parágrafo do texto, a expressão \"Nenhum deles\", em \"Nenhum deles foi até lá em busca de um depósito\", retoma",
+  "alternativas": {
+   "A": "os aplicativos e os computadores.",
+   "B": "os profissionais que orientam os leitores.",
+   "C": "os autores que anunciam a morte da biblioteca.",
+   "D": "o estudante, a senhora e a criança.",
+   "E": "os livros guardados na biblioteca."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** São as três pessoas citadas na frase anterior.\n\n- **A:** Aparecem depois, e não são pessoas.\n- **B:** O profissional só é citado no parágrafo seguinte.\n- **C:** O \"alguém\" do primeiro parágrafo está fora dessa enumeração.\n- **E:** Livros não vão à biblioteca \"em busca\" de algo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-11-0004",
+  "topico": "PEPT-11",
+  "enunciado": "Assinale a alternativa em que o termo destacado tem função **catafórica**, isto é, anuncia algo que ainda será dito.",
+  "alternativas": {
+   "A": "Só peço **isto**: cheguem no horário.",
+   "B": "Cheguem no horário. Só peço **isso**.",
+   "C": "Comprei um rádio, mas **o aparelho** falhou.",
+   "D": "Fui a Triunfo e **lá** fiz amigos.",
+   "E": "O rapaz saiu, e **ele** não voltou."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Isto\" aponta para a frente, para o pedido que vem depois dos dois-pontos.\n\n- **B:** \"Isso\" retoma o que já foi dito: anafórico.\n- **C:** \"O aparelho\" retoma \"um rádio\": anafórico.\n- **D:** \"Lá\" retoma \"Triunfo\": anafórico.\n- **E:** \"Ele\" retoma \"o rapaz\": anafórico.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-11-0005",
+  "topico": "PEPT-11",
+  "enunciado": "Leia: \"Os voluntários prometeram voltar no sábado, mas não **o** fizeram.\" O termo destacado",
+  "alternativas": {
+   "A": "equivale a \"isso\" e retoma a ação de voltar no sábado.",
+   "B": "é artigo definido e acompanha um substantivo que ficou oculto.",
+   "C": "antecipa uma informação que será dada na frase seguinte.",
+   "D": "é sujeito de \"fizeram\" e retoma \"voluntários\".",
+   "E": "equivale a \"ele\" e retoma o substantivo \"sábado\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Não fizeram **isso** = não voltaram. É pronome demonstrativo com função de objeto direto.\n\n- **B:** Está antes de verbo e retoma uma ação.\n- **C:** Retoma algo já dito.\n- **D:** O sujeito é \"os voluntários\", oculto. \"O\" é objeto.\n- **E:** Ninguém \"faz\" o sábado: o que não se fez foi a volta.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-11-0006",
+  "topico": "PEPT-11",
+  "enunciado": "Em \"O sabiá pousou no fio. **O pássaro** cantou até o anoitecer\", a coesão entre as frases é feita pelo uso de",
+  "alternativas": {
+   "A": "um termo de sentido mais específico.",
+   "B": "um pronome pessoal que evita a repetição.",
+   "C": "um termo de sentido mais geral.",
+   "D": "uma elipse, com omissão do sujeito.",
+   "E": "um conectivo que indica oposição entre as ideias."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Pássaro\" é hiperônimo de \"sabiá\": retoma pelo termo mais amplo.\n\n- **A:** É o contrário: \"sabiá\" é o específico.\n- **B:** \"O pássaro\" é expressão nominal, e não pronome.\n- **D:** O sujeito \"o pássaro\" está expresso.\n- **E:** Não há conectivo entre as frases.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-11-0007",
+  "topico": "PEPT-11",
+  "enunciado": "O emprego do pronome relativo está de acordo com a norma-padrão em:",
+  "alternativas": {
+   "A": "Esta é a época onde ocorreu o desabamento.",
+   "B": "Este é o autor cujos os livros são famosos.",
+   "C": "Este é o livro que lhe falei ontem.",
+   "D": "Esta é a rua em que ocorreu o desabamento.",
+   "E": "Este é o autor que os livros são famosos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ocorreu **na rua**: em que (= onde).\n\n- **A:** \"Onde\" é só para lugar: época **em que**.\n- **B:** \"Cujo\" não aceita artigo depois.\n- **C:** Falar **de** algo: o livro **de que** lhe falei.\n- **E:** Relação de posse: o autor **cujos** livros.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-11-0008",
+  "topico": "PEPT-11",
+  "enunciado": "Leia: \"A prefeitura contratou uma empresa, mas **ela** não cumpriu o prazo.\" O emprego do pronome destacado pode ser criticado porque",
+  "alternativas": {
+   "A": "só pode ser usado para retomar nomes de pessoas.",
+   "B": "exige a presença de um substantivo logo depois.",
+   "C": "não pode retomar termo que esteja na mesma frase.",
+   "D": "deveria concordar com \"o prazo\" e estar no masculino singular.",
+   "E": "gera ambiguidade, já que pode retomar \"a prefeitura\" ou \"uma empresa\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Os dois termos são femininos e singulares. \"Esta\" ou a repetição do nome desfaria a dúvida.\n\n- **A:** \"Ela\" também retoma coisas e instituições.\n- **B:** O pronome pessoal substitui o nome. Não o acompanha.\n- **C:** Pode, e é muito comum.\n- **D:** O pronome é o sujeito, e o prazo é o que não foi cumprido.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-11-0009",
+  "topico": "PEPT-11",
+  "grupo": "PEPT-T6",
+  "enunciado": "No texto, o termo \"contudo\", em \"A prevenção, **contudo**, continua sendo o melhor caminho\", liga o último parágrafo ao anterior por uma relação de",
+  "alternativas": {
+   "A": "exemplificação, pois cita um caso de incêndio.",
+   "B": "contraste, pois ressalta a prevenção em relação às medidas de emergência.",
+   "C": "conclusão, pois resume as medidas de emergência já apresentadas.",
+   "D": "condição, pois limita o uso da tampa a certos casos.",
+   "E": "causa, pois explica por que o fogo se espalha pela cozinha."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Antes, o texto ensina a agir com o fogo aceso. \"Contudo\" contrapõe: melhor é evitar o fogo.\n\n- **A:** Nenhum caso é citado.\n- **C:** \"Contudo\" não conclui. O parágrafo traz orientações novas.\n- **D:** Não há hipótese no trecho.\n- **E:** Não há explicação de motivo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-11-0010",
+  "topico": "PEPT-11",
+  "enunciado": "Leia: \"O tatu-bola vive na caatinga. _____ enfrenta a perda de seu ambiente.\" A lacuna pode ser preenchida, com manutenção do referente, por qualquer das opções, EXCETO:",
+  "alternativas": {
+   "A": "O animal",
+   "B": "Ele",
+   "C": "Esse mamífero",
+   "D": "Esse bioma",
+   "E": "A espécie"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Retoma \"a caatinga\", e não o tatu-bola.\n\n- **A:** Hiperônimo de \"tatu-bola\".\n- **B:** Pronome que retoma \"o tatu-bola\".\n- **C:** Hiperônimo com demonstrativo: retoma \"o tatu-bola\".\n- **E:** Termo geral que retoma \"o tatu-bola\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-11-0011",
+  "topico": "PEPT-11",
+  "enunciado": "Assinale a alternativa que une as frases \"O museu reabriu\" e \"O teto do museu foi restaurado\", sem repetir palavras e de acordo com a norma-padrão.",
+  "alternativas": {
+   "A": "O museu cujo o teto foi restaurado reabriu.",
+   "B": "O museu onde o teto dele foi restaurado reabriu.",
+   "C": "O museu que o teto foi restaurado reabriu.",
+   "D": "O museu cuja teto foi restaurado reabriu.",
+   "E": "O museu cujo teto foi restaurado reabriu."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Cujo\" indica posse (o teto **do museu**) e concorda com \"teto\".\n\n- **A:** Não se usa artigo depois de \"cujo\".\n- **B:** \"Dele\" sobra, e a relação é de posse, e não de lugar.\n- **C:** Falta marcar a posse: **cujo** teto.\n- **D:** Concorda com a coisa possuída: \"teto\", masculino.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-11-0012",
+  "topico": "PEPT-11",
+  "enunciado": "Leia: \"Os medicamentos chegaram ontem. **Eles** estavam na caixa azul, **que** a enfermeira guardou. **Essa atitude** evitou perdas.\" Sobre os termos destacados, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. \"Eles\" retoma \"os medicamentos\".\n\nII. \"Que\" retoma \"a enfermeira\".\n\nIII. \"Essa atitude\" retoma o ato de guardar a caixa.",
+  "alternativas": {
+   "A": "Apenas II.",
+   "B": "Apenas I e II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I** está certa. **II** está errada: \"que\" = a qual, e o antecedente é \"a **caixa** azul\", que a enfermeira guardou. **III** está certa: a expressão resume e retoma a ação inteira.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

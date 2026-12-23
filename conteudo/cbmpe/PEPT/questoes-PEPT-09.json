@@ -1,0 +1,231 @@
+[
+ {
+  "id": "PEPT-09-0001",
+  "topico": "PEPT-09",
+  "enunciado": "Em \"**Surgiram** novas dúvidas durante a aula\", o sujeito da oração é",
+  "alternativas": {
+   "A": "indeterminado, pois o verbo está na 3ª pessoa do plural sem referente.",
+   "B": "\"a aula\", pois é o termo que pratica a ação.",
+   "C": "\"novas dúvidas\", posposto ao verbo.",
+   "D": "inexistente, pois o verbo \"surgir\" é impessoal.",
+   "E": "oculto, pois não aparece na oração."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O que surgiu? Novas dúvidas. O sujeito vem depois, e o verbo concorda com ele no plural.\n\n- **A:** Há referente: \"novas dúvidas\".\n- **B:** \"Durante a aula\" é adjunto adverbial de tempo.\n- **D:** \"Surgir\" é pessoal: concorda com o que surge.\n- **E:** O sujeito está expresso, só que depois do verbo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0002",
+  "topico": "PEPT-09",
+  "enunciado": "Em \"É necessário **que todos usem o colete**\", a oração destacada exerce a função de",
+  "alternativas": {
+   "A": "predicativo do sujeito.",
+   "B": "complemento nominal.",
+   "C": "objeto direto.",
+   "D": "adjunto adverbial.",
+   "E": "sujeito."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O que é necessário? **Isso**. A oração é o sujeito do verbo \"é\", e \"necessário\" é o predicativo.\n\n- **A:** O predicativo é \"necessário\".\n- **B:** Não há preposição ligando a oração a um nome.\n- **C:** O verbo \"ser\" é de ligação e não pede objeto.\n- **D:** A oração não indica circunstância.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0003",
+  "topico": "PEPT-09",
+  "enunciado": "Assinale a alternativa em que o termo destacado é **objeto direto**.",
+  "alternativas": {
+   "A": "O guia mostrou **a trilha** aos turistas.",
+   "B": "Chegou **a encomenda** da loja.",
+   "C": "A trilha parecia **perigosa**.",
+   "D": "O grupo precisa **de apoio**.",
+   "E": "Eles andaram **a tarde toda**."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mostrar algo (OD) a alguém (OI).\n\n- **B:** É o sujeito posposto de \"chegou\".\n- **C:** Predicativo do sujeito, com verbo de ligação.\n- **D:** Objeto **indireto**: precisar de.\n- **E:** Adjunto adverbial de tempo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0004",
+  "topico": "PEPT-09",
+  "enunciado": "Em \"Os moradores **que atenderam ao aviso** saíram a tempo\", a oração destacada",
+  "alternativas": {
+   "A": "explica o termo \"moradores\", pois todos atenderam ao aviso.",
+   "B": "restringe o termo \"moradores\", pois só parte deles atendeu ao aviso.",
+   "C": "complementa o verbo \"saíram\", como objeto direto.",
+   "D": "indica a causa de os moradores terem saído a tempo, como adjunto adverbial.",
+   "E": "exerce a função de sujeito de \"saíram\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sem vírgulas, é adjetiva **restritiva**: fala dos moradores que atenderam, e não de todos.\n\n- **A:** Seria explicativa, com vírgulas.\n- **C:** \"Sair\" é intransitivo, e a oração se liga ao nome.\n- **D:** A oração é adjetiva: \"que\" = os quais.\n- **E:** O núcleo do sujeito é \"moradores\". A oração só o acompanha.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0005",
+  "topico": "PEPT-09",
+  "enunciado": "Em \"Tenho certeza **de que ele virá**\" e \"Lembrei-me **de que ele viria**\", as orações destacadas são, respectivamente,",
+  "alternativas": {
+   "A": "completiva nominal e objetiva indireta.",
+   "B": "objetiva direta e objetiva indireta.",
+   "C": "completiva nominal e adjetiva restritiva.",
+   "D": "subjetiva e objetiva indireta.",
+   "E": "objetiva indireta e completiva nominal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A primeira completa o **nome** \"certeza\"; a segunda, o **verbo** \"lembrar-se\".\n\n- **B:** \"Certeza\" é nome, e a oração tem preposição.\n- **C:** \"De que\" não retoma nome algum: não é relativo.\n- **D:** A primeira não é sujeito: o sujeito é \"eu\".\n- **E:** Está invertido.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0006",
+  "topico": "PEPT-09",
+  "enunciado": "O período \"Quando a sirene tocou, os alunos desceram e se reuniram no pátio\" é composto por",
+  "alternativas": {
+   "A": "coordenação, apenas.",
+   "B": "coordenação e subordinação.",
+   "C": "uma só oração, com três verbos.",
+   "D": "duas orações, sendo a primeira a principal.",
+   "E": "subordinação, apenas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Quando a sirene tocou\" é subordinada temporal; \"desceram\" e \"se reuniram\" são coordenadas entre si.\n\n- **A:** Há a oração temporal subordinada.\n- **C:** Cada verbo forma uma oração.\n- **D:** São três, e a que começa com \"quando\" é a subordinada.\n- **E:** O \"e\" liga duas orações coordenadas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0007",
+  "topico": "PEPT-09",
+  "enunciado": "Em \"Os bombeiros, **profissionais treinados**, isolaram a área\", o termo destacado é",
+  "alternativas": {
+   "A": "adjunto adverbial, pois indica o modo como isolaram a área.",
+   "B": "complemento nominal, pois completa o sentido de \"bombeiros\".",
+   "C": "aposto, pois explica quem são os bombeiros.",
+   "D": "predicativo do objeto, pois qualifica a área.",
+   "E": "vocativo, pois chama os bombeiros."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Expressão nominal entre vírgulas que esclarece o termo anterior.\n\n- **A:** Não indica circunstância do verbo.\n- **B:** \"Bombeiros\" não pede complemento, e não há preposição.\n- **D:** Refere-se aos bombeiros, e não à área.\n- **E:** Não há chamamento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0008",
+  "topico": "PEPT-09",
+  "enunciado": "Assinale a alternativa em que o termo destacado é **complemento nominal**.",
+  "alternativas": {
+   "A": "A decisão **do juiz** foi adiada.",
+   "B": "A chegada **do trem** foi adiada.",
+   "C": "A mesa **de madeira** foi vendida.",
+   "D": "A construção **da ponte** foi adiada.",
+   "E": "O carro **do vizinho** foi vendido."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A ponte **é construída**: é o alvo da ação expressa por \"construção\". Alvo da ação = complemento nominal.\n\n- **A:** O juiz **decide**: é o agente. Adjunto adnominal.\n- **B:** O trem **chega**: é o agente. Adjunto adnominal.\n- **C:** Indica a matéria de um nome concreto: adjunto adnominal.\n- **E:** Indica posse: adjunto adnominal.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0009",
+  "topico": "PEPT-09",
+  "enunciado": "Em \"**Falaram** mal do projeto na reunião\", sem outro contexto, o sujeito é",
+  "alternativas": {
+   "A": "inexistente, pois a oração não tem sujeito.",
+   "B": "simples, e seu núcleo é \"projeto\".",
+   "C": "composto, pois o verbo está no plural.",
+   "D": "\"na reunião\", pois é o termo que determina o verbo.",
+   "E": "indeterminado, pois o verbo está na 3ª pessoa do plural sem referente."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Não se sabe ou não se quer dizer quem falou.\n\n- **A:** Alguém falou: o sujeito existe, mas não é identificado.\n- **B:** \"Do projeto\" tem preposição: é objeto indireto.\n- **C:** O plural, aqui, é marca da indeterminação.\n- **D:** É adjunto adverbial de lugar.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0010",
+  "topico": "PEPT-09",
+  "grupo": "PEPT-T1",
+  "enunciado": "No segundo parágrafo do texto, no trecho \"Dias depois, **a profissão foi lembrada** com mais facilidade\", é correto afirmar que",
+  "alternativas": {
+   "A": "\"a profissão\" é sujeito e sofre a ação, em construção de voz passiva.",
+   "B": "\"foi\" é verbo de ligação, e \"lembrada\" é adjetivo que indica estado.",
+   "C": "\"Dias depois\" é o sujeito, pois inicia a oração.",
+   "D": "\"com mais facilidade\" é o agente da passiva.",
+   "E": "\"a profissão\" é objeto direto, pois é o que se lembra."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Foi lembrada\" (ser + particípio) é passiva analítica: o sujeito é paciente.\n\n- **B:** Há ação sofrida: \"foi\" é auxiliar da passiva.\n- **C:** É adjunto adverbial de tempo.\n- **D:** Indica **modo**: é adjunto adverbial. O agente não foi dito.\n- **E:** Na passiva, o objeto da ativa vira **sujeito**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0011",
+  "topico": "PEPT-09",
+  "enunciado": "A transformação de \"A Defesa Civil interditou as casas\" para a voz passiva, com o mesmo tempo verbal, resulta em:",
+  "alternativas": {
+   "A": "As casas seriam interditadas pela Defesa Civil.",
+   "B": "As casas foram interditadas pela Defesa Civil.",
+   "C": "As casas eram interditadas pela Defesa Civil.",
+   "D": "As casas tinham interditado a Defesa Civil.",
+   "E": "As casas são interditadas pela Defesa Civil."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Interditou\" (pretérito perfeito) → \"foram interditadas\".\n\n- **A:** \"Seriam\" corresponde a \"interditaria\".\n- **C:** \"Eram\" corresponde a \"interditava\".\n- **D:** Inverte quem age e mantém a voz ativa.\n- **E:** \"São\" corresponde a \"interdita\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-09-0012",
+  "topico": "PEPT-09",
+  "enunciado": "Considere o período \"Só havia um caminho, e nós o seguimos\". Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. \"Um caminho\" é sujeito de \"havia\".\n\nII. \"O\" é objeto direto de \"seguimos\" e retoma \"um caminho\".\n\nIII. \"Nós\" é sujeito de \"seguimos\".",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** está errada: \"haver\" (= existir) é impessoal, e \"um caminho\" é seu **objeto direto**. **II** está certa: seguimos **o caminho** → nós o seguimos. **III** está certa: \"nós\" concorda com \"seguimos\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

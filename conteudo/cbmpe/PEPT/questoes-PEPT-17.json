@@ -1,0 +1,232 @@
+[
+ {
+  "id": "PEPT-17-0001",
+  "topico": "PEPT-17",
+  "enunciado": "Em \"O acordo foi **ratificado** pelas duas empresas\", a palavra destacada significa",
+  "alternativas": {
+   "A": "adiado.",
+   "B": "cancelado.",
+   "C": "divulgado.",
+   "D": "corrigido.",
+   "E": "confirmado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ratificar = confirmar, validar.\n\n- **A:** O verbo não trata de prazo.\n- **B:** É o oposto do que se diz.\n- **C:** Divulgar é tornar público.\n- **D:** Isso é **retificar**, o parônimo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0002",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T1",
+  "enunciado": "No último parágrafo do texto, em \"distinguir o essencial do **acessório**\", a palavra destacada tem o sentido de",
+  "alternativas": {
+   "A": "ferramenta.",
+   "B": "acessível.",
+   "C": "enfeite.",
+   "D": "secundário.",
+   "E": "indispensável."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Opõe-se a \"essencial\": é o que não é principal.\n\n- **A:** É outro sentido da palavra (acessório de um aparelho), que não cabe aqui.\n- **B:** Só é parecida na forma.\n- **C:** É sentido possível da palavra em outros contextos, como na moda.\n- **E:** É o oposto: sinônimo de essencial.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0003",
+  "topico": "PEPT-17",
+  "enunciado": "Assinale a alternativa em que a palavra destacada foi empregada **corretamente**.",
+  "alternativas": {
+   "A": "O juiz **infligiu** uma pena severa ao réu.",
+   "B": "O cantor foi **descriminado** pela cor.",
+   "C": "O motorista **infligiu** a lei de trânsito.",
+   "D": "Ele **comprimentou** a todos na sala.",
+   "E": "A chegada da chuva era **eminente**."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Infligir = aplicar pena, impor.\n\n- **B:** Tratar com preconceito é **discriminar**.\n- **C:** Desobedecer é **infringir**.\n- **D:** Saudar é **cumprimentar**.\n- **E:** Prestes a acontecer é **iminente**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0004",
+  "topico": "PEPT-17",
+  "enunciado": "Em \"A empresa agiu para **mitigar** os danos\", a palavra destacada pode ser substituída, sem prejuízo do sentido, por qualquer das opções a seguir, EXCETO:",
+  "alternativas": {
+   "A": "suavizar",
+   "B": "abrandar",
+   "C": "agravar",
+   "D": "amenizar",
+   "E": "atenuar"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Significa piorar: é o oposto.\n\n- **A:** Sinônimo: diminuir a força.\n- **B:** Sinônimo: suavizar.\n- **D:** Sinônimo: tornar mais leve.\n- **E:** Sinônimo: tornar menos intenso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0005",
+  "topico": "PEPT-17",
+  "enunciado": "Os termos destacados em \"O relatório **sucinto** trouxe dados **fidedignos** sobre o fato **insólito**\" podem ser substituídos, respectivamente, por",
+  "alternativas": {
+   "A": "breve / confiáveis / comum",
+   "B": "extenso / confiáveis / incomum",
+   "C": "breve / duvidosos / incomum",
+   "D": "detalhado / antigos / triste",
+   "E": "breve / confiáveis / incomum"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sucinto = resumido; fidedigno = digno de fé; insólito = fora do comum.\n\n- **A:** Insólito é o **contrário** de comum.\n- **B:** Sucinto é o contrário de extenso.\n- **C:** Fidedigno é o contrário de duvidoso.\n- **D:** Nenhum dos três equivale aos termos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0006",
+  "topico": "PEPT-17",
+  "enunciado": "A palavra \"manga\", em \"manga da camisa\" e \"suco de manga\", apresenta um caso de",
+  "alternativas": {
+   "A": "hiperonímia, pois uma inclui a outra.",
+   "B": "sinonímia, pois as duas têm sentido equivalente.",
+   "C": "homonímia, pois são palavras de mesma forma e sentidos sem relação.",
+   "D": "paronímia, pois as duas são apenas parecidas na escrita.",
+   "E": "antonímia, pois as duas têm sentidos opostos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mesma grafia e mesmo som, com origens e sentidos diferentes.\n\n- **A:** Nenhuma é termo geral da outra.\n- **B:** Os sentidos não têm nada em comum.\n- **D:** São **iguais** na escrita. Parônimas são só parecidas.\n- **E:** São diferentes, mas não opostos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0007",
+  "topico": "PEPT-17",
+  "enunciado": "Assinale a alternativa em que as palavras são **antônimas**.",
+  "alternativas": {
+   "A": "prolixo e conciso",
+   "B": "célebre e famoso",
+   "C": "íntegro e honesto",
+   "D": "veloz e ligeiro",
+   "E": "cauteloso e prudente"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Prolixo usa palavras demais; conciso, o mínimo necessário.\n\n- **B:** São sinônimas.\n- **C:** São sinônimas.\n- **D:** São sinônimas.\n- **E:** São sinônimas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0008",
+  "topico": "PEPT-17",
+  "grupo": "PEPT-T3",
+  "enunciado": "No primeiro parágrafo do texto, a palavra \"sedutora\", em \"A pergunta, embora **sedutora**, parte de um engano\", tem o sentido de",
+  "alternativas": {
+   "A": "ofensiva, por atacar os leitores de livros.",
+   "B": "romântica, ligada à conquista amorosa entre pessoas.",
+   "C": "sincera, por revelar uma dúvida real.",
+   "D": "atraente à primeira vista, capaz de convencer.",
+   "E": "difícil, por não ter resposta conhecida."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O autor reconhece que o argumento \"parece irresistível\", mas o considera errado.\n\n- **A:** A pergunta não é tratada como ofensa.\n- **B:** É outro sentido da palavra, que não cabe a uma pergunta.\n- **C:** O texto não avalia a sinceridade.\n- **E:** O autor a responde em seguida.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0009",
+  "topico": "PEPT-17",
+  "enunciado": "Em \"O **clima** da reunião esfriou depois da pergunta\", os termos \"clima\" e \"esfriou\" foram usados em sentido",
+  "alternativas": {
+   "A": "técnico, próprio da meteorologia.",
+   "B": "figurado, para indicar a perda de entusiasmo ou de cordialidade.",
+   "C": "literal, para indicar a queda da temperatura da sala.",
+   "D": "figurado, para indicar que a reunião terminou no horário.",
+   "E": "literal, para indicar que o ar-condicionado foi ligado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Trata-se do ambiente emocional, e não da temperatura.\n\n- **A:** O contexto não é científico.\n- **C:** A causa foi uma pergunta, e não o frio.\n- **D:** Esfriar não significa terminar.\n- **E:** Não há menção a isso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0010",
+  "topico": "PEPT-17",
+  "enunciado": "Em \"Graças **à claridade** da lua, vimos a trilha\", a expressão destacada pode ser substituída, com manutenção do sentido e da correção gramatical, por",
+  "alternativas": {
+   "A": "à clarão",
+   "B": "a luminosidade",
+   "C": "à penumbra",
+   "D": "ao clarão",
+   "E": "ao escuridão"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Clarão\" é masculino: a preposição e o artigo formam \"ao\". O sentido se mantém.\n\n- **A:** O sentido se mantém, mas \"clarão\" é masculino: **ao** clarão.\n- **B:** O sentido se mantém, mas falta o acento: graças **à** luminosidade.\n- **C:** Penumbra é meia escuridão: muda o sentido.\n- **E:** Muda o sentido e erra o gênero da palavra.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0011",
+  "topico": "PEPT-17",
+  "enunciado": "A lacuna em \"A diretoria decidiu _____ o prazo de inscrição por mais dez dias\" é corretamente preenchida por",
+  "alternativas": {
+   "A": "delatar",
+   "B": "dilapidar",
+   "C": "dilatar",
+   "D": "delegar",
+   "E": "deletar"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Dilatar = ampliar, prolongar.\n\n- **A:** Significa denunciar.\n- **B:** Significa destruir, esbanjar.\n- **D:** Significa transmitir um poder ou tarefa.\n- **E:** Significa apagar.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-17-0012",
+  "topico": "PEPT-17",
+  "enunciado": "Analise as assertivas sobre o sentido das palavras e assinale a alternativa que aponta a(s) correta(s).\n\nI. \"Flagrante\" significa evidente, e \"fragrante\" significa perfumado.\n\nII. \"Absolver\" significa sugar um líquido, e \"absorver\" significa perdoar.\n\nIII. \"Emergir\" significa vir à tona, e \"imergir\" significa mergulhar.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e III.",
+   "C": "Apenas II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** **I** e **III** estão certas. A **II** trocou os sentidos: **absolver** = perdoar, inocentar; **absorver** = sugar, assimilar.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,232 @@
+[
+ {
+  "id": "PEPT-18-0001",
+  "topico": "PEPT-18",
+  "enunciado": "O uso de \"macaxeira\", \"aipim\" e \"mandioca\" para nomear a mesma raiz é exemplo de variação",
+  "alternativas": {
+   "A": "histórica.",
+   "B": "profissional.",
+   "C": "de modalidade.",
+   "D": "regional.",
+   "E": "situacional."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Cada nome predomina em uma parte do país.\n\n- **A:** Os três nomes convivem hoje. A diferença não é de época.\n- **B:** Não são termos de uma profissão.\n- **C:** Não opõe fala e escrita.\n- **E:** A escolha não depende de a fala ser formal ou informal.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0002",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T5",
+  "enunciado": "Na crônica, a fala \"Vixe [...] Agora lascou\" contribui para",
+  "alternativas": {
+   "A": "mostrar que o vizinho não domina a língua portuguesa.",
+   "B": "caracterizar a origem e o jeito informal do vizinho.",
+   "C": "tornar o texto técnico e impessoal.",
+   "D": "indicar que a cena se passa em uma época muito antiga.",
+   "E": "confirmar a impressão de formalidade causada pelos sapatos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A interjeição e a gíria combinam com a informação seguinte: ele é de Serra Talhada.\n\n- **A:** Usar variedade informal não é desconhecer a língua.\n- **C:** O efeito é o oposto: aproxima e dá humor.\n- **D:** As expressões são atuais.\n- **E:** A fala **quebra** essa impressão, e por isso o narrador ri.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0003",
+  "topico": "PEPT-18",
+  "enunciado": "Assinale a alternativa que apresenta um exemplo de **jargão** profissional.",
+  "alternativas": {
+   "A": "A guarnição iniciou o rescaldo após controlar o sinistro.",
+   "B": "A galera curtiu demais o rolê de ontem.",
+   "C": "Oxente, menino, venha cá ligeiro!",
+   "D": "Vossa Mercê aceita um refresco?",
+   "E": "Tá tudo certo, pode deixar comigo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Guarnição\", \"rescaldo\" e \"sinistro\" são termos do serviço de bombeiros.\n\n- **B:** É gíria.\n- **C:** É marca regional.\n- **D:** É forma antiga: variação histórica.\n- **E:** É marca de informalidade.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0004",
+  "topico": "PEPT-18",
+  "enunciado": "Assinale a alternativa em que a frase \"A gente tá sem água faz dois dias\" foi reescrita de acordo com a norma-padrão e em registro formal.",
+  "alternativas": {
+   "A": "Estamos sem água fazem dois dias.",
+   "B": "Nós está sem água há dois dias.",
+   "C": "Estamos sem água há dois dias.",
+   "D": "A gente estamos sem água há dois dias.",
+   "E": "Estamos sem água a dois dias."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Troca \"a gente tá\" por \"estamos\" e usa \"há\" para tempo passado.\n\n- **A:** \"Fazer\", indicando tempo, é impessoal: **faz**.\n- **B:** Erro de concordância: nós **estamos**.\n- **D:** \"A gente\" pede 3ª pessoa do singular.\n- **E:** Tempo passado: **há**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0005",
+  "topico": "PEPT-18",
+  "enunciado": "A passagem de \"vossa mercê\" para \"vosmecê\" e, depois, para \"você\" exemplifica a variação",
+  "alternativas": {
+   "A": "técnica, pois são termos de especialistas.",
+   "B": "situacional, pois depende do grau de formalidade de cada conversa.",
+   "C": "histórica, pois mostra a mudança da língua no tempo.",
+   "D": "social, pois cada forma é usada por uma classe.",
+   "E": "regional, pois cada forma pertence a um estado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Também se chama variação **diacrônica**.\n\n- **A:** São formas de tratamento comuns.\n- **B:** O exemplo trata de épocas, e não de situações.\n- **D:** A mudança atingiu a língua como um todo.\n- **E:** As formas se sucederam no tempo, e não no espaço.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0006",
+  "topico": "PEPT-18",
+  "enunciado": "Assinale a alternativa correta a respeito da variação linguística.",
+  "alternativas": {
+   "A": "As variedades têm prestígio social diferente, mas nenhuma é, em si, superior às demais.",
+   "B": "A língua só varia em países muito extensos.",
+   "C": "A variação ocorre apenas entre pessoas de baixa escolaridade.",
+   "D": "A norma-padrão é a única variedade que permite expressar ideias complexas com clareza e lógica.",
+   "E": "Todo texto escrito é formal, e toda fala é informal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O prestígio vem da sociedade, e não de qualidade própria da variedade.\n\n- **B:** Toda língua viva varia.\n- **C:** Todos os falantes variam o modo de falar.\n- **D:** Toda variedade permite expressar qualquer ideia.\n- **E:** Há escrita informal (mensagem) e fala formal (palestra).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0007",
+  "topico": "PEPT-18",
+  "enunciado": "O médico que explica a doença ao paciente com termos simples e, no congresso, usa vocabulário técnico está",
+  "alternativas": {
+   "A": "usando uma linguagem ultrapassada no congresso.",
+   "B": "demonstrando preconceito linguístico contra o paciente.",
+   "C": "misturando variedades regionais da língua.",
+   "D": "adequando a linguagem à situação de comunicação.",
+   "E": "cometendo um desvio da norma-padrão no consultório."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ele muda o registro conforme o interlocutor: variação situacional.\n\n- **A:** O termo técnico é atual e próprio daquele meio.\n- **B:** Facilitar a compreensão é respeito, e não preconceito.\n- **C:** A diferença não é de lugar.\n- **E:** Termo simples não é desvio.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0008",
+  "topico": "PEPT-18",
+  "enunciado": "Um texto formal traz a frase \"**Cadê** os documentos que a gente **ficou de** entregar?\" As expressões destacadas",
+  "alternativas": {
+   "A": "são arcaicas e já não são compreendidas pela maior parte dos falantes do país.",
+   "B": "são coloquiais e seriam trocadas por \"Onde estão\" e \"se comprometeu a\", no registro formal.",
+   "C": "são regionalismos usados só no Nordeste.",
+   "D": "são formais e adequadas a qualquer documento.",
+   "E": "são jargões do serviço público e devem ser mantidas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** As duas são da fala do dia a dia. A troca ajusta o registro sem mudar o sentido.\n\n- **A:** São de uso corrente.\n- **C:** São usadas em todo o Brasil.\n- **D:** São marcas de informalidade.\n- **E:** Não são termos técnicos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0009",
+  "topico": "PEPT-18",
+  "enunciado": "A frase \"Os menino chegou cedo\", comum na fala de parte dos brasileiros,",
+  "alternativas": {
+   "A": "é exemplo de linguagem técnica.",
+   "B": "está de acordo com a norma-padrão, por ser muito usada na fala de todo o país.",
+   "C": "impede que se entenda a ideia de plural.",
+   "D": "não segue regra alguma, por ser uma construção aleatória.",
+   "E": "marca o plural só no primeiro termo, o que a afasta da norma-padrão."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A regra dessa variedade é marcar o plural uma vez. A norma-padrão exige \"Os meninos chegaram\".\n\n- **A:** É variação social.\n- **B:** Ser frequente não a torna padrão.\n- **C:** O artigo \"os\" já indica plural.\n- **D:** Ninguém diria \"O meninos chegou\": há regra.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0010",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T4",
+  "enunciado": "No texto, a fala do agricultor \"tinha salvado pelo menos os bichos\", em lugar de \"teria salvado\", mostra",
+  "alternativas": {
+   "A": "uma forma antiga, que já saiu de uso no Brasil.",
+   "B": "um termo técnico usado na agricultura.",
+   "C": "o registro formal que se espera de um entrevistado.",
+   "D": "um erro de digitação que muda o sentido da frase.",
+   "E": "uma marca de oralidade, mantida pela reportagem na citação direta."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Na fala, é comum o \"tinha\" pelo \"teria\". As aspas preservam o modo de falar.\n\n- **A:** É corrente na fala atual.\n- **B:** É só uma forma verbal da fala.\n- **C:** É registro **informal**.\n- **D:** O sentido de hipótese continua claro pelo \"se eu tivesse\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0011",
+  "topico": "PEPT-18",
+  "enunciado": "Um candidato escreve, em uma redação de concurso: \"O governo tem que dar um jeito nisso, porque tá feio.\" O problema principal da frase, nesse contexto, é",
+  "alternativas": {
+   "A": "a falta de sentido, que impede o leitor de compreender a opinião.",
+   "B": "o excesso de termos técnicos da administração pública.",
+   "C": "o uso de palavras que já caíram em desuso.",
+   "D": "a inadequação do registro, informal demais para o gênero exigido.",
+   "E": "a presença de regionalismos de Pernambuco."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A frase é compreensível, mas a prova pede norma-padrão e linguagem formal.\n\n- **A:** O sentido é claro.\n- **B:** Não há termo técnico.\n- **C:** As palavras são atuais.\n- **E:** As expressões são gerais no país.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0012",
+  "topico": "PEPT-18",
+  "enunciado": "Analise as assertivas sobre variação linguística e assinale a alternativa que aponta a(s) correta(s).\n\nI. A gíria identifica grupos sociais e costuma envelhecer rapidamente.\n\nII. O preconceito linguístico consiste em corrigir a grafia de textos escolares.\n\nIII. Uma mesma pessoa usa registros diferentes ao longo do dia, conforme a situação.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I** está certa: a gíria marca o grupo e o tempo. **II** está errada: preconceito linguístico é **discriminar** alguém pelo modo de falar. Ensinar a norma-padrão na escola não é preconceito. **III** está certa: é a variação situacional.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

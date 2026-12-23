@@ -4,7 +4,7 @@ import { useNavigate, useSearchParams } from 'react-router-dom'
 import { Cabecalho, Card, Carregando, Pill, Secao } from '../components/ui'
 import { TEXTO_SEM_BANCO } from '../components/Alternativas'
 import { concurso, registrosDoConcurso } from '../lib/concurso'
-import { itensNoBanco, useIndice } from '../lib/conteudo'
+import { coberturaDoBanco, itensNoBanco, useIndice } from '../lib/conteudo'
 import { db } from '../lib/db'
 import {
   DRIVE, LIMITE_MINI, POR_ITEM, descartarSimulado, formatarDuracao, iniciarSimulado,
@@ -76,10 +76,12 @@ export default function Simulados() {
 
       <Secao>Novo simulado</Secao>
       {itensNoBanco(ind) === 0 ? <Card className="text-sm text-suave">{TEXTO_SEM_BANCO} Quando elas entrarem, os simulados saem no formato da prova: {concurso.resumoProva}.</Card> : <>
+      {!coberturaDoBanco(ind).provaInteira ? <Card className="text-sm text-suave">O simulado completo e o mini abrem quando todas as matérias tiverem questões. Por enquanto, treine com: <b className="text-texto">{coberturaDoBanco(ind).materias.map((x) => x.nome).join(', ')}</b>.</Card> : <>
       <Opcao icone="📝" titulo="Completo" sub={`${concurso.resumoProva} · itens sorteados, priorizando os inéditos`}
         carregando={montando === 'completo'} onClick={() => comecar('completo', montarCompleto)} />
       <Opcao icone="⏱️" titulo="Mini-simulado" sub={`30 itens proporcionais · ${LIMITE_MINI / 60_000} min · dá para fazer fora de casa`}
         carregando={montando === 'mini'} onClick={() => comecar('mini', montarMini)} />
+      </>}
       <Opcao icone="🎯" titulo="Pontos fracos"
         sub={fracos === undefined ? '…' : fracos.length ? `30 itens ${fracos.length === 1 ? 'do seu tópico' : `dos seus ${fracos.length} tópicos`} 🔴🟠 · ${Math.round((30 * POR_ITEM) / 60_000)} min` : 'disponível quando houver tópicos 🔴 ou 🟠 no diagnóstico'}
         desativado={!fracos?.length} carregando={montando === 'fracos'} onClick={() => comecar('fracos', () => montarFracos())} />

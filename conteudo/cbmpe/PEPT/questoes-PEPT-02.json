@@ -1,0 +1,236 @@
+[
+ {
+  "id": "PEPT-02-0001",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T6",
+  "enunciado": "Considerando a tipologia predominante na lista numerada do texto, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Injuntiva, pois emprega verbos no imperativo para orientar as ações do leitor.",
+   "B": "Narrativa, pois conta, em ordem cronológica, o que aconteceu durante um incêndio em uma cozinha.",
+   "C": "Descritiva, pois enumera as características de uma cozinha.",
+   "D": "Argumentativa, pois defende uma tese sobre a segurança doméstica.",
+   "E": "Expositiva, pois apresenta conceitos sem se dirigir ao leitor."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Mantenha\", \"desligue\", \"cubra\" e \"não retire\" são imperativos: o trecho diz ao leitor o que fazer.\n\n- **B:** Há ordem, mas de **passos a seguir**, e não de fatos acontecidos.\n- **C:** Nenhum ambiente é caracterizado.\n- **D:** A lista instrui, sem defender opinião.\n- **E:** O texto se dirige ao leitor o tempo todo, pelo imperativo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0002",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T3",
+  "enunciado": "Em relação ao texto \"A biblioteca não é um depósito\", assinale a alternativa correta quanto à tipologia predominante.",
+  "alternativas": {
+   "A": "É expositivo, pois informa dados sem assumir posição.",
+   "B": "É descritivo, pois se dedica a retratar os detalhes físicos de um prédio mal conservado.",
+   "C": "É injuntivo, pois ensina o leitor a usar uma biblioteca.",
+   "D": "É argumentativo, pois defende um ponto de vista e rebate opiniões contrárias.",
+   "E": "É narrativo, pois relata a tarde do autor em uma biblioteca."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O autor apresenta a tese, cita os que discordam (\"Há quem diga\") e responde (\"A oposição é falsa\").\n\n- **A:** O autor assume posição clara do início ao fim.\n- **B:** Goteira e estante aparecem como provas do abandono, e não como retrato.\n- **C:** Não há instruções.\n- **E:** \"Basta passar uma tarde\" é um exemplo que serve ao argumento, e não uma história.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0003",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T5",
+  "enunciado": "Na crônica, o trecho \"Os números do painel se acenderam. Ele ajeitou a gola, eu procurei as chaves.\" é predominantemente",
+  "alternativas": {
+   "A": "argumentativo, pois justifica a atitude dos dois vizinhos.",
+   "B": "injuntivo, pois orienta o comportamento do leitor.",
+   "C": "narrativo, pois apresenta ações em sequência com verbos no pretérito perfeito.",
+   "D": "expositivo, pois explica o funcionamento do elevador.",
+   "E": "descritivo, pois caracteriza o ambiente e as personagens por meio de verbos de estado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Acenderam\", \"ajeitou\" e \"procurei\" marcam ações concluídas, uma depois da outra.\n\n- **A:** Nenhuma ideia é defendida.\n- **B:** Não há ordem nem conselho.\n- **D:** O painel aparece como parte da cena, sem explicação.\n- **E:** Não há verbos de estado nem caracterização.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0004",
+  "topico": "PEPT-02",
+  "enunciado": "O gênero textual que tem por finalidade registrar, de forma resumida e oficial, o que foi discutido e decidido em uma reunião é",
+  "alternativas": {
+   "A": "o verbete.",
+   "B": "o edital.",
+   "C": "a resenha.",
+   "D": "a crônica.",
+   "E": "a ata."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É o registro formal de reuniões e assembleias, feito de forma corrida e fiel ao ocorrido.\n\n- **A:** Define um termo em dicionário ou enciclopédia.\n- **B:** Torna públicas regras e condições, como as de um concurso.\n- **C:** Resume **e avalia** uma obra.\n- **D:** Comenta, com liberdade, fatos do cotidiano.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0005",
+  "topico": "PEPT-02",
+  "enunciado": "Sobre tipos e gêneros textuais, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Os tipos textuais são poucos e definidos por traços linguísticos, enquanto os gêneros são numerosos e ligados a situações sociais de uso.\n\nII. Um mesmo gênero pode reunir mais de um tipo textual.\n\nIII. Carta, notícia e receita são exemplos de tipos textuais.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** **I** e **II** estão certas: narração, descrição, exposição, argumentação e injunção são os tipos, e um romance, por exemplo, narra e descreve. A **III** erra o nome: carta, notícia e receita são **gêneros**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0006",
+  "topico": "PEPT-02",
+  "enunciado": "Leia o trecho: \"A sala era estreita e fria. Um relógio torto pendia da parede, e as cadeiras, todas diferentes entre si, pareciam sobras de outras casas.\" Quanto à tipologia, o trecho é",
+  "alternativas": {
+   "A": "narrativo, com verbos que marcam a passagem do tempo.",
+   "B": "descritivo, com verbos no pretérito imperfeito e palavras que caracterizam.",
+   "C": "injuntivo, com verbos que expressam ordem.",
+   "D": "argumentativo, com operadores que ligam a tese do autor às provas que a sustentam.",
+   "E": "expositivo, com definição de um conceito técnico."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Era\", \"pendia\" e \"pareciam\" não fazem a cena avançar: servem para retratar a sala.\n\n- **A:** Nada acontece no trecho. O tempo está parado.\n- **C:** Não há imperativo.\n- **D:** Não há tese nem operadores argumentativos.\n- **E:** Nenhum conceito é definido.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0007",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T4",
+  "enunciado": "Assinale a alternativa correta sobre o texto \"Moradores ajudam a vigiar o rio\".",
+  "alternativas": {
+   "A": "É um artigo de opinião, pois o autor assina embaixo do projeto.",
+   "B": "É uma crônica, pois a história do agricultor que perdeu a plantação é o assunto principal.",
+   "C": "É um editorial, pois expressa a posição do jornal sobre as enchentes.",
+   "D": "É um manual, pois ensina a instalar os sensores.",
+   "E": "É uma notícia, com informação sobre um fato recente e falas de pessoas envolvidas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Traz o fato, o tempo (\"neste mês\"), o lugar e depoimentos da coordenadora e de um voluntário.\n\n- **A:** O autor não opina. As avaliações são da coordenadora, entre aspas.\n- **B:** A história dele é um exemplo dentro do relato sobre o sistema.\n- **C:** Não há posição do veículo.\n- **D:** O texto informa onde estão os sensores, mas não ensina a instalá-los.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0008",
+  "topico": "PEPT-02",
+  "enunciado": "O texto que analisa um filme, resume o enredo sem revelar o final e avalia o trabalho do diretor pertence ao gênero",
+  "alternativas": {
+   "A": "reportagem.",
+   "B": "biografia.",
+   "C": "resenha crítica.",
+   "D": "relatório.",
+   "E": "sinopse."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O que a distingue é juntar **resumo e avaliação** da obra.\n\n- **A:** Aprofunda um tema com apuração, dados e entrevistas.\n- **B:** Conta a vida de uma pessoa.\n- **D:** Registra atividades e resultados de um trabalho.\n- **E:** A sinopse só apresenta o enredo, sem julgamento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0009",
+  "topico": "PEPT-02",
+  "enunciado": "Leia o trecho: \"É inegável que a cidade cresceu. Crescer, porém, não é o mesmo que se desenvolver: sem saneamento, o que aumenta é apenas o número de problemas.\" O trecho apresenta",
+  "alternativas": {
+   "A": "enumeração de detalhes físicos da cidade, própria da tipologia descritiva.",
+   "B": "linguagem neutra e sem posicionamento, própria da tipologia expositiva.",
+   "C": "verbos no imperativo, próprios da tipologia injuntiva.",
+   "D": "conectivo de oposição e juízo de valor, próprios da tipologia argumentativa.",
+   "E": "sequência de ações concluídas, própria da tipologia narrativa."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Porém\" contrapõe as ideias, e \"apenas o número de problemas\" revela avaliação.\n\n- **A:** Não se retrata nenhum detalhe da cidade.\n- **B:** \"É inegável\" e a conclusão mostram posicionamento.\n- **C:** Não há nenhum imperativo.\n- **E:** \"Cresceu\" é ponto de partida do raciocínio, e não de uma sequência de ações.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0010",
+  "topico": "PEPT-02",
+  "enunciado": "Assinale a alternativa em que todos os gêneros são, em geral, predominantemente injuntivos.",
+  "alternativas": {
+   "A": "Receita culinária, manual de instruções e bula na parte do modo de usar.",
+   "B": "Verbete, resumo escolar e aula escrita.",
+   "C": "Notícia, biografia e diário.",
+   "D": "Fábula, conto e romance.",
+   "E": "Artigo de opinião, editorial e carta aberta."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Os três dizem ao leitor como agir.\n\n- **B:** São predominantemente expositivos.\n- **C:** Relatam fatos: não têm por fim dar instruções.\n- **D:** São predominantemente narrativos.\n- **E:** São predominantemente argumentativos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0011",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T1",
+  "enunciado": "No segundo parágrafo do texto, o relato do experimento com os rostos",
+  "alternativas": {
+   "A": "é descritivo, pois retrata em detalhes os rostos mostrados.",
+   "B": "tem caráter injuntivo, pois orienta o leitor a repetir o teste.",
+   "C": "transforma o texto em uma narração, pois tem personagens e enredo.",
+   "D": "traz uma passagem narrativa que serve de apoio à explicação do tema.",
+   "E": "quebra a unidade do texto, por não ter relação com o assunto tratado nos demais parágrafos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O relato (\"mostraram\", \"disseram\", \"foi lembrada\") funciona como prova da ideia explicada, em um texto expositivo.\n\n- **A:** Os rostos não são descritos.\n- **B:** O leitor não recebe nenhuma instrução nesse parágrafo.\n- **C:** Uma passagem narrativa não muda a tipologia **predominante**.\n- **E:** O experimento é o que explica por que os nomes escapam.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0012",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T6",
+  "enunciado": "Além da lista de passos, o texto traz trechos que explicam por que a água piora o fogo no óleo. Esses trechos são predominantemente",
+  "alternativas": {
+   "A": "narrativos, pois relatam um acidente ocorrido com o autor.",
+   "B": "argumentativos, pois comparam opiniões de especialistas.",
+   "C": "injuntivos, pois mandam o leitor jogar água.",
+   "D": "descritivos, pois pintam o retrato de uma panela.",
+   "E": "expositivos, pois esclarecem um fenômeno com verbos no presente."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Afunda\", \"vaporiza-se\" e \"lança\" explicam o que ocorre, sem dar ordem.\n\n- **A:** Não há relato de um caso.\n- **B:** Não há opiniões citadas.\n- **C:** O texto diz o contrário, e a explicação não usa imperativo.\n- **D:** A panela não é caracterizada.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,232 @@
+[
+ {
+  "id": "PEPT-07-0001",
+  "topico": "PEPT-07",
+  "enunciado": "Em \"O nadador treinou **bastante** antes da prova\", o termo destacado é",
+  "alternativas": {
+   "A": "substantivo, pois nomeia uma quantidade definida.",
+   "B": "pronome indefinido, pois acompanha um substantivo.",
+   "C": "preposição, pois liga o verbo à expressão de tempo.",
+   "D": "advérbio de intensidade, pois modifica o verbo \"treinou\".",
+   "E": "adjetivo, pois caracteriza o substantivo \"nadador\", com o qual concorda."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Indica o quanto ele treinou. Por isso, não varia.\n\n- **A:** Não nomeia nada nem tem artigo.\n- **B:** Seria pronome em \"bastantes treinos\".\n- **C:** Quem introduz a expressão de tempo é \"antes de\".\n- **E:** O termo não caracteriza o nadador, e sim a ação.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0002",
+  "topico": "PEPT-07",
+  "enunciado": "Assinale a alternativa em que a palavra \"a\" é, na ordem em que aparece, artigo e preposição.",
+  "alternativas": {
+   "A": "Encontrei-**a** e entreguei **a** chave.",
+   "B": "Foi **a** pé e voltou **a** cavalo.",
+   "C": "**A** porta abriu, e eu **a** fechei.",
+   "D": "**A** que chegou trouxe **a** pasta.",
+   "E": "**A** enfermeira começou **a** falar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O primeiro determina \"enfermeira\"; o segundo liga dois verbos: preposição.\n\n- **A:** Pronome oblíquo (= ela) e artigo.\n- **B:** Duas preposições.\n- **C:** Artigo e pronome oblíquo.\n- **D:** Pronome demonstrativo (= aquela) e artigo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0003",
+  "topico": "PEPT-07",
+  "enunciado": "Em \"Você já escolheu a **sua** vaga?\", o pronome destacado",
+  "alternativas": {
+   "A": "refere-se à pessoa com quem se fala, embora tenha forma de 3ª pessoa.",
+   "B": "refere-se à pessoa que fala, como ocorre com \"minha\".",
+   "C": "refere-se à pessoa de quem se fala, que está ausente da conversa.",
+   "D": "é indefinido, pois não se sabe qual é a vaga.",
+   "E": "é demonstrativo, pois indica a posição da vaga no espaço."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Sua\" remete a \"você\", o interlocutor: 2ª pessoa do discurso com forma gramatical de 3ª.\n\n- **B:** \"Sua\" não inclui quem fala.\n- **C:** Seria assim em \"Ele escolheu a sua vaga\".\n- **D:** É possessivo. A vaga indefinida não muda a classe.\n- **E:** É **possessivo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0004",
+  "topico": "PEPT-07",
+  "enunciado": "Assinale a alternativa em que o termo destacado é **adjetivo**.",
+  "alternativas": {
+   "A": "O **rápido** das nove atrasou.",
+   "B": "O trem partiu **rápido**.",
+   "C": "O trem **rápido** já partiu.",
+   "D": "Fale mais **rápido**, por favor.",
+   "E": "Eles correram **rápido** demais."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Qualifica o substantivo \"trem\" e varia com ele (trens rápidos).\n\n- **A:** Com artigo, sem outro nome: substantivo.\n- **B:** Modifica o verbo (= rapidamente): advérbio.\n- **D:** Modifica o verbo \"fale\": advérbio.\n- **E:** Modifica o verbo e não varia: advérbio.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0005",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T5",
+  "enunciado": "No trecho \"a mãe, sertaneja, **pedira** que ele nunca fosse pego desprevenido\", a forma verbal destacada indica",
+  "alternativas": {
+   "A": "ação anterior a outra também passada, e equivale a \"tinha pedido\".",
+   "B": "ação que se prolonga até o presente, e equivale a \"tem pedido\".",
+   "C": "ação hipotética, e equivale a \"pediria\".",
+   "D": "ação futura em relação ao momento da fala, e equivale a \"pedirá\".",
+   "E": "ação habitual no passado, e equivale a \"pedia\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o pretérito mais-que-perfeito: o pedido da mãe é anterior à conversa no elevador, que já está no passado.\n\n- **B:** O pedido foi feito e concluído no passado.\n- **C:** Não há hipótese: o pedido aconteceu.\n- **D:** \"Pedirá\" é futuro. \"Pedira\" é passado.\n- **E:** O hábito é expresso pelo imperfeito.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0006",
+  "topico": "PEPT-07",
+  "enunciado": "Assinale a alternativa em que o verbo \"haver\" é **impessoal**.",
+  "alternativas": {
+   "A": "As equipes haviam chegado antes do amanhecer.",
+   "B": "O nível do rio havia baixado bastante.",
+   "C": "Havia muitas pessoas na fila do posto.",
+   "D": "Os alunos houveram-se bem na prova.",
+   "E": "Eles hão de reconhecer o erro."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Com sentido de existir, \"haver\" não tem sujeito e fica no singular.\n\n- **A:** É auxiliar de \"chegado\" e concorda com \"as equipes\".\n- **B:** É auxiliar de \"baixado\"; está no singular porque o sujeito é singular.\n- **D:** Significa \"sair-se\" e concorda com o sujeito.\n- **E:** É auxiliar com sentido de futuro e concorda com \"eles\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0007",
+  "topico": "PEPT-07",
+  "enunciado": "Em \"**Certos** candidatos não trouxeram documento\" e \"Os candidatos **certos** foram chamados\", os termos destacados são, respectivamente,",
+  "alternativas": {
+   "A": "adjetivo e adjetivo.",
+   "B": "pronome indefinido e advérbio.",
+   "C": "adjetivo e pronome indefinido.",
+   "D": "pronome indefinido e adjetivo.",
+   "E": "numeral e adjetivo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Antes do nome, \"certos\" = alguns (indefinido). Depois do nome, = corretos, adequados (adjetivo).\n\n- **A:** Na primeira frase, \"certos\" não qualifica: indica indefinição.\n- **B:** Na segunda, varia e qualifica o nome: adjetivo.\n- **C:** As classes estão invertidas.\n- **E:** \"Certos\" não indica quantidade exata.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0008",
+  "topico": "PEPT-07",
+  "enunciado": "Assinale a alternativa em que o termo destacado indica **probabilidade**, e não obrigação.",
+  "alternativas": {
+   "A": "Todo motorista **deve** usar o cinto de segurança.",
+   "B": "O candidato **deve** assinar a folha de respostas.",
+   "C": "O Estado **deve** garantir o acesso à escola.",
+   "D": "Você **deve** entregar o relatório até sexta.",
+   "E": "Pelo barulho, **deve** ser o caminhão do lixo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Quem fala supõe, com base no barulho.\n\n- **A:** Regra: obrigação.\n- **B:** Exigência do edital: obrigação.\n- **C:** Dever imposto: obrigação.\n- **D:** Exigência com prazo: obrigação.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0009",
+  "topico": "PEPT-07",
+  "enunciado": "Assinale a alternativa em que o termo destacado **não** é uma preposição.",
+  "alternativas": {
+   "A": "Saiu **sem** o casaco.",
+   "B": "Só **os** que se inscreveram poderão entrar.",
+   "C": "Trabalha **desde** cedo.",
+   "D": "Lutou **contra** a correnteza.",
+   "E": "Falamos **sobre** a prova."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Os\" = aqueles: pronome demonstrativo.\n\n- **A:** Preposição: liga \"saiu\" a \"o casaco\".\n- **C:** Preposição: marca o ponto inicial.\n- **D:** Preposição: introduz o adversário.\n- **E:** Preposição: introduz o assunto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0010",
+  "topico": "PEPT-07",
+  "enunciado": "Se o verbo de \"Quando ele **vier**, conversaremos\" fosse trocado pelo verbo \"ver\", com o mesmo tempo e modo, a frase seria:",
+  "alternativas": {
+   "A": "Quando ele visse o resultado, conversaremos.",
+   "B": "Quando ele vir o resultado, conversaremos.",
+   "C": "Quando ele vê o resultado, conversaremos.",
+   "D": "Quando ele ver o resultado, conversaremos.",
+   "E": "Quando ele verá o resultado, conversaremos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Futuro do subjuntivo de **ver**: quando eu vir, ele vir. \"Vier\" é de **vir**.\n\n- **A:** \"Visse\" é imperfeito do subjuntivo.\n- **C:** \"Vê\" é presente do indicativo.\n- **D:** É o erro mais comum: \"ver\" é o infinitivo.\n- **E:** \"Verá\" é futuro do indicativo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0011",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T6",
+  "enunciado": "No texto, em \"**Não retire** a tampa antes que a panela esfrie\", a forma verbal destacada está no",
+  "alternativas": {
+   "A": "imperativo negativo, e a forma equivalente para \"tu\" seria \"não retira\".",
+   "B": "presente do indicativo, pois afirma um fato certo.",
+   "C": "infinitivo impessoal, pois não tem sujeito definido.",
+   "D": "imperativo negativo, e a forma equivalente para \"tu\" seria \"não retires\".",
+   "E": "futuro do subjuntivo, pois indica hipótese."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O imperativo negativo usa as formas do presente do subjuntivo: que tu retires → não retires.\n\n- **A:** \"Retira\" (tu) é do imperativo **afirmativo**.\n- **B:** A frase orienta, sem afirmar um fato.\n- **C:** O infinitivo é \"retirar\". Aqui, o leitor é quem recebe a ordem.\n- **E:** O futuro do subjuntivo seria \"quando retirar\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0012",
+  "topico": "PEPT-07",
+  "enunciado": "Sobre a frase \"Talvez alguém **muito** experiente resolva **isto** com calma\", analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. \"Muito\" é advérbio, pois intensifica o adjetivo \"experiente\".\n\nII. \"Isto\" é pronome demonstrativo invariável.\n\nIII. \"Resolva\" está no presente do indicativo.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** **I** está certa: palavra que intensifica adjetivo é advérbio. **II** está certa: não há feminino nem plural de \"isto\". **III** está errada: com \"talvez\" anteposto, usa-se o **subjuntivo** (\"resolva\"). O indicativo seria \"resolve\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

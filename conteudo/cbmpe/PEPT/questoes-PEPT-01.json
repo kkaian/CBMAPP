@@ -1,0 +1,242 @@
+[
+ {
+  "id": "PEPT-01-0001",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T1",
+  "enunciado": "A partir da leitura do texto, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "O experimento comprovou que sobrenomes ligados a profissões, como Padeiro, são lembrados com mais facilidade do que os demais sobrenomes.",
+   "B": "As estratégias de repetição eliminam os esquecimentos em conversas.",
+   "C": "O esquecimento de nomes próprios é explicado, sobretudo, pelo avanço da idade.",
+   "D": "O cérebro guarda cada informação em um compartimento próprio, como um arquivo.",
+   "E": "A profissão de uma pessoa tende a ser lembrada com mais facilidade do que o nome dela por estar ligada a mais associações."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É a paráfrase do segundo parágrafo: \"padeira\" puxa cheiro, avental e rotina, enquanto o sobrenome \"não puxa nada\".\n\n- **A:** Relação inventada: o texto compara profissão e sobrenome, e não tipos de sobrenome.\n- **B:** Exagera: elas \"tendem a melhorar a recordação\" e \"não garantem memória perfeita\".\n- **C:** Contraria o texto, que diz que a explicação mais aceita \"não culpa a idade\".\n- **D:** É a imagem que o texto rejeita (\"não funciona como um arquivo\") em favor da teia.",
+  "dificuldade": 1,
+  "tipo": "interpretacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0002",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T1",
+  "enunciado": "No texto, a comparação entre o cérebro e uma teia serve para",
+  "alternativas": {
+   "A": "indicar que a memória é frágil e se rompe com facilidade em qualquer pessoa.",
+   "B": "provar que as informações ficam separadas umas das outras.",
+   "C": "sustentar que uma lembrança com mais ligações pode ser alcançada por mais caminhos.",
+   "D": "mostrar que as lembranças se embaraçam umas nas outras e acabam se confundindo com o passar do tempo.",
+   "E": "defender que nomes próprios têm mais fios do que as outras palavras."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O próprio texto explica a imagem: \"quanto mais fios prendem uma lembrança, mais caminhos levam até ela\".\n\n- **A:** O texto não usa a teia para falar de fragilidade geral. Só o fio único do nome próprio pode falhar.\n- **B:** Contraria a ideia de teia, em que tudo se liga.\n- **D:** A teia, no texto, é imagem de ligação, e não de confusão.\n- **E:** É o contrário: eles \"costumam ficar presos por um único fio\".",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0003",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T1",
+  "enunciado": "Infere-se do último parágrafo do texto que",
+  "alternativas": {
+   "A": "o essencial é esquecido com mais frequência do que o acessório.",
+   "B": "a seleção do que se guarda contribui para o bom funcionamento da mente.",
+   "C": "toda forma de esquecimento é benéfica e deve ser estimulada.",
+   "D": "é possível treinar a mente para guardar tudo com igual nitidez, sem prejuízo do essencial.",
+   "E": "as pessoas de memória muito nítida são menos inteligentes."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Se guardar tudo dificultaria separar o essencial do acessório, esquecer parte ajuda a mente a funcionar.\n\n- **A:** O texto não compara a frequência com que se esquece um e outro.\n- **C:** Exagera: o texto diz que esquecer não é \"sempre\" defeito, e não que é sempre bom.\n- **D:** O texto trata disso como hipótese (\"uma mente que guardasse\"), e não como possibilidade real.\n- **E:** Extrapola: o texto não trata de inteligência.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0004",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T2",
+  "enunciado": "De acordo com o texto, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A baixa oferta de oxigênio no solo do mangue acelera a decomposição da matéria orgânica.\n\nII. Parte das espécies pescadas em alto-mar passa a fase inicial da vida no manguezal.\n\nIII. A existência de lei de proteção não tem sido suficiente para afastar as ameaças aos manguezais.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A **I** está errada: o solo pobre em oxigênio decompõe a matéria **lentamente**, e é por isso que retém carbono. A **II** está certa: \"muitas espécies que serão pescadas em alto-mar passam ali o início da vida\". A **III** está certa: \"a proteção no papel não basta\".",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0005",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T2",
+  "enunciado": "De acordo com o texto, todos os itens a seguir são funções ou características do manguezal, EXCETO:",
+  "alternativas": {
+   "A": "filtrar o esgoto lançado sem tratamento nos rios.",
+   "B": "oferecer alimento e abrigo a filhotes de várias espécies.",
+   "C": "abrigar árvores adaptadas ao sal e ao solo mole.",
+   "D": "diminuir a força das ondas que chegam à costa.",
+   "E": "reter carbono no solo encharcado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O esgoto aparece no texto como **ameaça** ao mangue. Em nenhum momento se diz que o mangue o filtra.\n\n- **B:** Está no terceiro parágrafo: entre as raízes, os filhotes encontram \"comida e abrigo\".\n- **C:** Está no segundo parágrafo: raízes aéreas e folhas que eliminam sal.\n- **D:** Está no quarto parágrafo: as raízes \"reduzem a força das ondas\".\n- **E:** Está no quarto parágrafo: o solo \"retém grande quantidade de carbono\".",
+  "dificuldade": 1,
+  "tipo": "interpretacao",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0006",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T2",
+  "enunciado": "Ao afirmar que conservar os manguezais \"não é um favor à natureza\", o autor do texto",
+  "alternativas": {
+   "A": "defende que a lei de proteção seja revogada e trocada por ações voluntárias dos moradores.",
+   "B": "nega que a conservação traga benefícios ao ambiente natural.",
+   "C": "sugere que a natureza se recupera sem a ação humana.",
+   "D": "desloca o foco para as pessoas, que também dependem desse ambiente.",
+   "E": "critica os pescadores que exploram o mangue sem cuidado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A frase continua: \"comunidades inteiras de pescadores e marisqueiras dependem delas para viver\". A conservação é necessidade humana, e não gentileza.\n\n- **A:** O texto pede mais do que a lei, e não menos.\n- **B:** O texto inteiro mostra esses benefícios. O que se nega é a ideia de \"favor\".\n- **C:** Nada no texto trata de recuperação espontânea.\n- **E:** Os pescadores aparecem como dependentes do mangue, e não como responsáveis pelo dano.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0007",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T3",
+  "enunciado": "Assinale a alternativa que apresenta a tese defendida pelo autor do texto.",
+  "alternativas": {
+   "A": "O celular já cumpre a função das bibliotecas, que devem mudar de finalidade.",
+   "B": "O dinheiro das bibliotecas seria mais bem gasto na compra de computadores.",
+   "C": "A biblioteca pública continua necessária porque oferece espaço, orientação e convivência, e não só livros.",
+   "D": "As bibliotecas vazias devem ser fechadas até que os leitores voltem, para que o dinheiro público não seja desperdiçado.",
+   "E": "O valor de uma biblioteca depende do tamanho do acervo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A tese é anunciada no primeiro parágrafo (serve para reunir pessoas em torno dos livros) e retomada no último (espaço, tempo e convivência).\n\n- **A:** É próxima do argumento que o autor **rebate**.\n- **B:** É opinião alheia, introduzida por \"Há quem diga\", e o autor a chama de falsa oposição.\n- **D:** O autor critica exatamente esse raciocínio.\n- **E:** O texto diz que o filtro do profissional \"vale mais do que o acervo\".",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0008",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T3",
+  "enunciado": "No quarto parágrafo do texto, o autor afirma que fechar bibliotecas vazias \"é confundir a consequência com a causa\". De acordo com essa passagem,",
+  "alternativas": {
+   "A": "o abandono pelo poder público é a causa, e a falta de leitores é a consequência.",
+   "B": "a falta de leitores e o abandono público não têm relação entre si.",
+   "C": "o fechamento é a causa, e o horário reduzido é a consequência.",
+   "D": "a falta de leitores é a causa, e a má conservação dos prédios é a consequência.",
+   "E": "a falta de conexão à internet é a causa do esvaziamento."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Goteira, horário reduzido e estante sem novidade vêm primeiro e \"não atraem ninguém\".\n\n- **B:** O autor afirma que um provoca o outro.\n- **C:** O horário reduzido vem antes do fechamento e ajuda a esvaziar a biblioteca.\n- **D:** Inverte a relação. É justamente a confusão que o autor aponta.\n- **E:** O texto não atribui o esvaziamento à internet.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0009",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T4",
+  "enunciado": "A respeito do sistema de alerta descrito no texto, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Os sensores enviam os dados diretamente ao celular de todos os moradores.",
+   "B": "As sirenes foram instaladas nas três pontes da cidade.",
+   "C": "Os aparelhos medem o nível da água a cada hora.",
+   "D": "O sistema já funciona em vários municípios da bacia.",
+   "E": "Os voluntários conferem visualmente o que os sensores registram."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Eles foram treinados para \"confirmar, a olho nu, o que os sensores indicam\".\n\n- **A:** Os dados vão para a **Defesa Civil**. A mensagem vai para os **voluntários cadastrados**.\n- **B:** Nas pontes estão os sensores. As sirenes ainda estão em estudo para a zona rural.\n- **C:** A medição é feita a cada **dez minutos**.\n- **D:** A extensão a outros municípios é possibilidade futura, \"se os resultados forem satisfatórios\".",
+  "dificuldade": 1,
+  "tipo": "interpretacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0010",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T4",
+  "enunciado": "No texto, a fala da coordenadora do projeto a respeito da máquina e do morador tem a finalidade de",
+  "alternativas": {
+   "A": "garantir que o sistema não terá falhas na próxima cheia.",
+   "B": "justificar a presença de voluntários em um sistema que já conta com sensores.",
+   "C": "pedir mais recursos para a compra de equipamentos.",
+   "D": "criticar a qualidade dos sensores comprados pelo município.",
+   "E": "defender a substituição dos aparelhos pela observação humana."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ela aponta a limitação do aparelho (pode ser arrastado) e a vantagem do morador, o que explica por que os dois são usados.\n\n- **A:** Ela \"evita promessas\".\n- **C:** Não há pedido de recursos no texto.\n- **D:** A ressalva é sobre a correnteza, e não sobre a qualidade do produto.\n- **E:** O projeto **combina** os dois. Ela diz que \"a máquina mede bem\".",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0011",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T5",
+  "enunciado": "Na crônica, a frase \"de repente, o elevador ficou maior\" indica que",
+  "alternativas": {
+   "A": "o vizinho se afastou do narrador ao perceber seu incômodo.",
+   "B": "outras pessoas saíram e deixaram os dois sozinhos.",
+   "C": "a porta se abriu e deixou entrar mais espaço e luz.",
+   "D": "a conversa desfez o desconforto que havia entre os vizinhos.",
+   "E": "o narrador se enganou sobre o tamanho do elevador por causa do escuro."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O elevador não mudou de tamanho. O riso dividido aliviou a tensão, e o espaço passou a parecer menos apertado.\n\n- **A:** Ocorre o contrário: os dois se aproximam.\n- **B:** Só havia os dois no elevador desde o início.\n- **C:** A porta só se abre no fim, quando a energia volta.\n- **E:** A frase é figurada e está ligada ao riso, e não a uma ilusão de óptica.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0012",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T5",
+  "enunciado": "A \"ponta de decepção\" que o narrador sente, no fim da crônica, deve-se ao fato de que",
+  "alternativas": {
+   "A": "ele preferia ficar sozinho no elevador, como antes.",
+   "B": "o elevador continua apresentando defeitos com frequência.",
+   "C": "o funcionamento normal do elevador afasta a chance de uma nova conversa.",
+   "D": "o vizinho foi rude ao se despedir no sétimo andar, apesar da longa conversa no escuro.",
+   "E": "o vizinho se mudou do prédio depois daquele dia."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ele espera \"com alguma esperança\" que falte luz de novo. Vazio e aceso, o elevador não repete o encontro.\n\n- **A:** O elevador vazio é justamente o que o decepciona.\n- **B:** É o oposto: as lâmpadas estão \"todas acesas\".\n- **D:** A despedida é cordial e até bem-humorada.\n- **E:** O texto não informa mudança alguma.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

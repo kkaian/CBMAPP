@@ -1,0 +1,231 @@
+[
+ {
+  "id": "PEPT-12-0001",
+  "topico": "PEPT-12",
+  "enunciado": "Em \"**No início da manhã**, a feira já estava lotada\", a vírgula é empregada para",
+  "alternativas": {
+   "A": "indicar a omissão de um verbo.",
+   "B": "isolar o adjunto adverbial antecipado.",
+   "C": "separar o sujeito do predicado.",
+   "D": "isolar um vocativo no início da frase.",
+   "E": "separar itens de uma enumeração."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A expressão de tempo, longa, está no início da oração, fora da ordem direta.\n\n- **A:** Nenhum verbo foi omitido.\n- **C:** O sujeito é \"a feira\", e essa vírgula nunca é permitida.\n- **D:** Ninguém é chamado.\n- **E:** Há um só termo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0002",
+  "topico": "PEPT-12",
+  "enunciado": "Assinale a alternativa em que a pontuação está correta.",
+  "alternativas": {
+   "A": "Os alunos, do turno da noite chegaram cedo.",
+   "B": "Os alunos do turno da noite, chegaram cedo.",
+   "C": "Os alunos do turno da noite chegaram cedo.",
+   "D": "Os alunos do turno, da noite chegaram, cedo.",
+   "E": "Os alunos do turno da noite chegaram: cedo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ordem direta: sujeito, verbo e adjunto, sem vírgula entre sujeito e verbo.\n\n- **A:** Vírgula solta dentro do sujeito.\n- **B:** Separa o sujeito do verbo.\n- **D:** Quebra o sujeito e isola o adjunto sem motivo.\n- **E:** Dois-pontos sem anúncio de explicação ou lista.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0003",
+  "topico": "PEPT-12",
+  "enunciado": "Compare: (1) \"Os bombeiros que participaram do resgate foram homenageados.\" (2) \"Os bombeiros, que participaram do resgate, foram homenageados.\" É correto afirmar que",
+  "alternativas": {
+   "A": "as duas frases têm o mesmo sentido, e as vírgulas são apenas uma questão de estilo.",
+   "B": "a frase 1 está incorreta, pois faltam as vírgulas.",
+   "C": "em 1, todos os bombeiros foram homenageados; em 2, só parte deles foi.",
+   "D": "em 1, só parte dos bombeiros foi homenageada; em 2, todos os citados foram.",
+   "E": "a frase 2 está incorreta, pois separa o sujeito do verbo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Sem vírgulas, a oração **restringe**. Com vírgulas, **explica** e vale para todos.\n\n- **A:** As vírgulas mudam o alcance da oração adjetiva.\n- **B:** A restritiva não leva vírgulas.\n- **C:** Está invertido.\n- **E:** As duas vírgulas isolam a oração explicativa: está correta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0004",
+  "topico": "PEPT-12",
+  "grupo": "PEPT-T4",
+  "enunciado": "No texto, as aspas em \"“A máquina mede bem, mas pode ser arrastada pela correnteza [...]”\" foram empregadas para",
+  "alternativas": {
+   "A": "reproduzir literalmente a fala da coordenadora do projeto.",
+   "B": "indicar ironia do autor em relação ao que foi dito.",
+   "C": "resumir, com palavras do autor, a opinião da coordenadora.",
+   "D": "marcar o uso de gíria em um texto formal.",
+   "E": "destacar termos técnicos que o leitor talvez não conheça."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O verbo \"afirma\" e o nome da engenheira, logo depois, confirmam a citação direta.\n\n- **B:** O autor não põe em dúvida a fala.\n- **C:** Isso seria discurso **indireto**, sem aspas.\n- **D:** Não há gíria no trecho.\n- **E:** As palavras são comuns.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0005",
+  "topico": "PEPT-12",
+  "enunciado": "Em \"O irmão mais velho escolheu engenharia; o mais novo<b>,</b> medicina\", a vírgula destacada indica",
+  "alternativas": {
+   "A": "a separação entre sujeito e predicado, permitida em frases curtas.",
+   "B": "o início de uma oração adversativa.",
+   "C": "a presença de um aposto que explica \"o mais novo\".",
+   "D": "a omissão do verbo \"escolheu\".",
+   "E": "a presença de um vocativo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O mais novo (escolheu) medicina: elipse do verbo já dito (zeugma).\n\n- **A:** Essa separação nunca é permitida.\n- **B:** Não há conectivo nem oposição.\n- **C:** \"Medicina\" não explica quem é o irmão.\n- **E:** Não há chamamento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0006",
+  "topico": "PEPT-12",
+  "enunciado": "Assinale a alternativa em que a pontuação está de acordo com a norma-padrão.",
+  "alternativas": {
+   "A": "A diretora, que chegou atrasada pediu desculpas; os alunos, porém, já tinham saído.",
+   "B": "A diretora, que chegou atrasada, pediu, desculpas; os alunos, porém, já tinham saído.",
+   "C": "A diretora, que chegou atrasada, pediu desculpas; os alunos, porém, já tinham saído.",
+   "D": "A diretora, que chegou atrasada, pediu desculpas; os alunos, porém já tinham saído.",
+   "E": "A diretora que chegou atrasada, pediu desculpas; os alunos porém, já tinham saído."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Oração explicativa e \"porém\" isolados por duas vírgulas; ponto e vírgula entre orações com vírgulas internas.\n\n- **A:** Falta fechar a intercalação depois de \"atrasada\".\n- **B:** A vírgula separa \"pediu\" do objeto direto.\n- **D:** Falta a segunda vírgula de \"porém\".\n- **E:** A vírgula separa sujeito e verbo, e \"porém\" ficou com uma só.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0007",
+  "topico": "PEPT-12",
+  "enunciado": "Em \"Trouxemos tudo: cordas, lanternas, rádios e água\", os dois-pontos",
+  "alternativas": {
+   "A": "indicam a conclusão de um raciocínio.",
+   "B": "anunciam a enumeração que detalha a palavra \"tudo\".",
+   "C": "marcam a mudança de interlocutor.",
+   "D": "introduzem uma citação direta.",
+   "E": "separam orações coordenadas adversativas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O que vem depois lista o que foi trazido.\n\n- **A:** Os itens detalham. Não concluem.\n- **C:** Essa é função do travessão em diálogos.\n- **D:** Não há fala de ninguém.\n- **E:** Depois deles não há oração nem oposição.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0008",
+  "topico": "PEPT-12",
+  "enunciado": "As vírgulas de \"O laudo<b>,</b> segundo o perito<b>,</b> ficará pronto amanhã\" podem ser substituídas, sem prejuízo gramatical, por",
+  "alternativas": {
+   "A": "dois-pontos no lugar da primeira e ponto no lugar da segunda.",
+   "B": "um único travessão, no lugar da primeira.",
+   "C": "ponto e vírgula nas duas posições.",
+   "D": "nenhum sinal na primeira posição e vírgula na segunda.",
+   "E": "dois travessões ou dois parênteses."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O termo é intercalado: aceita qualquer um dos pares.\n\n- **A:** Quebraria a oração.\n- **B:** A intercalação precisa ser aberta **e** fechada.\n- **C:** O ponto e vírgula não isola termo intercalado.\n- **D:** Deixaria a intercalação só fechada.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0009",
+  "topico": "PEPT-12",
+  "enunciado": "A retirada da vírgula **muda o sentido** da frase em:",
+  "alternativas": {
+   "A": "Não, espere por mim.",
+   "B": "Aqui, ninguém fuma.",
+   "C": "Ontem, encontrei seu primo.",
+   "D": "Hoje, vou ao mercado.",
+   "E": "Naquele dia, choveu muito."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Com vírgula, pede que espere. Sem ela (\"Não espere por mim\"), pede o contrário.\n\n- **B:** O sentido permanece o mesmo.\n- **C:** Adjunto curto: vírgula opcional, mesmo sentido.\n- **D:** Adjunto curto: a vírgula é opcional.\n- **E:** Adjunto antecipado: o sentido não muda.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0010",
+  "topico": "PEPT-12",
+  "enunciado": "O período \"Os sensores medem o nível do rio a cada dez minutos\" foi adaptado. Assinale a alternativa com pontuação correta.",
+  "alternativas": {
+   "A": "A cada dez minutos, os sensores medem o nível do rio.",
+   "B": "Os sensores medem, o nível do rio, a cada dez minutos.",
+   "C": "Os sensores, a cada dez minutos medem o nível do rio.",
+   "D": "O nível do rio, é medido pelos sensores a cada dez minutos.",
+   "E": "A cada dez minutos os sensores, medem o nível do rio."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Adjunto adverbial longo, antecipado, isolado por vírgula.\n\n- **B:** Vírgula entre verbo e objeto direto.\n- **C:** A intercalação não foi fechada.\n- **D:** Vírgula entre sujeito e verbo.\n- **E:** Vírgula entre sujeito e verbo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0011",
+  "topico": "PEPT-12",
+  "enunciado": "Em \"**Senhores passageiros**, mantenham a calma\", a expressão destacada vem seguida de vírgula porque é",
+  "alternativas": {
+   "A": "aposto, pois explica quem deve manter a calma.",
+   "B": "sujeito de \"mantenham\", na ordem direta.",
+   "C": "vocativo, termo que chama o interlocutor.",
+   "D": "objeto direto antecipado do verbo \"manter\".",
+   "E": "adjunto adverbial, pois indica o lugar da ação."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Quem fala se dirige aos passageiros. O vocativo é sempre isolado.\n\n- **A:** O aposto explicaria um termo já citado.\n- **B:** O sujeito do imperativo é \"vocês\", oculto. E sujeito não se separa do verbo.\n- **D:** O objeto direto é \"a calma\".\n- **E:** Não indica circunstância.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-12-0012",
+  "topico": "PEPT-12",
+  "enunciado": "Analise as assertivas sobre pontuação e assinale a alternativa que aponta a(s) correta(s).\n\nI. Em \"Estudou muito, mas não passou\", a vírgula separa oração coordenada adversativa.\n\nII. Em \"Comprou pão, leite e café\", a vírgula separa termos de mesma função sintática.\n\nIII. Em \"Quando a chuva parou, saímos\", a vírgula é proibida, pois as orações dependem uma da outra.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas II e III.",
+   "D": "I, II e III.",
+   "E": "Apenas I e II."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I** e **II** estão certas. **III** está errada: a oração subordinada adverbial **antecipada** é separada por vírgula.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

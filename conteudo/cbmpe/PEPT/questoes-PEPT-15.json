@@ -1,0 +1,231 @@
+[
+ {
+  "id": "PEPT-15-0001",
+  "topico": "PEPT-15",
+  "enunciado": "Assinale a alternativa em que a colocação do pronome está de acordo com a norma-padrão.",
+  "alternativas": {
+   "A": "Me avisaram da mudança.",
+   "B": "Não avisaram-me da mudança.",
+   "C": "Tinham avisado-me da mudança.",
+   "D": "Não me avisaram da mudança.",
+   "E": "Avisarão-me da mudança."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Não\" atrai o pronome: próclise.\n\n- **A:** Não se inicia frase com pronome átono.\n- **B:** Palavra negativa impede a ênclise.\n- **C:** Particípio não aceita ênclise.\n- **E:** Futuro não aceita ênclise: **avisar-me-ão**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0002",
+  "topico": "PEPT-15",
+  "enunciado": "Substituindo \"o ferido\" por um pronome em \"Os socorristas **levaram o ferido** ao hospital\", tem-se:",
+  "alternativas": {
+   "A": "levaram-no",
+   "B": "levaram ele",
+   "C": "levaram-o",
+   "D": "levaram-lo",
+   "E": "levaram-lhe"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Verbo terminado em \"m\": o pronome \"o\" vira \"no\".\n\n- **B:** Forma da fala informal.\n- **C:** Depois de som nasal, usa-se \"no\".\n- **D:** \"Lo\" é usado depois de r, s ou z.\n- **E:** \"Levar\" pede objeto direto para \"o ferido\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0003",
+  "topico": "PEPT-15",
+  "enunciado": "Em \"É preciso **avaliar a encosta**\", a substituição do termo \"a encosta\" por pronome resulta em",
+  "alternativas": {
+   "A": "avalia-la",
+   "B": "avaliá-la",
+   "C": "avaliar-lhe",
+   "D": "avaliar-la",
+   "E": "avaliá-na"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Cai o \"r\", o pronome vira \"la\", e a oxítona em \"a\" recebe acento.\n\n- **A:** Falta o acento: avali**á**.\n- **C:** O verbo é transitivo direto.\n- **D:** O \"r\" precisa cair.\n- **E:** \"Na\" é usado depois de som nasal.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0004",
+  "topico": "PEPT-15",
+  "enunciado": "Em \"Quem **nos** chamou?\", a próclise é obrigatória por causa",
+  "alternativas": {
+   "A": "da falta de um objeto na oração.",
+   "B": "do sujeito no plural.",
+   "C": "do pronome interrogativo \"quem\".",
+   "D": "do verbo no pretérito perfeito.",
+   "E": "do ponto de interrogação, que pede pronome antes do verbo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Palavras interrogativas atraem o pronome.\n\n- **A:** \"Nos\" é o objeto.\n- **B:** \"Quem\" é singular, e o número não interfere.\n- **D:** O tempo não obriga a próclise.\n- **E:** Quem atrai é a palavra, e não o sinal.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0005",
+  "topico": "PEPT-15",
+  "enunciado": "A forma \"Enviaremos o material aos alunos amanhã\", com o pronome no lugar de \"aos alunos\" e conforme a norma-padrão, é:",
+  "alternativas": {
+   "A": "Lhes enviaremos o material amanhã.",
+   "B": "Enviá-los-emos o material amanhã.",
+   "C": "Enviar-lhes-emos o material amanhã.",
+   "D": "Enviaremos-lhes o material amanhã.",
+   "E": "Enviar-lhe-emos o material amanhã."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Futuro do presente no início da frase: **mesóclise**. \"Aos alunos\" → \"lhes\".\n\n- **A:** Pronome átono não inicia frase.\n- **B:** \"Os\" é objeto direto, e \"aos alunos\" é indireto.\n- **D:** Futuro não aceita ênclise.\n- **E:** \"Aos alunos\" é plural: **lhes**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0006",
+  "topico": "PEPT-15",
+  "enunciado": "Assinale a alternativa que classifica corretamente a colocação do pronome destacado.",
+  "alternativas": {
+   "A": "\"Contaram-**me** tudo.\" – ênclise.",
+   "B": "\"Nunca **me** contaram isso.\" – ênclise.",
+   "C": "\"Contar-**me**-ão tudo.\" – próclise.",
+   "D": "\"Conte-**me** tudo.\" – próclise.",
+   "E": "\"Espero que **me** contem tudo.\" – mesóclise."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O pronome está **depois** do verbo.\n\n- **B:** Está antes do verbo: **próclise**.\n- **C:** Está no meio: **mesóclise**.\n- **D:** Está depois: **ênclise**.\n- **E:** Está antes: **próclise**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0007",
+  "topico": "PEPT-15",
+  "enunciado": "A próclise é obrigatória em todas as frases a seguir, EXCETO em:",
+  "alternativas": {
+   "A": "Ninguém se machucou.",
+   "B": "O homem que se feriu passa bem.",
+   "C": "Já se foram dez anos.",
+   "D": "Os vizinhos se reuniram na praça.",
+   "E": "Sei que se perderam na trilha."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Sujeito expresso não é palavra atrativa: também cabe \"reuniram-se\".\n\n- **A:** Pronome indefinido negativo atrai.\n- **B:** Pronome relativo atrai.\n- **C:** Advérbio sem vírgula atrai.\n- **E:** Conjunção subordinativa atrai.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0008",
+  "topico": "PEPT-15",
+  "enunciado": "Assinale a alternativa em que a colocação do pronome na locução verbal está **incorreta** segundo a norma-padrão.",
+  "alternativas": {
+   "A": "Estou dedicando-me aos estudos.",
+   "B": "Quero dedicar-me aos estudos.",
+   "C": "Não me vou dedicar aos estudos.",
+   "D": "Vou me dedicar aos estudos.",
+   "E": "Tinha dedicado-se aos estudos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Particípio não aceita ênclise: \"tinha-se dedicado\" ou \"tinha se dedicado\".\n\n- **A:** Ênclise ao gerúndio. Correto.\n- **B:** Ênclise ao infinitivo. Correto.\n- **C:** O \"não\" atrai o pronome para antes da locução. Correto.\n- **D:** Aceito na norma atual do Brasil.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0009",
+  "topico": "PEPT-15",
+  "enunciado": "Preencha as lacunas e assinale a alternativa correta: \"Quando _____ o resultado, liguei para meu pai e _____ a notícia.\"",
+  "alternativas": {
+   "A": "me deram / contei-o",
+   "B": "me deram / contei-lhe",
+   "C": "me deram / contei-lo",
+   "D": "deram-me / contei-lhe",
+   "E": "deram-me / contei-o"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Quando\" atrai o pronome. Depois do \"e\", a ênclise é adequada. Contar algo **a** alguém: lhe.\n\n- **A:** \"Ao pai\" é objeto indireto: lhe.\n- **C:** \"Lo\" só aparece depois de r, s ou z.\n- **D:** \"Quando\" exige próclise.\n- **E:** Os dois pronomes estão inadequados.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0010",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T4",
+  "enunciado": "No texto, a fala do agricultor traz \"tinha salvado pelo menos os bichos\". Com pronome no lugar de \"os bichos\", a forma adequada à norma-padrão é",
+  "alternativas": {
+   "A": "tinha-os salvado",
+   "B": "tinha-lhes salvado",
+   "C": "tinha salvado-os",
+   "D": "tinha salvado eles",
+   "E": "tinha salvado-lhes"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O pronome liga-se ao auxiliar. O particípio não recebe ênclise.\n\n- **B:** \"Lhes\" é objeto indireto.\n- **C:** Particípio não aceita ênclise.\n- **D:** É forma da fala informal.\n- **E:** \"Salvar\" pede objeto direto.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0011",
+  "topico": "PEPT-15",
+  "enunciado": "Em \"**Ontem, encontraram-se** na feira\", a ênclise está correta porque",
+  "alternativas": {
+   "A": "o verbo está no futuro do presente.",
+   "B": "a vírgula depois do advérbio impede que ele atraia o pronome.",
+   "C": "o verbo no plural não aceita próclise.",
+   "D": "todo advérbio de tempo exige o pronome depois do verbo.",
+   "E": "o pronome \"se\" nunca pode vir antes do verbo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Com a pausa, a oração recomeça no verbo: ênclise. Sem vírgula, seria \"Ontem se encontraram\".\n\n- **A:** Está no pretérito perfeito.\n- **C:** Aceita: \"eles se encontraram\".\n- **D:** Sem vírgula, o advérbio **atrai** para antes.\n- **E:** Pode, e com palavra atrativa deve.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0012",
+  "topico": "PEPT-15",
+  "enunciado": "Analise as assertivas sobre colocação pronominal e assinale a alternativa que aponta a(s) correta(s).\n\nI. \"Dir-se-ia que ele fugiu\" traz mesóclise, possível com o futuro do pretérito.\n\nII. \"Jamais dir-se-ia isso\" está de acordo com a norma-padrão.\n\nIII. \"Em se tratando de prazos, seja rigoroso\" traz próclise exigida por \"em\" + gerúndio.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I** está certa. **II** está errada: \"jamais\" atrai o pronome, e a próclise vence a mesóclise: \"Jamais **se diria** isso\". **III** está certa: \"em\" + gerúndio pede próclise.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

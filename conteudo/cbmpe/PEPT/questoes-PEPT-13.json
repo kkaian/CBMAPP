@@ -1,0 +1,231 @@
+[
+ {
+  "id": "PEPT-13-0001",
+  "topico": "PEPT-13",
+  "enunciado": "Assinale a alternativa em que a concordância verbal está correta.",
+  "alternativas": {
+   "A": "Faltaram dois candidatos na prova.",
+   "B": "Faltou dois candidatos na prova.",
+   "C": "Existe várias saídas no prédio.",
+   "D": "Fazem três anos que me formei.",
+   "E": "Haviam muitas filas no posto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O sujeito \"dois candidatos\" vem depois do verbo, e o verbo concorda com ele.\n\n- **B:** Sujeito plural pede \"faltaram\", mesmo posposto.\n- **C:** \"Existir\" é pessoal: **existem** várias saídas.\n- **D:** \"Fazer\" indicando tempo é impessoal: **faz** três anos.\n- **E:** \"Haver\" = existir é impessoal: **havia**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0002",
+  "topico": "PEPT-13",
+  "enunciado": "Em \"O número de chamadas **aumentou** à noite\", o verbo destacado está no singular porque concorda com",
+  "alternativas": {
+   "A": "\"chamadas\", que tem sentido coletivo.",
+   "B": "\"noite\", termo mais próximo do verbo.",
+   "C": "a ideia de \"chamadas\", em um caso de silepse.",
+   "D": "nenhum termo, pois a oração não tem sujeito.",
+   "E": "\"número\", núcleo do sujeito."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O sujeito é \"o número de chamadas\", e o núcleo é singular.\n\n- **A:** Está no plural e vem depois de preposição.\n- **B:** É parte do adjunto adverbial. O verbo não concorda com ele.\n- **C:** A concordância é gramatical, com a palavra \"número\".\n- **D:** O sujeito está expresso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0003",
+  "topico": "PEPT-13",
+  "enunciado": "Preencha as lacunas e assinale a alternativa correta: \"Já _____ duas horas quando chegaram os convidados. _____ poucas cadeiras, mas não _____ reclamações.\"",
+  "alternativas": {
+   "A": "era / Havia / houve",
+   "B": "eram / Havia / houve",
+   "C": "eram / Havia / houveram",
+   "D": "era / Haviam / houveram",
+   "E": "eram / Haviam / houve"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Horas: \"ser\" concorda com o numeral. \"Haver\" (= existir, ocorrer) fica no singular.\n\n- **A:** \"Duas horas\" pede \"eram\".\n- **C:** \"Haver\" = ocorrer é impessoal.\n- **D:** As três formas estão erradas.\n- **E:** \"Haver\" = existir é impessoal.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0004",
+  "topico": "PEPT-13",
+  "enunciado": "Assinale a alternativa em que a concordância nominal está correta.",
+  "alternativas": {
+   "A": "Havia menas pessoas na fila.",
+   "B": "Ela mesmo resolveu o caso.",
+   "C": "Seguem anexas as fotografias.",
+   "D": "Seguem anexo as fotografias.",
+   "E": "Muito obrigado, disse a moça."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Anexo\" é adjetivo e concorda com \"fotografias\".\n\n- **A:** \"Menos\" é invariável.\n- **B:** Concorda com \"ela\": **mesma**.\n- **D:** Falta a concordância: **anexas**.\n- **E:** Quem agradece é mulher: **obrigada**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0005",
+  "topico": "PEPT-13",
+  "enunciado": "Se, em \"A técnica experiente avaliou a fachada\", o termo \"A técnica\" fosse para o plural, quantas outras palavras teriam de mudar?",
+  "alternativas": {
+   "A": "Uma: \"avaliou\".",
+   "B": "Duas: \"experiente\" e \"avaliou\".",
+   "C": "Nenhuma.",
+   "D": "Uma: \"experiente\".",
+   "E": "Três: \"experiente\", \"avaliou\" e \"fachada\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** As técnicas **experientes avaliaram** a fachada. O objeto direto não muda.\n\n- **A:** O adjetivo \"experiente\" também concorda com o nome.\n- **C:** O adjetivo e o verbo dependem do sujeito.\n- **D:** O verbo também concorda com o sujeito.\n- **E:** \"Fachada\" é objeto direto e não depende do número do sujeito.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0006",
+  "topico": "PEPT-13",
+  "enunciado": "Em \"Mais de um atleta **desistiu** da prova\", a forma verbal",
+  "alternativas": {
+   "A": "está incorreta, pois \"mais de um\" pede sempre o plural.",
+   "B": "está correta, pois o sujeito é indeterminado.",
+   "C": "está correta, pois \"mais de um\" leva o verbo ao singular.",
+   "D": "está correta, pois o verbo \"desistir\" é impessoal.",
+   "E": "está incorreta, pois a ideia de plural exige \"desistiram\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O verbo concorda com o numeral da expressão: um atleta desistiu.\n\n- **A:** O plural só aparece em casos especiais, como ideia de reciprocidade ou repetição da expressão.\n- **B:** O sujeito está expresso: \"mais de um atleta\".\n- **D:** \"Desistir\" é pessoal: \"eles desistiram\".\n- **E:** O sentido é de plural, mas a regra segue o numeral \"um\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0007",
+  "topico": "PEPT-13",
+  "enunciado": "Assinale a alternativa correta quanto à concordância com \"é proibido\", \"é necessário\" e expressões semelhantes.",
+  "alternativas": {
+   "A": "É necessária paciência com o público.",
+   "B": "É necessário a presença do síndico.",
+   "C": "É proibida entrada de animais.",
+   "D": "É proibido a entrada de animais.",
+   "E": "É proibida a entrada de animais."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Com o artigo \"a\", o adjetivo concorda: **proibida a** entrada.\n\n- **A:** Sem determinante: é **necessário** paciência.\n- **B:** Com artigo: é **necessária a** presença.\n- **C:** Sem artigo, fica invariável: é **proibido** entrada.\n- **D:** Com artigo, o adjetivo tem de variar.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0008",
+  "topico": "PEPT-13",
+  "enunciado": "Em \"Fui eu quem **organizou** a fila\" e \"Fui eu que **organizei** a fila\", as formas verbais destacadas estão",
+  "alternativas": {
+   "A": "incorretas, pois as duas formas estão trocadas entre si.",
+   "B": "corretas apenas na segunda.",
+   "C": "incorretas, pois as duas pedem \"organizamos\".",
+   "D": "corretas nas duas frases.",
+   "E": "corretas apenas na primeira."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Com \"quem\", o verbo pode ficar na 3ª pessoa do singular. Com \"que\", concorda com o antecedente \"eu\".\n\n- **A:** \"Eu que organizou\" seria erro.\n- **B:** \"Quem organizou\" é a construção mais recomendada com \"quem\".\n- **C:** O sujeito é \"eu\", singular.\n- **E:** Com \"que\", \"eu que organizei\" é a forma correta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0009",
+  "topico": "PEPT-13",
+  "enunciado": "Assinale a alternativa em que \"meio\" ou \"bastante\" foi empregado **incorretamente**.",
+  "alternativas": {
+   "A": "A porta estava meia aberta.",
+   "B": "Bebeu meia garrafa de suco.",
+   "C": "Comprou bastantes livros.",
+   "D": "É meio-dia e meia.",
+   "E": "As alunas estavam bastante calmas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Com sentido de \"um pouco\", é advérbio e não varia: **meio** aberta.\n\n- **B:** = metade: varia. Correto.\n- **C:** = muitos livros: varia. Correto.\n- **D:** \"Meia\" = meia hora: varia. Correto.\n- **E:** = muito calmas: advérbio invariável. Correto.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0010",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T1",
+  "enunciado": "No trecho do texto \"Nomes próprios **costumam** ficar presos por um único fio\", se \"Nomes próprios\" fosse trocado por \"A maioria dos nomes próprios\", a forma verbal",
+  "alternativas": {
+   "A": "ficaria no infinitivo, por causa de \"ficar\".",
+   "B": "teria de ficar no singular, sem outra opção.",
+   "C": "ficaria no singular, concordando com \"fio\".",
+   "D": "poderia ficar no singular ou no plural.",
+   "E": "teria de ficar no plural, sem outra opção."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Com \"a maioria de\" + plural, o verbo concorda com \"maioria\" (costuma) ou com \"nomes\" (costumam).\n\n- **A:** \"Costumar\" é o auxiliar e continua flexionado.\n- **B:** O singular é possível, mas não é o único aceito.\n- **C:** \"Fio\" faz parte de outro termo e não interfere no verbo.\n- **E:** O plural é possível, mas não é o único aceito.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0011",
+  "topico": "PEPT-13",
+  "enunciado": "Assinale a alternativa em que a concordância do verbo com o sujeito composto está correta.",
+  "alternativas": {
+   "A": "Chegou o médico e a enfermeira.",
+   "B": "O médico e a enfermeira chegou.",
+   "C": "Nem o médico nem a enfermeira chegamos.",
+   "D": "Eu e a enfermeira chegaram.",
+   "E": "O médico, bem como toda a equipe de enfermeiros e auxiliares, chegaram cedo, segundo a recepção do hospital."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sujeito composto **posposto**: o verbo pode concordar com o mais próximo ou ir para o plural.\n\n- **B:** Sujeito composto anteposto: **chegaram**.\n- **C:** São de 3ª pessoa: **chegaram**.\n- **D:** Há 1ª pessoa no sujeito: **chegamos**.\n- **E:** Com o termo intercalado entre vírgulas, o verbo concorda com \"o médico\": chegou.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0012",
+  "topico": "PEPT-13",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Em \"Deve haver outras saídas\", o auxiliar fica no singular porque \"haver\" é impessoal.\n\nII. Em \"Devem existir outras saídas\", o auxiliar vai para o plural porque \"existir\" tem sujeito.\n\nIII. Em \"Os Estados Unidos enviou ajuda\", a concordância segue a norma-padrão.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas I e II.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** e **II** estão certas: o auxiliar segue o verbo principal. \"Haver\" transmite a impessoalidade; \"existir\" concorda com \"outras saídas\". **III** está errada: nome próprio no plural com artigo no plural leva o verbo ao plural: \"Os Estados Unidos **enviaram**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -4,7 +4,7 @@ import { TEXTO_SEM_BANCO } from '../components/Alternativas'
 import { CardInstalar } from '../components/Extras'
 import { CartaoXp, LinhaMissao, NovaMissao, useMissoesPessoais, type ItemMissao } from '../components/Missoes'
 import { Anel, Botao, Card, Carregando, Pill, Secao } from '../components/ui'
-import { acharTopico, itensNoBanco, useIndice } from '../lib/conteudo'
+import { acharTopico, coberturaDoBanco, itensNoBanco, useIndice } from '../lib/conteudo'
 import { concurso } from '../lib/concurso'
 import { diaLocal, diasEntre, formatarDia, somarDias } from '../lib/datas'
 import { calcularStreak, condecoracoes, extratoXp, diasComEstudo, metaTrilhaSemanal, metasMensais, montarMissao, patente } from '../lib/stats'
@@ -34,6 +34,7 @@ export default function Inicio() {
   const hoje = diaLocal()
   const faltam = diasEntre(hoje, ind.edital.dataProva)
   const temBanco = itensNoBanco(ind) > 0
+  const cobertura = coberturaDoBanco(ind)
   const streak = calcularStreak(diasComEstudo(todas))
   const ext = extratoXp({ respostas, leituras, simulados: simulados ?? [], redacoes: redacoes ?? [], metaDiaria: meta, todas }, hoje)
   const xp = ext.total
@@ -108,8 +109,9 @@ export default function Inicio() {
     },
     ...pessoais.itens,
   ]
-  // sem questões no banco só ficam as missões que dá para cumprir; e a obrigatória só existe onde a meta é cobrada
-  const visiveis = missoes.filter((x) => temBanco || !['semana', 'simulado', 'trilha', 'revisao'].includes(x.chave))
+  // banco vazio ou parcial: só ficam as missões que dá para cumprir; e a obrigatória só existe onde a meta é cobrada
+  const visiveis = missoes.filter((x) => (temBanco || !['trilha', 'revisao'].includes(x.chave))
+    && (x.chave !== 'semana' || cobertura.materias.length >= m.semanaMeta) && (x.chave !== 'simulado' || cobertura.provaInteira))
     .map((x) => (concurso.cobraMetas ? x : { ...x, obrigatoria: false }))
   const ordemPeriodo = { dia: 0, semana: 1, mes: 2 }
   visiveis.sort((a, b) => ordemPeriodo[a.periodo] - ordemPeriodo[b.periodo] || Number(!!a.pessoal) - Number(!!b.pessoal) || Number(!a.obrigatoria) - Number(!b.obrigatoria))
@@ -180,7 +182,7 @@ export default function Inicio() {
         <>
           <Secao>Primeiros passos</Secao>
           <Card className="text-sm text-suave">
-            Responda itens em qualquer tópico. Antes de cada resposta, marque se tem <b className="text-texto">certeza</b>, <b className="text-texto">dúvida</b> ou se é <b className="text-texto">chute</b>: é isso que mostra, depois, onde vale arriscar e onde deixar em branco.
+            Responda itens em qualquer tópico. Antes de cada resposta, marque se tem <b className="text-texto">certeza</b>, <b className="text-texto">dúvida</b> ou se é <b className="text-texto">chute</b>: {concurso.erroAnula ? 'é isso que mostra, depois, onde vale arriscar e onde deixar em branco.' : 'é isso que mostra, depois, o que você sabe de verdade e o que acertou na sorte.'}
             O diagnóstico de cada tópico aparece a partir de 10 respostas.
           </Card>
         </>

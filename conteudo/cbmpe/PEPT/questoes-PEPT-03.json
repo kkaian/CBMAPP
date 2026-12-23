@@ -1,0 +1,232 @@
+[
+ {
+  "id": "PEPT-03-0001",
+  "topico": "PEPT-03",
+  "enunciado": "Em \"Depois da chuva, a cidade amanheceu **de mau humor**\", a expressão destacada constitui",
+  "alternativas": {
+   "A": "personificação, pois atribui à cidade um estado próprio de pessoas.",
+   "B": "hipérbole, pois exagera a força da chuva.",
+   "C": "comparação, pois aproxima a cidade de uma pessoa por meio de um conectivo.",
+   "D": "eufemismo, pois ameniza uma notícia triste.",
+   "E": "pleonasmo, pois repete a ideia de amanhecer."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mau humor é humano. Aplicado à cidade, cria personificação (prosopopeia).\n\n- **B:** A chuva não é exagerada.\n- **C:** Não há conectivo como \"como\" ou \"feito\".\n- **D:** Não se suaviza nada.\n- **E:** Não há repetição de ideia.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0002",
+  "topico": "PEPT-03",
+  "enunciado": "Assinale a alternativa em que há **comparação**, e não metáfora.",
+  "alternativas": {
+   "A": "Aquela notícia foi um balde de água fria.",
+   "B": "O atleta corria feito flecha.",
+   "C": "O atleta era uma flecha.",
+   "D": "A sala virou um forno.",
+   "E": "O silêncio dele era um muro."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Feito\" é conectivo comparativo (= como). Com conectivo expresso, a figura é a comparação.\n\n- **A:** Metáfora: identifica a notícia com o balde, sem conectivo.\n- **C:** Sem conectivo: metáfora.\n- **D:** Metáfora: \"virou\" não é conectivo de comparação.\n- **E:** Metáfora: identificação direta.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0003",
+  "topico": "PEPT-03",
+  "enunciado": "Em \"Passei o domingo ouvindo **Luiz Gonzaga**\", a expressão destacada apresenta",
+  "alternativas": {
+   "A": "ironia, pois se diz o contrário do que se pensa.",
+   "B": "catacrese, pois falta uma palavra própria para a ideia.",
+   "C": "metáfora, pois há semelhança entre o cantor e o domingo.",
+   "D": "metonímia, pois o nome do autor substitui a obra.",
+   "E": "antítese, pois opõe descanso e música."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ouvem-se as **músicas** dele. A troca do autor pela obra tem base real: isso é metonímia.\n\n- **A:** Nada indica sentido contrário.\n- **B:** Existe a palavra: músicas, canções.\n- **C:** Não há relação de semelhança.\n- **E:** Não há termos opostos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0004",
+  "topico": "PEPT-03",
+  "enunciado": "Assinale a alternativa em que se verifica um **paradoxo**.",
+  "alternativas": {
+   "A": "Ele chora quando perde e ri quando vence.",
+   "B": "De dia fazia calor; de noite, frio.",
+   "C": "O rico e o pobre moram na mesma rua.",
+   "D": "Uns chegavam, outros partiam.",
+   "E": "Naquela multidão, nunca se sentiu tão só."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Estar na multidão e sentir-se só são ideias que se chocam no **mesmo ser, ao mesmo tempo**.\n\n- **A:** Antítese: há opostos em situações distintas, sem contradição.\n- **B:** Antítese: os opostos estão em momentos diferentes.\n- **C:** Antítese: os opostos são pessoas diferentes.\n- **D:** Antítese: os opostos estão em pessoas diferentes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0005",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T3",
+  "enunciado": "No título \"A biblioteca não é um depósito\", o termo \"depósito\" é usado para",
+  "alternativas": {
+   "A": "suavizar a crítica ao fechamento das bibliotecas.",
+   "B": "estabelecer uma comparação marcada por conectivo.",
+   "C": "informar, em sentido literal, que o prédio mudou de função.",
+   "D": "negar uma metáfora que reduz a biblioteca a lugar de guardar coisas.",
+   "E": "criar uma hipérbole sobre o tamanho do acervo das bibliotecas públicas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Chamar a biblioteca de \"depósito\" é metáfora, e o autor a recusa: ela serve para reunir pessoas.\n\n- **A:** O título é direto e não ameniza nada.\n- **B:** Não há conectivo comparativo no título.\n- **C:** O autor não fala de mudança de uso do prédio.\n- **E:** O tamanho do acervo não está em questão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0006",
+  "topico": "PEPT-03",
+  "enunciado": "Relacione as figuras de linguagem aos exemplos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Eufemismo\n2. Hipérbole\n3. Sinestesia\n\n( ) Tinha uma voz macia e morna.\n\n( ) O avô descansou na madrugada de ontem.\n\n( ) Já repeti isso um milhão de vezes.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 3 – 1.",
+   "C": "3 – 1 – 2.",
+   "D": "3 – 2 – 1.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Voz **macia e morna**\" mistura audição e tato: **sinestesia (3)**. \"**Descansou**\", por morreu, suaviza: **eufemismo (1)**. \"**Um milhão de vezes**\" exagera: **hipérbole (2)**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0007",
+  "topico": "PEPT-03",
+  "enunciado": "Em \"E ri, e chora, e canta, e nunca para\", a repetição da conjunção constitui",
+  "alternativas": {
+   "A": "polissíndeto.",
+   "B": "hipérbato.",
+   "C": "assíndeto.",
+   "D": "aliteração.",
+   "E": "elipse."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o uso repetido da conjunção (\"e… e… e…\"), que dá ideia de acúmulo e movimento.\n\n- **B:** É a inversão da ordem dos termos.\n- **C:** É o oposto: a **falta** de conjunção.\n- **D:** É a repetição de sons consonantais.\n- **E:** É a omissão de termo que o contexto permite recuperar.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0008",
+  "topico": "PEPT-03",
+  "enunciado": "Em \"Os pernambucanos **somos** apaixonados por carnaval\", a forma verbal destacada",
+  "alternativas": {
+   "A": "é exemplo de zeugma, pois omite o verbo já citado.",
+   "B": "é exemplo de silepse de gênero, pois mistura masculino e feminino.",
+   "C": "é exemplo de anáfora, pois repete o início da oração.",
+   "D": "está errada, pois só se admite a 3ª pessoa do plural (\"são\") nesse tipo de frase.",
+   "E": "concorda com a ideia de \"nós\", em um caso de silepse de pessoa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Quem fala se inclui no grupo. A concordância é feita com a **ideia**, e não com a palavra \"pernambucanos\".\n\n- **A:** Nenhum verbo foi omitido.\n- **B:** A divergência é de **pessoa** (3ª × 1ª), e não de gênero.\n- **C:** Não há repetição.\n- **D:** A forma \"são\" também é correta, mas a silepse é figura aceita.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0009",
+  "topico": "PEPT-03",
+  "enunciado": "Na frase \"Quebrei **o pé da mesa** ao arrastá-la\", ocorre",
+  "alternativas": {
+   "A": "personificação, pois a mesa pratica uma ação humana.",
+   "B": "ironia, pois se critica quem arrastou a mesa.",
+   "C": "catacrese, pois se usa um nome emprestado por falta de termo próprio.",
+   "D": "hipérbole, pois se exagera o estrago.",
+   "E": "metonímia, pois se troca o autor pela obra."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Não há outra palavra corrente para essa parte da mesa. A metáfora virou nome comum.\n\n- **A:** A mesa não age.\n- **B:** Não há sentido contrário ao que se diz.\n- **D:** O fato é narrado sem exagero.\n- **E:** Não há autor nem obra.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0010",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T5",
+  "enunciado": "Em \"Então a luz voltou, dura, e **nos devolveu à condição de vizinhos**\", a construção sugere, de modo figurado, que a luz",
+  "alternativas": {
+   "A": "machucou os olhos dos dois, o que os levou a brigar.",
+   "B": "encerrou a intimidade criada no escuro, como se agisse por vontade própria.",
+   "C": "mostrou que os dois não moravam no mesmo prédio.",
+   "D": "voltou a funcionar por um conserto feito pelos vizinhos.",
+   "E": "aproximou ainda mais os dois, que a partir dali se tornaram amigos íntimos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Há personificação: a luz \"devolve\". O efeito é marcar o fim da conversa e a volta à distância de antes.\n\n- **A:** \"Dura\" fala da intensidade e do efeito da luz. Não há briga.\n- **C:** Eles são vizinhos do sétimo e do oitavo andar.\n- **D:** Nenhum conserto é mencionado.\n- **E:** É o oposto: ela interrompe a aproximação.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0011",
+  "topico": "PEPT-03",
+  "enunciado": "Um passageiro espera o ônibus por duas horas e, quando ele chega, comenta: \"Que serviço eficiente!\" A figura presente na fala é",
+  "alternativas": {
+   "A": "a hipérbole, porque duas horas são um exagero.",
+   "B": "a ironia, porque o contexto mostra que ele quer dizer o contrário.",
+   "C": "a antítese, porque a fala traz palavras opostas.",
+   "D": "o eufemismo, porque ele suaviza a demora por educação.",
+   "E": "a metáfora, porque o serviço é comparado a uma pessoa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A espera de duas horas desmente o elogio.\n\n- **A:** As duas horas são o fato, e não parte da fala.\n- **C:** Na fala não há termos opostos. A oposição é entre fala e situação.\n- **D:** O elogio critica. Não ameniza.\n- **E:** Não há aproximação entre os dois.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0012",
+  "topico": "PEPT-03",
+  "enunciado": "Assinale a alternativa que classifica corretamente a figura presente na frase.",
+  "alternativas": {
+   "A": "\"Chegou, sentou, dormiu.\" – polissíndeto.",
+   "B": "\"Bebi uma garrafa inteira.\" – sinestesia.",
+   "C": "\"Eu trouxe o bolo; ela, os copos.\" – zeugma.",
+   "D": "\"Ele entregou a alma a Deus.\" – hipérbole.",
+   "E": "\"O rato roeu a roupa do rei.\" – onomatopeia."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O verbo \"trouxe\", já dito, foi omitido na segunda oração. A vírgula marca a omissão.\n\n- **A:** Faltam conjunções: é **assíndeto**.\n- **B:** Troca o continente pelo conteúdo: é **metonímia**.\n- **D:** Suaviza a morte: é **eufemismo**.\n- **E:** Repete a consoante /r/: é **aliteração**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

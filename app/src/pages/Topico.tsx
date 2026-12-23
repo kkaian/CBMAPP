@@ -67,10 +67,10 @@ export default function Topico() {
 
       {abaAtual !== 'questoes' && (
         <>
-          {(topico?.reaproveita || topico?.falta) && (
+          {((topico?.reaproveita && !conteudo.manias) || topico?.falta) && (
             <Card className="text-[13px] text-suave">
-              {topico.reaproveita && !vazio && <div>♻️ Conteúdo aproveitado do CBMAL. Os exemplos de certo ou errado servem para treinar o assunto, mas a prova da AOCP é de múltipla escolha.</div>}
-              {topico.falta && <div className={topico.reaproveita ? 'mt-1' : ''}><b className="text-amarelo">Ainda falta:</b> {topico.falta}.</div>}
+              {topico.reaproveita && !vazio && !conteudo.manias && <div>♻️ Conteúdo aproveitado do CBMAL. Os exemplos de certo ou errado servem para treinar o assunto, mas a prova da AOCP é de múltipla escolha.</div>}
+              {topico.falta && <div className={topico.reaproveita && !conteudo.manias ? 'mt-1' : ''}><b className="text-amarelo">Ainda falta:</b> {topico.falta}.</div>}
             </Card>
           )}
           <Card>

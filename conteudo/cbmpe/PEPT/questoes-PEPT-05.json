@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEPT-05-0001",
+  "topico": "PEPT-05",
+  "enunciado": "Coordenando os períodos \"O voo atrasou. Havia neblina na pista.\" por meio de uma conjunção que indique o motivo do atraso, tem-se:",
+  "alternativas": {
+   "A": "O voo atrasou porquê havia neblina na pista.",
+   "B": "O voo atrasou porque havia neblina na pista.",
+   "C": "O voo atrasou por que havia neblina na pista.",
+   "D": "O voo atrasou por quê havia neblina na pista.",
+   "E": "O voo atrasou o porque havia neblina na pista."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A conjunção causal (= pois) é **porque**: junto e sem acento.\n\n- **A:** Com acento e junto é substantivo (\"o porquê\").\n- **C:** Separado equivale a \"por qual motivo\" ou \"pelo qual\".\n- **D:** Essa forma só cabe no fim de frase ou antes de pausa.\n- **E:** A conjunção não aceita artigo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0002",
+  "topico": "PEPT-05",
+  "enunciado": "Assinale a alternativa em que a grafia do termo destacado está correta.",
+  "alternativas": {
+   "A": "**Porquê** você não avisou?",
+   "B": "Você faltou ontem **por que**?",
+   "C": "Os caminhos **porque** passei eram de terra.",
+   "D": "Ninguém explicou o **porquê** da mudança.",
+   "E": "Não sei **porque** ele saiu tão cedo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Com artigo, é substantivo (= o motivo): junto e com acento.\n\n- **A:** Início de pergunta: **Por que**.\n- **B:** No fim da frase: **por quê**.\n- **C:** Equivale a \"pelos quais\": **por que**.\n- **E:** Pergunta indireta (= por qual motivo): **por que**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0003",
+  "topico": "PEPT-05",
+  "enunciado": "Assinale a alternativa que preenche, correta e respectivamente, as lacunas: \"Ele dormiu _____ porque recebeu uma _____ notícia. Seu _____ é a pressa.\"",
+  "alternativas": {
+   "A": "mal / mal / mau",
+   "B": "mau / má / mal",
+   "C": "mau / mal / mau",
+   "D": "mal / má / mau",
+   "E": "mal / má / mal"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Dormiu **mal**\" (oposto de bem: advérbio); \"**má** notícia\" (oposto de boa: adjetivo); \"seu **mal**\" (= problema: substantivo, oposto de bem).\n\n- **A:** \"Notícia\" pede adjetivo feminino: **má**.\n- **B:** Com verbo usa-se o advérbio **mal**.\n- **C:** As três formas estão trocadas.\n- **D:** \"Seu mal\" é substantivo, oposto de \"seu bem\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0004",
+  "topico": "PEPT-05",
+  "enunciado": "Todas as palavras estão corretamente grafadas em:",
+  "alternativas": {
+   "A": "ascenção, empecilho, beneficente.",
+   "B": "exceção, privilégio, reinvindicar.",
+   "C": "exceção, privilégio, reivindicar.",
+   "D": "exceção, previlégio, reivindicar.",
+   "E": "excessão, privilégio, reivindicar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** As três seguem a ortografia oficial.\n\n- **A:** O certo é **ascensão**.\n- **B:** O certo é **reivindicar**, sem \"n\" depois de \"rei\".\n- **D:** O certo é **privilégio**.\n- **E:** O certo é **exceção**. \"Excesso\" é que tem ss.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0005",
+  "topico": "PEPT-05",
+  "enunciado": "Assinale a alternativa em que o emprego do hífen está de acordo com a ortografia vigente em todas as palavras.",
+  "alternativas": {
+   "A": "micro-ondas, autoescola, anti-higiênico",
+   "B": "microondas, autoescola, anti-higiênico",
+   "C": "micro-ondas, auto-escola, anti-higiênico",
+   "D": "micro-ondas, autoescola, antihigiênico",
+   "E": "infra-estrutura, ultrassom, antirroubo"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Vogais iguais separam-se; vogais diferentes juntam-se; diante de \"h\", hífen.\n\n- **B:** Vogais iguais pedem hífen: **micro-ondas**.\n- **C:** Vogais diferentes juntam-se: **autoescola**.\n- **D:** Diante de \"h\", hífen: **anti-higiênico**.\n- **E:** Vogais diferentes juntam-se: **infraestrutura**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0006",
+  "topico": "PEPT-05",
+  "enunciado": "Assinale a alternativa em que \"há\" ou \"a\" foi empregado corretamente.",
+  "alternativas": {
+   "A": "Estamos **a** dois quilômetros do quartel.",
+   "B": "Trabalho aqui **a** dez anos.",
+   "C": "O curso começa daqui **há** uma semana.",
+   "D": "Ele saiu **a** pouco e não voltou.",
+   "E": "A cidade fica **há** uma hora do litoral."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Distância pede a preposição \"a\".\n\n- **B:** Tempo passado: **há** (= faz).\n- **C:** Tempo futuro: **a**.\n- **D:** Tempo passado: **há** pouco (= faz pouco).\n- **E:** Distância: **a** uma hora.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0007",
+  "topico": "PEPT-05",
+  "enunciado": "Preencha as lacunas e assinale a alternativa correta: \"Na _____ de ontem, os vereadores aprovaram a _____ do terreno, que será registrada na _____ de imóveis.\"",
+  "alternativas": {
+   "A": "cessão / sessão / seção",
+   "B": "sessão / seção / cessão",
+   "C": "seção / sessão / cessão",
+   "D": "sessão / cessão / seção",
+   "E": "seção / cessão / sessão"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **Sessão** é reunião; **cessão** é ato de ceder; **seção** é divisão, setor.\n\n- **A:** A reunião é **sessão**, e o ato de ceder é **cessão**.\n- **B:** Quem cede faz **cessão**; o setor é **seção**.\n- **C:** Os três sentidos estão trocados.\n- **E:** A reunião é **sessão**, e o setor é **seção**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0008",
+  "topico": "PEPT-05",
+  "enunciado": "Os substantivos derivados de \"expandir\", \"conceder\" e \"deter\" são grafados, respectivamente, como",
+  "alternativas": {
+   "A": "expansão, concessão e detensão.",
+   "B": "expanssão, conceção e detenssão.",
+   "C": "expansão, concessão e detenção.",
+   "D": "expansão, conceção e detenção.",
+   "E": "expanção, concessão e detenção."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Verbos em -nder dão -nsão; em -ceder, -cessão; em -ter, -tenção.\n\n- **A:** -ter → **-tenção**: detenção.\n- **B:** As três terminações estão erradas.\n- **D:** -ceder → **-cessão**: concessão.\n- **E:** -nder → **-nsão**: expansão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0009",
+  "topico": "PEPT-05",
+  "enunciado": "Em \"O soldado saiu _____ de avisar a família\", a lacuna é corretamente preenchida por",
+  "alternativas": {
+   "A": "há fim",
+   "B": "a fim",
+   "C": "à fim",
+   "D": "afim",
+   "E": "enfim"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Locução de finalidade (= para): separado.\n\n- **A:** \"Há\" indicaria existência ou tempo.\n- **C:** Não há crase antes de palavra masculina.\n- **D:** Junto significa semelhante, com afinidade.\n- **E:** Significa finalmente e não se liga a \"de avisar\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0010",
+  "topico": "PEPT-05",
+  "enunciado": "Quanto à grafia e à classe da palavra \"mal\" em \"Eles **mal** conheciam o bairro\", assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Está correta: é conjunção, com sentido de \"assim que\".",
+   "B": "Está incorreta: deveria ser \"mau\", oposto de \"bom\".",
+   "C": "Está correta: é adjetivo que caracteriza \"bairro\".",
+   "D": "Está correta: é substantivo, com sentido de doença.",
+   "E": "Está correta: é advérbio, com sentido de \"quase não\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Modifica o verbo \"conheciam\". Todo \"mal\" ligado a verbo se escreve com L.\n\n- **A:** Teria esse valor em \"Mal chegou, saiu\", ligando duas orações.\n- **B:** \"Mau\" é adjetivo e acompanharia um nome.\n- **C:** Quem é modificado é o verbo, e não o substantivo.\n- **D:** Seria substantivo com determinante: \"o mal\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0011",
+  "topico": "PEPT-05",
+  "enunciado": "Assinale a alternativa em que há **erro** no emprego de \"onde\", \"aonde\" ou \"senão\".",
+  "alternativas": {
+   "A": "Se não chover, haverá treino.",
+   "B": "Corra, senão perderá o ônibus.",
+   "C": "Aonde vocês pretendem ir nas férias?",
+   "D": "Aonde você mora atualmente?",
+   "E": "A rua onde nasci mudou de nome."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Morar é verbo de permanência: **Onde** você mora?\n\n- **A:** \"Se não\" = caso não. Correto.\n- **B:** \"Senão\" = caso contrário. Correto.\n- **C:** \"Ir\" indica movimento e pede \"a\": aonde. Correto.\n- **E:** Nascer indica lugar fixo: onde. Correto.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0012",
+  "topico": "PEPT-05",
+  "enunciado": "Assinale a alternativa em que o emprego de iniciais maiúsculas e minúsculas está correto.",
+  "alternativas": {
+   "A": "O corpo de bombeiros de pernambuco fará o treinamento em maio.",
+   "B": "O treinamento será na Segunda-Feira, em maio.",
+   "C": "O treinamento será em Maio, no Recife.",
+   "D": "Os Recifenses participarão do treinamento em maio.",
+   "E": "O Corpo de Bombeiros fará o treinamento na segunda-feira, em maio."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Instituição com maiúscula; dia da semana e mês com minúscula.\n\n- **A:** Nome de estado e de instituição pedem maiúscula.\n- **B:** Dia da semana é minúsculo.\n- **C:** Nome de mês é minúsculo.\n- **D:** Gentílico é minúsculo: recifenses.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,231 @@
+[
+ {
+  "id": "PEPT-08-0001",
+  "topico": "PEPT-08",
+  "enunciado": "Assinale a alternativa em que o acento indicativo de crase está empregado corretamente.",
+  "alternativas": {
+   "A": "Ficaram cara à cara na reunião.",
+   "B": "Viajou à cavalo pelo sertão.",
+   "C": "Entregou o relatório à ela.",
+   "D": "Entregou o relatório à diretora.",
+   "E": "Começou à chover no fim da tarde."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Entregar algo **a** alguém + **a** diretora = à. Troque por \"ao diretor\".\n\n- **A:** Expressão de palavras repetidas: sem crase.\n- **B:** Não há crase antes de palavra masculina.\n- **C:** \"Ela\" não aceita artigo: sem crase.\n- **E:** Não há crase antes de verbo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0002",
+  "topico": "PEPT-08",
+  "enunciado": "A frase \"A equipe chegou a detectar uma falha\" foi reescrita. Assinale a alternativa correta quanto ao emprego ou à ausência da crase.",
+  "alternativas": {
+   "A": "A equipe chegou à detecção de uma falha.",
+   "B": "A equipe chegou à detecções importantes.",
+   "C": "A equipe chegou a detecção de uma falha.",
+   "D": "A equipe chegou à um diagnóstico.",
+   "E": "A equipe chegou à identificar uma falha."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Chegar **a** + **a** detecção (feminino) = à.\n\n- **B:** \"A\" no singular antes de plural é só preposição.\n- **C:** Falta o acento: há preposição e artigo.\n- **D:** Antes de artigo indefinido e de palavra masculina não há crase.\n- **E:** Antes de verbo não há crase.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0003",
+  "topico": "PEPT-08",
+  "enunciado": "O emprego do acento indicativo de crase é **facultativo** em:",
+  "alternativas": {
+   "A": "Enviei o convite à irmã de Paulo.",
+   "B": "Enviei o convite à minha irmã.",
+   "C": "Dobre à direita na esquina.",
+   "D": "Chegaremos às dez horas.",
+   "E": "Ficou à espera do ônibus."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Antes de possessivo feminino singular, o artigo é opcional: \"a minha\" ou \"à minha\".\n\n- **A:** Substantivo feminino determinado: obrigatório.\n- **C:** Locução adverbial feminina: obrigatório.\n- **D:** Hora exata: obrigatório.\n- **E:** Locução prepositiva feminina: obrigatório.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0004",
+  "topico": "PEPT-08",
+  "enunciado": "Preencha as lacunas e assinale a alternativa correta: \"O curso vai das oito _____ onze horas, de segunda _____ sexta, e é aberto _____ todos.\"",
+  "alternativas": {
+   "A": "às / à / à",
+   "B": "às / a / à",
+   "C": "as / a / à",
+   "D": "as / à / a",
+   "E": "às / a / a"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Com artigo no início (\"das oito\"), usa-se \"às onze\"; sem artigo (\"de segunda\"), \"a sexta\"; \"todos\" é masculino.\n\n- **A:** \"De segunda\" não tem artigo; e \"todos\" é masculino.\n- **B:** Antes de \"todos\", masculino, não há crase.\n- **C:** Falta o acento em \"às onze\", e \"todos\" é masculino.\n- **D:** Falta o acento em \"às onze\", e \"de segunda a sexta\" não leva crase.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0005",
+  "topico": "PEPT-08",
+  "enunciado": "Em \"O comandante referiu-se **àquele** resgate do ano passado\", o acento grave é empregado porque",
+  "alternativas": {
+   "A": "todo pronome demonstrativo recebe acento depois de um verbo.",
+   "B": "a expressão indica tempo, como em \"às vezes\".",
+   "C": "a preposição exigida pelo verbo se funde com o \"a\" inicial do pronome.",
+   "D": "o verbo está no pretérito, o que exige preposição.",
+   "E": "o substantivo \"resgate\" é feminino e admite artigo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Referir-se **a** + **a**quele = àquele. O gênero da palavra seguinte não importa.\n\n- **A:** \"Vi aquele resgate\" não leva: \"ver\" não pede preposição.\n- **B:** O acento vem da regência de \"referir-se\".\n- **D:** O tempo verbal não interfere na regência.\n- **E:** \"Resgate\" é masculino.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0006",
+  "topico": "PEPT-08",
+  "enunciado": "A substituição do termo destacado em \"Todos obedeceram **às normas**\" está correta em:",
+  "alternativas": {
+   "A": "Todos obedeceram as ordens.",
+   "B": "Todos obedeceram à essas normas.",
+   "C": "Todos obedeceram ao regulamento.",
+   "D": "Todos obedeceram à regulamento.",
+   "E": "Todos obedeceram a norma do quartel."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Palavra masculina: a preposição e o artigo formam \"ao\".\n\n- **A:** \"Obedecer\" pede \"a\": **às** ordens.\n- **B:** Antes de \"essas\" não há artigo: sem crase.\n- **D:** Antes de masculino não há crase.\n- **E:** Substantivo feminino determinado: **à** norma.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0007",
+  "topico": "PEPT-08",
+  "enunciado": "Assinale a alternativa em que a crase é **obrigatória** na lacuna.",
+  "alternativas": {
+   "A": "Fez referência _____ quem saiu.",
+   "B": "Fez referência _____ palestra de ontem.",
+   "C": "Fez referência _____ Vossa Senhoria.",
+   "D": "Fez referência _____ uma palestra.",
+   "E": "Fez referência _____ palestras antigas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Referência **a** + **a** palestra = à palestra. No masculino: \"ao discurso\".\n\n- **A:** \"Quem\" não aceita artigo.\n- **C:** Pronome de tratamento iniciado por \"Vossa\" não aceita artigo.\n- **D:** Antes de artigo indefinido não há crase.\n- **E:** \"A\" singular antes de plural: só preposição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0008",
+  "topico": "PEPT-08",
+  "enunciado": "Quanto à crase com nomes de lugar, está **incorreto**:",
+  "alternativas": {
+   "A": "Fomos à Olinda no carnaval.",
+   "B": "Fomos à Olinda dos quatro cantos.",
+   "C": "Fomos à Bahia no verão.",
+   "D": "Fomos à Paraíba de ônibus.",
+   "E": "Fomos a Caruaru em junho."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Volto **de** Olinda\": sem artigo, sem crase. O certo é \"a Olinda\".\n\n- **B:** Determinado, o nome ganha artigo: \"volto **da** Olinda dos quatro cantos\".\n- **C:** \"Volto **da** Bahia\": com artigo, há crase.\n- **D:** \"Volto **da** Paraíba\": com crase.\n- **E:** \"Volto **de** Caruaru\": sem crase.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0009",
+  "topico": "PEPT-08",
+  "enunciado": "Assinale a alternativa em que a presença ou a ausência do acento grave **muda o sentido** da frase, sem torná-la incorreta.",
+  "alternativas": {
+   "A": "Cheguei a noite / Cheguei à noite.",
+   "B": "Fui a farmácia / Fui à farmácia.",
+   "C": "Assisti a peça toda / Assisti à peça toda.",
+   "D": "Bateram a porta / Bateram à porta.",
+   "E": "Dei a ela o livro / Dei à ela o livro."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Sem acento, fecharam a porta com força (objeto direto). Com acento, chamaram junto à porta.\n\n- **A:** Como locução de tempo, a crase é exigida.\n- **B:** A primeira está incorreta: \"ir\" pede \"a\", e \"farmácia\" tem artigo.\n- **C:** No sentido de ver, só a segunda segue a norma-padrão.\n- **E:** A segunda está incorreta: \"ela\" não aceita artigo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0010",
+  "topico": "PEPT-08",
+  "enunciado": "Assinale a alternativa em que o \"a\" destacado **não** deve receber acento grave.",
+  "alternativas": {
+   "A": "Saiu **a** francesa, sem avisar.",
+   "B": "Vire **a** esquerda no sinal.",
+   "C": "A loja fecha **as** seis horas.",
+   "D": "**As** vezes, falta água no bairro.",
+   "E": "Pagou a conta **a** prazo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Prazo\" é masculino.\n\n- **A:** \"À moda francesa\": o acento é exigido (**à** francesa).\n- **B:** Locução adverbial feminina: **à** esquerda.\n- **C:** Hora determinada: **às** seis.\n- **D:** Locução adverbial feminina: **às** vezes.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0011",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T4",
+  "enunciado": "No trecho \"corrigir falhas de comunicação\", se o verbo \"corrigir\" fosse trocado por \"dar atenção\", a continuação correta seria",
+  "alternativas": {
+   "A": "àquelas problemas.",
+   "B": "às falhas de comunicação.",
+   "C": "à corrigir falhas.",
+   "D": "as falhas de comunicação.",
+   "E": "à falhas de comunicação."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Dar atenção **a** + **as** falhas = às.\n\n- **A:** \"Problemas\" é masculino: **àqueles** problemas.\n- **C:** Antes de verbo não há crase.\n- **D:** Falta a preposição pedida por \"dar atenção\".\n- **E:** \"A\" singular antes de plural não leva acento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0012",
+  "topico": "PEPT-08",
+  "enunciado": "Assinale a alternativa em que o termo \"à\" se justifica pela **elipse** de um substantivo feminino.",
+  "alternativas": {
+   "A": "Fizemos tudo às pressas.",
+   "B": "Ficou à disposição do juiz.",
+   "C": "O documento foi entregue à secretária.",
+   "D": "À medida que chovia, o rio subia.",
+   "E": "Sua proposta é semelhante à do colega."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** = semelhante à (**proposta**) do colega. O nome omitido é feminino e tem artigo.\n\n- **A:** Locução adverbial. Nada foi omitido.\n- **B:** Locução com o substantivo expresso.\n- **C:** O substantivo \"secretária\" está expresso.\n- **D:** Locução conjuntiva feminina.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
