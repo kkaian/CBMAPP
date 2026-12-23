@@ -747,6 +747,12 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Simulado por nível e 1º povoamento de Português do CBMPE.** Português foi de 216 para **396 questões** (22 por tópico; meta 40) e o CBMPE, de 1.620 para **1.800**.
+  - **Nível das questões** (`lib/nivel.ts`, tela Simulados): Livre, Leve 50/40/10, Equilibrado 20/50/30, Puxado 0/40/60, Só difíceis e "Montar", de 10 em 10. Vale para completo, mini, pontos fracos e mini por matérias, nos dois concursos. Fica salvo no aparelho. Se faltar questão do nível, o simulado encolhe em vez de trocar de nível. O resultado mostra "Acerto por nível".
+  - **Texto-base recolhível** (`TextoBase.tsx`): abre sozinho no começo do bloco e quando o enunciado fala do texto.
+  - **Português:** 10 textos inéditos (T7 a T16), cada um com 18 questões, uma por tópico, porque na prova da AOCP a matéria inteira sai de um texto. Lote novo: 45 fáceis, 80 médias, 55 difíceis; gabarito com 36 em cada letra. Arquivos `questoes-PEPT-NN-b.json` e `grupos-b.json`.
+  - **Testado em largura de celular:** todos os níveis no completo do CBMPE, mini montado, pontos fracos, mini por matéria sem questões suficientes, e completo do CBMAL em "só difíceis" e "equilibrado". **Não testado:** conta real.
+  - **Próxima:** o usuário avalia o lote de Português; depois seguir o povoamento (sugestão: Matemática e Constitucional).
 - **23/12** — **Atualidades do CBMPE (8 tópicos, 96 questões) e revisão da redação.** Todas as matérias objetivas têm questões: **1.620** no CBMPE. O **simulado completo e o mini abriram**; testado do início ao resultado.
   - **Atualidades:** fatos pesquisados em 23/12/2026. O que é posterior ao edital fica em "De olho: depois do edital", sem questão. **Revisar perto da prova (28/02/2027).** PEATU-03 e 04 deixaram de reaproveitar RED-06 e RED-07.
   - **Redação, diagnóstico:** a estrutura já era a certa (tese, dois argumentos, conclusão, sem comandos), mas o app não tinha modelo próprio, os temas estavam no formato de Alagoas e parágrafos de exemplo abriam como resposta a comando.

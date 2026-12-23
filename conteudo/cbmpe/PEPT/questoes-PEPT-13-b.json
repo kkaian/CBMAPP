@@ -1,0 +1,202 @@
+[
+ {
+  "id": "PEPT-13-0013",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T7",
+  "enunciado": "No trecho \"**Depois vêm as motos, o caminhão do gás, a obra do vizinho**\", o acento em \"vêm\" indica que o verbo",
+  "alternativas": {
+   "A": "está no plural, em concordância com o sujeito posposto.",
+   "B": "está no plural, em concordância com o advérbio \"Depois\".",
+   "C": "é forma do verbo \"ver\", no presente do indicativo.",
+   "D": "está no singular, em concordância com \"o caminhão do gás\".",
+   "E": "é impessoal e, por isso, não concorda com termo algum."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Quem vem são as motos, o caminhão e a obra.\n\n- **B:** O verbo não concorda com **advérbio**.\n- **C:** De \"ver\", seria \"**veem**\".\n- **D:** O singular é \"**vem**\", sem acento.\n- **E:** \"Vir\" tem **sujeito** na frase.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0014",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T8",
+  "enunciado": "Em \"Antes de apertar o botão, **bastam** três perguntas\", o verbo destacado está no plural porque",
+  "alternativas": {
+   "A": "concorda com o sujeito oculto \"eles\", os leitores.",
+   "B": "concorda com o objeto direto \"três perguntas\".",
+   "C": "concorda com a oração \"Antes de apertar o botão\".",
+   "D": "é impessoal, como \"haver\" no sentido de existir.",
+   "E": "concorda com o sujeito \"três perguntas\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Na ordem direta: \"três perguntas bastam\".\n\n- **A:** Quem basta são as **perguntas**.\n- **B:** O termo é **sujeito**; \"bastar\" é intransitivo aqui.\n- **C:** O verbo não concorda com oração **adverbial**.\n- **D:** Verbo impessoal fica no **singular**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0015",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T9",
+  "enunciado": "Assinale a alternativa em que a reescrita de \"Cada um lembrou-se da pressa\" mantém a concordância conforme a norma-padrão.",
+  "alternativas": {
+   "A": "Cada um deles se lembraram da pressa.",
+   "B": "Todos se lembraram da pressa.",
+   "C": "Alguém se lembraram da pressa.",
+   "D": "A maioria se lembramos da pressa.",
+   "E": "Nenhum deles se lembraram da pressa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Todos\" leva o verbo ao plural.\n\n- **A:** \"Cada um\" exige o **singular**.\n- **C:** \"Alguém\" exige o **singular**.\n- **D:** O verbo vai à **3ª pessoa**: lembrou ou lembraram.\n- **E:** \"Nenhum\" exige o **singular**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0016",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T10",
+  "enunciado": "Em \"**Telhados pintados de branco refletem** parte da luz solar\", se a palavra \"Telhados\" fosse substituída por \"Um telhado\", quantas outras palavras precisariam ser modificadas para manter a concordância?",
+  "alternativas": {
+   "A": "Quatro.",
+   "B": "Nenhuma.",
+   "C": "Uma.",
+   "D": "Duas.",
+   "E": "Três."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Um telhado **pintado** de branco **reflete** parte da luz solar.\"\n\n- **A:** \"Luz solar\" já está no **singular** e não depende do sujeito.\n- **B:** O verbo e o particípio **concordam** com \"telhado\".\n- **C:** Mudam o particípio **e** o verbo.\n- **E:** \"Branco\" e \"parte\" **não** se alteram.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0017",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T11",
+  "enunciado": "Assinale a alternativa em que a reescrita do trecho está correta quanto à concordância.",
+  "alternativas": {
+   "A": "\"os cães se aposentam\" → a maioria se aposentamos.",
+   "B": "\"não há heroísmo algum nisso\" → não existe, para ela, atos heroicos nisso.",
+   "C": "\"Quem trabalha aqui sou eu\" → Sou eu que trabalho aqui.",
+   "D": "\"todos prendem a respiração\" → Toda a equipe prendem a respiração.",
+   "E": "\"Os dois moram na mesma casa\" → Cada um dos dois moram em uma casa."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Com \"que\", o verbo concorda com o antecedente: **eu** trabalho.\n\n- **A:** O verbo vai à **3ª pessoa**.\n- **B:** \"Existir\" concorda: \"**existem** atos\".\n- **D:** O núcleo \"**equipe**\" é singular.\n- **E:** \"Cada um\" pede o **singular**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0018",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T12",
+  "enunciado": "Assinale a alternativa em que a concordância verbal está de acordo com a norma-padrão.",
+  "alternativas": {
+   "A": "Deve existir ruas mais seguras na cidade.",
+   "B": "Haviam muitos obstáculos na calçada.",
+   "C": "Fazem falta calçadas mais largas.",
+   "D": "Já fazem dez anos que a obra parou.",
+   "E": "Sobra buracos na avenida principal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O sujeito é \"calçadas mais largas\": verbo no plural.\n\n- **A:** \"Existir\" tem sujeito: \"**devem** existir ruas\".\n- **B:** \"Haver\" impessoal fica no **singular**: \"havia\".\n- **D:** \"Fazer\" com tempo decorrido fica no **singular**: \"faz\".\n- **E:** O sujeito é \"buracos\": \"**sobram**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0019",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T13",
+  "enunciado": "Em \"**parte delas é transferida** para a memória\", outra concordância aceita pela norma-padrão seria",
+  "alternativas": {
+   "A": "\"parte delas é transferidas\".",
+   "B": "\"parte delas é transferido\".",
+   "C": "\"parte delas são transferida\".",
+   "D": "\"parte delas somos transferidas\".",
+   "E": "\"parte delas são transferidas\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Com expressão partitiva seguida de plural, o verbo pode concordar com o núcleo (\"parte\") ou com o termo plural (\"delas\").\n\n- **A:** O **verbo** ficou no singular, e o particípio, no plural.\n- **B:** Não concorda em **gênero** com nenhum dos termos.\n- **C:** O **particípio** ficou sem concordância.\n- **D:** O verbo iria à **1ª pessoa**, sem motivo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0020",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T14",
+  "enunciado": "Em \"as cartas de namorados que **moravam** a duas ruas de distância\", o verbo destacado está no plural porque o pronome \"que\" retoma",
+  "alternativas": {
+   "A": "\"os postais\".",
+   "B": "\"cartas\".",
+   "C": "\"distância\".",
+   "D": "\"namorados\".",
+   "E": "\"duas ruas\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Quem morava a duas ruas eram os namorados.\n\n- **A:** Não há essa **ligação** no trecho.\n- **B:** Cartas não **moram** em ruas.\n- **C:** Está no **singular** e vem depois do verbo.\n- **E:** É **adjunto adverbial**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0021",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T15",
+  "enunciado": "Preencha as lacunas e assinale a alternativa correta.\n\n\"Dos onze netos, só uma _____ continuar o ofício. Hoje, mais de dez jovens _____ o sítio, e _____ oficinas todos os sábados.\"",
+  "alternativas": {
+   "A": "quiseram / frequentam / há",
+   "B": "quis / frequentam / há",
+   "C": "quis / frequenta / há",
+   "D": "quiz / frequentam / há",
+   "E": "quis / frequentam / hão"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Uma\" pede singular; \"mais de dez\" pede plural; \"haver\" impessoal fica no singular.\n\n- **A:** O sujeito é \"**só uma**\".\n- **C:** \"Mais de **dez**\" leva o verbo ao plural.\n- **D:** O verbo \"querer\" se escreve com **s**: \"quis\".\n- **E:** \"Haver\" no sentido de existir é **impessoal**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-13-0022",
+  "topico": "PEPT-13",
+  "grupo": "PEPT-T16",
+  "enunciado": "Em \"mais de um terço da água tratada **se perde**\", se a expressão fosse \"cerca de dois terços da água tratada\", a forma verbal, em concordância com o numeral, seria",
+  "alternativas": {
+   "A": "\"se perdem\".",
+   "B": "\"se perde\", pois \"água\" está no singular e o numeral não interfere.",
+   "C": "\"se perderam\", pois a fração exige o pretérito.",
+   "D": "\"perdem-se-ia\", pois há ideia de hipótese.",
+   "E": "\"se perdemos\", pois inclui o leitor."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O numerador \"dois\" leva o verbo ao **plural**.\n\n- **B:** Com fração, a concordância recomendada é com o **numerador**.\n- **C:** O tempo verbal **não** depende da fração.\n- **D:** A forma **não existe**.\n- **E:** O sujeito está na **3ª pessoa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

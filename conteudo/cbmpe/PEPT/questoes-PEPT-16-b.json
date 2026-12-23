@@ -1,0 +1,202 @@
+[
+ {
+  "id": "PEPT-16-0013",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T7",
+  "enunciado": "As palavras \"visível\", \"movimentadas\" e \"escapamento\", presentes no texto, têm em comum o fato de serem formadas por",
+  "alternativas": {
+   "A": "composição, com união de dois radicais.",
+   "B": "redução, com perda de parte da palavra.",
+   "C": "derivação, com acréscimo de prefixo.",
+   "D": "derivação, com acréscimo de sufixo.",
+   "E": "hibridismo, com elementos de línguas diferentes."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Vis-ível, moviment-adas (de movimentar) e escapa-mento recebem terminações que formam novas palavras.\n\n- **A:** Cada uma tem **um só** radical.\n- **B:** Nenhuma foi **abreviada**.\n- **C:** Nenhuma tem **prefixo**.\n- **E:** Não há mistura de línguas nessa formação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0014",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T8",
+  "enunciado": "A palavra \"desmentido\", em \"O **desmentido**, quando aparece, chega tarde\", é",
+  "alternativas": {
+   "A": "verbo no pretérito perfeito, com sujeito oculto.",
+   "B": "substantivo formado por parassíntese, sem forma verbal de origem.",
+   "C": "adjetivo formado por composição de \"des\" e \"mentido\".",
+   "D": "advérbio formado com o sufixo \"-ido\".",
+   "E": "substantivo formado a partir do particípio do verbo \"desmentir\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O artigo \"O\" mostra a passagem de particípio a substantivo (derivação imprópria).\n\n- **A:** Vem com **artigo**: é nome.\n- **B:** Vem do verbo \"**desmentir**\".\n- **C:** \"Des-\" é **prefixo**, e não radical; e a palavra é núcleo do sujeito.\n- **D:** Não modifica verbo, nem \"-ido\" forma **advérbio**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0015",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T9",
+  "enunciado": "Quanto à formação de palavras, \"padaria\", \"baixinho\" e \"impedimento\" são exemplos de derivação",
+  "alternativas": {
+   "A": "parassintética.",
+   "B": "sufixal.",
+   "C": "prefixal.",
+   "D": "regressiva.",
+   "E": "imprópria."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Pad-aria, baix-inho e impedi-mento recebem **sufixos**.\n\n- **A:** Exige prefixo e sufixo acrescentados **ao mesmo tempo**.\n- **C:** Em \"impedimento\", \"im-\" não é prefixo acrescentado: a base é \"**impedir**\".\n- **D:** Nela, a palavra **perde** parte final: \"atraso\", de \"atrasar\".\n- **E:** Nela, a palavra muda de classe **sem** mudar de forma.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0016",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T10",
+  "enunciado": "A palavra \"alagamentos\" forma-se por etapas. O verbo \"alagar\", do qual ela deriva, é formado por",
+  "alternativas": {
+   "A": "parassíntese, pois \"a-\" e \"-ar\" se juntam ao mesmo tempo a \"lago\".",
+   "B": "derivação regressiva, pois perde a terminação de \"alagamento\".",
+   "C": "derivação sufixal, pois só se acrescenta \"-ar\" ao substantivo \"alago\".",
+   "D": "composição, pois une \"água\" e \"lago\".",
+   "E": "derivação prefixal, pois só se acrescenta \"a-\" ao verbo \"lagar\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Não existem \"alago\" (nome) nem \"lagar\" com esse sentido.\n\n- **B:** O nome é que vem do **verbo**.\n- **C:** Não existe o **substantivo** \"alago\" com esse sentido.\n- **D:** Há **um** só radical.\n- **E:** \"Lagar\" é outra palavra: **tanque** de espremer uvas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0017",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T11",
+  "enunciado": "O substantivo \"faro\" relaciona-se ao verbo \"farejar\"; já \"busca\", em \"cão de busca\", forma-se do verbo \"buscar\" por derivação",
+  "alternativas": {
+   "A": "parassintética.",
+   "B": "sufixal.",
+   "C": "regressiva.",
+   "D": "prefixal.",
+   "E": "por composição."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O nome de ação surge com a **perda** da terminação verbal: buscar → busca.\n\n- **A:** Não há prefixo e sufixo **ao mesmo tempo**.\n- **B:** A palavra **diminui**, e não ganha sufixo.\n- **D:** Não há **prefixo**.\n- **E:** Há **um** só radical.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0018",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T12",
+  "enunciado": "A palavra \"prioridade\" recebe, em sua formação, o mesmo sufixo presente em",
+  "alternativas": {
+   "A": "iluminação.",
+   "B": "seguridade.",
+   "C": "estacionada.",
+   "D": "cadeirante.",
+   "E": "saudável."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O sufixo **-idade** forma substantivos abstratos: seguro → seguridade.\n\n- **A:** O sufixo é \"**-ção**\".\n- **C:** A terminação é \"**-ada**\", de particípio.\n- **D:** O sufixo é \"**-ante**\".\n- **E:** O sufixo é \"**-vel**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0019",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T13",
+  "enunciado": "A palavra \"desligada\" é formada por prefixo de sentido negativo ou contrário. O mesmo sentido aparece no prefixo de",
+  "alternativas": {
+   "A": "imigrar.",
+   "B": "transferir.",
+   "C": "prever.",
+   "D": "rever.",
+   "E": "impaciente."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Im-\" indica **negação**: não paciente.\n\n- **A:** \"I(m)-\" indica movimento **para dentro**.\n- **B:** \"Trans-\" indica **passagem** de um lugar a outro.\n- **C:** \"Pre-\" indica **anterioridade**.\n- **D:** \"Re-\" indica **repetição**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0020",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T14",
+  "enunciado": "A palavra \"carteiro\" é formada pelo acréscimo do sufixo \"-eiro\", que, nesse caso, indica profissão. O sufixo tem o mesmo sentido em",
+  "alternativas": {
+   "A": "sapateiro.",
+   "B": "nevoeiro.",
+   "C": "brasileiro.",
+   "D": "cajueiro.",
+   "E": "cinzeiro."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Quem trabalha com sapatos.\n\n- **B:** Indica **quantidade** ou intensidade.\n- **C:** Indica **origem**.\n- **D:** Indica **árvore**.\n- **E:** Indica **recipiente**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0021",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T15",
+  "enunciado": "No texto, \"conhecimento\" é palavra derivada de \"conhecer\". Diferentemente dela, há palavras compostas. Assinale a alternativa em que a palavra é formada por composição por **aglutinação**, com perda de sons.",
+  "alternativas": {
+   "A": "internet",
+   "B": "passatempo",
+   "C": "barreiro",
+   "D": "planalto",
+   "E": "beija-flor"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Plano + alto, com **perda** do \"o\".\n\n- **A:** É palavra de origem **estrangeira**.\n- **B:** É **justaposição**: passa + tempo, sem perda.\n- **C:** É derivação **sufixal**: barro + -eiro.\n- **E:** É **justaposição**: não há perda.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-16-0022",
+  "topico": "PEPT-16",
+  "grupo": "PEPT-T16",
+  "enunciado": "Relacione as palavras aos processos de formação e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Derivação prefixal\n\n2. Derivação sufixal\n\n3. Derivação regressiva\n\n4. Composição\n\n( ) crueldade\n\n( ) desuso\n\n( ) perda (de \"perder\")\n\n( ) lava-louça",
+  "alternativas": {
+   "A": "2 – 3 – 1 – 4.",
+   "B": "1 – 2 – 3 – 4.",
+   "C": "2 – 1 – 3 – 4.",
+   "D": "4 – 1 – 3 – 2.",
+   "E": "2 – 1 – 4 – 3."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **Crueldade**: cruel + -dade. **Desuso**: des- + uso. **Perda**: vem de \"perder\", com redução. **Lava-louça**: dois radicais.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

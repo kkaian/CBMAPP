@@ -1,0 +1,202 @@
+[
+ {
+  "id": "PEPT-15-0013",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T7",
+  "enunciado": "Em \"professores precisam **elevar a voz** o tempo todo\", a substituição de \"a voz\" por um pronome resulta, conforme a norma-padrão, em",
+  "alternativas": {
+   "A": "\"professores precisam eleva-la o tempo todo\".",
+   "B": "\"professores precisam elevar-la o tempo todo\".",
+   "C": "\"professores precisam elevar-lhe o tempo todo\".",
+   "D": "\"professores precisam elevá-la o tempo todo\".",
+   "E": "\"professores precisam elevar ela o tempo todo\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O verbo perde o \"r\", recebe acento, e o pronome vira \"-la\".\n\n- **A:** Falta o **acento**: \"elevá-la\" (oxítona terminada em \"a\").\n- **B:** O \"**r**\" cai antes de \"-la\".\n- **C:** \"Lhe\" substitui objeto **indireto**.\n- **E:** O pronome reto não é objeto na **norma-padrão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0014",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T8",
+  "enunciado": "Quanto à colocação pronominal, assinale a alternativa que justifica corretamente o trecho.",
+  "alternativas": {
+   "A": "Em \"Quem se sente atacado\", a próclise ocorre por causa do pronome \"quem\".",
+   "B": "Em \"quem se enganou\", o pronome deveria vir depois do verbo.",
+   "C": "Em \"Não se trata de desconfiar\", a próclise é facultativa, pois a frase é curta.",
+   "D": "Em \"deixa de se informar\", a mesóclise foi usada por haver preposição.",
+   "E": "Em \"Trata-se de conferir\", a ênclise está errada, pois a próclise é sempre preferível."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pronomes relativos e indefinidos atraem o pronome átono.\n\n- **B:** \"Quem\" **exige** a próclise.\n- **C:** É **obrigatória**: \"não\" atrai.\n- **D:** É **próclise** ao infinitivo.\n- **E:** Não se inicia período com pronome átono: a **ênclise** é a forma correta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0015",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T9",
+  "enunciado": "Assinale a alternativa em que a reescrita do trecho está de acordo com a norma-padrão quanto à colocação do pronome.",
+  "alternativas": {
+   "A": "\"Ninguém reclamou.\" → Ninguém queixou-se.",
+   "B": "\"Então o pão saiu.\" → Quando o pão espalhou-se pela mesa.",
+   "C": "\"Voltei para casa com quatro pães.\" → Não levei-os sem conversa.",
+   "D": "\"Eu continuo indo às cinco.\" → Me dirijo à padaria às cinco.",
+   "E": "\"Dizem que é um sucesso.\" → Diz-se que é um sucesso."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** No início do período, a **ênclise** é obrigatória.\n\n- **A:** \"Ninguém\" atrai o pronome: \"ninguém **se** queixou\".\n- **B:** \"Quando\" atrai: \"quando o pão **se** espalhou\".\n- **C:** \"Não\" atrai: \"não **os** levei\".\n- **D:** Não se inicia frase com pronome átono: \"**Dirijo-me**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0016",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T10",
+  "enunciado": "Na frase \"Asfalto, telhas e paredes de concreto absorvem a energia do Sol durante o dia e **a** devolvem lentamente à noite\", o termo destacado é",
+  "alternativas": {
+   "A": "preposição, exigida pelo verbo \"devolver\".",
+   "B": "pronome oblíquo, que substitui \"a energia do Sol\".",
+   "C": "artigo definido, que acompanha \"devolvem\".",
+   "D": "pronome demonstrativo, que substitui \"paredes\".",
+   "E": "pronome oblíquo, em ênclise, que substitui \"durante o dia\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Devolvem **a energia**: objeto direto anteposto ao verbo.\n\n- **A:** O termo pode ser trocado por \"**a energia**\": é pronome.\n- **C:** Artigo acompanha **substantivo**, e não verbo.\n- **D:** As paredes são parte do **sujeito**.\n- **E:** Vem **antes** do verbo e é feminino.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0017",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T11",
+  "enunciado": "Em \"um voluntário **escondeu-se** em um buraco\", se a frase fosse iniciada por \"Foi ali que\", a colocação do pronome adequada à norma-padrão seria",
+  "alternativas": {
+   "A": "Foi ali que um voluntário esconder-se-ia.",
+   "B": "Foi ali que se um voluntário escondeu.",
+   "C": "Foi ali que um voluntário se escondeu.",
+   "D": "Foi ali que um voluntário escondeu ele.",
+   "E": "Foi ali que um voluntário escondeu-se."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A conjunção \"que\" atrai o pronome: próclise.\n\n- **A:** Muda o **tempo** verbal, e \"que\" impede a mesóclise.\n- **B:** O pronome fica **longe** do verbo de forma inadequada.\n- **D:** Pronome reto não é **objeto** na norma-padrão.\n- **E:** Com palavra atrativa, a ênclise **não** é indicada.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0018",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T12",
+  "enunciado": "Em \"Não proponho **que se proíbam os carros**\", a colocação do pronome \"se\" é",
+  "alternativas": {
+   "A": "inadequada, pois o correto seria \"que proíbam-se\".",
+   "B": "próclise facultativa, pois não há palavra atrativa.",
+   "C": "próclise obrigatória, por causa da conjunção \"que\".",
+   "D": "mesóclise, pois o verbo indica ideia futura.",
+   "E": "ênclise obrigatória, pois o verbo está no subjuntivo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Conjunção subordinativa atrai o pronome.\n\n- **A:** A norma **exige** a próclise.\n- **B:** \"**Que**\" é atrativa.\n- **D:** O pronome não está **no meio** do verbo.\n- **E:** O pronome está **antes** do verbo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0019",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T13",
+  "enunciado": "O trecho \"ajudam **o organismo** a se ajustar\" foi reescrito com um pronome no lugar do termo destacado. A forma adequada à norma-padrão é:",
+  "alternativas": {
+   "A": "ajudam-o a se ajustar.",
+   "B": "ajudam-lhe a se ajustar.",
+   "C": "ajudam ele a se ajustar.",
+   "D": "ajudam-no a se ajustar.",
+   "E": "ajudam-lo a se ajustar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Verbo terminado em som nasal (\"-am\"): o pronome assume a forma \"**no**\".\n\n- **A:** Depois de som nasal, \"o\" passa a \"**no**\".\n- **B:** O termo é objeto **direto**.\n- **C:** O pronome reto não é **objeto** na norma-padrão.\n- **E:** \"-lo\" só ocorre depois de **r**, **s** ou **z**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0020",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T14",
+  "enunciado": "Preencha as lacunas e assinale a alternativa correta, de acordo com a norma-padrão.\n\n\"Ninguém _____ que havia uma carta. Quando a campainha tocou, a senhora _____ devagar e, ao ver o envelope, nada _____.\"",
+  "alternativas": {
+   "A": "lhe avisou / aproximou-se / lhe disse",
+   "B": "avisou-lhe / aproximou-se / lhe disse",
+   "C": "lhe avisou / aproximar-se-ia / disse-lhe",
+   "D": "avisou-lhe / se aproximou / disse-lhe",
+   "E": "lhe avisou / aproximou-se / disse-lhe"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Ninguém\" e \"nada\" atraem o pronome; antes de \"aproximou-se\" não há palavra atrativa.\n\n- **B:** \"Ninguém\" **atrai** o pronome.\n- **C:** Muda o **tempo** verbal, e \"nada\" pede próclise.\n- **D:** \"Ninguém\" e \"nada\" **exigem** próclise.\n- **E:** \"Nada\" **atrai** o pronome.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0021",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T15",
+  "enunciado": "Em \"bonecas que **a tornaram** conhecida na região\", o pronome está antes do verbo porque",
+  "alternativas": {
+   "A": "\"conhecida\" é adjetivo feminino.",
+   "B": "o pronome relativo \"que\" o atrai.",
+   "C": "\"bonecas\" está no plural.",
+   "D": "o verbo está no pretérito perfeito.",
+   "E": "a ênclise nunca é aceita na escrita formal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Palavra atrativa: próclise **obrigatória**.\n\n- **A:** O adjetivo não **determina** a colocação.\n- **C:** O número não **interfere**.\n- **D:** O tempo verbal **não** obriga a próclise.\n- **E:** Ela é a posição **básica** quando não há atração.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-15-0022",
+  "topico": "PEPT-15",
+  "grupo": "PEPT-T16",
+  "enunciado": "Em \"O consumidor não a vê, mas **a leva** para casa\", a reescrita que mantém a norma-padrão é",
+  "alternativas": {
+   "A": "O consumidor não vê-a, mas a leva para casa.",
+   "B": "O consumidor não lhe vê, mas a leva para casa.",
+   "C": "O consumidor não a vê, mas leva-la para casa.",
+   "D": "O consumidor não vê ela, mas a leva para casa.",
+   "E": "O consumidor não a vê, mas leva-a para casa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Depois de conjunção coordenativa, sem outra atração, a ênclise também é aceita.\n\n- **A:** \"Não\" **exige** a próclise.\n- **B:** \"Ver\" pede objeto **direto**.\n- **C:** Depois de \"leva\", sem r, s ou z, o pronome é \"**a**\".\n- **D:** O pronome reto não é **objeto** na norma-padrão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

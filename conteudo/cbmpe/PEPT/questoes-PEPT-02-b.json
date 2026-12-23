@@ -1,0 +1,202 @@
+[
+ {
+  "id": "PEPT-02-0013",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T7",
+  "enunciado": "Quanto aos tipos textuais, o texto combina",
+  "alternativas": {
+   "A": "narração, na abertura com Dona Celeste, e exposição de informações, nos parágrafos seguintes.",
+   "B": "narração, do início ao fim, pois todos os parágrafos acompanham a rotina de Dona Celeste.",
+   "C": "argumentação, na abertura com Dona Celeste, e narração de fatos passados, nos parágrafos seguintes.",
+   "D": "descrição, do início ao fim, pois o objetivo é retratar uma rua movimentada.",
+   "E": "injunção, na abertura com Dona Celeste, e descrição de lugares, nos parágrafos seguintes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O caso particular introduz o tema; depois, predominam dados e explicações no presente.\n\n- **B:** Ela só aparece no primeiro e no último parágrafo.\n- **C:** Os parágrafos seguintes explicam; não contam uma história.\n- **D:** A rua é só o ponto de partida.\n- **E:** A abertura conta uma cena; não dá instruções ao leitor.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0014",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T8",
+  "enunciado": "O texto é predominantemente",
+  "alternativas": {
+   "A": "expositivo, pois apresenta dados de modo neutro, sem tomar posição.",
+   "B": "descritivo, pois retrata as características de um celular moderno.",
+   "C": "narrativo, pois conta a história de uma família enganada por uma mensagem.",
+   "D": "argumentativo, pois defende um ponto de vista e o sustenta com razões.",
+   "E": "injuntivo, pois traz, do começo ao fim, instruções numeradas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Há tese, contestação de uma ideia comum (\"É tentador dizer... Não é.\") e proposta.\n\n- **A:** O autor **toma posição** o tempo todo.\n- **B:** O aparelho não é descrito.\n- **C:** O caso é só o **gancho** inicial.\n- **E:** As três perguntas são um recurso dentro da **argumentação**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0015",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T9",
+  "enunciado": "O texto \"A fila do pão\" pertence ao gênero",
+  "alternativas": {
+   "A": "ata, por registrar o que foi decidido em uma reunião.",
+   "B": "crônica, por narrar o cotidiano com visão pessoal.",
+   "C": "editorial, por apresentar a opinião oficial de um jornal.",
+   "D": "notícia, por informar um fato recente de interesse público.",
+   "E": "receita, por explicar o preparo do pão."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Narrador em primeira pessoa, situação banal e reflexão leve são marcas do gênero.\n\n- **A:** Não há registro **oficial**.\n- **C:** A voz é **pessoal**, e não de um veículo.\n- **D:** Não há **objetividade** jornalística.\n- **E:** Não há **instruções**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0016",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T10",
+  "enunciado": "No segundo parágrafo, o predomínio de verbos no presente do indicativo, como \"absorvem\", \"devolvem\" e \"liberam\", é característico da tipologia",
+  "alternativas": {
+   "A": "descritiva, pois retrata uma paisagem em detalhes.",
+   "B": "expositiva, pois apresenta explicações como verdades gerais.",
+   "C": "narrativa, pois mostra ações de personagens em sequência.",
+   "D": "injuntiva, pois orienta o leitor a agir.",
+   "E": "dialogal, pois reproduz a conversa entre dois especialistas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O presente traz fatos que valem sempre, como em textos de divulgação científica.\n\n- **A:** O foco é explicar um **fenômeno**.\n- **C:** Não há **personagens** nem enredo.\n- **D:** Não há ordens ou **instruções**.\n- **E:** Não há **falas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0017",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T11",
+  "enunciado": "O trecho \"a orelha que se ergue, o rabo que endurece, a mudança no ritmo da respiração\" é predominantemente",
+  "alternativas": {
+   "A": "injuntivo, pois ensina o animal a se mover.",
+   "B": "dialogal, pois mostra a conversa entre o cão e o militar.",
+   "C": "argumentativo, pois defende uma opinião sobre o uso de cães de busca.",
+   "D": "narrativo, pois conta o que aconteceu em um resgate.",
+   "E": "descritivo, pois detalha sinais observados no corpo do animal."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Enumera características e reações, sem sequência de acontecimentos.\n\n- **A:** Não há **instrução**.\n- **B:** Não há **falas**.\n- **C:** Não há **tese** nesse trecho.\n- **D:** São gestos **possíveis**, e não uma ação contada.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0018",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T12",
+  "enunciado": "Sobre a tipologia e a construção do texto, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O texto é predominantemente argumentativo e defende que a cidade dê prioridade ao pedestre.\n\nII. O segundo parágrafo usa a enumeração de obstáculos como base para a argumentação.\n\nIII. O autor evita apresentar argumentos contrários aos seus.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A **III** está errada: no terceiro parágrafo, o autor traz o argumento contrário (\"não há dinheiro para tudo\") e o **rebate**. As duas primeiras estão corretas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0019",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T13",
+  "enunciado": "A pergunta \"O que ele faz nesse período?\", no segundo parágrafo, tem a função de",
+  "alternativas": {
+   "A": "transmitir uma ordem ao leitor.",
+   "B": "transformar o texto em um questionário.",
+   "C": "expressar uma dúvida que o autor não sabe responder.",
+   "D": "anunciar o assunto que será explicado em seguida.",
+   "E": "iniciar um diálogo entre personagens."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É pergunta retórica, comum em textos de divulgação científica.\n\n- **A:** Não há **ordem**.\n- **B:** É um **recurso** isolado.\n- **C:** A resposta vem **logo depois**.\n- **E:** Não há **personagens**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0020",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T14",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma sobre o texto e assinale a alternativa com a sequência correta.\n\n( ) O texto é narrativo, com narrador que não participa dos fatos.\n\n( ) A história se organiza em sequência no tempo, com expressões como \"Na véspera\" e \"No dia seguinte\".\n\n( ) A finalidade principal é instruir o leitor a escrever cartas.",
+  "alternativas": {
+   "A": "F – V – F.",
+   "B": "V – F – V.",
+   "C": "V – F – F.",
+   "D": "F – V – V.",
+   "E": "V – V – F."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O narrador conta a história em **terceira pessoa**, de fora. As expressões de tempo marcam a **sequência**. A terceira é falsa: não há **instruções**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0021",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T15",
+  "enunciado": "O texto \"Mãos de barro\" é uma reportagem porque",
+  "alternativas": {
+   "A": "expõe somente a opinião de quem escreve, em primeira pessoa.",
+   "B": "apresenta uma lista de materiais e o modo de fazer panelas.",
+   "C": "informa sobre fatos e traz falas dos envolvidos.",
+   "D": "conta uma história inventada, com seres fantásticos.",
+   "E": "registra oficialmente as decisões de uma associação."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Traz dados, cenas e citações diretas para aprofundar um assunto.\n\n- **A:** O repórter não **opina** em primeira pessoa.\n- **B:** Isso seria **texto instrucional**.\n- **D:** Isso seria um **conto** fantástico.\n- **E:** Isso seria uma **ata**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-02-0022",
+  "topico": "PEPT-02",
+  "grupo": "PEPT-T16",
+  "enunciado": "O emprego de verbos como \"Cuidemos\", no último parágrafo, contribui para o caráter",
+  "alternativas": {
+   "A": "persuasivo do texto, ao incluir o leitor em um chamado à ação.",
+   "B": "poético do texto, ao priorizar rimas e versos.",
+   "C": "neutro do texto, ao evitar que o autor assuma qualquer posição.",
+   "D": "narrativo do texto, ao contar uma ação já concluída.",
+   "E": "descritivo do texto, ao detalhar a torneira."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O imperativo na 1ª pessoa do plural aproxima autor e leitor.\n\n- **B:** O texto está em **prosa**, com intenção de convencer.\n- **C:** O autor **toma posição**.\n- **D:** Não narra fato **passado**.\n- **E:** Não há **descrição**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

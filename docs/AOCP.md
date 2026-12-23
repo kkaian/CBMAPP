@@ -59,6 +59,10 @@ Lido em quatro provas de 2023 enviadas pelo usuário: CBMPE Soldado, CBMPE 2º T
 - **Lista de países** com itens I a IV (acordo do Mercosul) e **consequência científica** (permafrost e patógenos).
 - **Ao povoar:** mais trechos de notícia, mais I a IV e V/F.
 
+## Povoamento de Português: um texto, muitas questões
+- Nas provas reais, as 10 questões de Português saem de um texto só. Cada lote novo parte de textos inéditos, com questões de todos os tópicos sobre o mesmo texto.
+- Conferir em cada lote: trecho citado existe no texto, a certa não é a mais longa na maioria, gabarito dividido, e níveis perto de 20/50/30.
+
 ## Redação
 - **Pedido igual nas quatro provas:** texto dissertativo-argumentativo sobre o tema, com "valores, opiniões, crenças, hipóteses e ideias" em defesa do ponto de vista. Dois ou três textos de apoio. **Sem comandos.**
 - **Temas reais:** impactos do calor extremo (Soldado CBMPE); desafios do trabalho dos bombeiros em eventos extremos (Oficial CBMPE); turismo sustentável (Soldado PMPE); pessoa idosa no mercado de trabalho (Oficial PMPE).

@@ -155,7 +155,7 @@ for (const { id, edital, pasta: base, multipla } of CONCURSOS) {
       c[q.status === 'revisar' ? 'revisar' : 'ok']++
       if (q.gabarito === 'C') c.C++
       if (multipla) (c.letras ??= {})[q.gabarito] = (c.letras[q.gabarito] ?? 0) + 1
-      if (q.dificuldade) c.dif[q.dificuldade - 1]++
+      if (q.dificuldade && q.status !== 'revisar') c.dif[q.dificuldade - 1]++
     }
 
     for (const t of temas ?? []) {
@@ -233,7 +233,7 @@ for (const [cod, dados] of Object.entries(porMateria)) {
 const versao = hash.digest('hex').slice(0, 10)
 for (const { edital, indice } of CONCURSOS) {
   const codigos = new Set(edital.materias.flatMap((m) => m.topicos.map((t) => t.codigo)))
-  const resumo = Object.fromEntries(Object.entries(contagem).filter(([t]) => codigos.has(t)).map(([t, c]) => [t, { itens: c.ok + c.revisar, revisar: c.revisar }]))
+  const resumo = Object.fromEntries(Object.entries(contagem).filter(([t]) => codigos.has(t)).map(([t, c]) => [t, { itens: c.ok + c.revisar, revisar: c.revisar, dif: c.dif }]))
   const temConteudo = Object.fromEntries(edital.materias.flatMap((m) => Object.keys(porMateria[m.codigo].conteudos).map((t) => [t, true])))
   const { ajustes: _, ...publico } = edital
   writeFileSync(join(SAIDA, indice), JSON.stringify({ versao, edital: publico, resumo, temConteudo }))

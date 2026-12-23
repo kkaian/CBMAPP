@@ -1,0 +1,202 @@
+[
+ {
+  "id": "PEPT-10-0013",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T7",
+  "enunciado": "Em \"Dona Celeste não sabe **se** viverá para ouvi-lo de novo\", o termo \"se\" exerce o mesmo papel que em:",
+  "alternativas": {
+   "A": "A janela será aberta se o barulho diminuir.",
+   "B": "Verifique se a janela ficou aberta.",
+   "C": "Ela se assustou com a buzina.",
+   "D": "Ouvia-se o ônibus de longe.",
+   "E": "Vive-se mal em ruas barulhentas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Nos dois casos, é **conjunção integrante**: não sabe isso, verifique isso.\n\n- **A:** É conjunção **condicional**: caso diminua.\n- **C:** É **pronome**, ligado a \"assustar-se\".\n- **D:** É partícula **apassivadora**.\n- **E:** É **índice de indeterminação** do sujeito.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0014",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T8",
+  "enunciado": "Sobre o termo \"se\" nos trechos \"**Não se trata** de desconfiar de tudo\" e \"**Se** uma delas ficar sem resposta\", é correto afirmar que ele é, respectivamente,",
+  "alternativas": {
+   "A": "índice de indeterminação do sujeito e conjunção integrante.",
+   "B": "pronome reflexivo e conjunção integrante.",
+   "C": "índice de indeterminação do sujeito e conjunção condicional.",
+   "D": "conjunção condicional nas duas ocorrências.",
+   "E": "partícula apassivadora e conjunção condicional."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Tratar-se de\" fica sempre na 3ª pessoa do singular; o segundo \"se\" equivale a \"caso\".\n\n- **A:** A segunda expressa **condição**.\n- **B:** Ninguém \"trata a si mesmo\", e a oração não é trocável por \"isso\".\n- **D:** No primeiro trecho, acompanha o **verbo**.\n- **E:** \"Tratar de\" é transitivo **indireto**: não admite voz passiva.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0015",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T9",
+  "enunciado": "Em \"uma máquina **em que se** faz o pedido pela tela\", os termos destacados são, respectivamente,",
+  "alternativas": {
+   "A": "pronome interrogativo e partícula de realce.",
+   "B": "conjunção consecutiva e índice de indeterminação do sujeito.",
+   "C": "conjunção integrante antecedida de preposição e pronome reflexivo.",
+   "D": "pronome relativo antecedido de preposição e partícula apassivadora.",
+   "E": "pronome relativo antecedido de preposição e conjunção condicional."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Em que\" = na qual (máquina). \"Faz-se o pedido\" = o pedido é feito.\n\n- **A:** Não há **pergunta**, e o \"se\" não pode ser retirado.\n- **B:** Não há ideia de **consequência**, e \"o pedido\" é sujeito.\n- **C:** \"Que\" **retoma** \"máquina\"; ninguém faz a si mesmo.\n- **E:** O \"se\" acompanha o **verbo** e não indica condição.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0016",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T10",
+  "enunciado": "Em \"Reservar uma faixa do solo sem cimento permite **que** a chuva **se** infiltre\", os termos destacados são, respectivamente,",
+  "alternativas": {
+   "A": "conjunção integrante e parte de um verbo pronominal.",
+   "B": "pronome relativo e partícula apassivadora.",
+   "C": "conjunção causal e índice de indeterminação do sujeito.",
+   "D": "conjunção integrante e conjunção condicional.",
+   "E": "pronome relativo e pronome recíproco."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Permite **isso**: oração objetiva direta. \"Infiltrar-se\" é a própria chuva penetrando no solo.\n\n- **B:** \"Que\" não retoma termo **anterior**.\n- **C:** O sujeito está expresso: \"**a chuva**\".\n- **D:** O \"se\" acompanha o **verbo** \"infiltrar\".\n- **E:** Não há ação **mútua**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0017",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T11",
+  "enunciado": "Assinale a alternativa em que o \"que\" destacado exerce papel **diferente** dos demais.",
+  "alternativas": {
+   "A": "\"a orelha **que** se ergue\"",
+   "B": "\"o buraco **que** o voluntário escolheu era coberto por tábuas\"",
+   "C": "\"É necessário **que** o militar reconheça cada gesto\"",
+   "D": "\"o rabo **que** endurece\"",
+   "E": "\"o sargento Davi Melo, **que** a conduz desde filhote\""
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É **conjunção integrante**: não retoma termo anterior.\n\n- **A:** É pronome relativo: a orelha **a qual** se ergue.\n- **B:** É pronome relativo: retoma \"buraco\".\n- **D:** É pronome relativo: retoma \"rabo\".\n- **E:** É pronome relativo: retoma o sargento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0018",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T12",
+  "enunciado": "Em \"quem caminha **é que** pede licença\", a expressão destacada",
+  "alternativas": {
+   "A": "indica consequência e equivale a \"de modo que\".",
+   "B": "introduz oração subordinada substantiva.",
+   "C": "é formada por verbo e pronome relativo, com antecedente \"licença\".",
+   "D": "é de realce e pode ser retirada sem prejuízo gramatical.",
+   "E": "é obrigatória, pois sem ela a frase fica incompleta."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Hoje, quem caminha pede licença.\" Só se perde a ênfase.\n\n- **A:** Não há ideia de **consequência**.\n- **B:** A oração não é trocável por \"**isso**\".\n- **C:** \"Que\" não **retoma** nenhum termo aqui.\n- **E:** A frase se mantém **completa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0019",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T13",
+  "enunciado": "Sobre o \"se\" nos trechos \"**acreditou-se** que o cérebro descansava\" e \"**recomendam-se** de sete a nove horas\", é correto afirmar que",
+  "alternativas": {
+   "A": "é índice de indeterminação nos dois, e o plural do segundo verbo está errado.",
+   "B": "é partícula apassivadora nos dois, e cada verbo concorda com o seu sujeito.",
+   "C": "é partícula de realce nos dois e pode ser retirado.",
+   "D": "é conjunção integrante nos dois, pois introduz oração.",
+   "E": "é pronome reflexivo nos dois, pois a ação volta ao sujeito."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Horas são recomendadas: plural. No primeiro, o sujeito é a oração \"que o cérebro descansava\": verbo no singular.\n\n- **A:** \"Acreditar\" e \"recomendar\" estão ligados a sujeito **expresso**.\n- **C:** Sem ele, a frase **perde** a voz passiva.\n- **D:** O \"se\" está ligado ao **verbo**.\n- **E:** As horas não recomendam a si **mesmas**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0020",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T14",
+  "enunciado": "Em \"Sabia, pelo peso do envelope, **se** a notícia era boa\", o termo destacado é",
+  "alternativas": {
+   "A": "conjunção integrante, pois completa \"sabia\".",
+   "B": "conjunção condicional, pois equivale a \"caso\".",
+   "C": "pronome reflexivo, pois se refere ao carteiro.",
+   "D": "partícula apassivadora, pois há voz passiva.",
+   "E": "palavra de realce, pois pode ser retirada."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sabia **isso**: oração substantiva objetiva direta.\n\n- **B:** \"Sabia caso a notícia era boa\" não faz **sentido**.\n- **C:** Não retoma o **sujeito**.\n- **D:** Não acompanha **verbo**.\n- **E:** Sem ela, a frase fica **incorreta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0021",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T15",
+  "enunciado": "Assinale a alternativa em que o \"que\" destacado é conjunção integrante.",
+  "alternativas": {
+   "A": "\"as bonecas **que** a tornaram conhecida na região\"",
+   "B": "\"duas bonecas **que** fizera na mesma manhã\"",
+   "C": "\"As encomendas, **que** antes dependiam da feira de sábado\"",
+   "D": "\"O **que** ela deseja é mais simples\"",
+   "E": "\"Um comprador propôs **que** a família produzisse quinhentas peças\""
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Propôs **isso**: oração substantiva objetiva direta.\n\n- **A:** É pronome relativo: **as quais**.\n- **B:** É pronome relativo: **as quais**.\n- **C:** É pronome relativo: **as quais**.\n- **D:** É pronome relativo: **aquilo que** ela deseja.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-10-0022",
+  "topico": "PEPT-10",
+  "grupo": "PEPT-T16",
+  "enunciado": "Sobre o \"se\" nos trechos do texto, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Em \"enquanto se escovam os dentes\", o verbo está no plural porque concorda com o sujeito \"os dentes\".\n\nII. Em \"gastam-se milhares de litros\", o \"se\" é partícula apassivadora.\n\nIII. Em \"somam-se, criam cultura\", o \"se\" indica que o sujeito é indeterminado.",
+  "alternativas": {
+   "A": "Apenas III.",
+   "B": "Apenas I.",
+   "C": "Apenas II e III.",
+   "D": "I, II e III.",
+   "E": "Apenas I e II."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A **III** está errada: o sujeito de \"somam-se\" é \"**Eles**\" (os pequenos gestos), expresso no início do período. Nas duas primeiras, há voz passiva sintética: os dentes são escovados, milhares de litros são gastos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

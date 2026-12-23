@@ -1,0 +1,202 @@
+[
+ {
+  "id": "PEPT-05-0013",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T7",
+  "enunciado": "A frase \"Isso ocorre porque o cérebro interpreta sons altos como sinais de perigo\" foi transformada em outras construções. Assinale a alternativa em que a grafia está correta.",
+  "alternativas": {
+   "A": "O corpo reage a sons altos por que os interpreta como perigo.",
+   "B": "A pesquisa explica o porquê de o corpo reagir a sons altos.",
+   "C": "O corpo reage a sons altos. Você sabe porque?",
+   "D": "Os cientistas explicam porque motivo o corpo reage a sons altos.",
+   "E": "O corpo reage a sons altos, e nem todos sabem o por que."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Com artigo, \"porquê\" é substantivo: junto e com acento.\n\n- **A:** É explicação ou causa: **porque**, junto.\n- **C:** No fim da pergunta: **por quê**, separado e com acento.\n- **D:** Equivale a \"por qual motivo\": **por que**, separado.\n- **E:** Com artigo: **o porquê**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0014",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T8",
+  "enunciado": "Preencha as lacunas e assinale a alternativa correta.\n\n\"A mensagem foi enviada _____ poucos minutos, mas o desmentido só virá daqui _____ algumas horas, _____ a notícia já tiver se espalhado.\"",
+  "alternativas": {
+   "A": "há / há / quando",
+   "B": "há / à / quando",
+   "C": "à / a / quando",
+   "D": "há / a / quando",
+   "E": "a / há / quando"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Há\" indica tempo passado; \"a\", tempo futuro; \"quando\" introduz a circunstância de tempo.\n\n- **A:** \"Daqui **a**\" indica futuro.\n- **B:** Não há crase antes de \"**algumas**\", pronome indefinido.\n- **C:** Não há crase antes de \"**poucos**\", masculino, nem a frase indica futuro.\n- **E:** Está **invertido**: passado pede \"há\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0015",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T9",
+  "enunciado": "A forma \"tá\", da fala de seu Nonato, e a palavra \"seu\", em \"seu Nonato\", justificam-se porque",
+  "alternativas": {
+   "A": "\"tá\" é forma do verbo \"ter\", e \"seu\" indica que o narrador é parente dele.",
+   "B": "\"tá\" é a grafia oficial de \"está\", e \"seu\" é pronome possessivo.",
+   "C": "\"tá\" é uma interjeição, e \"seu\" é um pronome demonstrativo.",
+   "D": "\"tá\" deveria ser escrita sem acento, e \"seu\" deveria vir com inicial maiúscula.",
+   "E": "\"tá\" é a pronúncia reduzida de \"está\", e \"seu\", a de \"senhor\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As duas registram usos próprios da fala, aceitos em textos literários.\n\n- **A:** \"Tá\" vem de \"**estar**\".\n- **B:** A grafia oficial é \"**está**\", e \"seu\", aqui, não indica posse.\n- **C:** \"Tá\" funciona como **verbo** na frase.\n- **D:** \"Tá\" é monossílabo **tônico** terminado em \"a\": leva acento.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0016",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T10",
+  "enunciado": "A palavra \"ar-condicionado\" é grafada com hífen. Assinale a alternativa em que o hífen também foi empregado corretamente em todas as palavras.",
+  "alternativas": {
+   "A": "infra-estrutura, ar-condicionado, sem-teto",
+   "B": "guarda-sol, auto-estrada, micro-ondas",
+   "C": "guarda-chuva, bem-estar, micro-ondas",
+   "D": "anti-solar, bem-estar, couve-flor",
+   "E": "super-aquecido, guarda-roupa, bem-vindo"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Verbo + substantivo; \"bem\" + vogal; prefixo terminado na vogal que inicia o segundo elemento.\n\n- **A:** \"**Infraestrutura**\": vogais diferentes, sem hífen.\n- **B:** \"**Autoestrada**\": prefixo terminado em vogal diferente da seguinte.\n- **D:** \"**Antissolar**\": o \"s\" é dobrado, sem hífen.\n- **E:** \"**Superaquecido**\": só há hífen antes de \"r\" ou \"h\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0017",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T11",
+  "enunciado": "A forma \"para\", em \"Quando Brisa **para** de latir\", é do verbo \"parar\". De acordo com a ortografia vigente, ela",
+  "alternativas": {
+   "A": "é escrita sem acento, como a preposição \"para\".",
+   "B": "deveria ser escrita \"pará\", por ser oxítona.",
+   "C": "só dispensa o acento por vir depois de nome próprio.",
+   "D": "deveria ser escrita \"pára\", para se distinguir da preposição.",
+   "E": "admite as duas grafias, \"para\" e \"pára\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O Acordo Ortográfico eliminou o acento diferencial de \"pára\".\n\n- **B:** A tônica é a **primeira** sílaba.\n- **C:** A posição na frase **não** interfere.\n- **D:** Essa grafia deixou de ser usada com o **Acordo**.\n- **E:** Só \"**para**\" é aceita hoje.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0018",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T12",
+  "enunciado": "A palavra \"mal-educada\", em \"como visita **mal-educada**\", é escrita com \"mal\" porque",
+  "alternativas": {
+   "A": "se opõe a \"bem-educada\".",
+   "B": "é forma reduzida de \"maldade\".",
+   "C": "acompanha substantivo feminino.",
+   "D": "se opõe a \"boa educação\", o que pede sempre \"mal\".",
+   "E": "vem antes de vogal, caso em que não se usa \"mau\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mal × bem; mau × bom. O teste do antônimo resolve.\n\n- **B:** \"Mal\", aqui, é **advérbio** que modifica \"educada\".\n- **C:** O gênero **não** determina a escolha.\n- **D:** O contrário de \"boa\" seria \"**má**\".\n- **E:** A escolha é pelo **sentido**; a vogal explica apenas o hífen.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0019",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T13",
+  "enunciado": "Assinale a alternativa em que a palavra derivada foi grafada corretamente.",
+  "alternativas": {
+   "A": "traição → traisoeiro",
+   "B": "recuperar → recuperassão",
+   "C": "preguiça → preguissoso",
+   "D": "intenso → intensificar",
+   "E": "decidir → decizão"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mantém o \"s\" do radical.\n\n- **A:** O correto é \"**traiçoeiro**\".\n- **B:** O correto é \"**recuperação**\".\n- **C:** O correto é \"**preguiçoso**\": mantém o \"ç\".\n- **E:** O correto é \"**decisão**\": \"-dir\" leva a \"-são\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0020",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T14",
+  "enunciado": "A forma \"pra\", em \"Tem alguma coisa pra mim, seu Arlindo?\", se passada para a escrita formal, resultaria, com os demais ajustes, em:",
+  "alternativas": {
+   "A": "A alguma coisa para mim, senhor Arlindo?",
+   "B": "À alguma coisa para mim, senhor Arlindo?",
+   "C": "Há alguma coisa para mim, senhor Arlindo?",
+   "D": "Há alguma coisa para eu, senhor Arlindo?",
+   "E": "Têm alguma coisa para mim, senhor Arlindo?"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Para\" no lugar de \"pra\", \"há\" no lugar de \"tem\" e \"senhor\" no lugar de \"seu\".\n\n- **A:** O verbo \"haver\" leva **h** e acento.\n- **B:** O verbo se escreve \"**há**\".\n- **D:** Sem verbo depois, usa-se \"para **mim**\".\n- **E:** \"Têm\" é plural e mantém o uso **coloquial** do verbo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0021",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T15",
+  "enunciado": "A palavra \"quatorze\", usada no texto, tem a variante \"catorze\", também correta. Assinale a alternativa em que as duas formas são igualmente aceitas pela ortografia oficial.",
+  "alternativas": {
+   "A": "privilégio / previlégio",
+   "B": "assobiar / assoviar",
+   "C": "encomendar / incomendar",
+   "D": "reivindicar / reinvindicar",
+   "E": "cinquenta / cincoenta"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** As duas estão registradas no vocabulário oficial, como quatorze e catorze.\n\n- **A:** Só \"**privilégio**\" é correta.\n- **C:** Só \"**encomendar**\" é correta.\n- **D:** Só \"**reivindicar**\" é correta.\n- **E:** Só \"**cinquenta**\" é correta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-05-0022",
+  "topico": "PEPT-05",
+  "grupo": "PEPT-T16",
+  "enunciado": "Assinale a alternativa em que o emprego da expressão está correto.",
+  "alternativas": {
+   "A": "O vazamento fica aonde a rua termina.",
+   "B": "A água chega de madrugada, se não, falta o dia todo.",
+   "C": "O morador não economiza por que quer.",
+   "D": "A mais de um ano o cano está furado.",
+   "E": "Quem lava a calçada em plena seca age mal."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Mal\" opõe-se a \"bem\": age bem × age mal.\n\n- **A:** Sem ideia de movimento, usa-se \"**onde**\".\n- **B:** No sentido de \"caso contrário\", escreve-se \"**senão**\".\n- **C:** É causa: \"**porque** quer\".\n- **D:** Tempo passado pede \"**há**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

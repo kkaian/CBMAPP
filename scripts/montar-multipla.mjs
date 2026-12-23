@@ -2,6 +2,8 @@
 //
 // Uso: node scripts/montar-multipla.mjs rascunho.txt PEPT-03 conteudo/cbmpe/PEPT/questoes-PEPT-03.json
 //
+// Um quarto argumento dá o número da primeira questão (para acrescentar um lote): … questoes-PEPT-03-b.json 13
+//
 // Cada questão do rascunho:
 //   ## 2 conceito inversao g=PEPT-T1 fixo      dificuldade, tipo, armadilha ("-" = nenhuma), texto-base e "fixo" (opcionais)
 //   Enunciado, em uma ou mais linhas.
@@ -15,7 +17,7 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 
-const [arq, topico, saida] = process.argv.slice(2)
+const [arq, topico, saida, inicio = '1'] = process.argv.slice(2)
 const L = ['A', 'B', 'C', 'D', 'E']
 const peso = (t) => createHash('sha1').update(t).digest('hex')
 const falha = (n, m) => { console.error(`${topico} questão ${n}: ${m}`); process.exit(1) }
@@ -53,7 +55,7 @@ const questoes = itens.map((q) => {
   const errados = alt.map((a, i) => (i !== certa && a.motivo ? `- **${L[i]}:** ${a.motivo}` : null)).filter(Boolean)
   const comentario = [`**Gabarito: ${L[certa]}.** ${[alt[certa].motivo, ...q.livre].filter(Boolean).join('\n\n')}`, errados.join('\n')].filter(Boolean).join('\n\n')
   return {
-    id: `${topico}-${String(q.n).padStart(4, '0')}`, topico, ...(q.grupo ? { grupo: q.grupo } : {}), enunciado: q.enun.join('\n').trim(),
+    id: `${topico}-${String(q.n + Number(inicio) - 1).padStart(4, '0')}`, topico, ...(q.grupo ? { grupo: q.grupo } : {}), enunciado: q.enun.join('\n').trim(),
     alternativas: Object.fromEntries(alt.map((a, i) => [L[i], a.texto])), gabarito: L[certa], comentario,
     dificuldade: q.dif, tipo: q.tipo, armadilha: q.armadilha, origem: 'inedita', status: 'ok',
   }

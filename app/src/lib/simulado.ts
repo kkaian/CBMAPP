@@ -3,7 +3,8 @@ import { concurso, doConcurso } from './concurso'
 import { db } from './db'
 import { registrarResposta } from './estudo'
 import { diagnosticoPorTopico } from './stats'
-import { blocoComTexto, MATERIA_COM_TEXTO } from './selecao'
+import { contarNiveis, cotasPorMateria, maximoComMistura, repartir, rotuloMistura, type Mistura } from './nivel'
+import { blocoComTexto, fatiaComTexto, MATERIA_COM_TEXTO } from './selecao'
 import { agendarSincronizacao } from './sync'
 import type { Edital, Questao, RegistroResposta, RegistroSimulado, TipoSimulado } from './types'
 
@@ -35,20 +36,47 @@ async function porPrioridade(questoes: Questao[]): Promise<Questao[]> {
 }
 
 // Escolhe n itens mantendo juntos os do mesmo texto-base (até 5 por texto), como na prova.
-async function sortear(questoes: Questao[], n: number): Promise<Questao[]> {
-  const ordem = await porPrioridade(questoes.filter((q) => q.status === 'ok'))
+// Com "cota" (quantas fáceis, médias e difíceis), nenhum nível passa do pedido; "ordem" troca a prioridade padrão.
+async function sortear(questoes: Questao[], n: number, cota?: number[], ordem?: Questao[]): Promise<Questao[]> {
+  ordem ??= await porPrioridade(questoes.filter((q) => q.status === 'ok'))
+  const resta = cota ? [...cota] : null
   const usados = new Set<string>()
   const saida: Questao[] = []
-  if (n >= 2 && ordem.length && materiaDoTopico(ordem[0].topico) === MATERIA_COM_TEXTO) {
-    for (const x of await blocoComTexto(ordem, Math.ceil(n / 2))) { usados.add(x.id); saida.push(x) }
+  const pegar = (x: Questao) => {
+    if (saida.length >= n || usados.has(x.id) || (resta && resta[x.dificuldade - 1] <= 0)) return
+    if (resta) resta[x.dificuldade - 1]--
+    usados.add(x.id)
+    saida.push(x)
   }
+  const comTexto = ordem.length > 0 && materiaDoTopico(ordem[0].topico) === MATERIA_COM_TEXTO
+  if (n >= 2 && comTexto) for (const x of await blocoComTexto(ordem, fatiaComTexto(n), resta)) pegar(x)
+  // o texto da matéria já entrou: completa com as avulsas antes de abrir um segundo texto
+  if (saida.length) for (const q of ordem) if (!q.grupo) pegar(q)
   for (const q of ordem) {
     if (saida.length >= n) break
     if (usados.has(q.id)) continue
-    const bloco = q.grupo ? ordem.filter((x) => x.grupo === q.grupo && !usados.has(x.id)).slice(0, Math.min(5, n - saida.length)) : [q]
-    for (const x of bloco) { usados.add(x.id); saida.push(x) }
+    if (q.grupo) for (const x of ordem.filter((x) => x.grupo === q.grupo && !usados.has(x.id)).slice(0, 5)) pegar(x)
+    else pegar(q)
   }
   return saida
+}
+
+// Alterna os tópicos dentro de cada nível, para a mistura de dificuldade não concentrar o simulado em poucos tópicos.
+async function alternarTopicos(questoes: Questao[]): Promise<Questao[]> {
+  const vez = new Map<string, number>()
+  return embaralhar(await porPrioridade(questoes.filter((q) => q.status === 'ok')).then((l) => l.map((q) => {
+    const k = q.topico + q.dificuldade
+    vez.set(k, (vez.get(k) ?? 0) + 1)
+    return { q, v: vez.get(k)! }
+  }))).sort((a, b) => a.v - b.v).map((x) => x.q)
+}
+
+// Simulado por tópicos (fracos ou por matérias) com mistura: se faltar questão de um nível, o simulado encolhe em vez de trocar o nível.
+async function sortearComMistura(questoes: Questao[], n: number, mistura: Mistura): Promise<Questao[]> {
+  const ordem = await alternarTopicos(questoes)
+  const total = maximoComMistura(n, contarNiveis(ordem), mistura)
+  const cota = repartir(total, mistura)
+  return ordem.filter((q) => cota[q.dificuldade - 1]-- > 0)
 }
 
 function posicaoNoCaderno(edital: Edital): Map<string, number> {
@@ -82,22 +110,27 @@ export async function montarDrive(numero: number): Promise<Montagem> {
   return { tipo: 'drive', titulo: `Simulado ${String(numero).padStart(2, '0')}`, itens, limiteMs: LIMITE_COMPLETO }
 }
 
-export async function montarCompleto(): Promise<Montagem | null> {
-  const ind = await carregarIndice()
+// Tamanho fixo por matéria. A ordem é sorteada para o arredondamento dos níveis não cair sempre nas mesmas matérias.
+async function sortearProva(tamanhos: [string, number][], mistura: Mistura | null): Promise<Questao[]> {
+  const lista = embaralhar(tamanhos)
+  const cotas = mistura ? cotasPorMateria(lista.map(([, n]) => n), mistura) : null
   const partes: Questao[] = []
-  for (const m of ind.edital.materias.filter((m) => m.itensProva > 0)) {
-    partes.push(...(await sortear((await carregarMateria(m.codigo)).questoes, m.itensProva)))
-  }
-  if (partes.length < concurso.itensProva) return null // banco ainda incompleto
-  return { tipo: 'completo', titulo: 'Simulado completo', itens: ordenarComoProva(partes, ind.edital), limiteMs: LIMITE_COMPLETO }
+  for (const [i, [cod, n]] of lista.entries()) partes.push(...(await sortear((await carregarMateria(cod)).questoes, n, cotas?.[i])))
+  return partes
 }
 
-export async function montarMini(): Promise<Montagem | null> {
+export async function montarCompleto(mistura: Mistura | null = null): Promise<Montagem | null> {
   const ind = await carregarIndice()
-  const partes: Questao[] = []
-  for (const [cod, n] of Object.entries(concurso.mini.dist)) partes.push(...(await sortear((await carregarMateria(cod)).questoes, n)))
+  const partes = await sortearProva(ind.edital.materias.filter((m) => m.itensProva > 0).map((m) => [m.codigo, m.itensProva]), mistura)
+  if (partes.length < concurso.itensProva) return null // banco ainda incompleto
+  return { tipo: 'completo', titulo: `Simulado completo${rotuloMistura(mistura)}`, itens: ordenarComoProva(partes, ind.edital), limiteMs: LIMITE_COMPLETO }
+}
+
+export async function montarMini(mistura: Mistura | null = null): Promise<Montagem | null> {
+  const ind = await carregarIndice()
+  const partes = await sortearProva(Object.entries(concurso.mini.dist), mistura)
   if (partes.length < 30) return null
-  return { tipo: 'mini', titulo: 'Mini-simulado', itens: ordenarComoProva(partes, ind.edital), limiteMs: LIMITE_MINI }
+  return { tipo: 'mini', titulo: `Mini-simulado${rotuloMistura(mistura)}`, itens: ordenarComoProva(partes, ind.edital), limiteMs: LIMITE_MINI }
 }
 
 export async function topicosFracos(): Promise<string[]> {
@@ -105,11 +138,16 @@ export async function topicosFracos(): Promise<string[]> {
   return Object.entries(diag).filter(([, d]) => d.status === 'critico' || d.status === 'construcao').map(([t]) => t)
 }
 
-export async function montarFracos(n = 30): Promise<Montagem | null> {
+export async function montarFracos(mistura: Mistura | null = null, n = 30): Promise<Montagem | null> {
   const fracos = new Set(await topicosFracos())
   if (!fracos.size) return null
   const ind = await carregarIndice()
   const todas = Object.values(await carregarTodas()).flatMap((d) => d.questoes).filter((q) => fracos.has(q.topico))
+  const titulo = `Pontos fracos${rotuloMistura(mistura)}`
+  if (mistura) {
+    const itens = ordenarComoProva(await sortearComMistura(todas, n, mistura), ind.edital)
+    return { tipo: 'fracos', titulo, itens, limiteMs: itens.length * POR_ITEM }
+  }
   // reparte os itens entre os tópicos fracos para nenhum dominar o simulado
   const porTopico = new Map<string, Questao[]>()
   for (const q of todas) porTopico.set(q.topico, [...(porTopico.get(q.topico) ?? []), q])
@@ -117,12 +155,12 @@ export async function montarFracos(n = 30): Promise<Montagem | null> {
   const partes: Questao[] = []
   for (const qs of porTopico.values()) partes.push(...(await sortear(qs, cota)))
   const itens = ordenarComoProva(embaralharBlocos(partes).slice(0, n), ind.edital)
-  return { tipo: 'fracos', titulo: 'Pontos fracos', itens, limiteMs: itens.length * POR_ITEM }
+  return { tipo: 'fracos', titulo, itens, limiteMs: itens.length * POR_ITEM }
 }
 
 // Mini por matérias: mistura itens de todos os tópicos das matérias escolhidas,
 // repartindo a quantidade entre os tópicos (inéditos primeiro em cada um).
-export async function montarPorMaterias(codigos: string[], n: number): Promise<Montagem | null> {
+export async function montarPorMaterias(codigos: string[], n: number, mistura: Mistura | null = null): Promise<Montagem | null> {
   const ind = await carregarIndice()
   const materias = ind.edital.materias.filter((m) => codigos.includes(m.codigo))
   if (!materias.length) return null
@@ -135,13 +173,13 @@ export async function montarPorMaterias(codigos: string[], n: number): Promise<M
   const base = Math.floor(n / topicos.length)
   const sobra = n % topicos.length
   const partes: Questao[] = []
-  for (const [i, t] of topicos.entries()) {
+  if (!mistura) for (const [i, t] of topicos.entries()) {
     const cota = base + (i < sobra ? 1 : 0)
     if (cota > 0) partes.push(...(await sortear(porTopico.get(t)!, cota)))
   }
-  const itens = embaralharBlocos(partes).slice(0, n)
+  const itens = embaralharBlocos(mistura ? await sortearComMistura([...porTopico.values()].flat(), n, mistura) : partes).slice(0, n)
   const nomes = materias.map((m) => m.nome)
-  const titulo = nomes.length <= 2 ? `Mini · ${nomes.join(' + ')}` : `Mini · ${nomes.length} matérias`
+  const titulo = (nomes.length <= 2 ? `Mini · ${nomes.join(' + ')}` : `Mini · ${nomes.length} matérias`) + rotuloMistura(mistura)
   return { tipo: 'materias', titulo, itens, limiteMs: itens.length * POR_ITEM }
 }
 

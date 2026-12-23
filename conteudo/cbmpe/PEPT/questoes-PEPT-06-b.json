@@ -1,0 +1,202 @@
+[
+ {
+  "id": "PEPT-06-0013",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T7",
+  "enunciado": "As palavras \"ônibus\", \"árvores\" e \"hormônios\", retiradas do texto, recebem acento gráfico porque são, respectivamente,",
+  "alternativas": {
+   "A": "paroxítona terminada em \"-us\", proparoxítona e proparoxítona.",
+   "B": "proparoxítona, paroxítona e paroxítona terminada em ditongo.",
+   "C": "proparoxítona, proparoxítona e paroxítona terminada em ditongo.",
+   "D": "proparoxítona, proparoxítona e oxítona terminada em \"-os\".",
+   "E": "paroxítona, proparoxítona e paroxítona terminada em hiato."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** ô-ni-bus, ár-vo-res e hor-mô-nios.\n\n- **A:** \"Ônibus\" tem a **antepenúltima** sílaba tônica.\n- **B:** \"Árvores\" tem três sílabas, com a primeira tônica: **proparoxítona**.\n- **D:** \"Hormônios\" tem a tônica em \"mô\".\n- **E:** \"Ônibus\" é **proparoxítona**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0014",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T8",
+  "enunciado": "Assinale a alternativa em que as duas palavras do texto recebem acento pela mesma regra.",
+  "alternativas": {
+   "A": "botão – notícias",
+   "B": "velocidade – hábito",
+   "C": "fácil – decisão",
+   "D": "remédio – farmácias",
+   "E": "três – também"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** As duas são paroxítonas terminadas em **ditongo**.\n\n- **A:** Em \"botão\", o til marca nasalidade; não é acento.\n- **B:** \"Velocidade\" **não** tem acento.\n- **C:** \"Decisão\" não tem acento gráfico, só **til**.\n- **E:** \"Três\" é monossílabo tônico; \"também\", oxítona terminada em \"-em\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0015",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T9",
+  "enunciado": "A forma verbal \"caísse\", em \"Tinha medo de que a frase caísse no caminho\", é acentuada porque",
+  "alternativas": {
+   "A": "é paroxítona terminada em \"e\", grupo que sempre recebe acento.",
+   "B": "o ditongo \"ai\" é aberto e aparece no fim da palavra.",
+   "C": "o acento diferencia o verbo do substantivo \"caixa\".",
+   "D": "é proparoxítona, e todas elas recebem acento.",
+   "E": "o \"i\" tônico está em hiato, seguido só de \"s\" na sílaba."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ca-ís-se: \"i\" ou \"u\" tônico em hiato, sozinho ou com \"s\", leva acento.\n\n- **A:** Paroxítonas terminadas em \"e\" **não** são acentuadas por isso.\n- **B:** Não há ditongo: \"a\" e \"i\" estão em sílabas **separadas**.\n- **C:** Não há acento **diferencial** nesse caso.\n- **D:** A tônica é a **penúltima** sílaba.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0016",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T10",
+  "enunciado": "As palavras \"árvores\", \"consequências\" e \"saúde\" recebem acento gráfico, respectivamente, por serem",
+  "alternativas": {
+   "A": "proparoxítona, paroxítona em ditongo e palavra com \"u\" em hiato.",
+   "B": "proparoxítona, paroxítona terminada em ditongo e monossílabo tônico.",
+   "C": "oxítona, paroxítona terminada em hiato e palavra com ditongo aberto.",
+   "D": "proparoxítona, proparoxítona e paroxítona terminada em \"e\".",
+   "E": "paroxítona, oxítona e palavra com \"u\" tônico em hiato."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ár-vo-res, con-se-quên-cias e sa-ú-de.\n\n- **B:** \"Saúde\" tem **três** sílabas.\n- **C:** \"Au\" não é ditongo em \"**saúde**\".\n- **D:** \"Consequências\" termina em **ditongo**; \"saúde\" tem hiato.\n- **E:** \"Árvores\" é **proparoxítona**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0017",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T11",
+  "enunciado": "Em \"Brisa levou quatro minutos para **localizá-lo**\", o verbo recebe acento porque",
+  "alternativas": {
+   "A": "é proparoxítona, contando-se o pronome.",
+   "B": "é verbo no infinitivo, e todos eles são acentuados.",
+   "C": "termina em ditongo aberto.",
+   "D": "o pronome \"lo\" exige acento em qualquer verbo.",
+   "E": "é forma oxítona terminada em \"a\", sem contar o pronome."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Considera-se \"localizá\": oxítona em \"a\" leva acento.\n\n- **A:** O pronome **não** entra na contagem.\n- **B:** \"Localizar\" **não** tem acento.\n- **C:** Não há **ditongo**.\n- **D:** Compare: \"parti-**lo**\", sem acento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0018",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T12",
+  "enunciado": "Assinale a alternativa em que a justificativa do acento está correta.",
+  "alternativas": {
+   "A": "\"saudáveis\" – oxítona terminada em \"-eis\"",
+   "B": "\"comércio\" – proparoxítona terminada em \"o\"",
+   "C": "\"há\" – oxítona terminada em \"a\"",
+   "D": "\"possível\" – paroxítona terminada em \"l\"",
+   "E": "\"violência\" – hiato com \"i\" tônico"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Pos-**sí**-vel.\n\n- **A:** É paroxítona terminada em **ditongo**: sau-**dá**-veis.\n- **B:** É paroxítona terminada em **ditongo**: co-**mér**-cio.\n- **C:** É **monossílabo tônico**.\n- **E:** A tônica é \"**lên**\": paroxítona terminada em ditongo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0019",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T13",
+  "enunciado": "As palavras \"período\", \"máquina\" e \"músculos\" são acentuadas pela mesma regra, que também justifica o acento de",
+  "alternativas": {
+   "A": "sofá.",
+   "B": "baú.",
+   "C": "plástico.",
+   "D": "memória.",
+   "E": "fácil."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Todas são **proparoxítonas**: plás-ti-co.\n\n- **A:** É **oxítona** terminada em \"a\".\n- **B:** O \"**u**\" tônico está em hiato.\n- **D:** É paroxítona terminada em **ditongo**.\n- **E:** É **paroxítona** terminada em \"l\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0020",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T14",
+  "enunciado": "Assinale a alternativa em que a palavra do texto está corretamente relacionada à regra de acentuação.",
+  "alternativas": {
+   "A": "\"número\" – oxítona terminada em \"o\"",
+   "B": "\"véspera\" – proparoxítona",
+   "C": "\"Já\" – paroxítona terminada em \"a\"",
+   "D": "\"ninguém\" – paroxítona terminada em \"-em\"",
+   "E": "\"xícara\" – paroxítona terminada em \"a\""
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** **Vés**-pe-ra.\n\n- **A:** É **proparoxítona**: nú-me-ro.\n- **C:** É **monossílabo tônico**.\n- **D:** É **oxítona** terminada em \"-em\".\n- **E:** É **proparoxítona**: xí-ca-ra.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0021",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T15",
+  "enunciado": "Sobre a acentuação de palavras do texto, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. \"Artesã\" e \"artesãos\" têm til porque a vogal é nasal, e não por regra de acento.\n\nII. \"Sítio\" e \"ofício\" são acentuadas por serem paroxítonas terminadas em ditongo.\n\nIII. \"Porém\" e \"ninguém\" são acentuadas por serem monossílabos tônicos.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A **III** está errada: \"porém\" e \"ninguém\" têm duas sílabas e são **oxítonas** terminadas em \"-em\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-06-0022",
+  "topico": "PEPT-06",
+  "grupo": "PEPT-T16",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma sobre a acentuação de palavras do texto e assinale a alternativa com a sequência correta.\n\n( ) \"Água\" é acentuada por ser paroxítona terminada em ditongo.\n\n( ) \"Dizê-lo\" é acentuado porque a forma \"dizê\" é oxítona terminada em \"e\".\n\n( ) \"Hábito\" e \"sacrifício\" são acentuadas pela mesma regra.",
+  "alternativas": {
+   "A": "V – V – F.",
+   "B": "V – F – F.",
+   "C": "F – V – V.",
+   "D": "V – V – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A terceira é falsa: \"hábito\" é **proparoxítona**, e \"sacrifício\" é **paroxítona** terminada em ditongo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

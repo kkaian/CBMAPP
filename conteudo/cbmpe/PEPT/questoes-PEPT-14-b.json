@@ -1,0 +1,202 @@
+[
+ {
+  "id": "PEPT-14-0013",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T7",
+  "enunciado": "Se, em \"a exposição prolongada ao barulho **eleva** a pressão arterial\", o verbo destacado fosse trocado por \"interferir\", a continuação correta, segundo a norma-padrão, seria",
+  "alternativas": {
+   "A": "\"interfere a pressão arterial\".",
+   "B": "\"interfere à pressão arterial\".",
+   "C": "\"interfere com que a pressão arterial\".",
+   "D": "\"interfere na pressão arterial\".",
+   "E": "\"interfere da pressão arterial\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Interferir pede a preposição \"em\": em + a = na.\n\n- **A:** Falta a **preposição**.\n- **B:** A preposição exigida é \"**em**\", e não \"a\".\n- **C:** A construção não existe na norma-padrão e deixa a frase incompleta.\n- **E:** O verbo não rege \"**de**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0014",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T8",
+  "enunciado": "No trecho \"quer proteger as pessoas **de que gosta**\", se o verbo \"gostar\" fosse substituído por \"confiar\", a forma correta seria",
+  "alternativas": {
+   "A": "\"as pessoas cujas confia\".",
+   "B": "\"as pessoas em que confia\".",
+   "C": "\"as pessoas de que confia\".",
+   "D": "\"as pessoas que confia\".",
+   "E": "\"as pessoas a que confia\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Quem confia, confia **em** alguém. Também se admite \"em quem confia\".\n\n- **A:** \"Cujo\" indica **posse** e liga dois substantivos.\n- **C:** \"Confiar\" não rege \"**de**\".\n- **D:** Falta a **preposição** \"em\".\n- **E:** Com esse sentido, o verbo não rege \"**a**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0015",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T9",
+  "enunciado": "Em \"Cada um **lembrou-se da** pressa\", se o verbo fosse usado sem o pronome, a construção adequada à norma-padrão seria",
+  "alternativas": {
+   "A": "\"Cada um lembrou à pressa\".",
+   "B": "\"Cada um lembrou-se a pressa\".",
+   "C": "\"Cada um lembrou a pressa\".",
+   "D": "\"Cada um lembrou da pressa\".",
+   "E": "\"Cada um lembrou na pressa\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sem o pronome, \"lembrar\" é transitivo **direto**.\n\n- **A:** Não há **preposição** \"a\" nesse sentido.\n- **B:** Com o pronome, falta a preposição \"**de**\".\n- **D:** A preposição só cabe com o verbo **pronominal**: lembrar-se de.\n- **E:** O sentido passaria a ser o de **modo** ou circunstância.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0016",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T10",
+  "enunciado": "Assinale a alternativa em que a troca do verbo no trecho \"ajudam o vento a circular\" mantém a regência correta.",
+  "alternativas": {
+   "A": "permitem ao vento circular",
+   "B": "obrigam ao vento circular",
+   "C": "impedem ao vento de circular",
+   "D": "permitem no vento circular",
+   "E": "contribuem o vento circular"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Permite-se algo **a** alguém: \"ao vento\".\n\n- **B:** Obriga-se **alguém a** algo: \"obrigam o vento a circular\".\n- **C:** Impede-se **alguém de** algo: \"impedem o vento de circular\".\n- **D:** \"Permitir\" não rege \"**em**\".\n- **E:** \"Contribuir\" pede \"**para**\": \"contribuem para o vento circular\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0017",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T11",
+  "enunciado": "Em \"avisar com latidos **que encontrou alguém**\", se o verbo fosse seguido de quem recebe o aviso, a construção correta seria",
+  "alternativas": {
+   "A": "avisar à equipe de que encontrou alguém.",
+   "B": "avisar a equipe em que encontrou alguém.",
+   "C": "avisar com a equipe que encontrou alguém.",
+   "D": "avisar na equipe de que encontrou alguém.",
+   "E": "avisar a equipe de que encontrou alguém."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Avisa-se **alguém de** algo ou **algo a** alguém.\n\n- **A:** Haveria **dois** objetos indiretos.\n- **B:** \"Avisar\" não rege \"**em**\".\n- **C:** \"Com a equipe\" indicaria **companhia**.\n- **D:** A pessoa avisada é objeto direto: \"avisar **a** equipe\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0018",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T12",
+  "enunciado": "Em \"servem **a** muito mais pessoas\", a preposição foi exigida pelo verbo. Assinale a alternativa em que a reescrita com outro verbo está correta.",
+  "alternativas": {
+   "A": "agradam em muito mais pessoas",
+   "B": "convêm muito mais pessoas",
+   "C": "atendem com muito mais pessoas",
+   "D": "beneficiam muito mais pessoas",
+   "E": "beneficiam a muito mais pessoas"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Beneficiar\" é transitivo **direto**.\n\n- **A:** No sentido de satisfazer, pede \"**a**\".\n- **B:** \"Convir\" pede \"**a**\": \"convêm a muito mais pessoas\".\n- **C:** \"Atender\" admite objeto direto ou \"**a**\", e não \"com\".\n- **E:** Sobra a **preposição**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0019",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T13",
+  "enunciado": "Em \"Em profissões **cuja** rotina inclui plantões\", o pronome destacado estabelece relação de posse. Assinale a alternativa em que \"cujo\" (ou flexão) foi empregado corretamente.",
+  "alternativas": {
+   "A": "Conheço o médico cujo trabalhou no plantão.",
+   "B": "Conheço o médico em cuja opinião confio.",
+   "C": "Conheço o médico cuja opinião confio.",
+   "D": "Conheço o médico cujo a opinião respeito.",
+   "E": "Conheço a médica cuja os pacientes elogiam."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Confio **na opinião** do médico: a preposição \"em\" vem antes do relativo.\n\n- **A:** \"Cujo\" liga dois **substantivos**; aqui cabe \"que\".\n- **C:** Falta a **preposição** \"em\".\n- **D:** Não se usa **artigo** depois de \"cujo\", e falta a concordância: \"cuja opinião\".\n- **E:** O relativo concorda com o termo **seguinte**: \"cujos pacientes\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0020",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T14",
+  "enunciado": "Assinale a alternativa em que a regência está de acordo com a norma-padrão.",
+  "alternativas": {
+   "A": "Ele obedecia o mesmo trajeto todos os dias.",
+   "B": "A senhora respondeu a carta com um sorriso.",
+   "C": "Ele preferia as cartas aos telefonemas.",
+   "D": "Ele preferia mais as cartas do que os telefonemas.",
+   "E": "O carteiro assistia, comovido, a cena."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Prefere-se algo **a** algo.\n\n- **A:** \"Obedecer\" pede \"**a**\": \"ao mesmo trajeto\".\n- **B:** Responder algo dirigido a quem escreveu pede \"**a**\": \"respondeu à carta\".\n- **D:** \"Preferir\" não aceita \"**mais**\" nem \"**do que**\".\n- **E:** No sentido de ver, \"assistir\" pede \"**a**\": \"à cena\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0021",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T15",
+  "enunciado": "Em \"As encomendas, que antes **dependiam da** feira de sábado\", se o verbo fosse \"vinculavam-se\", a continuação correta seria",
+  "alternativas": {
+   "A": "\"vinculavam-se pela feira de sábado\".",
+   "B": "\"vinculavam-se na feira de sábado\".",
+   "C": "\"vinculavam-se a feira de sábado\".",
+   "D": "\"vinculavam-se da feira de sábado\".",
+   "E": "\"vinculavam-se à feira de sábado\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Vincular-se **a** + a feira.\n\n- **A:** Muda a **relação** entre os termos.\n- **B:** O verbo não rege \"**em**\" nesse sentido.\n- **C:** Falta o **acento grave**.\n- **D:** O verbo não rege \"**de**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-14-0022",
+  "topico": "PEPT-14",
+  "grupo": "PEPT-T16",
+  "enunciado": "Em \"acusar quem tem sede **de beber demais**\", o verbo \"acusar\" foi empregado com",
+  "alternativas": {
+   "A": "objeto direto de pessoa e indireto de coisa.",
+   "B": "dois objetos diretos.",
+   "C": "objeto direto e predicativo do sujeito.",
+   "D": "objeto indireto de pessoa e objeto direto de coisa.",
+   "E": "apenas objeto indireto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Acusar **alguém de** algo.\n\n- **B:** \"De beber demais\" tem **preposição**.\n- **C:** Não há **característica** do sujeito.\n- **D:** Está **invertido**.\n- **E:** Falta contar \"**quem tem sede**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "PEPT-08-0013",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T7",
+  "enunciado": "No trecho \"São medidas simples, **às quais** se soma uma ainda mais barata\", o acento grave se justifica porque",
+  "alternativas": {
+   "A": "a expressão é locução adverbial feminina, como \"às pressas\".",
+   "B": "o termo anterior, \"simples\", exige complemento com preposição.",
+   "C": "toda ocorrência de \"as quais\" deve receber o acento.",
+   "D": "o verbo \"somar-se\" rege \"a\", que se une a \"as quais\".",
+   "E": "o pronome inicia oração e vem depois de vírgula."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Soma-se algo **a** outra coisa. O antecedente feminino plural é \"medidas\".\n\n- **A:** É **pronome relativo** precedido de preposição.\n- **B:** Quem exige a preposição é o **verbo**.\n- **C:** Só recebe quando há **preposição**: \"as medidas, as quais aprovo\".\n- **E:** Nem a posição nem a vírgula determinam a crase.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0014",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T8",
+  "enunciado": "Em \"O que funciona é devolver **à pressa** um pouco de demora\", a troca de \"pressa\" por outra palavra mantém o acento grave em",
+  "alternativas": {
+   "A": "devolver à rotina um pouco de demora.",
+   "B": "devolver à uma conversa um pouco de demora.",
+   "C": "devolver à nossos dias um pouco de demora.",
+   "D": "devolver à cada leitor um pouco de demora.",
+   "E": "devolver à ritmo da vida um pouco de demora."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Rotina\" é feminino e admite artigo: a + a = à.\n\n- **B:** Não há crase antes do artigo **indefinido** \"uma\".\n- **C:** \"Dias\" é **masculino plural**: \"aos nossos dias\" ou \"a nossos dias\".\n- **D:** Não há crase antes de \"**cada**\".\n- **E:** \"Ritmo\" é **masculino**: \"ao ritmo\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0015",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T9",
+  "enunciado": "Em \"uma senhora de vestido azul contava **à vizinha** o resultado dos exames\", o acento grave ocorre porque",
+  "alternativas": {
+   "A": "a expressão indica o lugar em que a senhora estava.",
+   "B": "quem conta conta algo \"a\" alguém, e \"vizinha\" admite artigo.",
+   "C": "\"contar\" é verbo no pretérito imperfeito.",
+   "D": "a palavra está no singular.",
+   "E": "\"vizinha\" é nome de pessoa e, por essa razão, exige o acento."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Contava o resultado **a** alguém: a + a vizinha.\n\n- **A:** Indica o **destinatário** da conversa.\n- **C:** O tempo verbal **não** interfere.\n- **D:** O número não **determina** a crase.\n- **E:** Não é nome próprio, nem existe essa **regra**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0016",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T10",
+  "enunciado": "Preencha as lacunas e assinale a alternativa correta.\n\n\"O concreto resiste _____ chuva, mas não _____ passagem do tempo; por isso, cabe _____ cada prefeitura prever a manutenção.\"",
+  "alternativas": {
+   "A": "à / à / à",
+   "B": "à / a / à",
+   "C": "a / à / a",
+   "D": "a / a / à",
+   "E": "à / à / a"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Resistir\" rege \"a\" + \"a chuva\" e \"a passagem\"; antes de \"cada\" não há crase.\n\n- **A:** Não há crase antes de \"**cada**\".\n- **B:** \"Resiste\" está subentendido: \"não **à** passagem\".\n- **C:** \"Resistir **à** chuva\" também exige o acento.\n- **D:** Falta a crase nas duas primeiras, e **sobra** antes de \"cada\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0017",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T11",
+  "enunciado": "O trecho \"exige **do condutor** dedicação diária\" foi reescrito. Assinale a alternativa em que a presença ou a ausência da crase está correta.",
+  "alternativas": {
+   "A": "A formação sujeita o condutor as exigências diárias.",
+   "B": "A formação impõe à ele dedicação diária.",
+   "C": "A formação impõe à condutora dedicação diária.",
+   "D": "A formação obriga o condutor à dedicar-se todos os dias.",
+   "E": "A formação impõe à cada condutor dedicação diária."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Impõe-se algo **a** alguém: a + a condutora.\n\n- **A:** Sujeita **a** + **as** exigências: \"às exigências\".\n- **B:** Não há crase antes de \"**ele**\".\n- **D:** Não há crase antes de **verbo**.\n- **E:** Não há crase antes de \"**cada**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0018",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T12",
+  "enunciado": "Preencha as lacunas e assinale a alternativa correta.\n\n\"A calçada dá acesso _____ escola, mas obriga os idosos _____ descer para a rua. Isso ocorre _____ poucos metros da prefeitura.\"",
+  "alternativas": {
+   "A": "à / à / à",
+   "B": "à / a / há",
+   "C": "à / a / a",
+   "D": "a / à / a",
+   "E": "a / a / à"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Acesso **a + a** escola; sem crase antes de verbo e antes de \"poucos\".\n\n- **A:** Não há crase antes de **verbo** nem de palavra **masculina**.\n- **B:** \"Há\" indicaria **tempo** ou existência; aqui, é distância.\n- **D:** \"Acesso\" exige a preposição, e \"escola\" tem **artigo**.\n- **E:** Falta a crase na primeira e **sobra** na terceira.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0019",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T13",
+  "enunciado": "Assinale a alternativa em que o emprego do acento grave está correto.",
+  "alternativas": {
+   "A": "O médico recomendou descanso à partir das dez horas.",
+   "B": "O cansaço leva à queda da atenção.",
+   "C": "O estudante passou a noite à revisar a matéria.",
+   "D": "O sono é essencial à todos os profissionais.",
+   "E": "Ele dormiu de segunda à quinta-feira sem interrupção."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Leva **a** + **a** queda.\n\n- **A:** \"**A partir de**\" não leva crase.\n- **C:** Não há crase antes de **verbo**.\n- **D:** Não há crase antes de palavra **masculina**.\n- **E:** Em \"de... a\", sem artigo no primeiro termo, **não** há crase.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0020",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T14",
+  "enunciado": "Em \"Escreveu **à noite**\", o acento grave se justifica pela mesma razão que em:",
+  "alternativas": {
+   "A": "Saiu às pressas.",
+   "B": "Entregou o envelope à senhora.",
+   "C": "Referiu-se àquela carta.",
+   "D": "Dirigiu-se à campainha.",
+   "E": "Era fiel à profissão."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** As duas são **locuções adverbiais** femininas.\n\n- **B:** Vem da **regência** de \"entregar\".\n- **C:** Vem da fusão de \"a\" com o pronome \"**aquela**\".\n- **D:** A crase vem da **regência** de \"dirigir-se\".\n- **E:** Vem da **regência** do adjetivo \"fiel\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0021",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T15",
+  "enunciado": "Em \"vergonha de chegar **à escola** com barro na unha\", a troca de \"escola\" mantém a crase obrigatória em:",
+  "alternativas": {
+   "A": "chegar à pé com barro na unha",
+   "B": "chegar à qualquer lugar com barro na unha",
+   "C": "chegar à Olinda com barro na unha",
+   "D": "chegar à feira com barro na unha",
+   "E": "chegar à um curso com barro na unha"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Feira\" admite artigo: a + a feira.\n\n- **A:** \"Pé\" é **masculino**.\n- **B:** Não há crase antes de \"**qualquer**\".\n- **C:** \"Olinda\" **não** admite artigo: venho de Olinda.\n- **E:** \"Um curso\" é **masculino** e traz artigo indefinido.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-08-0022",
+  "topico": "PEPT-08",
+  "grupo": "PEPT-T16",
+  "enunciado": "O trecho \"ao cidadão cabe a bronca; **aos responsáveis pela rede**, o silêncio\" foi reescrito no feminino. Assinale a alternativa correta quanto à crase.",
+  "alternativas": {
+   "A": "à população cabe a bronca; as empresas, o silêncio.",
+   "B": "à população cabe à bronca; às empresas, o silêncio.",
+   "C": "a população cabe a bronca; às empresas, o silêncio.",
+   "D": "à população cabe a bronca; às empresas, à silêncio.",
+   "E": "à população cabe a bronca; às empresas, o silêncio."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cabe **a** + **a** população; **a** + **as** empresas.\n\n- **A:** Falta a crase antes de \"**empresas**\".\n- **B:** \"A bronca\" é **sujeito**: não leva crase.\n- **C:** Falta a crase antes de \"**população**\".\n- **D:** \"Silêncio\" é **masculino**, e o termo é sujeito.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

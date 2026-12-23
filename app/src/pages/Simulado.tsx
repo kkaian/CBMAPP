@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { Alternativas } from '../components/Alternativas'
 import { Rico } from '../components/Rico'
+import { TextoBase } from '../components/TextoBase'
 import { Barra, Botao, Card, Carregando, Pill } from '../components/ui'
 import { carregarMateria, materiaDoTopico, questoesPorId } from '../lib/conteudo'
 import { db } from '../lib/db'
@@ -177,7 +178,7 @@ function Prova({ inicial, questoes, grupos, onEntregue }: {
       </div>
 
       {grupo && (
-        <Card className={`text-[14px] text-suave ${novoTexto ? '' : 'opacity-80'}`}><Rico texto={grupo.texto} /></Card>
+        <TextoBase key={q.id} texto={grupo.texto} enunciado={q.enunciado} primeira={!!novoTexto} />
       )}
       <Card className="text-[16px] leading-relaxed">
         <div className="text-suave text-xs mb-1">Item {sim.atual + 1}</div>

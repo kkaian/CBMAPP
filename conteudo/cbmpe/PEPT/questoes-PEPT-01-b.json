@@ -1,0 +1,202 @@
+[
+ {
+  "id": "PEPT-01-0013",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T7",
+  "enunciado": "De acordo com o texto, é correto afirmar que",
+  "alternativas": {
+   "A": "o silêncio sempre foi considerado um direito, embora pouco respeitado.",
+   "B": "a liberação de hormônios do estresse só acontece quando a pessoa percebe o ruído.",
+   "C": "as crianças expostas a ruído constante deixam de aprender a ler.",
+   "D": "a troca do asfalto é a medida mais barata entre as que o texto cita.",
+   "E": "o corpo reage ao barulho mesmo quando a pessoa julga ter se habituado a ele."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O texto opõe ouvido e corpo: \"o ouvido até pode se acostumar, mas o corpo não\". Mesmo dormindo, há liberação de hormônios.\n\n- **A:** Ele \"já foi visto como falta de progresso\" e só agora \"começa a ser tratado\" como direito.\n- **B:** O texto diz o contrário: ocorre \"embora não perceba\".\n- **C:** Exagera: elas \"demoram mais a aprender\".\n- **D:** A mais barata é a **educação**.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0014",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T8",
+  "enunciado": "Ao longo do texto, o autor sustenta que",
+  "alternativas": {
+   "A": "a escola deve assumir sozinha a tarefa de ensinar a checar informações.",
+   "B": "a tecnologia criou o boato e, por essa razão, deve ser a principal responsabilizada.",
+   "C": "a divulgação de boatos nasce mais da pressa e do medo do que da intenção de prejudicar.",
+   "D": "a dúvida permanente em relação a qualquer notícia protege o leitor.",
+   "E": "a exposição pública de quem se enganou é um meio eficaz de educar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Compartilhar \"raramente é um gesto de maldade\", e acreditamos depressa \"naquilo que confirma os nossos medos\".\n\n- **A:** A ressalva é clara: \"desde que não a cumpra sozinha\".\n- **B:** Ele nega: \"Não é. O boato existe desde que existe conversa\".\n- **D:** \"Quem duvida de tudo também deixa de se informar.\"\n- **E:** Para o autor, a humilhação \"não ensina; afasta\".",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0015",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T9",
+  "enunciado": "A afirmação \"Poderia ser menor, se as pessoas quisessem apenas pão\" antecipa a ideia de que",
+  "alternativas": {
+   "A": "os clientes compravam outros produtos, o que atrasava o atendimento.",
+   "B": "a fila era também um espaço de convivência entre os moradores.",
+   "C": "o pão da padaria era de baixa qualidade.",
+   "D": "a máquina de pedidos havia tornado a fila maior.",
+   "E": "seu Nonato aumentava a espera de propósito para vender mais."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O restante da crônica mostra conversas, notícias e curiosidade: a fila \"era conversa\".\n\n- **A:** O que as pessoas \"queriam\" além do pão era **conversar**.\n- **C:** Nada no texto indica isso; o cheiro do pão mobiliza todos.\n- **D:** A máquina só surge **no fim** e dispensa a espera.\n- **E:** O texto atribui a demora ao **forno**.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0016",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T10",
+  "enunciado": "De acordo com o texto, todas as alternativas apresentam fatores que contribuem para a ilha de calor ou a agravam, EXCETO:",
+  "alternativas": {
+   "A": "telhados pintados de cor clara.",
+   "B": "ruas cobertas de asfalto.",
+   "C": "uso prolongado de ar-condicionado.",
+   "D": "pequena quantidade de árvores.",
+   "E": "paredes de concreto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Eles **refletem** parte da luz solar: são solução.\n\n- **B:** O asfalto **absorve** e libera calor.\n- **C:** Os aparelhos \"lançam ar quente na rua\".\n- **D:** \"Onde elas faltam, o calor se instala.\"\n- **E:** \"Absorvem a energia do Sol\" e a devolvem à noite.",
+  "dificuldade": 1,
+  "tipo": "interpretacao",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0017",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T11",
+  "enunciado": "No contexto do treinamento descrito no texto, quando a cadela Brisa permanece em silêncio, a equipe entende que",
+  "alternativas": {
+   "A": "o condutor errou ao dar o comando.",
+   "B": "o exercício terminou com sucesso.",
+   "C": "uma pessoa foi encontrada com vida.",
+   "D": "ninguém foi localizado.",
+   "E": "o animal está cansado e precisa de descanso."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"O silêncio significa que é preciso recomeçar.\"\n\n- **A:** Não é o que o silêncio **indica**.\n- **B:** O sucesso é marcado pelo **latido** e pela bola.\n- **C:** Isso é avisado **com latidos**.\n- **E:** O texto não dá esse **significado** ao silêncio.",
+  "dificuldade": 1,
+  "tipo": "interpretacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0018",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T12",
+  "enunciado": "Segundo o autor, o argumento de que \"não há dinheiro para tudo\"",
+  "alternativas": {
+   "A": "justifica a transferência da calçada ao dono do terreno.",
+   "B": "prova que obras para pedestres custam mais que viadutos.",
+   "C": "demonstra que as avenidas também estão abandonadas.",
+   "D": "é verdadeiro em parte, mas esconde uma escolha.",
+   "E": "é falso, pois as prefeituras têm recursos ilimitados."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ele admite que \"os recursos são limitados\" e conclui: \"falta prioridade\".\n\n- **A:** O autor **critica** essa transferência.\n- **B:** Elas \"custam **menos** que um viaduto\".\n- **C:** Os buracos das avenidas são tapados \"com **urgência**\".\n- **E:** O autor **reconhece** o limite dos recursos.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0019",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T13",
+  "enunciado": "A comparação entre os dois estudantes, no segundo parágrafo, permite concluir que",
+  "alternativas": {
+   "A": "o estudante que não dorme obtém sempre as piores notas.",
+   "B": "quem estuda à noite aprende menos do que quem estuda de manhã.",
+   "C": "a quantidade de leitura não garante a retenção do conteúdo.",
+   "D": "revisar o conteúdo é inútil quando se dorme bem.",
+   "E": "o sono substitui o estudo na véspera da prova."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"O primeiro leu mais; o segundo guardou mais.\"\n\n- **A:** Exagera: ele \"**costuma** render menos\".\n- **B:** O texto compara dormir e **não dormir**, e não turnos.\n- **D:** O segundo estudante **revisou** e dormiu.\n- **E:** O sono **completa** o estudo; não o substitui.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0020",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T14",
+  "enunciado": "Ao assinar o próprio nome na carta, seu Arlindo",
+  "alternativas": {
+   "A": "oferece companhia a Dona Iracema sem enganá-la.",
+   "B": "tenta convencê-la de que a carta foi escrita pelo filho.",
+   "C": "cumpre uma norma do regulamento dos correios.",
+   "D": "demonstra não saber quem é o filho dela.",
+   "E": "comunica que se mudará para o Sul."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ele não assina o nome do filho \"pois isso seria mentir\". O gesto é honesto e afetuoso.\n\n- **B:** É justamente o que ele **evita**.\n- **C:** Ele fez algo que o regulamento \"**não previa**\".\n- **D:** O texto não indica isso; o motivo é **não mentir**.\n- **E:** Quem está no Sul é o **filho** dela.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0021",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T15",
+  "enunciado": "Ao mostrar uma boneca que \"sorria\" e outra que \"parecia zangada\", Mestra Zefa queria defender que",
+  "alternativas": {
+   "A": "os filhos deveriam aceitar o contrato.",
+   "B": "a produção diária estava abaixo do esperado.",
+   "C": "a neta precisava melhorar a qualidade das peças.",
+   "D": "os moldes deixariam as bonecas mais bonitas.",
+   "E": "cada peça artesanal vale por ser única."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Se ficarem iguais, não precisam mais de mim.\"\n\n- **A:** O gesto levou à **recusa** do contrato.\n- **B:** Não se trata de **quantidade**.\n- **C:** As bonecas foram feitas pela **própria** Zefa.\n- **D:** Ela é **contra** a produção com moldes.",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-01-0022",
+  "topico": "PEPT-01",
+  "grupo": "PEPT-T16",
+  "enunciado": "O autor afirma que fechar a torneira \"não resolverá a falta de água\" para",
+  "alternativas": {
+   "A": "elogiar o trabalho dos responsáveis pela rede.",
+   "B": "mostrar que o problema também depende da rede.",
+   "C": "negar que exista desperdício dentro das casas.",
+   "D": "defender que as famílias pobres gastam mais água.",
+   "E": "convencer o leitor de que economizar água é inútil."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Pequenos gestos \"não substituem [...] o investimento em tubulações\".\n\n- **A:** Ele critica o **silêncio** que os protege.\n- **C:** \"Nada disso **absolve** o desperdício doméstico.\"\n- **D:** Elas \"já **economizam**\", por falta de escolha.\n- **E:** Ele diz que é \"um **bom hábito**\" e pede: \"Cuidemos, pois, da torneira\".",
+  "dificuldade": 2,
+  "tipo": "interpretacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

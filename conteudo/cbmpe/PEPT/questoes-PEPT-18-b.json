@@ -1,0 +1,202 @@
+[
+ {
+  "id": "PEPT-18-0013",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T7",
+  "enunciado": "A expressão \"a gente\", na fala \"A gente se acostuma\", é",
+  "alternativas": {
+   "A": "arcaísmo, em desuso no português atual.",
+   "B": "erro de concordância, pois o verbo deveria estar no plural.",
+   "C": "marca de linguagem técnica, própria da área da saúde.",
+   "D": "marca de linguagem coloquial, usada no lugar de \"nós\".",
+   "E": "regionalismo, restrito às cidades do Nordeste."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É comum na fala; em registro formal, prefere-se \"nós nos acostumamos\".\n\n- **A:** É de uso **muito frequente** hoje.\n- **B:** Com \"a gente\", o verbo fica no **singular**.\n- **C:** Não é **jargão**.\n- **E:** É usada em **todo** o País.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0014",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T8",
+  "enunciado": "A mensagem \"REPASSE PARA TODOS\", escrita em letras maiúsculas, é exemplo de",
+  "alternativas": {
+   "A": "norma ortográfica que manda escrever pedidos em maiúsculas.",
+   "B": "variação regional, por ser usada só em Pernambuco.",
+   "C": "variação histórica, por usar forma antiga do verbo.",
+   "D": "jargão da área da saúde, restrito a médicos.",
+   "E": "recurso da escrita digital para dar tom de urgência."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Em mensagens, as maiúsculas costumam sugerir ênfase ou grito.\n\n- **A:** Não existe essa **regra**.\n- **B:** Não há marca de **região**.\n- **C:** \"Repasse\" é forma **atual**.\n- **D:** A frase usa palavras **comuns**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0015",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T9",
+  "enunciado": "O emprego de \"visse?\", na fala de seu Nonato, é exemplo de variação",
+  "alternativas": {
+   "A": "regional, pois é típica da fala pernambucana.",
+   "B": "histórica, pois é forma que caiu em desuso há séculos.",
+   "C": "técnica, pois pertence ao vocabulário dos padeiros.",
+   "D": "formal, pois segue a norma-padrão da língua escrita.",
+   "E": "estrangeira, pois foi trazida recentemente do inglês."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Equivale a \"ouviu?\", \"viu?\".\n\n- **B:** É **corrente** na fala atual.\n- **C:** Não é **jargão** profissional.\n- **D:** É marca de **oralidade**.\n- **E:** Vem do verbo português \"**ver**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0016",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T10",
+  "enunciado": "A expressão \"de quebra\", em \"de quebra, diminui os alagamentos\", confere ao trecho um tom",
+  "alternativas": {
+   "A": "arcaico, próprio de documentos antigos.",
+   "B": "informal, próximo do leitor comum.",
+   "C": "técnico, próprio de laudos de engenharia.",
+   "D": "jurídico, próprio de leis e contratos.",
+   "E": "ofensivo, próprio de discussões."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É expressão popular em texto de divulgação, recurso de **aproximação**.\n\n- **A:** É de uso **atual**.\n- **C:** Não é termo **especializado**.\n- **D:** Não pertence a esse **vocabulário**.\n- **E:** Não há **agressividade**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0017",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T11",
+  "enunciado": "Assinale a alternativa correta sobre os níveis de linguagem no texto.",
+  "alternativas": {
+   "A": "O texto inteiro é informal, com gírias e abreviações de internet.",
+   "B": "A fala do sargento contém erros de concordância, reproduzidos para ridicularizá-lo.",
+   "C": "A fala do sargento é simples, e o restante do texto fica próximo da norma-padrão.",
+   "D": "A fala do sargento usa jargão que o leitor comum não consegue entender.",
+   "E": "O uso de \"raça labrador\" e \"células olfativas\" mostra que o texto só se destina a cientistas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O contraste entre a voz do entrevistado e a do repórter é típico da reportagem.\n\n- **A:** Não há **gírias** nem abreviações.\n- **B:** \"Quem trabalha aqui sou eu\" está **correta**.\n- **D:** As palavras são **comuns**.\n- **E:** São termos acessíveis, em texto para o público **geral**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0018",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T12",
+  "enunciado": "O trecho \"a moto estacionada “**só por um minuto**”\" traz uma expressão entre aspas que",
+  "alternativas": {
+   "A": "reproduz, com ironia, a desculpa do motorista.",
+   "B": "mostra o tempo exato, medido pelo autor.",
+   "C": "registra um arcaísmo da língua.",
+   "D": "apresenta um termo técnico da engenharia de trânsito.",
+   "E": "indica uma palavra de língua estrangeira."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** As aspas trazem a voz do motorista, que o autor critica.\n\n- **B:** A graça está em ser uma **desculpa**, e não uma medida.\n- **C:** É expressão **atual**.\n- **D:** A expressão é da fala **cotidiana**.\n- **E:** Está em **português**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0019",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T13",
+  "enunciado": "A expressão \"vira a noite\", em \"o estudante que vira a noite antes da prova\", é",
+  "alternativas": {
+   "A": "termo técnico da medicina do sono.",
+   "B": "regionalismo restrito a Pernambuco.",
+   "C": "expressão literal, que indica mudança do dia para a noite.",
+   "D": "expressão coloquial que significa não dormir.",
+   "E": "construção incorreta, que deveria ser \"torna a noite\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Aproxima o texto do leitor sem comprometer a clareza.\n\n- **A:** Não é **jargão**.\n- **B:** É usada em **todo** o País.\n- **C:** O sentido é **figurado**.\n- **E:** É expressão **consagrada** pelo uso.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0020",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T14",
+  "enunciado": "As marcas de oralidade presentes na fala de Dona Iracema, como \"Tem\" e \"pra\",",
+  "alternativas": {
+   "A": "mostram que a personagem não sabe se comunicar com clareza.",
+   "B": "tornam a fala natural e adequada à situação de conversa.",
+   "C": "são descuidos do autor, que desconhece a norma-padrão.",
+   "D": "indicam que a história se passa em outro país.",
+   "E": "são exemplos de linguagem técnica dos correios."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Em diálogo literário, a informalidade é recurso de estilo.\n\n- **A:** A comunicação é **eficiente**; pensar o contrário é preconceito linguístico.\n- **C:** O restante do texto **segue** a norma.\n- **D:** Não há essa **indicação**.\n- **E:** Não são **jargão**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0021",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T15",
+  "enunciado": "Na fala \"Hoje, tenho vergonha **é de ter tido vergonha**\", o emprego do \"é\"",
+  "alternativas": {
+   "A": "é marca de linguagem jurídica.",
+   "B": "é forma antiga do português, já fora de uso.",
+   "C": "dá ênfase, em recurso comum da fala.",
+   "D": "mostra que Luana desconhece o significado da palavra \"vergonha\".",
+   "E": "é erro de concordância, que a reportagem deveria corrigir."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sem ele: \"tenho vergonha de ter tido vergonha\". O realce dá força à frase.\n\n- **A:** Não pertence a esse **vocabulário**.\n- **B:** É construção **viva** na fala atual.\n- **D:** Ela joga com a palavra de modo **consciente**.\n- **E:** Não há termo a **concordar**: é partícula de realce.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-18-0022",
+  "topico": "PEPT-18",
+  "grupo": "PEPT-T16",
+  "enunciado": "O texto dirige-se a leitores de jornal e segue a norma-padrão. Assinale a alternativa em que o trecho foi corretamente adaptado para uma conversa informal, sem mudança de sentido.",
+  "alternativas": {
+   "A": "\"gastam-se milhares de litros\" → despendem-se milhares de litros.",
+   "B": "\"a água que nunca chegou\" → a água que jamais adveio.",
+   "C": "\"quem mora neles já economiza\" → quem mora lá desperdiça à beça.",
+   "D": "\"Convém dizê-lo com clareza\" → Cumpre explicitá-lo com nitidez.",
+   "E": "\"Convém dizê-lo com clareza\" → É bom falar isso bem claro."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mantém a ideia em registro **informal**.\n\n- **A:** Ficou mais **formal**.\n- **B:** \"Advir\" é vocabulário **formal** e muda a ideia.\n- **C:** É informal, mas **inverte** o sentido.\n- **D:** Ficou ainda mais **formal**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "PEPT-04-0013",
+  "topico": "PEPT-04",
+  "grupo": "PEPT-T7",
+  "enunciado": "Em \"Mesmo dormindo, a pessoa libera hormônios ligados ao estresse, **embora** não perceba\", o termo destacado pode ser substituído, sem alteração de sentido e sem mudança na forma verbal, por",
+  "alternativas": {
+   "A": "à medida que.",
+   "B": "conquanto.",
+   "C": "porquanto.",
+   "D": "entretanto.",
+   "E": "contanto que."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Assim como \"embora\", introduz concessão e pede o subjuntivo (\"não perceba\").\n\n- **A:** Indica **proporção**.\n- **C:** Indica **causa** ou explicação.\n- **D:** É adversativo e pediria o indicativo (\"não percebe\").\n- **E:** Indica **condição**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0014",
+  "topico": "PEPT-04",
+  "grupo": "PEPT-T8",
+  "enunciado": "A expressão \"desde que\" aparece duas vezes no texto: em \"O boato existe **desde que** existe conversa\" e em \"A escola tem papel decisivo nessa tarefa, **desde que** não a cumpra sozinha\". Elas expressam, respectivamente,",
+  "alternativas": {
+   "A": "tempo e condição.",
+   "B": "condição e tempo.",
+   "C": "causa e concessão.",
+   "D": "condição nas duas ocorrências.",
+   "E": "tempo e finalidade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Com indicativo (\"existe\"), marca o início no tempo; com subjuntivo (\"cumpra\"), impõe uma condição.\n\n- **B:** Está **invertido**; o modo verbal ajuda a decidir.\n- **C:** Nenhuma das duas indica **motivo** ou **obstáculo**.\n- **D:** A primeira equivale a \"desde o tempo em que\".\n- **E:** A segunda não indica **objetivo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0015",
+  "topico": "PEPT-04",
+  "grupo": "PEPT-T9",
+  "enunciado": "Em \"Poderia ser menor, **se** as pessoas quisessem apenas pão\", a oração introduzida pelo termo destacado expressa",
+  "alternativas": {
+   "A": "proporção.",
+   "B": "conformidade.",
+   "C": "condição.",
+   "D": "concessão.",
+   "E": "finalidade."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Equivale a \"caso as pessoas quisessem apenas pão\".\n\n- **A:** Não há aumento ou diminuição **simultâneos**.\n- **B:** Não indica **acordo** com algo.\n- **D:** Não há **obstáculo** que deixa de impedir o fato.\n- **E:** Não indica **objetivo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0016",
+  "topico": "PEPT-04",
+  "grupo": "PEPT-T10",
+  "enunciado": "Assinale a alternativa em que a relação expressa pelo termo destacado está corretamente indicada.",
+  "alternativas": {
+   "A": "\"**além de** produzirem sombra, liberam vapor de água\" – comparação",
+   "B": "\"O consumo de energia também cresce, **já que** ventiladores [...] funcionam por mais tempo\" – condição",
+   "C": "\"**Por isso**, nas áreas muito construídas, a madrugada não refresca\" – oposição",
+   "D": "\"A sombra, **afinal**, também é um bem público\" – tempo",
+   "E": "\"**ainda que** os dois fiquem na mesma cidade\" – concessão"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Admite um fato que faria esperar o contrário: estar na mesma cidade não impede a diferença.\n\n- **A:** Indica **adição**.\n- **B:** Indica **causa**.\n- **C:** Indica **conclusão** ou consequência.\n- **D:** Introduz **conclusão** ou justificativa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0017",
+  "topico": "PEPT-04",
+  "grupo": "PEPT-T11",
+  "enunciado": "Em \"**Enquanto** o ser humano tem cerca de cinco milhões de células olfativas, um cão pode ter mais de duzentos milhões\", o termo destacado estabelece relação de",
+  "alternativas": {
+   "A": "causa, pois um número explica o outro.",
+   "B": "finalidade, pois se indica o objetivo da pesquisa.",
+   "C": "contraste entre duas informações.",
+   "D": "tempo, pois os dois fatos ocorrem no mesmo instante.",
+   "E": "condição, pois o segundo dado depende do primeiro."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Não indica simultaneidade: opõe o olfato humano ao do cão.\n\n- **A:** Um dado não **provoca** o outro.\n- **B:** Não há **objetivo**.\n- **D:** Não são **ações** simultâneas, mas características comparadas.\n- **E:** Não há **dependência**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0018",
+  "topico": "PEPT-04",
+  "grupo": "PEPT-T12",
+  "enunciado": "O trecho \"É verdade que os recursos são limitados, **mas** o argumento esconde uma escolha\" foi reescrito. A alternativa que mantém o sentido e a correção gramatical é:",
+  "alternativas": {
+   "A": "Caso os recursos sejam limitados, o argumento esconde uma escolha.",
+   "B": "Embora os recursos sejam limitados, o argumento esconde uma escolha.",
+   "C": "Embora os recursos são limitados, o argumento esconde uma escolha.",
+   "D": "Os recursos são limitados, embora o argumento esconda uma escolha.",
+   "E": "Porque os recursos são limitados, o argumento esconde uma escolha."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A concessão com \"embora\" e subjuntivo mantém o contraste e a ideia principal.\n\n- **A:** Cria uma **condição**.\n- **C:** \"Embora\" pede o **subjuntivo**: \"sejam\".\n- **D:** Inverte o **destaque**: a escolha vira ideia secundária.\n- **E:** Cria relação de **causa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0019",
+  "topico": "PEPT-04",
+  "grupo": "PEPT-T13",
+  "enunciado": "Sobre os elementos destacados, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Em \"melhoram a atenção, **desde que** não substituam a noite de descanso\", a expressão indica condição.\n\nII. Em \"toma decisões piores, **ainda que** se considere adaptado\", a expressão indica concessão.\n\nIII. Em \"**Enquanto** dormimos, os músculos se recuperam\", o termo indica consequência.",
+  "alternativas": {
+   "A": "Apenas II.",
+   "B": "Apenas III.",
+   "C": "Apenas I e III.",
+   "D": "Apenas I e II.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A **III** está errada: \"enquanto\" indica **tempo** simultâneo. As demais estão corretas: os dois casos trazem verbo no subjuntivo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0020",
+  "topico": "PEPT-04",
+  "grupo": "PEPT-T14",
+  "enunciado": "Em \"fechava a porta devagar, **para que** a esperança não se machucasse\", a oração introduzida pela expressão destacada indica",
+  "alternativas": {
+   "A": "finalidade.",
+   "B": "condição.",
+   "C": "proporção.",
+   "D": "concessão.",
+   "E": "comparação."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É o objetivo, em sentido poético, de fechar a porta devagar.\n\n- **B:** Não equivale a \"**caso**\".\n- **C:** Não há variação **simultânea**.\n- **D:** Não há **obstáculo** superado.\n- **E:** Não se comparam **elementos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0021",
+  "topico": "PEPT-04",
+  "grupo": "PEPT-T15",
+  "enunciado": "O trecho \"A proposta resolveria as contas, **mas** transformaria a artesã em operária do próprio talento\" apresenta duas ideias. O uso de \"mas\" faz com que",
+  "alternativas": {
+   "A": "a segunda ideia repita a primeira com outras palavras.",
+   "B": "as duas ideias se somem no mesmo sentido.",
+   "C": "a primeira ideia tenha mais peso e justifique a aceitação.",
+   "D": "a segunda ideia tenha mais peso e justifique a recusa.",
+   "E": "a segunda ideia seja causa da primeira."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A oração introduzida por \"mas\" traz a informação decisiva.\n\n- **A:** As ideias são **diferentes**.\n- **B:** Elas se **opõem**.\n- **C:** O peso está no que vem **depois** de \"mas\".\n- **E:** Não há relação de **causa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-04-0022",
+  "topico": "PEPT-04",
+  "grupo": "PEPT-T16",
+  "enunciado": "Em \"Cuidemos, **pois**, da torneira\", o termo destacado",
+  "alternativas": {
+   "A": "tem valor adversativo e equivale a \"porém\".",
+   "B": "tem valor explicativo, por aparecer depois do verbo e entre vírgulas.",
+   "C": "tem valor de tempo e equivale a \"depois\".",
+   "D": "tem valor de condição e equivale a \"caso\".",
+   "E": "tem valor conclusivo, por aparecer depois do verbo e entre vírgulas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Equivale a \"portanto\".\n\n- **A:** Não há **oposição**.\n- **B:** O \"pois\" **explicativo** vem antes do verbo: \"economize, pois a água falta\".\n- **C:** Não indica **tempo**.\n- **D:** Não há **condição**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

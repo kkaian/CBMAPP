@@ -1,0 +1,202 @@
+[
+ {
+  "id": "PEPT-07-0013",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T7",
+  "enunciado": "Assinale a alternativa correta sobre a classe do termo destacado.",
+  "alternativas": {
+   "A": "Em \"sons **altos**\", o termo é um advérbio, pois indica a intensidade do ruído.",
+   "B": "Em \"o primeiro ônibus **freia**\", o termo é um substantivo, derivado do nome \"freio\".",
+   "C": "Em \"não custam **nada**\", o termo é um advérbio de negação.",
+   "D": "Em \"o ouvido **até** pode se acostumar\", o termo indica inclusão, como \"inclusive\".",
+   "E": "Em \"**Depois** vêm as motos\", o termo é uma preposição que indica lugar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Não indica limite; reforça a concessão feita à fala de Dona Celeste.\n\n- **A:** Concorda com \"sons\": é **adjetivo**.\n- **B:** É **verbo** (frear), no presente.\n- **C:** É **pronome indefinido**, objeto direto de \"custam\".\n- **E:** É **advérbio de tempo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0014",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T8",
+  "enunciado": "Em \"um remédio comum **teria sido** retirado das farmácias\", o emprego do futuro do pretérito contribui para",
+  "alternativas": {
+   "A": "indicar que o fato ocorrerá em breve, com certeza.",
+   "B": "mostrar que o fato se repetia com frequência no passado.",
+   "C": "expressar uma ordem dirigida às farmácias.",
+   "D": "situar o fato antes de outro também passado e já concluído.",
+   "E": "apresentar a informação como não confirmada pelo autor."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É o uso típico para atribuir a notícia a terceiros, sem garantir que seja verdadeira.\n\n- **A:** Para isso, usaria o **futuro do presente**.\n- **B:** Seria o **pretérito imperfeito**.\n- **C:** Seria o **imperativo**.\n- **D:** Seria o **pretérito mais-que-perfeito**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0015",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T9",
+  "enunciado": "Em \"repetia baixinho o que a mãe **encomendara**\", a forma verbal destacada pode ser substituída, sem prejuízo do sentido, por",
+  "alternativas": {
+   "A": "\"encomendava\".",
+   "B": "\"encomendaria\".",
+   "C": "\"tinha encomendado\".",
+   "D": "\"tenha encomendado\".",
+   "E": "\"terá encomendado\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É o pretérito mais-que-perfeito: a encomenda é anterior à repetição do menino.\n\n- **A:** O imperfeito não marca a **anterioridade**.\n- **B:** O futuro do pretérito indicaria **hipótese** ou fato posterior.\n- **D:** É **subjuntivo**: indicaria incerteza.\n- **E:** Indicaria fato **futuro** concluído ou suposição.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0016",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T10",
+  "enunciado": "Em \"**Estes**, por sua vez, lançam ar quente na rua\", o pronome demonstrativo foi usado para",
+  "alternativas": {
+   "A": "anunciar uma informação nova, que só aparecerá no parágrafo seguinte.",
+   "B": "retomar o mais próximo entre dois: os aparelhos de ar-condicionado.",
+   "C": "substituir a expressão \"idosos e crianças\", do início do parágrafo.",
+   "D": "indicar algo que está perto de quem fala, no espaço.",
+   "E": "retomar o elemento mais distante entre dois citados: os ventiladores."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Em \"ventiladores e aparelhos de ar-condicionado\", \"estes\" aponta para o **último**.\n\n- **A:** O referente já foi **citado**.\n- **C:** Não são eles que \"lançam ar **quente**\".\n- **D:** A referência é ao **texto**, e não ao espaço físico.\n- **E:** Para o mais distante, usa-se \"**aqueles**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0017",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T11",
+  "enunciado": "Em \"não há heroísmo **algum** nisso\", o pronome indefinido, por estar depois do substantivo, tem valor",
+  "alternativas": {
+   "A": "negativo, equivalente a \"nenhum\".",
+   "B": "afirmativo, equivalente a \"certo\".",
+   "C": "interrogativo, equivalente a \"qual\".",
+   "D": "de intensidade, equivalente a \"muito\".",
+   "E": "possessivo, equivalente a \"seu\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Heroísmo algum\" = \"nenhum heroísmo\".\n\n- **B:** Antes do nome, \"algum\" é **afirmativo**; depois, é negativo.\n- **C:** Não há **pergunta**.\n- **D:** Não indica **grau**.\n- **E:** Não indica **posse**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0018",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T12",
+  "enunciado": "Em relação às palavras destacadas, informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Em \"a prefeitura **os** tapa com urgência\", o termo é pronome oblíquo e retoma \"buracos\".\n\n( ) Em \"Basta observar uma calçada **qualquer**\", o termo é pronome indefinido.\n\n( ) Em \"ir **sozinha** à escola\", o termo é advérbio e, por isso, não varia.",
+  "alternativas": {
+   "A": "V – V – F.",
+   "B": "V – F – V.",
+   "C": "F – V – F.",
+   "D": "F – F – V.",
+   "E": "V – V – V."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A terceira é falsa: \"sozinha\" é **adjetivo** e concorda com \"uma criança\". Se o sujeito fosse \"as crianças\", teríamos \"sozinhas\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0019",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T13",
+  "enunciado": "Em \"a pessoa com sono é **a última** a perceber que está com sono\", a expressão destacada mostra que \"última\" é",
+  "alternativas": {
+   "A": "preposição, que liga \"pessoa\" a \"perceber\".",
+   "B": "verbo no infinitivo, com sujeito \"sono\".",
+   "C": "conjunção, que une duas orações.",
+   "D": "palavra substantivada, com \"pessoa\" subentendida.",
+   "E": "advérbio de tempo, com o mesmo sentido de \"por fim\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"É a última [pessoa] a perceber\": o artigo confere valor de nome ao termo.\n\n- **A:** Quem liga é o \"**a**\" seguinte.\n- **B:** Não expressa **ação**.\n- **C:** Não tem função de **ligação**.\n- **E:** Advérbio não aceita **artigo** nem flexão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0020",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T14",
+  "enunciado": "Em \"O filho dela, que **fora** trabalhar no Sul, **telefonava** de vez em quando\", os tempos verbais indicam, respectivamente,",
+  "alternativas": {
+   "A": "fato habitual no passado e fato anterior a outro fato passado.",
+   "B": "fato futuro e fato presente.",
+   "C": "ordem e pedido.",
+   "D": "hipótese e certeza sobre o futuro.",
+   "E": "fato anterior a outro fato passado e fato habitual no passado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Fora\" (= tinha ido): mais-que-perfeito. \"Telefonava\": imperfeito, com ideia de repetição.\n\n- **A:** Está **invertido**.\n- **B:** Os dois verbos estão no **passado**.\n- **C:** Não há **imperativo**.\n- **D:** Não há ideia de **futuro**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0021",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T15",
+  "enunciado": "Em \"**Ninguém** escreveu a receita\" e \"**Nem todos** serão artesãos\", os termos destacados indicam, respectivamente,",
+  "alternativas": {
+   "A": "ausência total de pessoas nos dois casos.",
+   "B": "dúvida e certeza sobre a quantidade.",
+   "C": "ausência total de pessoas e parte de um grupo.",
+   "D": "parte de um grupo e ausência total de pessoas.",
+   "E": "totalidade do grupo nos dois casos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Nem todos\" admite que alguns serão artesãos.\n\n- **A:** \"Nem todos\" **não** é o mesmo que \"nenhum\".\n- **B:** Não há ideia de **dúvida**.\n- **D:** Está **invertido**.\n- **E:** Os dois trazem **negação**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-07-0022",
+  "topico": "PEPT-07",
+  "grupo": "PEPT-T16",
+  "enunciado": "Em \"No Brasil, **mais de um terço** da água tratada se perde\", a expressão destacada contém",
+  "alternativas": {
+   "A": "numeral multiplicativo.",
+   "B": "numeral fracionário.",
+   "C": "numeral ordinal.",
+   "D": "numeral coletivo.",
+   "E": "artigo indefinido seguido de adjetivo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Um terço\" indica uma parte de três.\n\n- **A:** Multiplicativo indica **aumento**: triplo.\n- **C:** Ordinal indica **posição**: terceiro.\n- **D:** Coletivo indica **conjunto**: dúzia.\n- **E:** \"Terço\" não é **adjetivo**: nomeia uma fração.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

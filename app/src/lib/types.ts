@@ -63,7 +63,7 @@ export interface Edital {
 export interface IndiceConteudo {
   versao: string
   edital: Edital
-  resumo: Record<string, { itens: number; revisar: number }>
+  resumo: Record<string, { itens: number; revisar: number; dif?: number[] }> // dif: questões fáceis, médias e difíceis
   temConteudo: Record<string, boolean>
 }
 

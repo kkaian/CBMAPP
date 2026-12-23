@@ -1,0 +1,202 @@
+[
+ {
+  "id": "PEPT-03-0013",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T7",
+  "enunciado": "Em \"É o único dia em que a cidade **cochicha**\", a figura de linguagem construída com o termo destacado é",
+  "alternativas": {
+   "A": "a personificação, já que se atribui à cidade uma ação humana.",
+   "B": "o eufemismo, já que se suaviza uma informação desagradável.",
+   "C": "a hipérbole, já que se exagera a altura do som aos domingos.",
+   "D": "a ironia, já que se afirma o contrário do que se pensa.",
+   "E": "a comparação, já que se aproximam cidade e pessoa por um conectivo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cochichar é próprio de pessoas. A imagem retoma o título, em que a cidade \"não se cala\".\n\n- **B:** O silêncio, no texto, é algo **desejado**.\n- **C:** Cochichar sugere som **baixo**, sem exagero.\n- **D:** O autor diz mesmo que a cidade fica mais silenciosa.\n- **E:** Não há conectivo comparativo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0014",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T8",
+  "enunciado": "Em \"antes, a mentira andava a pé; hoje, ela viaja de avião, e a verdade continua esperando na fila do embarque\", o autor recorre, sobretudo, a",
+  "alternativas": {
+   "A": "ironia e gradação, ao dizer o contrário do que pensa em ordem crescente.",
+   "B": "personificação e antítese, ao dar ações humanas a ideias opostas.",
+   "C": "metonímia e catacrese, ao trocar a parte pelo todo.",
+   "D": "pleonasmo e hipérbole, ao repetir a mesma ideia com exagero.",
+   "E": "eufemismo e onomatopeia, ao suavizar a crítica e imitar sons."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Mentira e verdade (opostas) andam, viajam e esperam.\n\n- **A:** A afirmação é **sincera**, e não irônica.\n- **C:** Não há essa troca.\n- **D:** Não há **redundância**.\n- **E:** Não há suavização nem **imitação de sons**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0015",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T9",
+  "enunciado": "Assinale a alternativa que classifica corretamente a figura de linguagem do trecho.",
+  "alternativas": {
+   "A": "\"orgulhoso como quem entrega uma carta ao rei\" – metonímia",
+   "B": "\"Tinha medo de que a frase caísse no caminho\" – onomatopeia",
+   "C": "\"seis pães e um leite, seis pães e um leite\" – eufemismo",
+   "D": "\"O forno tá com preguiça\" – personificação",
+   "E": "\"O cheiro atravessou a porta\" – antítese"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Preguiça é característica de seres vivos, atribuída ao forno.\n\n- **A:** Há **comparação**, marcada por \"como\".\n- **B:** A frase \"cair\" é **metáfora** de esquecer; não há imitação de som.\n- **C:** Há **repetição**, que imita a fala do menino.\n- **E:** Não há ideias **opostas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0016",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T10",
+  "enunciado": "Em \"o calor se instala **como um hóspede que não sabe a hora de ir embora**\", há",
+  "alternativas": {
+   "A": "metáfora, pois a aproximação é feita sem conectivo.",
+   "B": "ironia, pois o autor elogia o calor para criticá-lo.",
+   "C": "hipérbole, pois se exagera a quantidade de hóspedes.",
+   "D": "sinestesia, pois se misturam sensações de sentidos diferentes.",
+   "E": "comparação, pois \"como\" aproxima calor e hóspede."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O \"como\" explícito diferencia a comparação da metáfora.\n\n- **A:** O conectivo \"**como**\" está presente.\n- **B:** Não há **elogio**.\n- **C:** Não há **exagero** de quantidade.\n- **D:** Não há mistura de **sentidos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0017",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T11",
+  "enunciado": "Na frase \"aquele brinquedo vale mais que uma medalha\", o termo \"medalha\" representa",
+  "alternativas": {
+   "A": "por eufemismo, uma punição dada ao militar.",
+   "B": "por catacrese, uma peça sem nome próprio.",
+   "C": "por metonímia, o reconhecimento por um ato de valor.",
+   "D": "por hipérbole, um prêmio em dinheiro de alto valor.",
+   "E": "por antítese, o oposto de um brinquedo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O objeto (medalha) está no lugar daquilo que simboliza (a honra).\n\n- **A:** Não há punição a **suavizar**.\n- **B:** Catacrese usa um termo por **falta** de outro (\"pé da mesa\").\n- **D:** Medalha não representa **dinheiro** aqui.\n- **E:** A frase **compara** o valor dos dois; não cria oposição de ideias.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0018",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T12",
+  "enunciado": "Em \"Para um cadeirante, uma mãe com carrinho ou um idoso, **são muros**\", o autor emprega",
+  "alternativas": {
+   "A": "metáfora, para mostrar que os obstáculos impedem a passagem.",
+   "B": "sentido literal, para informar que há muros nas calçadas.",
+   "C": "eufemismo, para tornar mais leve o problema de quem caminha.",
+   "D": "pleonasmo, para repetir a ideia de calçada.",
+   "E": "onomatopeia, para imitar o som da rua."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Degraus e postes são chamados de \"muros\" sem conectivo comparativo.\n\n- **B:** Os obstáculos citados são degrau, árvore, poste e moto: o sentido é **figurado**.\n- **C:** O efeito é o contrário: **intensifica** o problema.\n- **D:** Não há **repetição** de sentido.\n- **E:** Não há imitação de **som**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0019",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T13",
+  "enunciado": "Em \"Arruma a casa\", referindo-se ao cérebro durante o sono, ocorre",
+  "alternativas": {
+   "A": "eufemismo, que suaviza um problema grave.",
+   "B": "sentido literal, que descreve uma tarefa doméstica.",
+   "C": "hipérbole, que exagera o tamanho do cérebro.",
+   "D": "metáfora, que traduz a organização das lembranças.",
+   "E": "antítese, que opõe casa e rua."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A explicação vem em seguida: as experiências são revistas e transferidas.\n\n- **A:** Não há nada **desagradável** a suavizar.\n- **B:** O cérebro não limpa cômodos: o sentido é **figurado**.\n- **C:** Não há referência a **tamanho**.\n- **E:** Só um dos termos **aparece**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0020",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T14",
+  "enunciado": "Na frase \"Nos últimos anos, **a bolsa emagreceu**\", o autor indica, de modo figurado, que",
+  "alternativas": {
+   "A": "o carteiro perdeu peso com as caminhadas.",
+   "B": "os correios trocaram a bolsa por outra menor.",
+   "C": "a bolsa se desgastou e rasgou com o tempo.",
+   "D": "as cartas passaram a pesar mais do que antes.",
+   "E": "a quantidade de cartas entregues diminuiu."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A explicação vem a seguir: \"Sumiram os cartões de Natal, os postais\".\n\n- **A:** Quem emagreceu foi a **bolsa**.\n- **B:** O sentido é **figurado**.\n- **C:** Não há referência a **desgaste**.\n- **D:** Havia **menos** cartas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0021",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T15",
+  "enunciado": "Em \"alguém [...] ainda saiba **conversar com o barro**\" e \"o barro “fica no ponto de **obedecer**”\", as expressões destacadas têm em comum",
+  "alternativas": {
+   "A": "a ironia, pois criticam o trabalho das artesãs.",
+   "B": "o sentido literal, pois descrevem etapas técnicas do ofício.",
+   "C": "a personificação do barro, tratado como parceiro do trabalho.",
+   "D": "o exagero, pois ampliam o tamanho das peças.",
+   "E": "a comparação, pois trazem o conectivo \"como\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Conversar e obedecer são ações entre seres humanos.\n\n- **A:** O tom é de **admiração**.\n- **B:** Não se **conversa** de fato com o barro.\n- **D:** Não há **hipérbole**.\n- **E:** Não há **conectivo** comparativo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEPT-03-0022",
+  "topico": "PEPT-03",
+  "grupo": "PEPT-T16",
+  "enunciado": "Em \"É **como encher um balde furado** e, em seguida, acusar quem tem sede de beber demais\", a comparação serve para",
+  "alternativas": {
+   "A": "mostrar que baldes são melhores do que canos.",
+   "B": "criticar quem culpa o consumidor pelas perdas da rede.",
+   "C": "afirmar que as pessoas bebem água em excesso.",
+   "D": "suavizar a responsabilidade de quem cuida da rede.",
+   "E": "explicar como se conserta um vazamento."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O balde furado representa os canos com vazamento; quem tem sede, o cidadão.\n\n- **A:** O sentido é **figurado**.\n- **C:** A frase **ironiza** essa acusação.\n- **D:** A imagem **reforça** essa responsabilidade.\n- **E:** Não há **instrução**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { Alternativas, LETRAS, rotuloResposta } from '../components/Alternativas'
 import { Rico } from '../components/Rico'
+import { TextoBase } from '../components/TextoBase'
 import { Barra, Botao, Card, Carregando, Pill } from '../components/ui'
 import { concurso } from '../lib/concurso'
 import { carregarMateria, materiaDoTopico } from '../lib/conteudo'
@@ -163,7 +164,7 @@ export default function Quiz() {
       </div>
 
       {grupo && (
-        <Card className={`text-[14px] text-suave ${mostraGrupo ? '' : 'opacity-70'}`}><Rico texto={grupo.texto} /></Card>
+        <TextoBase key={q.id} texto={grupo.texto} enunciado={q.enunciado} primeira={!!mostraGrupo && itens[i + 1]?.grupo === q.grupo} />
       )}
       <Card className="text-[16px] leading-relaxed"><Rico texto={q.enunciado} /></Card>
 

@@ -5,6 +5,7 @@ import { Rico } from '../components/Rico'
 import { Botao, Card, Carregando, Pill, Secao, StatusPill } from '../components/ui'
 import { concurso } from '../lib/concurso'
 import { acharTopico, materiaDoTopico, useIndice } from '../lib/conteudo'
+import { NOMES_NIVEL } from '../lib/nivel'
 import { calcularNota, diagnosticarSimulado, formatarDuracao, valeChutar, type DiagnosticoSimulado, type NotaSimulado, type Placar, type Seguranca } from '../lib/simulado'
 import { STATUS_INFO, diagnosticoPorTopico } from '../lib/stats'
 import type { Grupo, Questao, RegistroSimulado } from '../lib/types'
@@ -75,6 +76,15 @@ export default function ResultadoSimulado({ sim, questoes, grupos }: { sim: Regi
         <Linha rotulo="Tempo de prova" valor={`${formatarDuracao(sim.gastoMs)} de ${formatarDuracao(sim.limiteMs)}`} />
         <Linha rotulo="Média por item" valor={formatarDuracao(mediaItem)} />
         <Linha rotulo="Acerto entre os respondidos" valor={respondidos ? `${Math.round((nota.total.certos / respondidos) * 100)}%` : '—'} />
+      </Card>
+
+      <Card className="text-sm">
+        <div className="font-semibold mb-1">Acerto por nível</div>
+        {([1, 2, 3] as const).map((d) => {
+          const qs = questoes.filter((q) => q.dificuldade === d)
+          const certas = qs.filter((q) => sim.respostas[q.id]?.r === q.gabarito).length
+          return qs.length > 0 && <Linha key={d} rotulo={`${NOMES_NIVEL[d][0].toUpperCase()}${NOMES_NIVEL[d].slice(1)}`} valor={`${certas} de ${qs.length} · ${Math.round((certas / qs.length) * 100)}%`} />
+        })}
       </Card>
 
       {nota.total.brancos > 0 && (

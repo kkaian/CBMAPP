@@ -41,23 +41,31 @@ export async function itensDoTopico(topico: string, n: number): Promise<Questao[
 export async function itensDaMateria(materia: string, n: number): Promise<Questao[]> {
   const dados = await carregarMateria(materia)
   if (materia === MATERIA_COM_TEXTO && n >= 2) {
-    const bloco = await blocoComTexto(dados.questoes, Math.ceil(n / 2))
+    const bloco = await blocoComTexto(dados.questoes, fatiaComTexto(n))
     return [...bloco, ...await priorizar(dados.questoes.filter((q) => !q.grupo), n - bloco.length)]
   }
   return priorizar(dados.questoes, n)
 }
 
-// Na AOCP, a prova de Português parte de um texto. As sessões da matéria e os simulados abrem com um texto-base
-// e até metade das questões sobre ele; o sorteio puro muitas vezes não trazia texto algum.
+// Na AOCP, as 10 questões de Português saem de um texto só. As sessões da matéria e os simulados abrem com um texto-base
+// e cerca de 70% das questões sobre ele; o resto vem das avulsas, para o treino não girar em torno de poucos textos.
 export const MATERIA_COM_TEXTO = 'PEPT'
+export const fatiaComTexto = (n: number) => Math.ceil(n * 0.7)
 
-export async function blocoComTexto(questoes: Questao[], max: number): Promise<Questao[]> {
+// Com "cota" (restante de fáceis, médias e difíceis), só conta o que cabe em cada nível.
+export async function blocoComTexto(questoes: Questao[], max: number, cota: number[] | null = null): Promise<Questao[]> {
   const feitas = new Set((await db.respostas.where('itemId').anyOf(questoes.filter((q) => q.grupo).map((q) => q.id)).toArray()).map((r) => r.itemId))
   const grupos = new Map<string, Questao[]>()
   for (const q of questoes) if (q.grupo) grupos.set(q.grupo, [...(grupos.get(q.grupo) ?? []), q])
-  const ineditas = (g: Questao[]) => Math.min(max, g.filter((q) => !feitas.has(q.id)).length)
+  const cabem = (g: Questao[]) => {
+    if (!cota) return g
+    const resta = [...cota]
+    return [...g].sort((a, b) => Number(feitas.has(a.id)) - Number(feitas.has(b.id))).filter((q) => resta[q.dificuldade - 1]-- > 0)
+  }
+  const ineditas = (g: Questao[]) => Math.min(max, cabem(g).filter((q) => !feitas.has(q.id)).length)
   const melhor = embaralhar([...grupos.values()]).sort((a, b) => ineditas(b) - ineditas(a))[0]
-  return melhor ? priorizar(melhor, max) : []
+  // como na prova: primeiro a interpretação, depois a gramática
+  return melhor ? (await priorizar(cabem(melhor), max)).sort((a, b) => a.topico.localeCompare(b.topico)) : []
 }
 
 export async function itensDeRevisao(n: number): Promise<Questao[]> {
