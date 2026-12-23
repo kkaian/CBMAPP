@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEHIS-04-0041",
+  "topico": "PEHIS-04",
+  "enunciado": "O conde que governou o Brasil holandês entre 1637 e 1644 foi",
+  "alternativas": {
+   "A": "Duarte Coelho.",
+   "B": "Filipe Camarão.",
+   "C": "Conde da Boa Vista.",
+   "D": "Matias de Albuquerque.",
+   "E": "Maurício de Nassau."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A serviço da WIC.\n\n- **A:** É do século **XVI**.\n- **B:** Liderou tropas **indígenas**.\n- **C:** É do século **XIX**.\n- **D:** Liderou a **resistência**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0042",
+  "topico": "PEHIS-04",
+  "enunciado": "Antes de Pernambuco, os holandeses haviam invadido, em 1624,",
+  "alternativas": {
+   "A": "o Rio de Janeiro.",
+   "B": "a Bahia.",
+   "C": "o Pará.",
+   "D": "São Paulo.",
+   "E": "Minas Gerais."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Expulsos em 1625.\n\n- **A:** Teve invasão **francesa**.\n- **C:** **Não** foi a primeira invasão.\n- **D:** **Não** foi invadido.\n- **E:** **Não** foi invadida.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0043",
+  "topico": "PEHIS-04",
+  "enunciado": "O líder das tropas **indígenas** contra os holandeses foi",
+  "alternativas": {
+   "A": "Filipe Camarão.",
+   "B": "Henrique Dias.",
+   "C": "Calabar.",
+   "D": "Willem Piso.",
+   "E": "Frans Post."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Potiguara.\n\n- **B:** Liderou tropas **negras**.\n- **C:** Apoiou os **holandeses**.\n- **D:** Foi **médico**.\n- **E:** Foi **pintor**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0044",
+  "topico": "PEHIS-04",
+  "enunciado": "A rendição dos holandeses em Pernambuco ocorreu em",
+  "alternativas": {
+   "A": "1817",
+   "B": "1637",
+   "C": "1710",
+   "D": "1654",
+   "E": "1630"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Na Campina do Taborda.\n\n- **A:** É a Revolução **Pernambucana**.\n- **B:** É a chegada de **Nassau**.\n- **C:** É a Guerra dos **Mascates**.\n- **E:** É a **invasão**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0045",
+  "topico": "PEHIS-04",
+  "enunciado": "A tática usada por Matias de Albuquerque a partir do Arraial do Bom Jesus foi",
+  "alternativas": {
+   "A": "a batalha naval em alto-mar.",
+   "B": "o cerco com artilharia pesada importada da Holanda.",
+   "C": "a rendição imediata.",
+   "D": "a compra dos fortes inimigos.",
+   "E": "a guerra de emboscada."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Conhecimento do terreno.\n\n- **A:** A luta era em **terra**.\n- **B:** **Não** dispunha disso.\n- **C:** Houve **resistência**.\n- **D:** **Não** ocorreu.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0046",
+  "topico": "PEHIS-04",
+  "enunciado": "O desembarque holandês de fevereiro de 1630 aconteceu na praia de",
+  "alternativas": {
+   "A": "Porto Calvo.",
+   "B": "Boa Viagem.",
+   "C": "Pau Amarelo.",
+   "D": "Porto de Galinhas.",
+   "E": "Tamandaré."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ao norte de Olinda.\n\n- **A:** Ali Calabar foi **executado**.\n- **B:** **Não** foi o local.\n- **D:** Lembra o desembarque **ilegal** de africanos.\n- **E:** **Não** foi o local.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0047",
+  "topico": "PEHIS-04",
+  "enunciado": "O pintor **Albert Eckhout** registrou, em Pernambuco, sobretudo",
+  "alternativas": {
+   "A": "mapas das estrelas do hemisfério sul.",
+   "B": "pessoas, frutas e animais.",
+   "C": "retratos da família real portuguesa.",
+   "D": "igrejas barrocas de Minas Gerais.",
+   "E": "batalhas entre holandeses e portugueses."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Post fazia paisagens.\n\n- **A:** Lembra **Marcgraf**.\n- **C:** **Não** é sua marca.\n- **D:** **Não** esteve lá.\n- **E:** **Não** é sua marca.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0048",
+  "topico": "PEHIS-04",
+  "enunciado": "Durante o período holandês, a produção econômica de Pernambuco continuou baseada",
+  "alternativas": {
+   "A": "na cana-de-açúcar.",
+   "B": "na mineração de ouro.",
+   "C": "na extração de borracha.",
+   "D": "na policultura de alimentos para o mercado interno.",
+   "E": "no café."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Era o motivo da invasão.\n\n- **B:** É do século **XVIII**, em Minas.\n- **C:** É da **Amazônia**.\n- **D:** Seguiu a **monocultura**.\n- **E:** É do século **XIX**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0049",
+  "topico": "PEHIS-04",
+  "enunciado": "João Fernandes Vieira, líder da Insurreição Pernambucana, era",
+  "alternativas": {
+   "A": "frade carmelita e jornalista.",
+   "B": "general da Companhia das Índias.",
+   "C": "chefe do quilombo dos Palmares.",
+   "D": "pintor da comitiva de Nassau.",
+   "E": "senhor de engenho."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Português da Madeira, endividado com a WIC.\n\n- **A:** É **Frei Caneca**.\n- **B:** Lutou **contra** ela.\n- **C:** Foi **Zumbi**.\n- **D:** **Não** era.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0050",
+  "topico": "PEHIS-04",
+  "enunciado": "Clara Camarão é lembrada, na luta contra os holandeses, por",
+  "alternativas": {
+   "A": "assinar o Tratado da Haia.",
+   "B": "governar a capitania após a morte do marido, Duarte Coelho.",
+   "C": "fundar a associação Ave Libertas.",
+   "D": "liderar mulheres nos combates.",
+   "E": "financiar a Companhia das Índias."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Esposa de Filipe Camarão.\n\n- **A:** **Não** assinou.\n- **B:** Foi **Brites**.\n- **C:** É de **1884**.\n- **E:** **Não** financiou.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0051",
+  "topico": "PEHIS-04",
+  "enunciado": "Nas batalhas dos Guararapes, os luso-brasileiros venceram um exército maior graças, sobretudo,",
+  "alternativas": {
+   "A": "à neutralidade dos indígenas.",
+   "B": "ao uso de aviões.",
+   "C": "ao conhecimento do terreno e à tática de surpresa.",
+   "D": "à ajuda de uma frota espanhola enviada pelo rei Filipe.",
+   "E": "à morte de Nassau no combate."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Morros, alagados e passagens estreitas.\n\n- **A:** Eles **lutaram**.\n- **B:** **Não** existiam.\n- **D:** Portugal já estava **separado**.\n- **E:** Ele já havia **saído**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0052",
+  "topico": "PEHIS-04",
+  "enunciado": "Em relação à escravidão, o governo de Nassau",
+  "alternativas": {
+   "A": "buscou garantir o tráfico, com a tomada de portos na África.",
+   "B": "proibiu a compra de novos escravizados.",
+   "C": "trocou os escravizados por colonos holandeses.",
+   "D": "entregou terras aos quilombolas.",
+   "E": "decretou a abolição nos engenhos sob controle da Companhia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** São Jorge da Mina e Luanda.\n\n- **B:** **Ampliou** o tráfico.\n- **C:** **Não** trocou.\n- **D:** **Não** entregou.\n- **E:** **Não** aboliu.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0053",
+  "topico": "PEHIS-04",
+  "enunciado": "Durante a guerra holandesa, a vigilância nos engenhos diminuiu. Um efeito disso foi",
+  "alternativas": {
+   "A": "a abolição da escravidão em Pernambuco.",
+   "B": "o crescimento do Quilombo dos Palmares.",
+   "C": "o fim do cultivo de cana.",
+   "D": "a criação das Ligas Camponesas no litoral.",
+   "E": "a fundação de Olinda."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Mais fugas.\n\n- **A:** Só em **1888**.\n- **C:** **Continuou**.\n- **D:** São de **1955**.\n- **E:** É de **1537**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0054",
+  "topico": "PEHIS-04",
+  "enunciado": "Relacione as fases às características e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. 1630 a 1637\n\n2. 1637 a 1644\n\n3. 1645 a 1654\n\n( ) Insurreição e batalhas dos Guararapes.\n\n( ) Conquista e resistência no Arraial.\n\n( ) Crédito aos engenhos e obras no Recife.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A fase de Nassau é a **mais curta** das três: sete anos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0055",
+  "topico": "PEHIS-04",
+  "enunciado": "A presença holandesa em Pernambuco durou de 1630 a 1654, e Nassau governou de 1637 a 1644. O governo dele corresponde a",
+  "alternativas": {
+   "A": "exatamente metade.",
+   "B": "dois terços do período.",
+   "C": "mais da metade do período holandês.",
+   "D": "todo o período.",
+   "E": "menos de um terço do período."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 7 anos em 24.\n\n- **A:** Seriam **12** anos.\n- **B:** Seriam **16** anos.\n- **C:** São **7** em 24.\n- **D:** São **24** anos no total.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0056",
+  "topico": "PEHIS-04",
+  "enunciado": "Um texto chama Calabar de \"traidor\"; outro pergunta: \"traidor de quem?\". A segunda posição se apoia na ideia de que",
+  "alternativas": {
+   "A": "ele era holandês de nascimento.",
+   "B": "ele era o rei da Espanha.",
+   "C": "ele escolheu entre dois colonizadores.",
+   "D": "ele nunca ajudou os holandeses, segundo as fontes.",
+   "E": "ele lutou na Revolução de 1817."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Portugal e Holanda disputavam a mesma terra.\n\n- **A:** Era da **região**.\n- **B:** **Não** era.\n- **D:** **Ajudou**.\n- **E:** Morreu em **1635**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0057",
+  "topico": "PEHIS-04",
+  "enunciado": "A Coroa portuguesa demorou a apoiar abertamente a Insurreição porque",
+  "alternativas": {
+   "A": "desconhecia a existência da guerra.",
+   "B": "negociava a paz com a Holanda.",
+   "C": "apoiava a escravização dos senhores de engenho pelos holandeses.",
+   "D": "ainda estava unida à Espanha.",
+   "E": "já havia vendido Pernambuco à França."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Recém-separada da Espanha, precisava de aliados.\n\n- **A:** **Conhecia**.\n- **C:** **Não** é a razão.\n- **D:** A união acabou em **1640**.\n- **E:** **Não** vendeu.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0058",
+  "topico": "PEHIS-04",
+  "enunciado": "Considere a frase dos insurretos: restauraram a terra \"à custa do nosso sangue, vidas e fazendas\". Ela passou a ser usada para",
+  "alternativas": {
+   "A": "defender a volta do governo de Nassau.",
+   "B": "justificar a mudança da capital para Salvador.",
+   "C": "pedir o fim da propriedade privada.",
+   "D": "cobrar da Coroa cargos e privilégios.",
+   "E": "exigir a libertação dos escravizados."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Base do nativismo da elite local.\n\n- **A:** Lutaram **contra** a Holanda.\n- **B:** **Não** é a relação.\n- **C:** **Não** era a pauta.\n- **E:** **Não** era a pauta.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0059",
+  "topico": "PEHIS-04",
+  "enunciado": "Assinale a alternativa que apresenta relação correta entre fato e consequência.",
+  "alternativas": {
+   "A": "Tomada de Luanda pelos holandeses → mais africanos levados aos engenhos.",
+   "B": "Tratado da Haia → Holanda paga Portugal.",
+   "C": "Saída de Nassau → perdão geral das dívidas.",
+   "D": "Rendição de 1654 → aumento do preço do açúcar brasileiro.",
+   "E": "Restauração de 1640 → início da União Ibérica entre Portugal e Espanha."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Controle do tráfico.\n\n- **B:** Foi o **contrário**.\n- **C:** Houve **cobrança**.\n- **D:** O preço **caiu**.\n- **E:** Foi o **fim** dela.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0060",
+  "topico": "PEHIS-04",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A tolerância religiosa de Nassau alcançou católicos e judeus.\n\nII. O Exército Brasileiro liga sua origem a 19 de abril de 1648.\n\nIII. O domínio holandês em Pernambuco foi, na maior parte do tempo, pacífico.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Houve mais anos de **guerra** do que de paz.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

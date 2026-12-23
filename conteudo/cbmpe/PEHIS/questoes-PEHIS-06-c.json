@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEHIS-06-0041",
+  "topico": "PEHIS-06",
+  "enunciado": "Lampião morreu, em 1938, em território de",
+  "alternativas": {
+   "A": "Ceará.",
+   "B": "Pernambuco, na capital.",
+   "C": "Minas Gerais.",
+   "D": "Maranhão.",
+   "E": "Sergipe."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Gruta de Angico.\n\n- **A:** **Não** foi lá.\n- **B:** Nasceu em **Serra Talhada**.\n- **C:** **Não** foi lá.\n- **D:** **Não** foi lá.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0042",
+  "topico": "PEHIS-06",
+  "enunciado": "A bandeira de Pernambuco foi oficializada, em 1917, no governo de",
+  "alternativas": {
+   "A": "Manuel Borba.",
+   "B": "Paulo Câmara.",
+   "C": "Eduardo Campos.",
+   "D": "Miguel Arraes.",
+   "E": "Agamenon Magalhães."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** No centenário da Revolução.\n\n- **B:** É do século **XXI**.\n- **C:** É do século **XXI**.\n- **D:** É dos anos **1960**.\n- **E:** É de **1937** a 1945.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0043",
+  "topico": "PEHIS-06",
+  "enunciado": "O primeiro superintendente da SUDENE foi o economista",
+  "alternativas": {
+   "A": "Paulo Freire.",
+   "B": "Francisco Julião.",
+   "C": "Celso Furtado.",
+   "D": "Gilberto Freyre.",
+   "E": "Joaquim Nabuco."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Em 1959.\n\n- **A:** Foi **educador**.\n- **B:** Foi líder das **Ligas**.\n- **D:** Foi **sociólogo**.\n- **E:** É do **século XIX**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0044",
+  "topico": "PEHIS-06",
+  "enunciado": "A primeira mulher eleita governadora de Pernambuco foi",
+  "alternativas": {
+   "A": "Brites de Albuquerque.",
+   "B": "Raquel Lyra.",
+   "C": "Dona Santa.",
+   "D": "Lia de Itamaracá.",
+   "E": "Maria Bonita."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Eleita em 2022.\n\n- **A:** Governou a **capitania**, sem eleição.\n- **C:** Foi rainha de **maracatu**.\n- **D:** É **cirandeira**.\n- **E:** Foi **cangaceira**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0045",
+  "topico": "PEHIS-06",
+  "enunciado": "Rosa e Silva ocupou, no governo de Campos Sales, o cargo de",
+  "alternativas": {
+   "A": "prefeito nomeado de Caruaru.",
+   "B": "arcebispo de Olinda.",
+   "C": "vice-presidente da República.",
+   "D": "interventor federal em Pernambuco.",
+   "E": "superintendente da SUDENE."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Entre 1898 e 1902.\n\n- **A:** **Não** foi.\n- **B:** **Não** foi.\n- **D:** Interventoria é da Era **Vargas**.\n- **E:** É de **1959**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0046",
+  "topico": "PEHIS-06",
+  "enunciado": "O levante comunista de 1935, no Recife, foi seguido por",
+  "alternativas": {
+   "A": "vitória dos rebeldes, que governaram até 1945.",
+   "B": "criação imediata das Ligas Camponesas.",
+   "C": "separação de Alagoas.",
+   "D": "repressão, que ajudou a preparar o Estado Novo.",
+   "E": "volta de Rosa e Silva ao poder."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Golpe em 1937.\n\n- **A:** Durou **poucos dias**.\n- **B:** São de **1955**.\n- **C:** É de **1817**.\n- **E:** Caiu em **1911**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0047",
+  "topico": "PEHIS-06",
+  "enunciado": "O jornal *Folha da Manhã*, no Estado Novo, servia em Pernambuco à",
+  "alternativas": {
+   "A": "divulgação da Praieira.",
+   "B": "defesa das ideias de Frei Caneca contra Dom Pedro I.",
+   "C": "resistência armada de Palmares.",
+   "D": "campanha pela abolição.",
+   "E": "propaganda do interventor Agamenon Magalhães."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Em tempo de censura.\n\n- **A:** Era o ***Diário Novo***.\n- **B:** Era o ***Typhis***, em 1824.\n- **C:** É do século **XVII**.\n- **D:** É do século **XIX**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0048",
+  "topico": "PEHIS-06",
+  "enunciado": "O advogado **Francisco Julião** destacou-se por",
+  "alternativas": {
+   "A": "liderar as Ligas Camponesas.",
+   "B": "governar o Estado em 1911.",
+   "C": "comandar as tropas que depuseram Arraes.",
+   "D": "criar o Movimento Regionalista.",
+   "E": "fundar o Galo da Madrugada."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reforma agrária \"na lei ou na marra\".\n\n- **B:** Foi **Dantas Barreto**.\n- **C:** Foi **perseguido** pelo golpe.\n- **D:** Foi **Freyre**.\n- **E:** É de **1978**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0049",
+  "topico": "PEHIS-06",
+  "enunciado": "Durante o exílio, depois de 1964, Miguel Arraes viveu",
+  "alternativas": {
+   "A": "em Cuba, por toda a vida.",
+   "B": "na Holanda.",
+   "C": "no Japão.",
+   "D": "na Argélia.",
+   "E": "em Portugal, como hóspede do governo Salazar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Antes, esteve preso em Fernando de Noronha.\n\n- **A:** **Voltou** em 1979.\n- **B:** **Não** foi o destino.\n- **C:** **Não** foi o destino.\n- **E:** **Não** foi o destino.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0050",
+  "topico": "PEHIS-06",
+  "enunciado": "O militante comunista arrastado pelas ruas de Casa Forte, no Recife, em 1964, foi",
+  "alternativas": {
+   "A": "Padre Henrique.",
+   "B": "João Pessoa.",
+   "C": "Gregório Bezerra.",
+   "D": "Demócrito de Souza Filho.",
+   "E": "Antônio Silvino."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Caso símbolo da violência do golpe.\n\n- **A:** Morto em **1969**.\n- **B:** Morto em **1930**.\n- **D:** Morto em **1945**.\n- **E:** Foi **cangaceiro**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0051",
+  "topico": "PEHIS-06",
+  "enunciado": "A **anistia** de 1979 teve como efeito, em Pernambuco,",
+  "alternativas": {
+   "A": "a nomeação de Agamenon Magalhães como interventor.",
+   "B": "a prisão de Dom Helder.",
+   "C": "o início das Ligas Camponesas.",
+   "D": "a criação da SUDENE no Recife.",
+   "E": "o retorno de exilados, como Miguel Arraes."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Eleito de novo em 1986.\n\n- **A:** É de **1937**.\n- **B:** **Não** foi preso.\n- **C:** É de **1955**.\n- **D:** É de **1959**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0052",
+  "topico": "PEHIS-06",
+  "enunciado": "Eduardo Campos, que governou de 2007 a 2014, morreu",
+  "alternativas": {
+   "A": "em atentado na Confeitaria Glória, no Recife.",
+   "B": "em acidente aéreo, durante campanha presidencial.",
+   "C": "em combate no cangaço.",
+   "D": "no exílio, na Argélia.",
+   "E": "na ditadura, em 1969."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Em agosto de 2014.\n\n- **A:** Foi **João Pessoa**.\n- **C:** **Não** é o caso.\n- **D:** **Não** foi exilado.\n- **E:** Foi o **padre Henrique**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0053",
+  "topico": "PEHIS-06",
+  "enunciado": "O principal objetivo do **Porto de Suape**, criado em 1978, era",
+  "alternativas": {
+   "A": "atrair indústrias e ampliar a economia do Estado.",
+   "B": "servir de prisão política.",
+   "C": "substituir o aeroporto dos Guararapes.",
+   "D": "abrigar os moradores dos mocambos.",
+   "E": "exportar pau-brasil para tingir tecidos na Europa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Porto e complexo industrial.\n\n- **B:** Foi **Noronha**.\n- **C:** É um **porto**.\n- **D:** **Não** era.\n- **E:** É do século **XVI**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0054",
+  "topico": "PEHIS-06",
+  "enunciado": "Relacione os governantes aos períodos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Agamenon Magalhães\n\n2. Estácio Coimbra\n\n3. Jarbas Vasconcelos\n\n( ) Deposto pela Revolução de 1930.\n\n( ) Interventor no Estado Novo.\n\n( ) Governador na virada para o século XXI.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Jarbas governou de **1999 a 2006**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0055",
+  "topico": "PEHIS-06",
+  "enunciado": "João Pessoa foi morto por motivos em parte pessoais, mas o crime virou bandeira da Aliança Liberal. O episódio mostra que",
+  "alternativas": {
+   "A": "o crime foi ordenado por Getúlio Vargas, segundo as provas.",
+   "B": "Pernambuco liderou o governo de Washington Luís.",
+   "C": "um fato pode ganhar sentido político maior que sua causa.",
+   "D": "a Revolução de 1930 não teve outras causas.",
+   "E": "João Pessoa governava Pernambuco."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Uso político da comoção.\n\n- **A:** **Não** há essa prova.\n- **B:** **Não** é a lição.\n- **D:** Teve **várias**.\n- **E:** Governava a **Paraíba**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0056",
+  "topico": "PEHIS-06",
+  "enunciado": "A Liga Social contra o Mocambo dizia combater a miséria. Um balanço crítico aponta que ela",
+  "alternativas": {
+   "A": "distribuiu terras de engenho.",
+   "B": "foi criada pelos próprios moradores dos mangues.",
+   "C": "acabou com o déficit de moradia do Recife em definitivo.",
+   "D": "transferiu as famílias para Olinda antiga.",
+   "E": "derrubou casas sem oferecer moradia a todos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Muitos subiram para os morros.\n\n- **A:** **Não** distribuiu.\n- **B:** Foi do **governo**.\n- **C:** **Não** acabou.\n- **D:** **Não** foi o destino.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0057",
+  "topico": "PEHIS-06",
+  "enunciado": "O voto aberto favorecia o coronel, e o voto **secreto** foi adotado com o Código Eleitoral de 1932. A mudança buscava reduzir",
+  "alternativas": {
+   "A": "a idade mínima do Presidente.",
+   "B": "o número de partidos políticos do interior.",
+   "C": "a participação das mulheres.",
+   "D": "o controle sobre o eleitor.",
+   "E": "os impostos sobre o açúcar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Golpe no voto de cabresto.\n\n- **A:** **Não** era o foco.\n- **B:** **Não** era o foco.\n- **C:** O código **ampliou**.\n- **E:** **Não** era o foco.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0058",
+  "topico": "PEHIS-06",
+  "enunciado": "As Ligas Camponesas começaram, no Engenho Galileia, com pedidos como caixões para enterro e assistência. Depois passaram a exigir reforma agrária. A mudança revela",
+  "alternativas": {
+   "A": "o apoio dos usineiros ao movimento.",
+   "B": "a passagem da ajuda mútua à luta política por terra.",
+   "C": "a origem militar das Ligas.",
+   "D": "a ligação delas com a monarquia.",
+   "E": "o abandono das causas do campo em favor da indústria."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Crescimento da organização.\n\n- **A:** Havia **conflito**.\n- **C:** Eram **camponesas**.\n- **D:** São da **República**.\n- **E:** A pauta era o **campo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0059",
+  "topico": "PEHIS-06",
+  "enunciado": "Assinale a alternativa que associa corretamente o nome ao campo de atuação.",
+  "alternativas": {
+   "A": "Abelardo da Hora – artes plásticas, no MCP.",
+   "B": "Chico Science – literatura do século XIX.",
+   "C": "Germano Coelho – cangaço no Sertão do Pajeú, ao lado de Lampião.",
+   "D": "Celso Furtado – poesia de cordel.",
+   "E": "Dantas Barreto – educação de adultos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Escultor ligado ao movimento.\n\n- **B:** Foi **músico**, nos anos 1990.\n- **C:** Foi do **MCP**.\n- **D:** Foi **economista**.\n- **E:** Foi **general** e governador.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0060",
+  "topico": "PEHIS-06",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Fernando de Noronha deixou de pertencer a Pernambuco em 1942.\n\nII. Dantas Barreto governava o Estado em 1904.\n\nIII. O Movimento de Cultura Popular era ligado à prefeitura do Recife.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Em 1904, dominava **Rosa e Silva**; Dantas Barreto chega em 1911.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

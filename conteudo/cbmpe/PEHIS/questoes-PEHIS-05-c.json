@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEHIS-05-0041",
+  "topico": "PEHIS-05",
+  "enunciado": "O dia 20 de novembro lembra a morte de",
+  "alternativas": {
+   "A": "Zumbi.",
+   "B": "Dom Pedro I.",
+   "C": "Frei Caneca.",
+   "D": "Pedro Ivo.",
+   "E": "Lampião."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Em 1695.\n\n- **B:** Foi em **1834**.\n- **C:** Foi em 13 de **janeiro** de 1825.\n- **D:** Liderou a **Praieira**.\n- **E:** Foi em **1938**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0042",
+  "topico": "PEHIS-05",
+  "enunciado": "Palmares ficava na Serra da",
+  "alternativas": {
+   "A": "Negra.",
+   "B": "Borborema.",
+   "C": "Barriga.",
+   "D": "Mantiqueira.",
+   "E": "Canastra."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Hoje, Alagoas.\n\n- **A:** **Não** é o nome.\n- **B:** É do **Agreste**.\n- **D:** Fica no **Sudeste**.\n- **E:** Fica em **Minas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0043",
+  "topico": "PEHIS-05",
+  "enunciado": "A forma de governo defendida pelos revolucionários de 1817 era a",
+  "alternativas": {
+   "A": "monarquia absoluta.",
+   "B": "ditadura militar.",
+   "C": "monarquia espanhola.",
+   "D": "teocracia.",
+   "E": "república."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Proclamada no Recife.\n\n- **A:** Combatiam a **Coroa**.\n- **B:** **Não** era a proposta.\n- **C:** **Não** era a proposta.\n- **D:** **Não** era a proposta.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0044",
+  "topico": "PEHIS-05",
+  "enunciado": "A Constituição que motivou a revolta de 1824 foi imposta por",
+  "alternativas": {
+   "A": "Dom Pedro II.",
+   "B": "Getúlio Vargas.",
+   "C": "Dom Pedro I.",
+   "D": "Dom João III.",
+   "E": "Deodoro da Fonseca."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Constituição outorgada.\n\n- **A:** Governou **depois**, a partir de 1840.\n- **B:** É do século **XX**.\n- **D:** É do século **XVI**.\n- **E:** É da **República**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0045",
+  "topico": "PEHIS-05",
+  "enunciado": "O bandeirante **Domingos Jorge Velho** é lembrado, na história de Palmares, por",
+  "alternativas": {
+   "A": "negociar a paz com Ganga Zumba, em nome do rei.",
+   "B": "comandar a destruição do quilombo.",
+   "C": "liderar a resistência ao lado de Zumbi.",
+   "D": "fundar os primeiros mocambos da serra.",
+   "E": "escrever a primeira lei de abolição."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Queda do Macaco, em 1694.\n\n- **A:** Ele **atacou** o quilombo.\n- **C:** Lutou **contra**.\n- **D:** Foram os **fugidos** da escravidão.\n- **E:** **Não** escreveu.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0046",
+  "topico": "PEHIS-05",
+  "enunciado": "O principal povoado de Palmares chamava-se",
+  "alternativas": {
+   "A": "Macaco.",
+   "B": "Canudos.",
+   "C": "Xambá.",
+   "D": "Galileia.",
+   "E": "Catucá."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Centro político do quilombo.\n\n- **B:** É da **Bahia**, no século XIX.\n- **C:** É quilombo **urbano**, em Olinda.\n- **D:** É o engenho das **Ligas**.\n- **E:** Era **outro** quilombo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0047",
+  "topico": "PEHIS-05",
+  "enunciado": "Os líderes do Quilombo do Catucá recebiam o nome de",
+  "alternativas": {
+   "A": "Caboclo de lança.",
+   "B": "Mascate.",
+   "C": "Guabiru.",
+   "D": "Papangu.",
+   "E": "Malunguinho."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Hoje cultuado na Jurema.\n\n- **A:** É do **maracatu** rural.\n- **B:** Era o **comerciante** do Recife.\n- **C:** Era o **conservador** na época da Praieira.\n- **D:** É do **carnaval** de Bezerros.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0048",
+  "topico": "PEHIS-05",
+  "enunciado": "Na Guerra dos Mascates, a elite de Olinda **invadiu** o Recife logo após",
+  "alternativas": {
+   "A": "o fechamento do porto.",
+   "B": "a morte de Zumbi em Palmares.",
+   "C": "a rendição dos holandeses.",
+   "D": "a instalação do pelourinho.",
+   "E": "a chegada da corte ao Rio."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Símbolo da nova vila.\n\n- **A:** **Não** foi a causa.\n- **B:** Foi em **1695**.\n- **C:** Foi em **1654**.\n- **E:** Foi em **1808**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0049",
+  "topico": "PEHIS-05",
+  "enunciado": "O militar conhecido como **Leão Coroado** iniciou a Revolução de 1817 ao",
+  "alternativas": {
+   "A": "recusar-se a enforcar Frei Caneca.",
+   "B": "fundar o jornal *Diário Novo*.",
+   "C": "entregar ao rei a lista dos conspiradores do Recife.",
+   "D": "incendiar a cidade de Olinda.",
+   "E": "matar o comandante que lhe deu ordem de prisão."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** José de Barros Lima, em 6 de março.\n\n- **A:** É de **1825**.\n- **B:** É da **Praieira**.\n- **C:** Ele **reagiu**.\n- **D:** É de **1631**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0050",
+  "topico": "PEHIS-05",
+  "enunciado": "**Cruz Cabugá** foi enviado pelos revolucionários de 1817",
+  "alternativas": {
+   "A": "aos Estados Unidos, em busca de apoio.",
+   "B": "a Palmares, para negociar a paz.",
+   "C": "à Holanda, para pedir a volta de Nassau.",
+   "D": "a Portugal, para jurar obediência ao rei.",
+   "E": "ao Paraguai, para comprar armas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Primeira missão diplomática do movimento.\n\n- **B:** Destruído em **1694**.\n- **C:** Nassau é do século **XVII**.\n- **D:** Eram **contra** a Coroa.\n- **E:** **Não** foi o destino.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0051",
+  "topico": "PEHIS-05",
+  "enunciado": "O governo da Confederação do Equador buscava a adesão de províncias vizinhas. Aderiram",
+  "alternativas": {
+   "A": "Pará, Maranhão e Amazonas.",
+   "B": "Goiás e Mato Grosso.",
+   "C": "Paraíba, Rio Grande do Norte e Ceará.",
+   "D": "Rio Grande do Sul e Santa Catarina.",
+   "E": "Bahia, Minas Gerais e São Paulo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Além de Pernambuco.\n\n- **A:** **Não** aderiram.\n- **B:** **Não** aderiram.\n- **D:** Terão a **Farroupilha**.\n- **E:** **Não** aderiram.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0052",
+  "topico": "PEHIS-05",
+  "enunciado": "Frei Caneca foi fuzilado, embora condenado à forca, porque",
+  "alternativas": {
+   "A": "ele era oficial do Exército.",
+   "B": "nenhum carrasco aceitou executá-lo.",
+   "C": "a forca só existia no Rio de Janeiro.",
+   "D": "o imperador lhe concedeu o perdão na véspera da execução.",
+   "E": "a pena foi decidida pelos holandeses."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Respeito popular ao frade.\n\n- **A:** Era **frade**.\n- **C:** **Não** foi a razão.\n- **D:** **Não** houve perdão.\n- **E:** Era o **Império**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0053",
+  "topico": "PEHIS-05",
+  "enunciado": "A Guerra dos Cabanos se distingue da **Cabanagem** porque a segunda ocorreu",
+  "alternativas": {
+   "A": "em Portugal.",
+   "B": "em Alagoas, no mesmo ano e com os mesmos líderes.",
+   "C": "no Rio Grande do Sul.",
+   "D": "no Pará.",
+   "E": "na Bahia."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Entre 1835 e 1840.\n\n- **A:** **Não** ocorreu lá.\n- **B:** Alagoas é dos **Cabanos**.\n- **C:** Lá foi a **Farroupilha**.\n- **E:** Lá foram a **Sabinada** e os Malês.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0054",
+  "topico": "PEHIS-05",
+  "enunciado": "Relacione os líderes aos movimentos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Domingos José Martins\n\n2. Nunes Machado\n\n3. Cipriano Barata\n\n( ) Praieira.\n\n( ) Revolução de 1817.\n\n( ) Confederação do Equador.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Domingos José Martins representava o **comércio** no governo provisório.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0055",
+  "topico": "PEHIS-05",
+  "enunciado": "A Revolução de 1817 durou 75 dias, a partir de 6 de março. Ela terminou, portanto, no mês de",
+  "alternativas": {
+   "A": "junho.",
+   "B": "abril.",
+   "C": "dezembro.",
+   "D": "maio.",
+   "E": "agosto."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 25 dias restantes de março, 30 de abril e 20 de maio.\n\n- **A:** Passaria de **86** dias.\n- **B:** Seriam no máximo **55** dias.\n- **C:** Seriam mais de **269** dias.\n- **E:** Passaria de **147** dias.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0056",
+  "topico": "PEHIS-05",
+  "enunciado": "Para o governo imperial, Pernambuco era a \"província rebelde\". Entre 1817 e 1850, os motivos que se repetem nas revoltas são",
+  "alternativas": {
+   "A": "pedido de união com a Espanha.",
+   "B": "proibição do carnaval.",
+   "C": "excesso de impostos e perda de autonomia local.",
+   "D": "defesa da volta dos holandeses e do culto protestante.",
+   "E": "recusa ao comércio de açúcar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Centralização no Rio de Janeiro.\n\n- **A:** **Não** era a pauta.\n- **B:** **Não** era a pauta.\n- **D:** **Não** era a pauta.\n- **E:** Queriam **vender**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0057",
+  "topico": "PEHIS-05",
+  "enunciado": "Pobres, indígenas e negros fugidos lutaram pela volta de um imperador na Guerra dos Cabanos. O historiador explica o aparente paradoxo dizendo que eles",
+  "alternativas": {
+   "A": "defendiam a terra e o modo de vida ameaçados.",
+   "B": "queriam a restauração do domínio holandês.",
+   "C": "desejavam aumentar o poder dos grandes senhores de engenho.",
+   "D": "ignoravam qualquer interesse próprio.",
+   "E": "recebiam salário da corte portuguesa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O imperador simbolizava a ordem antiga.\n\n- **B:** **Não** queriam.\n- **C:** Lutavam **contra** o avanço deles.\n- **D:** **Tinham** interesses.\n- **E:** **Não** recebiam.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0058",
+  "topico": "PEHIS-05",
+  "enunciado": "O *Manifesto ao Mundo* pedia \"o comércio a retalho só para os cidadãos brasileiros\". A exigência se dirigia contra",
+  "alternativas": {
+   "A": "os comerciantes holandeses da WIC.",
+   "B": "o controle do comércio pelos portugueses.",
+   "C": "os feirantes de Caruaru.",
+   "D": "os jornais liberais.",
+   "E": "a venda de açúcar para o exterior pelos engenhos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Queixa popular no Recife.\n\n- **A:** Saíram em **1654**.\n- **C:** **Não** eram o alvo.\n- **D:** Eram os **autores**.\n- **E:** Trata do **varejo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0059",
+  "topico": "PEHIS-05",
+  "enunciado": "Assinale a alternativa que apresenta uma medida do governo provisório de 1817.",
+  "alternativas": {
+   "A": "Restauração do Poder Moderador.",
+   "B": "Libertação imediata de todas as pessoas escravizadas nos engenhos.",
+   "C": "Entrega do Recife aos ingleses.",
+   "D": "Coroação de um rei pernambucano.",
+   "E": "Extinção de impostos criados pela corte."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** E liberdade de consciência e de imprensa.\n\n- **A:** É da Carta de **1824**.\n- **B:** **Não** aboliu.\n- **C:** **Não** ocorreu.\n- **D:** Era **república**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-05-0060",
+  "topico": "PEHIS-05",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A Convenção de Beberibe, de 1821, resultou na saída do governador português.\n\nII. A Praieira ocorreu no período da Regência.\n\nIII. A bandeira atual de Pernambuco tem origem no movimento de 1817.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A Praieira é do **Segundo Reinado**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

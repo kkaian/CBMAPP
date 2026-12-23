@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEHIS-03-0041",
+  "topico": "PEHIS-03",
+  "enunciado": "O fundador de Olinda foi",
+  "alternativas": {
+   "A": "Duarte Coelho.",
+   "B": "Maurício de Nassau.",
+   "C": "Zumbi.",
+   "D": "Tomé de Sousa.",
+   "E": "o Conde da Boa Vista."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Vila em 1537.\n\n- **B:** Liga-se ao **Recife**.\n- **C:** Liderou **Palmares**.\n- **D:** Fundou **Salvador**.\n- **E:** Modernizou o **Recife**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0042",
+  "topico": "PEHIS-03",
+  "enunciado": "Os comerciantes portugueses do Recife eram chamados de",
+  "alternativas": {
+   "A": "cabanos.",
+   "B": "mascates.",
+   "C": "praieiros.",
+   "D": "papangus.",
+   "E": "guabirus."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Termo de desprezo dos olindenses.\n\n- **A:** São da guerra de **1832**.\n- **C:** São da revolta de **1848**.\n- **D:** São personagens do **carnaval**.\n- **E:** Eram os **conservadores** da época da Praieira.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0043",
+  "topico": "PEHIS-03",
+  "enunciado": "O aniversário comum de Olinda e do Recife é em",
+  "alternativas": {
+   "A": "7 de setembro.",
+   "B": "6 de março.",
+   "C": "9 de fevereiro.",
+   "D": "12 de março.",
+   "E": "20 de novembro."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Referência ao Foral de 1537.\n\n- **A:** É a **Independência**.\n- **B:** É a **Data Magna**.\n- **C:** É o **Dia do Frevo**.\n- **E:** É a **Consciência Negra**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0044",
+  "topico": "PEHIS-03",
+  "enunciado": "Os holandeses preferiram se instalar",
+  "alternativas": {
+   "A": "em Petrolina.",
+   "B": "em Garanhuns.",
+   "C": "em Triunfo.",
+   "D": "no Recife.",
+   "E": "em Olinda."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Plano, com porto e água.\n\n- **A:** Fica no **Sertão**.\n- **B:** Fica no **interior**.\n- **C:** Fica no **Sertão**.\n- **E:** Foi **incendiada**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0045",
+  "topico": "PEHIS-03",
+  "enunciado": "A frase \"ó linda situação para uma vila!\", ligada ao nome de Olinda, deve ser tratada como",
+  "alternativas": {
+   "A": "trecho do Foral assinado por Duarte Coelho em 1537.",
+   "B": "ordem escrita do rei de Portugal.",
+   "C": "tradição popular, sem documento que a comprove.",
+   "D": "anotação de Nassau sobre o Recife.",
+   "E": "verso do hino de Pernambuco."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Lenda, e não fonte.\n\n- **A:** **Não** está no documento.\n- **B:** **Não** é.\n- **D:** **Não** é.\n- **E:** **Não** é.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0046",
+  "topico": "PEHIS-03",
+  "enunciado": "O **palácio de Friburgo**, o jardim botânico e as pontes do Recife do século XVII são obras associadas ao governo de",
+  "alternativas": {
+   "A": "Francisco do Rego Barros.",
+   "B": "Maurício de Nassau.",
+   "C": "Duarte Coelho.",
+   "D": "Sérgio Loreto.",
+   "E": "Agamenon Magalhães."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Entre 1637 e 1644.\n\n- **A:** É o Conde da **Boa Vista**, século XIX.\n- **C:** É do **século XVI**.\n- **D:** É dos anos **1920**.\n- **E:** É do **século XX**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0047",
+  "topico": "PEHIS-03",
+  "enunciado": "O engenheiro francês que projetou o Teatro de Santa Isabel foi",
+  "alternativas": {
+   "A": "Vauthier.",
+   "B": "Brennand.",
+   "C": "Cochrane.",
+   "D": "Frans Post.",
+   "E": "Marcgraf."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Trazido pelo Conde da Boa Vista.\n\n- **B:** Foi **ceramista**.\n- **C:** Comandou **esquadra** em 1824.\n- **D:** Foi **pintor** holandês.\n- **E:** Foi **naturalista**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0048",
+  "topico": "PEHIS-03",
+  "enunciado": "A Guerra dos Mascates teve como efeito para o Recife",
+  "alternativas": {
+   "A": "a volta dos holandeses.",
+   "B": "a elevação imediata a capital da província.",
+   "C": "a transferência dos mascates para a Bahia.",
+   "D": "a perda do porto para Olinda, por decisão do rei.",
+   "E": "a confirmação de sua condição de vila."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A Coroa apoiou os comerciantes.\n\n- **A:** Saíram em **1654**.\n- **B:** Só em **1827**.\n- **C:** **Ficaram**.\n- **D:** **Não** perdeu.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0049",
+  "topico": "PEHIS-03",
+  "enunciado": "Antes de ter câmara própria, o Recife",
+  "alternativas": {
+   "A": "era administrado por Olinda.",
+   "B": "já era a sede da província do Império.",
+   "C": "era uma cidade espanhola.",
+   "D": "pertencia à capitania de Itamaracá.",
+   "E": "era governado por um conselho indígena."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Motivo da disputa.\n\n- **B:** O Império é de **1822**.\n- **C:** **Não** era.\n- **D:** Era de **Pernambuco**.\n- **E:** **Não** era.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0050",
+  "topico": "PEHIS-03",
+  "enunciado": "A avenida **Boa Viagem**, no Recife, foi aberta nos anos 1920, no governo de",
+  "alternativas": {
+   "A": "Maurício de Nassau.",
+   "B": "Paes de Andrade.",
+   "C": "Rosa e Silva.",
+   "D": "Sérgio Loreto.",
+   "E": "Miguel Arraes."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Entre 1922 e 1926.\n\n- **A:** É do **século XVII**.\n- **B:** É do **século XIX**.\n- **C:** Dominou até **1911**.\n- **E:** É dos anos **1960**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0051",
+  "topico": "PEHIS-03",
+  "enunciado": "A sinagoga Kahal Zur Israel é historicamente importante por ser",
+  "alternativas": {
+   "A": "a sede da Companhia das Índias.",
+   "B": "a maior igreja católica de Olinda.",
+   "C": "a primeira das Américas.",
+   "D": "o primeiro terreiro de Pernambuco.",
+   "E": "o local da execução de Frei Caneca."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Período de Nassau.\n\n- **A:** **Não** era.\n- **B:** É um templo **judaico**.\n- **D:** É o Sítio de **Pai Adão**.\n- **E:** Foi no Forte das **Cinco Pontas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0052",
+  "topico": "PEHIS-03",
+  "enunciado": "A criação dos cursos jurídicos em 1827, pouco depois da Independência, atendia à necessidade de",
+  "alternativas": {
+   "A": "treinar soldados para a Guerra dos Mascates.",
+   "B": "substituir as escolas de medicina.",
+   "C": "ensinar holandês aos comerciantes do Recife.",
+   "D": "preparar padres para a catequese.",
+   "E": "formar quadros para o novo Estado brasileiro."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Juízes, políticos e administradores.\n\n- **A:** Foi em **1710**.\n- **B:** **Não** era o objetivo.\n- **C:** **Não** era o objetivo.\n- **D:** Era do **seminário**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0053",
+  "topico": "PEHIS-03",
+  "enunciado": "O crescimento de moradias nos **morros** do Recife, no século XX, relaciona-se",
+  "alternativas": {
+   "A": "ao fim da navegação nos rios.",
+   "B": "à expulsão de pobres dos mocambos das áreas baixas.",
+   "C": "à criação do bispado de Olinda.",
+   "D": "à fuga dos senhores de engenho durante a guerra holandesa.",
+   "E": "à construção de fortes portugueses no alto."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Política dos anos 1930 e 1940.\n\n- **A:** **Não** é a causa.\n- **C:** É de **1676**.\n- **D:** É do século **XVII**.\n- **E:** **Não** é a causa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0054",
+  "topico": "PEHIS-03",
+  "enunciado": "Relacione as datas aos fatos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. 1823\n\n2. 1631\n\n3. 1537\n\n( ) Incêndio de Olinda.\n\n( ) Foral de Olinda.\n\n( ) Recife elevado a cidade.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "1 – 3 – 2.",
+   "E": "2 – 3 – 1."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Quatro anos depois de virar cidade, em **1827**, o Recife vira capital.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0055",
+  "topico": "PEHIS-03",
+  "enunciado": "Um guia turístico diz: \"Olinda foi destruída por Nassau\". O erro é que",
+  "alternativas": {
+   "A": "o incêndio ocorreu seis anos antes da chegada dele.",
+   "B": "quem incendiou a vila foram os mascates.",
+   "C": "Nassau governava Olinda, e não o Recife.",
+   "D": "o incêndio ocorreu depois de 1654.",
+   "E": "Olinda nunca sofreu incêndio, segundo os documentos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 1631 e 1637.\n\n- **B:** Foram os **holandeses**.\n- **C:** Governava a partir do **Recife**.\n- **D:** Foi em **1631**.\n- **E:** **Sofreu**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0056",
+  "topico": "PEHIS-03",
+  "enunciado": "\"Duas cidades vizinhas, duas elites rivais.\" No início do século XVIII, a rivalidade entre Olinda e Recife unia motivos",
+  "alternativas": {
+   "A": "esportivos e festivos.",
+   "B": "religiosos: católicos contra protestantes holandeses.",
+   "C": "econômicos e políticos: dívidas e controle da câmara.",
+   "D": "raciais: indígenas contra africanos.",
+   "E": "militares: portugueses contra franceses."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Os dois lados da mesma disputa.\n\n- **A:** **Não** é o tema.\n- **B:** Ambas eram **católicas**.\n- **D:** **Não** era o eixo.\n- **E:** **Não** era o caso.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0057",
+  "topico": "PEHIS-03",
+  "enunciado": "O centro histórico de Olinda é Patrimônio Mundial, e o frevo é patrimônio da humanidade. A diferença entre os títulos é que",
+  "alternativas": {
+   "A": "um foi dado pelo Iphan; o outro, pela prefeitura de Olinda.",
+   "B": "um vale só no Brasil; o outro, na Europa.",
+   "C": "os dois tratam de prédios.",
+   "D": "os dois foram dados em 1537.",
+   "E": "um reconhece um lugar construído; o outro, uma prática cultural."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Material e imaterial.\n\n- **A:** Os dois são da **UNESCO**.\n- **B:** São **mundiais**.\n- **C:** O frevo é **imaterial**.\n- **D:** São de **1982** e **2012**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0058",
+  "topico": "PEHIS-03",
+  "enunciado": "O geógrafo que observa o Recife explica as enchentes pela localização da cidade. Historicamente, essa localização foi escolhida",
+  "alternativas": {
+   "A": "por ordem dos bandeirantes paulistas.",
+   "B": "pela ausência de rios na região.",
+   "C": "pela altura das colinas, que facilita a defesa.",
+   "D": "pelo porto, apesar do terreno baixo e alagado.",
+   "E": "pela distância do mar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A função comercial falou mais alto.\n\n- **A:** **Não** foi.\n- **B:** Há **Capibaribe** e Beberibe.\n- **C:** É o caso de **Olinda**.\n- **E:** Fica **no** litoral.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0059",
+  "topico": "PEHIS-03",
+  "enunciado": "Assinale a alternativa que associa corretamente a transformação urbana ao período.",
+  "alternativas": {
+   "A": "Teatro de Santa Isabel – governo de Duarte Coelho no século XVI.",
+   "B": "Cidade Maurícia – domínio holandês.",
+   "C": "Liga Social contra o Mocambo – Império.",
+   "D": "Fundação de Olinda – período holandês.",
+   "E": "Avenida Boa Viagem – Guerra dos Mascates."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Século XVII.\n\n- **A:** É de **1850**.\n- **C:** É de **1939**.\n- **D:** É de **1537**.\n- **E:** É dos anos **1920**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0060",
+  "topico": "PEHIS-03",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Recife foi a primeira capital de Pernambuco.\n\nII. O terreno alto de Olinda foi visto pelos holandeses como difícil de defender com poucos homens.\n\nIII. O curso jurídico de Olinda foi transferido para o Recife.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A sede era **Olinda**; o Recife só vira capital em 1827.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

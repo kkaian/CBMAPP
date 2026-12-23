@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEHIS-01-0041",
+  "topico": "PEHIS-01",
+  "enunciado": "O rei de Portugal que implantou as capitanias hereditárias foi",
+  "alternativas": {
+   "A": "D. Manuel I, o Venturoso.",
+   "B": "D. Pedro I.",
+   "C": "D. Sebastião.",
+   "D": "D. João VI.",
+   "E": "D. João III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Em 1534.\n\n- **A:** Reinava em **1500**.\n- **B:** É do **Brasil** independente.\n- **C:** Reinou **depois**, a partir de 1557.\n- **D:** Veio ao Brasil em **1808**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0042",
+  "topico": "PEHIS-01",
+  "enunciado": "Os povos do litoral pernambucano falavam línguas do tronco",
+  "alternativas": {
+   "A": "banto.",
+   "B": "tupi.",
+   "C": "latino.",
+   "D": "germânico.",
+   "E": "quéchua."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os do interior eram chamados de tapuias.\n\n- **A:** É da **África**.\n- **C:** É o do **português**.\n- **D:** É do **norte** da Europa.\n- **E:** É dos **Andes**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0043",
+  "topico": "PEHIS-01",
+  "enunciado": "A sede da capitania de Pernambuco, no século XVI, era",
+  "alternativas": {
+   "A": "Olinda.",
+   "B": "São Vicente.",
+   "C": "Salvador.",
+   "D": "Petrolina.",
+   "E": "Caruaru."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Fundada por Duarte Coelho.\n\n- **B:** Era **outra** capitania.\n- **C:** Era a sede do **Governo-Geral**.\n- **D:** É cidade **recente**, no Sertão.\n- **E:** Surgiu **depois**, no Agreste.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0044",
+  "topico": "PEHIS-01",
+  "enunciado": "Nas trocas com os portugueses, os indígenas recebiam",
+  "alternativas": {
+   "A": "lotes de terra com escritura.",
+   "B": "títulos de nobreza.",
+   "C": "passagens para a Europa.",
+   "D": "salário em moedas de ouro.",
+   "E": "machados, facas e tecidos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Era o escambo.\n\n- **A:** A terra era doada a **colonos**.\n- **B:** **Não** era a prática.\n- **C:** **Não** era a prática.\n- **D:** **Não** havia salário.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0045",
+  "topico": "PEHIS-01",
+  "enunciado": "O nome **Nova Lusitânia**, dado por Duarte Coelho à capitania, revela a intenção de",
+  "alternativas": {
+   "A": "homenagear os indígenas tabajaras, que eram seus aliados na região.",
+   "B": "indicar que a terra pertencia à Espanha.",
+   "C": "criar nas novas terras uma sociedade à imagem de Portugal.",
+   "D": "agradar aos franceses que negociavam pau-brasil.",
+   "E": "romper com o rei e fundar um país independente."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Lusitânia é o nome antigo da região portuguesa.\n\n- **A:** O nome é **português**.\n- **B:** Era de **Portugal**.\n- **D:** Eram **rivais**.\n- **E:** Ele era **súdito** leal.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0046",
+  "topico": "PEHIS-01",
+  "enunciado": "O pau-brasil interessava aos europeus porque dele se tirava",
+  "alternativas": {
+   "A": "um remédio contra a varíola.",
+   "B": "o papel usado nos documentos oficiais.",
+   "C": "a borracha.",
+   "D": "um corante para tecidos.",
+   "E": "um tipo de açúcar escuro."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Tinta vermelha.\n\n- **A:** **Não** tinha esse uso.\n- **B:** **Não** era o uso.\n- **C:** Vem da **seringueira**.\n- **E:** Vem da **cana**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0047",
+  "topico": "PEHIS-01",
+  "enunciado": "As **feitorias** instaladas no litoral antes de 1534 funcionavam como",
+  "alternativas": {
+   "A": "depósitos fortificados para guardar o pau-brasil.",
+   "B": "cidades planejadas, com câmara municipal e igreja matriz.",
+   "C": "prisões para degredados.",
+   "D": "fábricas de tecidos de algodão.",
+   "E": "escolas para catequizar crianças indígenas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sem povoamento permanente.\n\n- **B:** As vilas vieram **depois**.\n- **C:** **Não** era a função.\n- **D:** **Não** eram fábricas.\n- **E:** Eram do trabalho dos **jesuítas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0048",
+  "topico": "PEHIS-01",
+  "enunciado": "O primeiro governador-geral do Brasil, que chegou em 1549, foi",
+  "alternativas": {
+   "A": "Maurício de Nassau.",
+   "B": "Tomé de Sousa.",
+   "C": "Cristóvão Jacques.",
+   "D": "Duarte Coelho.",
+   "E": "Matias de Albuquerque."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Instalou-se em Salvador.\n\n- **A:** É do período **holandês**.\n- **C:** Instalou a **feitoria**.\n- **D:** Era **donatário**.\n- **E:** Resistiu aos **holandeses**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0049",
+  "topico": "PEHIS-01",
+  "enunciado": "O **canal de Santa Cruz**, no início da colonização, ficava na divisa entre",
+  "alternativas": {
+   "A": "o Agreste e o Sertão.",
+   "B": "Pernambuco e Bahia.",
+   "C": "Pernambuco e Itamaracá.",
+   "D": "Olinda e Recife.",
+   "E": "Portugal e Espanha na América."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Duas capitanias distintas.\n\n- **A:** O canal fica no **litoral**.\n- **B:** O limite sul era o **São Francisco**.\n- **D:** **Não** eram capitanias.\n- **E:** Era a linha de **Tordesilhas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0050",
+  "topico": "PEHIS-01",
+  "enunciado": "Sobre a sucessão nas capitanias, é correto afirmar que",
+  "alternativas": {
+   "A": "os colonos elegiam um novo donatário.",
+   "B": "a terra voltava ao rei a cada quatro anos.",
+   "C": "a capitania era vendida em leilão.",
+   "D": "o governador-geral escolhia o sucessor.",
+   "E": "a posse passava ao herdeiro do donatário."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Por isso, \"hereditárias\".\n\n- **A:** **Não** havia eleição.\n- **B:** **Não** havia mandato.\n- **C:** O donatário **não** podia vender.\n- **D:** Era por **herança**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0051",
+  "topico": "PEHIS-01",
+  "enunciado": "Um texto diz que a Coroa \"repassou a conta da colonização\". A frase se refere ao fato de que",
+  "alternativas": {
+   "A": "os indígenas pagavam impostos em moeda ao rei.",
+   "B": "os colonos recebiam salário mensal da Coroa.",
+   "C": "a Espanha financiou as vilas portuguesas.",
+   "D": "os donatários deviam investir recursos próprios.",
+   "E": "os holandeses administravam as vilas desde 1534."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Portugal tinha pouco dinheiro.\n\n- **A:** **Não** pagavam em moeda.\n- **B:** **Não** recebiam.\n- **C:** Eram países **distintos**.\n- **E:** Chegaram em **1630**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0052",
+  "topico": "PEHIS-01",
+  "enunciado": "Entre as dificuldades que levaram ao fracasso de várias capitanias está",
+  "alternativas": {
+   "A": "o isolamento entre elas e a distância de Portugal.",
+   "B": "a presença de tropas dos Estados Unidos.",
+   "C": "a concorrência das usinas a vapor instaladas em São Paulo.",
+   "D": "a proibição de plantar cana.",
+   "E": "o excesso de trabalhadores assalariados."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Somados à falta de dinheiro e à resistência indígena.\n\n- **B:** O país **não** existia.\n- **C:** As usinas são do fim do século **XIX**.\n- **D:** O plantio era **incentivado**.\n- **E:** **Não** havia.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0053",
+  "topico": "PEHIS-01",
+  "enunciado": "A respeito dos **potiguaras**, é correto afirmar que, no século XVI,",
+  "alternativas": {
+   "A": "foram os principais aliados de Duarte Coelho.",
+   "B": "resistiram aos portugueses, próximos dos franceses.",
+   "C": "vieram da África com os primeiros engenhos.",
+   "D": "fundaram a cidade do Recife.",
+   "E": "governaram a vila de Olinda ao lado de Brites."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Viviam mais ao norte.\n\n- **A:** Foram os **tabajaras**.\n- **C:** Eram **indígenas**.\n- **D:** **Não** fundaram.\n- **E:** **Não** governaram.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0054",
+  "topico": "PEHIS-01",
+  "enunciado": "Relacione os nomes às ações e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Jerônimo de Albuquerque\n\n2. Brites de Albuquerque\n\n3. Cristóvão Jacques\n\n( ) Instalou feitoria no litoral, em 1516.\n\n( ) Uniu-se à filha do chefe Arcoverde.\n\n( ) Governou a capitania na ausência do marido.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Jerônimo era **irmão** de Brites e cunhado do donatário.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0055",
+  "topico": "PEHIS-01",
+  "enunciado": "Um estudante afirma: \"Com o Governo-Geral, os donatários perderam as capitanias\". A correção adequada é que",
+  "alternativas": {
+   "A": "as capitanias continuaram, agora com um poder central acima delas.",
+   "B": "o Governo-Geral só valeu para Pernambuco e São Vicente, que prosperaram.",
+   "C": "as capitanias foram entregues à Igreja.",
+   "D": "os donatários passaram a ser eleitos pelos colonos.",
+   "E": "o Governo-Geral foi criado antes das capitanias."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O objetivo era coordenar.\n\n- **B:** Valeu para a **colônia**.\n- **C:** **Não** foram.\n- **D:** **Não** houve eleição.\n- **E:** As capitanias são de **1534**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0056",
+  "topico": "PEHIS-01",
+  "enunciado": "A união de Jerônimo de Albuquerque com a filha de Arcoverde costuma ser citada como exemplo de aliança. Uma leitura crítica acrescenta que",
+  "alternativas": {
+   "A": "a união deu aos tabajaras o governo da capitania.",
+   "B": "os portugueses deixaram de tomar terras.",
+   "C": "as alianças conviveram com guerra e escravização de outros povos.",
+   "D": "os casamentos eram proibidos pela Coroa.",
+   "E": "todos os povos indígenas passaram a viver em paz com os colonos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Contra os caetés, por exemplo.\n\n- **A:** **Não** deu.\n- **B:** A ocupação **continuou**.\n- **D:** Eram **tolerados**.\n- **E:** Os **caetés** resistiram.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0057",
+  "topico": "PEHIS-01",
+  "enunciado": "O território da capitania de Pernambuco era muito maior que o do Estado atual. As principais perdas ocorreram",
+  "alternativas": {
+   "A": "em 1988, com a nova Constituição.",
+   "B": "no século XIX, como punição por revoltas.",
+   "C": "em 1654, por acordo com os holandeses.",
+   "D": "em 1549, pela criação do Governo-Geral.",
+   "E": "em 1534, por erro na carta de doação do rei."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 1817 e 1824.\n\n- **A:** Nela, o Estado **recuperou** Fernando de Noronha.\n- **C:** Eles foram **expulsos**.\n- **D:** **Não** cortou o território.\n- **E:** A capitania já nasceu **grande**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0058",
+  "topico": "PEHIS-01",
+  "enunciado": "Considere: \"Não havia rei nem fé entre eles, dizia o cronista europeu do século XVI\". Ao usar esse trecho como fonte, o historiador deve",
+  "alternativas": {
+   "A": "descartá-lo, pois texto antigo não serve à História.",
+   "B": "concluir que os povos do litoral eram todos iguais.",
+   "C": "usá-lo para justificar a escravização.",
+   "D": "aceitá-lo como prova de que os indígenas não tinham religião.",
+   "E": "notar que ele traz o olhar do colonizador."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Fonte parcial, a ser comparada com outras.\n\n- **A:** Serve, com **crítica**.\n- **B:** Eram **diversos**.\n- **C:** Seria **preconceito**.\n- **D:** É visão **externa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0059",
+  "topico": "PEHIS-01",
+  "enunciado": "Assinale a alternativa que apresenta relação correta de causa e consequência.",
+  "alternativas": {
+   "A": "Epidemias → aumento da população indígena.",
+   "B": "Criação do Governo-Geral → independência de Pernambuco.",
+   "C": "Aliança com os tabajaras → fim do cultivo de cana.",
+   "D": "Presença do donatário e das famílias → fixação dos colonos em Pernambuco.",
+   "E": "Escambo do pau-brasil → formação de grandes cidades no Sertão pernambucano."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Diferente das capitanias abandonadas.\n\n- **A:** Causaram **mortes**.\n- **B:** Buscava **centralizar**.\n- **C:** A paz **favoreceu** a cana.\n- **E:** O escambo era no **litoral**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0060",
+  "topico": "PEHIS-01",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A maioria dos donatários administrou pessoalmente suas terras.\n\nII. O oeste da atual Bahia já pertenceu a Pernambuco.\n\nIII. A tradição situa em Igarassu o começo da ocupação de Duarte Coelho.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Muitos donatários **nunca vieram** ao Brasil.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
