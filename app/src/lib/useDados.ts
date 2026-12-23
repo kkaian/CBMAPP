@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { doConcurso, registrosDoConcurso } from './concurso'
+import { concurso, doConcurso, registrosDoConcurso } from './concurso'
 import { db, lerConfig } from './db'
 
 // Dados de progresso do aparelho, só do concurso aberto, atualizados automaticamente quando mudam.
@@ -28,8 +28,6 @@ export function useRedacoes() {
   return useLiveQuery(async () => registrosDoConcurso(await db.redacoes.toArray()), [])
 }
 
-export const META_PADRAO = 40
-
 export function useMetaDiaria() {
-  return useLiveQuery(() => lerConfig<number>('metaDiaria', META_PADRAO), []) ?? META_PADRAO
+  return useLiveQuery(() => lerConfig<number>(concurso.chaveMeta, concurso.metaPadrao), []) ?? concurso.metaPadrao
 }

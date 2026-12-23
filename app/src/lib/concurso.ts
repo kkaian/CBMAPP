@@ -22,6 +22,9 @@ export interface Concurso {
   ordemCaderno: string[]
   resumoProva: string
   cobraMetas: boolean // meta não cumprida tira XP
+  minRespostas: number // respostas no tópico para o status aparecer
+  metaPadrao: number // meta diária de quem nunca mudou
+  chaveMeta: string // cada concurso guarda a sua meta
   redacao: { materia: string; max: number; minimo: number; linhasMin: number; linhasMax: number; porCriterio: boolean; metas: number[] }
 }
 
@@ -36,6 +39,7 @@ export const CONCURSOS: Record<ConcursoId, Concurso> = {
     // P1 primeiro, na ordem do caderno do Cebraspe; depois P2
     ordemCaderno: ['PT', 'ING', 'INF', 'MAT', 'RLM', 'LEG', 'CDH', 'FIS', 'QUI', 'BIO', 'MEC'],
     resumoProva: '120 itens (50 da P1 + 70 da P2) · 4h30', cobraMetas: true,
+    minRespostas: 10, metaPadrao: 40, chaveMeta: 'metaDiaria',
     redacao: { materia: 'RED', max: 30, minimo: 15, linhasMin: 0, linhasMax: 30, porCriterio: false, metas: [15, 18, 20, 22, 25, 28] },
   },
   cbmpe: {
@@ -45,6 +49,7 @@ export const CONCURSOS: Record<ConcursoId, Concurso> = {
     porItemMs: 150_000,
     ordemCaderno: ['PEPT', 'PEINF', 'PEMAT', 'PERLM', 'PEFIS', 'PEBIO', 'PEDCO', 'PEATU', 'PEHIS'],
     resumoProva: '60 questões (30 + 10 + 20) · 4h, já descontada 1h para a redação', cobraMetas: false, // ligar quando o banco estiver pronto
+    minRespostas: 20, metaPadrao: 20, chaveMeta: 'metaDiaria.cbmpe',
     redacao: { materia: 'PERED', max: 40, minimo: 12, linhasMin: 15, linhasMax: 20, porCriterio: true, metas: [12, 20, 25, 30, 34, 38] },
   },
 }

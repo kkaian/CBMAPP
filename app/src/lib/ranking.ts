@@ -59,7 +59,7 @@ export async function montarResumo(): Promise<ResumoPublico> {
   const respSemana = daSemana(respostas)
   const julgadasSemana = respSemana.filter((r) => r.correta !== null)
   const redacoes = registrosDoConcurso(await db.redacoes.toArray())
-  const metaDiaria = await lerConfig<number>('metaDiaria', 40)
+  const metaDiaria = await lerConfig<number>(concurso.chaveMeta, concurso.metaPadrao)
   const extrato = extratoXp({ respostas, leituras, simulados, redacoes, metaDiaria, todas })
   const xp = extrato.total
   const p = patente(xp)

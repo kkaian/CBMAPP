@@ -747,6 +747,7 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **CBMPE: status por tópico a partir de 20 respostas e meta diária de 20** (pedido do usuário; o CBMAL segue com 10 e 40). Valores em `concurso.ts` (`minRespostas`, `metaPadrao`). Cada concurso guarda a sua meta no aparelho (`chaveMeta`), então mudar uma não mexe na outra; as questões contadas seguem somando os dois. Com 12 questões por tópico, chegar a 20 ainda exige repetir; ao povoar, deixa de exigir. A missão de foco do dia passou de 25 para 20 no CBMPE, para não passar da meta. **Parado aqui: esperando o usuário enviar as leis.**
 - **23/12** — **Biologia do CBMPE: 24 tópicos e 288 questões** (12 por tópico; meta 40). **Fecha o Bloco II.**
   - **Conteúdo:** 10 tópicos escritos do zero (02 a 05, 11, 19, 20, 22, 23 e 24); os outros 14 mantêm a teoria do CBMAL com complemento.
   - **CBMAL também mudou:** BIO-07 passou a ensinar o desengasgo da AHA de 2025 (5 golpes nas costas + 5 compressões abdominais), com nota em BIO-07-0036 e BIO-07-0053. Os gabaritos não mudaram.

@@ -92,8 +92,8 @@ export default function Perfil() {
       <Secao>Configurações</Secao>
       <Card className="text-sm">
         <label className="flex justify-between items-center">
-          <span>Meta diária (itens, somando os dois concursos)</span>
-          <select value={meta} onChange={(e) => void gravarConfig('metaDiaria', Number(e.target.value))} className="bg-card2 rounded-lg px-2 py-1">
+          <span>Meta diária no {concurso.sigla} (conta itens dos dois concursos)</span>
+          <select value={meta} onChange={(e) => void gravarConfig(concurso.chaveMeta, Number(e.target.value))} className="bg-card2 rounded-lg px-2 py-1">
             {[20, 30, 40, 50, 60, 80, 100].map((v) => <option key={v} value={v}>{v}</option>)}
           </select>
         </label>

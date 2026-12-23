@@ -7,7 +7,7 @@ import { Anel, Botao, Card, Carregando, Pill, Secao } from '../components/ui'
 import { acharTopico, coberturaDoBanco, itensNoBanco, useIndice } from '../lib/conteudo'
 import { concurso } from '../lib/concurso'
 import { diaLocal, diasEntre, formatarDia, somarDias } from '../lib/datas'
-import { calcularStreak, condecoracoes, extratoXp, diasComEstudo, metaTrilhaSemanal, metasMensais, montarMissao, patente } from '../lib/stats'
+import { MIN_RESPOSTAS, calcularStreak, condecoracoes, extratoXp, diasComEstudo, metaTrilhaSemanal, metasMensais, montarMissao, patente } from '../lib/stats'
 import { useLeituras, useMetaDiaria, useRedacoes, useRespostas, useRevisoes, useSimuladosConcluidos, useTodasRespostas } from '../lib/useDados'
 
 function saudacao() {
@@ -183,7 +183,7 @@ export default function Inicio() {
           <Secao>Primeiros passos</Secao>
           <Card className="text-sm text-suave">
             Responda itens em qualquer tópico. Antes de cada resposta, marque se tem <b className="text-texto">certeza</b>, <b className="text-texto">dúvida</b> ou se é <b className="text-texto">chute</b>: {concurso.erroAnula ? 'é isso que mostra, depois, onde vale arriscar e onde deixar em branco.' : 'é isso que mostra, depois, o que você sabe de verdade e o que acertou na sorte.'}
-            O diagnóstico de cada tópico aparece a partir de 10 respostas.
+            O diagnóstico de cada tópico aparece a partir de {MIN_RESPOSTAS} respostas.
           </Card>
         </>
       )}

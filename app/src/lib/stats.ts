@@ -11,10 +11,10 @@ export const STATUS_INFO: Record<Status, { rotulo: string; cor: string; emoji: s
   construcao: { rotulo: 'Em construção', cor: 'orange', emoji: '🟠', recomendacao: 'Releia o resumo e treine itens fáceis e médios.' },
   bom: { rotulo: 'Bom', cor: 'yellow', emoji: '🟡', recomendacao: 'Treine itens difíceis para consolidar.' },
   dominado: { rotulo: 'Dominado', cor: 'green', emoji: '🟢', recomendacao: 'Só manutenção: revisão espaçada e simulados.' },
-  semdados: { rotulo: 'Sem dados', cor: 'gray', emoji: '⚪', recomendacao: 'Responda pelo menos 10 itens para o diagnóstico.' },
+  semdados: { rotulo: 'Sem dados', cor: 'gray', emoji: '⚪', recomendacao: `Responda pelo menos ${concurso.minRespostas} itens para o diagnóstico.` },
 }
 
-export const MIN_RESPOSTAS = 10
+export const MIN_RESPOSTAS = concurso.minRespostas
 const JANELA = 30
 
 export interface Diagnostico {
@@ -210,7 +210,7 @@ export interface ExtratoXp {
   emRisco: number // quanto se perde se a sequência atual quebrar
 }
 
-export function extratoXp({ respostas, leituras, simulados = [], redacoes = [], metaDiaria = 40, todas = respostas }: DadosXp, hoje = diaLocal()): ExtratoXp {
+export function extratoXp({ respostas, leituras, simulados = [], redacoes = [], metaDiaria = concurso.metaPadrao, todas = respostas }: DadosXp, hoje = diaLocal()): ExtratoXp {
   const base: Record<string, number> = {}
   const somar = (iso: string, v: number) => { const d = diaLocal(new Date(iso)); base[d] = (base[d] ?? 0) + v }
   // Valor da questão: ± pela confiança (certa soma, errada tira), branco +1.
@@ -615,7 +615,7 @@ export function montarMissao(
 
   const focoTopico = focoDeHoje ?? focoSemana ?? criticos[0] ?? menosVisto ?? null
 
-  const focoMeta = 25
+  const focoMeta = Math.min(25, Math.max(metaItens, concurso.metaPadrao)) // nunca maior que a meta do dia (CBMPE: 20)
   const focoFeitos = focoTopico ? deHoje.filter((r) => r.topico === focoTopico && r.modo === 'treino').length : 0
 
   const lidosHoje = new Set(leituras.filter((l) => diaLocal(new Date(l.criadaEm)) === hoje).map((l) => l.topico))

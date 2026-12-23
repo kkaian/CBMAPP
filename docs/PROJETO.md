@@ -310,7 +310,7 @@ Para cada tópico, calculado sobre as **últimas 30 respostas** (as recentes pes
 | 70–85% | 🟡 Bom | Itens difíceis |
 | > 85% | 🟢 Dominado | Só manutenção: revisão espaçada e simulados |
 
-- Com menos de 10 respostas no tópico: status **⚪ Sem dados** (não dá para julgar ainda).
+- Com menos de 10 respostas no tópico (20 no CBMPE, `minRespostas` em `concurso.ts`): status **⚪ Sem dados** (não dá para julgar ainda).
 - **Gráfico semanal** por tópico e por matéria (ex.: "FIS-12 saiu de 45% para 72% em 3 semanas").
 - **Mapa do edital:** os 138 tópicos como mosaico colorido pelo status. Ver o mapa ficando verde.
 
