@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-12-0013",
+  "topico": "PEBIO-12",
+  "enunciado": "A ordem de organização do corpo, do mais simples ao mais complexo, é",
+  "alternativas": {
+   "A": "órgão, tecido, célula, sistema.",
+   "B": "célula, tecido, órgão, sistema.",
+   "C": "célula, órgão, tecido, sistema.",
+   "D": "sistema, órgão, tecido, célula.",
+   "E": "tecido, célula, sistema, órgão."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O conjunto forma o organismo.\n\n- **A:** Está **invertida**.\n- **C:** O **tecido** forma o órgão.\n- **D:** É do mais **complexo** ao mais simples.\n- **E:** A **célula** vem primeiro.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0014",
+  "topico": "PEBIO-12",
+  "enunciado": "A pele tem como função",
+  "alternativas": {
+   "A": "proteger, regular a temperatura e perceber estímulos.",
+   "B": "bombear o sangue.",
+   "C": "produzir óvulos.",
+   "D": "digerir gorduras.",
+   "E": "filtrar o sangue e formar a urina que vai para a bexiga."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Também produz vitamina D com o sol.\n\n- **B:** Isso é do **coração**.\n- **C:** Isso é dos **ovários**.\n- **D:** Isso é do **intestino**.\n- **E:** Isso é dos **rins**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0015",
+  "topico": "PEBIO-12",
+  "enunciado": "O pigmento que dá cor à pele e protege do sol é a",
+  "alternativas": {
+   "A": "insulina.",
+   "B": "hemoglobina.",
+   "C": "clorofila.",
+   "D": "melanina.",
+   "E": "queratina."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Produzida pelos melanócitos.\n\n- **A:** É **hormônio**.\n- **B:** Transporta **oxigênio**.\n- **C:** É das **plantas**.\n- **E:** Dá **resistência**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0016",
+  "topico": "PEBIO-12",
+  "enunciado": "A camada da pele com vasos, nervos e glândulas é a",
+  "alternativas": {
+   "A": "melanina.",
+   "B": "epiderme.",
+   "C": "derme.",
+   "D": "unha.",
+   "E": "camada córnea."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Fica abaixo da epiderme.\n\n- **A:** É **pigmento**.\n- **B:** **Não** tem vasos.\n- **D:** É **anexo** de queratina.\n- **E:** É de células **mortas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0017",
+  "topico": "PEBIO-12",
+  "enunciado": "O equilíbrio interno do corpo é chamado de",
+  "alternativas": {
+   "A": "hemostasia.",
+   "B": "osmose.",
+   "C": "metástase.",
+   "D": "homeostase.",
+   "E": "mitose."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mantém temperatura, pH e glicose.\n\n- **A:** É a parada do **sangramento**.\n- **B:** É passagem de **água**.\n- **C:** É espalhamento de **câncer**.\n- **E:** É **divisão** celular.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0018",
+  "topico": "PEBIO-12",
+  "enunciado": "O posicionamento **anatômico** de referência é com o corpo",
+  "alternativas": {
+   "A": "em pé, de frente, com as palmas para a frente.",
+   "B": "deitado de lado, com as pernas dobradas.",
+   "C": "sentado, com as mãos nos joelhos.",
+   "D": "deitado de bruços.",
+   "E": "em pé, com as palmas para trás e a cabeça virada de lado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Base para os termos de direção.\n\n- **B:** É posição **lateral**.\n- **C:** Não é o **padrão**.\n- **D:** É decúbito **ventral**.\n- **E:** As palmas vão para a **frente**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0019",
+  "topico": "PEBIO-12",
+  "enunciado": "Uma queimadura que atinge só a **epiderme**, com vermelhidão e dor, é de",
+  "alternativas": {
+   "A": "quarto grau.",
+   "B": "primeiro grau.",
+   "C": "terceiro grau.",
+   "D": "grau impossível de definir sem exame de sangue.",
+   "E": "segundo grau."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Como a queimadura leve de sol.\n\n- **A:** Atinge músculo e **osso**.\n- **C:** Atinge **toda** a pele.\n- **D:** O aspecto **indica**.\n- **E:** Forma **bolhas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0020",
+  "topico": "PEBIO-12",
+  "enunciado": "Queimaduras de terceiro grau podem doer pouco no centro porque",
+  "alternativas": {
+   "A": "a pele já cicatrizou.",
+   "B": "o sangue esfria a região atingida em poucos segundos.",
+   "C": "a epiderme tem mais nervos.",
+   "D": "são superficiais.",
+   "E": "as terminações nervosas foram destruídas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Isso indica gravidade, e não melhora.\n\n- **A:** Ela foi **destruída**.\n- **B:** Não é a **causa**.\n- **C:** Eles estão na **derme**.\n- **D:** São **profundas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0021",
+  "topico": "PEBIO-12",
+  "enunciado": "Uma vítima com grande área queimada corre risco de choque, principalmente, porque",
+  "alternativas": {
+   "A": "ganha peso.",
+   "B": "produz sangue em excesso.",
+   "C": "perde líquidos pela pele lesada.",
+   "D": "o coração aumenta de tamanho.",
+   "E": "sua demais pelas áreas de pele queimada e destruída."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cai o volume do sangue.\n\n- **A:** Não é a **causa**.\n- **B:** Ela **perde** plasma.\n- **D:** Não é a **causa**.\n- **E:** As glândulas foram **destruídas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0022",
+  "topico": "PEBIO-12",
+  "enunciado": "O frio provoca vasoconstrição na pele. O efeito é",
+  "alternativas": {
+   "A": "aumentar o suor.",
+   "B": "reduzir a perda de calor.",
+   "C": "parar o coração.",
+   "D": "aumentar a perda de calor.",
+   "E": "levar mais sangue às pontas dos dedos das mãos e dos pés."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Menos sangue quente chega à superfície.\n\n- **A:** Isso é no **calor**.\n- **C:** Não é o **efeito**.\n- **D:** Isso é a vaso**dilatação**.\n- **E:** Chega **menos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0023",
+  "topico": "PEBIO-12",
+  "enunciado": "O coração está localizado na cavidade",
+  "alternativas": {
+   "A": "abdominal.",
+   "B": "pélvica.",
+   "C": "craniana.",
+   "D": "torácica, no mediastino.",
+   "E": "abdominal, logo abaixo do músculo diafragma."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Entre os pulmões.\n\n- **A:** Tem estômago e **fígado**.\n- **B:** Tem bexiga e **útero**.\n- **C:** Tem o **cérebro**.\n- **E:** Está **acima** dele.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0024",
+  "topico": "PEBIO-12",
+  "enunciado": "O plano que divide o corpo em partes **direita e esquerda** é o",
+  "alternativas": {
+   "A": "coronal, traçado de uma orelha à outra.",
+   "B": "distal.",
+   "C": "frontal.",
+   "D": "transversal.",
+   "E": "sagital."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O mediano divide em metades.\n\n- **A:** É o mesmo que **frontal**.\n- **B:** É termo de **direção**.\n- **C:** Divide em **anterior** e posterior.\n- **D:** Divide em **superior** e inferior.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0025",
+  "topico": "PEBIO-12",
+  "enunciado": "Em relação ao joelho, o pé é",
+  "alternativas": {
+   "A": "distal.",
+   "B": "posterior ao tronco e lateral ao quadril.",
+   "C": "medial.",
+   "D": "superior.",
+   "E": "proximal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mais longe do tronco.\n\n- **B:** Não é a **relação** pedida.\n- **C:** Trata da linha **média**.\n- **D:** Está **abaixo**.\n- **E:** Mais **perto** do tronco.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0026",
+  "topico": "PEBIO-12",
+  "enunciado": "O hormônio **adrenalina**, liberado em situação de perigo, é produzido",
+  "alternativas": {
+   "A": "pelas glândulas suprarrenais.",
+   "B": "pelo pâncreas.",
+   "C": "pela tireoide.",
+   "D": "pelos ovários.",
+   "E": "pelo fígado, que o guarda junto com a bile."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sobre os rins.\n\n- **B:** Produz **insulina** e glucagon.\n- **C:** Produz **T3 e T4**.\n- **D:** Produzem **estrogênio** e progesterona.\n- **E:** Não **produz** adrenalina.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0027",
+  "topico": "PEBIO-12",
+  "enunciado": "A falta de hormônios da **tireoide** (hipotireoidismo) costuma causar",
+  "alternativas": {
+   "A": "crescimento exagerado.",
+   "B": "perda de peso, calor e coração acelerado, com insônia.",
+   "C": "sede e urina em excesso.",
+   "D": "cansaço, ganho de peso e sensação de frio.",
+   "E": "queda imediata da visão."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O metabolismo fica lento.\n\n- **A:** É excesso de **GH**.\n- **B:** Isso é o **hiper**.\n- **C:** Sugere **diabetes**.\n- **E:** Não é o quadro **típico**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0028",
+  "topico": "PEBIO-12",
+  "enunciado": "O **glucagon** e a insulina atuam em sentidos opostos, pois o glucagon",
+  "alternativas": {
+   "A": "aumenta o cálcio do sangue.",
+   "B": "reduz a pressão arterial durante o repouso.",
+   "C": "aumenta a glicose do sangue.",
+   "D": "reduz a glicose do sangue.",
+   "E": "produz melanina."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Faz o fígado liberar glicose.\n\n- **A:** Isso é o **paratormônio**.\n- **B:** Não é a **função**.\n- **D:** Isso é a **insulina**.\n- **E:** Não é a **função**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0029",
+  "topico": "PEBIO-12",
+  "enunciado": "A hipófise é chamada de glândula mestra porque",
+  "alternativas": {
+   "A": "produz a insulina usada por todas as células.",
+   "B": "fica no centro do abdome.",
+   "C": "não depende do cérebro.",
+   "D": "é a maior do corpo.",
+   "E": "controla outras glândulas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Também é regulada pelo hipotálamo.\n\n- **A:** Isso é o **pâncreas**.\n- **B:** Fica no **crânio**.\n- **C:** **Depende** do hipotálamo.\n- **D:** É **pequena**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0030",
+  "topico": "PEBIO-12",
+  "enunciado": "Relacione os hormônios às glândulas e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Insulina\n\n2. Hormônio do crescimento\n\n3. Tiroxina\n\n( ) Tireoide.\n\n( ) Pâncreas.\n\n( ) Hipófise.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "1 – 3 – 2.",
+   "E": "3 – 1 – 2."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A tiroxina (T4) contém **iodo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0031",
+  "topico": "PEBIO-12",
+  "enunciado": "Em um dia muito úmido, um bombeiro com roupa de proteção corre maior risco de insolação porque",
+  "alternativas": {
+   "A": "a roupa resfria o corpo.",
+   "B": "o suor não evapora.",
+   "C": "a umidade reduz a produção de calor pelos músculos.",
+   "D": "o suor evapora depressa demais.",
+   "E": "a pele para de receber sangue."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O corpo perde o principal meio de resfriar.\n\n- **A:** Ela **retém** calor.\n- **C:** O esforço **produz** calor.\n- **D:** Ele **não** evapora.\n- **E:** Ela recebe **mais**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0032",
+  "topico": "PEBIO-12",
+  "enunciado": "Um adulto tem queimaduras de segundo grau em todo o braço direito e em toda a perna direita. Pela **regra dos nove**, a área é de",
+  "alternativas": {
+   "A": "45%.",
+   "B": "27%.",
+   "C": "9%.",
+   "D": "18%.",
+   "E": "36%."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 9% do braço e 18% da perna.\n\n- **A:** Contou as **duas** pernas.\n- **C:** Contou só o **braço**.\n- **D:** Contou só a **perna**.\n- **E:** Usou 18% para o **braço**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0033",
+  "topico": "PEBIO-12",
+  "enunciado": "Um idoso diabético sem insulina suficiente tem muita glicose no sangue e urina em excesso. A urina aumenta porque a glicose",
+  "alternativas": {
+   "A": "bloqueia a sede.",
+   "B": "aumenta o hormônio que retém água no corpo inteiro.",
+   "C": "destrói a bexiga.",
+   "D": "vira água nos rins.",
+   "E": "não reabsorvida leva água junto."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Diurese osmótica.\n\n- **A:** Ele tem **mais** sede.\n- **B:** Não é a **causa**.\n- **C:** Não é a **causa**.\n- **D:** Não **ocorre**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0034",
+  "topico": "PEBIO-12",
+  "enunciado": "O ar entrou entre a pleura e o pulmão de uma vítima de facada no tórax. O pulmão murcha porque",
+  "alternativas": {
+   "A": "a traqueia se rompe sempre.",
+   "B": "o sangue vira gás dentro dos alvéolos pulmonares.",
+   "C": "se perde a pressão negativa que o mantém expandido.",
+   "D": "o ar aumenta a força do diafragma.",
+   "E": "o coração para de bater antes."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É o pneumotórax.\n\n- **A:** Não é a **regra**.\n- **B:** Não **ocorre**.\n- **D:** Não é a **causa**.\n- **E:** Não é a **causa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0035",
+  "topico": "PEBIO-12",
+  "enunciado": "A dor de um infarto pode ser sentida no braço esquerdo. O fenômeno, chamado dor **referida**, ocorre porque",
+  "alternativas": {
+   "A": "os nervos das duas áreas chegam ao mesmo nível da medula.",
+   "B": "a pele do braço não tem nervos.",
+   "C": "o sangue do coração vai só para o braço.",
+   "D": "os músculos do braço são ligados ao coração por tendões.",
+   "E": "o braço também sofre infarto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O cérebro confunde a origem.\n\n- **B:** **Tem**.\n- **C:** Vai para **todo** o corpo.\n- **D:** Não há essa **ligação**.\n- **E:** Não **sofre**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0036",
+  "topico": "PEBIO-12",
+  "enunciado": "Uma pessoa usa corticoide por meses e o suspende de repente. O risco é grave porque suas suprarrenais",
+  "alternativas": {
+   "A": "deixaram de receber sangue por causa do remédio tomado.",
+   "B": "passaram a produzir cortisol em excesso.",
+   "C": "começaram a produzir insulina.",
+   "D": "reduziram a produção de cortisol.",
+   "E": "viraram glândulas exócrinas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Houve retroalimentação negativa.\n\n- **A:** Não é a **causa**.\n- **B:** Elas o **reduziram**.\n- **C:** Não **ocorre**.\n- **E:** Não **ocorre**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0037",
+  "topico": "PEBIO-12",
+  "enunciado": "A febre é uma resposta em que o hipotálamo",
+  "alternativas": {
+   "A": "manda o corpo suar no início, para gerar mais calor.",
+   "B": "reduz o ponto de ajuste.",
+   "C": "deixa de receber sangue.",
+   "D": "eleva o ponto de ajuste da temperatura.",
+   "E": "perde de vez o controle da temperatura."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Por isso há calafrio na subida.\n\n- **A:** O suor vem na **queda** da febre.\n- **B:** Ele o **eleva**.\n- **C:** Não **ocorre**.\n- **E:** Isso ocorre na **insolação**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0038",
+  "topico": "PEBIO-12",
+  "enunciado": "A intoxicação por fumaça e a queimadura de **vias aéreas** devem ser suspeitas quando a vítima tem",
+  "alternativas": {
+   "A": "unhas compridas.",
+   "B": "dor no joelho.",
+   "C": "fuligem no nariz e rouquidão.",
+   "D": "fome intensa.",
+   "E": "pele seca nos pés, sem outros sinais ou queixas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Pode fechar a via aérea em pouco tempo.\n\n- **A:** Não é o **sinal**.\n- **B:** Não é o **sinal**.\n- **D:** Não é o **sinal**.\n- **E:** Não é o **sinal**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0039",
+  "topico": "PEBIO-12",
+  "enunciado": "O protetor solar reduz o risco de câncer porque diminui",
+  "alternativas": {
+   "A": "a queratina do cabelo.",
+   "B": "as mutações causadas pelo ultravioleta.",
+   "C": "a circulação na epiderme.",
+   "D": "o número de cromossomos das células da derme.",
+   "E": "a temperatura do sangue."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O UV altera o DNA das células da pele.\n\n- **A:** Não é o **mecanismo**.\n- **C:** Ela **não** tem vasos.\n- **D:** Não é o **mecanismo**.\n- **E:** Não é o **mecanismo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-12-0040",
+  "topico": "PEBIO-12",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O diabetes tipo 1 envolve destruição das células que produzem insulina.\n\nII. A hipoderme é rica em tecido adiposo.\n\nIII. O fígado fica, em maior parte, no quadrante superior esquerdo do abdome.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O fígado fica, em maior parte, no quadrante superior **direito**; o baço, no esquerdo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

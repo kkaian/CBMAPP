@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-16-0013",
+  "topico": "PEBIO-16",
+  "enunciado": "A célula que conduz os impulsos nervosos é",
+  "alternativas": {
+   "A": "a hemácia.",
+   "B": "a plaqueta.",
+   "C": "o osteócito.",
+   "D": "o neurônio.",
+   "E": "o adipócito."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Tem dendritos, corpo e axônio.\n\n- **A:** Leva **oxigênio**.\n- **B:** Atua na **coagulação**.\n- **C:** É do **osso**.\n- **E:** Guarda **gordura**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0014",
+  "topico": "PEBIO-16",
+  "enunciado": "O sistema nervoso central é formado por",
+  "alternativas": {
+   "A": "encéfalo e medula espinal.",
+   "B": "nervos e gânglios.",
+   "C": "olhos, ouvidos, nariz, língua e pele.",
+   "D": "cérebro e nervos.",
+   "E": "medula óssea e cérebro."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Protegidos por ossos e meninges.\n\n- **B:** São do **periférico**.\n- **C:** São órgãos dos **sentidos**.\n- **D:** Nervos são do **periférico**.\n- **E:** Medula **óssea** forma sangue.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0015",
+  "topico": "PEBIO-16",
+  "enunciado": "O nervo que leva a imagem do olho ao cérebro é o",
+  "alternativas": {
+   "A": "olfatório.",
+   "B": "óptico.",
+   "C": "vago.",
+   "D": "ciático.",
+   "E": "auditivo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A visão é formada no córtex occipital.\n\n- **A:** Leva o **cheiro**.\n- **C:** Vai a coração e **vísceras**.\n- **D:** É da **perna**.\n- **E:** Leva o **som**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0016",
+  "topico": "PEBIO-16",
+  "enunciado": "As vacinas estimulam o corpo a produzir",
+  "alternativas": {
+   "A": "anticorpos e células de memória.",
+   "B": "antibióticos que atacam bactérias no sangue.",
+   "C": "insulina.",
+   "D": "hemácias.",
+   "E": "vírus."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Imunidade ativa.\n\n- **B:** O corpo produz **anticorpos**.\n- **C:** Não é o **efeito**.\n- **D:** Não é o **efeito**.\n- **E:** Vacina **previne** a doença.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0017",
+  "topico": "PEBIO-16",
+  "enunciado": "As células de defesa do sangue são",
+  "alternativas": {
+   "A": "os neurônios.",
+   "B": "as plaquetas.",
+   "C": "as hemácias.",
+   "D": "os melanócitos.",
+   "E": "os leucócitos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Glóbulos brancos.\n\n- **A:** Conduzem **impulsos**.\n- **B:** **Coagulam**.\n- **C:** Levam **oxigênio**.\n- **D:** Produzem **melanina**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0018",
+  "topico": "PEBIO-16",
+  "enunciado": "A substância estranha que provoca a resposta imune é o",
+  "alternativas": {
+   "A": "hormônio.",
+   "B": "antígeno.",
+   "C": "neurotransmissor.",
+   "D": "antibiótico.",
+   "E": "anticorpo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O anticorpo se liga a ele.\n\n- **A:** É **mensageiro** do corpo.\n- **C:** Age na **sinapse**.\n- **D:** É **remédio**.\n- **E:** É a **defesa**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0019",
+  "topico": "PEBIO-16",
+  "enunciado": "A diferença entre **soro** e **vacina** é que a vacina",
+  "alternativas": {
+   "A": "é usada depois da picada de cobra.",
+   "B": "não gera memória de defesa no corpo da pessoa.",
+   "C": "contém anticorpos prontos.",
+   "D": "tem ação lenta e duradoura.",
+   "E": "tem ação imediata e dura poucos dias."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O soro age rápido e dura pouco.\n\n- **A:** Isso é o **soro**.\n- **B:** Ela **gera**.\n- **C:** Isso é o **soro**.\n- **E:** Isso é o **soro**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0020",
+  "topico": "PEBIO-16",
+  "enunciado": "O bulbo, na base do encéfalo, controla",
+  "alternativas": {
+   "A": "apenas os movimentos voluntários das pernas.",
+   "B": "a memória e a linguagem.",
+   "C": "respiração e batimentos cardíacos.",
+   "D": "o equilíbrio e a coordenação fina.",
+   "E": "a visão."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Lesão nele pode ser fatal.\n\n- **A:** É do **córtex** motor.\n- **B:** É do **córtex**.\n- **D:** É do **cerebelo**.\n- **E:** É do lobo **occipital**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0021",
+  "topico": "PEBIO-16",
+  "enunciado": "O lobo do cérebro ligado ao planejamento e ao controle de impulsos é o",
+  "alternativas": {
+   "A": "parietal.",
+   "B": "temporal.",
+   "C": "cerebelar, responsável por decidir as ações.",
+   "D": "frontal.",
+   "E": "occipital."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Amadurece só na vida adulta.\n\n- **A:** É do **tato**.\n- **B:** É da **audição**.\n- **C:** O cerebelo faz **coordenação**.\n- **E:** É da **visão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0022",
+  "topico": "PEBIO-16",
+  "enunciado": "O sistema nervoso **parassimpático** tende a",
+  "alternativas": {
+   "A": "inibir a digestão e liberar adrenalina em situações de perigo.",
+   "B": "parar a respiração.",
+   "C": "reduzir os batimentos e estimular a digestão.",
+   "D": "controlar movimentos voluntários.",
+   "E": "acelerar o coração e dilatar as pupilas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Atua no repouso.\n\n- **A:** Isso é o **simpático**.\n- **B:** Não é o **efeito**.\n- **D:** Isso é o **somático**.\n- **E:** Isso é o **simpático**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0023",
+  "topico": "PEBIO-16",
+  "enunciado": "Os receptores da retina que permitem ver **cores** são os",
+  "alternativas": {
+   "A": "botões gustativos localizados na superfície da língua.",
+   "B": "cones.",
+   "C": "corpúsculos de Pacini.",
+   "D": "bastonetes.",
+   "E": "cílios da cóclea."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Funcionam bem com luz.\n\n- **A:** São do **gosto**.\n- **C:** São da **pele**.\n- **D:** Atuam na **penumbra**, sem cor.\n- **E:** São da **audição**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0024",
+  "topico": "PEBIO-16",
+  "enunciado": "O equilíbrio do corpo é percebido na orelha interna pelos",
+  "alternativas": {
+   "A": "ossículos martelo, bigorna e estribo.",
+   "B": "tímpanos.",
+   "C": "pavilhões da orelha externa.",
+   "D": "bastonetes.",
+   "E": "canais semicirculares."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Têm líquido que se move com a cabeça.\n\n- **A:** **Transmitem** o som.\n- **B:** **Vibram** com o som.\n- **C:** **Captam** o som.\n- **D:** São da **retina**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0025",
+  "topico": "PEBIO-16",
+  "enunciado": "A alergia é uma reação em que o sistema imune",
+  "alternativas": {
+   "A": "responde de modo exagerado a algo inofensivo.",
+   "B": "produz insulina.",
+   "C": "deixa de responder a vírus e bactérias.",
+   "D": "ataca as próprias células do corpo por engano.",
+   "E": "elimina as hemácias velhas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Libera histamina.\n\n- **B:** Não há **relação**.\n- **C:** É **imunodeficiência**.\n- **D:** É doença **autoimune**.\n- **E:** É função do **baço**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0026",
+  "topico": "PEBIO-16",
+  "enunciado": "No choque **anafilático**, a vítima corre risco de morte porque há",
+  "alternativas": {
+   "A": "queda da pressão e fechamento das vias aéreas.",
+   "B": "excesso de hemácias.",
+   "C": "falta de histamina.",
+   "D": "aumento lento da pressão arterial.",
+   "E": "congelamento dos músculos das pernas e dos braços."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O tratamento de emergência é a adrenalina.\n\n- **B:** Não é o **mecanismo**.\n- **C:** Há **excesso**.\n- **D:** Ela **cai**.\n- **E:** Não é o **mecanismo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0027",
+  "topico": "PEBIO-16",
+  "enunciado": "A doença de Parkinson está ligada à perda de neurônios que produzem",
+  "alternativas": {
+   "A": "acetilcolina na junção dos músculos das pernas.",
+   "B": "adrenalina.",
+   "C": "insulina.",
+   "D": "dopamina.",
+   "E": "melatonina."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Causa tremor e lentidão.\n\n- **A:** Não é a **causa**.\n- **B:** É da **suprarrenal**.\n- **C:** É do **pâncreas**.\n- **E:** Regula o **sono**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0028",
+  "topico": "PEBIO-16",
+  "enunciado": "A primeira linha de defesa do corpo contra micróbios inclui",
+  "alternativas": {
+   "A": "vacinas tomadas na infância e na adolescência.",
+   "B": "linfócitos T CD8.",
+   "C": "plasmócitos.",
+   "D": "anticorpos de memória.",
+   "E": "pele, muco e ácido do estômago."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** São barreiras inespecíficas.\n\n- **A:** Geram defesa **específica**.\n- **B:** São da defesa **específica**.\n- **C:** São da defesa **específica**.\n- **D:** São da defesa **específica**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0029",
+  "topico": "PEBIO-16",
+  "enunciado": "O bebê recebe anticorpos da mãe pela placenta e pelo leite. Essa imunidade é",
+  "alternativas": {
+   "A": "ativa e natural.",
+   "B": "passiva e natural.",
+   "C": "permanente, sem necessidade de vacinas depois.",
+   "D": "ativa e artificial.",
+   "E": "passiva e artificial."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Dura meses.\n\n- **A:** Seria após ter a **doença**.\n- **C:** É **temporária**.\n- **D:** É a **vacina**.\n- **E:** É o **soro**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0030",
+  "topico": "PEBIO-16",
+  "enunciado": "Relacione as partes do neurônio às funções e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Dendrito\n\n2. Axônio\n\n3. Corpo celular\n\n( ) Contém o núcleo.\n\n( ) Recebe estímulos.\n\n( ) Conduz o impulso para longe do corpo.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "1 – 3 – 2.",
+   "E": "3 – 1 – 2."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O impulso vai do **dendrito** ao **axônio**, nessa ordem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0031",
+  "topico": "PEBIO-16",
+  "enunciado": "A segunda dose de uma vacina provoca resposta mais rápida porque",
+  "alternativas": {
+   "A": "a dose tem mais vírus vivos que a primeira.",
+   "B": "o corpo esqueceu o antígeno.",
+   "C": "já existem células de memória.",
+   "D": "as hemácias aprendem a produzir anticorpos.",
+   "E": "os antibióticos ajudam."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Resposta secundária: mais forte.\n\n- **A:** Não é o **motivo**.\n- **B:** Ele se **lembra**.\n- **D:** São os **linfócitos** B.\n- **E:** Não fazem **parte**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0032",
+  "topico": "PEBIO-16",
+  "enunciado": "Um impulso percorre um neurônio a 100 m/s. Da ponta do pé à medula, a 1,2 m, ele leva",
+  "alternativas": {
+   "A": "120 s.",
+   "B": "1,2 ms.",
+   "C": "83 ms.",
+   "D": "12 ms.",
+   "E": "120 ms."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(1{,}2 \\div 100 = 0{,}012\\) s.\n\n- **A:** **Multiplicou**.\n- **B:** Errou **uma** casa.\n- **C:** **Inverteu** a divisão.\n- **E:** Errou **uma** casa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0033",
+  "topico": "PEBIO-16",
+  "enunciado": "A fase de **despolarização** do neurônio ocorre por entrada de",
+  "alternativas": {
+   "A": "potássio.",
+   "B": "cloro.",
+   "C": "ferro.",
+   "D": "cálcio, que sai do núcleo e chega ao meio externo.",
+   "E": "sódio."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O interior fica positivo.\n\n- **A:** Ele **sai**, na repolarização.\n- **B:** Torna o interior mais **negativo**.\n- **C:** Não **participa**.\n- **D:** Atua na liberação do **neurotransmissor**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0034",
+  "topico": "PEBIO-16",
+  "enunciado": "Um idoso com AVC no lado **esquerdo** do cérebro tende a ter fraqueza",
+  "alternativas": {
+   "A": "só na visão.",
+   "B": "no lado direito do corpo.",
+   "C": "no lado esquerdo do corpo.",
+   "D": "em nenhum lado.",
+   "E": "só nas pernas, dos dois lados do corpo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** As vias motoras se cruzam no bulbo.\n\n- **A:** Não é **fraqueza**.\n- **C:** As vias se **cruzam**.\n- **D:** Há **déficit**.\n- **E:** Não é o padrão **típico**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0035",
+  "topico": "PEBIO-16",
+  "enunciado": "Um exame mostra **IgM** alta e IgG ausente para um vírus. A interpretação mais provável é",
+  "alternativas": {
+   "A": "infecção recente.",
+   "B": "ausência de contato com o vírus.",
+   "C": "imunidade por vacina tomada há dez anos.",
+   "D": "infecção antiga, já resolvida.",
+   "E": "alergia alimentar."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A IgM surge primeiro.\n\n- **B:** A IgM estaria **ausente**.\n- **C:** Haveria **IgG**.\n- **D:** Haveria **IgG**.\n- **E:** Está ligada à **IgE**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0036",
+  "topico": "PEBIO-16",
+  "enunciado": "Pacientes transplantados tomam remédios que reduzem a imunidade para",
+  "alternativas": {
+   "A": "prevenir infecções.",
+   "B": "eliminar as hemácias.",
+   "C": "evitar a rejeição do órgão.",
+   "D": "aumentar a produção de anticorpos contra o órgão novo.",
+   "E": "acelerar a digestão."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O risco é ter mais infecções.\n\n- **A:** O risco delas **aumenta**.\n- **B:** Não é o **objetivo**.\n- **D:** Isso causaria **rejeição**.\n- **E:** Não há **relação**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0037",
+  "topico": "PEBIO-16",
+  "enunciado": "Um agrotóxico inibe a enzima que degrada a acetilcolina. A vítima terá",
+  "alternativas": {
+   "A": "salivação, pupila pequena e fraqueza muscular.",
+   "B": "perda de cabelo.",
+   "C": "boca seca e pupila grande, sem outros sinais no corpo.",
+   "D": "aumento da força.",
+   "E": "melhora da memória."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Excesso de estímulo nas sinapses.\n\n- **B:** Não é o **quadro**.\n- **C:** Seria **falta** de ação da acetilcolina.\n- **D:** Há **fraqueza**.\n- **E:** Não é o **quadro**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0038",
+  "topico": "PEBIO-16",
+  "enunciado": "A **imunidade de rebanho** protege quem não pode se vacinar porque",
+  "alternativas": {
+   "A": "a vacina passa pelo sangue.",
+   "B": "todos ficam doentes ao mesmo tempo.",
+   "C": "o vírus desaparece do planeta em um dia.",
+   "D": "o agente encontra poucas pessoas suscetíveis.",
+   "E": "o vacinado transmite anticorpos pelo ar aos não vacinados."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A transmissão é interrompida.\n\n- **A:** Não é o **mecanismo**.\n- **B:** É o **oposto**.\n- **C:** Não é o **efeito**.\n- **E:** Não **ocorre**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0039",
+  "topico": "PEBIO-16",
+  "enunciado": "Uma pessoa com lesão medular completa na região **torácica** mantém",
+  "alternativas": {
+   "A": "a sensibilidade dos pés.",
+   "B": "o controle voluntário da bexiga e do intestino.",
+   "C": "o movimento dos braços.",
+   "D": "o movimento das pernas.",
+   "E": "a força das duas coxas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Seus nervos saem da região cervical.\n\n- **A:** Ficam **abaixo** da lesão.\n- **B:** Fica **comprometido**.\n- **D:** Elas ficam **abaixo** da lesão.\n- **E:** Ficam **abaixo** da lesão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-16-0040",
+  "topico": "PEBIO-16",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. As meninges são dura-máter, aracnoide e pia-máter.\n\nII. O diabetes tipo 1 é uma doença autoimune.\n\nIII. O reflexo patelar depende de decisão do córtex cerebral.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O reflexo é processado na **medula**; o cérebro só toma conhecimento depois.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

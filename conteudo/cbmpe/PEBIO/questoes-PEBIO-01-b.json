@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-01-0013",
+  "topico": "PEBIO-01",
+  "enunciado": "A estrutura que controla a entrada e a saída de substâncias da célula é",
+  "alternativas": {
+   "A": "o lisossomo.",
+   "B": "o núcleo.",
+   "C": "o citoesqueleto de proteínas.",
+   "D": "o ribossomo.",
+   "E": "a membrana plasmática."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Tem permeabilidade seletiva.\n\n- **A:** Faz a **digestão** celular.\n- **B:** Guarda o **DNA**.\n- **C:** Dá **forma** e movimento.\n- **D:** Produz **proteínas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0014",
+  "topico": "PEBIO-01",
+  "enunciado": "A organela que contém enzimas digestivas e degrada partículas e organelas velhas é",
+  "alternativas": {
+   "A": "a mitocôndria.",
+   "B": "o centríolo.",
+   "C": "o cloroplasto.",
+   "D": "o lisossomo.",
+   "E": "o ribossomo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Faz a digestão intracelular.\n\n- **A:** Produz **ATP**.\n- **B:** Participa da **divisão**.\n- **C:** Faz **fotossíntese**.\n- **E:** Produz **proteínas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0015",
+  "topico": "PEBIO-01",
+  "enunciado": "A célula **procariótica** difere da eucariótica por não ter",
+  "alternativas": {
+   "A": "material genético.",
+   "B": "núcleo delimitado por membrana.",
+   "C": "citoplasma.",
+   "D": "membrana plasmática.",
+   "E": "ribossomos para a síntese de proteínas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O DNA fica no nucleoide.\n\n- **A:** Tem **DNA**.\n- **C:** **Toda** célula tem.\n- **D:** **Toda** célula tem.\n- **E:** **Tem**, e menores.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0016",
+  "topico": "PEBIO-01",
+  "enunciado": "A parede celular das plantas é formada, principalmente, por",
+  "alternativas": {
+   "A": "celulose.",
+   "B": "colágeno.",
+   "C": "peptidoglicano.",
+   "D": "quitina.",
+   "E": "fosfolipídios em dupla camada."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Dá resistência e forma.\n\n- **B:** É do tecido **conjuntivo** animal.\n- **C:** É das **bactérias**.\n- **D:** É dos **fungos**.\n- **E:** São da **membrana**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0017",
+  "topico": "PEBIO-01",
+  "enunciado": "O transporte que ocorre **contra** o gradiente de concentração e gasta ATP é o",
+  "alternativas": {
+   "A": "ativo.",
+   "B": "por osmose.",
+   "C": "por difusão simples.",
+   "D": "por difusão facilitada por proteína.",
+   "E": "passivo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Exemplo: bomba de sódio e potássio.\n\n- **B:** É **passivo**, de água.\n- **C:** É a **favor** do gradiente.\n- **D:** Usa proteína, mas **não** gasta ATP.\n- **E:** **Não** gasta ATP.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0018",
+  "topico": "PEBIO-01",
+  "enunciado": "A organela que modifica, empacota e envia proteínas para fora da célula é",
+  "alternativas": {
+   "A": "o retículo endoplasmático liso.",
+   "B": "o peroxissomo.",
+   "C": "o vacúolo.",
+   "D": "o nucléolo.",
+   "E": "o complexo golgiense."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Forma vesículas de secreção.\n\n- **A:** Produz **lipídios**.\n- **B:** Degrada **água oxigenada**.\n- **C:** **Armazena** água e outras substâncias.\n- **D:** Produz **RNA ribossômico**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0019",
+  "topico": "PEBIO-01",
+  "enunciado": "Hemácias colocadas em água pura incham e se rompem, mas células vegetais não. A diferença se deve",
+  "alternativas": {
+   "A": "ao núcleo ausente nas plantas.",
+   "B": "à parede celular.",
+   "C": "à falta de membrana nas plantas.",
+   "D": "ao cloroplasto.",
+   "E": "à maior quantidade de mitocôndrias da planta."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ela resiste à pressão da água que entra.\n\n- **A:** Elas **têm** núcleo; a hemácia humana madura, não.\n- **C:** Elas **têm** membrana.\n- **D:** Não limita a **entrada** de água.\n- **E:** Não há **relação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0020",
+  "topico": "PEBIO-01",
+  "enunciado": "O salgamento conserva a carne porque o sal",
+  "alternativas": {
+   "A": "aumenta a temperatura da carne.",
+   "B": "produz antibióticos.",
+   "C": "coloca água dentro dos micróbios até eles estourarem.",
+   "D": "retira água dos micróbios por osmose.",
+   "E": "alimenta as bactérias benéficas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O meio fica hipertônico.\n\n- **A:** Não **aquece**.\n- **B:** Não **produz**.\n- **C:** A água **sai**.\n- **E:** O efeito é **inibir**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0021",
+  "topico": "PEBIO-01",
+  "enunciado": "Glóbulos brancos englobam bactérias por meio da",
+  "alternativas": {
+   "A": "pinocitose.",
+   "B": "osmose.",
+   "C": "difusão facilitada.",
+   "D": "exocitose.",
+   "E": "fagocitose."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Emitem pseudópodes ao redor da partícula sólida.\n\n- **A:** Engloba **líquidos**.\n- **B:** É passagem de **água**.\n- **C:** Passa moléculas **pequenas** por proteínas.\n- **D:** **Elimina** substâncias.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0022",
+  "topico": "PEBIO-01",
+  "enunciado": "O modelo do **mosaico fluido** descreve a membrana como",
+  "alternativas": {
+   "A": "rede de açúcares sem lipídios.",
+   "B": "dupla camada de proteínas com DNA no meio.",
+   "C": "camada de quitina com enzimas.",
+   "D": "dupla camada de fosfolipídios com proteínas móveis.",
+   "E": "camada única e rígida de celulose com poros fixos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Proposto por Singer e Nicolson.\n\n- **A:** Os **lipídios** são a base.\n- **B:** **Não** há DNA.\n- **C:** Quitina é de **parede** de fungo.\n- **E:** Isso lembra a **parede**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0023",
+  "topico": "PEBIO-01",
+  "enunciado": "Uma célula que produz e secreta muita proteína, como a do pâncreas, tem bem desenvolvido o",
+  "alternativas": {
+   "A": "retículo endoplasmático rugoso.",
+   "B": "retículo endoplasmático liso.",
+   "C": "centríolo.",
+   "D": "vacúolo central.",
+   "E": "flagelo de locomoção da célula."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Tem ribossomos aderidos.\n\n- **B:** Produz **lipídios** e desintoxica.\n- **C:** Atua na **divisão**.\n- **D:** É de células **vegetais**.\n- **E:** É de **movimento**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0024",
+  "topico": "PEBIO-01",
+  "enunciado": "São encontrados em células **vegetais**, mas não em células animais:",
+  "alternativas": {
+   "A": "centríolos e lisossomos.",
+   "B": "cloroplastos e parede celular.",
+   "C": "complexo golgiense e retículo endoplasmático.",
+   "D": "mitocôndrias e ribossomos.",
+   "E": "membrana plasmática e núcleo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Além do vacúolo grande e central.\n\n- **A:** São típicos da **animal**.\n- **C:** Estão nas **duas**.\n- **D:** Estão nas **duas**.\n- **E:** Estão nas **duas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0025",
+  "topico": "PEBIO-01",
+  "enunciado": "O principal papel do colesterol na membrana das células **animais** é",
+  "alternativas": {
+   "A": "guardar o código genético.",
+   "B": "digerir proteínas do citoplasma.",
+   "C": "regular a fluidez.",
+   "D": "produzir ATP.",
+   "E": "formar a parede celular."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Fica entre os fosfolipídios.\n\n- **A:** Isso é do **DNA**.\n- **B:** Isso é do **lisossomo**.\n- **D:** Isso é da **mitocôndria**.\n- **E:** Animal **não** tem parede.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0026",
+  "topico": "PEBIO-01",
+  "enunciado": "Os envelopes nucleares têm poros. Por eles, passam",
+  "alternativas": {
+   "A": "apenas glicose, para a produção de ATP no núcleo.",
+   "B": "apenas água.",
+   "C": "RNA, do núcleo ao citoplasma, e proteínas, em sentido contrário.",
+   "D": "mitocôndrias.",
+   "E": "cromossomos inteiros, a cada segundo, nos dois sentidos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A troca é seletiva.\n\n- **A:** O ATP é feito **fora** dele.\n- **B:** Passam também **macromoléculas**.\n- **D:** São **grandes** demais.\n- **E:** O DNA **fica** no núcleo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0027",
+  "topico": "PEBIO-01",
+  "enunciado": "Uma solução é **isotônica** em relação à hemácia quando",
+  "alternativas": {
+   "A": "não há soluto em nenhum lado.",
+   "B": "a concentração é maior fora.",
+   "C": "a concentração é menor fora.",
+   "D": "a concentração é igual nos dois lados.",
+   "E": "a célula perde toda a água para o meio externo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Não há mudança de volume.\n\n- **A:** O soro fisiológico **tem** sal.\n- **B:** É **hipertônica**: a célula murcha.\n- **C:** É **hipotônica**: a célula incha.\n- **E:** O volume se **mantém**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0028",
+  "topico": "PEBIO-01",
+  "enunciado": "O **citoesqueleto** é formado por filamentos de proteína que servem para",
+  "alternativas": {
+   "A": "dar forma à célula e permitir movimentos.",
+   "B": "fazer a fotossíntese.",
+   "C": "armazenar gordura.",
+   "D": "digerir bactérias que entram pela membrana celular.",
+   "E": "produzir RNA."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Inclui microtúbulos e microfilamentos.\n\n- **B:** Isso é do **cloroplasto**.\n- **C:** Isso é de **gotículas** e do adipócito.\n- **D:** Isso é do **lisossomo**.\n- **E:** Isso é do **núcleo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0029",
+  "topico": "PEBIO-01",
+  "enunciado": "Nos peroxissomos, a enzima catalase",
+  "alternativas": {
+   "A": "bombeia sódio para fora.",
+   "B": "transforma glicose em amido.",
+   "C": "produz água oxigenada a partir de água.",
+   "D": "une aminoácidos para formar proteínas.",
+   "E": "decompõe a água oxigenada em água e oxigênio."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Por isso ela borbulha no ferimento.\n\n- **A:** Isso é da **bomba** de membrana.\n- **B:** Não é a **função**.\n- **C:** Ela **decompõe**.\n- **D:** Isso é do **ribossomo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0030",
+  "topico": "PEBIO-01",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A cromatina é formada por DNA e proteínas.\n\n( ) As bactérias têm mitocôndrias.\n\n( ) Os ribossomos podem ficar livres no citoplasma.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Bactérias são **procarióticas**: fazem a respiração na membrana e no citoplasma.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0031",
+  "topico": "PEBIO-01",
+  "enunciado": "O cianeto bloqueia a respiração celular. A organela afetada diretamente e a consequência são",
+  "alternativas": {
+   "A": "ribossomo e excesso de proteínas.",
+   "B": "mitocôndria e queda do ATP.",
+   "C": "cloroplasto e falta de oxigênio no sangue.",
+   "D": "núcleo e duplicação do DNA.",
+   "E": "lisossomo e digestão das células vizinhas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sem ATP, órgãos como cérebro e coração falham.\n\n- **A:** Não é o **alvo**.\n- **C:** Animal **não** tem cloroplasto.\n- **D:** Não é o **alvo**.\n- **E:** Não é o **alvo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0032",
+  "topico": "PEBIO-01",
+  "enunciado": "Um neurônio em repouso é negativo por dentro. Contribui para isso a bomba que transporta, a cada ciclo,",
+  "alternativas": {
+   "A": "três potássios para fora e dois sódios para dentro.",
+   "B": "dois sódios para fora e três potássios para dentro.",
+   "C": "três cálcios para dentro e dois cloros para fora.",
+   "D": "um sódio para fora e um potássio para dentro.",
+   "E": "três sódios para fora e dois potássios para dentro."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sai uma carga positiva a mais.\n\n- **A:** Os íons estão **trocados**.\n- **B:** Os **números** estão trocados.\n- **C:** **Não** são os íons dessa bomba.\n- **D:** A troca seria **neutra**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0033",
+  "topico": "PEBIO-01",
+  "enunciado": "Um veneno impede a produção de ATP em uma célula. O transporte que continua ocorrendo é",
+  "alternativas": {
+   "A": "a absorção de íons contra o gradiente de concentração.",
+   "B": "a saída de sódio pela bomba.",
+   "C": "a entrada de oxigênio por difusão.",
+   "D": "a secreção por exocitose.",
+   "E": "a fagocitose de bactérias."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É passivo: não depende de ATP.\n\n- **A:** **Depende** de ATP.\n- **B:** **Depende** de ATP.\n- **D:** **Depende** de ATP.\n- **E:** **Depende** de ATP.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0034",
+  "topico": "PEBIO-01",
+  "enunciado": "Uma proteína produzida para ser **secretada** segue, em ordem, o caminho",
+  "alternativas": {
+   "A": "retículo rugoso, complexo golgiense, vesícula, membrana.",
+   "B": "complexo golgiense, retículo rugoso, núcleo, membrana.",
+   "C": "núcleo, mitocôndria, complexo golgiense, vacúolo, membrana.",
+   "D": "lisossomo, mitocôndria, vesícula, membrana.",
+   "E": "retículo liso, peroxissomo, vesícula, membrana."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sai por exocitose.\n\n- **B:** A ordem está **invertida**.\n- **C:** A mitocôndria **não** participa da rota.\n- **D:** **Não** é a rota.\n- **E:** O liso produz **lipídios**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0035",
+  "topico": "PEBIO-01",
+  "enunciado": "A difusão facilitada, ao contrário da simples, tem velocidade **máxima** porque",
+  "alternativas": {
+   "A": "a célula fica sem ATP.",
+   "B": "a água para de passar.",
+   "C": "as moléculas perdem carga.",
+   "D": "o número de proteínas transportadoras é limitado.",
+   "E": "a membrana se rompe com excesso de soluto transportado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Quando todas estão ocupadas, há saturação.\n\n- **A:** Ela **não** usa ATP.\n- **B:** Não é a **causa**.\n- **C:** Não é a **causa**.\n- **E:** Não é a **causa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0036",
+  "topico": "PEBIO-01",
+  "enunciado": "Uma criança tem doença em que uma enzima do lisossomo não funciona. O efeito esperado nas células é",
+  "alternativas": {
+   "A": "aumento da fotossíntese.",
+   "B": "acúmulo de substâncias não digeridas.",
+   "C": "produção excessiva de ATP.",
+   "D": "falta total de membrana.",
+   "E": "perda do núcleo das células do corpo inteiro."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São as doenças de depósito lisossômico.\n\n- **A:** Animal **não** a faz.\n- **C:** Isso é da **mitocôndria**.\n- **D:** Não é a **função** do lisossomo.\n- **E:** Não há **relação**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0037",
+  "topico": "PEBIO-01",
+  "enunciado": "As mitocôndrias de uma pessoa vêm, praticamente todas, da mãe porque",
+  "alternativas": {
+   "A": "os genes mitocondriais ficam no cromossomo X da mãe.",
+   "B": "o pai transmite só o núcleo do óvulo.",
+   "C": "a mitocôndria surge após o nascimento.",
+   "D": "o espermatozoide não tem mitocôndrias.",
+   "E": "o óvulo fornece quase todo o citoplasma do zigoto."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As do espermatozoide são eliminadas.\n\n- **A:** Têm DNA **próprio**.\n- **B:** O núcleo do óvulo é da **mãe**.\n- **C:** Já está no **zigoto**.\n- **D:** **Tem**, na peça intermediária.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0038",
+  "topico": "PEBIO-01",
+  "enunciado": "Em solução concentrada de sal, uma célula vegetal perde água. Se for devolvida à água pura, ocorre",
+  "alternativas": {
+   "A": "lise, com rompimento da parede e da membrana celular.",
+   "B": "hemólise.",
+   "C": "plasmólise ainda maior.",
+   "D": "desplasmólise, com a volta da turgidez.",
+   "E": "nenhuma mudança."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A água entra de novo por osmose.\n\n- **A:** A **parede** impede.\n- **B:** É ruptura de **hemácia**.\n- **C:** Isso é no meio **hipertônico**.\n- **E:** Há diferença de **concentração**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0039",
+  "topico": "PEBIO-01",
+  "enunciado": "A relação entre superfície e volume limita o tamanho das células porque, quando a célula cresce,",
+  "alternativas": {
+   "A": "o volume aumenta mais que a superfície.",
+   "B": "o núcleo desaparece.",
+   "C": "a superfície aumenta mais que o volume total da célula.",
+   "D": "a superfície e o volume aumentam por igual.",
+   "E": "a membrana fica impermeável."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A troca pela membrana fica insuficiente.\n\n- **B:** Não há **relação**.\n- **C:** É o **contrário**.\n- **D:** Crescem como **quadrado** e **cubo**.\n- **E:** Não há essa **mudança**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-01-0040",
+  "topico": "PEBIO-01",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O retículo endoplasmático liso aumenta no fígado de quem usa álcool com frequência.\n\nII. A difusão simples de oxigênio ocorre pela bicamada, sem proteína.\n\nIII. A pinocitose é o englobamento de partículas sólidas grandes.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Partículas sólidas entram por **fagocitose**; a pinocitose é de líquidos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

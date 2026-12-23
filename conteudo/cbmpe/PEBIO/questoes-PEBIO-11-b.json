@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-11-0013",
+  "topico": "PEBIO-11",
+  "enunciado": "A célula formada pela união do óvulo com o espermatozoide é o",
+  "alternativas": {
+   "A": "zigoto.",
+   "B": "gameta.",
+   "C": "feto.",
+   "D": "folículo.",
+   "E": "blastocisto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Primeira célula do novo ser.\n\n- **B:** É **cada** uma das células que se unem.\n- **C:** Vem após a **oitava** semana.\n- **D:** Contém o **ovócito**.\n- **E:** Vem **dias** depois.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0014",
+  "topico": "PEBIO-11",
+  "enunciado": "O órgão que faz a troca de nutrientes e gases entre mãe e feto é",
+  "alternativas": {
+   "A": "o líquido amniótico.",
+   "B": "a vesícula biliar.",
+   "C": "a tuba uterina.",
+   "D": "o ovário.",
+   "E": "a placenta."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sem mistura direta dos sangues.\n\n- **A:** **Protege** contra choques.\n- **B:** Guarda **bile**.\n- **C:** Local da **fecundação**.\n- **D:** Produz **óvulos** e hormônios.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0015",
+  "topico": "PEBIO-11",
+  "enunciado": "A bolsa com líquido que protege o embrião contra choques é",
+  "alternativas": {
+   "A": "o alantoide.",
+   "B": "o âmnio.",
+   "C": "o endométrio.",
+   "D": "o saco vitelínico.",
+   "E": "o córion."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Contém o líquido amniótico.\n\n- **A:** Participa do **cordão**.\n- **C:** É da **mãe**.\n- **D:** Origina as primeiras células do **sangue**.\n- **E:** Participa da **placenta**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0016",
+  "topico": "PEBIO-11",
+  "enunciado": "Os três folhetos embrionários são",
+  "alternativas": {
+   "A": "epiderme, derme e hipoderme.",
+   "B": "citoplasma, membrana e núcleo.",
+   "C": "córion, âmnio e alantoide.",
+   "D": "ectoderma, mesoderma e endoderma.",
+   "E": "mórula, blástula e gástrula."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Formam-se na gastrulação.\n\n- **A:** São camadas da **pele**.\n- **B:** São partes da **célula**.\n- **C:** São **anexos**.\n- **E:** São **fases**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0017",
+  "topico": "PEBIO-11",
+  "enunciado": "As primeiras divisões do zigoto são chamadas de",
+  "alternativas": {
+   "A": "nidação.",
+   "B": "gastrulação.",
+   "C": "ovulação.",
+   "D": "meioses.",
+   "E": "clivagens."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mitoses rápidas, sem crescimento do embrião.\n\n- **A:** É a **fixação** no útero.\n- **B:** Forma os **folhetos**.\n- **C:** É a saída do **ovócito**.\n- **D:** Formam **gametas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0018",
+  "topico": "PEBIO-11",
+  "enunciado": "Gêmeos **idênticos** originam-se",
+  "alternativas": {
+   "A": "de um único zigoto que se divide.",
+   "B": "de dois óvulos e um espermatozoide.",
+   "C": "de um óvulo e dois espermatozoides.",
+   "D": "de dois óvulos e dois espermatozoides.",
+   "E": "de duas gestações seguidas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Têm o mesmo material genético.\n\n- **B:** Não **ocorre**.\n- **C:** Seria **anormal**.\n- **D:** São os **fraternos**.\n- **E:** Seriam irmãos **comuns**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0019",
+  "topico": "PEBIO-11",
+  "enunciado": "A **nidação** corresponde",
+  "alternativas": {
+   "A": "à união dos gametas.",
+   "B": "à fixação do blastocisto no endométrio.",
+   "C": "ao nascimento.",
+   "D": "à saída do ovócito do ovário na metade do ciclo.",
+   "E": "à formação do tubo neural."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Cerca de uma semana após a fecundação.\n\n- **A:** Isso é a **fecundação**.\n- **C:** É o **parto**.\n- **D:** Isso é a **ovulação**.\n- **E:** Isso é a **neurulação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0020",
+  "topico": "PEBIO-11",
+  "enunciado": "O coração, os músculos e os ossos originam-se do",
+  "alternativas": {
+   "A": "endoderma.",
+   "B": "âmnio.",
+   "C": "mesoderma.",
+   "D": "trofoblasto, que envolve o embrião no início.",
+   "E": "ectoderma."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Folheto intermediário.\n\n- **A:** Origina o revestimento **digestório** e respiratório.\n- **B:** É **anexo**.\n- **D:** Origina a **placenta**.\n- **E:** Origina **epiderme** e sistema nervoso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0021",
+  "topico": "PEBIO-11",
+  "enunciado": "O revestimento interno do intestino e dos pulmões vem do",
+  "alternativas": {
+   "A": "mesoderma.",
+   "B": "tubo neural.",
+   "C": "alantoide.",
+   "D": "endoderma.",
+   "E": "ectoderma."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Folheto mais interno.\n\n- **A:** Folheto do **meio**.\n- **B:** Forma o sistema **nervoso**.\n- **C:** É **anexo**.\n- **E:** Folheto **externo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0022",
+  "topico": "PEBIO-11",
+  "enunciado": "O feto não respira pelos pulmões. O oxigênio chega a ele",
+  "alternativas": {
+   "A": "pelo sangue da placenta.",
+   "B": "pelo intestino.",
+   "C": "pelo sangue da mãe, que circula dentro do corpo do feto.",
+   "D": "pela pele da barriga da mãe.",
+   "E": "pelo líquido amniótico engolido."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Difunde-se do sangue materno.\n\n- **B:** Não é a **via**.\n- **C:** Os sangues **não** se misturam.\n- **D:** Não é a **via**.\n- **E:** Não é a **via**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0023",
+  "topico": "PEBIO-11",
+  "enunciado": "Uma grávida consome álcool. O risco para o feto existe porque o álcool",
+  "alternativas": {
+   "A": "é barrado pela placenta.",
+   "B": "só chega ao feto após o sexto mês de gestação.",
+   "C": "atravessa a placenta.",
+   "D": "vira açúcar no útero.",
+   "E": "aumenta o oxigênio do feto."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Pode causar a síndrome alcoólica fetal.\n\n- **A:** Ele **atravessa**.\n- **B:** O início é muito **sensível**.\n- **D:** Não **ocorre**.\n- **E:** Não **ocorre**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0024",
+  "topico": "PEBIO-11",
+  "enunciado": "O período da gravidez em que substâncias tóxicas mais causam **malformações** é",
+  "alternativas": {
+   "A": "o último mês.",
+   "B": "da terceira à oitava semana.",
+   "C": "o sétimo e o oitavo mês, quando o bebê ganha mais peso.",
+   "D": "antes da ovulação.",
+   "E": "a hora do parto."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Fase de formação dos órgãos.\n\n- **A:** Os órgãos já estão **formados**.\n- **C:** É fase de **crescimento**.\n- **D:** **Não** há embrião.\n- **E:** Os órgãos já estão **formados**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0025",
+  "topico": "PEBIO-11",
+  "enunciado": "A infecção materna por **zika** na gestação está associada, no bebê, a",
+  "alternativas": {
+   "A": "diabetes tipo 1 logo no primeiro dia de vida.",
+   "B": "dentes extras.",
+   "C": "síndrome de Down.",
+   "D": "hemofilia.",
+   "E": "microcefalia."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Afeta o desenvolvimento do cérebro.\n\n- **A:** Não é o **efeito**.\n- **B:** Não é o **efeito**.\n- **C:** É alteração **cromossômica**.\n- **D:** É **hereditária**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0026",
+  "topico": "PEBIO-11",
+  "enunciado": "A gastrulação é importante porque nela",
+  "alternativas": {
+   "A": "surge o zigoto.",
+   "B": "se formam os folhetos embrionários.",
+   "C": "o embrião se fixa no útero.",
+   "D": "ocorre a fecundação.",
+   "E": "o feto muda de posição para nascer no fim da gravidez."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Deles vêm todos os tecidos.\n\n- **A:** Vem **antes**.\n- **C:** Isso é a **nidação**.\n- **D:** Vem **antes**.\n- **E:** Vem **meses** depois.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0027",
+  "topico": "PEBIO-11",
+  "enunciado": "O hormônio **hCG** tem o papel de",
+  "alternativas": {
+   "A": "provocar as contrações do parto.",
+   "B": "amadurecer o folículo antes da ovulação.",
+   "C": "produzir leite.",
+   "D": "iniciar a menstruação.",
+   "E": "manter o corpo lúteo no início da gravidez."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Garante a progesterona.\n\n- **A:** Isso é a **ocitocina**.\n- **B:** Isso é o **FSH**.\n- **C:** Isso é a **prolactina**.\n- **D:** Ele a **impede**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0028",
+  "topico": "PEBIO-11",
+  "enunciado": "Na espécie humana, o óvulo tem pouco vitelo porque",
+  "alternativas": {
+   "A": "o embrião recebe nutrientes da placenta.",
+   "B": "o parto ocorre em poucos dias.",
+   "C": "o embrião faz fotossíntese.",
+   "D": "o embrião não precisa de alimento.",
+   "E": "o espermatozoide leva as reservas para o embrião inteiro."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Em aves, o vitelo é a reserva.\n\n- **B:** Dura cerca de **40** semanas.\n- **C:** Não **ocorre**.\n- **D:** **Precisa**.\n- **E:** Ele leva **DNA**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0029",
+  "topico": "PEBIO-11",
+  "enunciado": "Logo após o nascimento, os pulmões se enchem de ar e o forame oval se fecha. Ele ligava",
+  "alternativas": {
+   "A": "a aorta à veia umbilical.",
+   "B": "o fígado aos rins durante toda a gestação.",
+   "C": "o estômago ao intestino.",
+   "D": "os dois átrios do coração.",
+   "E": "o cérebro à medula."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Desviava sangue dos pulmões.\n\n- **A:** Não é essa **ligação**.\n- **B:** Não é essa **ligação**.\n- **C:** Não é **digestório**.\n- **E:** Não é **nervoso**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0030",
+  "topico": "PEBIO-11",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O cordão umbilical tem, em regra, duas artérias e uma veia.\n\n( ) O sexo do bebê é definido pelo óvulo.\n\n( ) O coração do embrião começa a bater nas primeiras semanas.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O óvulo leva sempre **X**; quem define é o espermatozoide.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0031",
+  "topico": "PEBIO-11",
+  "enunciado": "A **bolsa rota** antes do trabalho de parto preocupa porque",
+  "alternativas": {
+   "A": "faz o feto respirar ar.",
+   "B": "interrompe a produção de sangue.",
+   "C": "aumenta o risco de infecção.",
+   "D": "impede a dilatação do colo do útero em qualquer caso.",
+   "E": "reduz a duração do trabalho de parto para minutos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O feto perde a barreira do líquido.\n\n- **A:** Ele **não** respira ainda.\n- **B:** Não é o **efeito**.\n- **D:** Não é a **regra**.\n- **E:** Não é o **efeito**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0032",
+  "topico": "PEBIO-11",
+  "enunciado": "A ordem correta do desenvolvimento embrionário humano é",
+  "alternativas": {
+   "A": "mórula, zigoto, gástrula, blastocisto, nêurula.",
+   "B": "zigoto, gástrula, mórula, nêurula, blastocisto.",
+   "C": "zigoto, blastocisto, mórula, nêurula, gástrula.",
+   "D": "zigoto, mórula, blastocisto, gástrula, nêurula.",
+   "E": "zigoto, mórula, gástrula, blastocisto, nêurula."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A nidação ocorre na fase de blastocisto.\n\n- **A:** O zigoto é o **primeiro**.\n- **B:** A gástrula vem **depois**.\n- **C:** A mórula vem **antes**.\n- **E:** O blastocisto vem **antes** da gástrula.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0033",
+  "topico": "PEBIO-11",
+  "enunciado": "O ovo dos répteis e o das aves têm âmnio, córion e alantoide. O **alantoide** nesses animais",
+  "alternativas": {
+   "A": "armazena resíduos e participa das trocas gasosas.",
+   "B": "protege contra choques, com líquido ao redor.",
+   "C": "fornece a maior parte dos nutrientes do embrião.",
+   "D": "origina o sistema nervoso.",
+   "E": "forma a casca."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Fundamental no ovo fechado.\n\n- **B:** Isso é o **âmnio**.\n- **C:** Isso é o **saco vitelínico**.\n- **D:** Isso é o **ectoderma**.\n- **E:** Ela é da **fêmea**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0034",
+  "topico": "PEBIO-11",
+  "enunciado": "Um exame mostra dois fetos com a **mesma** placenta. É correto concluir que",
+  "alternativas": {
+   "A": "vieram de dois óvulos.",
+   "B": "têm sexos diferentes.",
+   "C": "são monozigóticos.",
+   "D": "têm tipos sanguíneos diferentes, por causa da placenta comum.",
+   "E": "são dizigóticos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Fraternos têm placentas próprias, ainda que possam se juntar.\n\n- **A:** Vieram de **um**.\n- **B:** Os idênticos têm o **mesmo** sexo.\n- **D:** São **iguais**.\n- **E:** Têm placentas **próprias**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0035",
+  "topico": "PEBIO-11",
+  "enunciado": "A mãe Rh negativo com feto Rh positivo pode formar anticorpos no parto. O risco maior é para",
+  "alternativas": {
+   "A": "nenhuma gestação.",
+   "B": "o pai.",
+   "C": "uma próxima gestação de feto Rh negativo.",
+   "D": "a própria mãe, que perde as hemácias logo após o parto.",
+   "E": "a próxima gestação de feto Rh positivo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Doença hemolítica; previne-se com imunoglobulina anti-Rh.\n\n- **A:** Há **risco**.\n- **B:** Não é **afetado**.\n- **C:** **Não** há antígeno.\n- **D:** As dela **não** têm o antígeno.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0036",
+  "topico": "PEBIO-11",
+  "enunciado": "As fibras do cristalino e os neurônios têm origem comum, pois vêm",
+  "alternativas": {
+   "A": "de folhetos diferentes, unidos só depois do nascimento.",
+   "B": "do ectoderma.",
+   "C": "do mesoderma.",
+   "D": "do trofoblasto.",
+   "E": "do endoderma."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Assim como a epiderme.\n\n- **A:** São do **mesmo**.\n- **C:** Origina músculo e **osso**.\n- **D:** Origina a **placenta**.\n- **E:** Origina o **fígado** e o pulmão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0037",
+  "topico": "PEBIO-11",
+  "enunciado": "Um bebê nasce com o tubo neural aberto na região lombar. A falha ocorreu, aproximadamente,",
+  "alternativas": {
+   "A": "no quinto mês.",
+   "B": "no momento da ovulação que originou a gravidez.",
+   "C": "no oitavo mês.",
+   "D": "no primeiro mês de gestação.",
+   "E": "no parto."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O tubo fecha perto da quarta semana.\n\n- **A:** O tubo já **fechou**.\n- **B:** **Não** havia embrião.\n- **C:** O tubo já **fechou**.\n- **E:** O tubo já **fechou**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0038",
+  "topico": "PEBIO-11",
+  "enunciado": "Um espermatozoide sem cromossomo sexual fecunda um óvulo normal. O embrião terá cariótipo",
+  "alternativas": {
+   "A": "45, X.",
+   "B": "46, XX.",
+   "C": "47, XXY.",
+   "D": "44, sem sexuais.",
+   "E": "45, Y."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Síndrome de Turner.\n\n- **B:** Falta o do **pai**.\n- **C:** Há um a **menos**, e não a mais.\n- **D:** O óvulo leva **X**.\n- **E:** O óvulo leva **X**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0039",
+  "topico": "PEBIO-11",
+  "enunciado": "O ovo de sapo, posto na água, não tem casca nem âmnio. Isso limita os anfíbios porque",
+  "alternativas": {
+   "A": "o embrião não tem folhetos.",
+   "B": "os ovos não são fecundados.",
+   "C": "o embrião resseca fora da água.",
+   "D": "a fêmea precisa chocar os ovos no ninho seco.",
+   "E": "o embrião não respira na água."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O âmnio foi decisivo para os répteis na terra.\n\n- **A:** **Tem** três.\n- **B:** **São**, em geral fora do corpo.\n- **D:** Não é a **regra**.\n- **E:** Ele **respira**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-11-0040",
+  "topico": "PEBIO-11",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. As artérias umbilicais levam sangue pobre em oxigênio do feto à placenta.\n\nII. A rubéola na gestação não oferece risco ao feto.\n\nIII. O trofoblasto participa da formação da placenta.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A rubéola pode causar surdez, catarata e problemas no **coração** do bebê.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

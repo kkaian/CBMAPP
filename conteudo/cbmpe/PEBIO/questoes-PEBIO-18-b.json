@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-18-0013",
+  "topico": "PEBIO-18",
+  "enunciado": "A retirada da vegetação de uma área é chamada de",
+  "alternativas": {
+   "A": "desmatamento.",
+   "B": "irrigação.",
+   "C": "reciclagem.",
+   "D": "reflorestamento.",
+   "E": "eutrofização."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Causa erosão, perda de espécies e emissão de CO₂.\n\n- **B:** É **molhar** a lavoura.\n- **C:** É reaproveitar **material**.\n- **D:** É o **plantio**.\n- **E:** É excesso de **nutrientes** na água.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0014",
+  "topico": "PEBIO-18",
+  "enunciado": "O processo pelo qual as plantas **retiram** CO₂ do ar é",
+  "alternativas": {
+   "A": "a decomposição.",
+   "B": "a combustão.",
+   "C": "a fotossíntese.",
+   "D": "a respiração.",
+   "E": "a transpiração."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Forma açúcar e libera oxigênio.\n\n- **A:** **Libera** CO₂.\n- **B:** **Libera** CO₂.\n- **D:** **Libera** CO₂.\n- **E:** Libera **água**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0015",
+  "topico": "PEBIO-18",
+  "enunciado": "A chuva ácida é causada, principalmente, por óxidos de",
+  "alternativas": {
+   "A": "ouro e prata.",
+   "B": "ferro e cálcio.",
+   "C": "sódio e potássio do sal marinho.",
+   "D": "hidrogênio e hélio.",
+   "E": "enxofre e nitrogênio."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Da queima de combustíveis.\n\n- **A:** Não é a **causa**.\n- **B:** São **sólidos**.\n- **C:** Não é a **causa**.\n- **D:** Não é a **causa**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0016",
+  "topico": "PEBIO-18",
+  "enunciado": "O gás presente em maior quantidade na atmosfera é",
+  "alternativas": {
+   "A": "o argônio.",
+   "B": "o nitrogênio.",
+   "C": "o oxigênio.",
+   "D": "o gás carbônico.",
+   "E": "o ozônio."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Cerca de 78%.\n\n- **A:** Cerca de **1%**.\n- **C:** Cerca de **21%**.\n- **D:** Cerca de **0,04%**.\n- **E:** É **traço**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0017",
+  "topico": "PEBIO-18",
+  "enunciado": "Os três \"R\" do consumo consciente são",
+  "alternativas": {
+   "A": "reduzir, reutilizar e reciclar.",
+   "B": "retirar, remover e rejeitar.",
+   "C": "recolher, reter e queimar o lixo doméstico.",
+   "D": "reformar, revender e registrar.",
+   "E": "reciclar, respirar e regar."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reduzir vem primeiro.\n\n- **B:** Não são os **termos**.\n- **C:** Queimar lixo **polui**.\n- **D:** Não são os **termos**.\n- **E:** Não são os **termos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0018",
+  "topico": "PEBIO-18",
+  "enunciado": "Uma fonte **renovável** de energia é",
+  "alternativas": {
+   "A": "o carvão mineral.",
+   "B": "a eólica.",
+   "C": "o óleo diesel comum.",
+   "D": "o gás natural.",
+   "E": "o petróleo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Usa o vento.\n\n- **A:** É **fóssil**.\n- **C:** Vem do **petróleo**.\n- **D:** É **fóssil**.\n- **E:** É **fóssil**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0019",
+  "topico": "PEBIO-18",
+  "enunciado": "As bactérias **nitrificantes** do solo transformam",
+  "alternativas": {
+   "A": "gás carbônico em nitrato durante a noite.",
+   "B": "nitrato em gás nitrogênio.",
+   "C": "proteína em amônia.",
+   "D": "gás nitrogênio em amônia.",
+   "E": "amônia em nitrito e nitrato."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O nitrato é absorvido pelas plantas.\n\n- **A:** Não **ocorre**.\n- **B:** São as **desnitrificantes**.\n- **C:** São as **decompositoras**.\n- **D:** São as **fixadoras**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0020",
+  "topico": "PEBIO-18",
+  "enunciado": "As bactérias **desnitrificantes** fecham o ciclo do nitrogênio ao",
+  "alternativas": {
+   "A": "produzir nitrato.",
+   "B": "fixar o N₂ do ar nas raízes.",
+   "C": "devolver N₂ à atmosfera.",
+   "D": "transformar ureia em proteína dentro das folhas.",
+   "E": "liberar oxigênio."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Atuam em solo com pouco oxigênio.\n\n- **A:** São as **nitrificantes**.\n- **B:** São as **fixadoras**.\n- **D:** Não é o **papel**.\n- **E:** Não é o **papel**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0021",
+  "topico": "PEBIO-18",
+  "enunciado": "A queima de combustíveis fósseis aumenta o CO₂ do ar porque",
+  "alternativas": {
+   "A": "transforma nitrogênio em carbono.",
+   "B": "cria átomos novos de carbono durante a combustão.",
+   "C": "devolve carbono guardado há milhões de anos.",
+   "D": "retira carbono do ar.",
+   "E": "impede a respiração dos animais."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A natureza não o absorve no mesmo ritmo.\n\n- **A:** Não **ocorre**.\n- **B:** Átomos **não** são criados.\n- **D:** Ela o **libera**.\n- **E:** Não é a **causa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0022",
+  "topico": "PEBIO-18",
+  "enunciado": "A **eutrofização** é causada por excesso de",
+  "alternativas": {
+   "A": "metais pesados, como o mercúrio usado no garimpo.",
+   "B": "nitrogênio e fósforo na água.",
+   "C": "areia e pedras.",
+   "D": "oxigênio na água.",
+   "E": "plástico flutuante."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Vêm de esgoto e adubo.\n\n- **A:** É **contaminação** tóxica.\n- **C:** É **assoreamento**.\n- **D:** Ele **cai** depois.\n- **E:** É outra **poluição**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0023",
+  "topico": "PEBIO-18",
+  "enunciado": "O gás metano é liberado em grande quantidade",
+  "alternativas": {
+   "A": "pelas baterias dos celulares em uso.",
+   "B": "pelas placas solares em funcionamento.",
+   "C": "pela fotossíntese.",
+   "D": "pelo vento nas turbinas.",
+   "E": "pela pecuária e pelos lixões."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Também por arrozais alagados.\n\n- **A:** Não é a **fonte**.\n- **B:** Não **emitem**.\n- **C:** Ela **absorve** CO₂.\n- **D:** Não **emite**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0024",
+  "topico": "PEBIO-18",
+  "enunciado": "O buraco na camada de ozônio foi reduzido graças",
+  "alternativas": {
+   "A": "ao plantio de árvores na Antártida.",
+   "B": "ao aumento do CO₂.",
+   "C": "à redução do nitrogênio do ar.",
+   "D": "à proibição dos CFCs.",
+   "E": "ao Acordo de Paris, assinado para proibir os aerossóis."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Protocolo de Montreal, de 1987.\n\n- **A:** Não **ocorreu**.\n- **B:** Não é a **causa**.\n- **C:** Não **ocorreu**.\n- **E:** Ele trata do **clima**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0025",
+  "topico": "PEBIO-18",
+  "enunciado": "O Acordo de Paris tem como meta principal",
+  "alternativas": {
+   "A": "limitar o aquecimento global.",
+   "B": "acabar com os CFCs.",
+   "C": "criar parques nacionais.",
+   "D": "regular o tráfico de animais.",
+   "E": "proibir o uso de plástico em todo o mundo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Bem abaixo de 2 °C, com esforço para 1,5 °C.\n\n- **B:** É o Protocolo de **Montreal**.\n- **C:** Não é a **meta**.\n- **D:** É a **CITES**.\n- **E:** Não é o **tema**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0026",
+  "topico": "PEBIO-18",
+  "enunciado": "O desmatamento reduz as chuvas da região porque diminui",
+  "alternativas": {
+   "A": "o nitrogênio do ar em volta da floresta.",
+   "B": "a evaporação do mar.",
+   "C": "a força do vento solar.",
+   "D": "a transpiração das plantas.",
+   "E": "a gravidade."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Elas lançam vapor no ar.\n\n- **A:** Não é a **causa**.\n- **B:** Não é o **efeito** principal.\n- **C:** Não há **relação**.\n- **E:** Ela é **constante**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0027",
+  "topico": "PEBIO-18",
+  "enunciado": "Restos de plástico no mar afetam as tartarugas porque elas",
+  "alternativas": {
+   "A": "deixam de pôr ovos por falta de areia.",
+   "B": "digerem o plástico e ganham peso muito depressa.",
+   "C": "usam o plástico para construir o casco.",
+   "D": "respiram o plástico pelas brânquias.",
+   "E": "confundem sacolas com água-viva."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ingerem e obstruem o tubo digestório.\n\n- **A:** O problema aqui é a **ingestão**.\n- **B:** **Não** digerem.\n- **C:** Não **ocorre**.\n- **D:** Têm **pulmões**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0028",
+  "topico": "PEBIO-18",
+  "enunciado": "Uma estratégia de conservação **ex situ** é",
+  "alternativas": {
+   "A": "o banco de sementes.",
+   "B": "a recuperação da mata ciliar.",
+   "C": "a reserva biológica.",
+   "D": "o parque nacional.",
+   "E": "o corredor ecológico entre duas matas vizinhas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Fora do ambiente natural, como zoológicos.\n\n- **B:** É **in situ**.\n- **C:** É **in situ**.\n- **D:** É **in situ**.\n- **E:** É **in situ**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0029",
+  "topico": "PEBIO-18",
+  "enunciado": "A extinção local do **polinizador** de uma planta tende a",
+  "alternativas": {
+   "A": "aumentar o número de frutos.",
+   "B": "reduzir a formação de frutos e sementes.",
+   "C": "transformar a planta em decompositora.",
+   "D": "melhorar a variabilidade genética da planta.",
+   "E": "não ter efeito, pois a planta se move até outra."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Afeta também quem come os frutos.\n\n- **A:** Ele **cai**.\n- **C:** Não **ocorre**.\n- **D:** Ela **cai**.\n- **E:** Ela **não** se move.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0030",
+  "topico": "PEBIO-18",
+  "enunciado": "Relacione os processos aos ciclos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Ciclo da água\n\n2. Ciclo do nitrogênio\n\n3. Ciclo do carbono\n\n( ) Queima de florestas.\n\n( ) Condensação nas nuvens.\n\n( ) Fixação por *Rhizobium*.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O *Rhizobium* vive em raízes de **leguminosas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0031",
+  "topico": "PEBIO-18",
+  "enunciado": "O derramamento de óleo no mar prejudica as algas microscópicas, sobretudo, porque",
+  "alternativas": {
+   "A": "resfria o oceano.",
+   "B": "adoça a água do mar.",
+   "C": "bloqueia a luz e a troca de gases.",
+   "D": "fornece alimento para o fitoplâncton crescer mais.",
+   "E": "aumenta a luz que chega ao fundo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Afeta toda a cadeia.\n\n- **A:** Não é o **efeito**.\n- **B:** Não **ocorre**.\n- **D:** Ele **morre**.\n- **E:** Ela **diminui**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0032",
+  "topico": "PEBIO-18",
+  "enunciado": "Em uma lagoa eutrofizada, a sequência correta dos fatos é",
+  "alternativas": {
+   "A": "mais peixes, menos algas, mais oxigênio, mais nutrientes.",
+   "B": "menos oxigênio, mais nutrientes, morte de algas, mais peixes.",
+   "C": "mais algas, mais oxigênio no fundo, mais peixes, menos bactérias.",
+   "D": "menos nutrientes, mais algas, menos bactérias, menos oxigênio.",
+   "E": "mais nutrientes, mais algas, mais decomposição, menos oxigênio."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Por fim, morrem os peixes.\n\n- **A:** Não é o **processo**.\n- **B:** O oxigênio cai **depois**.\n- **C:** As bactérias **aumentam**.\n- **D:** Começa com **mais** nutrientes.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0033",
+  "topico": "PEBIO-18",
+  "enunciado": "Um lago tem DDT a 0,00005 ppm; o plâncton, 0,04 ppm; os peixes, 2 ppm; as aves, 25 ppm. O aumento ocorre porque a substância",
+  "alternativas": {
+   "A": "evapora na água e volta com a chuva só sobre as aves.",
+   "B": "não é degradada e se acumula na gordura.",
+   "C": "se perde a cada nível.",
+   "D": "é produzida pelas aves.",
+   "E": "é nutriente essencial."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É a magnificação trófica.\n\n- **A:** Não é a **causa**.\n- **C:** Ela se **concentra**.\n- **D:** Vem do **ambiente**.\n- **E:** É **tóxica**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0034",
+  "topico": "PEBIO-18",
+  "enunciado": "O ciclo do **fósforo** se diferencia dos ciclos do carbono e do nitrogênio porque",
+  "alternativas": {
+   "A": "só existe no mar.",
+   "B": "circula apenas pela respiração dos animais terrestres.",
+   "C": "não tem fase gasosa importante.",
+   "D": "não é usado pelos seres vivos.",
+   "E": "depende de bactérias que o retiram do ar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Seu reservatório são as rochas.\n\n- **A:** Está em **rochas** e solos.\n- **B:** Não é **gás**.\n- **D:** Está no **DNA** e no ATP.\n- **E:** **Não** vem do ar.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0035",
+  "topico": "PEBIO-18",
+  "enunciado": "O oceano absorve parte do CO₂ do ar. A consequência química direta é",
+  "alternativas": {
+   "A": "a acidificação da água.",
+   "B": "a redução do sal até a água ficar potável.",
+   "C": "a produção de ozônio.",
+   "D": "a liberação de nitrogênio.",
+   "E": "o aumento do pH."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Dificulta a formação de conchas e corais.\n\n- **B:** Não **ocorre**.\n- **C:** Não **ocorre**.\n- **D:** Não é a **consequência**.\n- **E:** Ele **diminui**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0036",
+  "topico": "PEBIO-18",
+  "enunciado": "O derretimento do gelo do Ártico acelera o aquecimento porque",
+  "alternativas": {
+   "A": "o gelo produzia calor.",
+   "B": "a água fica mais fria que o gelo.",
+   "C": "o mar escuro reflete mais luz que o gelo branco.",
+   "D": "o mar escuro absorve mais radiação que o gelo.",
+   "E": "o gelo derretido libera ozônio."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Queda do albedo: retroalimentação positiva.\n\n- **A:** Não **produzia**.\n- **B:** Não é a **causa**.\n- **C:** Ele reflete **menos**.\n- **E:** Não é a **causa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0037",
+  "topico": "PEBIO-18",
+  "enunciado": "Ao trocar o lixão por **compostagem** dos restos de comida, a cidade reduz as emissões de metano porque a compostagem",
+  "alternativas": {
+   "A": "não usa micro-organismos.",
+   "B": "congela os resíduos.",
+   "C": "é feita sem oxigênio.",
+   "D": "transforma restos em plástico biodegradável.",
+   "E": "é feita com oxigênio."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O metano se forma na decomposição sem oxigênio.\n\n- **A:** **Usa**.\n- **B:** Ela **aquece**.\n- **C:** Aí haveria **metano**.\n- **D:** Forma **adubo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0038",
+  "topico": "PEBIO-18",
+  "enunciado": "Uma mata foi dividida em pequenos fragmentos. O **efeito de borda** consiste em",
+  "alternativas": {
+   "A": "mais umidade nas margens que no centro.",
+   "B": "mais luz, vento e calor nas margens.",
+   "C": "fechamento da mata em poucos dias.",
+   "D": "fim da ação do vento.",
+   "E": "aumento das espécies que dependem do interior sombreado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Afeta espécies do interior da mata.\n\n- **A:** Elas são mais **secas**.\n- **C:** Não **ocorre**.\n- **D:** Ele **aumenta**.\n- **E:** Elas **diminuem**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0039",
+  "topico": "PEBIO-18",
+  "enunciado": "Um crédito de carbono equivale a 1 tonelada de CO₂ não emitida. Uma usina que deixou de emitir 3.500.000 kg gerou",
+  "alternativas": {
+   "A": "35 créditos.",
+   "B": "3.500.000 créditos.",
+   "C": "35.000 créditos.",
+   "D": "3.500 créditos.",
+   "E": "350 créditos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 3.500 toneladas.\n\n- **A:** Errou **duas** casas.\n- **B:** Não converteu **kg**.\n- **C:** Errou **uma** casa.\n- **E:** Errou **uma** casa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-18-0040",
+  "topico": "PEBIO-18",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A água subterrânea pode ser contaminada por fossas e agrotóxicos.\n\nII. A inversão térmica dispersa os poluentes das cidades.\n\nIII. O plantio direto reduz a erosão do solo.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A inversão térmica **prende** os poluentes perto do chão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-17-0013",
+  "topico": "PEBIO-17",
+  "enunciado": "Os seres que produzem o próprio alimento são chamados de",
+  "alternativas": {
+   "A": "decompositores.",
+   "B": "parasitas.",
+   "C": "predadores.",
+   "D": "consumidores primários.",
+   "E": "produtores."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Plantas, algas e cianobactérias.\n\n- **A:** **Reciclam** a matéria.\n- **B:** Vivem à **custa** de outro.\n- **C:** **Caçam**.\n- **D:** São **herbívoros**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0014",
+  "topico": "PEBIO-17",
+  "enunciado": "Na cadeia capim → gafanhoto → sapo → cobra, o sapo é consumidor",
+  "alternativas": {
+   "A": "primário.",
+   "B": "quaternário.",
+   "C": "terciário.",
+   "D": "secundário.",
+   "E": "produtor."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Come o herbívoro.\n\n- **A:** É o **gafanhoto**.\n- **B:** **Não** há na cadeia.\n- **C:** É a **cobra**.\n- **E:** É o **capim**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0015",
+  "topico": "PEBIO-17",
+  "enunciado": "O conjunto de indivíduos da **mesma espécie** em um local é",
+  "alternativas": {
+   "A": "um ecossistema.",
+   "B": "uma população.",
+   "C": "um bioma.",
+   "D": "a biosfera.",
+   "E": "uma comunidade."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Exemplo: os sapos de uma lagoa.\n\n- **A:** Inclui o **ambiente**.\n- **C:** É uma grande **região**.\n- **D:** É o **conjunto** dos ecossistemas.\n- **E:** São **várias** espécies.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0016",
+  "topico": "PEBIO-17",
+  "enunciado": "Fungos e bactérias que reciclam a matéria morta são",
+  "alternativas": {
+   "A": "decompositores.",
+   "B": "parasitas dos seres vivos mais fortes.",
+   "C": "carnívoros.",
+   "D": "herbívoros.",
+   "E": "produtores."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Devolvem nutrientes ao solo.\n\n- **B:** O papel aqui é de **decompor**.\n- **C:** Comem **animais**.\n- **D:** Comem **plantas**.\n- **E:** Fazem **fotossíntese**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0017",
+  "topico": "PEBIO-17",
+  "enunciado": "A relação em que um animal mata e come o outro é",
+  "alternativas": {
+   "A": "o mutualismo.",
+   "B": "o predatismo.",
+   "C": "o comensalismo.",
+   "D": "a sociedade.",
+   "E": "o parasitismo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Exemplo: onça e capivara.\n\n- **A:** Os dois **ganham**.\n- **C:** Um ganha, o outro **não** perde.\n- **D:** É dentro da **mesma** espécie.\n- **E:** Em geral, **não** mata logo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0018",
+  "topico": "PEBIO-17",
+  "enunciado": "O bioma do litoral de Pernambuco, hoje muito reduzido, é a",
+  "alternativas": {
+   "A": "Pampa.",
+   "B": "Pantanal.",
+   "C": "Caatinga.",
+   "D": "Amazônia.",
+   "E": "Mata Atlântica."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Restam poucos fragmentos.\n\n- **A:** Está no Rio Grande do **Sul**.\n- **B:** Está no **Centro-Oeste**.\n- **C:** Está no **interior**.\n- **D:** Está no **Norte**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0019",
+  "topico": "PEBIO-17",
+  "enunciado": "A orquídea sobre o galho de uma árvore, sem prejudicá-la, é exemplo de",
+  "alternativas": {
+   "A": "canibalismo entre plantas de espécies diferentes.",
+   "B": "competição.",
+   "C": "mutualismo.",
+   "D": "inquilinismo.",
+   "E": "parasitismo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Também chamado de epifitismo.\n\n- **A:** É dentro da **mesma** espécie.\n- **B:** Não há **disputa** relevante.\n- **C:** A árvore **não** ganha.\n- **E:** Haveria **prejuízo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0020",
+  "topico": "PEBIO-17",
+  "enunciado": "O cipó-chumbo retira a seiva elaborada de outra planta. Ele é",
+  "alternativas": {
+   "A": "holoparasita.",
+   "B": "epífita.",
+   "C": "decompositor.",
+   "D": "hemiparasita, como a erva-de-passarinho.",
+   "E": "produtor."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Quase não tem clorofila.\n\n- **B:** **Não** retira seiva.\n- **C:** Atua em matéria **morta**.\n- **D:** Esta retira seiva **bruta** e faz fotossíntese.\n- **E:** **Não** faz fotossíntese suficiente.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0021",
+  "topico": "PEBIO-17",
+  "enunciado": "Uma pirâmide de **energia** nunca é invertida porque",
+  "alternativas": {
+   "A": "a energia é reciclada pelos decompositores e volta ao topo.",
+   "B": "os produtores consomem os consumidores.",
+   "C": "o Sol não participa.",
+   "D": "os predadores são maiores que as presas.",
+   "E": "parte da energia se perde a cada nível."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Como calor e em restos não aproveitados.\n\n- **A:** Energia **não** é reciclada; a matéria é.\n- **B:** É o **contrário**.\n- **C:** É a **fonte**.\n- **D:** O tamanho **não** define.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0022",
+  "topico": "PEBIO-17",
+  "enunciado": "Uma floresta destruída por queimada volta a crescer. As primeiras plantas a surgir são as",
+  "alternativas": {
+   "A": "pioneiras.",
+   "B": "árvores de sombra e de crescimento bem lento.",
+   "C": "epífitas.",
+   "D": "secundárias tardias.",
+   "E": "clímax."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Toleram sol forte e solo pobre.\n\n- **B:** Precisam de **sombra**.\n- **C:** Precisam de **árvores**.\n- **D:** Surgem **depois**.\n- **E:** Surgem no **fim**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0023",
+  "topico": "PEBIO-17",
+  "enunciado": "Um bioma brasileiro com árvores de casca grossa e tronco torto, adaptado ao fogo natural, é o",
+  "alternativas": {
+   "A": "Manguezal do litoral de Pernambuco.",
+   "B": "Cerrado.",
+   "C": "Pantanal.",
+   "D": "Mata Atlântica.",
+   "E": "Amazônia."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Raízes profundas alcançam água.\n\n- **A:** É de **estuário**.\n- **C:** É **alagável**.\n- **D:** É **úmida** e densa.\n- **E:** É **úmida** e densa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0024",
+  "topico": "PEBIO-17",
+  "enunciado": "As plantas da Caatinga perdem as folhas na seca. A vantagem é",
+  "alternativas": {
+   "A": "aumentar a fotossíntese.",
+   "B": "aquecer o solo.",
+   "C": "diminuir a transpiração.",
+   "D": "atrair herbívoros.",
+   "E": "absorver mais luz no período mais seco do ano."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Reduz a perda de água.\n\n- **A:** Ela **diminui**.\n- **B:** Não é a **vantagem**.\n- **D:** Não é a **vantagem**.\n- **E:** Absorvem **menos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0025",
+  "topico": "PEBIO-17",
+  "enunciado": "O manguezal é importante para a pesca porque",
+  "alternativas": {
+   "A": "impede a entrada de peixes marinhos jovens.",
+   "B": "é o bioma mais seco do país.",
+   "C": "tem água sempre doce e corrente.",
+   "D": "serve de berçário para muitas espécies.",
+   "E": "não tem matéria orgânica."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Também protege a costa da erosão.\n\n- **A:** Eles se **abrigam** lá.\n- **B:** É **alagado**.\n- **C:** A água é **salobra**.\n- **E:** Tem **muita**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0026",
+  "topico": "PEBIO-17",
+  "enunciado": "O peixe-leão, espécie invasora no litoral nordestino, preocupa porque",
+  "alternativas": {
+   "A": "não se reproduz aqui.",
+   "B": "alimenta-se só de plástico.",
+   "C": "não tem predadores naturais na região.",
+   "D": "vive só em água doce.",
+   "E": "melhora a biodiversidade dos recifes brasileiros."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Come peixes nativos e se multiplica.\n\n- **A:** **Reproduz-se** muito.\n- **B:** É **predador** de peixes.\n- **D:** É **marinho**.\n- **E:** Ele a **reduz**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0027",
+  "topico": "PEBIO-17",
+  "enunciado": "Em uma teia, se as cobras forem eliminadas, o efeito esperado a curto prazo é",
+  "alternativas": {
+   "A": "a queda imediata dos roedores.",
+   "B": "o aumento do capim, com menos roedores no campo.",
+   "C": "nenhuma mudança.",
+   "D": "o fim dos decompositores.",
+   "E": "o aumento dos roedores."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Falta o predador.\n\n- **A:** Eles **aumentam**.\n- **B:** Eles o **comem** mais.\n- **C:** A teia é **interligada**.\n- **D:** Não é o **efeito**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0028",
+  "topico": "PEBIO-17",
+  "enunciado": "A lagoa que recebe esgoto por anos tem poucos tipos de seres vivos. A **biodiversidade** mede",
+  "alternativas": {
+   "A": "o peso total dos animais.",
+   "B": "a temperatura da água.",
+   "C": "só o número de árvores por hectare.",
+   "D": "a variedade de espécies, de genes e de ecossistemas.",
+   "E": "a quantidade de carbono presente no ar da região."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Não só o número de indivíduos.\n\n- **A:** É **biomassa**.\n- **B:** É fator **abiótico**.\n- **C:** É muito **restrito**.\n- **E:** É outro **indicador**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0029",
+  "topico": "PEBIO-17",
+  "enunciado": "Em um recife, o coral abriga algas que lhe dão alimento. O **branqueamento** ocorre quando",
+  "alternativas": {
+   "A": "o coral perde as algas por estresse térmico.",
+   "B": "o coral recebe areia branca da praia vizinha.",
+   "C": "a água esfria e o coral cresce.",
+   "D": "as algas crescem demais e ficam brancas.",
+   "E": "os peixes comem o esqueleto do coral."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ligado ao aquecimento do mar.\n\n- **B:** Não é a **causa**.\n- **C:** A água **esquenta**.\n- **D:** Elas são **expulsas**.\n- **E:** Não é a **causa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0030",
+  "topico": "PEBIO-17",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A matéria circula no ecossistema; a energia flui em um só sentido.\n\n( ) A luz e a temperatura são fatores bióticos.\n\n( ) O mutualismo beneficia as duas espécies.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Luz e temperatura são fatores **abióticos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0031",
+  "topico": "PEBIO-17",
+  "enunciado": "O bioma brasileiro que tem a maior planície alagável do mundo é o",
+  "alternativas": {
+   "A": "Pampa.",
+   "B": "Pantanal.",
+   "C": "Cerrado.",
+   "D": "Amazônia, na área de terra firme mais alta.",
+   "E": "Caatinga."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Alterna cheias e secas.\n\n- **A:** São **campos** do Sul.\n- **C:** É **savana**.\n- **D:** Terra firme **não** alaga.\n- **E:** É **semiárida**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0032",
+  "topico": "PEBIO-17",
+  "enunciado": "Os produtores de um ecossistema fixam 50.000 kcal. Com 10% de passagem entre níveis, o consumidor **secundário** recebe",
+  "alternativas": {
+   "A": "10.000 kcal.",
+   "B": "50 kcal.",
+   "C": "5.000 kcal.",
+   "D": "500 kcal.",
+   "E": "45.000 kcal."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 5.000 no primário e 500 no secundário.\n\n- **A:** Usou **20%**.\n- **B:** É o **terciário**.\n- **C:** É o **primário**.\n- **E:** É o que se **perde** no primeiro passo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0033",
+  "topico": "PEBIO-17",
+  "enunciado": "Uma população cresce em curva **S** (logística). Ela para de crescer quando",
+  "alternativas": {
+   "A": "atinge a capacidade de suporte.",
+   "B": "não há predadores nem doenças no ambiente ocupado.",
+   "C": "a comida é ilimitada.",
+   "D": "todos migram.",
+   "E": "a natalidade supera a mortalidade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A resistência do ambiente equilibra o potencial.\n\n- **B:** Isso **favorece** o crescimento.\n- **C:** O crescimento seria em **J**.\n- **D:** Não é a **definição**.\n- **E:** Ela **cresceria**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0034",
+  "topico": "PEBIO-17",
+  "enunciado": "Para estimar roedores, marcam-se 40 e soltam-se. Depois, capturam-se 50, dos quais 10 têm marca. A população estimada é",
+  "alternativas": {
+   "A": "90",
+   "B": "400",
+   "C": "80",
+   "D": "500",
+   "E": "200"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{40 \\cdot 50}{10}\\).\n\n- **A:** **Somou** as capturas.\n- **B:** **Dobrou**.\n- **C:** Subtraiu os **marcados**.\n- **D:** Usou **50 × 10**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0035",
+  "topico": "PEBIO-17",
+  "enunciado": "Em uma pirâmide de **números**, a base pode ser menor que o nível seguinte quando",
+  "alternativas": {
+   "A": "os decompositores somem.",
+   "B": "há muito capim para poucos bois.",
+   "C": "uma só árvore alimenta muitos insetos.",
+   "D": "a energia aumenta de um nível para o outro da cadeia.",
+   "E": "não há produtores."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O tamanho do produtor é grande.\n\n- **A:** Não é a **causa**.\n- **B:** A base é **maior**.\n- **D:** Ela **diminui**.\n- **E:** A cadeia **não** existiria.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0036",
+  "topico": "PEBIO-17",
+  "enunciado": "Na sucessão, da fase inicial à clímax, a relação entre produção bruta e respiração (P/R)",
+  "alternativas": {
+   "A": "começa em 0 e termina em 10.",
+   "B": "tende a 1.",
+   "C": "é sempre menor que 1, do começo ao fim do processo.",
+   "D": "aumenta sem limite.",
+   "E": "não se altera."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** No início, P é maior que R; no clímax, se igualam.\n\n- **A:** Não é o **padrão**.\n- **C:** No início é **maior** que 1.\n- **D:** Ela **cai** até 1.\n- **E:** Ela **muda**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0037",
+  "topico": "PEBIO-17",
+  "enunciado": "A reintrodução de lobos em um parque reduziu os cervos, e as árvores das margens dos rios voltaram. Esse efeito é",
+  "alternativas": {
+   "A": "uma cascata trófica.",
+   "B": "uma bioacumulação.",
+   "C": "um caso de comensalismo entre lobos e árvores.",
+   "D": "uma convergência.",
+   "E": "uma sucessão primária."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O topo da cadeia afeta os produtores.\n\n- **B:** É acúmulo de **substância**.\n- **C:** O efeito é **indireto**.\n- **D:** É termo de **evolução**.\n- **E:** Partiria de local **sem** vida.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0038",
+  "topico": "PEBIO-17",
+  "enunciado": "O fogo de baixa intensidade, controlado, pode ser usado no Cerrado para",
+  "alternativas": {
+   "A": "impedir a rebrota do capim.",
+   "B": "aumentar a palha seca.",
+   "C": "eliminar todas as espécies nativas.",
+   "D": "substituir a vegetação por floresta amazônica fechada.",
+   "E": "reduzir o material combustível."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Manejo integrado do fogo: evita incêndios maiores.\n\n- **A:** Ele **rebrota**.\n- **B:** Ele a **reduz**.\n- **C:** O fim é **conservar**.\n- **D:** Não é o **objetivo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0039",
+  "topico": "PEBIO-17",
+  "enunciado": "Dois besouros de mesmo nicho vivem juntos; um come frutos no chão e o outro, na copa. Isso é exemplo de",
+  "alternativas": {
+   "A": "sucessão.",
+   "B": "mutualismo.",
+   "C": "exclusão competitiva.",
+   "D": "divisão de recursos.",
+   "E": "parasitismo entre espécies muito próximas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Reduz a competição e permite a coexistência.\n\n- **A:** É mudança da **comunidade** no tempo.\n- **B:** Um não **ajuda** o outro.\n- **C:** Um seria **eliminado**.\n- **E:** Não há **hospedeiro**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-17-0040",
+  "topico": "PEBIO-17",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O ecótono é a zona de transição entre dois ecossistemas.\n\nII. A sucessão primária ocorre em lugar antes sem vida, como lava resfriada.\n\nIII. A Mata Atlântica é o bioma brasileiro de menor biodiversidade.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É um dos biomas **mais** ricos e ameaçados do mundo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

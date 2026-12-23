@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-13-0013",
+  "topico": "PEBIO-13",
+  "enunciado": "O maior osso do corpo humano é",
+  "alternativas": {
+   "A": "a tíbia.",
+   "B": "o úmero.",
+   "C": "a ulna.",
+   "D": "o fêmur.",
+   "E": "o crânio."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Fica na coxa.\n\n- **A:** Fica na **perna**.\n- **B:** Fica no **braço**.\n- **C:** Fica no **antebraço**.\n- **E:** É um **conjunto** de ossos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0014",
+  "topico": "PEBIO-13",
+  "enunciado": "O osso do braço, entre o ombro e o cotovelo, é",
+  "alternativas": {
+   "A": "a fíbula.",
+   "B": "o rádio.",
+   "C": "a clavícula.",
+   "D": "o fêmur.",
+   "E": "o úmero."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Articula-se com a escápula.\n\n- **A:** É da **perna**.\n- **B:** É do **antebraço**.\n- **C:** Liga o ombro ao **esterno**.\n- **D:** É da **coxa**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0015",
+  "topico": "PEBIO-13",
+  "enunciado": "O encontro entre dois ou mais ossos é chamado de",
+  "alternativas": {
+   "A": "articulação.",
+   "B": "medula.",
+   "C": "fratura.",
+   "D": "fibra muscular.",
+   "E": "tendão."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pode ser móvel, semimóvel ou fixa.\n\n- **B:** Fica **dentro** do osso.\n- **C:** É a **quebra**.\n- **D:** É célula do **músculo**.\n- **E:** Liga músculo a **osso**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0016",
+  "topico": "PEBIO-13",
+  "enunciado": "Os ossos que protegem o coração e os pulmões são",
+  "alternativas": {
+   "A": "o rádio e a ulna.",
+   "B": "as costelas e o esterno.",
+   "C": "o fêmur e a patela.",
+   "D": "o sacro e o cóccix, na base da coluna.",
+   "E": "a mandíbula e o maxilar."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Formam a caixa torácica.\n\n- **A:** São do **antebraço**.\n- **C:** São do membro **inferior**.\n- **D:** São da **bacia**.\n- **E:** São da **face**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0017",
+  "topico": "PEBIO-13",
+  "enunciado": "O mineral mais importante para a rigidez dos ossos é",
+  "alternativas": {
+   "A": "o potássio.",
+   "B": "o sódio.",
+   "C": "o iodo.",
+   "D": "o cálcio.",
+   "E": "o ferro."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Forma sais com o fosfato.\n\n- **A:** Atua em **nervo** e músculo.\n- **B:** É dos **líquidos** corporais.\n- **C:** É da **tireoide**.\n- **E:** É da **hemoglobina**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0018",
+  "topico": "PEBIO-13",
+  "enunciado": "A lesão em que os ossos da articulação saem do lugar é a",
+  "alternativas": {
+   "A": "distensão.",
+   "B": "luxação.",
+   "C": "fratura.",
+   "D": "cãibra.",
+   "E": "contusão."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Não deve ser recolocada por leigo.\n\n- **A:** É do **músculo**.\n- **C:** O osso **quebra**.\n- **D:** É contração **involuntária**.\n- **E:** É **pancada**, sem quebra.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0019",
+  "topico": "PEBIO-13",
+  "enunciado": "Quando o bíceps se contrai e dobra o cotovelo, o tríceps",
+  "alternativas": {
+   "A": "contrai-se com a mesma força.",
+   "B": "empurra o osso para fora da articulação do cotovelo.",
+   "C": "vira tendão.",
+   "D": "se rompe.",
+   "E": "relaxa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** São músculos antagonistas.\n\n- **A:** O braço **não** se moveria.\n- **B:** Músculo só **puxa**.\n- **C:** Não **ocorre**.\n- **D:** Não é o **normal**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0020",
+  "topico": "PEBIO-13",
+  "enunciado": "A medula óssea **vermelha** tem a função de",
+  "alternativas": {
+   "A": "produzir as células do sangue.",
+   "B": "produzir o líquido das articulações.",
+   "C": "produzir hormônios da tireoide a partir do iodo.",
+   "D": "conduzir impulsos nervosos.",
+   "E": "armazenar só gordura."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Hemácias, leucócitos e plaquetas.\n\n- **B:** Isso é a membrana **sinovial**.\n- **C:** Isso é da **tireoide**.\n- **D:** Isso é a medula **espinal**.\n- **E:** Isso é a **amarela**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0021",
+  "topico": "PEBIO-13",
+  "enunciado": "A osteoporose aumenta o risco de fraturas porque",
+  "alternativas": {
+   "A": "inflama a articulação.",
+   "B": "aumenta o número de ossos do corpo.",
+   "C": "paralisa os músculos da perna.",
+   "D": "reduz a massa óssea.",
+   "E": "endurece demais o osso."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mais comum após a menopausa.\n\n- **A:** Isso é **artrite**.\n- **B:** Não **ocorre**.\n- **C:** Não é o **efeito**.\n- **E:** Ele fica **poroso**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0022",
+  "topico": "PEBIO-13",
+  "enunciado": "A cãibra durante um esforço no calor está ligada, em geral, a",
+  "alternativas": {
+   "A": "fratura do osso vizinho.",
+   "B": "perda de água e sais e fadiga muscular.",
+   "C": "excesso de cálcio na dieta do dia anterior.",
+   "D": "falta de glândulas na pele.",
+   "E": "crescimento do osso."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Repouso, alongamento e hidratação ajudam.\n\n- **A:** Não é a **causa**.\n- **C:** Não é a **causa** comum.\n- **D:** Não é a **causa**.\n- **E:** Não é a **causa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0023",
+  "topico": "PEBIO-13",
+  "enunciado": "As suturas do crânio do adulto são articulações",
+  "alternativas": {
+   "A": "com líquido sinovial.",
+   "B": "que permitem ao adulto mover cada osso separado.",
+   "C": "de grande movimento.",
+   "D": "iguais às do joelho.",
+   "E": "imóveis."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Protegem o encéfalo.\n\n- **A:** É das **móveis**.\n- **B:** São **fixas**.\n- **C:** Exemplo: **ombro**.\n- **D:** O joelho é **móvel**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0024",
+  "topico": "PEBIO-13",
+  "enunciado": "Os recém-nascidos têm \"moleiras\" (fontanelas). Elas servem para",
+  "alternativas": {
+   "A": "permitir o parto e o crescimento do cérebro.",
+   "B": "respirar melhor durante o sono do bebê.",
+   "C": "digerir o leite.",
+   "D": "fixar os dentes.",
+   "E": "produzir sangue."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Fecham-se nos primeiros anos.\n\n- **B:** Não é a **função**.\n- **C:** Não é a **função**.\n- **D:** Isso é da **mandíbula** e maxila.\n- **E:** Isso é da **medula óssea**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0025",
+  "topico": "PEBIO-13",
+  "enunciado": "Na contração muscular, o íon que se liga ao filamento fino e libera a interação com a miosina é o",
+  "alternativas": {
+   "A": "cloro.",
+   "B": "ferro.",
+   "C": "cálcio.",
+   "D": "zinco armazenado nos tendões do músculo.",
+   "E": "iodo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sai do retículo sarcoplasmático.\n\n- **A:** Não tem esse **papel**.\n- **B:** É da **mioglobina**.\n- **D:** Não tem esse **papel**.\n- **E:** É da **tireoide**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0026",
+  "topico": "PEBIO-13",
+  "enunciado": "As fibras musculares **brancas** (rápidas) são mais usadas em",
+  "alternativas": {
+   "A": "manter a postura por várias horas seguidas.",
+   "B": "tiros de velocidade e levantamento de peso.",
+   "C": "digestão.",
+   "D": "batimento do coração.",
+   "E": "maratona e ciclismo de longa distância."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Força rápida, com fadiga precoce.\n\n- **A:** São as **vermelhas**.\n- **C:** É músculo **liso**.\n- **D:** É músculo **cardíaco**.\n- **E:** São as **vermelhas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0027",
+  "topico": "PEBIO-13",
+  "enunciado": "O osso do calcanhar, sujeito a fratura em quedas de altura em pé, é",
+  "alternativas": {
+   "A": "o calcâneo.",
+   "B": "a patela.",
+   "C": "o hioide.",
+   "D": "o metacarpo.",
+   "E": "a escápula."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pode vir junto de lesão da coluna.\n\n- **B:** É do **joelho**.\n- **C:** É do **pescoço**.\n- **D:** É da **mão**.\n- **E:** É das **costas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0028",
+  "topico": "PEBIO-13",
+  "enunciado": "Em uma queda, a vítima fraturou o osso que liga o ombro ao esterno. Trata-se da",
+  "alternativas": {
+   "A": "primeira vértebra cervical, chamada de atlas.",
+   "B": "escápula.",
+   "C": "tíbia.",
+   "D": "ulna.",
+   "E": "clavícula."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Muito comum em queda sobre o ombro.\n\n- **A:** É da **coluna**.\n- **B:** Fica **atrás** do ombro.\n- **C:** É da **perna**.\n- **D:** É do **antebraço**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0029",
+  "topico": "PEBIO-13",
+  "enunciado": "A vitamina D fortalece os ossos porque",
+  "alternativas": {
+   "A": "retira cálcio do sangue pela urina.",
+   "B": "substitui o cálcio na matriz do osso.",
+   "C": "aumenta a absorção de cálcio no intestino.",
+   "D": "impede a digestão.",
+   "E": "destrói os osteoblastos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A pele a produz com ajuda do sol.\n\n- **A:** Seria o **contrário**.\n- **B:** Ela **não** substitui.\n- **D:** Não é o **efeito**.\n- **E:** Não é o **efeito**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0030",
+  "topico": "PEBIO-13",
+  "enunciado": "Relacione os ossos às regiões e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Escápula\n\n2. Fíbula\n\n3. Carpo\n\n( ) Perna.\n\n( ) Punho.\n\n( ) Ombro.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "3 – 2 – 1.",
+   "C": "2 – 3 – 1.",
+   "D": "2 – 1 – 3.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Os ossos do **tarso** ficam no pé; os do carpo, no punho.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0031",
+  "topico": "PEBIO-13",
+  "enunciado": "Exercícios com peso fortalecem o osso porque",
+  "alternativas": {
+   "A": "o músculo vira osso.",
+   "B": "param a renovação do osso.",
+   "C": "o esforço gasta o cálcio dos ossos e os deixa mais leves.",
+   "D": "o esforço estimula a formação de matriz óssea.",
+   "E": "o osso é tecido morto e só fica mais seco."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Por isso, astronautas perdem massa óssea.\n\n- **A:** Não **ocorre**.\n- **B:** Ela **continua**.\n- **C:** Ele os **reforça**.\n- **E:** Ele é **vivo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0032",
+  "topico": "PEBIO-13",
+  "enunciado": "Fratura fechada de fêmur é grave mesmo sem sangue visível porque",
+  "alternativas": {
+   "A": "pode haver perda de mais de 1 litro de sangue na coxa.",
+   "B": "a dor para o coração em segundos em todos os casos.",
+   "C": "o osso não tem vasos sanguíneos.",
+   "D": "a perna deixa de ter músculos.",
+   "E": "o fêmur não cicatriza."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Risco de choque hemorrágico.\n\n- **B:** Não é a **regra**.\n- **C:** Ele é **bem** vascularizado.\n- **D:** Não **ocorre**.\n- **E:** **Cicatriza**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0033",
+  "topico": "PEBIO-13",
+  "enunciado": "Ao microscópio, durante a contração, o que **não** muda de comprimento no sarcômero é",
+  "alternativas": {
+   "A": "a distância entre as linhas Z.",
+   "B": "a parte só com actina, dos dois lados da linha Z.",
+   "C": "a zona H.",
+   "D": "a banda A.",
+   "E": "a banda I."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Corresponde ao filamento de miosina.\n\n- **A:** Ela **encurta**.\n- **B:** É a banda **I**: encurta.\n- **C:** Ela **encurta**.\n- **E:** Ela **encurta**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0034",
+  "topico": "PEBIO-13",
+  "enunciado": "A toxina botulínica causa paralisia **flácida** porque",
+  "alternativas": {
+   "A": "aumenta a liberação de acetilcolina na junção.",
+   "B": "dissolve a actina.",
+   "C": "impede o relaxamento, com espasmos.",
+   "D": "destrói o osso.",
+   "E": "impede a liberação de acetilcolina."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O músculo não recebe a ordem de contrair.\n\n- **A:** Haveria **contração**.\n- **B:** Não é o **mecanismo**.\n- **C:** Isso é o **tétano**.\n- **D:** Não é o **alvo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0035",
+  "topico": "PEBIO-13",
+  "enunciado": "O tétano provoca contrações fortes e contínuas. A toxina age",
+  "alternativas": {
+   "A": "destruindo as hemácias.",
+   "B": "bloqueando neurônios que inibem o músculo.",
+   "C": "bloqueando a acetilcolina na junção com o músculo.",
+   "D": "retirando cálcio dos ossos longos do corpo inteiro.",
+   "E": "rompendo os tendões."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Falta o \"freio\", e o músculo não relaxa.\n\n- **A:** Não é o **mecanismo**.\n- **C:** Isso é o **botulismo**.\n- **D:** Não é o **mecanismo**.\n- **E:** Não é o **mecanismo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0036",
+  "topico": "PEBIO-13",
+  "enunciado": "Uma criança fratura o osso perto da ponta, na placa de crescimento. O cuidado especial se deve ao risco de",
+  "alternativas": {
+   "A": "parada da produção de urina.",
+   "B": "crescimento de um osso extra.",
+   "C": "prejuízo no crescimento do osso.",
+   "D": "perda da visão.",
+   "E": "transformação do osso em músculo ao redor da lesão."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A cartilagem epifisária dá o alongamento.\n\n- **A:** Não há **relação** direta.\n- **B:** Não é o **risco**.\n- **D:** Não há **relação**.\n- **E:** Não **ocorre**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0037",
+  "topico": "PEBIO-13",
+  "enunciado": "Após horas soterrada com a coxa comprimida, a vítima pode piorar ao ser liberada, porque",
+  "alternativas": {
+   "A": "o cálcio vira ferro.",
+   "B": "o músculo ganha força demais e rompe os tendões de modo definitivo.",
+   "C": "a pele para de produzir melanina.",
+   "D": "potássio e mioglobina do músculo lesado vão ao sangue.",
+   "E": "o osso absorve todo o sangue."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Síndrome do esmagamento: risco para coração e rins.\n\n- **A:** Não **ocorre**.\n- **B:** Não **ocorre**.\n- **C:** Não há **relação**.\n- **E:** Não **ocorre**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0038",
+  "topico": "PEBIO-13",
+  "enunciado": "Um bombeiro ergue peso com o antebraço, com apoio no cotovelo, força no bíceps e carga na mão. A alavanca é",
+  "alternativas": {
+   "A": "sem ponto de apoio.",
+   "B": "interpotente.",
+   "C": "inter-resistente.",
+   "D": "interfixa, com o apoio na palma da mão que segura.",
+   "E": "interfixa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A força fica entre o apoio e a carga.\n\n- **A:** É o **cotovelo**.\n- **C:** A **carga** ficaria no meio.\n- **D:** O apoio é o **cotovelo**.\n- **E:** O **apoio** ficaria no meio.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0039",
+  "topico": "PEBIO-13",
+  "enunciado": "O cálcio do sangue está baixo. A resposta do corpo é",
+  "alternativas": {
+   "A": "eliminar mais cálcio na urina.",
+   "B": "parar de absorver cálcio no intestino para poupar energia.",
+   "C": "liberar calcitonina, que retira cálcio do osso.",
+   "D": "liberar insulina.",
+   "E": "liberar paratormônio, que retira cálcio do osso."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Também aumenta a reabsorção nos rins.\n\n- **A:** Ele o **poupa**.\n- **B:** A absorção **aumenta**.\n- **C:** Ela faz o **contrário**.\n- **D:** Trata da **glicose**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-13-0040",
+  "topico": "PEBIO-13",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O tendão de Aquiles liga a panturrilha ao calcâneo.\n\nII. A hérnia de disco envolve o disco entre duas vértebras.\n\nIII. O músculo esquelético se liga ao osso por ligamentos.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ele se liga por **tendões**; o ligamento une osso a osso.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

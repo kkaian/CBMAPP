@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-05-0013",
+  "topico": "PEBIO-05",
+  "enunciado": "Um organismo que recebeu gene de **outra espécie** é chamado de",
+  "alternativas": {
+   "A": "mutante espontâneo.",
+   "B": "clone.",
+   "C": "híbrido natural.",
+   "D": "parasita.",
+   "E": "transgênico."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Exemplo: milho com gene de bactéria.\n\n- **A:** A mudança é ao **acaso**.\n- **B:** É cópia **genética**.\n- **C:** Vem de **cruzamento**.\n- **D:** Vive **à custa** de outro.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0014",
+  "topico": "PEBIO-05",
+  "enunciado": "A técnica que multiplica trechos de DNA em laboratório é a",
+  "alternativas": {
+   "A": "eletroforese.",
+   "B": "centrifugação.",
+   "C": "PCR.",
+   "D": "pasteurização do leite.",
+   "E": "radiografia."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Reação em cadeia da polimerase.\n\n- **A:** **Separa** fragmentos.\n- **B:** **Separa** por densidade.\n- **D:** **Reduz** micróbios.\n- **E:** É exame de **imagem**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0015",
+  "topico": "PEBIO-05",
+  "enunciado": "Células capazes de se dividir e de originar outros tipos são as",
+  "alternativas": {
+   "A": "células-tronco.",
+   "B": "células mortas da epiderme.",
+   "C": "hemácias.",
+   "D": "plaquetas.",
+   "E": "células do cristalino do olho."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Usadas em transplante de medula.\n\n- **B:** Estão **mortas**.\n- **C:** Não têm **núcleo** nem se dividem.\n- **D:** São **fragmentos** de células.\n- **E:** São **especializadas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0016",
+  "topico": "PEBIO-05",
+  "enunciado": "A produção de um ser geneticamente idêntico a outro é a",
+  "alternativas": {
+   "A": "mutação.",
+   "B": "clonagem.",
+   "C": "fecundação cruzada.",
+   "D": "transfusão.",
+   "E": "seleção natural."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A ovelha Dolly foi o primeiro mamífero de célula adulta.\n\n- **A:** **Altera** o DNA.\n- **C:** **Mistura** genes.\n- **D:** É de **sangue**.\n- **E:** Age sobre **populações**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0017",
+  "topico": "PEBIO-05",
+  "enunciado": "O exame de DNA usado para identificar pessoas compara",
+  "alternativas": {
+   "A": "apenas o tipo sanguíneo.",
+   "B": "a quantidade de proteína.",
+   "C": "a cor dos olhos.",
+   "D": "o número de células da amostra colhida na pele.",
+   "E": "trechos variáveis do material genético."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cada pessoa tem um padrão próprio, salvo gêmeos idênticos.\n\n- **A:** É **pouco** específico.\n- **B:** Não **identifica**.\n- **C:** É **fenótipo**.\n- **D:** Não **identifica**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0018",
+  "topico": "PEBIO-05",
+  "enunciado": "Um uso da biotecnologia **tradicional**, anterior à engenharia genética, é",
+  "alternativas": {
+   "A": "a edição com CRISPR.",
+   "B": "o milho transgênico.",
+   "C": "a fabricação de pão com levedura.",
+   "D": "a produção de insulina humana por bactéria.",
+   "E": "a terapia gênica."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Fermentação, há milhares de anos.\n\n- **A:** É da engenharia **genética**.\n- **B:** É da engenharia **genética**.\n- **D:** É da engenharia **genética**.\n- **E:** É da engenharia **genética**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0019",
+  "topico": "PEBIO-05",
+  "enunciado": "A técnica **CRISPR-Cas9** é usada para",
+  "alternativas": {
+   "A": "multiplicar bactérias no solo.",
+   "B": "cortar e editar o DNA em local escolhido.",
+   "C": "separar proteínas pelo peso.",
+   "D": "fotografar cromossomos na metáfase para montar o cariótipo.",
+   "E": "produzir raios X."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Um RNA guia leva a enzima ao alvo.\n\n- **A:** Não é o **uso**.\n- **C:** Isso é a **eletroforese**.\n- **D:** Isso é **citogenética**.\n- **E:** Não é o **uso**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0020",
+  "topico": "PEBIO-05",
+  "enunciado": "Na **eletroforese** de DNA, os fragmentos que percorrem **maior** distância no gel são os",
+  "alternativas": {
+   "A": "menores.",
+   "B": "sem bases nitrogenadas.",
+   "C": "mais antigos da amostra analisada.",
+   "D": "de carga positiva.",
+   "E": "maiores."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Passam mais fácil pela malha.\n\n- **B:** Todo DNA **tem**.\n- **C:** A **idade** não define.\n- **D:** O DNA é **negativo**.\n- **E:** Ficam **perto** do início.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0021",
+  "topico": "PEBIO-05",
+  "enunciado": "A clonagem **terapêutica** difere da reprodutiva porque seu objetivo é",
+  "alternativas": {
+   "A": "obter células para tratamento.",
+   "B": "produzir gêmeos dizigóticos por fecundação natural.",
+   "C": "criar uma espécie nova.",
+   "D": "alterar o sexo do animal.",
+   "E": "gerar um ser completo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O embrião não é implantado.\n\n- **B:** Não é **clonagem**.\n- **C:** Não é o **objetivo**.\n- **D:** Não é o **objetivo**.\n- **E:** Isso é a **reprodutiva**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0022",
+  "topico": "PEBIO-05",
+  "enunciado": "O transplante de medula óssea trata a leucemia porque fornece",
+  "alternativas": {
+   "A": "anticorpos prontos que destroem o vírus da doença.",
+   "B": "células-tronco que formam sangue saudável.",
+   "C": "neurônios novos para a medula espinal.",
+   "D": "hemácias com núcleo.",
+   "E": "plaquetas que duram a vida toda."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Substituem a medula doente.\n\n- **A:** Leucemia é **câncer**.\n- **C:** Medula **óssea** não é a espinal.\n- **D:** As maduras **não** têm.\n- **E:** Duram **dias**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0023",
+  "topico": "PEBIO-05",
+  "enunciado": "O milho **Bt** recebeu um gene de bactéria que o torna",
+  "alternativas": {
+   "A": "tolerante a qualquer herbicida.",
+   "B": "incapaz de produzir sementes em qualquer lavoura.",
+   "C": "mais rico em vitamina A.",
+   "D": "resistente a certos insetos.",
+   "E": "resistente a qualquer seca."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Produz proteína tóxica para lagartas.\n\n- **A:** Isso depende de **outro** gene.\n- **B:** Não é o **efeito**.\n- **C:** Isso é o **arroz dourado**.\n- **E:** Não é o **efeito** do gene.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0024",
+  "topico": "PEBIO-05",
+  "enunciado": "O DNA mitocondrial é útil para investigar",
+  "alternativas": {
+   "A": "a idade exata da pessoa que deixou a amostra.",
+   "B": "a altura da vítima.",
+   "C": "a linhagem materna.",
+   "D": "o tipo sanguíneo do pai.",
+   "E": "a linhagem paterna."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Passa da mãe a todos os filhos.\n\n- **A:** Não **informa**.\n- **B:** Não **informa**.\n- **D:** Não **informa**.\n- **E:** Para isso, usa-se o cromossomo **Y**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0025",
+  "topico": "PEBIO-05",
+  "enunciado": "A partir de um cromossomo Y encontrado em local de crime, a análise pode ligar o suspeito a",
+  "alternativas": {
+   "A": "sua mãe.",
+   "B": "nenhum parente.",
+   "C": "todos os primos, por parte de mãe e de pai.",
+   "D": "suas filhas.",
+   "E": "parentes homens da linha paterna."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Pai, irmãos e filhos têm o mesmo Y, em regra.\n\n- **A:** Mulheres **não** têm Y.\n- **B:** O Y é **compartilhado**.\n- **C:** Só pela linha **masculina**.\n- **D:** Mulheres **não** têm Y.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0026",
+  "topico": "PEBIO-05",
+  "enunciado": "Um benefício e um cuidado ligados às plantas transgênicas são, respectivamente,",
+  "alternativas": {
+   "A": "maior número de espécies silvestres e fim da fotossíntese.",
+   "B": "menor produção e fim da necessidade de água na lavoura.",
+   "C": "cura de todas as doenças e aumento da gravidade.",
+   "D": "extinção das bactérias e produção de metal.",
+   "E": "menor uso de inseticida e fluxo de genes para outras plantas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Exige análise de biossegurança.\n\n- **A:** Não são **efeitos**.\n- **B:** Não são **efeitos**.\n- **C:** Não são **efeitos**.\n- **D:** Não são **efeitos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0027",
+  "topico": "PEBIO-05",
+  "enunciado": "Na fertilização *in vitro*, a fecundação ocorre",
+  "alternativas": {
+   "A": "no ovário, por injeção de hormônio.",
+   "B": "em laboratório, e o embrião vai para o útero.",
+   "C": "em laboratório, onde o feto se desenvolve até o parto.",
+   "D": "no útero, sem espermatozoide.",
+   "E": "na tuba uterina, após a relação."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Chamada de bebê de proveta.\n\n- **A:** O hormônio **estimula** a ovulação.\n- **C:** A gestação é no **útero**.\n- **D:** Ele é **necessário**.\n- **E:** Isso é a **natural**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0028",
+  "topico": "PEBIO-05",
+  "enunciado": "A **terapia gênica** consiste em",
+  "alternativas": {
+   "A": "introduzir ou corrigir genes para tratar doenças.",
+   "B": "usar antibióticos em infecções.",
+   "C": "aplicar soro com anticorpos.",
+   "D": "tomar vitaminas para mudar o DNA.",
+   "E": "transplantar órgãos entre pessoas da mesma família."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Usa, com frequência, vírus modificados.\n\n- **B:** Atuam em **bactérias**.\n- **C:** É imunização **passiva**.\n- **D:** Vitaminas **não** mudam genes.\n- **E:** É **transplante**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0029",
+  "topico": "PEBIO-05",
+  "enunciado": "As sementes de soja produzidas por cruzamentos dirigidos, sem inserção de genes, são fruto de",
+  "alternativas": {
+   "A": "edição por CRISPR.",
+   "B": "radiação ultravioleta aplicada ao solo da lavoura.",
+   "C": "transgenia.",
+   "D": "melhoramento genético clássico.",
+   "E": "clonagem de célula adulta."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Seleção e cruzamento.\n\n- **A:** Não houve **edição**.\n- **B:** Não é o **caso**.\n- **C:** Não houve gene **inserido**.\n- **E:** Não é o **caso**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0030",
+  "topico": "PEBIO-05",
+  "enunciado": "Relacione as técnicas às finalidades e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. PCR\n\n2. Eletroforese\n\n3. DNA recombinante\n\n( ) Produzir insulina humana em bactérias.\n\n( ) Obter muitas cópias de um trecho.\n\n( ) Separar fragmentos pelo tamanho.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Em um exame, a PCR costuma vir **antes** da eletroforese.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0031",
+  "topico": "PEBIO-05",
+  "enunciado": "Células-tronco **embrionárias** são consideradas pluripotentes porque podem originar",
+  "alternativas": {
+   "A": "apenas células do sangue.",
+   "B": "só o tecido de onde foram retiradas no doador adulto.",
+   "C": "quase todos os tecidos do corpo.",
+   "D": "um organismo inteiro, com placenta.",
+   "E": "apenas neurônios."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Não formam a placenta completa.\n\n- **A:** Isso é **multipotente**.\n- **B:** Isso é da célula **adulta**.\n- **D:** Isso é **totipotente**.\n- **E:** Seria muito **restrito**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0032",
+  "topico": "PEBIO-05",
+  "enunciado": "Uma amostra tem 10 moléculas de DNA. Depois de 5 ciclos de PCR, com eficiência total, haverá",
+  "alternativas": {
+   "A": "32 moléculas.",
+   "B": "50 moléculas.",
+   "C": "100 moléculas.",
+   "D": "640 moléculas.",
+   "E": "320 moléculas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(10 \\cdot 2^5\\).\n\n- **A:** Partiu de **uma** molécula.\n- **B:** **Multiplicou** por 5.\n- **C:** Fez \\(10 \\cdot 10\\).\n- **D:** Contou **6** ciclos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0033",
+  "topico": "PEBIO-05",
+  "enunciado": "Em um teste de paternidade, a mãe tem os marcadores 8 e 11; a criança, 11 e 14. O possível pai deve ter o marcador",
+  "alternativas": {
+   "A": "11",
+   "B": "8 e 11",
+   "C": "12",
+   "D": "14",
+   "E": "8"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O 11 veio da mãe.\n\n- **A:** Ele veio da **mãe**.\n- **B:** São da **mãe**.\n- **C:** A criança **não** o tem.\n- **E:** A criança **não** o tem.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0034",
+  "topico": "PEBIO-05",
+  "enunciado": "Um clone de gata tricolor nasceu com manchas diferentes das da original. A explicação é que",
+  "alternativas": {
+   "A": "a inativação do X ocorre ao acaso em cada célula.",
+   "B": "o clone recebeu metade dos genes de um macho.",
+   "C": "a clonagem muda todos os genes de cor.",
+   "D": "o DNA do núcleo era de outra gata adulta.",
+   "E": "a cor não depende de genes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O padrão de manchas não é só do gene.\n\n- **B:** **Não** há pai.\n- **C:** Os genes são os **mesmos**.\n- **D:** Era da **mesma**.\n- **E:** **Depende**, em parte.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0035",
+  "topico": "PEBIO-05",
+  "enunciado": "Para produzir insulina humana em bactéria, usa-se DNA obtido do RNA mensageiro, e não o gene original, porque a bactéria",
+  "alternativas": {
+   "A": "não faz transcrição.",
+   "B": "usa outro código genético, incompatível com o humano.",
+   "C": "não retira íntrons.",
+   "D": "não tem ribossomos.",
+   "E": "não tem DNA próprio."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O DNA complementar já vem sem eles.\n\n- **A:** **Faz**.\n- **B:** É quase **universal**.\n- **D:** **Tem**.\n- **E:** **Tem**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0036",
+  "topico": "PEBIO-05",
+  "enunciado": "Corta-se o plasmídeo e o gene de interesse com a **mesma** enzima de restrição para que",
+  "alternativas": {
+   "A": "o gene perca as bases.",
+   "B": "as pontas sejam complementares.",
+   "C": "o plasmídeo seja destruído pela bactéria hospedeira.",
+   "D": "o DNA se transforme em RNA.",
+   "E": "a bactéria morra."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Encaixam-se e são unidas pela ligase.\n\n- **A:** Ele deve ficar **íntegro**.\n- **C:** Ele precisa **funcionar**.\n- **D:** Não é o **efeito**.\n- **E:** Ela vai **produzir**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0037",
+  "topico": "PEBIO-05",
+  "enunciado": "O uso de células iPS do próprio paciente em transplante reduz o risco de rejeição porque",
+  "alternativas": {
+   "A": "elas têm os mesmos antígenos do paciente.",
+   "B": "são retiradas de embriões doados por outro casal.",
+   "C": "não se dividem.",
+   "D": "não possuem membrana.",
+   "E": "destroem os linfócitos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O sistema imune as reconhece como próprias.\n\n- **B:** Vêm de célula **adulta**.\n- **C:** **Dividem-se** muito.\n- **D:** **Possuem**.\n- **E:** **Não** destroem.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0038",
+  "topico": "PEBIO-05",
+  "enunciado": "A edição de genes em **embriões** humanos levanta mais questões éticas que em células do sangue de um adulto porque",
+  "alternativas": {
+   "A": "o embrião não tem DNA.",
+   "B": "a mudança pode passar aos descendentes.",
+   "C": "a mudança desaparece ao nascer.",
+   "D": "a técnica não funciona em embriões de mamíferos.",
+   "E": "o adulto não pode ser tratado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Atinge a linhagem germinativa.\n\n- **A:** **Tem**.\n- **C:** Ela **permanece**.\n- **D:** **Funciona**, com riscos.\n- **E:** **Pode**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0039",
+  "topico": "PEBIO-05",
+  "enunciado": "Em uma área contaminada por óleo, a **bioestimulação** consiste em",
+  "alternativas": {
+   "A": "cobrir o solo com asfalto.",
+   "B": "aplicar antibiótico para eliminar as bactérias do solo.",
+   "C": "retirar o solo e levá-lo para aterro.",
+   "D": "adicionar nutrientes para os micróbios do local.",
+   "E": "queimar o óleo sobre a água."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Acelera a degradação feita por eles.\n\n- **A:** Não **degrada**.\n- **B:** Pararia a **degradação**.\n- **C:** É remoção **física**.\n- **E:** É método **físico-químico**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-05-0040",
+  "topico": "PEBIO-05",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Gêmeos idênticos podem ser vistos como clones naturais.\n\nII. Todo alimento transgênico é tóxico para o ser humano.\n\nIII. O cordão umbilical é fonte de células-tronco do sangue.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Cada transgênico é avaliado **caso a caso**; no Brasil, pela CTNBio.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

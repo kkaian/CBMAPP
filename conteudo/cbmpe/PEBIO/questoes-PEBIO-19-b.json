@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-19-0013",
+  "topico": "PEBIO-19",
+  "enunciado": "Faz parte do saneamento básico",
+  "alternativas": {
+   "A": "o esgotamento sanitário.",
+   "B": "a segurança pública.",
+   "C": "o transporte coletivo urbano de passageiros.",
+   "D": "o fornecimento de energia elétrica.",
+   "E": "a telefonia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Junto com água, lixo e drenagem.\n\n- **B:** **Não** é saneamento.\n- **C:** **Não** é saneamento.\n- **D:** **Não** é saneamento.\n- **E:** **Não** é saneamento.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0014",
+  "topico": "PEBIO-19",
+  "enunciado": "O produto mais usado para desinfetar a água de abastecimento é",
+  "alternativas": {
+   "A": "o flúor.",
+   "B": "o cloro.",
+   "C": "o álcool.",
+   "D": "o sulfato de alumínio, no fim do tratamento.",
+   "E": "o açúcar."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Elimina micróbios.\n\n- **A:** Previne **cárie**.\n- **C:** **Não** se usa na água.\n- **D:** Forma os **flocos**, no início.\n- **E:** **Não** desinfeta.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0015",
+  "topico": "PEBIO-19",
+  "enunciado": "O destino mais adequado para os **rejeitos** do lixo é",
+  "alternativas": {
+   "A": "o terreno baldio.",
+   "B": "o lixão.",
+   "C": "a queima a céu aberto no quintal.",
+   "D": "o rio.",
+   "E": "o aterro sanitário."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Solo protegido, chorume e gás coletados.\n\n- **A:** Atrai **vetores**.\n- **B:** Não tem **controle**.\n- **C:** **Polui** e causa incêndio.\n- **D:** É **crime** e polui.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0016",
+  "topico": "PEBIO-19",
+  "enunciado": "De acordo com a Constituição, o meio ambiente equilibrado é",
+  "alternativas": {
+   "A": "tema sem previsão constitucional.",
+   "B": "direito de todos.",
+   "C": "dever só das empresas.",
+   "D": "direito apenas das gerações atuais, e não das que virão.",
+   "E": "direito só dos proprietários de terra."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** E dever do poder público e da coletividade.\n\n- **A:** Está no **art. 225**.\n- **C:** É do poder público e da **coletividade**.\n- **D:** Inclui as **futuras**.\n- **E:** É de **todos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0017",
+  "topico": "PEBIO-19",
+  "enunciado": "A fluoretação da água tem o objetivo de",
+  "alternativas": {
+   "A": "matar bactérias.",
+   "B": "eliminar o mau cheiro do esgoto.",
+   "C": "prevenir a cárie.",
+   "D": "dar cor.",
+   "E": "retirar a sujeira."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Fortalece o esmalte.\n\n- **A:** Isso é o **cloro**.\n- **B:** Não é o **objetivo**.\n- **D:** Não é o **objetivo**.\n- **E:** Isso é a **filtração**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0018",
+  "topico": "PEBIO-19",
+  "enunciado": "A área protegida ao longo das margens dos rios é chamada de",
+  "alternativas": {
+   "A": "área de expansão urbana.",
+   "B": "aterro controlado.",
+   "C": "Floresta Nacional de uso comercial.",
+   "D": "Área de Preservação Permanente.",
+   "E": "Reserva Extrativista."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** APP, no Código Florestal.\n\n- **A:** Não é **proteção**.\n- **B:** É destino de **lixo**.\n- **C:** É **unidade** de conservação.\n- **E:** É **unidade** de conservação.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0019",
+  "topico": "PEBIO-19",
+  "enunciado": "No tratamento da água, a **coagulação** consiste em",
+  "alternativas": {
+   "A": "desestabilizar as partículas com produto químico.",
+   "B": "passar a água por areia e carvão.",
+   "C": "aplicar cloro para matar os micróbios restantes.",
+   "D": "adicionar flúor.",
+   "E": "deixar os flocos descerem."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Depois elas se juntam em flocos.\n\n- **B:** É a **filtração**.\n- **C:** É a **desinfecção**.\n- **D:** É a **fluoretação**.\n- **E:** É a **decantação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0020",
+  "topico": "PEBIO-19",
+  "enunciado": "A ordem correta das etapas do tratamento da água é",
+  "alternativas": {
+   "A": "floculação, coagulação, filtração, decantação, desinfecção.",
+   "B": "desinfecção, decantação, filtração, coagulação, floculação.",
+   "C": "decantação, floculação, coagulação, filtração, desinfecção.",
+   "D": "filtração, coagulação, desinfecção, floculação, decantação.",
+   "E": "coagulação, floculação, decantação, filtração, desinfecção."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Por fim, a fluoretação.\n\n- **A:** A **coagulação** é antes.\n- **B:** A **desinfecção** é no fim.\n- **C:** As três primeiras estão **invertidas**.\n- **D:** A **filtração** vem depois.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0021",
+  "topico": "PEBIO-19",
+  "enunciado": "No tratamento **secundário** do esgoto, a matéria orgânica é retirada, principalmente, por",
+  "alternativas": {
+   "A": "bactérias.",
+   "B": "cloro, no início do processo.",
+   "C": "caixas de areia.",
+   "D": "grades.",
+   "E": "raios X."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reduz a demanda bioquímica de oxigênio (DBO).\n\n- **B:** Desinfeta no **fim**.\n- **C:** São do **preliminar**.\n- **D:** São do **preliminar**.\n- **E:** **Não** se usam.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0022",
+  "topico": "PEBIO-19",
+  "enunciado": "Na gestão de resíduos, a **primeira** opção da ordem de prioridade legal é",
+  "alternativas": {
+   "A": "dispor em aterro.",
+   "B": "reciclar.",
+   "C": "não gerar.",
+   "D": "tratar.",
+   "E": "queimar o resíduo em casa para reduzir o volume."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Depois, reduzir, reutilizar e reciclar.\n\n- **A:** É a **última**.\n- **B:** Vem **depois** de reutilizar.\n- **D:** Vem **depois** de reciclar.\n- **E:** **Não** é opção legal.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0023",
+  "topico": "PEBIO-19",
+  "enunciado": "A diferença entre **resíduo** e **rejeito** é que o rejeito",
+  "alternativas": {
+   "A": "é o lixo orgânico que se transforma em adubo na horta.",
+   "B": "pode ser reciclado.",
+   "C": "vale mais que o produto novo.",
+   "D": "não tem mais aproveitamento viável.",
+   "E": "é sempre líquido."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Vai para a disposição final.\n\n- **A:** Ele é **resíduo** aproveitável.\n- **B:** Isso é o **resíduo**.\n- **C:** Não é a **definição**.\n- **E:** Não é a **definição**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0024",
+  "topico": "PEBIO-19",
+  "enunciado": "A Lei 9.433/1997 define como unidade de planejamento dos recursos hídricos",
+  "alternativas": {
+   "A": "o estado.",
+   "B": "a bacia hidrográfica.",
+   "C": "o município.",
+   "D": "o bairro.",
+   "E": "cada propriedade rural com nascente registrada."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Reúne rio principal e afluentes.\n\n- **A:** Não é a **unidade**.\n- **C:** Não é a **unidade**.\n- **D:** Não é a **unidade**.\n- **E:** Não é a **unidade**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0025",
+  "topico": "PEBIO-19",
+  "enunciado": "A autorização para captar grande volume de água de um rio para irrigar é",
+  "alternativas": {
+   "A": "o EIA.",
+   "B": "o CAR.",
+   "C": "a compensação de Reserva Legal em outra bacia.",
+   "D": "o licenciamento de veículo.",
+   "E": "a outorga."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Controla o uso da água.\n\n- **A:** É **estudo** de impacto.\n- **B:** É o cadastro do **imóvel**.\n- **C:** Trata de **vegetação**.\n- **D:** Não é o **caso**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0026",
+  "topico": "PEBIO-19",
+  "enunciado": "Uma categoria de unidade de conservação de **uso sustentável** é",
+  "alternativas": {
+   "A": "o Monumento Natural criado para proteger uma gruta.",
+   "B": "a Reserva Biológica.",
+   "C": "a Estação Ecológica.",
+   "D": "o Parque Nacional.",
+   "E": "a Reserva Extrativista."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Populações tradicionais usam os recursos.\n\n- **A:** É de proteção **integral**.\n- **B:** É de proteção **integral**.\n- **C:** É de proteção **integral**.\n- **D:** É de proteção **integral**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0027",
+  "topico": "PEBIO-19",
+  "enunciado": "A visitação turística é permitida, conforme as regras da unidade,",
+  "alternativas": {
+   "A": "em nenhuma unidade de conservação do país.",
+   "B": "só em áreas particulares sem proteção.",
+   "C": "no Parque Nacional.",
+   "D": "na Reserva Biológica, para qualquer fim.",
+   "E": "na Estação Ecológica, para lazer."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Admite recreação e turismo ecológico.\n\n- **A:** **Há** as que permitem.\n- **B:** Não é a **regra**.\n- **D:** Só visita **educacional**.\n- **E:** Só visita **educacional**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0028",
+  "topico": "PEBIO-19",
+  "enunciado": "O Cadastro Ambiental Rural (CAR) é",
+  "alternativas": {
+   "A": "uma multa por desmatamento.",
+   "B": "uma licença para caçar animais silvestres no imóvel.",
+   "C": "um imposto sobre a água.",
+   "D": "o registro eletrônico obrigatório do imóvel rural.",
+   "E": "o documento que comprova a propriedade da terra."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Reúne APP, Reserva Legal e áreas de uso.\n\n- **A:** Não é **sanção**.\n- **B:** Não é a **função**.\n- **C:** Não é **tributo**.\n- **E:** **Não** comprova.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0029",
+  "topico": "PEBIO-19",
+  "enunciado": "Soltar balão que possa provocar incêndio em floresta é",
+  "alternativas": {
+   "A": "crime ambiental.",
+   "B": "infração de trânsito.",
+   "C": "permitido em festas juninas.",
+   "D": "permitido, desde que o balão seja pequeno e sem fogos.",
+   "E": "só falta de educação, sem punição."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Previsto na Lei 9.605/1998.\n\n- **B:** Não é o **caso**.\n- **C:** **Não** é.\n- **D:** O risco de **incêndio** define o crime.\n- **E:** Há **pena**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0030",
+  "topico": "PEBIO-19",
+  "enunciado": "Relacione os princípios às ideias e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Prevenção\n\n2. Precaução\n\n3. Poluidor-pagador\n\n( ) Quem degrada arca com o custo.\n\n( ) Risco conhecido deve ser evitado.\n\n( ) Na dúvida científica, protege-se.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Poluidor-pagador **não** é permissão para poluir pagando.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0031",
+  "topico": "PEBIO-19",
+  "enunciado": "Uma empresa causou vazamento que matou peixes. A responsabilidade dela pode ser",
+  "alternativas": {
+   "A": "nenhuma, se pagar a multa no prazo dado pelo órgão.",
+   "B": "civil, penal e administrativa, ao mesmo tempo.",
+   "C": "penal apenas para os empregados.",
+   "D": "só civil.",
+   "E": "só administrativa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 225, § 3º, da Constituição.\n\n- **A:** A multa não exclui a **reparação**.\n- **C:** A **pessoa jurídica** também responde.\n- **D:** As esferas se **somam**.\n- **E:** As esferas se **somam**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0032",
+  "topico": "PEBIO-19",
+  "enunciado": "Um rio de 8 m de largura corta um sítio. Pelo Código Florestal, a APP da margem, em regra, é de",
+  "alternativas": {
+   "A": "50 m de cada lado.",
+   "B": "100 m de cada lado.",
+   "C": "8 m de cada lado, igual à largura.",
+   "D": "30 m de cada lado.",
+   "E": "15 m de um só lado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Para rios de menos de 10 m.\n\n- **A:** É para rios de **10 a 50 m**.\n- **B:** É para rios de **50 a 200 m**.\n- **C:** Não é o **critério**.\n- **E:** Não é a **regra**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0033",
+  "topico": "PEBIO-19",
+  "enunciado": "Uma fazenda de 500 ha no Agreste tem 60 ha de Reserva Legal. Para cumprir a regra geral de 20%, faltam",
+  "alternativas": {
+   "A": "440 ha.",
+   "B": "40 ha.",
+   "C": "340 ha.",
+   "D": "100 ha.",
+   "E": "115 ha."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(100 - 60\\).\n\n- **A:** **Subtraiu** da área total.\n- **C:** Usou **80%**, da Amazônia.\n- **D:** É o **total** exigido.\n- **E:** Usou **35%**, do cerrado amazônico.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0034",
+  "topico": "PEBIO-19",
+  "enunciado": "Um município quer usar área de **encosta íngreme** para moradia. A lei a protege, sobretudo, porque a vegetação",
+  "alternativas": {
+   "A": "tem valor só estético, sem função para as pessoas.",
+   "B": "aumenta a erosão.",
+   "C": "serve de lenha.",
+   "D": "impede a chuva.",
+   "E": "segura o solo e evita deslizamentos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A função inclui o bem-estar das populações.\n\n- **A:** Tem função de **segurança**.\n- **B:** Ela a **reduz**.\n- **C:** Não é a **função** protegida.\n- **D:** Não **impede**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0035",
+  "topico": "PEBIO-19",
+  "enunciado": "O morador de uma cidade enterra pilhas no quintal. Isso é perigoso porque",
+  "alternativas": {
+   "A": "a pilha vira adubo com o tempo.",
+   "B": "a pilha descarrega raios que matam as plantas.",
+   "C": "metais pesados podem chegar ao lençol freático.",
+   "D": "o ferro da pilha atrai água.",
+   "E": "a pilha aumenta a fertilidade do solo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Devem ir para a logística reversa.\n\n- **A:** Não **vira**.\n- **B:** Não é o **risco**.\n- **D:** Não é o **risco**.\n- **E:** Ela o **contamina**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0036",
+  "topico": "PEBIO-19",
+  "enunciado": "A cólera e a esquistossomose dependem da falta de saneamento, mas diferem porque a esquistossomose é adquirida",
+  "alternativas": {
+   "A": "pelo contato da pele com a água.",
+   "B": "pela ingestão de água sem cloro ou mal fervida.",
+   "C": "pela mordida de rato.",
+   "D": "pela picada de mosquito.",
+   "E": "pelo ar."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A cólera, pela ingestão.\n\n- **B:** Isso é a **cólera**.\n- **C:** Não é a **via**.\n- **D:** Não é a **via**.\n- **E:** Não é a **via**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0037",
+  "topico": "PEBIO-19",
+  "enunciado": "Uma cidade coleta 80% do esgoto e trata 50% do que coleta. A parcela do esgoto **total** que recebe tratamento é",
+  "alternativas": {
+   "A": "40%.",
+   "B": "80%.",
+   "C": "65%.",
+   "D": "50%.",
+   "E": "30%."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(0{,}8 \\cdot 0{,}5\\).\n\n- **B:** É só a **coleta**.\n- **C:** Fez a **média**.\n- **D:** É sobre o **coletado**.\n- **E:** **Subtraiu**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0038",
+  "topico": "PEBIO-19",
+  "enunciado": "Uma população ribeirinha deixa de pagar para ter água tratada e volta a usar poço ao lado de fossa rudimentar. O risco maior é",
+  "alternativas": {
+   "A": "aumento do oxigênio da água acima do normal.",
+   "B": "radiação solar.",
+   "C": "contaminação por micróbios das fezes.",
+   "D": "falta de minerais.",
+   "E": "excesso de flúor na água."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A fossa infiltra no lençol.\n\n- **A:** Não é o **risco**.\n- **B:** Não é o **risco**.\n- **D:** Não é o **risco**.\n- **E:** Não é o **risco** do poço ao lado da fossa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0039",
+  "topico": "PEBIO-19",
+  "enunciado": "Uma mineradora recebeu a **licença prévia**. Com ela, a empresa",
+  "alternativas": {
+   "A": "fica livre de responsabilidade por danos.",
+   "B": "tem a viabilidade aprovada, mas ainda não pode construir.",
+   "C": "pode começar a obra e a extração no mesmo dia em que recebe a licença.",
+   "D": "está dispensada de cumprir condições.",
+   "E": "pode operar, mas não construir."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A obra depende da licença de instalação.\n\n- **A:** A responsabilidade **continua**.\n- **C:** Faltam **instalação** e operação.\n- **D:** Há **condicionantes**.\n- **E:** A **operação** é a última.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-19-0040",
+  "topico": "PEBIO-19",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A Área de Preservação Permanente existe também em zona urbana.\n\nII. A água é bem de domínio público, dotado de valor econômico.\n\nIII. A Reserva Particular do Patrimônio Natural integra o grupo de proteção integral.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Pela Lei 9.985/2000, a RPPN está no grupo de **uso sustentável**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

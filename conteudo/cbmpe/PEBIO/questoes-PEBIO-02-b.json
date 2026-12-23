@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-02-0013",
+  "topico": "PEBIO-02",
+  "enunciado": "A divisão celular responsável pelo crescimento e pela cicatrização é a",
+  "alternativas": {
+   "A": "mutação.",
+   "B": "mitose.",
+   "C": "fecundação.",
+   "D": "meiose.",
+   "E": "apoptose."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Forma células iguais à original.\n\n- **A:** É alteração do **DNA**.\n- **C:** É a **união** de gametas.\n- **D:** Forma **gametas**.\n- **E:** É a **morte** programada.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0014",
+  "topico": "PEBIO-02",
+  "enunciado": "Ao final da **meiose** de uma célula, formam-se",
+  "alternativas": {
+   "A": "quatro células haploides.",
+   "B": "uma célula haploide.",
+   "C": "quatro células diploides.",
+   "D": "duas células haploides e duas diploides.",
+   "E": "duas células diploides."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Com metade dos cromossomos.\n\n- **B:** São **quatro**.\n- **C:** Elas são **haploides**.\n- **D:** Todas são **haploides**.\n- **E:** Isso é a **mitose**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0015",
+  "topico": "PEBIO-02",
+  "enunciado": "Um gameta humano normal tem",
+  "alternativas": {
+   "A": "22 cromossomos.",
+   "B": "92 cromossomos.",
+   "C": "47 cromossomos.",
+   "D": "46 cromossomos.",
+   "E": "23 cromossomos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Metade de 46.\n\n- **A:** Esqueceu o **sexual**.\n- **B:** **Dobrou**.\n- **C:** Isso ocorre na **trissomia**.\n- **D:** Isso é a célula **somática**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0016",
+  "topico": "PEBIO-02",
+  "enunciado": "As células humanas que passam por meiose estão",
+  "alternativas": {
+   "A": "na medula óssea.",
+   "B": "no fígado e nos rins, durante toda a vida.",
+   "C": "nos ovários e nos testículos.",
+   "D": "no cérebro.",
+   "E": "na pele."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Produzem óvulos e espermatozoides.\n\n- **A:** Faz **mitose**.\n- **B:** Fazem **mitose**.\n- **D:** Neurônios quase não se **dividem**.\n- **E:** Fazem **mitose**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0017",
+  "topico": "PEBIO-02",
+  "enunciado": "A separação do **citoplasma**, ao final da divisão, chama-se",
+  "alternativas": {
+   "A": "cariocinese.",
+   "B": "interfase.",
+   "C": "citocinese.",
+   "D": "prófase.",
+   "E": "permutação."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Individualiza as células-filhas.\n\n- **A:** É a divisão do **núcleo**.\n- **B:** É o período **entre** divisões.\n- **D:** É o **início** da divisão.\n- **E:** É a **troca** entre homólogos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0018",
+  "topico": "PEBIO-02",
+  "enunciado": "A estrutura do cromossomo em que se prendem as fibras do fuso é o",
+  "alternativas": {
+   "A": "nucléolo.",
+   "B": "centrômero.",
+   "C": "ribossomo.",
+   "D": "complexo golgiense.",
+   "E": "telômero."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Une as cromátides-irmãs.\n\n- **A:** Produz **RNA** ribossômico.\n- **C:** Produz **proteína**.\n- **D:** É do **citoplasma**.\n- **E:** Fica nas **pontas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0019",
+  "topico": "PEBIO-02",
+  "enunciado": "A fase da mitose em que as cromátides-irmãs se **separam** e vão para polos opostos é a",
+  "alternativas": {
+   "A": "anáfase.",
+   "B": "interfase.",
+   "C": "metáfase.",
+   "D": "prófase.",
+   "E": "telófase."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O centrômero se divide.\n\n- **B:** O DNA se **duplica**.\n- **C:** Ficam no **centro**.\n- **D:** Os cromossomos se **condensam**.\n- **E:** O núcleo se **refaz**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0020",
+  "topico": "PEBIO-02",
+  "enunciado": "Na telófase da mitose, ocorre",
+  "alternativas": {
+   "A": "o pareamento dos homólogos com troca de pedaços.",
+   "B": "a separação das cromátides-irmãs.",
+   "C": "o alinhamento dos cromossomos no centro.",
+   "D": "a duplicação do DNA.",
+   "E": "a reorganização dos núcleos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O envelope se refaz, e o DNA se descondensa.\n\n- **A:** Isso é na **meiose I**.\n- **B:** Isso é na **anáfase**.\n- **C:** Isso é na **metáfase**.\n- **D:** Isso é na fase **S**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0021",
+  "topico": "PEBIO-02",
+  "enunciado": "Os cromossomos **homólogos** são aqueles que",
+  "alternativas": {
+   "A": "só existem em gametas.",
+   "B": "determinam apenas o sexo.",
+   "C": "têm os mesmos genes, um vindo do pai e outro da mãe.",
+   "D": "são cópias idênticas, unidas pelo mesmo centrômero.",
+   "E": "não têm genes."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Podem ter versões diferentes dos genes.\n\n- **A:** Gameta tem **um** de cada par.\n- **B:** São os **sexuais**.\n- **D:** Essas são as **cromátides-irmãs**.\n- **E:** **Têm**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0022",
+  "topico": "PEBIO-02",
+  "enunciado": "A meiose II se parece com a mitose porque, nas duas,",
+  "alternativas": {
+   "A": "separam-se as cromátides-irmãs.",
+   "B": "formam-se células com o dobro de cromossomos.",
+   "C": "separam-se os cromossomos homólogos.",
+   "D": "há duplicação do DNA logo antes.",
+   "E": "ocorre *crossing-over*."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Na meiose I, separam-se os homólogos.\n\n- **B:** **Não** dobra.\n- **C:** Isso é na **meiose I**.\n- **D:** **Não** há entre a meiose I e a II.\n- **E:** Isso é na **meiose I**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0023",
+  "topico": "PEBIO-02",
+  "enunciado": "O câncer está ligado ao controle do ciclo celular porque suas células",
+  "alternativas": {
+   "A": "fazem meiose no lugar da mitose em todo o organismo.",
+   "B": "perdem todo o DNA.",
+   "C": "só surgem em gametas.",
+   "D": "param de se dividir.",
+   "E": "se dividem sem obedecer aos freios normais."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Acumularam mutações.\n\n- **A:** Fazem **mitose** descontrolada.\n- **B:** **Mantêm** DNA, alterado.\n- **C:** Surgem em células **somáticas**.\n- **D:** Dividem-se **demais**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0024",
+  "topico": "PEBIO-02",
+  "enunciado": "Um tumor maligno difere do benigno porque pode",
+  "alternativas": {
+   "A": "ser formado por células do próprio corpo.",
+   "B": "ficar restrito ao local, com limites bem definidos.",
+   "C": "crescer.",
+   "D": "invadir tecidos e formar metástases.",
+   "E": "surgir em qualquer idade."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Células migram pelo sangue ou pela linfa.\n\n- **A:** Os **dois** são.\n- **B:** Isso é do **benigno**.\n- **C:** O benigno **também** cresce.\n- **E:** Os **dois** podem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0025",
+  "topico": "PEBIO-02",
+  "enunciado": "Uma pessoa com cariótipo 47, XXY tem a síndrome de",
+  "alternativas": {
+   "A": "Turner.",
+   "B": "Klinefelter.",
+   "C": "Patau.",
+   "D": "Down.",
+   "E": "Edwards."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Homem com um X a mais.\n\n- **A:** É **45, X**.\n- **C:** É trissomia do **13**.\n- **D:** É trissomia do **21**.\n- **E:** É trissomia do **18**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0026",
+  "topico": "PEBIO-02",
+  "enunciado": "A mulher com cariótipo **45, X** apresenta a síndrome de",
+  "alternativas": {
+   "A": "Patau.",
+   "B": "Down.",
+   "C": "Klinefelter.",
+   "D": "Turner.",
+   "E": "Edwards."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Falta um cromossomo sexual.\n\n- **A:** Tem **47** cromossomos.\n- **B:** Tem **47** cromossomos.\n- **C:** É **47, XXY**.\n- **E:** Tem **47** cromossomos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0027",
+  "topico": "PEBIO-02",
+  "enunciado": "A **apoptose** é importante para o organismo porque",
+  "alternativas": {
+   "A": "elimina células velhas ou danificadas.",
+   "B": "duplica o número de cromossomos.",
+   "C": "transforma células do corpo em gametas quando necessário.",
+   "D": "impede a formação dos dedos no embrião.",
+   "E": "causa a morte de todas as células na febre."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É morte programada, sem inflamação.\n\n- **B:** Não há **relação**.\n- **C:** Isso é a **meiose**.\n- **D:** Ela **separa** os dedos.\n- **E:** É **controlada**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0028",
+  "topico": "PEBIO-02",
+  "enunciado": "A colchicina impede a formação do fuso. Usada em células em mitose, ela permite observar melhor os cromossomos porque a divisão para na",
+  "alternativas": {
+   "A": "anáfase.",
+   "B": "metáfase.",
+   "C": "citocinese.",
+   "D": "interfase.",
+   "E": "telófase."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É quando estão mais condensados: ideal para o cariótipo.\n\n- **A:** Sem fuso, ela **não** ocorre.\n- **C:** É a divisão do **citoplasma**.\n- **D:** Eles estão **descondensados**.\n- **E:** Eles se **descondensam**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0029",
+  "topico": "PEBIO-02",
+  "enunciado": "O período **G1** da interfase caracteriza-se por",
+  "alternativas": {
+   "A": "formação do fuso e alinhamento.",
+   "B": "separação dos cromossomos homólogos para polos opostos.",
+   "C": "duplicação do DNA.",
+   "D": "divisão do citoplasma.",
+   "E": "crescimento da célula e produção de proteínas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Antes da duplicação do DNA.\n\n- **A:** Isso é na **mitose**.\n- **B:** Isso é na **meiose**.\n- **C:** Isso é na fase **S**.\n- **D:** Isso é a **citocinese**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0030",
+  "topico": "PEBIO-02",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Na prófase, os cromossomos se condensam.\n\n( ) A mitose reduz à metade o número de cromossomos.\n\n( ) O zigoto se desenvolve por mitoses.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – V – F.",
+   "D": "V – F – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Quem reduz é a **meiose**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0031",
+  "topico": "PEBIO-02",
+  "enunciado": "A produção de gametas feminina e a masculina diferem porque a meiose feminina forma, de cada célula inicial,",
+  "alternativas": {
+   "A": "dois óvulos férteis.",
+   "B": "células com o dobro de cromossomos da célula inicial.",
+   "C": "um óvulo e corpúsculos polares.",
+   "D": "um espermatozoide e três corpúsculos.",
+   "E": "quatro óvulos do mesmo tamanho."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** No homem, formam-se quatro espermatozoides.\n\n- **A:** É **um**.\n- **B:** São **haploides**.\n- **D:** Trata-se da **mulher**.\n- **E:** O citoplasma fica com **um**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0032",
+  "topico": "PEBIO-02",
+  "enunciado": "Uma célula 2n = 8 entra em meiose. Na metáfase I, ela apresenta",
+  "alternativas": {
+   "A": "8 cromossomos em fila, sem pareamento.",
+   "B": "4 cromossomos sem pares.",
+   "C": "8 cromossomos em 4 pares.",
+   "D": "4 cromossomos em 2 pares.",
+   "E": "16 cromossomos em 8 pares."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cada um com duas cromátides.\n\n- **A:** Isso é na **mitose**.\n- **B:** Isso é na meiose **II**.\n- **D:** O número só cai **após** a meiose I.\n- **E:** Duplicar DNA **não** dobra cromossomos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0033",
+  "topico": "PEBIO-02",
+  "enunciado": "Desconsiderando o *crossing-over*, uma espécie com 2n = 6 pode formar, por separação independente dos homólogos, quantos tipos de gametas?",
+  "alternativas": {
+   "A": "9",
+   "B": "8",
+   "C": "3",
+   "D": "6",
+   "E": "64"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(2^3\\), com n = 3.\n\n- **A:** Usou \\(3^2\\).\n- **C:** Usou o número de **pares**.\n- **D:** Usou o número de **cromossomos**.\n- **E:** Usou \\(2^6\\).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0034",
+  "topico": "PEBIO-02",
+  "enunciado": "Um gameta com 24 cromossomos se une a um normal. O zigoto e a causa mais comum são",
+  "alternativas": {
+   "A": "45 cromossomos, por perda no fuso.",
+   "B": "47 cromossomos, por fecundação dupla do mesmo óvulo.",
+   "C": "46 cromossomos, por *crossing-over*.",
+   "D": "48 cromossomos, por duplicação do DNA.",
+   "E": "47 cromossomos, por não disjunção."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Falha na separação em uma das meioses.\n\n- **A:** A soma é **47**.\n- **B:** Daria **69**.\n- **C:** \\(24 + 23 = \\mathbf{47}\\).\n- **D:** O outro gameta tem **23**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0035",
+  "topico": "PEBIO-02",
+  "enunciado": "Se a quantidade de DNA de uma célula em G1 é 2C, no fim da fase S e em cada célula ao final da meiose II ela é, respectivamente,",
+  "alternativas": {
+   "A": "4C e C.",
+   "B": "4C e 2C.",
+   "C": "2C e C.",
+   "D": "4C e 4C.",
+   "E": "8C e 2C."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Duplica na S; é reduzida duas vezes na meiose.\n\n- **B:** 2C é o que há após a meiose **I**.\n- **C:** Na S, ela **dobra**.\n- **D:** A meiose **divide**.\n- **E:** Só há **uma** duplicação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0036",
+  "topico": "PEBIO-02",
+  "enunciado": "Uma substância bloqueia a fase S. Aplicada a células em cultura, ela impede que as células",
+  "alternativas": {
+   "A": "cresçam em G1.",
+   "B": "que já estão em anáfase terminem a divisão.",
+   "C": "mantenham a membrana plasmática íntegra.",
+   "D": "entrem em divisão.",
+   "E": "produzam ATP."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Sem duplicar o DNA, não chegam à mitose.\n\n- **A:** O G1 vem **antes**.\n- **B:** A S já **passou** para elas.\n- **C:** Não há **relação**.\n- **E:** Não há **relação** direta.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0037",
+  "topico": "PEBIO-02",
+  "enunciado": "O risco de síndrome de Down cresce com a idade da mãe. Uma explicação aceita é que os ovócitos",
+  "alternativas": {
+   "A": "recebem dois espermatozoides.",
+   "B": "perdem o cromossomo 21 com a idade.",
+   "C": "ficam parados na meiose I desde antes do nascimento.",
+   "D": "são produzidos todos os dias, em quantidade cada vez maior.",
+   "E": "fazem mitose após os 35 anos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O tempo longo favorece falhas na separação.\n\n- **A:** Não é a **causa**.\n- **B:** Há um 21 a **mais**.\n- **D:** Isso é do **espermatozoide**.\n- **E:** **Não** fazem.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0038",
+  "topico": "PEBIO-02",
+  "enunciado": "Um tecido tem muitas células em metáfase e em anáfase. Uma conclusão correta é que ele",
+  "alternativas": {
+   "A": "está em meiose.",
+   "B": "tem alta taxa de proliferação.",
+   "C": "é formado por neurônios maduros.",
+   "D": "parou de crescer e está em repouso prolongado.",
+   "E": "está sem DNA."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Índice mitótico elevado, como em medula óssea e tumores.\n\n- **A:** Os dados indicam só **divisão** frequente.\n- **C:** Eles quase não se **dividem**.\n- **D:** Seria a fase **G0**.\n- **E:** Os cromossomos **são** DNA.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0039",
+  "topico": "PEBIO-02",
+  "enunciado": "Durante a permutação, os segmentos trocados pertencem a",
+  "alternativas": {
+   "A": "mitocôndria e núcleo.",
+   "B": "cromossomos de pares diferentes, em qualquer ponto da mitose.",
+   "C": "cromossomos de duas células vizinhas.",
+   "D": "cromátides não irmãs de cromossomos homólogos.",
+   "E": "cromátides-irmãs do mesmo cromossomo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Gera combinações novas de genes.\n\n- **A:** Não é o **processo**.\n- **B:** Isso é **translocação**.\n- **C:** Ocorre na **mesma** célula.\n- **E:** São **idênticas**: não haveria novidade.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-02-0040",
+  "topico": "PEBIO-02",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A meiose e a fecundação mantêm constante o número de cromossomos da espécie.\n\nII. Gametas são produzidos por meiose nas plantas e nos animais, sem exceção.\n\nIII. Neurônios maduros costumam permanecer fora do ciclo de divisão.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Nas plantas, a meiose forma **esporos**; os gametas surgem por **mitose**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

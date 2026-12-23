@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-03-0013",
+  "topico": "PEBIO-03",
+  "enunciado": "A principal fonte de energia **imediata** das células é",
+  "alternativas": {
+   "A": "o cálcio dos ossos.",
+   "B": "a glicose.",
+   "C": "a água.",
+   "D": "a vitamina C.",
+   "E": "a celulose."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Usada na respiração celular.\n\n- **A:** Mineral **não** fornece energia.\n- **C:** **Não** fornece energia.\n- **D:** Vitamina **não** fornece energia.\n- **E:** Humanos **não** a digerem.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0014",
+  "topico": "PEBIO-03",
+  "enunciado": "As proteínas são formadas pela união de",
+  "alternativas": {
+   "A": "ácidos graxos.",
+   "B": "nucleotídeos.",
+   "C": "vitaminas.",
+   "D": "monossacarídeos.",
+   "E": "aminoácidos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Por ligações peptídicas.\n\n- **A:** Formam **lipídios**.\n- **B:** Formam **ácidos nucleicos**.\n- **C:** **Não** formam proteínas.\n- **D:** Formam **carboidratos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0015",
+  "topico": "PEBIO-03",
+  "enunciado": "A molécula que armazena e fornece energia para o trabalho celular é",
+  "alternativas": {
+   "A": "o ATP.",
+   "B": "o colesterol.",
+   "C": "o DNA.",
+   "D": "a hemoglobina.",
+   "E": "a queratina da pele."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Libera energia ao perder um fosfato.\n\n- **B:** Compõe a **membrana**.\n- **C:** Guarda **informação**.\n- **D:** Transporta **oxigênio**.\n- **E:** É **estrutural**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0016",
+  "topico": "PEBIO-03",
+  "enunciado": "A falta de vitamina C causa",
+  "alternativas": {
+   "A": "raquitismo.",
+   "B": "escorbuto.",
+   "C": "bócio.",
+   "D": "cegueira noturna.",
+   "E": "anemia ferropriva."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Gengivas sangram; o colágeno fica fraco.\n\n- **A:** Falta de vitamina **D**.\n- **C:** Falta de **iodo**.\n- **D:** Falta de vitamina **A**.\n- **E:** Falta de **ferro**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0017",
+  "topico": "PEBIO-03",
+  "enunciado": "Os óleos e as gorduras pertencem ao grupo dos",
+  "alternativas": {
+   "A": "lipídios.",
+   "B": "carboidratos.",
+   "C": "ácidos nucleicos.",
+   "D": "sais minerais.",
+   "E": "polipeptídeos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Insolúveis em água.\n\n- **B:** São **açúcares** e amido.\n- **C:** São **DNA** e RNA.\n- **D:** São **íons**.\n- **E:** São **proteínas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0018",
+  "topico": "PEBIO-03",
+  "enunciado": "Os produtos finais da respiração aeróbica da glicose são",
+  "alternativas": {
+   "A": "ácido lático e água.",
+   "B": "glicose e oxigênio.",
+   "C": "álcool e gás carbônico.",
+   "D": "amido e nitrogênio.",
+   "E": "gás carbônico e água."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Com produção de ATP.\n\n- **A:** Ácido lático é da **fermentação**.\n- **B:** São produtos da **fotossíntese**.\n- **C:** São da **fermentação** alcoólica.\n- **D:** **Não** são produtos dela.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0019",
+  "topico": "PEBIO-03",
+  "enunciado": "A fabricação do pão usa fermento porque a levedura",
+  "alternativas": {
+   "A": "faz fotossíntese no forno.",
+   "B": "libera oxigênio, que endurece a massa durante a mistura.",
+   "C": "libera gás carbônico, que faz a massa crescer.",
+   "D": "digere o glúten por completo.",
+   "E": "produz ácido lático, que forma o iogurte."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Fermentação alcoólica; o álcool evapora no forno.\n\n- **A:** Levedura é **fungo**.\n- **B:** Libera **CO₂**.\n- **D:** Não é o **efeito**.\n- **E:** Isso é de **bactérias**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0020",
+  "topico": "PEBIO-03",
+  "enunciado": "As etapas da respiração aeróbica que ocorrem **dentro** da mitocôndria são",
+  "alternativas": {
+   "A": "só a glicólise, na membrana interna.",
+   "B": "glicólise e ciclo de Krebs.",
+   "C": "glicólise e fermentação.",
+   "D": "ciclo de Krebs e cadeia respiratória.",
+   "E": "fotólise da água e ciclo de Calvin."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A glicólise é no citosol.\n\n- **A:** Ela é no **citosol**.\n- **B:** A glicólise é **fora**.\n- **C:** São no **citosol**.\n- **E:** São da **fotossíntese**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0021",
+  "topico": "PEBIO-03",
+  "enunciado": "A etapa da respiração aeróbica que produz **mais** ATP é",
+  "alternativas": {
+   "A": "o ciclo de Krebs.",
+   "B": "a fermentação.",
+   "C": "a fosforilação oxidativa.",
+   "D": "a conversão do piruvato em acetil-CoA.",
+   "E": "a glicólise."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Na membrana interna da mitocôndria.\n\n- **A:** Produz diretamente **pouco**.\n- **B:** Nem é parte da **aeróbica**.\n- **D:** **Não** produz ATP direto.\n- **E:** Saldo de só **2** ATP.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0022",
+  "topico": "PEBIO-03",
+  "enunciado": "Na cadeia respiratória, o oxigênio tem o papel de",
+  "alternativas": {
+   "A": "formar gás carbônico.",
+   "B": "transportar a glicose para dentro.",
+   "C": "quebrar a glicose no citosol.",
+   "D": "receber os elétrons no final e formar água.",
+   "E": "doar elétrons no início da cadeia transportadora."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Aceptor final.\n\n- **A:** O CO₂ sai da quebra do **piruvato** e do Krebs.\n- **B:** Isso é das **proteínas** da membrana.\n- **C:** Isso é a **glicólise**.\n- **E:** Quem doa são **NADH** e FADH₂.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0023",
+  "topico": "PEBIO-03",
+  "enunciado": "Uma enzima humana funciona bem a 37 °C e perde a ação a 70 °C porque",
+  "alternativas": {
+   "A": "a enzima é consumida na reação.",
+   "B": "a temperatura alta altera sua forma.",
+   "C": "o substrato vira enzima.",
+   "D": "a temperatura alta quebra todos os aminoácidos em carbono.",
+   "E": "ela só atua no frio."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Desnaturação: o sítio ativo se perde.\n\n- **A:** Enzima **não** se consome.\n- **C:** Não **ocorre**.\n- **D:** A sequência se **mantém**.\n- **E:** Atua perto de **37 °C**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0024",
+  "topico": "PEBIO-03",
+  "enunciado": "Uma enzima atua sobre um substrato específico porque",
+  "alternativas": {
+   "A": "seu sítio ativo tem forma compatível com ele.",
+   "B": "ela aumenta a energia de ativação.",
+   "C": "ela é formada de glicose.",
+   "D": "todas as enzimas têm a mesma forma e atuam em tudo.",
+   "E": "ela se gasta a cada reação."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Modelo do encaixe.\n\n- **B:** Ela **reduz**.\n- **C:** É, em geral, **proteína**.\n- **D:** Têm formas **diferentes**.\n- **E:** Ela é **reutilizada**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0025",
+  "topico": "PEBIO-03",
+  "enunciado": "A fase da fotossíntese que produz ATP, NADPH e oxigênio é a",
+  "alternativas": {
+   "A": "glicolítica, na mitocôndria.",
+   "B": "química, nos tilacoides.",
+   "C": "fotoquímica, no estroma.",
+   "D": "química, no citosol da célula da raiz.",
+   "E": "fotoquímica, nos tilacoides."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Depende da luz.\n\n- **A:** Isso é da **respiração**.\n- **B:** A química é no **estroma**.\n- **C:** O estroma é da fase **química**.\n- **D:** Ocorre no **cloroplasto**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0026",
+  "topico": "PEBIO-03",
+  "enunciado": "A gordura fornece mais energia por grama que o carboidrato. Os valores aproximados, em kcal/g, são",
+  "alternativas": {
+   "A": "7 e 4.",
+   "B": "9 e 4.",
+   "C": "9 e 7.",
+   "D": "4 e 4.",
+   "E": "4 e 9."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A proteína também fornece cerca de 4.\n\n- **A:** 7 é do **álcool**.\n- **C:** 7 é do **álcool**.\n- **D:** Isso é carboidrato e **proteína**.\n- **E:** Estão **trocados**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0027",
+  "topico": "PEBIO-03",
+  "enunciado": "O amido e o glicogênio têm em comum o fato de serem",
+  "alternativas": {
+   "A": "lipídios de membrana.",
+   "B": "polissacarídeos estruturais das paredes celulares.",
+   "C": "polissacarídeos de reserva.",
+   "D": "proteínas de transporte.",
+   "E": "açúcares simples."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Amido nas plantas; glicogênio nos animais.\n\n- **A:** São **carboidratos**.\n- **B:** Isso é **celulose** e quitina.\n- **D:** São **carboidratos**.\n- **E:** São formados por **muitas** glicoses.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0028",
+  "topico": "PEBIO-03",
+  "enunciado": "Um corredor come massa na véspera da prova. O objetivo é",
+  "alternativas": {
+   "A": "aumentar o glicogênio nos músculos.",
+   "B": "aumentar a celulose do fígado.",
+   "C": "trocar músculo por osso.",
+   "D": "desidratar o corpo.",
+   "E": "reduzir a produção de ATP durante a corrida."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reserva rápida de glicose.\n\n- **B:** Animal **não** a armazena.\n- **C:** Não há **relação**.\n- **D:** Seria **prejudicial**.\n- **E:** Ele quer **manter**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0029",
+  "topico": "PEBIO-03",
+  "enunciado": "As vitaminas **lipossolúveis**, que podem se acumular no corpo, são",
+  "alternativas": {
+   "A": "todas as vitaminas conhecidas.",
+   "B": "A, B, C e D.",
+   "C": "B e C.",
+   "D": "A, D, E e K.",
+   "E": "C, D, E e B12."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O excesso pode ser tóxico.\n\n- **A:** Há dois **grupos**.\n- **B:** B e C são **hidrossolúveis**.\n- **C:** São **hidrossolúveis**.\n- **E:** C e B12 são **hidrossolúveis**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0030",
+  "topico": "PEBIO-03",
+  "enunciado": "Relacione as moléculas às funções e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Hemoglobina\n\n2. Celulose\n\n3. Triglicerídeo\n\n( ) Reserva de energia e isolamento térmico.\n\n( ) Transporte de oxigênio.\n\n( ) Sustentação da parede vegetal.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 1 – 2.",
+   "D": "3 – 2 – 1.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Proteína, polissacarídeo e lipídio, nesta ordem de 1 a 3.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0031",
+  "topico": "PEBIO-03",
+  "enunciado": "O bócio endêmico, prevenido no Brasil pela adição de um mineral ao sal, resulta da falta de",
+  "alternativas": {
+   "A": "sódio.",
+   "B": "cálcio.",
+   "C": "ferro.",
+   "D": "flúor.",
+   "E": "iodo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Necessário aos hormônios da tireoide.\n\n- **A:** Já está no **sal**.\n- **B:** Sua falta afeta **ossos**.\n- **C:** Sua falta causa **anemia**.\n- **D:** Vai na **água**, contra cárie.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0032",
+  "topico": "PEBIO-03",
+  "enunciado": "O CO₂ marcado com carbono radioativo é fornecido a uma planta iluminada. A radioatividade aparecerá, primeiro,",
+  "alternativas": {
+   "A": "na água absorvida.",
+   "B": "no oxigênio liberado.",
+   "C": "na clorofila, que é gasta na reação e refeita à noite.",
+   "D": "no nitrogênio do solo.",
+   "E": "nos açúcares."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O carbono é fixado no ciclo de Calvin.\n\n- **A:** Não recebe o **carbono**.\n- **B:** Ele vem da **água**.\n- **C:** Ela **não** se gasta.\n- **D:** Não há **relação**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0033",
+  "topico": "PEBIO-03",
+  "enunciado": "Um veneno torna a membrana interna da mitocôndria permeável a prótons. O resultado é",
+  "alternativas": {
+   "A": "aumento do gradiente de prótons entre as membranas.",
+   "B": "aumento do ATP e queda do consumo de oxigênio.",
+   "C": "produção de glicose.",
+   "D": "queda do ATP e liberação de calor.",
+   "E": "parada imediata da glicólise."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O gradiente some, mas o consumo de O₂ continua.\n\n- **A:** Ele **desaparece**.\n- **B:** O ATP **cai**.\n- **C:** Não é o **efeito**.\n- **E:** Ela é no **citosol**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0034",
+  "topico": "PEBIO-03",
+  "enunciado": "Um gráfico mostra que a velocidade de uma reação enzimática aumenta com o substrato e depois fica constante. A explicação é que",
+  "alternativas": {
+   "A": "todos os sítios ativos estão ocupados.",
+   "B": "a reação passou a ocorrer no sentido contrário sem enzima.",
+   "C": "o substrato acabou.",
+   "D": "a enzima foi consumida.",
+   "E": "a temperatura desnaturou a enzima."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A enzima ficou saturada.\n\n- **B:** Não é a **causa**.\n- **C:** Ele está em **excesso**.\n- **D:** Ela **não** se consome.\n- **E:** O gráfico varia o **substrato**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0035",
+  "topico": "PEBIO-03",
+  "enunciado": "Uma planta está no ponto de **compensação** luminosa quando",
+  "alternativas": {
+   "A": "o oxigênio liberado é o dobro do que ela consome.",
+   "B": "a fotossíntese e a respiração se igualam.",
+   "C": "não há luz alguma.",
+   "D": "a respiração para.",
+   "E": "a fotossíntese é máxima."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O saldo de gases é nulo.\n\n- **A:** São **iguais**.\n- **C:** Aí só há **respiração**.\n- **D:** Ela **não** para.\n- **E:** Isso é na **saturação**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0036",
+  "topico": "PEBIO-03",
+  "enunciado": "Hemácias humanas maduras não têm mitocôndrias. Por isso, obtêm energia",
+  "alternativas": {
+   "A": "do ferro da hemoglobina.",
+   "B": "da quebra de gordura no ciclo de Krebs.",
+   "C": "da fermentação lática.",
+   "D": "da respiração aeróbica.",
+   "E": "da fotossíntese."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Não gastam o oxigênio que carregam.\n\n- **A:** Ele **liga** o oxigênio.\n- **B:** O Krebs é na **mitocôndria**.\n- **D:** Exige **mitocôndria**.\n- **E:** Só com **clorofila**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0037",
+  "topico": "PEBIO-03",
+  "enunciado": "O sangue mantém o pH perto de 7,4 porque tem o tampão ácido carbônico–bicarbonato. Se entra ácido no sangue,",
+  "alternativas": {
+   "A": "o pH sobe muito.",
+   "B": "a hemoglobina se transforma em bicarbonato livre.",
+   "C": "o bicarbonato capta íons H⁺.",
+   "D": "a respiração para.",
+   "E": "o bicarbonato libera íons H⁺."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Forma ácido carbônico, que vira CO₂ e sai na respiração.\n\n- **A:** O ácido tende a **baixar**.\n- **B:** Não **ocorre**.\n- **D:** Ela **acelera**.\n- **E:** Ele **capta**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0038",
+  "topico": "PEBIO-03",
+  "enunciado": "Uma dieta sem nenhum carboidrato leva o fígado a produzir **corpos cetônicos**. Eles vêm",
+  "alternativas": {
+   "A": "da quebra de vitaminas.",
+   "B": "do nitrogênio das proteínas eliminado pela respiração.",
+   "C": "da digestão da celulose.",
+   "D": "da quebra de gorduras.",
+   "E": "do excesso de glicose."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O excesso pode acidificar o sangue.\n\n- **A:** **Não** fornecem energia.\n- **B:** Ele vira **ureia**.\n- **C:** Humanos **não** a digerem.\n- **E:** Há **falta** de glicose.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0039",
+  "topico": "PEBIO-03",
+  "enunciado": "A intolerância à lactose e a alergia ao leite são diferentes porque a intolerância resulta",
+  "alternativas": {
+   "A": "da falta de uma enzima.",
+   "B": "de uma reação do sistema imune.",
+   "C": "de uma infecção por bactérias do leite não fervido.",
+   "D": "do excesso de lactase.",
+   "E": "da falta de cálcio."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A alergia é reação do sistema imune às proteínas do leite.\n\n- **B:** Isso é a **alergia**.\n- **C:** Não é **infecção**.\n- **D:** É da **falta**.\n- **E:** É possível **consequência**, não causa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-03-0040",
+  "topico": "PEBIO-03",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A fermentação produz menos ATP por glicose que a respiração aeróbica.\n\nII. As plantas não têm mitocôndrias, pois usam cloroplastos.\n\nIII. O ciclo de Calvin usa o ATP e o NADPH da fase clara.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** As plantas têm **as duas** organelas e respiram dia e noite.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

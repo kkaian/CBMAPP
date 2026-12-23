@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-15-0013",
+  "topico": "PEBIO-15",
+  "enunciado": "A digestão do **amido** começa",
+  "alternativas": {
+   "A": "no intestino grosso.",
+   "B": "na boca, com a saliva.",
+   "C": "no estômago, com o ácido.",
+   "D": "no esôfago.",
+   "E": "no fígado, com a bile produzida por ele."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Pela enzima amilase salivar.\n\n- **A:** Lá há absorção de **água**.\n- **C:** Lá começa a de **proteínas**.\n- **D:** Só **conduz**.\n- **E:** Bile atua em **gorduras**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0014",
+  "topico": "PEBIO-15",
+  "enunciado": "A maior parte da absorção de nutrientes ocorre no",
+  "alternativas": {
+   "A": "intestino delgado.",
+   "B": "estômago.",
+   "C": "pâncreas.",
+   "D": "esôfago.",
+   "E": "intestino grosso."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Tem vilosidades que aumentam a área.\n\n- **B:** Digere **proteínas**.\n- **C:** **Produz** enzimas.\n- **D:** **Conduz**.\n- **E:** Absorve **água** e sais.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0015",
+  "topico": "PEBIO-15",
+  "enunciado": "A unidade do rim que filtra o sangue e forma a urina é",
+  "alternativas": {
+   "A": "o hepatócito.",
+   "B": "o neurônio.",
+   "C": "o néfron.",
+   "D": "a vilosidade.",
+   "E": "o alvéolo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cada rim tem cerca de um milhão.\n\n- **A:** É do **fígado**.\n- **B:** É do sistema **nervoso**.\n- **D:** É do **intestino**.\n- **E:** É do **pulmão**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0016",
+  "topico": "PEBIO-15",
+  "enunciado": "O órgão que armazena a urina é",
+  "alternativas": {
+   "A": "o rim.",
+   "B": "o reto.",
+   "C": "o ureter.",
+   "D": "a uretra.",
+   "E": "a bexiga."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Recebe a urina dos ureteres.\n\n- **A:** **Produz**.\n- **B:** Armazena **fezes**.\n- **C:** **Conduz**.\n- **D:** **Elimina**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0017",
+  "topico": "PEBIO-15",
+  "enunciado": "Os espermatozoides são produzidos",
+  "alternativas": {
+   "A": "na uretra.",
+   "B": "nos testículos.",
+   "C": "nas vesículas seminais, junto com o sêmen.",
+   "D": "na bexiga.",
+   "E": "na próstata."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Nos túbulos seminíferos.\n\n- **A:** **Conduz**.\n- **C:** Produzem **líquido** nutritivo.\n- **D:** Armazena **urina**.\n- **E:** Produz parte do **líquido**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0018",
+  "topico": "PEBIO-15",
+  "enunciado": "O hormônio masculino responsável pela voz grossa e pelos pelos é",
+  "alternativas": {
+   "A": "a ocitocina.",
+   "B": "a progesterona.",
+   "C": "a testosterona.",
+   "D": "a insulina.",
+   "E": "o estrogênio."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Produzida nos testículos.\n\n- **A:** Atua no **parto**.\n- **B:** Prepara o **útero**.\n- **D:** Controla a **glicose**.\n- **E:** É **feminino**, em maior quantidade.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0019",
+  "topico": "PEBIO-15",
+  "enunciado": "O pâncreas lança no intestino um suco rico em bicarbonato, que serve para",
+  "alternativas": {
+   "A": "formar as fezes.",
+   "B": "matar todas as bactérias.",
+   "C": "aumentar a acidez do intestino até o pH do estômago.",
+   "D": "absorver as gorduras.",
+   "E": "neutralizar a acidez que vem do estômago."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As enzimas do intestino atuam em meio básico.\n\n- **A:** Isso é no intestino **grosso**.\n- **B:** Não é a **função**.\n- **C:** Ele a **neutraliza**.\n- **D:** Quem ajuda é a **bile**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0020",
+  "topico": "PEBIO-15",
+  "enunciado": "As vilosidades do intestino delgado",
+  "alternativas": {
+   "A": "aumentam a área de absorção.",
+   "B": "produzem ácido clorídrico.",
+   "C": "trituram os alimentos em pedaços menores.",
+   "D": "diminuem a área de contato.",
+   "E": "armazenam bile."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Têm capilares e vasos linfáticos.\n\n- **B:** Isso é o **estômago**.\n- **C:** Isso é da **mastigação**.\n- **D:** Elas a **aumentam**.\n- **E:** Isso é da **vesícula**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0021",
+  "topico": "PEBIO-15",
+  "enunciado": "A retirada da vesícula biliar exige menos gordura na dieta, no início, porque",
+  "alternativas": {
+   "A": "a insulina desaparece.",
+   "B": "o intestino perde as vilosidades.",
+   "C": "o fígado para de produzir bile.",
+   "D": "a gordura passa a ser digerida só no estômago vazio.",
+   "E": "a bile passa a chegar aos poucos, sem reserva."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O fígado continua a produzi-la.\n\n- **A:** Não há **relação**.\n- **B:** Não **ocorre**.\n- **C:** Ele **continua**.\n- **D:** Não é o **motivo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0022",
+  "topico": "PEBIO-15",
+  "enunciado": "O peristaltismo é",
+  "alternativas": {
+   "A": "o refluxo de ácido.",
+   "B": "o movimento que empurra o alimento pelo tubo.",
+   "C": "a absorção de água.",
+   "D": "a quebra química das proteínas em aminoácidos.",
+   "E": "a troca de gases."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Contração do músculo liso.\n\n- **A:** É **azia**.\n- **C:** Ocorre no intestino **grosso**, sobretudo.\n- **D:** É **digestão** química.\n- **E:** É da **respiração**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0023",
+  "topico": "PEBIO-15",
+  "enunciado": "A gastrite e a úlcera têm como causa frequente",
+  "alternativas": {
+   "A": "a bactéria *Helicobacter pylori*.",
+   "B": "o fungo do pão mofado consumido uma vez.",
+   "C": "o excesso de água.",
+   "D": "a falta de vitamina A.",
+   "E": "o vírus da gripe."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Também o uso de anti-inflamatórios.\n\n- **B:** Não é causa **comum**.\n- **C:** Não é a **causa**.\n- **D:** Causa cegueira **noturna**.\n- **E:** Atinge vias **respiratórias**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0024",
+  "topico": "PEBIO-15",
+  "enunciado": "O exame de urina com **proteína** em grande quantidade sugere lesão no",
+  "alternativas": {
+   "A": "fígado, que forma a urina a partir da ureia.",
+   "B": "estômago.",
+   "C": "ureter.",
+   "D": "glomérulo.",
+   "E": "intestino delgado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Em condições normais, ele barra as proteínas.\n\n- **A:** A urina se forma no **rim**.\n- **B:** Não forma **urina**.\n- **C:** Só **conduz**.\n- **E:** Não forma **urina**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0025",
+  "topico": "PEBIO-15",
+  "enunciado": "O hormônio **ADH** atua nos rins e seu efeito é",
+  "alternativas": {
+   "A": "aumentar a glicose na urina.",
+   "B": "expulsar todo o sódio do sangue durante a noite.",
+   "C": "aumentar a reabsorção de água.",
+   "D": "produzir ureia.",
+   "E": "diminuir a reabsorção de água."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O álcool o inibe e aumenta a urina.\n\n- **A:** Não é a **função**.\n- **B:** Não é a **função**.\n- **D:** Isso é do **fígado**.\n- **E:** Ele a **aumenta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0026",
+  "topico": "PEBIO-15",
+  "enunciado": "A pílula anticoncepcional combinada previne a gravidez, principalmente, por",
+  "alternativas": {
+   "A": "matar os espermatozoides.",
+   "B": "impedir a ovulação.",
+   "C": "interromper a gestação depois da fixação do embrião.",
+   "D": "bloquear a tuba com um anel.",
+   "E": "proteger contra infecções."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os hormônios inibem o LH e o FSH.\n\n- **A:** Isso é do **espermicida**.\n- **C:** **Não** é abortiva.\n- **D:** Isso lembra a **laqueadura**.\n- **E:** Só a **camisinha**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0027",
+  "topico": "PEBIO-15",
+  "enunciado": "A **laqueadura** impede a gravidez porque",
+  "alternativas": {
+   "A": "retira os ovários.",
+   "B": "retira o útero da mulher por completo.",
+   "C": "interrompe a produção de hormônios.",
+   "D": "bloqueia o encontro dos gametas na tuba.",
+   "E": "impede a ovulação."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A ovulação e a menstruação continuam.\n\n- **A:** Eles **ficam**.\n- **B:** Isso é **histerectomia**.\n- **C:** Ela **continua**.\n- **E:** Ela **continua**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0028",
+  "topico": "PEBIO-15",
+  "enunciado": "A menstruação ocorre porque",
+  "alternativas": {
+   "A": "o óvulo é fecundado e se fixa na parede do útero.",
+   "B": "aumenta muito a progesterona.",
+   "C": "caem os hormônios que mantinham o endométrio.",
+   "D": "o ovário se rompe por completo.",
+   "E": "a bexiga se contrai."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sem gravidez, o corpo lúteo regride.\n\n- **A:** Aí **não** há menstruação.\n- **B:** Ela **cai**.\n- **D:** Não **ocorre**.\n- **E:** Não há **relação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0029",
+  "topico": "PEBIO-15",
+  "enunciado": "Em um ciclo regular de 28 dias, a ovulação ocorre, em geral, perto do dia",
+  "alternativas": {
+   "A": "28",
+   "B": "1",
+   "C": "21",
+   "D": "7",
+   "E": "14"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Contado do primeiro dia da menstruação.\n\n- **A:** É o **fim** do ciclo.\n- **B:** É o início da **menstruação**.\n- **C:** Já há corpo **lúteo**.\n- **D:** O folículo ainda **cresce**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0030",
+  "topico": "PEBIO-15",
+  "enunciado": "Relacione as enzimas às substâncias que digerem e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Amilase\n\n2. Lipase\n\n3. Tripsina\n\n( ) Proteínas.\n\n( ) Amido.\n\n( ) Gorduras.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** As três estão no suco **pancreático**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0031",
+  "topico": "PEBIO-15",
+  "enunciado": "O fígado tem, entre suas funções,",
+  "alternativas": {
+   "A": "produzir bile e neutralizar toxinas.",
+   "B": "absorver a água do bolo fecal no fim da digestão.",
+   "C": "produzir ácido clorídrico.",
+   "D": "filtrar o sangue e formar a urina.",
+   "E": "produzir insulina e glucagon."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Também guarda glicogênio.\n\n- **B:** Isso é do intestino **grosso**.\n- **C:** Isso é do **estômago**.\n- **D:** Isso é dos **rins**.\n- **E:** Isso é do **pâncreas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0032",
+  "topico": "PEBIO-15",
+  "enunciado": "Os rins filtram cerca de 180 L de plasma por dia, mas eliminam 1,8 L de urina. A fração de líquido reabsorvida é",
+  "alternativas": {
+   "A": "10%.",
+   "B": "90%.",
+   "C": "1%.",
+   "D": "100%.",
+   "E": "99%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(178{,}2 \\div 180\\).\n\n- **A:** Dividiu **18** por 180.\n- **B:** Usou **18 L** de urina.\n- **C:** É a **eliminada**.\n- **D:** Há **eliminação**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0033",
+  "topico": "PEBIO-15",
+  "enunciado": "Uma pessoa retirou parte do estômago e passou a ter falta de vitamina B12. A explicação é que o estômago produz",
+  "alternativas": {
+   "A": "as hemácias.",
+   "B": "a própria vitamina B12.",
+   "C": "o fator intrínseco, necessário à absorção.",
+   "D": "a bile.",
+   "E": "a insulina que leva a vitamina às células."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sem B12, há anemia.\n\n- **A:** São da **medula óssea**.\n- **B:** Ela vem da **dieta**.\n- **D:** É do **fígado**.\n- **E:** É do **pâncreas**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0034",
+  "topico": "PEBIO-15",
+  "enunciado": "A pepsina atua bem em pH 2 e deixa de agir no intestino porque lá",
+  "alternativas": {
+   "A": "o pH é mais alto.",
+   "B": "a temperatura é muito mais baixa.",
+   "C": "falta água.",
+   "D": "não há proteínas.",
+   "E": "o pH é ainda mais baixo que no estômago."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O bicarbonato do pâncreas neutraliza o ácido.\n\n- **B:** É a **mesma**.\n- **C:** **Não** falta.\n- **D:** Ainda **há**.\n- **E:** É mais **alto**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0035",
+  "topico": "PEBIO-15",
+  "enunciado": "O sistema **porta-hepático** é importante porque",
+  "alternativas": {
+   "A": "transporta a bile no sangue.",
+   "B": "leva o sangue do fígado direto ao cérebro.",
+   "C": "leva a urina ao fígado para formar a ureia.",
+   "D": "leva o sangue do intestino primeiro ao fígado.",
+   "E": "liga os pulmões ao intestino."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Nutrientes e toxinas são processados.\n\n- **A:** Ela vai por **ductos**.\n- **B:** Não é o **caminho**.\n- **C:** O caminho é **outro**.\n- **E:** Não é o **caminho**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0036",
+  "topico": "PEBIO-15",
+  "enunciado": "O corpo com pressão baixa libera renina nos rins. O resultado final do sistema renina-angiotensina-aldosterona é",
+  "alternativas": {
+   "A": "aumentar a glicose na urina e reduzir o sangue.",
+   "B": "reter sódio e água e contrair vasos.",
+   "C": "parar o coração.",
+   "D": "eliminar sódio e água e dilatar vasos.",
+   "E": "reduzir a sede."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A pressão sobe.\n\n- **A:** Não é o **efeito**.\n- **C:** Não é o **efeito**.\n- **D:** A pressão **cairia**.\n- **E:** Ela **aumenta**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0037",
+  "topico": "PEBIO-15",
+  "enunciado": "Após cirurgia de vasectomia, é preciso usar outro método por um tempo porque",
+  "alternativas": {
+   "A": "os espermatozoides passam a vir da bexiga.",
+   "B": "o sêmen desaparece.",
+   "C": "a cirurgia só faz efeito após a retirada da próstata.",
+   "D": "os testículos param de produzir hormônio.",
+   "E": "restam espermatozoides nos ductos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Um exame confirma a ausência deles.\n\n- **A:** Não **ocorre**.\n- **B:** Ele **continua**, sem espermatozoides.\n- **C:** Ela **não** é retirada.\n- **D:** **Continuam**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0038",
+  "topico": "PEBIO-15",
+  "enunciado": "Os quatro hormônios do ciclo menstrual têm picos em momentos diferentes. Na segunda metade do ciclo, após a ovulação, predomina",
+  "alternativas": {
+   "A": "o LH.",
+   "B": "o FSH.",
+   "C": "a testosterona.",
+   "D": "a progesterona.",
+   "E": "a prolactina, que prepara o útero para o embrião."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Produzida pelo corpo lúteo.\n\n- **A:** O pico é **antes** da ovulação.\n- **B:** Atua no **início**.\n- **C:** **Não** predomina.\n- **E:** Atua na produção de **leite**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0039",
+  "topico": "PEBIO-15",
+  "enunciado": "Um paciente com cirrose tem inchaço no abdome (ascite). Contribui para isso",
+  "alternativas": {
+   "A": "a produção de urina muito acima do normal pelos rins.",
+   "B": "a menor produção de albumina.",
+   "C": "o excesso de proteína no sangue.",
+   "D": "o aumento da bile no estômago.",
+   "E": "a falta de gordura na pele."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A água sai dos vasos; há também aumento da pressão na veia porta.\n\n- **A:** Ela tende a **cair**.\n- **C:** Ela está **baixa**.\n- **D:** Não é a **causa**.\n- **E:** Não é a **causa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-15-0040",
+  "topico": "PEBIO-15",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A hemodiálise substitui parte da função dos rins.\n\nII. O DIU de cobre protege contra infecções sexualmente transmissíveis.\n\nIII. A flora intestinal produz vitamina K.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O DIU previne só a **gravidez**; contra infecções, use camisinha.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

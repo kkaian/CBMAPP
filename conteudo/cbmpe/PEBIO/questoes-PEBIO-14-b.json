@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-14-0013",
+  "topico": "PEBIO-14",
+  "enunciado": "O órgão que bombeia o sangue é",
+  "alternativas": {
+   "A": "o baço.",
+   "B": "o fígado.",
+   "C": "o pulmão.",
+   "D": "o rim.",
+   "E": "o coração."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Tem quatro câmaras.\n\n- **A:** Atua na **defesa** e retira hemácias velhas.\n- **B:** Produz **bile** e metaboliza.\n- **C:** Faz a **troca** de gases.\n- **D:** **Filtra** o sangue.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0014",
+  "topico": "PEBIO-14",
+  "enunciado": "Os vasos que levam sangue do coração para o corpo são",
+  "alternativas": {
+   "A": "as artérias.",
+   "B": "os brônquios.",
+   "C": "os ureteres.",
+   "D": "as veias.",
+   "E": "os capilares."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Têm parede grossa e elástica.\n\n- **B:** Conduzem **ar**.\n- **C:** Conduzem **urina**.\n- **D:** Trazem **de volta**.\n- **E:** Fazem as **trocas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0015",
+  "topico": "PEBIO-14",
+  "enunciado": "O ar passa, na ordem, por",
+  "alternativas": {
+   "A": "nariz, traqueia, faringe, laringe, brônquios.",
+   "B": "nariz, faringe, laringe, traqueia, brônquios.",
+   "C": "alvéolos, brônquios, traqueia, laringe, nariz.",
+   "D": "boca, esôfago, traqueia, alvéolos, brônquios.",
+   "E": "nariz, laringe, faringe, brônquios, traqueia."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Até os alvéolos.\n\n- **A:** A **traqueia** vem depois.\n- **C:** É a ordem da **expiração**.\n- **D:** Esôfago é **digestório**.\n- **E:** A **faringe** vem antes da laringe.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0016",
+  "topico": "PEBIO-14",
+  "enunciado": "O principal músculo da respiração é",
+  "alternativas": {
+   "A": "o diafragma.",
+   "B": "o tríceps.",
+   "C": "a língua.",
+   "D": "o bíceps.",
+   "E": "o coração."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Separa o tórax do abdome.\n\n- **B:** **Estende** o braço.\n- **C:** Atua em fala e **deglutição**.\n- **D:** **Dobra** o braço.\n- **E:** **Bombeia** sangue.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0017",
+  "topico": "PEBIO-14",
+  "enunciado": "A proteína das hemácias que transporta oxigênio é a",
+  "alternativas": {
+   "A": "fibrina.",
+   "B": "insulina.",
+   "C": "miosina.",
+   "D": "hemoglobina.",
+   "E": "queratina."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Contém ferro.\n\n- **A:** É da **coagulação**.\n- **B:** É **hormônio**.\n- **C:** É do **músculo**.\n- **E:** É da **pele**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0018",
+  "topico": "PEBIO-14",
+  "enunciado": "O gás eliminado em maior quantidade na expiração do que o inspirado é",
+  "alternativas": {
+   "A": "o hélio.",
+   "B": "o oxigênio.",
+   "C": "o nitrogênio.",
+   "D": "o ozônio.",
+   "E": "o gás carbônico."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Produzido na respiração celular.\n\n- **A:** **Não** é produzido pelo corpo.\n- **B:** Sai em quantidade **menor**.\n- **C:** Quase **não** muda.\n- **D:** **Não** é produzido pelo corpo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0019",
+  "topico": "PEBIO-14",
+  "enunciado": "O sangue que sai do ventrículo **esquerdo** vai para",
+  "alternativas": {
+   "A": "o átrio direito, por dentro do próprio coração.",
+   "B": "a artéria pulmonar e os pulmões.",
+   "C": "a aorta e o corpo.",
+   "D": "as veias pulmonares.",
+   "E": "as veias cavas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É rico em oxigênio.\n\n- **A:** Isso **não** ocorre.\n- **B:** Sai do ventrículo **direito**.\n- **D:** Elas **chegam** ao átrio esquerdo.\n- **E:** Elas **chegam** ao átrio direito.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0020",
+  "topico": "PEBIO-14",
+  "enunciado": "A pequena circulação é o caminho do sangue entre",
+  "alternativas": {
+   "A": "fígado e intestino.",
+   "B": "coração e pulmões.",
+   "C": "rins e bexiga.",
+   "D": "coração e cérebro.",
+   "E": "coração e todos os órgãos do corpo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sai do ventrículo direito e volta ao átrio esquerdo.\n\n- **A:** É o sistema **porta**.\n- **C:** É o caminho da **urina**.\n- **D:** É parte da **grande**.\n- **E:** Isso é a **grande**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0021",
+  "topico": "PEBIO-14",
+  "enunciado": "As válvulas do coração e das veias servem para",
+  "alternativas": {
+   "A": "impedir o retorno do sangue.",
+   "B": "produzir plaquetas.",
+   "C": "acelerar a digestão das gorduras do sangue.",
+   "D": "oxigenar o sangue.",
+   "E": "aquecer o sangue."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Garantem o sentido único.\n\n- **B:** Isso é da **medula óssea**.\n- **C:** Não é a **função**.\n- **D:** Isso é dos **pulmões**.\n- **E:** Não é a **função**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0022",
+  "topico": "PEBIO-14",
+  "enunciado": "Uma pressão arterial de 120 por 80 mmHg indica, respectivamente,",
+  "alternativas": {
+   "A": "diástole e sístole.",
+   "B": "batimentos e respirações por minuto.",
+   "C": "pressão na veia e na artéria.",
+   "D": "sístole e diástole.",
+   "E": "pressão no pulmão e pressão no cérebro."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Contração e relaxamento dos ventrículos.\n\n- **A:** Está **invertido**.\n- **B:** São medidas de **pressão**.\n- **C:** As duas são na **artéria**.\n- **E:** São no **braço**, em regra.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0023",
+  "topico": "PEBIO-14",
+  "enunciado": "O infarto do miocárdio ocorre quando",
+  "alternativas": {
+   "A": "a pessoa sente medo.",
+   "B": "uma artéria coronária é obstruída.",
+   "C": "a aorta leva sangue demais para os pulmões.",
+   "D": "uma veia da perna se dilata.",
+   "E": "o coração cresce por exercício."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Falta oxigênio ao músculo do coração.\n\n- **A:** Não é a **definição**.\n- **C:** A aorta vai ao **corpo**.\n- **D:** São **varizes**.\n- **E:** É **adaptação** do atleta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0024",
+  "topico": "PEBIO-14",
+  "enunciado": "A epiglote é importante porque",
+  "alternativas": {
+   "A": "produz a voz.",
+   "B": "filtra o ar com pelos.",
+   "C": "faz a troca de gases.",
+   "D": "empurra o ar para o esôfago durante a inspiração.",
+   "E": "fecha a laringe durante a deglutição."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Evita que o alimento vá para a traqueia.\n\n- **A:** Isso é das **pregas vocais**.\n- **B:** Isso é do **nariz**.\n- **C:** Isso é dos **alvéolos**.\n- **D:** O ar vai à **traqueia**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0025",
+  "topico": "PEBIO-14",
+  "enunciado": "Uma pessoa com sangue AB positivo é chamada de receptora universal porque",
+  "alternativas": {
+   "A": "tem todos os anticorpos no plasma do sangue.",
+   "B": "não tem hemácias.",
+   "C": "não tem anticorpos anti-A, anti-B nem anti-Rh.",
+   "D": "não tem antígenos nas hemácias.",
+   "E": "pode doar hemácias para todos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Pode receber hemácias de todos os tipos.\n\n- **A:** Ela **não** tem.\n- **B:** **Tem**.\n- **D:** Isso é o **O negativo**.\n- **E:** Isso é o **O negativo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0026",
+  "topico": "PEBIO-14",
+  "enunciado": "Os pelos do nariz e o muco têm como função",
+  "alternativas": {
+   "A": "produzir anticorpos para o corpo inteiro.",
+   "B": "impedir a saída do CO₂.",
+   "C": "absorver o oxigênio do ar.",
+   "D": "mover o diafragma.",
+   "E": "filtrar, umedecer e aquecer o ar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Primeira barreira da respiração.\n\n- **A:** Isso é dos **plasmócitos**.\n- **B:** Ele **sai**.\n- **C:** Isso é dos **alvéolos**.\n- **D:** Não é a **função**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0027",
+  "topico": "PEBIO-14",
+  "enunciado": "A hemofilia dificulta a coagulação porque falta",
+  "alternativas": {
+   "A": "um fator de coagulação.",
+   "B": "oxigênio nos tecidos do corpo todo.",
+   "C": "vitamina C.",
+   "D": "hemoglobina.",
+   "E": "ferro na dieta."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É hereditária e ligada ao X.\n\n- **B:** Não é a **causa**.\n- **C:** Causa **escorbuto**.\n- **D:** Não é a **causa**.\n- **E:** Causa **anemia**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0028",
+  "topico": "PEBIO-14",
+  "enunciado": "O marcapasso natural do coração é",
+  "alternativas": {
+   "A": "o ventrículo esquerdo.",
+   "B": "a válvula mitral.",
+   "C": "o nó sinoatrial.",
+   "D": "a aorta.",
+   "E": "o cérebro, que ordena cada batida por impulso voluntário."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** No átrio direito; gera o ritmo.\n\n- **A:** **Bombeia** sangue ao corpo.\n- **B:** Impede o **retorno**.\n- **D:** É **artéria**.\n- **E:** O coração tem automatismo **próprio**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0029",
+  "topico": "PEBIO-14",
+  "enunciado": "O enfisema pulmonar, comum em fumantes, reduz a oxigenação porque",
+  "alternativas": {
+   "A": "entope as artérias do braço.",
+   "B": "destrói as paredes dos alvéolos.",
+   "C": "elimina a hemoglobina do sangue em poucas horas.",
+   "D": "paralisa a língua.",
+   "E": "aumenta a superfície de troca."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Diminui a área de troca.\n\n- **A:** Não é o **mecanismo**.\n- **C:** Não é o **mecanismo**.\n- **D:** Não é o **mecanismo**.\n- **E:** Ela **diminui**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0030",
+  "topico": "PEBIO-14",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) As veias pulmonares levam sangue rico em oxigênio.\n\n( ) Toda artéria transporta sangue rico em oxigênio.\n\n( ) O retorno do sangue pelas pernas é ajudado pelos músculos.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – V – F.",
+   "D": "V – F – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A artéria **pulmonar** leva sangue pobre em oxigênio.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0031",
+  "topico": "PEBIO-14",
+  "enunciado": "O sistema linfático tem a função de",
+  "alternativas": {
+   "A": "bombear o sangue para o cérebro.",
+   "B": "produzir bile.",
+   "C": "formar a urina.",
+   "D": "recolher líquido dos tecidos e atuar na defesa.",
+   "E": "transportar oxigênio ligado à hemoglobina das hemácias."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os linfonodos filtram a linfa.\n\n- **A:** Isso é do **coração**.\n- **B:** Isso é do **fígado**.\n- **C:** Isso é dos **rins**.\n- **E:** Isso é do **sangue**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0032",
+  "topico": "PEBIO-14",
+  "enunciado": "Uma vítima com sangue O positivo precisa de hemácias. O banco tem A positivo, O negativo, B negativo e AB positivo. Pode ser usado",
+  "alternativas": {
+   "A": "O negativo.",
+   "B": "qualquer um deles.",
+   "C": "B negativo.",
+   "D": "A positivo.",
+   "E": "AB positivo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O receptor O tem anti-A e anti-B.\n\n- **B:** Só o tipo **O**.\n- **C:** Ela tem **anti-B**.\n- **D:** Ela tem **anti-A**.\n- **E:** Ela tem **anti-A** e anti-B.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0033",
+  "topico": "PEBIO-14",
+  "enunciado": "O coração de um adulto em repouso ejeta 70 mL por batimento, com 70 batimentos por minuto. O débito cardíaco é",
+  "alternativas": {
+   "A": "0,49 L/min.",
+   "B": "9,8 L/min.",
+   "C": "1 L/min.",
+   "D": "14 L/min.",
+   "E": "4,9 L/min."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(70 \\cdot 70 = 4.900\\) mL.\n\n- **A:** Errou **uma** casa.\n- **B:** **Dobrou**.\n- **C:** **Dividiu**.\n- **D:** **Somou** 70 e 70 e dividiu por 10.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0034",
+  "topico": "PEBIO-14",
+  "enunciado": "O sangue libera mais oxigênio em um músculo em exercício porque ali",
+  "alternativas": {
+   "A": "há menos CO₂ e temperatura mais baixa.",
+   "B": "a hemoglobina é destruída ao passar pelo músculo.",
+   "C": "o pH é mais alto que no pulmão.",
+   "D": "há mais CO₂, calor e acidez.",
+   "E": "não há capilares."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Reduzem a afinidade da hemoglobina pelo O₂ (efeito Bohr).\n\n- **A:** É o **contrário**.\n- **B:** Ela **continua** a circular.\n- **C:** É mais **baixo**.\n- **E:** Há **muitos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0035",
+  "topico": "PEBIO-14",
+  "enunciado": "A oxigenação pelo oxímetro de pulso pode parecer normal na intoxicação por CO porque o aparelho",
+  "alternativas": {
+   "A": "mostra a quantidade de fumaça.",
+   "B": "não distingue a hemoglobina ligada ao CO.",
+   "C": "mede só a frequência respiratória.",
+   "D": "mede o CO₂ do ar expirado pela vítima.",
+   "E": "funciona só em crianças."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O exame de sangue é que mostra.\n\n- **A:** Não **mostra**.\n- **C:** Ele estima a **saturação**.\n- **D:** Isso é a **capnografia**.\n- **E:** Funciona em **todos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0036",
+  "topico": "PEBIO-14",
+  "enunciado": "Um mergulhador sobe rápido demais e tem dor nas articulações e formigamento. A causa é",
+  "alternativas": {
+   "A": "a entrada de água no estômago.",
+   "B": "a contração do osso.",
+   "C": "a formação de bolhas de nitrogênio.",
+   "D": "o excesso de hemácias produzidas durante o mergulho.",
+   "E": "a falta de sal na água."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Doença descompressiva.\n\n- **A:** Não é a **causa**.\n- **B:** Não é a **causa**.\n- **D:** Não é a **causa**.\n- **E:** Não é a **causa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0037",
+  "topico": "PEBIO-14",
+  "enunciado": "Em um choque hemorrágico, a frequência cardíaca aumenta para",
+  "alternativas": {
+   "A": "expulsar mais sangue pela ferida.",
+   "B": "compensar a queda do volume de sangue.",
+   "C": "reduzir o oxigênio do cérebro.",
+   "D": "resfriar o corpo que está quente e avermelhado.",
+   "E": "produzir urina em excesso."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Tenta manter o oxigênio nos órgãos.\n\n- **A:** Não é o **objetivo**.\n- **C:** Busca **manter**.\n- **D:** A pele fica **fria** e pálida.\n- **E:** Ela **diminui**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0038",
+  "topico": "PEBIO-14",
+  "enunciado": "Um atleta treinado tem frequência cardíaca de repouso baixa porque",
+  "alternativas": {
+   "A": "não usa oxigênio.",
+   "B": "seu coração é mais fraco.",
+   "C": "tem menos sangue que pessoas sedentárias da mesma idade.",
+   "D": "seu coração ejeta mais sangue por batimento.",
+   "E": "tem pressão arterial sempre alta."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O débito é mantido com menos batidas.\n\n- **A:** **Usa**.\n- **B:** É mais **eficiente**.\n- **C:** Tende a ter **mais**.\n- **E:** Tende a ser **normal** ou mais baixa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0039",
+  "topico": "PEBIO-14",
+  "enunciado": "Um coágulo formado na perna se solta e chega ao pulmão. Ele passa, na ordem, por",
+  "alternativas": {
+   "A": "veia cava, átrio direito, ventrículo direito, artéria pulmonar.",
+   "B": "aorta, ventrículo esquerdo, átrio esquerdo, veia pulmonar.",
+   "C": "veia pulmonar, átrio esquerdo, aorta.",
+   "D": "veia cava, átrio esquerdo, ventrículo esquerdo, artéria pulmonar.",
+   "E": "artéria femoral, aorta, ventrículo direito."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É a embolia pulmonar.\n\n- **B:** É o caminho **inverso** da grande circulação.\n- **C:** Ela traz sangue **do** pulmão.\n- **D:** O lado é o **direito**.\n- **E:** O retorno é por **veias**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-14-0040",
+  "topico": "PEBIO-14",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O CO₂ é transportado, em maior parte, como bicarbonato no plasma.\n\nII. O CO se liga à hemoglobina com mais força que o O₂.\n\nIII. O volume de ar corrente em repouso é de cerca de 5 litros.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O volume corrente é de cerca de **500 mL** em cada respiração.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-20-0013",
+  "topico": "PEBIO-20",
+  "enunciado": "O índice que varia de 0 a 1 e mede desenvolvimento por saúde, educação e renda é o",
+  "alternativas": {
+   "A": "IMC.",
+   "B": "Gini.",
+   "C": "IPCA.",
+   "D": "PIB.",
+   "E": "IDH."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Publicado pelo PNUD.\n\n- **A:** Mede peso e **altura**.\n- **B:** Mede a **desigualdade**.\n- **C:** Mede a **inflação**.\n- **D:** Mede a **produção**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0014",
+  "topico": "PEBIO-20",
+  "enunciado": "O PIB de um país representa",
+  "alternativas": {
+   "A": "tudo o que ele produz em um ano.",
+   "B": "a desigualdade de renda entre as pessoas mais ricas e mais pobres.",
+   "C": "o número de habitantes.",
+   "D": "os anos de estudo.",
+   "E": "o número de mortes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Bens e serviços finais.\n\n- **B:** É o **Gini**.\n- **C:** É a **população**.\n- **D:** Entram no **IDH**.\n- **E:** É a **mortalidade**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0015",
+  "topico": "PEBIO-20",
+  "enunciado": "A taxa que mede as mortes de crianças com menos de 1 ano é a",
+  "alternativas": {
+   "A": "mortalidade materna.",
+   "B": "mortalidade infantil.",
+   "C": "expectativa de vida.",
+   "D": "fecundidade.",
+   "E": "natalidade."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Por mil nascidos vivos.\n\n- **A:** Mede mortes de **mães**.\n- **C:** Mede **anos** de vida.\n- **D:** Mede **filhos** por mulher.\n- **E:** Mede **nascimentos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0016",
+  "topico": "PEBIO-20",
+  "enunciado": "Os Objetivos de Desenvolvimento Sustentável foram definidos pela",
+  "alternativas": {
+   "A": "Anvisa.",
+   "B": "OTAN.",
+   "C": "ONU.",
+   "D": "Câmara dos Deputados.",
+   "E": "FIFA."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Agenda 2030.\n\n- **A:** É agência **brasileira**.\n- **B:** É aliança **militar**.\n- **D:** É órgão **brasileiro**.\n- **E:** É do **futebol**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0017",
+  "topico": "PEBIO-20",
+  "enunciado": "Um município com Gini mais **próximo de 1** tem",
+  "alternativas": {
+   "A": "maior expectativa de vida.",
+   "B": "maior desigualdade de renda.",
+   "C": "maior número de escolas.",
+   "D": "maior igualdade de renda.",
+   "E": "melhor nível de educação e de saúde da população."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A renda está concentrada.\n\n- **A:** O Gini **não** mede.\n- **C:** O Gini **não** mede.\n- **D:** Seria perto de **0**.\n- **E:** O Gini **não** mede.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0018",
+  "topico": "PEBIO-20",
+  "enunciado": "A falta de alimentação adequada em quantidade e qualidade é chamada de",
+  "alternativas": {
+   "A": "insegurança alimentar.",
+   "B": "jejum.",
+   "C": "dieta.",
+   "D": "anorexia.",
+   "E": "obesidade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Vai de leve a grave.\n\n- **B:** É **pausa** na alimentação.\n- **C:** É o **conjunto** do que se come.\n- **D:** É **transtorno** alimentar.\n- **E:** É excesso de **gordura**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0019",
+  "topico": "PEBIO-20",
+  "enunciado": "Um indicador que faz parte do cálculo do IDH é",
+  "alternativas": {
+   "A": "a área de florestas preservadas no território.",
+   "B": "a taxa de homicídios.",
+   "C": "a expectativa de vida ao nascer.",
+   "D": "a emissão de carbono.",
+   "E": "a taxa de desemprego."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Representa a saúde.\n\n- **A:** **Não** entra.\n- **B:** **Não** entra.\n- **D:** **Não** entra no IDH comum.\n- **E:** **Não** entra.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0020",
+  "topico": "PEBIO-20",
+  "enunciado": "Na dimensão **educação**, o IDH considera",
+  "alternativas": {
+   "A": "a nota média em provas internacionais.",
+   "B": "o total de alunos matriculados em cursos de idiomas.",
+   "C": "o número de universidades públicas.",
+   "D": "o salário dos professores.",
+   "E": "anos médios e anos esperados de estudo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Adultos e crianças, respectivamente.\n\n- **A:** **Não** entra.\n- **B:** **Não** entra.\n- **C:** **Não** entra.\n- **D:** **Não** entra.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0021",
+  "topico": "PEBIO-20",
+  "enunciado": "Um município tem 20.000 habitantes e 300 nascidos vivos no ano. A taxa de natalidade é",
+  "alternativas": {
+   "A": "1,5 por mil.",
+   "B": "66,7 por mil.",
+   "C": "15 por mil.",
+   "D": "30 por mil.",
+   "E": "150 por mil."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(300 \\div 20.000 \\cdot 1.000\\).\n\n- **A:** Errou **uma** casa.\n- **B:** **Inverteu** a divisão.\n- **D:** Usou **10.000** habitantes.\n- **E:** Errou **uma** casa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0022",
+  "topico": "PEBIO-20",
+  "enunciado": "No fim de um surto, 200 pessoas adoeceram e 4 morreram. A **letalidade** é",
+  "alternativas": {
+   "A": "50%.",
+   "B": "98%.",
+   "C": "0,2%.",
+   "D": "4%.",
+   "E": "2%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mortes sobre doentes.\n\n- **A:** **Inverteu** a divisão.\n- **B:** É a taxa de **sobrevivência**.\n- **C:** Errou **uma** casa.\n- **D:** Usou o **número** de mortes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0023",
+  "topico": "PEBIO-20",
+  "enunciado": "A presença **constante** de uma doença em uma região, dentro do esperado, é",
+  "alternativas": {
+   "A": "um surto.",
+   "B": "uma endemia.",
+   "C": "uma erradicação completa da doença no país.",
+   "D": "uma epidemia.",
+   "E": "uma pandemia."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Exemplo: malária na Amazônia.\n\n- **A:** É aumento em local **restrito**.\n- **C:** É o **fim** da doença.\n- **D:** É **acima** do esperado.\n- **E:** Atinge **continentes**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0024",
+  "topico": "PEBIO-20",
+  "enunciado": "A pirâmide etária brasileira tem a base cada vez mais estreita. Isso indica",
+  "alternativas": {
+   "A": "queda do número de nascimentos.",
+   "B": "aumento do número de filhos por mulher.",
+   "C": "aumento da mortalidade infantil.",
+   "D": "redução da expectativa de vida dos idosos.",
+   "E": "imigração de crianças."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Com envelhecimento da população.\n\n- **B:** Ele **caiu**.\n- **C:** Ela **caiu**, em longo prazo.\n- **D:** Ela **subiu**, em longo prazo.\n- **E:** Não é a **causa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0025",
+  "topico": "PEBIO-20",
+  "enunciado": "A coleta de esgoto em um bairro reduziu as internações de crianças por",
+  "alternativas": {
+   "A": "asma, principalmente nos dias de muito frio.",
+   "B": "miopia.",
+   "C": "fratura.",
+   "D": "diarreia.",
+   "E": "surdez."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Doença ligada à água contaminada.\n\n- **A:** A relação é com o **ar**.\n- **B:** Não há **relação**.\n- **C:** Não há **relação**.\n- **E:** Não há **relação** direta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0026",
+  "topico": "PEBIO-20",
+  "enunciado": "A anemia por falta de ferro em criança bem alimentada em calorias é exemplo de",
+  "alternativas": {
+   "A": "anorexia nervosa.",
+   "B": "obesidade grave.",
+   "C": "marasmo.",
+   "D": "fome oculta.",
+   "E": "kwashiorkor."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Faltam micronutrientes.\n\n- **A:** É **transtorno**.\n- **B:** É excesso de **gordura**.\n- **C:** Falta de **calorias**.\n- **E:** Falta de **proteína**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0027",
+  "topico": "PEBIO-20",
+  "enunciado": "O **marasmo** é uma desnutrição grave causada por",
+  "alternativas": {
+   "A": "excesso de açúcar.",
+   "B": "falta de calorias em geral.",
+   "C": "falta de iodo.",
+   "D": "falta só de proteína, com inchaço na barriga e nas pernas.",
+   "E": "excesso de vitamina."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A criança fica muito magra.\n\n- **A:** Não é a **causa**.\n- **C:** Causa **bócio**.\n- **D:** É **kwashiorkor**.\n- **E:** Não é a **causa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0028",
+  "topico": "PEBIO-20",
+  "enunciado": "O conceito de desenvolvimento sustentável reúne três pilares:",
+  "alternativas": {
+   "A": "econômico, social e ambiental.",
+   "B": "econômico, industrial e financeiro, nessa ordem.",
+   "C": "político, esportivo e ambiental.",
+   "D": "social, genético e climático.",
+   "E": "militar, religioso e econômico."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Precisam andar juntos.\n\n- **B:** Falta o **social** e o ambiental.\n- **C:** Não são os **pilares**.\n- **D:** Não são os **pilares**.\n- **E:** Não são os **pilares**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0029",
+  "topico": "PEBIO-20",
+  "enunciado": "A **pegada ecológica** mede",
+  "alternativas": {
+   "A": "o nível de escolaridade.",
+   "B": "a renda por pessoa.",
+   "C": "a área necessária para sustentar um padrão de consumo.",
+   "D": "o número de espécies em extinção.",
+   "E": "o número de árvores plantadas por ano em cada cidade."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Compara com o que o planeta oferece.\n\n- **A:** É do **IDH**.\n- **B:** É a renda **per capita**.\n- **D:** É outro **indicador**.\n- **E:** Não é a **medida**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0030",
+  "topico": "PEBIO-20",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O IDH e o IDHM usam as mesmas três dimensões.\n\n( ) O IDH comum mede a desigualdade interna do país.\n\n( ) A pobreza pode causar doença, e a doença pode agravar a pobreza.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – V – F.",
+   "D": "V – F – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Quem desconta a desigualdade é o IDH **ajustado** (IDH-D).",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0031",
+  "topico": "PEBIO-20",
+  "enunciado": "Uma doença crônica passa a ter tratamento que prolonga a vida, sem curar. Com a mesma incidência, a **prevalência**",
+  "alternativas": {
+   "A": "cai a zero.",
+   "B": "deixa de poder ser calculada.",
+   "C": "diminui.",
+   "D": "fica igual à incidência.",
+   "E": "aumenta."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Os doentes vivem mais tempo.\n\n- **A:** Os casos **continuam**.\n- **B:** Ela é **calculável**.\n- **C:** Seria com **cura** rápida.\n- **D:** Ela acumula casos **antigos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0032",
+  "topico": "PEBIO-20",
+  "enunciado": "O país A tem IDH 0,790 e IDH ajustado à desigualdade 0,750. O país B tem 0,800 e 0,620. É correto afirmar que",
+  "alternativas": {
+   "A": "B é melhor que A em todos os aspectos analisados.",
+   "B": "a desigualdade é maior em A.",
+   "C": "o IDH-D não tem relação com desigualdade.",
+   "D": "os dois são igualmente desiguais.",
+   "E": "a desigualdade é maior em B."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A perda foi de 0,180, contra 0,040.\n\n- **A:** O **ajustado** é menor.\n- **B:** A perda em A é **menor**.\n- **C:** **Tem**.\n- **D:** As perdas **diferem**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0033",
+  "topico": "PEBIO-20",
+  "enunciado": "Em uma cidade de 50.000 habitantes, havia 100 casos de tuberculose no início do ano e surgiram 25 novos. Sem curas nem mortes, a **prevalência** no fim do ano, por 100 mil, é",
+  "alternativas": {
+   "A": "125",
+   "B": "250",
+   "C": "200",
+   "D": "50",
+   "E": "25"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(125 \\div 50.000\\).\n\n- **A:** É o **número** de casos.\n- **C:** Usou só os casos **antigos**.\n- **D:** É a **incidência**.\n- **E:** É o número de casos **novos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0034",
+  "topico": "PEBIO-20",
+  "enunciado": "Duas cidades têm a mesma renda média, mas mortalidades infantis de 8 e 25 por mil. A explicação mais provável é que a segunda tem",
+  "alternativas": {
+   "A": "mais idosos.",
+   "B": "clima mais frio.",
+   "C": "pior saneamento e acesso à saúde.",
+   "D": "mais nascimentos por acaso.",
+   "E": "renda média maior e mais bem distribuída que a outra."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A média de renda não mostra isso.\n\n- **A:** Não afeta a mortalidade **infantil**.\n- **B:** Não é a **explicação**.\n- **D:** A taxa é por **mil** nascidos.\n- **E:** A média é a **mesma**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0035",
+  "topico": "PEBIO-20",
+  "enunciado": "Um índice de fecundidade de 1,6 filho por mulher, mantido por décadas e sem imigração, leva a população a",
+  "alternativas": {
+   "A": "diminuir e envelhecer.",
+   "B": "dobrar em dez anos.",
+   "C": "ficar estável para sempre, com a mesma idade média.",
+   "D": "rejuvenescer.",
+   "E": "crescer mais rápido."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A reposição exige cerca de 2,1.\n\n- **B:** Está **abaixo** da reposição.\n- **C:** Está **abaixo** da reposição.\n- **D:** Ela **envelhece**.\n- **E:** Está **abaixo** da reposição.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0036",
+  "topico": "PEBIO-20",
+  "enunciado": "O investimento em esgoto tem efeito maior na saúde infantil quando vem junto de",
+  "alternativas": {
+   "A": "fechamento de escolas.",
+   "B": "redução das vacinas.",
+   "C": "uso de poços ao lado de fossas.",
+   "D": "água tratada e educação em higiene.",
+   "E": "aumento do preço da água para reduzir o consumo dos pobres."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** As vias de contaminação são várias.\n\n- **A:** **Pioraria**.\n- **B:** **Pioraria**.\n- **C:** **Contaminaria**.\n- **E:** **Pioraria** o acesso.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0037",
+  "topico": "PEBIO-20",
+  "enunciado": "Um país rico em petróleo tem renda alta, pouca escola e vida curta. Seu IDH tende a ser",
+  "alternativas": {
+   "A": "impossível de calcular.",
+   "B": "igual a zero.",
+   "C": "menor do que a renda sugere.",
+   "D": "o mais alto do mundo, pois a renda é o que mais conta.",
+   "E": "igual ao dos países de maior escolaridade."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** As três dimensões pesam por igual.\n\n- **A:** É **calculável**.\n- **B:** As outras não são **nulas**.\n- **D:** Pesam por **igual**.\n- **E:** A educação **pesa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0038",
+  "topico": "PEBIO-20",
+  "enunciado": "O inchaço do kwashiorkor decorre da falta de proteína no sangue porque ela",
+  "alternativas": {
+   "A": "produz o suor.",
+   "B": "transforma água em gordura no tecido sob a pele.",
+   "C": "aumenta o sal da comida.",
+   "D": "mantém a água dentro dos vasos.",
+   "E": "retira a água dos rins."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Pressão oncótica da albumina.\n\n- **A:** Não é o **mecanismo**.\n- **B:** Não **ocorre**.\n- **C:** Não é o **mecanismo**.\n- **E:** Não é o **mecanismo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0039",
+  "topico": "PEBIO-20",
+  "enunciado": "Em uma região, 90 crianças de até 1 ano morreram, e 6.000 nasceram vivas. Com a meta de 10 por mil, seria preciso ter evitado",
+  "alternativas": {
+   "A": "30 mortes.",
+   "B": "60 mortes.",
+   "C": "5 mortes.",
+   "D": "80 mortes.",
+   "E": "15 mortes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A meta permite 60.\n\n- **B:** É o **máximo** da meta.\n- **C:** É a diferença das **taxas**.\n- **D:** **Subtraiu** 10 de 90.\n- **E:** É a **taxa** atual, por mil.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-20-0040",
+  "topico": "PEBIO-20",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A Agenda 2030 trata de temas sociais, econômicos e ambientais.\n\nII. Crescimento econômico garante, por si só, desenvolvimento humano.\n\nIII. A escolaridade da mãe influencia a mortalidade infantil.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Pode haver aumento do PIB com a renda **concentrada** e serviços ruins.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

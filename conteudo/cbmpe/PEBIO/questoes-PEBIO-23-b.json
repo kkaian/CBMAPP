@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-23-0013",
+  "topico": "PEBIO-23",
+  "enunciado": "O telefone do Corpo de Bombeiros é",
+  "alternativas": {
+   "A": "192",
+   "B": "193",
+   "C": "199",
+   "D": "190",
+   "E": "188"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Incêndio, resgate e salvamento.\n\n- **A:** É do **SAMU**.\n- **C:** É da **Defesa Civil**.\n- **D:** É da **Polícia Militar**.\n- **E:** É do **CVV**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0014",
+  "topico": "PEBIO-23",
+  "enunciado": "A primeira medida diante de um sangramento externo no braço é",
+  "alternativas": {
+   "A": "pressão direta sobre o ferimento.",
+   "B": "retirar o objeto encravado.",
+   "C": "lavar com álcool.",
+   "D": "passar café.",
+   "E": "esperar o sangue parar sozinho para depois cobrir."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Com pano limpo ou gaze.\n\n- **B:** **Piora**.\n- **C:** **Irrita** e não para o sangue.\n- **D:** **Contamina**.\n- **E:** Há **risco**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0015",
+  "topico": "PEBIO-23",
+  "enunciado": "Uma queimadura no fogão deve ser resfriada com",
+  "alternativas": {
+   "A": "pasta de dente.",
+   "B": "manteiga.",
+   "C": "borra de café com açúcar.",
+   "D": "gelo direto na pele.",
+   "E": "água corrente."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Em temperatura ambiente.\n\n- **A:** **Contamina**.\n- **B:** Retém calor e **contamina**.\n- **C:** **Contamina**.\n- **D:** Pode **agravar** a lesão.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0016",
+  "topico": "PEBIO-23",
+  "enunciado": "Em caso de choque elétrico, antes de tocar na vítima, deve-se",
+  "alternativas": {
+   "A": "desligar a energia.",
+   "B": "jogar água.",
+   "C": "puxá-la pela mão.",
+   "D": "iniciar a RCP com a rede ligada.",
+   "E": "dar água para ela beber enquanto espera."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Evita que o socorrista também leve choque.\n\n- **B:** **Conduz** corrente.\n- **C:** O socorrista leva **choque**.\n- **D:** A **cena** não é segura.\n- **E:** Não **resolve** e é perigoso.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0017",
+  "topico": "PEBIO-23",
+  "enunciado": "Um osso visível através da pele indica fratura",
+  "alternativas": {
+   "A": "simples, sem risco de infecção.",
+   "B": "fechada.",
+   "C": "exposta.",
+   "D": "curada.",
+   "E": "muscular."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cobrir com pano limpo e imobilizar.\n\n- **A:** O risco é **alto**.\n- **B:** A pele estaria **íntegra**.\n- **D:** Está **aberta**.\n- **E:** Fratura é de **osso**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0018",
+  "topico": "PEBIO-23",
+  "enunciado": "No sangramento nasal, a posição correta é",
+  "alternativas": {
+   "A": "em pé, com os braços erguidos e a cabeça para trás.",
+   "B": "sentado, com a cabeça levemente para a frente.",
+   "C": "deitado de bruços.",
+   "D": "de cabeça para baixo.",
+   "E": "deitado, com a cabeça para trás."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Apertar a parte mole do nariz.\n\n- **A:** Faz **engolir** sangue.\n- **C:** Não é a **indicada**.\n- **D:** **Aumenta** o sangramento.\n- **E:** Faz **engolir** sangue.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0019",
+  "topico": "PEBIO-23",
+  "enunciado": "Em uma parada cardiorrespiratória de adulto, um leigo sem treino deve",
+  "alternativas": {
+   "A": "virar de lado e aguardar.",
+   "B": "oferecer água.",
+   "C": "esperar a ambulância sem tocar na vítima até ela chegar.",
+   "D": "ligar 192 ou 193 e fazer só compressões.",
+   "E": "dar tapas no rosto."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Fortes, rápidas e sem parar.\n\n- **A:** Isso é para quem **respira**.\n- **B:** Ela está **inconsciente**.\n- **C:** Cada minuto **conta**.\n- **E:** **Perde** tempo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0020",
+  "topico": "PEBIO-23",
+  "enunciado": "Na RCP, é importante deixar o tórax voltar por completo após cada compressão porque",
+  "alternativas": {
+   "A": "o diafragma para.",
+   "B": "a vítima respira sozinha nesse intervalo de tempo.",
+   "C": "o socorrista descansa os braços.",
+   "D": "a costela volta ao lugar.",
+   "E": "o coração se enche de sangue nesse momento."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sem retorno, bombeia pouco.\n\n- **A:** Não é o **motivo**.\n- **B:** Ela **não** respira.\n- **C:** Não é o **motivo**.\n- **D:** Não é o **motivo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0021",
+  "topico": "PEBIO-23",
+  "enunciado": "Ao usar o DEA, logo **depois** do choque, o socorrista deve",
+  "alternativas": {
+   "A": "esperar a vítima acordar.",
+   "B": "reiniciar as compressões.",
+   "C": "dar outro choque por conta própria.",
+   "D": "medir a pressão.",
+   "E": "desligar o aparelho e retirar as pás do tórax."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Por 2 minutos, até a nova análise.\n\n- **A:** Perde **tempo**.\n- **C:** O **aparelho** define.\n- **D:** Perde **tempo**.\n- **E:** Elas **ficam**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0022",
+  "topico": "PEBIO-23",
+  "enunciado": "Um adulto engasgado consegue tossir com força e falar. A conduta é",
+  "alternativas": {
+   "A": "iniciar a RCP.",
+   "B": "aplicar compressões abdominais imediatamente.",
+   "C": "incentivar a tosse e observar.",
+   "D": "enfiar o dedo na garganta para puxar o alimento.",
+   "E": "dar água."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A obstrução é parcial.\n\n- **A:** Ele está **consciente**.\n- **B:** São para a obstrução **grave**.\n- **D:** Pode **empurrar**.\n- **E:** Pode **piorar**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0023",
+  "topico": "PEBIO-23",
+  "enunciado": "Uma vítima de queda de moto está consciente e com dor no pescoço. O socorrista deve",
+  "alternativas": {
+   "A": "mantê-la parada, com a cabeça alinhada.",
+   "B": "dar analgésico e água.",
+   "C": "sentá-la e retirar o capacete depressa.",
+   "D": "pedir que mova o pescoço para os dois lados até aliviar.",
+   "E": "levá-la no banco de trás do carro."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Suspeita de lesão na coluna.\n\n- **B:** **Não** se dá nada pela boca.\n- **C:** Pode **agravar**.\n- **D:** Pode **agravar**.\n- **E:** Pode **agravar**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0024",
+  "topico": "PEBIO-23",
+  "enunciado": "O quadro com pele fria, pálida e úmida, pulso rápido e fraco e agitação indica",
+  "alternativas": {
+   "A": "febre.",
+   "B": "boa recuperação após o susto do acidente.",
+   "C": "insolação.",
+   "D": "alergia leve.",
+   "E": "estado de choque."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Falta sangue nos órgãos.\n\n- **A:** A pele fica **quente**.\n- **B:** É **grave**.\n- **C:** A pele fica **quente**.\n- **D:** Não é o **quadro**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0025",
+  "topico": "PEBIO-23",
+  "enunciado": "Uma pessoa desmaiada, que **respira** normalmente e não sofreu trauma, deve ser colocada",
+  "alternativas": {
+   "A": "sentada, com a cabeça para trás.",
+   "B": "de barriga para cima, com travesseiro alto na cabeça.",
+   "C": "em pé, apoiada na parede.",
+   "D": "de lado, na posição de segurança.",
+   "E": "de cabeça para baixo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Evita que a língua e o vômito fechem a via aérea.\n\n- **A:** Pode **cair** e obstruir.\n- **B:** Pode **obstruir**.\n- **C:** Pode **cair**.\n- **E:** Não é a **indicada**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0026",
+  "topico": "PEBIO-23",
+  "enunciado": "O produto químico em pó caiu na pele do trabalhador. Antes de lavar, deve-se",
+  "alternativas": {
+   "A": "cobrir com pomada.",
+   "B": "esperar secar.",
+   "C": "retirar o excesso a seco.",
+   "D": "soprar o pó com a boca bem perto da pele.",
+   "E": "esfregar com álcool."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Alguns pós reagem com água.\n\n- **A:** **Prende** o produto.\n- **B:** Já é **pó**.\n- **D:** O socorrista se **contamina**.\n- **E:** Pode **reagir**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0027",
+  "topico": "PEBIO-23",
+  "enunciado": "Em caso de ingestão de soda cáustica, **não** se deve",
+  "alternativas": {
+   "A": "chamar o socorro.",
+   "B": "levar a embalagem ao hospital.",
+   "C": "observar a respiração da vítima até a ajuda chegar.",
+   "D": "provocar vômito.",
+   "E": "ligar para o centro de informação toxicológica."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O produto queima de novo o esôfago.\n\n- **A:** É o **certo**.\n- **B:** É o **certo**.\n- **C:** É o **certo**.\n- **E:** É o **certo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0028",
+  "topico": "PEBIO-23",
+  "enunciado": "A avaliação do trauma pelo **XABCDE** começa pelo X, que se refere a",
+  "alternativas": {
+   "A": "exposição da vítima para procurar outras lesões.",
+   "B": "hemorragia externa grave.",
+   "C": "exame de raio X.",
+   "D": "respiração.",
+   "E": "via aérea."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Deve ser contida antes de tudo.\n\n- **A:** É a letra **E**.\n- **C:** É do **hospital**.\n- **D:** É a letra **B**.\n- **E:** É a letra **A**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0029",
+  "topico": "PEBIO-23",
+  "enunciado": "Na suspeita de AVC, os três testes simples que o socorrista pode pedir são",
+  "alternativas": {
+   "A": "fechar os olhos, dormir e acordar.",
+   "B": "ler um texto longo, escrever e fazer contas.",
+   "C": "correr, pular e agachar.",
+   "D": "beber água, comer e tossir.",
+   "E": "sorrir, levantar os braços e falar uma frase."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Anotar a hora do início é essencial.\n\n- **A:** Não **avaliam**.\n- **B:** Não são os **testes**.\n- **C:** São **perigosos**.\n- **D:** Há risco de **engasgo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0030",
+  "topico": "PEBIO-23",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Não se deve retirar um objeto encravado no corpo.\n\n( ) Em picada de cobra, deve-se fazer torniquete.\n\n( ) O DEA pode ser usado por leigos.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – V – F.",
+   "D": "V – F – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O torniquete na picada **piora** a lesão do membro. O tratamento é o soro.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0031",
+  "topico": "PEBIO-23",
+  "enunciado": "A hemorragia em que o sangue sai em jatos, vermelho vivo, é",
+  "alternativas": {
+   "A": "arterial.",
+   "B": "interna, vista só pelos exames de imagem.",
+   "C": "capilar.",
+   "D": "nasal.",
+   "E": "venosa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A mais grave.\n\n- **B:** **Não** sai do corpo.\n- **C:** **Goteja**.\n- **D:** Não é a **característica**.\n- **E:** É **escura** e contínua.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0032",
+  "topico": "PEBIO-23",
+  "enunciado": "Dois socorristas treinados atendem uma **criança** de 5 anos em parada. A relação entre compressões e ventilações é",
+  "alternativas": {
+   "A": "30 para 2.",
+   "B": "5 para 1.",
+   "C": "30 para 5.",
+   "D": "15 para 5.",
+   "E": "15 para 2."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Com um só socorrista, 30 para 2.\n\n- **A:** É com **um** socorrista ou em adulto.\n- **B:** **Não** é mais usada.\n- **C:** Não é a **recomendada**.\n- **D:** Não é a **recomendada**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0033",
+  "topico": "PEBIO-23",
+  "enunciado": "Um socorrista faz compressões a 110 por minuto. Para dar 30 compressões, ele leva, aproximadamente,",
+  "alternativas": {
+   "A": "16 s.",
+   "B": "10 s.",
+   "C": "60 s.",
+   "D": "27 s.",
+   "E": "30 s."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(30 \\div 110 \\cdot 60\\).\n\n- **B:** Usou **180** por minuto.\n- **C:** Usou **30** por minuto.\n- **D:** Leu 0,27 min como **27** s.\n- **E:** Usou **60** por minuto.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0034",
+  "topico": "PEBIO-23",
+  "enunciado": "Uma gestante de 8 meses está engasgada, consciente e sem conseguir falar. Além dos golpes nas costas, aplicam-se compressões",
+  "alternativas": {
+   "A": "nas costelas laterais, com os dois joelhos.",
+   "B": "no pescoço.",
+   "C": "no tórax.",
+   "D": "no abdome, acima do umbigo.",
+   "E": "na região lombar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O abdome não deve ser comprimido.\n\n- **A:** Não é a **técnica**.\n- **B:** É **perigoso**.\n- **D:** Risco para o **útero** e o bebê.\n- **E:** Não é a **técnica**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0035",
+  "topico": "PEBIO-23",
+  "enunciado": "Em um afogamento com parada, as **ventilações** têm papel especial porque a parada foi causada por",
+  "alternativas": {
+   "A": "arritmia por choque elétrico na água.",
+   "B": "fratura.",
+   "C": "excesso de oxigênio.",
+   "D": "falta de oxigênio.",
+   "E": "queda da glicose durante o nado de longa distância."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Difere do infarto, em que o sangue ainda tem oxigênio no início.\n\n- **A:** Não é a causa **típica**.\n- **B:** Não é a causa **típica**.\n- **C:** Houve **falta**.\n- **E:** Não é a causa **típica**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0036",
+  "topico": "PEBIO-23",
+  "enunciado": "Um homem picado por cobra tem pálpebras caídas, visão turva e urina escura, com pouco inchaço no local. O acidente mais provável é",
+  "alternativas": {
+   "A": "por aranha-marrom.",
+   "B": "crotálico (cascavel).",
+   "C": "laquético (surucucu), com lesão local intensa e diarreia.",
+   "D": "por escorpião amarelo.",
+   "E": "botrópico (jararaca)."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Atinge nervos e músculos; a urina escura é de mioglobina.\n\n- **A:** Causa **necrose** na pele.\n- **C:** Causa lesão **local**.\n- **D:** Causa **dor** intensa.\n- **E:** Causa **inchaço** e sangramento local.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0037",
+  "topico": "PEBIO-23",
+  "enunciado": "Um torniquete foi aplicado corretamente na coxa e o sangramento parou. O socorrista deve",
+  "alternativas": {
+   "A": "retirá-lo para lavar a ferida.",
+   "B": "movê-lo para cima do joelho.",
+   "C": "anotar a hora e não afrouxar.",
+   "D": "afrouxar a cada 10 minutos para o sangue circular.",
+   "E": "cobrir e esconder o torniquete."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Só a equipe de saúde retira.\n\n- **A:** Volta a **sangrar**.\n- **B:** **Não** se põe em articulação.\n- **D:** Pode **reabrir** a hemorragia.\n- **E:** Deve ficar **visível**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0038",
+  "topico": "PEBIO-23",
+  "enunciado": "Após explosão, há quatro vítimas. Pelo método **START**, a que não respira nem após abrir a via aérea recebe a cor",
+  "alternativas": {
+   "A": "verde.",
+   "B": "preta.",
+   "C": "amarela.",
+   "D": "azul, de prioridade máxima no atendimento.",
+   "E": "vermelha."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Prioridade vai para quem tem chance com os recursos disponíveis.\n\n- **A:** **Anda** e tem lesão leve.\n- **C:** Pode **esperar** um pouco.\n- **D:** Não é a **cor** do método.\n- **E:** É de atendimento **imediato**, com chance.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0039",
+  "topico": "PEBIO-23",
+  "enunciado": "Um trabalhador é retirado de ambiente muito quente, confuso, com pele quente e temperatura de 41 °C. A conduta **prioritária** é",
+  "alternativas": {
+   "A": "dar antitérmico e esperar.",
+   "B": "dar bebida quente.",
+   "C": "fazê-lo caminhar.",
+   "D": "resfriar o corpo já e chamar socorro.",
+   "E": "cobrir com manta até ele parar de tremer de frio."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Água, vento e gelo em axilas e virilhas.\n\n- **A:** Não **resolve** a insolação.\n- **B:** **Piora**.\n- **C:** **Piora**.\n- **E:** **Piora**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-23-0040",
+  "topico": "PEBIO-23",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. No bebê que não responde, o pulso é procurado na artéria braquial.\n\nII. A suspeita de infarto exige repouso e chamado de socorro.\n\nIII. Convulsão com mais de 5 minutos pode ser acompanhada em casa, sem ajuda.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Acima de **5 minutos**, é emergência: chame o SAMU.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

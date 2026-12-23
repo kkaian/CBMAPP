@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEBIO-07-0013",
+  "topico": "PEBIO-07",
+  "enunciado": "A seleção natural foi proposta por",
+  "alternativas": {
+   "A": "Gregor Mendel.",
+   "B": "Louis Pasteur.",
+   "C": "Carl Lineu.",
+   "D": "Robert Hooke.",
+   "E": "Charles Darwin."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Com contribuição de Alfred Wallace.\n\n- **A:** Estudou **hereditariedade**.\n- **B:** Derrubou a geração **espontânea**.\n- **C:** Criou a **classificação**.\n- **D:** Observou **células** na cortiça.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0014",
+  "topico": "PEBIO-07",
+  "enunciado": "A ideia de que características **adquiridas** durante a vida passam aos filhos é de",
+  "alternativas": {
+   "A": "Watson e Crick.",
+   "B": "Lamarck.",
+   "C": "Mendel.",
+   "D": "Oparin.",
+   "E": "Darwin."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Lei da herança dos caracteres adquiridos.\n\n- **A:** Descreveram o **DNA**.\n- **C:** Estudou **ervilhas**.\n- **D:** Tratou da **origem** da vida.\n- **E:** Defendeu a **seleção natural**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0015",
+  "topico": "PEBIO-07",
+  "enunciado": "Os restos ou vestígios de seres vivos preservados em rochas são",
+  "alternativas": {
+   "A": "fósseis.",
+   "B": "minerais.",
+   "C": "gametas.",
+   "D": "clones.",
+   "E": "cristais de sal do fundo do mar."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Evidência da evolução.\n\n- **B:** **Não** vêm de seres vivos, em regra.\n- **C:** São células **reprodutivas**.\n- **D:** São **cópias** genéticas.\n- **E:** Não são **vestígios** de vida.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0016",
+  "topico": "PEBIO-07",
+  "enunciado": "A fonte primária de variações genéticas novas é",
+  "alternativas": {
+   "A": "a mutação.",
+   "B": "a mudança de temperatura do corpo.",
+   "C": "a alimentação.",
+   "D": "o uso dos órgãos.",
+   "E": "a vontade do animal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cria versões novas de genes.\n\n- **B:** Não **cria** genes.\n- **C:** Não **cria** genes.\n- **D:** É ideia de **Lamarck**.\n- **E:** A evolução **não** tem intenção.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0017",
+  "topico": "PEBIO-07",
+  "enunciado": "Os primeiros seres vivos da Terra eram, provavelmente,",
+  "alternativas": {
+   "A": "plantas com flores.",
+   "B": "animais invertebrados marinhos.",
+   "C": "pluricelulares e terrestres.",
+   "D": "unicelulares e com núcleo.",
+   "E": "unicelulares e procarióticos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sem núcleo organizado.\n\n- **A:** São **recentes**.\n- **B:** Surgiram **depois**.\n- **C:** Surgiram **depois**.\n- **D:** O núcleo veio **depois**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0018",
+  "topico": "PEBIO-07",
+  "enunciado": "A camuflagem de um inseto parecido com folha seca é exemplo de",
+  "alternativas": {
+   "A": "clonagem.",
+   "B": "regeneração de partes perdidas.",
+   "C": "adaptação.",
+   "D": "fossilização.",
+   "E": "extinção."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Reduz a chance de ser visto pelo predador.\n\n- **A:** É **cópia** genética.\n- **B:** É **reposição** de tecido.\n- **D:** É a **preservação** do vestígio.\n- **E:** É o **fim** da espécie.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0019",
+  "topico": "PEBIO-07",
+  "enunciado": "Lamarck e Darwin concordavam que",
+  "alternativas": {
+   "A": "o DNA sofre mutações.",
+   "B": "as espécies mudam ao longo do tempo.",
+   "C": "a seleção natural é a causa principal das mudanças.",
+   "D": "o uso do órgão modifica os genes.",
+   "E": "as espécies são fixas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Discordavam quanto ao mecanismo.\n\n- **A:** Era **desconhecido**.\n- **C:** Isso é só **Darwin**.\n- **D:** Genes eram **desconhecidos**.\n- **E:** Isso é o **fixismo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0020",
+  "topico": "PEBIO-07",
+  "enunciado": "As asas de uma borboleta e as de uma ave são órgãos",
+  "alternativas": {
+   "A": "vestigiais.",
+   "B": "idênticos na origem e na estrutura.",
+   "C": "homólogos.",
+   "D": "análogos.",
+   "E": "embrionários."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mesma função, origens diferentes.\n\n- **A:** São **funcionais**.\n- **B:** São **diferentes**.\n- **C:** Teriam a **mesma** origem.\n- **E:** São de **adultos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0021",
+  "topico": "PEBIO-07",
+  "enunciado": "O apêndice e o cóccix humanos são citados como órgãos",
+  "alternativas": {
+   "A": "novos, surgidos na nossa espécie.",
+   "B": "vestigiais.",
+   "C": "inúteis, criados pela falta de uso em uma geração.",
+   "D": "artificiais.",
+   "E": "análogos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Reduzidos em relação aos de ancestrais.\n\n- **A:** São **herdados**.\n- **C:** Isso é **lamarckista**.\n- **D:** São **naturais**.\n- **E:** Trata de **função** igual.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0022",
+  "topico": "PEBIO-07",
+  "enunciado": "Uma praga passou a resistir ao inseticida após anos de uso. A explicação correta é que",
+  "alternativas": {
+   "A": "cada inseto se acostumou e passou a defesa aos filhotes.",
+   "B": "o inseticida criou, de propósito, genes de defesa.",
+   "C": "a praga virou outra espécie em uma geração.",
+   "D": "o inseticida selecionou os insetos já resistentes.",
+   "E": "os insetos aprenderam a evitar o veneno."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Eles sobreviveram e se reproduziram.\n\n- **A:** Isso é **lamarckista**.\n- **B:** Mutação é ao **acaso**.\n- **C:** Não é tão **rápido**.\n- **E:** Não é **aprendizado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0023",
+  "topico": "PEBIO-07",
+  "enunciado": "Na hipótese de Oparin e Haldane, a atmosfera primitiva tinha",
+  "alternativas": {
+   "A": "pouco ou nenhum oxigênio livre.",
+   "B": "a mesma composição atual.",
+   "C": "gás carbônico respirado e liberado pelas plantas.",
+   "D": "muito oxigênio.",
+   "E": "só nitrogênio e ozônio."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Por isso, moléculas orgânicas podiam se acumular.\n\n- **B:** Era **diferente**.\n- **C:** **Não** havia plantas.\n- **D:** Ele veio da **fotossíntese**.\n- **E:** O ozônio **depende** de oxigênio.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0024",
+  "topico": "PEBIO-07",
+  "enunciado": "A hipótese **heterotrófica** afirma que os primeiros seres vivos",
+  "alternativas": {
+   "A": "surgiram de matéria morta todos os dias.",
+   "B": "eram parasitas de animais marinhos primitivos.",
+   "C": "se alimentavam de moléculas orgânicas do meio.",
+   "D": "respiravam oxigênio.",
+   "E": "faziam fotossíntese."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Provavelmente por fermentação.\n\n- **A:** Isso é a geração **espontânea**.\n- **B:** **Não** havia animais.\n- **D:** Ele **não** havia em quantidade.\n- **E:** Seriam **autótrofos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0025",
+  "topico": "PEBIO-07",
+  "enunciado": "As diferenças de bico entre os tentilhões das ilhas Galápagos ilustram",
+  "alternativas": {
+   "A": "fixismo das espécies nas ilhas.",
+   "B": "clonagem natural.",
+   "C": "geração espontânea.",
+   "D": "convergência adaptativa.",
+   "E": "irradiação adaptativa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Um ancestral originou várias espécies em ambientes distintos.\n\n- **A:** Mostra **mudança**.\n- **B:** Haveria **igualdade**.\n- **C:** Trata da **origem** da vida.\n- **D:** Parte de ancestrais **distintos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0026",
+  "topico": "PEBIO-07",
+  "enunciado": "A teoria **sintética** da evolução uniu a seleção natural a",
+  "alternativas": {
+   "A": "genética.",
+   "B": "geração espontânea.",
+   "C": "classificação de Lineu, feita quando se acreditava no fixismo.",
+   "D": "astronomia.",
+   "E": "lei do uso e desuso."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Explica a origem e a herança da variação.\n\n- **B:** Foi **derrubada**.\n- **C:** Não é a **base**.\n- **D:** Não é a **base**.\n- **E:** Ela foi **rejeitada**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0027",
+  "topico": "PEBIO-07",
+  "enunciado": "No Hardy-Weinberg, uma população está em equilíbrio quando",
+  "alternativas": {
+   "A": "a população é pequena e isolada do restante da espécie.",
+   "B": "todos os indivíduos são iguais.",
+   "C": "a seleção natural é muito forte.",
+   "D": "só há cruzamento entre parentes.",
+   "E": "as frequências dos genes não mudam entre gerações."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sem mutação, migração, seleção nem deriva.\n\n- **A:** Deve ser **grande**.\n- **B:** **Há** variação.\n- **C:** Isso **altera** as frequências.\n- **D:** O cruzamento deve ser ao **acaso**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0028",
+  "topico": "PEBIO-07",
+  "enunciado": "A **seleção sexual** explica a cauda colorida do pavão macho porque ela",
+  "alternativas": {
+   "A": "surgiu porque o macho quis ser bonito.",
+   "B": "aumenta a chance de acasalar.",
+   "C": "protege do frio nas noites da floresta.",
+   "D": "ajuda a voar mais rápido.",
+   "E": "é usada para caçar."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Mesmo que facilite ser visto por predadores.\n\n- **A:** Evolução **não** tem intenção.\n- **C:** Não é a **explicação**.\n- **D:** Ela **atrapalha**.\n- **E:** Não tem esse **uso**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0029",
+  "topico": "PEBIO-07",
+  "enunciado": "As camadas mais **profundas** de rocha sedimentar têm, em geral, fósseis",
+  "alternativas": {
+   "A": "da mesma idade que os da superfície.",
+   "B": "de animais atuais.",
+   "C": "só de plantas.",
+   "D": "mais antigos.",
+   "E": "mais recentes."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** As camadas se depositam umas sobre as outras.\n\n- **A:** As idades **variam**.\n- **B:** Seriam **recentes**.\n- **C:** Há de **vários** grupos.\n- **E:** Estão mais **acima**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0030",
+  "topico": "PEBIO-07",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A evolução ocorre em populações, e não em um indivíduo isolado.\n\n( ) O mais apto é sempre o mais forte fisicamente.\n\n( ) A semelhança entre DNAs indica parentesco.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mais apto é quem deixa mais **descendentes** naquele ambiente.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0031",
+  "topico": "PEBIO-07",
+  "enunciado": "O isolamento reprodutivo entre cavalo e jumento é mostrado pelo fato de",
+  "alternativas": {
+   "A": "o filhote ser sempre idêntico ao cavalo.",
+   "B": "a mula gerar filhotes férteis com frequência.",
+   "C": "o burro ou a mula, em regra, ser estéril.",
+   "D": "eles não conseguirem cruzar.",
+   "E": "o burro ter pais da mesma espécie."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** São espécies diferentes.\n\n- **A:** É **híbrido**.\n- **B:** É **estéril**, em regra.\n- **D:** **Conseguem**.\n- **E:** São **diferentes**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0032",
+  "topico": "PEBIO-07",
+  "enunciado": "Em região com malária, o gene da anemia falciforme é mais frequente porque",
+  "alternativas": {
+   "A": "o clima quente altera as hemácias.",
+   "B": "quem tem duas cópias não adoece.",
+   "C": "a malária causa a mutação no gene.",
+   "D": "quem tem uma cópia do gene resiste mais à malária.",
+   "E": "a doença falciforme é contagiosa entre moradores da região."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Vantagem do heterozigoto.\n\n- **A:** Não é a **causa**.\n- **B:** **Adoece**.\n- **C:** O mosquito **não** muda genes.\n- **E:** É **hereditária**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0033",
+  "topico": "PEBIO-07",
+  "enunciado": "Bebês humanos muito leves ou muito pesados tinham maior mortalidade ao nascer. A seleção que favorece o peso **médio** é",
+  "alternativas": {
+   "A": "estabilizadora.",
+   "B": "sexual.",
+   "C": "disruptiva.",
+   "D": "direcional.",
+   "E": "artificial, feita por criadores de animais domésticos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reduz os extremos.\n\n- **B:** Depende da **escolha** do parceiro.\n- **C:** Favorece os **dois** extremos.\n- **D:** Favorece **um** extremo.\n- **E:** É **natural**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0034",
+  "topico": "PEBIO-07",
+  "enunciado": "Poucos indivíduos colonizam uma ilha e, por acaso, um gene raro se torna comum entre os descendentes. O fenômeno é",
+  "alternativas": {
+   "A": "a seleção direcional.",
+   "B": "o efeito fundador.",
+   "C": "a convergência entre espécies que vivem em ilhas distantes.",
+   "D": "a mutação dirigida pela ilha.",
+   "E": "o fluxo gênico."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Um caso de deriva genética.\n\n- **A:** Não houve **vantagem**.\n- **C:** Não é o **caso**.\n- **D:** Mutação é ao **acaso**.\n- **E:** Exigiria **migração** contínua.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0035",
+  "topico": "PEBIO-07",
+  "enunciado": "Um fóssil tem 25% do carbono-14 de um ser vivo. Com meia-vida de 5.730 anos, sua idade é de, aproximadamente,",
+  "alternativas": {
+   "A": "17.190 anos.",
+   "B": "5.730 anos.",
+   "C": "11.460 anos.",
+   "D": "1.432 anos.",
+   "E": "22.920 anos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Duas meias-vidas.\n\n- **A:** Restariam **12,5%**.\n- **B:** Restariam **50%**.\n- **D:** Calculou **25%** da meia-vida.\n- **E:** Usou **quatro** meias-vidas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0036",
+  "topico": "PEBIO-07",
+  "enunciado": "Em uma população em equilíbrio, 16% têm um fenótipo recessivo (aa). A frequência de heterozigotos é",
+  "alternativas": {
+   "A": "84%.",
+   "B": "40%.",
+   "C": "36%.",
+   "D": "24%.",
+   "E": "48%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(q = 0{,}4\\); \\(2 \\cdot 0{,}6 \\cdot 0{,}4\\).\n\n- **A:** É a do fenótipo **dominante**.\n- **B:** É a frequência do **gene** a.\n- **C:** É a de **AA**.\n- **D:** Esqueceu o fator **2**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0037",
+  "topico": "PEBIO-07",
+  "enunciado": "O DNA do ser humano é cerca de 98% a 99% igual ao do chimpanzé. A conclusão correta é que",
+  "alternativas": {
+   "A": "o ser humano veio do chimpanzé atual.",
+   "B": "a semelhança é coincidência, sem valor para a classificação.",
+   "C": "as duas espécies têm um ancestral comum recente.",
+   "D": "o chimpanzé se tornará humano.",
+   "E": "as duas espécies podem gerar filhos férteis."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Em termos evolutivos.\n\n- **A:** Ele é **primo**, não ancestral.\n- **B:** É **evidência** de parentesco.\n- **D:** Evolução **não** tem destino.\n- **E:** São espécies **distintas**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0038",
+  "topico": "PEBIO-07",
+  "enunciado": "Mariposas escuras tornaram-se comuns na Inglaterra industrial e, com a redução da poluição, voltaram a rarear. Isso mostra que",
+  "alternativas": {
+   "A": "as mariposas escolheram a cor.",
+   "B": "a fuligem tingiu os genes das mariposas.",
+   "C": "a cor não é hereditária.",
+   "D": "a evolução só anda em uma direção, da mais simples à mais complexa.",
+   "E": "a vantagem de uma característica depende do ambiente."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O predador vê melhor a que contrasta.\n\n- **A:** Não há **escolha**.\n- **B:** Os genes **já** variavam.\n- **C:** Ela **é**.\n- **D:** O exemplo mostra **reversão**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0039",
+  "topico": "PEBIO-07",
+  "enunciado": "Os ancestrais das baleias viviam em terra. Uma evidência anatômica é",
+  "alternativas": {
+   "A": "a presença de ossos reduzidos da pelve.",
+   "B": "a respiração por brânquias.",
+   "C": "a postura de ovos na areia.",
+   "D": "a nadadeira feita de escamas.",
+   "E": "o sangue frio, igual ao dos peixes do mesmo oceano."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Órgãos vestigiais.\n\n- **B:** Respira por **pulmões**.\n- **C:** É **vivípara**.\n- **D:** **Não** tem escamas.\n- **E:** É **endotérmica**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEBIO-07-0040",
+  "topico": "PEBIO-07",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A seleção artificial produziu as raças de cães.\n\nII. A mutação surge em resposta à necessidade do organismo.\n\nIII. A migração pode mudar as frequências de genes de uma população.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A mutação é **aleatória** em relação à necessidade.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
