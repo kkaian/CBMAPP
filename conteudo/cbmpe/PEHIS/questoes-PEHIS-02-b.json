@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEHIS-02-0013",
+  "topico": "PEHIS-02",
+  "enunciado": "O principal produto da economia colonial pernambucana foi",
+  "alternativas": {
+   "A": "a borracha.",
+   "B": "a soja.",
+   "C": "o ouro.",
+   "D": "o café.",
+   "E": "o açúcar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Base da Zona da Mata.\n\n- **A:** É da **Amazônia**.\n- **B:** É do século **XX**, no Centro-Oeste e no Sul.\n- **C:** É de **Minas Gerais**.\n- **D:** É do **Sudeste**, no século XIX.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0014",
+  "topico": "PEHIS-02",
+  "enunciado": "A região de Pernambuco em que se concentrou a cana foi",
+  "alternativas": {
+   "A": "a Chapada do Araripe.",
+   "B": "o Agreste.",
+   "C": "a Zona da Mata.",
+   "D": "o Sertão.",
+   "E": "a ilha de Fernando de Noronha."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Úmida e com solo de massapê.\n\n- **A:** É conhecida pelo **gesso**.\n- **B:** Teve gado, algodão e **alimentos**.\n- **D:** Ficou com o **gado**.\n- **E:** Foi **presídio**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0015",
+  "topico": "PEHIS-02",
+  "enunciado": "A moradia das pessoas escravizadas no engenho era",
+  "alternativas": {
+   "A": "a moenda.",
+   "B": "a senzala.",
+   "C": "a capela.",
+   "D": "a casa-grande.",
+   "E": "a casa de purgar."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Alojamento coletivo e precário.\n\n- **A:** **Esmagava** a cana.\n- **C:** Era o local **religioso**.\n- **D:** Era do **senhor**.\n- **E:** **Clareava** o açúcar.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0016",
+  "topico": "PEHIS-02",
+  "enunciado": "O dono das terras e do engenho era chamado de",
+  "alternativas": {
+   "A": "senhor de engenho.",
+   "B": "purgador.",
+   "C": "donatário.",
+   "D": "mascate.",
+   "E": "feitor."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Tinha poder econômico e político.\n\n- **B:** Trabalhava no **açúcar**.\n- **C:** Recebia a **capitania**.\n- **D:** Era o **comerciante**.\n- **E:** **Vigiava** o trabalho.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0017",
+  "topico": "PEHIS-02",
+  "enunciado": "A criação de gado, no período colonial, ocupou principalmente",
+  "alternativas": {
+   "A": "a Zona da Mata.",
+   "B": "a colina de Olinda.",
+   "C": "os manguezais do litoral.",
+   "D": "as ilhas do Recife.",
+   "E": "o Agreste e o Sertão."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Longe dos canaviais.\n\n- **A:** Era da **cana**.\n- **B:** Era a **sede**.\n- **C:** **Não** eram pastos.\n- **D:** Eram do **porto**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0018",
+  "topico": "PEHIS-02",
+  "enunciado": "A máquina que esmagava a cana para tirar o caldo era",
+  "alternativas": {
+   "A": "a forma de barro.",
+   "B": "a moenda.",
+   "C": "a caldeira.",
+   "D": "a roca.",
+   "E": "a prensa de algodão."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O caldo é a garapa.\n\n- **A:** Era da casa de **purgar**.\n- **C:** **Cozinhava** o caldo.\n- **D:** É de **fiar**.\n- **E:** É de outro **produto**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0019",
+  "topico": "PEHIS-02",
+  "enunciado": "O termo **plantation** não combina com",
+  "alternativas": {
+   "A": "a produção de alimentos variados para o mercado local.",
+   "B": "o trabalho escravizado.",
+   "C": "a grande propriedade.",
+   "D": "a venda do produto para a Europa em navios da Coroa.",
+   "E": "a monocultura."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Era monocultura para exportação.\n\n- **B:** **É** característica.\n- **C:** **É** característica.\n- **D:** **É** característica.\n- **E:** **É** característica.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0020",
+  "topico": "PEHIS-02",
+  "enunciado": "Além do clima e do solo, favoreceu o açúcar em Pernambuco",
+  "alternativas": {
+   "A": "a existência de ouro para comprar máquinas.",
+   "B": "a presença de fábricas inglesas.",
+   "C": "o porto protegido pelos arrecifes.",
+   "D": "a neve no inverno.",
+   "E": "a proibição do tráfico de africanos no século XVI."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** E a posição favorável em relação à Europa.\n\n- **A:** **Não** havia.\n- **B:** São do século **XVIII/XIX**.\n- **D:** **Não** há.\n- **E:** O tráfico **crescia**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0021",
+  "topico": "PEHIS-02",
+  "enunciado": "No engenho, o trabalhador livre especializado que cuidava do ponto do cozimento era",
+  "alternativas": {
+   "A": "o mestre de açúcar.",
+   "B": "o vaqueiro.",
+   "C": "o lavrador de algodão.",
+   "D": "o mascate.",
+   "E": "o capitão do mato."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Função técnica e bem paga.\n\n- **B:** Cuidava do **gado**.\n- **C:** É de outra **atividade**.\n- **D:** **Vendia** mercadorias.\n- **E:** **Perseguia** fugitivos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0022",
+  "topico": "PEHIS-02",
+  "enunciado": "A União Ibérica (1580 a 1640) afetou o açúcar pernambucano porque",
+  "alternativas": {
+   "A": "os ingleses compraram os engenhos.",
+   "B": "a Espanha libertou os escravizados da colônia para evitar a concorrência.",
+   "C": "os espanhóis levaram a cana para o Peru.",
+   "D": "o rei da Espanha proibiu o comércio com os holandeses.",
+   "E": "Portugal deixou de produzir açúcar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Eles financiavam e refinavam o produto.\n\n- **A:** **Não** ocorreu.\n- **B:** **Não** libertou.\n- **C:** **Não** é o efeito.\n- **E:** **Continuou**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0023",
+  "topico": "PEHIS-02",
+  "enunciado": "O algodão pernambucano cresceu no fim do século XVIII, sobretudo, por causa da",
+  "alternativas": {
+   "A": "demanda dos holandeses.",
+   "B": "criação do Instituto do Açúcar e do Álcool.",
+   "C": "vinda da corte para Olinda.",
+   "D": "proibição do açúcar.",
+   "E": "demanda das fábricas inglesas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Revolução Industrial.\n\n- **A:** Haviam sido **expulsos** em 1654.\n- **B:** É de **1933**.\n- **C:** Foi para o **Rio**, em 1808.\n- **D:** **Não** houve.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0024",
+  "topico": "PEHIS-02",
+  "enunciado": "Uma ordem régia de 1701 proibiu a criação de gado perto do litoral. O objetivo era",
+  "alternativas": {
+   "A": "entregar o gado aos holandeses.",
+   "B": "proteger as áreas de cana.",
+   "C": "libertar os vaqueiros escravizados do Sertão.",
+   "D": "ocupar o litoral com café.",
+   "E": "acabar com o consumo de carne."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O gado foi empurrado para o interior.\n\n- **A:** Já tinham **saído**.\n- **C:** **Não** era o objetivo.\n- **D:** **Não** é da época.\n- **E:** **Não** era o objetivo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0025",
+  "topico": "PEHIS-02",
+  "enunciado": "O engenho do século XVI diferia da **usina** do fim do século XIX porque a usina",
+  "alternativas": {
+   "A": "era movida só por bois.",
+   "B": "pertencia ao rei de Portugal.",
+   "C": "tinha máquinas a vapor e produção industrial.",
+   "D": "produzia só para o consumo da família do dono.",
+   "E": "não usava cana."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Concentrou terra e fabricação.\n\n- **A:** Isso é o **trapiche**.\n- **B:** Já era a **República** ou o fim do Império.\n- **D:** Produzia em **larga** escala.\n- **E:** **Usava**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0026",
+  "topico": "PEHIS-02",
+  "enunciado": "O Instituto do Açúcar e do Álcool foi criado em 1933, no governo de",
+  "alternativas": {
+   "A": "Dom Pedro II.",
+   "B": "Hermes da Fonseca.",
+   "C": "Juscelino Kubitschek.",
+   "D": "Campos Sales.",
+   "E": "Getúlio Vargas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Para controlar a produção.\n\n- **A:** Foi até **1889**.\n- **B:** É da política das **salvações**.\n- **C:** Criou a **SUDENE** (1959).\n- **D:** Governou de **1898 a 1902**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0027",
+  "topico": "PEHIS-02",
+  "enunciado": "A palavra \"boia-fria\" designa o trabalhador que",
+  "alternativas": {
+   "A": "é contratado por dia na lavoura e come a refeição levada de casa.",
+   "B": "era dono de pequena usina.",
+   "C": "pescava nos arrecifes.",
+   "D": "cuidava do gado no Sertão em troca de bezerros e uma parte do leite.",
+   "E": "vendia comida nas ruas do Recife colonial."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Efeito da expulsão dos moradores dos engenhos.\n\n- **B:** Era **empregado** temporário.\n- **C:** **Não** é o sentido.\n- **D:** É o **vaqueiro**.\n- **E:** Era o de **ganho**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0028",
+  "topico": "PEHIS-02",
+  "enunciado": "Hoje, o polo de **fruticultura irrigada** de Pernambuco está em",
+  "alternativas": {
+   "A": "Olinda.",
+   "B": "Araripina.",
+   "C": "Petrolina.",
+   "D": "Toritama.",
+   "E": "Ipojuca."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Vale do São Francisco.\n\n- **A:** É cidade **histórica**.\n- **B:** É do polo do **gesso**.\n- **D:** É do polo de **confecções**.\n- **E:** Tem o porto de **Suape**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0029",
+  "topico": "PEHIS-02",
+  "enunciado": "O açúcar **mascavo**, em comparação com o branco, era",
+  "alternativas": {
+   "A": "mais claro e mais caro.",
+   "B": "feito de beterraba.",
+   "C": "proibido para a exportação pela Coroa portuguesa.",
+   "D": "mais escuro e mais barato.",
+   "E": "produzido só nas Antilhas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O branco passava melhor pela purga.\n\n- **A:** É o **branco**.\n- **B:** Era de **cana**.\n- **C:** **Não** era.\n- **E:** Era feito **aqui** também.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0030",
+  "topico": "PEHIS-02",
+  "enunciado": "Relacione os termos às definições e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Trapiche\n\n2. Casa das caldeiras\n\n3. Lavrador de cana\n\n( ) Local em que se cozinhava o caldo.\n\n( ) Agricultor que moía sua cana no engenho de outro.\n\n( ) Engenho movido por animais.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "3 – 2 – 1.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O engenho **real** era movido a água.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0031",
+  "topico": "PEHIS-02",
+  "enunciado": "O fornecimento de alimentos era difícil na Zona da Mata colonial porque",
+  "alternativas": {
+   "A": "os alimentos eram todos exportados para a Holanda.",
+   "B": "quase toda a terra era usada para a cana.",
+   "C": "o solo era pobre.",
+   "D": "não chovia.",
+   "E": "o rei proibia plantar mandioca."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os preços da comida subiam.\n\n- **A:** O exportado era o **açúcar**.\n- **C:** O massapê é **fértil**.\n- **D:** A região é **úmida**.\n- **E:** Chegou a **obrigar** seu plantio.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0032",
+  "topico": "PEHIS-02",
+  "enunciado": "Um texto descreve \"terra concentrada, renda desigual e mata derrubada\" na Zona da Mata atual. A origem mais direta desse quadro é",
+  "alternativas": {
+   "A": "a pecuária do Sertão.",
+   "B": "a extração do ouro.",
+   "C": "a política das salvações de 1911.",
+   "D": "a plantation açucareira.",
+   "E": "a fruticultura de Petrolina."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Latifúndio e monocultura.\n\n- **A:** Ocupou outra **região**.\n- **B:** Foi em **Minas**.\n- **C:** É tema **político**.\n- **E:** É **recente** e no Sertão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0033",
+  "topico": "PEHIS-02",
+  "enunciado": "Após 1654, o preço do açúcar caiu, e os senhores ficaram endividados. Os credores eram, em geral,",
+  "alternativas": {
+   "A": "padres de Olinda.",
+   "B": "indígenas tabajaras.",
+   "C": "cafeicultores de São Paulo com lucros da exportação.",
+   "D": "lavradores de cana.",
+   "E": "comerciantes portugueses do Recife."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Raiz da Guerra dos Mascates.\n\n- **A:** **Não** eram os principais credores.\n- **B:** **Não** emprestavam.\n- **C:** **Não** é da época.\n- **D:** Eram **dependentes** dos senhores.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0034",
+  "topico": "PEHIS-02",
+  "enunciado": "A substituição do indígena pelo africano nos engenhos já foi explicada por supostas \"aptidões\" de cada povo. Os historiadores atuais rejeitam essa explicação porque",
+  "alternativas": {
+   "A": "o tráfico dava prejuízo aos comerciantes da época.",
+   "B": "os africanos vieram por vontade própria.",
+   "C": "é preconceituosa e ignora os lucros do tráfico.",
+   "D": "não havia africanos em Pernambuco.",
+   "E": "os indígenas nunca foram escravizados."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Os dois povos resistiram à escravidão.\n\n- **A:** Dava muito **lucro**.\n- **B:** Vieram **à força**.\n- **D:** **Havia** muitos.\n- **E:** **Foram**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0035",
+  "topico": "PEHIS-02",
+  "enunciado": "A passagem do engenho para a usina mudou as relações sociais. Muitos antigos senhores tornaram-se",
+  "alternativas": {
+   "A": "donatários.",
+   "B": "fornecedores de cana para os usineiros.",
+   "C": "mascates no Recife.",
+   "D": "chefes dos quilombos da Zona da Mata.",
+   "E": "operários das minas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Perderam o controle da fabricação.\n\n- **A:** É do século **XVI**.\n- **C:** É do século **XVIII**.\n- **D:** **Não** é o caso.\n- **E:** **Não** é o caso.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0036",
+  "topico": "PEHIS-02",
+  "enunciado": "Coloque em ordem: 1) crise pela concorrência das Antilhas; 2) criação das usinas; 3) primeiros engenhos; 4) financiamento holandês. A sequência correta é",
+  "alternativas": {
+   "A": "3, 4, 1, 2.",
+   "B": "4, 3, 2, 1.",
+   "C": "1, 3, 4, 2.",
+   "D": "2, 3, 4, 1.",
+   "E": "3, 1, 4, 2."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Séculos XVI, XVI/XVII, XVII e XIX.\n\n- **B:** Os **engenhos** vêm primeiro.\n- **C:** A **crise** vem depois.\n- **D:** As **usinas** vêm por último.\n- **E:** O **financiamento** vem antes da crise.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0037",
+  "topico": "PEHIS-02",
+  "enunciado": "As Ligas Camponesas, nos anos 1950, têm relação com a economia açucareira porque",
+  "alternativas": {
+   "A": "os trabalhadores eram expulsos da terra e perdiam direitos.",
+   "B": "defendiam os usineiros contra o governo.",
+   "C": "queriam a volta da escravidão.",
+   "D": "defendiam a exportação de algodão.",
+   "E": "foram criadas pelos senhores de engenho no período colonial."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Começaram no Engenho Galileia.\n\n- **B:** Defendiam os **camponeses**.\n- **C:** Queriam **reforma agrária**.\n- **D:** **Não** é o tema.\n- **E:** São do século **XX**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0038",
+  "topico": "PEHIS-02",
+  "enunciado": "O gado teve papel complementar ao açúcar. Ele fornecia",
+  "alternativas": {
+   "A": "açúcar mascavo para exportação.",
+   "B": "carne, couro e força para os engenhos.",
+   "C": "mão de obra especializada.",
+   "D": "capital holandês.",
+   "E": "a matéria-prima das fábricas inglesas de tecido."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** E permitiu ocupar o interior.\n\n- **A:** É da **cana**.\n- **C:** **Não** se aplica.\n- **D:** **Não** se aplica.\n- **E:** É o **algodão**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0039",
+  "topico": "PEHIS-02",
+  "enunciado": "Assinale a alternativa que traz uma obra e um autor ligados à decadência dos engenhos e ao mundo do açúcar.",
+  "alternativas": {
+   "A": "O Abolicionismo – Celso Furtado.",
+   "B": "Os Sertões – Ariano Suassuna, sobre os engenhos da Mata Norte.",
+   "C": "Morte e Vida Severina – Gilberto Freyre.",
+   "D": "Fogo Morto – José Lins do Rego.",
+   "E": "Casa-Grande & Senzala – Paulo Freire."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Romance do ciclo da cana-de-açúcar.\n\n- **A:** É de **Joaquim Nabuco**.\n- **B:** É de **Euclides da Cunha**, sobre Canudos.\n- **C:** É de **João Cabral de Melo Neto**.\n- **E:** É de **Gilberto Freyre**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0040",
+  "topico": "PEHIS-02",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O açúcar deixou de ser produzido em Pernambuco após a saída dos holandeses.\n\nII. A mandioca era a base da alimentação na colônia.\n\nIII. O tabaco e a aguardente eram usados como troca no tráfico de escravizados.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O açúcar perdeu força, mas **continuou** a ser a base da economia.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

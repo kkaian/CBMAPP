@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEHIS-04-0013",
+  "topico": "PEHIS-04",
+  "enunciado": "Os holandeses invadiram Pernambuco em",
+  "alternativas": {
+   "A": "1817",
+   "B": "1534",
+   "C": "1624",
+   "D": "1654",
+   "E": "1630"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Tomaram Olinda e o Recife.\n\n- **A:** É a **Revolução** Pernambucana.\n- **B:** É a **doação** da capitania.\n- **C:** É a invasão de **Salvador**.\n- **D:** É a **expulsão**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0014",
+  "topico": "PEHIS-04",
+  "enunciado": "O interesse dos holandeses em Pernambuco era, sobretudo,",
+  "alternativas": {
+   "A": "a borracha.",
+   "B": "o açúcar.",
+   "C": "o ouro.",
+   "D": "o gado do Sertão.",
+   "E": "o café."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A região era a maior produtora.\n\n- **A:** **Não** é da época.\n- **C:** **Não** havia aqui.\n- **D:** **Não** era o alvo.\n- **E:** **Não** é da época.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0015",
+  "topico": "PEHIS-04",
+  "enunciado": "A empresa responsável pela invasão foi a Companhia das Índias",
+  "alternativas": {
+   "A": "Ocidentais.",
+   "B": "Portuguesas.",
+   "C": "Espanholas.",
+   "D": "Orientais.",
+   "E": "Marítimas do Sul."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Atuava na América e na África.\n\n- **B:** Era **holandesa**.\n- **C:** Era **holandesa**.\n- **D:** Atuava na **Ásia**.\n- **E:** **Não** é o nome.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0016",
+  "topico": "PEHIS-04",
+  "enunciado": "O pintor holandês conhecido pelas **paisagens** de Pernambuco é",
+  "alternativas": {
+   "A": "Albert Eckhout.",
+   "B": "Cícero Dias.",
+   "C": "Georg Marcgraf.",
+   "D": "Frans Post.",
+   "E": "Willem Piso."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Veio com Nassau.\n\n- **A:** Pintou **pessoas**, frutas e animais.\n- **B:** É do século **XX**.\n- **C:** Era **naturalista**.\n- **E:** Era **médico**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0017",
+  "topico": "PEHIS-04",
+  "enunciado": "O líder das tropas **negras** na luta contra os holandeses foi",
+  "alternativas": {
+   "A": "Zumbi.",
+   "B": "Malunguinho.",
+   "C": "Filipe Camarão.",
+   "D": "Calabar.",
+   "E": "Henrique Dias."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Herói da Insurreição.\n\n- **A:** Liderou **Palmares**.\n- **B:** É do quilombo do **Catucá**.\n- **C:** Liderou os **indígenas**.\n- **D:** Passou ao lado **holandês**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0018",
+  "topico": "PEHIS-04",
+  "enunciado": "As batalhas dos **Guararapes** ocorreram em",
+  "alternativas": {
+   "A": "1710 e 1711.",
+   "B": "1817 e 1824.",
+   "C": "1648 e 1649.",
+   "D": "1630 e 1631.",
+   "E": "1848 e 1849."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Vitórias luso-brasileiras.\n\n- **A:** São da Guerra dos **Mascates**.\n- **B:** São revoltas contra a **Coroa** e o imperador.\n- **D:** São da **invasão** e do incêndio.\n- **E:** São da **Praieira**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0019",
+  "topico": "PEHIS-04",
+  "enunciado": "O **Arraial do Bom Jesus** foi",
+  "alternativas": {
+   "A": "o local da rendição holandesa.",
+   "B": "o centro da resistência luso-brasileira.",
+   "C": "a sede das Ligas Camponesas em 1955.",
+   "D": "o palácio de Nassau.",
+   "E": "o quilombo principal de Palmares."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Organizado por Matias de Albuquerque.\n\n- **A:** Foi a **Campina do Taborda**.\n- **C:** Foi o Engenho **Galileia**.\n- **D:** Era **Friburgo**.\n- **E:** Era o **Macaco**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0020",
+  "topico": "PEHIS-04",
+  "enunciado": "A **Câmara dos Escabinos**, criada no governo de Nassau, era",
+  "alternativas": {
+   "A": "órgão de administração com participação de moradores.",
+   "B": "depósito de açúcar da Companhia no porto do Recife.",
+   "C": "tribunal religioso católico.",
+   "D": "escola de pintura.",
+   "E": "tropa indígena."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Parte da política de aproximação.\n\n- **B:** **Não** era.\n- **C:** **Não** era.\n- **D:** **Não** era.\n- **E:** **Não** era.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0021",
+  "topico": "PEHIS-04",
+  "enunciado": "Nassau ganhou o apoio de muitos senhores de engenho porque",
+  "alternativas": {
+   "A": "distribuiu terras aos pobres.",
+   "B": "libertou os escravizados.",
+   "C": "converteu-se ao catolicismo e fechou as igrejas reformadas.",
+   "D": "proibiu o açúcar.",
+   "E": "emprestou dinheiro para recuperar a produção."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A dívida foi cobrada depois da saída dele.\n\n- **A:** **Não** é a política.\n- **B:** **Ampliou** o tráfico.\n- **C:** **Não** ocorreu.\n- **D:** Queria **aumentar** a produção.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0022",
+  "topico": "PEHIS-04",
+  "enunciado": "O episódio do **Boi Voador** está ligado",
+  "alternativas": {
+   "A": "à fuga de Calabar.",
+   "B": "à chegada do primeiro gado ao Sertão pernambucano.",
+   "C": "à rendição dos holandeses.",
+   "D": "à inauguração de uma ponte no Recife.",
+   "E": "à festa do Bumba meu boi."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Nassau cobrou pedágio dos curiosos.\n\n- **A:** **Não** é a relação.\n- **B:** **Não** é a relação.\n- **C:** É de **1654**.\n- **E:** É outra **tradição**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0023",
+  "topico": "PEHIS-04",
+  "enunciado": "A **Restauração** portuguesa, em 1640, significou",
+  "alternativas": {
+   "A": "a libertação dos escravizados que lutaram nos Guararapes.",
+   "B": "a volta de Nassau.",
+   "C": "o fim da União Ibérica.",
+   "D": "a expulsão dos holandeses.",
+   "E": "a reconstrução de Olinda."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Portugal voltou a ter rei próprio.\n\n- **A:** **Não** é o sentido.\n- **B:** Ele saiu em **1644**.\n- **D:** É de **1654**.\n- **E:** É **posterior**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0024",
+  "topico": "PEHIS-04",
+  "enunciado": "Um grupo que deixou o Recife após 1654 e foi para a futura Nova York era formado por",
+  "alternativas": {
+   "A": "judeus.",
+   "B": "soldados de Henrique Dias.",
+   "C": "mascates portugueses.",
+   "D": "jesuítas.",
+   "E": "tabajaras."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Viviam com tolerância no período holandês.\n\n- **B:** Lutaram contra os **holandeses**.\n- **C:** **Ficaram** no Recife.\n- **D:** **Não** é o caso.\n- **E:** **Não** é o caso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0025",
+  "topico": "PEHIS-04",
+  "enunciado": "O **Tratado da Haia** (1661) estabeleceu que",
+  "alternativas": {
+   "A": "a Espanha governaria Pernambuco.",
+   "B": "Portugal pagaria indenização à Holanda.",
+   "C": "a Holanda ficaria com Alagoas.",
+   "D": "os holandeses voltariam ao Recife depois de dez anos.",
+   "E": "os senhores de engenho perderiam as terras."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Em troca do reconhecimento da posse do Nordeste.\n\n- **A:** A União Ibérica já tinha **acabado**.\n- **C:** **Não** ficou.\n- **D:** **Não** voltaram.\n- **E:** **Não** é o conteúdo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0026",
+  "topico": "PEHIS-04",
+  "enunciado": "Calabar é uma figura polêmica porque",
+  "alternativas": {
+   "A": "incendiou o Recife.",
+   "B": "vendeu a capitania aos franceses.",
+   "C": "traiu a Confederação do Equador.",
+   "D": "passou a apoiar os holandeses.",
+   "E": "liderou o quilombo dos Palmares."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Conhecia bem a região; foi executado em 1635.\n\n- **A:** **Não** incendiou.\n- **B:** **Não** vendeu.\n- **C:** É de **1824**.\n- **E:** Foi **Zumbi**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0027",
+  "topico": "PEHIS-04",
+  "enunciado": "A saída de Nassau, em 1644, ocorreu porque",
+  "alternativas": {
+   "A": "foi preso pelos portugueses.",
+   "B": "foi morto por Filipe Camarão.",
+   "C": "aderiu à Insurreição Pernambucana.",
+   "D": "foi derrotado na Batalha dos Guararapes e perdeu o apoio dos soldados.",
+   "E": "ele discordava da Companhia, que queria cortar gastos e cobrar dívidas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Voltou à Europa.\n\n- **A:** **Não** foi.\n- **B:** **Não** foi.\n- **C:** **Não** aderiu.\n- **D:** Elas são de **1648 e 1649**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0028",
+  "topico": "PEHIS-04",
+  "enunciado": "A primeira grande vitória luso-brasileira da Insurreição, em 3 de agosto de 1645, foi no",
+  "alternativas": {
+   "A": "Forte das Cinco Pontas.",
+   "B": "Engenho Galileia.",
+   "C": "Monte das Tabocas.",
+   "D": "Morro da Conceição.",
+   "E": "Arraial do Bom Jesus."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Em Vitória de Santo Antão.\n\n- **A:** Lembra **Frei Caneca**.\n- **B:** É das **Ligas**.\n- **D:** É local de **festa** religiosa.\n- **E:** Caiu em **1635**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0029",
+  "topico": "PEHIS-04",
+  "enunciado": "Willem Piso e Georg Marcgraf ficaram conhecidos por seus estudos sobre",
+  "alternativas": {
+   "A": "construção de engenhos centrais.",
+   "B": "medicina e natureza do Brasil.",
+   "C": "direito e política.",
+   "D": "alfabetização de adultos.",
+   "E": "pintura religiosa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Parte da missão científica de Nassau.\n\n- **A:** São do século **XIX**.\n- **C:** **Não** é a área.\n- **D:** É de **Paulo Freire**.\n- **E:** **Não** é a área.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0030",
+  "topico": "PEHIS-04",
+  "enunciado": "Relacione os líderes às identificações e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. João Fernandes Vieira\n\n2. Filipe Camarão\n\n3. Matias de Albuquerque\n\n( ) Líder indígena potiguara.\n\n( ) Senhor de engenho, líder da Insurreição.\n\n( ) Organizador da resistência inicial.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "3 – 2 – 1.",
+   "C": "1 – 3 – 2.",
+   "D": "2 – 1 – 3.",
+   "E": "2 – 3 – 1."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **André Vidal de Negreiros**, militar da Paraíba, também liderou a Insurreição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0031",
+  "topico": "PEHIS-04",
+  "enunciado": "A religião oficial dos governantes holandeses em Pernambuco era",
+  "alternativas": {
+   "A": "a protestante reformada.",
+   "B": "a judaica.",
+   "C": "a jurema.",
+   "D": "a islâmica.",
+   "E": "a católica."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Houve tolerância a católicos e judeus.\n\n- **B:** Era **tolerada**.\n- **C:** É de raiz **indígena**.\n- **D:** **Não** era.\n- **E:** Era a dos **portugueses**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0032",
+  "topico": "PEHIS-04",
+  "enunciado": "O período de Nassau é, às vezes, chamado de \"idade de ouro\". Uma crítica bem fundamentada a essa visão lembra que",
+  "alternativas": {
+   "A": "ele devolveu os engenhos aos indígenas caetés.",
+   "B": "ele destruiu a cidade do Recife.",
+   "C": "ele proibiu todas as religiões.",
+   "D": "ele não trouxe artistas nem cientistas.",
+   "E": "ele ampliou o tráfico de africanos escravizados."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Tomada de São Jorge da Mina e de Luanda.\n\n- **A:** **Não** devolveu.\n- **B:** Ele a **urbanizou**.\n- **C:** Houve **tolerância**.\n- **D:** **Trouxe**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0033",
+  "topico": "PEHIS-04",
+  "enunciado": "Coloque em ordem: 1) chegada de Nassau; 2) segunda Batalha dos Guararapes; 3) queda do Arraial do Bom Jesus; 4) rendição holandesa. A sequência é",
+  "alternativas": {
+   "A": "3, 1, 2, 4.",
+   "B": "3, 2, 1, 4.",
+   "C": "1, 3, 2, 4.",
+   "D": "1, 2, 3, 4.",
+   "E": "3, 1, 4, 2."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 1635, 1637, 1649 e 1654.\n\n- **B:** **Nassau** chegou antes dos Guararapes.\n- **C:** O **Arraial** caiu antes da chegada.\n- **D:** O **Arraial** é o primeiro.\n- **E:** A **rendição** é a última.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0034",
+  "topico": "PEHIS-04",
+  "enunciado": "A Insurreição Pernambucana costuma ser vista como origem do sentimento **nativista** porque",
+  "alternativas": {
+   "A": "defendia a república, como em 1817.",
+   "B": "aboliu a escravidão em Pernambuco.",
+   "C": "foi organizada pelos comerciantes holandeses que desejavam deixar a Companhia.",
+   "D": "os moradores se uniram e lutaram sem apoio aberto da Coroa no início.",
+   "E": "proclamou a independência do Brasil."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"À custa do nosso sangue, vidas e fazendas.\"\n\n- **A:** **Não** era republicana.\n- **B:** **Não** aboliu.\n- **C:** Foi **contra** eles.\n- **E:** É de **1822**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0035",
+  "topico": "PEHIS-04",
+  "enunciado": "A União Ibérica e a invasão holandesa estão ligadas porque",
+  "alternativas": {
+   "A": "a França proibiu os holandeses de navegar.",
+   "B": "a Espanha, inimiga da Holanda, passou a controlar o comércio do açúcar.",
+   "C": "Portugal convidou a Holanda a governar.",
+   "D": "a União acabou com os engenhos, e a Holanda os reconstruiu com dinheiro da França.",
+   "E": "a Holanda fazia parte da União."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os holandeses perderam o acesso.\n\n- **A:** **Não** é a causa.\n- **C:** **Não** convidou.\n- **D:** **Não** acabou.\n- **E:** Lutava **contra** a Espanha.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0036",
+  "topico": "PEHIS-04",
+  "enunciado": "Um texto afirma: \"expulsos, eles levaram a técnica e se tornaram concorrentes\". O trecho trata",
+  "alternativas": {
+   "A": "dos mascates e do comércio do Recife.",
+   "B": "dos espanhóis e da prata do Peru.",
+   "C": "dos holandeses e do açúcar das Antilhas.",
+   "D": "dos ingleses e do algodão.",
+   "E": "dos franceses e do pau-brasil."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Causa da crise do fim do século XVII.\n\n- **A:** **Ficaram** aqui.\n- **B:** **Não** é o caso.\n- **D:** É do século **XVIII**.\n- **E:** É do século **XVI**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0037",
+  "topico": "PEHIS-04",
+  "enunciado": "A \"Insurreição Pernambucana\" e a \"Revolução Pernambucana\" diferem, respectivamente, quanto ao adversário:",
+  "alternativas": {
+   "A": "Dom Pedro I e Dom Pedro II.",
+   "B": "Holanda e Coroa portuguesa.",
+   "C": "França e Espanha.",
+   "D": "mascates e senhores de engenho.",
+   "E": "Coroa portuguesa e Holanda."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 1645 a 1654 e 1817.\n\n- **A:** São de **1824** e 1848.\n- **C:** **Não** são os adversários.\n- **D:** É a guerra de **1710**.\n- **E:** Está **trocado**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0038",
+  "topico": "PEHIS-04",
+  "enunciado": "O Exército Brasileiro considera a primeira Batalha dos Guararapes um símbolo de sua origem. A justificativa mais citada é que nela",
+  "alternativas": {
+   "A": "brancos, negros e indígenas lutaram juntos.",
+   "B": "Dom Pedro I comandou as tropas.",
+   "C": "foi usada a primeira arma de fogo no Brasil.",
+   "D": "participaram só soldados vindos de Portugal.",
+   "E": "a Holanda reconheceu a independência do Brasil."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Vieira, Henrique Dias e Camarão.\n\n- **B:** Ele é do século **XIX**.\n- **C:** **Não** é a razão.\n- **D:** Foi **mista** e local.\n- **E:** É tema **posterior**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0039",
+  "topico": "PEHIS-04",
+  "enunciado": "A queda do governo de Nassau precipitou a revolta dos senhores de engenho porque a Companhia passou a",
+  "alternativas": {
+   "A": "perdoar as dívidas.",
+   "B": "proibir o culto católico em toda a Europa.",
+   "C": "libertar os escravizados dos engenhos.",
+   "D": "cobrar as dívidas com rigor.",
+   "E": "transferir a capital para Salvador."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Em período de más colheitas e preço baixo.\n\n- **A:** Fez o **contrário**.\n- **B:** **Não** é a causa.\n- **C:** **Não** libertou.\n- **E:** **Não** transferiu.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0040",
+  "topico": "PEHIS-04",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Antes de Pernambuco, os holandeses tentaram ocupar Salvador.\n\nII. A rendição holandesa ocorreu em 1654, na Campina do Taborda.\n\nIII. Nassau comandou os holandeses na primeira Batalha dos Guararapes.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Nassau saiu em **1644**; a batalha é de 1648.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

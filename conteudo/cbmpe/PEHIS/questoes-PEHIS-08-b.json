@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEHIS-08-0013",
+  "topico": "PEHIS-08",
+  "enunciado": "A lei que extinguiu a escravidão no Brasil, em 1888, foi a Lei",
+  "alternativas": {
+   "A": "Áurea.",
+   "B": "Eusébio de Queirós.",
+   "C": "Feijó.",
+   "D": "do Ventre Livre.",
+   "E": "dos Sexagenários."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Assinada em 13 de maio.\n\n- **B:** Acabou com o **tráfico** (1850).\n- **C:** É de **1831**.\n- **D:** É de **1871**.\n- **E:** É de **1885**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0014",
+  "topico": "PEHIS-08",
+  "enunciado": "Os africanos escravizados chegavam a Pernambuco",
+  "alternativas": {
+   "A": "com contrato de trabalho.",
+   "B": "em caravanas organizadas pelos indígenas.",
+   "C": "como imigrantes livres.",
+   "D": "por terra, vindos da Bahia.",
+   "E": "em navios negreiros."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Viagem com muitas mortes.\n\n- **A:** **Não** havia contrato.\n- **B:** **Não** é o caso.\n- **C:** Vinham **à força**.\n- **D:** Vinham pelo **mar**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0015",
+  "topico": "PEHIS-08",
+  "enunciado": "O autor de O Abolicionismo, nascido no Recife, é",
+  "alternativas": {
+   "A": "Paulo Freire.",
+   "B": "Joaquim Nabuco.",
+   "C": "Castro Alves.",
+   "D": "Gilberto Freyre.",
+   "E": "Frei Caneca."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Deputado e líder abolicionista.\n\n- **A:** Foi **educador**.\n- **C:** Poeta **baiano**.\n- **D:** Escreveu ***Casa-Grande & Senzala***.\n- **E:** É de **1824**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0016",
+  "topico": "PEHIS-08",
+  "enunciado": "O Dia da Consciência Negra, 20 de novembro, lembra a morte de",
+  "alternativas": {
+   "A": "José Mariano.",
+   "B": "Henrique Dias.",
+   "C": "Dona Santa.",
+   "D": "Zumbi dos Palmares.",
+   "E": "Malunguinho."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Em 1695.\n\n- **A:** **Não** é a data.\n- **B:** **Não** é a data.\n- **C:** **Não** é a data.\n- **E:** **Não** é a data.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0017",
+  "topico": "PEHIS-08",
+  "enunciado": "Em Pernambuco, o candomblé é conhecido como",
+  "alternativas": {
+   "A": "reisado.",
+   "B": "Xangô.",
+   "C": "pastoril.",
+   "D": "frevo.",
+   "E": "mamulengo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Também é o nome de um orixá.\n\n- **A:** É **auto** natalino.\n- **C:** É **auto** natalino.\n- **D:** É **ritmo** e dança.\n- **E:** É **teatro** de bonecos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0018",
+  "topico": "PEHIS-08",
+  "enunciado": "A **alforria** era",
+  "alternativas": {
+   "A": "um castigo.",
+   "B": "o nome dado aos navios do tráfico.",
+   "C": "uma dança.",
+   "D": "um imposto.",
+   "E": "a libertação de uma pessoa escravizada."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Podia ser comprada ou concedida.\n\n- **A:** É **liberdade**.\n- **B:** São **negreiros**.\n- **C:** É **liberdade**.\n- **D:** É **liberdade**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0019",
+  "topico": "PEHIS-08",
+  "enunciado": "Os chamados \"escravizados de ganho\" no Recife",
+  "alternativas": {
+   "A": "eram livres e assalariados.",
+   "B": "trabalhavam só nas caldeiras.",
+   "C": "vendiam e prestavam serviços, entregando parte ao senhor.",
+   "D": "viviam somente em quilombos.",
+   "E": "comandavam os engenhos da Zona da Mata Norte em nome do senhor."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Alguns juntavam para comprar a alforria.\n\n- **A:** Eram **escravizados**.\n- **B:** É trabalho de **engenho**.\n- **D:** Viviam na **cidade**.\n- **E:** **Não** comandavam.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0020",
+  "topico": "PEHIS-08",
+  "enunciado": "A lei de 1831 ficou conhecida como \"para inglês ver\" porque",
+  "alternativas": {
+   "A": "proibia o tráfico, mas quase não era cumprida.",
+   "B": "foi escrita em inglês.",
+   "C": "autorizava ingleses a comprar engenhos de açúcar.",
+   "D": "acabou com a escravidão na prática.",
+   "E": "libertava só ingleses."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Foi feita sob pressão da Inglaterra.\n\n- **B:** **Não** é o sentido.\n- **C:** **Não** é o conteúdo.\n- **D:** Ela **continuou**.\n- **E:** **Não** é o sentido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0021",
+  "topico": "PEHIS-08",
+  "enunciado": "O **Clube do Cupim**, criado em 1884, atuava",
+  "alternativas": {
+   "A": "organizando o carnaval.",
+   "B": "combatendo pragas nos canaviais da Mata Sul.",
+   "C": "ajudando pessoas escravizadas a fugir.",
+   "D": "vendendo açúcar.",
+   "E": "defendendo os senhores de engenho."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sobretudo para o Ceará.\n\n- **A:** **Não** é a função.\n- **B:** O nome era um **disfarce**.\n- **D:** Era **abolicionista**.\n- **E:** Era **contra** a escravidão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0022",
+  "topico": "PEHIS-08",
+  "enunciado": "A associação abolicionista formada só por mulheres, no Recife, foi a",
+  "alternativas": {
+   "A": "Ave Libertas.",
+   "B": "Liga Social contra o Mocambo.",
+   "C": "Frente Negra Pernambucana.",
+   "D": "Irmandade do Rosário dos Homens Pretos.",
+   "E": "Frente do Recife."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Fundada em 1884.\n\n- **B:** É de **1939**.\n- **C:** É dos anos **1930**.\n- **D:** É **religiosa** e mista.\n- **E:** É dos anos **1960**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0023",
+  "topico": "PEHIS-08",
+  "enunciado": "As irmandades de Nossa Senhora do Rosário dos Homens Pretos faziam, além de festas,",
+  "alternativas": {
+   "A": "treinamento de capitães do mato.",
+   "B": "cobrança de impostos para a Coroa.",
+   "C": "tráfico de escravizados.",
+   "D": "ajuda mútua e enterros dignos.",
+   "E": "alfabetização pelo método de Paulo Freire."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Também a compra de alforrias.\n\n- **A:** **Não** faziam.\n- **B:** **Não** faziam.\n- **C:** **Não** faziam.\n- **E:** É do século **XX**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0024",
+  "topico": "PEHIS-08",
+  "enunciado": "O terreiro mais antigo de Pernambuco, no bairro de Água Fria, é o",
+  "alternativas": {
+   "A": "Terreiro de Xambá.",
+   "B": "Sítio de Pai Adão.",
+   "C": "Sítio da Trindade.",
+   "D": "Sítio dos Marcos.",
+   "E": "Pátio do Terço."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ilê Obá Ogunté, dedicado a Iemanjá.\n\n- **A:** Fica em **Olinda**.\n- **C:** Foi sede do **MCP**.\n- **D:** É da chegada de **Duarte Coelho**.\n- **E:** É local da Noite dos **Tambores**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0025",
+  "topico": "PEHIS-08",
+  "enunciado": "O **Quilombo do Portão do Gelo**, da Nação Xambá, em Olinda, é conhecido como",
+  "alternativas": {
+   "A": "comunidade de Conceição das Crioulas.",
+   "B": "quilombo rural do Agreste.",
+   "C": "quilombo do Catucá.",
+   "D": "mocambo do Macaco.",
+   "E": "quilombo urbano."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Reconhecimento da comunidade do terreiro.\n\n- **A:** Fica em **Salgueiro**.\n- **B:** É **Castainho**, em Garanhuns.\n- **C:** É do século **XIX**.\n- **D:** É de **Palmares**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0026",
+  "topico": "PEHIS-08",
+  "enunciado": "A comunidade de **Conceição das Crioulas**, em Salgueiro, tem origem ligada",
+  "alternativas": {
+   "A": "a mulheres negras que cultivavam e fiavam algodão.",
+   "B": "a padres de Olinda.",
+   "C": "a vaqueiros portugueses.",
+   "D": "a soldados holandeses.",
+   "E": "a pescadores do litoral norte do Estado que fugiam dos holandeses."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Tradição de liderança feminina.\n\n- **B:** **Não** é a origem.\n- **C:** **Não** é a origem.\n- **D:** **Não** é a origem.\n- **E:** Fica no **Sertão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0027",
+  "topico": "PEHIS-08",
+  "enunciado": "A **Jurema Sagrada** tem raiz principalmente",
+  "alternativas": {
+   "A": "holandesa.",
+   "B": "iorubá, vinda da África Ocidental.",
+   "C": "judaica.",
+   "D": "indígena.",
+   "E": "árabe."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Com elementos africanos e católicos.\n\n- **A:** **Não** é.\n- **B:** É o **Xangô** nagô.\n- **C:** **Não** é.\n- **E:** **Não** é.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0028",
+  "topico": "PEHIS-08",
+  "enunciado": "O 1º Congresso Afro-Brasileiro, de 1934, foi organizado no Recife por",
+  "alternativas": {
+   "A": "Miguel Arraes, então prefeito do Recife.",
+   "B": "Gilberto Freyre.",
+   "C": "Joaquim Nabuco.",
+   "D": "Ariano Suassuna.",
+   "E": "Agamenon Magalhães."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Um ano depois de Casa-Grande & Senzala.\n\n- **A:** É dos anos **1960**.\n- **C:** Morreu em **1910**.\n- **D:** Era **criança**.\n- **E:** Seu governo **perseguiu** terreiros.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0029",
+  "topico": "PEHIS-08",
+  "enunciado": "A Lei 10.639/2003 tornou obrigatório, nas escolas,",
+  "alternativas": {
+   "A": "o ensino de religião de matriz africana.",
+   "B": "o feriado de 13 de maio.",
+   "C": "o uso de uniforme.",
+   "D": "o ensino da língua iorubá em todas as séries.",
+   "E": "o ensino de história e cultura afro-brasileira."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Valorização e combate ao racismo.\n\n- **A:** Trata de **história e cultura**.\n- **B:** **Não** é o conteúdo.\n- **C:** **Não** é o conteúdo.\n- **D:** **Não** é o conteúdo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0030",
+  "topico": "PEHIS-08",
+  "enunciado": "Relacione as leis aos efeitos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Eusébio de Queirós\n\n2. Ventre Livre\n\n3. Sexagenários\n\n( ) Libertou os maiores de 60 anos.\n\n( ) Extinguiu o tráfico atlântico.\n\n( ) Declarou livres os filhos nascidos dali em diante.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A ordem no tempo é **1850**, **1871** e **1885**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0031",
+  "topico": "PEHIS-08",
+  "enunciado": "A coroação dos **Reis do Congo**, nas irmandades negras, é apontada como origem",
+  "alternativas": {
+   "A": "do frevo.",
+   "B": "do pastoril.",
+   "C": "do maracatu nação.",
+   "D": "do mamulengo.",
+   "E": "do forró."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Corte com rei, rainha e damas.\n\n- **A:** Vem de bandas e **capoeira**.\n- **B:** É de tradição **ibérica**.\n- **D:** É teatro de **bonecos**.\n- **E:** É do **Sertão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0032",
+  "topico": "PEHIS-08",
+  "enunciado": "Depois da Lei Áurea, a situação da população negra continuou difícil, sobretudo porque",
+  "alternativas": {
+   "A": "a lei só valia para Pernambuco.",
+   "B": "a escravidão foi restabelecida em 1890.",
+   "C": "todos receberam lotes no Sertão, sem água.",
+   "D": "os libertos foram enviados à África por decreto.",
+   "E": "não houve terra, escola nem reparação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A liberdade veio sem políticas de inclusão.\n\n- **A:** Era **nacional**.\n- **B:** **Não** foi.\n- **C:** **Não** receberam lotes.\n- **D:** **Não** foram.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0033",
+  "topico": "PEHIS-08",
+  "enunciado": "Joaquim Nabuco defendia que não bastava abolir a escravidão; era preciso",
+  "alternativas": {
+   "A": "restaurar o tráfico atlântico.",
+   "B": "acabar com sua obra, com terra e educação para os libertos.",
+   "C": "indenizar apenas os senhores.",
+   "D": "separar brancos e negros em regiões diferentes.",
+   "E": "substituir os libertos por escravizados indígenas nas fazendas do Sertão."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ideia de reforma social.\n\n- **A:** **Não** defendia.\n- **C:** **Não** era sua proposta.\n- **D:** **Não** defendia.\n- **E:** **Não** defendia.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0034",
+  "topico": "PEHIS-08",
+  "enunciado": "Casa-Grande & Senzala valorizou a presença africana, mas é criticada por",
+  "alternativas": {
+   "A": "suavizar a violência da escravidão.",
+   "B": "tratar só do café paulista.",
+   "C": "negar que houvesse africanos no Brasil.",
+   "D": "ter sido escrita por um senhor de engenho do século XVII.",
+   "E": "defender a volta da escravidão."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ideia associada à \"democracia racial\".\n\n- **B:** Trata do mundo do **açúcar**.\n- **C:** **Destaca** sua presença.\n- **D:** É de **1933**.\n- **E:** **Não** defende.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0035",
+  "topico": "PEHIS-08",
+  "enunciado": "O sincretismo religioso, com orixás associados a santos católicos, é entendido como",
+  "alternativas": {
+   "A": "lei do Estado Novo para proteger os terreiros.",
+   "B": "ordem da Igreja Católica.",
+   "C": "estratégia de preservar a fé diante da proibição.",
+   "D": "criação dos holandeses.",
+   "E": "prova de que as religiões africanas desapareceram."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Resistência cultural.\n\n- **A:** O Estado Novo os **perseguiu**.\n- **B:** **Não** foi ordem.\n- **D:** **Não** é.\n- **E:** Elas **permanecem**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0036",
+  "topico": "PEHIS-08",
+  "enunciado": "Entre 1831 e 1850, praias do litoral sul pernambucano receberam africanos de forma ilegal. Isso ocorreu porque",
+  "alternativas": {
+   "A": "a corte exigia o desembarque longe dos engenhos.",
+   "B": "a escravidão já tinha acabado.",
+   "C": "o tráfico era livre, e o porto do Recife estava cheio.",
+   "D": "o tráfico já estava proibido, mas continuava lucrativo.",
+   "E": "os holandeses controlavam o Recife."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Daí a tradição sobre o nome Porto de Galinhas.\n\n- **A:** **Não** é a razão.\n- **B:** Só em **1888**.\n- **C:** Estava **proibido**.\n- **E:** Saíram em **1654**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0037",
+  "topico": "PEHIS-08",
+  "enunciado": "A Constituição de 1988 reconhece aos remanescentes de quilombos que ocupam suas terras",
+  "alternativas": {
+   "A": "o aluguel por vinte anos.",
+   "B": "a propriedade definitiva.",
+   "C": "só o direito de visita.",
+   "D": "a transferência para outro município com mais recursos.",
+   "E": "a posse, desde que paguem ao antigo senhor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 68 do ADCT; o Estado deve emitir os títulos.\n\n- **A:** É a **propriedade**.\n- **C:** É a **propriedade**.\n- **D:** É a terra **ocupada**.\n- **E:** É a **propriedade**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0038",
+  "topico": "PEHIS-08",
+  "enunciado": "O Ceará foi destino de fugas organizadas por abolicionistas pernambucanos porque",
+  "alternativas": {
+   "A": "era governado por Zumbi.",
+   "B": "pagava salário aos fugitivos por lei imperial.",
+   "C": "não tinha senhores de engenho nem fazendas.",
+   "D": "aboliu a escravidão antes do restante do País.",
+   "E": "pertencia à Inglaterra."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Em 1884.\n\n- **A:** É do século **XVII**.\n- **B:** **Não** é a razão.\n- **C:** **Tinha** proprietários.\n- **E:** **Não** pertencia.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0039",
+  "topico": "PEHIS-08",
+  "enunciado": "Assinale a alternativa que associa corretamente pessoa e atuação.",
+  "alternativas": {
+   "A": "José Mariano – rei do baião.",
+   "B": "Pai Adão – chefe do quilombo dos Palmares no século XVII.",
+   "C": "Naná Vasconcelos – deputado abolicionista.",
+   "D": "Dona Santa – fundadora da Ave Libertas.",
+   "E": "Solano Trindade – poeta e militante do movimento negro."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Um dos fundadores da Frente Negra Pernambucana.\n\n- **A:** Foi líder **abolicionista**.\n- **B:** Foi líder **religioso** no Recife.\n- **C:** Foi **percussionista**.\n- **D:** Foi rainha do **Maracatu Elefante**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-08-0040",
+  "topico": "PEHIS-08",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A maior parte dos africanos trazidos a Pernambuco era de origem banta, sobretudo de Angola.\n\nII. Terreiros foram perseguidos pela polícia, em especial no Estado Novo.\n\nIII. Os quilombos deixaram de existir em Pernambuco após 1888.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Há comunidades quilombolas **hoje**, como Conceição das Crioulas e Castainho.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

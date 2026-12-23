@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEHIS-07-0013",
+  "topico": "PEHIS-07",
+  "enunciado": "O ritmo pernambucano dançado com sombrinha é",
+  "alternativas": {
+   "A": "o carimbó.",
+   "B": "o samba de roda.",
+   "C": "o fandango.",
+   "D": "o tambor de crioula.",
+   "E": "o frevo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A dança é o passo.\n\n- **A:** É do **Pará**.\n- **B:** É da **Bahia**.\n- **C:** É do **Sul** e do litoral paulista.\n- **D:** É do **Maranhão**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0014",
+  "topico": "PEHIS-07",
+  "enunciado": "O bloco que abre o carnaval do Recife no Sábado de Zé Pereira é",
+  "alternativas": {
+   "A": "o Galo da Madrugada.",
+   "B": "os Papangus.",
+   "C": "o Homem da Meia-Noite.",
+   "D": "os Caiporas.",
+   "E": "as Caretas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Fundado em 1978.\n\n- **B:** São de **Bezerros**.\n- **C:** É de **Olinda**.\n- **D:** São de **Pesqueira**.\n- **E:** São de **Triunfo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0015",
+  "topico": "PEHIS-07",
+  "enunciado": "O \"Rei do Baião\", nascido em Exu, é",
+  "alternativas": {
+   "A": "Naná Vasconcelos.",
+   "B": "Luiz Gonzaga.",
+   "C": "Nelson Ferreira.",
+   "D": "Chico Science.",
+   "E": "Capiba."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sanfona, triângulo e zabumba.\n\n- **A:** Foi **percussionista**.\n- **C:** É do **frevo**.\n- **D:** É do **manguebeat**.\n- **E:** É do **frevo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0016",
+  "topico": "PEHIS-07",
+  "enunciado": "O artesão famoso pelos bonecos de barro do Alto do Moura é",
+  "alternativas": {
+   "A": "Mestre Salustiano.",
+   "B": "J. Borges.",
+   "C": "Ariano Suassuna.",
+   "D": "Francisco Brennand.",
+   "E": "Mestre Vitalino."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Em Caruaru.\n\n- **A:** É da **rabeca** e do maracatu rural.\n- **B:** É da **xilogravura**.\n- **C:** Foi **escritor**.\n- **D:** É da **cerâmica** artística, no Recife.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0017",
+  "topico": "PEHIS-07",
+  "enunciado": "O bolo feito de camadas finas com goiabada é",
+  "alternativas": {
+   "A": "o nego bom.",
+   "B": "o barreado.",
+   "C": "o bolo de rolo.",
+   "D": "a cartola.",
+   "E": "o bolo Souza Leão."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Patrimônio imaterial de Pernambuco.\n\n- **A:** É bala de **banana**.\n- **B:** É prato do **Paraná**.\n- **D:** É de **banana** e queijo.\n- **E:** É de **mandioca**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0018",
+  "topico": "PEHIS-07",
+  "enunciado": "A maior festa junina de Pernambuco acontece em",
+  "alternativas": {
+   "A": "Nazaré da Mata.",
+   "B": "Caruaru.",
+   "C": "Olinda.",
+   "D": "Serrita.",
+   "E": "Fernando de Noronha."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Capital do Forró.\n\n- **A:** Destaca-se no **maracatu** rural.\n- **C:** Destaca-se no **carnaval**.\n- **D:** Destaca-se na Missa do **Vaqueiro**.\n- **E:** **Não** é o destaque.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0019",
+  "topico": "PEHIS-07",
+  "enunciado": "O maracatu de **baque virado** é também chamado de",
+  "alternativas": {
+   "A": "cavalo-marinho.",
+   "B": "maracatu de orquestra da Mata Norte.",
+   "C": "Maracatu Rural.",
+   "D": "Maracatu Nação.",
+   "E": "caboclinho."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Recife e Olinda; coroação dos Reis do Congo.\n\n- **A:** É outra **manifestação**.\n- **B:** É o **Rural**.\n- **C:** É o de baque **solto**.\n- **E:** É outra **manifestação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0020",
+  "topico": "PEHIS-07",
+  "enunciado": "O personagem com gola bordada, chapéu de fitas e cravo na boca é",
+  "alternativas": {
+   "A": "o caboclo de lança.",
+   "B": "o Homem da Meia-Noite.",
+   "C": "o Mateus, do teatro de bonecos.",
+   "D": "o papangu.",
+   "E": "a dama do paço."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Do Maracatu Rural.\n\n- **B:** É de **Olinda**.\n- **C:** É do **cavalo-marinho**.\n- **D:** É de **Bezerros**.\n- **E:** É do **Nação**, com a calunga.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0021",
+  "topico": "PEHIS-07",
+  "enunciado": "A **calunga**, no Maracatu Nação, é",
+  "alternativas": {
+   "A": "um instrumento de ferro.",
+   "B": "o cortejo que sai de Nazaré da Mata.",
+   "C": "um tambor grave.",
+   "D": "o rei da nação.",
+   "E": "uma boneca com sentido religioso."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Carregada pela dama do paço.\n\n- **A:** É o **gonguê**.\n- **B:** É o **Rural**.\n- **C:** É a **alfaia**.\n- **D:** É outra **figura**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0022",
+  "topico": "PEHIS-07",
+  "enunciado": "O frevo de **bloco** caracteriza-se por",
+  "alternativas": {
+   "A": "ser só instrumental, com metais.",
+   "B": "ser tocado com sanfona e zabumba.",
+   "C": "orquestra de pau e corda e coro.",
+   "D": "ter solista e letra animada.",
+   "E": "ter alfaias e gonguê em ritmo de cortejo real."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Tom lírico e saudoso.\n\n- **A:** É o de **rua**.\n- **B:** É o **forró**.\n- **D:** É o frevo-**canção**.\n- **E:** É o **maracatu**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0023",
+  "topico": "PEHIS-07",
+  "enunciado": "A **ciranda** é uma dança",
+  "alternativas": {
+   "A": "de roda, com as mãos dadas.",
+   "B": "com arco e flecha marcando o ritmo.",
+   "C": "individual, com sombrinha.",
+   "D": "de cangaceiros, com arrastar de sandálias.",
+   "E": "de pares, com sanfona."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Lia de Itamaracá é a grande referência.\n\n- **B:** É o **caboclinho**.\n- **C:** É o **frevo**.\n- **D:** É o **xaxado**.\n- **E:** É o **forró**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0024",
+  "topico": "PEHIS-07",
+  "enunciado": "A dança ligada aos cangaceiros do Sertão é",
+  "alternativas": {
+   "A": "a ciranda.",
+   "B": "o pastoril.",
+   "C": "o frevo.",
+   "D": "o xaxado.",
+   "E": "o coco."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O nome lembra o som das sandálias no chão.\n\n- **A:** É do **litoral**.\n- **B:** É **auto** natalino.\n- **C:** É do **Recife**.\n- **E:** É de roda e **umbigada**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0025",
+  "topico": "PEHIS-07",
+  "enunciado": "A encenação da Paixão de Cristo em Nova Jerusalém ocorre no município de",
+  "alternativas": {
+   "A": "Triunfo.",
+   "B": "Brejo da Madre de Deus.",
+   "C": "Garanhuns.",
+   "D": "Olinda.",
+   "E": "Caruaru."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Distrito de Fazenda Nova.\n\n- **A:** Tem as **caretas**.\n- **C:** Tem o Festival de **Inverno**.\n- **D:** Tem o **carnaval**.\n- **E:** Tem o **São João**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0026",
+  "topico": "PEHIS-07",
+  "enunciado": "A **Missa do Vaqueiro** é celebrada em",
+  "alternativas": {
+   "A": "Goiana.",
+   "B": "Pesqueira, junto com a festa dos caiporas.",
+   "C": "Exu.",
+   "D": "Bezerros.",
+   "E": "Serrita."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Em memória de Raimundo Jacó.\n\n- **A:** **Não** é o local.\n- **B:** **Não** é o local.\n- **C:** É terra de **Luiz Gonzaga**.\n- **D:** Tem os **papangus**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0027",
+  "topico": "PEHIS-07",
+  "enunciado": "O bolo **Souza Leão** é feito com",
+  "alternativas": {
+   "A": "farinha de trigo e goiabada em camadas finas.",
+   "B": "milho verde e coco.",
+   "C": "massa de mandioca, leite de coco e muitas gemas.",
+   "D": "banana, queijo e canela.",
+   "E": "castanha-do-pará e cupuaçu."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Nasceu nos engenhos.\n\n- **A:** É o bolo de **rolo**.\n- **B:** É a **pamonha** ou canjica.\n- **D:** É a **cartola**.\n- **E:** São do **Norte**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0028",
+  "topico": "PEHIS-07",
+  "enunciado": "O **mamulengo** é",
+  "alternativas": {
+   "A": "um teatro de bonecos.",
+   "B": "um tipo de tambor.",
+   "C": "uma dança de roda praieira.",
+   "D": "um doce de mandioca.",
+   "E": "um maracatu da Zona da Mata Sul."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reconhecido pelo Iphan em 2015.\n\n- **B:** **Não** é instrumento.\n- **C:** É a **ciranda**.\n- **D:** **Não** é comida.\n- **E:** **Não** é maracatu.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0029",
+  "topico": "PEHIS-07",
+  "enunciado": "A técnica usada por J. Borges, em Bezerros, é",
+  "alternativas": {
+   "A": "a pintura a óleo.",
+   "B": "a renda renascença.",
+   "C": "a cerâmica de santos e leões.",
+   "D": "a xilogravura.",
+   "E": "a escultura em barro."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Gravura em madeira, ligada ao cordel.\n\n- **A:** **Não** é a técnica.\n- **B:** É de **Pesqueira** e Poção.\n- **C:** É de **Tracunhaém**.\n- **E:** É de **Vitalino**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0030",
+  "topico": "PEHIS-07",
+  "enunciado": "Relacione as cidades às festas ou marcas e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Bezerros\n\n2. Triunfo\n\n3. Nazaré da Mata\n\n( ) Maracatu rural.\n\n( ) Papangus.\n\n( ) Caretas.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Pesqueira é a cidade dos **caiporas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0031",
+  "topico": "PEHIS-07",
+  "enunciado": "O **Movimento Armorial**, lançado em 1970 por Ariano Suassuna, propunha",
+  "alternativas": {
+   "A": "alfabetizar adultos.",
+   "B": "criar arte erudita a partir da cultura popular.",
+   "C": "substituir a cultura popular pela europeia.",
+   "D": "divulgar o frevo de rua em outros países.",
+   "E": "misturar maracatu com rock."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Música, teatro, gravura e literatura.\n\n- **A:** É o **MCP**.\n- **C:** Partia do **popular**.\n- **D:** **Não** é a proposta.\n- **E:** É o **manguebeat**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0032",
+  "topico": "PEHIS-07",
+  "enunciado": "A origem do **passo** do frevo está ligada",
+  "alternativas": {
+   "A": "às procissões da Semana Santa.",
+   "B": "aos capoeiras que acompanhavam as bandas.",
+   "C": "às danças de salão holandesas do tempo de Nassau.",
+   "D": "aos vaqueiros do Sertão.",
+   "E": "à coroação dos Reis do Congo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Golpes viraram dança, e o guarda-chuva, sombrinha.\n\n- **A:** **Não** é a origem.\n- **C:** **Não** é a origem.\n- **D:** **Não** é a origem.\n- **E:** É a origem do **maracatu** Nação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0033",
+  "topico": "PEHIS-07",
+  "enunciado": "O Iphan **registrou** o frevo e **tombou** igrejas de Olinda. A diferença de termos ocorre porque",
+  "alternativas": {
+   "A": "o registro é para bens imateriais, e o tombamento, para materiais.",
+   "B": "os dois termos significam a mesma coisa em qualquer caso de patrimônio cultural.",
+   "C": "o registro é provisório.",
+   "D": "o tombamento é para danças.",
+   "E": "o registro é estadual, e o tombamento, federal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Saberes e celebrações; prédios e objetos.\n\n- **B:** São **diferentes**.\n- **C:** **Não** é a diferença.\n- **D:** Danças são **registradas**.\n- **E:** Os dois podem ser **federais**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0034",
+  "topico": "PEHIS-07",
+  "enunciado": "Assinale a alternativa que apresenta bem cultural imaterial **de Pernambuco** reconhecido pelo Iphan.",
+  "alternativas": {
+   "A": "Círio de Nazaré.",
+   "B": "Ofício das paneleiras de Goiabeiras.",
+   "C": "Feira de Caruaru.",
+   "D": "Samba de roda do Recôncavo.",
+   "E": "Tambor de crioula."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Registrada em 2006.\n\n- **A:** É do **Pará**.\n- **B:** É do **Espírito Santo**.\n- **D:** É da **Bahia**.\n- **E:** É do **Maranhão**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0035",
+  "topico": "PEHIS-07",
+  "enunciado": "O frevo recebeu, em 2012, o reconhecimento",
+  "alternativas": {
+   "A": "do Iphan, pela primeira vez.",
+   "B": "da UNESCO, junto com o centro histórico de Olinda.",
+   "C": "da Assembleia Legislativa, como dança oficial.",
+   "D": "da UNESCO, como patrimônio imaterial da humanidade.",
+   "E": "da Fundação Palmares, como quilombo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O do Iphan é de 2007.\n\n- **A:** Foi em **2007**.\n- **B:** Olinda é de **1982**.\n- **C:** **Não** é esse o marco.\n- **E:** **Não** se aplica.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0036",
+  "topico": "PEHIS-07",
+  "enunciado": "Um turista ouve metais e percussão rápida, com versos improvisados por um mestre, em meio a canaviais. Ele está em uma apresentação de",
+  "alternativas": {
+   "A": "reisado do Sertão do Pajeú.",
+   "B": "ciranda.",
+   "C": "Maracatu Nação.",
+   "D": "frevo de bloco.",
+   "E": "Maracatu Rural."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Baque solto, na Mata Norte.\n\n- **A:** **Não** tem essa descrição.\n- **B:** É dança de **roda**, ligada ao mar.\n- **C:** Tem **alfaias** e corte real.\n- **D:** Tem **pau e corda**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0037",
+  "topico": "PEHIS-07",
+  "enunciado": "Entre os pratos a seguir, o único que **não** é típico de Pernambuco é",
+  "alternativas": {
+   "A": "o caldinho.",
+   "B": "a cartola.",
+   "C": "o barreado.",
+   "D": "a tapioca da Sé de Olinda.",
+   "E": "o chambaril."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É do litoral do Paraná.\n\n- **A:** **É** típico.\n- **B:** **É** típica.\n- **D:** **É** típica.\n- **E:** **É** típico.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0038",
+  "topico": "PEHIS-07",
+  "enunciado": "Os doces de Pernambuco têm relação direta com a história colonial porque",
+  "alternativas": {
+   "A": "a Coroa obrigava cada vila a exportar bolos.",
+   "B": "a goiaba veio da Europa.",
+   "C": "os indígenas já refinavam açúcar antes de 1500.",
+   "D": "o açúcar era abundante nos engenhos.",
+   "E": "os holandeses proibiam o sal."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Receitas portuguesas com ingredientes locais.\n\n- **A:** **Não** obrigava.\n- **B:** É **americana**.\n- **C:** A cana veio com os **portugueses**.\n- **E:** **Não** proibiam.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0039",
+  "topico": "PEHIS-07",
+  "enunciado": "A **Noite dos Tambores Silenciosos** se diferencia dos desfiles comuns de carnaval porque",
+  "alternativas": {
+   "A": "celebra a expulsão dos holandeses em 1654 no Monte dos Guararapes.",
+   "B": "acontece no São João de Caruaru.",
+   "C": "é um concurso com premiação em dinheiro.",
+   "D": "reúne só bandas de frevo.",
+   "E": "é uma cerimônia religiosa em homenagem aos ancestrais."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Pátio do Terço, com silêncio à meia-noite.\n\n- **A:** **Não** é o motivo.\n- **B:** É no **carnaval** do Recife.\n- **C:** É **cerimônia**.\n- **D:** Reúne **maracatus** nação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0040",
+  "topico": "PEHIS-07",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O frevo-canção tem letra.\n\nII. Os bonecos gigantes são marca do carnaval de Olinda.\n\nIII. O caboclo de lança é figura central do Maracatu Nação.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O caboclo de lança é do Maracatu **Rural**, de baque solto.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

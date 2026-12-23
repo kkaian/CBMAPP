@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEHIS-06-0013",
+  "topico": "PEHIS-06",
+  "enunciado": "O governador de Pernambuco deposto e preso em 1964 foi",
+  "alternativas": {
+   "A": "Dantas Barreto.",
+   "B": "Eduardo Campos.",
+   "C": "Jarbas Vasconcelos.",
+   "D": "Agamenon Magalhães.",
+   "E": "Miguel Arraes."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Exilou-se na Argélia.\n\n- **A:** É de **1911**.\n- **B:** É de **2007 a 2014**.\n- **C:** É de **1999 a 2006**.\n- **D:** Foi interventor de **Vargas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0014",
+  "topico": "PEHIS-06",
+  "enunciado": "O mais famoso líder do cangaço, nascido em Serra Talhada, foi",
+  "alternativas": {
+   "A": "Antônio Conselheiro.",
+   "B": "Lampião.",
+   "C": "Antônio Silvino.",
+   "D": "Francisco Julião.",
+   "E": "Gregório Bezerra."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Virgulino Ferreira da Silva.\n\n- **A:** É de **Canudos**.\n- **C:** É de Afogados da **Ingazeira**.\n- **D:** É das **Ligas** Camponesas.\n- **E:** Foi líder **comunista**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0015",
+  "topico": "PEHIS-06",
+  "enunciado": "O educador pernambucano que criou um método de alfabetização de adultos é",
+  "alternativas": {
+   "A": "Paulo Freire.",
+   "B": "Celso Furtado.",
+   "C": "Josué de Castro.",
+   "D": "Gilberto Freyre.",
+   "E": "Joaquim Nabuco."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Parte das palavras da vida do aluno.\n\n- **B:** Foi **economista**.\n- **C:** Estudou a **fome**.\n- **D:** Foi **sociólogo**.\n- **E:** Foi **abolicionista**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0016",
+  "topico": "PEHIS-06",
+  "enunciado": "O arcebispo de Olinda e Recife que denunciou a tortura na ditadura foi",
+  "alternativas": {
+   "A": "Dom João Perdigão.",
+   "B": "Dom Helder Camara.",
+   "C": "Padre Cícero.",
+   "D": "Frei Caneca.",
+   "E": "Padre João Ribeiro."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Arcebispo de 1964 a 1985.\n\n- **A:** É da Guerra dos **Cabanos**.\n- **C:** É do **Ceará**.\n- **D:** É de **1824**.\n- **E:** É de **1817**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0017",
+  "topico": "PEHIS-06",
+  "enunciado": "A Era Vargas ocorreu entre",
+  "alternativas": {
+   "A": "1946 e 1964.",
+   "B": "1889 e 1930.",
+   "C": "1930 e 1945.",
+   "D": "1822 e 1831.",
+   "E": "1964 e 1985."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Incluiu o Estado Novo.\n\n- **A:** É a República **de 1946**.\n- **B:** É a **Primeira** República.\n- **D:** É o **Primeiro Reinado**.\n- **E:** É a **ditadura** militar.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0018",
+  "topico": "PEHIS-06",
+  "enunciado": "O porto industrial criado em 1978, no litoral sul, é o de",
+  "alternativas": {
+   "A": "Tamandaré, usado no século XVI pelos franceses.",
+   "B": "Santos.",
+   "C": "Pecém.",
+   "D": "Suape.",
+   "E": "Itaqui."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Em Ipojuca e Cabo de Santo Agostinho.\n\n- **A:** **Não** é o porto industrial.\n- **B:** É de **São Paulo**.\n- **C:** É do **Ceará**.\n- **E:** É do **Maranhão**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0019",
+  "topico": "PEHIS-06",
+  "enunciado": "Entre 1896 e 1911, a política de Pernambuco foi dominada por",
+  "alternativas": {
+   "A": "Dantas Barreto.",
+   "B": "Estácio Coimbra.",
+   "C": "Agamenon Magalhães.",
+   "D": "Carlos de Lima Cavalcanti.",
+   "E": "Rosa e Silva."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Vice-presidente de Campos Sales.\n\n- **A:** Veio **depois**, em 1911.\n- **B:** É de **1926 a 1930**.\n- **C:** É de **1937 a 1945**.\n- **D:** É de **1930 a 1937**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0020",
+  "topico": "PEHIS-06",
+  "enunciado": "O voto de cabresto funcionava, na Primeira República, porque",
+  "alternativas": {
+   "A": "o voto era aberto e o coronel controlava os eleitores.",
+   "B": "o presidente nomeava os deputados federais entre os coronéis de cada município.",
+   "C": "o voto era secreto.",
+   "D": "a Justiça Eleitoral anulava os votos.",
+   "E": "as mulheres eram a maioria dos eleitores."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Troca de favores e ameaça.\n\n- **B:** Eram **eleitos**, com fraude.\n- **C:** Era **aberto**.\n- **D:** Ela é de **1932**.\n- **E:** **Não** votavam até 1932.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0021",
+  "topico": "PEHIS-06",
+  "enunciado": "A **política das salvações**, de Hermes da Fonseca, em Pernambuco, levou ao poder",
+  "alternativas": {
+   "A": "Manuel Borba.",
+   "B": "João Pessoa.",
+   "C": "Rosa e Silva.",
+   "D": "Dantas Barreto.",
+   "E": "Miguel Arraes."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Derrubou a oligarquia rosista em 1911.\n\n- **A:** É de **1915 a 1919**.\n- **B:** Governou a **Paraíba**.\n- **C:** Foi **derrubado**.\n- **E:** É dos anos **1960**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0022",
+  "topico": "PEHIS-06",
+  "enunciado": "O assassinato de João Pessoa, em 1930, no Recife, serviu de estopim para",
+  "alternativas": {
+   "A": "a criação da SUDENE.",
+   "B": "o golpe de 1964.",
+   "C": "a Revolução de 1930.",
+   "D": "a Revolução Praieira.",
+   "E": "a deposição de Rosa e Silva."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Levou Vargas ao poder.\n\n- **A:** É de **1959**.\n- **B:** É **posterior**.\n- **D:** É de **1848**.\n- **E:** É de **1911**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0023",
+  "topico": "PEHIS-06",
+  "enunciado": "As Ligas Camponesas surgiram com força em 1955 no Engenho",
+  "alternativas": {
+   "A": "Nossa Senhora da Ajuda.",
+   "B": "São João, em Itamaracá.",
+   "C": "Massangana.",
+   "D": "Monjope.",
+   "E": "Galileia."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Em Vitória de Santo Antão.\n\n- **A:** É do século **XVI**.\n- **B:** **Não** é o local.\n- **C:** Lembra **Joaquim Nabuco**.\n- **D:** **Não** é o local.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0024",
+  "topico": "PEHIS-06",
+  "enunciado": "A SUDENE foi criada para",
+  "alternativas": {
+   "A": "organizar o Movimento de Cultura Popular.",
+   "B": "promover o desenvolvimento do Nordeste.",
+   "C": "controlar a produção do açúcar.",
+   "D": "censurar os jornais do Estado Novo.",
+   "E": "combater o cangaço."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Primeiro superintendente: Celso Furtado.\n\n- **A:** É da **prefeitura** do Recife.\n- **C:** É o **IAA**.\n- **D:** **Não** é a função.\n- **E:** Acabou por volta de **1940**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0025",
+  "topico": "PEHIS-06",
+  "enunciado": "O Movimento de Cultura Popular, iniciado em 1960, tinha como sede",
+  "alternativas": {
+   "A": "o Sítio da Trindade, no Recife.",
+   "B": "o Alto do Moura, em Caruaru.",
+   "C": "o Forte das Cinco Pontas.",
+   "D": "o Sítio de Pai Adão.",
+   "E": "o Engenho Galileia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Com apoio da prefeitura de Arraes.\n\n- **B:** É do **artesanato**.\n- **C:** Lembra **Frei Caneca**.\n- **D:** É **terreiro**.\n- **E:** É das **Ligas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0026",
+  "topico": "PEHIS-06",
+  "enunciado": "A **Liga Social contra o Mocambo** foi uma ação do governo de",
+  "alternativas": {
+   "A": "Dantas Barreto.",
+   "B": "Sérgio Loreto.",
+   "C": "Cid Sampaio.",
+   "D": "Agamenon Magalhães.",
+   "E": "Miguel Arraes."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Estado Novo, 1939.\n\n- **A:** É de **1911**.\n- **B:** É de **1922 a 1926**.\n- **C:** É de **1959 a 1963**.\n- **E:** É dos anos **1960**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0027",
+  "topico": "PEHIS-06",
+  "enunciado": "O estudante Demócrito de Souza Filho, morto em 1945, participava de ato",
+  "alternativas": {
+   "A": "a favor das Ligas Camponesas em Vitória.",
+   "B": "contra a criação da SUDENE.",
+   "C": "contra a ditadura do Estado Novo.",
+   "D": "contra o golpe de 1964.",
+   "E": "a favor de Rosa e Silva."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Na sacada do Diario de Pernambuco.\n\n- **A:** Elas são de **1955**.\n- **B:** É **anterior**.\n- **D:** É **anterior**.\n- **E:** É de **outra** época.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0028",
+  "topico": "PEHIS-06",
+  "enunciado": "O arquipélago de Fernando de Noronha voltou a pertencer a Pernambuco com",
+  "alternativas": {
+   "A": "o golpe de 1964.",
+   "B": "a Revolução de 1930.",
+   "C": "a criação do Parque Nacional Marinho.",
+   "D": "a Proclamação da República.",
+   "E": "a Constituição de 1988."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Fora separado em 1942.\n\n- **A:** **Não** é o marco.\n- **B:** **Não** é o marco.\n- **C:** É outro **ato**, também de 1988.\n- **D:** **Não** é o marco.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0029",
+  "topico": "PEHIS-06",
+  "enunciado": "O **Movimento Regionalista** de 1926 teve como figura central",
+  "alternativas": {
+   "A": "Paulo Freire.",
+   "B": "Gilberto Freyre.",
+   "C": "Francisco Julião.",
+   "D": "Joaquim Nabuco, já como embaixador.",
+   "E": "Chico Science."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Valorizava a cultura do Nordeste.\n\n- **A:** É dos anos **1960**.\n- **C:** É das **Ligas**.\n- **D:** Morreu em **1910**.\n- **E:** É dos anos **1990**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0030",
+  "topico": "PEHIS-06",
+  "enunciado": "Relacione os nomes aos fatos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Francisco Julião\n\n2. Celso Furtado\n\n3. Gregório Bezerra\n\n( ) SUDENE.\n\n( ) Líder comunista arrastado pelas ruas em 1964.\n\n( ) Advogado das Ligas Camponesas.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "3 – 2 – 1.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** As três figuras são do período entre **1955 e 1964**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0031",
+  "topico": "PEHIS-06",
+  "enunciado": "O movimento musical dos anos 1990 que misturou maracatu, rock e rap é o",
+  "alternativas": {
+   "A": "manguebeat.",
+   "B": "baião de Luiz Gonzaga.",
+   "C": "Movimento Regionalista.",
+   "D": "frevo de bloco.",
+   "E": "Movimento Armorial."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Chico Science & Nação Zumbi.\n\n- **B:** É dos anos **1940**.\n- **C:** É de **1926**.\n- **D:** É do **carnaval** tradicional.\n- **E:** É de **1970**, de Suassuna.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0032",
+  "topico": "PEHIS-06",
+  "enunciado": "Um texto cita \"greve, sindicato rural, usineiros e acordo salarial com mediação do governo do Estado, em 1963\". Trata-se do",
+  "alternativas": {
+   "A": "acordo entre Rosa e Silva e Dantas Barreto.",
+   "B": "plano do Instituto do Açúcar, em 1933.",
+   "C": "Convênio de Taubaté.",
+   "D": "Tratado da Haia.",
+   "E": "Acordo do Campo, no governo Arraes."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Garantiu salário e direitos aos canavieiros.\n\n- **A:** Foram **rivais** em 1911.\n- **B:** É da era **Vargas**.\n- **C:** É do **café**, em 1906.\n- **D:** É de **1661**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0033",
+  "topico": "PEHIS-06",
+  "enunciado": "Os levantes de novembro de 1935 ocorreram em Natal, Recife e Rio de Janeiro. Foram organizados",
+  "alternativas": {
+   "A": "pelas Ligas Camponesas de Francisco Julião de Vitória de Santo Antão.",
+   "B": "pelos coronéis rosistas.",
+   "C": "pelos cangaceiros de Lampião.",
+   "D": "por comunistas e pela Aliança Nacional Libertadora.",
+   "E": "pelos integralistas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Contra o governo Vargas.\n\n- **A:** São de **1955**.\n- **B:** Caíram em **1911**.\n- **C:** **Não** é o grupo.\n- **E:** O levante deles é de **1938**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0034",
+  "topico": "PEHIS-06",
+  "enunciado": "Coloque em ordem: 1) SUDENE; 2) interventoria de Agamenon; 3) queda de Rosa e Silva; 4) deposição de Arraes. A sequência é",
+  "alternativas": {
+   "A": "3, 1, 2, 4.",
+   "B": "1, 2, 3, 4.",
+   "C": "3, 2, 1, 4.",
+   "D": "2, 3, 1, 4.",
+   "E": "3, 2, 4, 1."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 1911, 1937, 1959 e 1964.\n\n- **A:** **Agamenon** é antes da SUDENE.\n- **B:** A **SUDENE** é de 1959.\n- **D:** **Rosa e Silva** cai antes.\n- **E:** A **SUDENE** é antes de 1964.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0035",
+  "topico": "PEHIS-06",
+  "enunciado": "O fechamento do Movimento de Cultura Popular após o golpe de 1964 se explica porque ele",
+  "alternativas": {
+   "A": "era visto como subversivo, por conscientizar os pobres.",
+   "B": "pertencia ao governo de Juscelino.",
+   "C": "havia falido por falta de alunos.",
+   "D": "tinha como objetivo levar ópera às elites da cidade.",
+   "E": "defendia o novo regime."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Alfabetização ligada à participação política.\n\n- **B:** Era da **prefeitura** do Recife.\n- **C:** Foi **fechado** pelo regime.\n- **D:** Era cultura **popular**.\n- **E:** Foi **perseguido**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0036",
+  "topico": "PEHIS-06",
+  "enunciado": "O cangaço é explicado por fatores sociais do Sertão. Assinale a alternativa que **não** é um deles.",
+  "alternativas": {
+   "A": "As brigas entre famílias.",
+   "B": "A industrialização acelerada do interior.",
+   "C": "A concentração de terras.",
+   "D": "A falta de justiça e a violência de autoridades.",
+   "E": "As secas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O Sertão era pobre e agrário.\n\n- **A:** **É** fator.\n- **C:** **É** fator.\n- **D:** **É** fator.\n- **E:** **É** fator.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0037",
+  "topico": "PEHIS-06",
+  "enunciado": "A \"política dos governadores\" ajudava a manter Rosa e Silva no poder porque",
+  "alternativas": {
+   "A": "os governadores eram eleitos por voto secreto.",
+   "B": "os militares controlavam as eleições.",
+   "C": "o presidente escolhia os prefeitos por concurso.",
+   "D": "o governo federal apoiava as oligarquias aliadas nos Estados.",
+   "E": "o povo elegia os governadores livremente, sem fraude alguma."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Em troca de votos no Congresso.\n\n- **A:** O voto era **aberto**.\n- **B:** É mais próximo das **salvações**.\n- **C:** **Não** existia.\n- **E:** Havia **fraude**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0038",
+  "topico": "PEHIS-06",
+  "enunciado": "O assassinato do padre Henrique, em 1969, é lembrado como",
+  "alternativas": {
+   "A": "acidente aéreo.",
+   "B": "consequência da Revolução dos Padres.",
+   "C": "tentativa de intimidar Dom Helder Camara.",
+   "D": "episódio do Estado Novo.",
+   "E": "crime do cangaço."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Era seu auxiliar junto à juventude.\n\n- **A:** É o caso de **Eduardo Campos**, em 2014.\n- **B:** É de **1817**.\n- **D:** É da **ditadura** militar.\n- **E:** É de **outra** época.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0039",
+  "topico": "PEHIS-06",
+  "enunciado": "Assinale a alternativa que associa corretamente governo e fato.",
+  "alternativas": {
+   "A": "Dantas Barreto – criação do Movimento de Cultura Popular no Recife.",
+   "B": "Estácio Coimbra – Acordo do Campo.",
+   "C": "Sérgio Loreto – Liga Social contra o Mocambo.",
+   "D": "Miguel Arraes – queda da oligarquia rosista.",
+   "E": "Manuel Borba – oficialização da bandeira de 1817."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Em 1917, no centenário.\n\n- **A:** É de **1960**.\n- **B:** É de **Arraes**.\n- **C:** É de **Agamenon**.\n- **D:** É de **1911**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-06-0040",
+  "topico": "PEHIS-06",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Lampião morreu em Angico, no Estado de Sergipe.\n\nII. O governo de Agamenon Magalhães usou censura e propaganda.\n\nIII. As Ligas Camponesas eram contrárias à reforma agrária.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Seu lema era a reforma agrária \"na lei ou na **marra**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

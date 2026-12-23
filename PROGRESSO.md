@@ -747,6 +747,7 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **História de Pernambuco do CBMPE na meta: 320 questões, 40 em cada um dos 8 tópicos.** Lote b com 224 (48 fáceis, 104 médias, 72 difíceis), com erradas que são a descrição de outro episódio, ordem cronológica e colunas. 298 das 320 respondidas na tela, sem erro.
 - **23/12** — **Direito Constitucional do CBMPE na meta: 720 questões, 40 em cada um dos 18 tópicos.** Lote b com 504 (108 fáceis, 234 médias, 162 difíceis), com a Constituição do Planalto reaberta e artigos relidos no dia; ECA, Estatuto da Juventude, Maria da Penha e súmulas pela teoria conferida em 23/12. Nada posterior ao edital (Emendas 141 a 143) é cobrado. Cerca de 60% respondida na tela, sem erro.
 - **23/12** — **Biologia do CBMPE na meta: 960 questões, 40 em cada um dos 24 tópicos.** Lote b com 672 (144 fáceis, 312 médias, 216 difíceis). Cerca de metade respondida na tela, sem erro; os 24 tópicos abrem 40 itens.
 - **23/12** — **Física do CBMPE na meta: 840 questões, 40 em cada um dos 21 tópicos.** Lote b com 588 (126 fáceis, 273 médias, 189 difíceis), contas conferidas por script. Cerca de metade respondida na tela, sem erro; os 21 tópicos abrem 40 itens.
