@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEINF-10-0013",
+  "topico": "PEINF-10",
+  "enunciado": "Em uma planilha, a célula que fica na coluna C, linha 7, é identificada por",
+  "alternativas": {
+   "A": "C-7",
+   "B": "C7",
+   "C": "7C",
+   "D": "L7C",
+   "E": "C:7"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Letra da coluna seguida do número da linha.\n\n- **A:** Não se usa **hífen**.\n- **C:** Está na ordem **inversa**.\n- **D:** Não é a notação **padrão**.\n- **E:** Dois-pontos indicam **intervalo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0014",
+  "topico": "PEINF-10",
+  "enunciado": "Toda fórmula do Excel e do Calc começa com o sinal",
+  "alternativas": {
+   "A": "=",
+   "B": "$",
+   "C": "%",
+   "D": "?",
+   "E": "@"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sem ele, o conteúdo é tratado como texto.\n\n- **B:** Fixa **linha ou coluna**.\n- **C:** Indica **porcentagem**.\n- **D:** É **curinga** em buscas.\n- **E:** Não é o sinal **padrão** de início.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0015",
+  "topico": "PEINF-10",
+  "enunciado": "As células A1 a A4 contêm 5, 9, 2 e 7. A fórmula =MÁXIMO(A1:A4) resulta em",
+  "alternativas": {
+   "A": "4",
+   "B": "5,75",
+   "C": "9",
+   "D": "23",
+   "E": "2"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Maior valor do intervalo.\n\n- **A:** É a **quantidade** de números.\n- **B:** É a **média**.\n- **D:** É a **soma**.\n- **E:** É o **mínimo**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0016",
+  "topico": "PEINF-10",
+  "enunciado": "O intervalo **A1:A5** reúne",
+  "alternativas": {
+   "A": "somente A1 e A5.",
+   "B": "as colunas de A a E.",
+   "C": "a divisão de A1 por A5.",
+   "D": "cinco planilhas diferentes do arquivo.",
+   "E": "as cinco células de A1 até A5."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Dois-pontos significam \"até\".\n\n- **A:** Isso é **A1;A5**.\n- **B:** O intervalo é de **linhas**, na coluna A.\n- **C:** Divisão usa a **barra**.\n- **D:** São células da **mesma** planilha.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0017",
+  "topico": "PEINF-10",
+  "enunciado": "Com A1 = 6 e A2 = 4, a fórmula =A1*A2 resulta em",
+  "alternativas": {
+   "A": "24",
+   "B": "1,5",
+   "C": "1.296",
+   "D": "10",
+   "E": "2"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O asterisco é multiplicação.\n\n- **B:** É a **divisão**.\n- **C:** É a **potência**, com ^.\n- **D:** É a **soma**.\n- **E:** É a **subtração**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0018",
+  "topico": "PEINF-10",
+  "enunciado": "A função que calcula a média aritmética, no Excel em português, é",
+  "alternativas": {
+   "A": "MED",
+   "B": "MODO",
+   "C": "MÉDIA",
+   "D": "SOMA",
+   "E": "CONT.NÚM"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ignora células vazias.\n\n- **A:** Calcula a **mediana**.\n- **B:** Calcula a **moda**.\n- **D:** Calcula o **total**.\n- **E:** **Conta** números.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0019",
+  "topico": "PEINF-10",
+  "enunciado": "As células B1 a B5 contêm 3, 8, 8, 10 e \"falta\". A fórmula =CONT.NÚM(B1:B5) resulta em",
+  "alternativas": {
+   "A": "1",
+   "B": "29",
+   "C": "3",
+   "D": "5",
+   "E": "4"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Conta só as células com números.\n\n- **A:** Contou as células de **texto**.\n- **B:** É a **soma**.\n- **C:** Contou os números **diferentes**.\n- **D:** Isso é **CONT.VALORES**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0020",
+  "topico": "PEINF-10",
+  "enunciado": "Com A1:A6 iguais a 12, 5, 18, 7, 20 e 9, a fórmula =CONT.SE(A1:A6;\">10\") resulta em",
+  "alternativas": {
+   "A": "4",
+   "B": "3",
+   "C": "6",
+   "D": "2",
+   "E": "50"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 12, 18 e 20.\n\n- **A:** Contou também o **9**.\n- **C:** É o total de **células**.\n- **D:** Esqueceu **um** dos valores.\n- **E:** É a **soma** desses valores.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0021",
+  "topico": "PEINF-10",
+  "enunciado": "Com A1 = 10, A2 = 4 e A3 = 2, a fórmula =A1-A2/A3 resulta em",
+  "alternativas": {
+   "A": "3",
+   "B": "12",
+   "C": "8",
+   "D": "6",
+   "E": "2"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A divisão vem antes: \\(10 - 2\\).\n\n- **A:** Fez a **subtração** primeiro.\n- **B:** **Somou** o resultado da divisão.\n- **D:** Ignorou a **divisão**.\n- **E:** Dividiu só os **dois últimos**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0022",
+  "topico": "PEINF-10",
+  "enunciado": "A fórmula =A1*$B$1 está em C1. Ao ser copiada para C4, ela se torna",
+  "alternativas": {
+   "A": "=A4*$B$1",
+   "B": "=$A$4*B4",
+   "C": "=A1*$B$1",
+   "D": "=D1*$B$1",
+   "E": "=A4*$B$4"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A referência relativa acompanha; a absoluta fica fixa.\n\n- **B:** Os cifrões não **trocam** de lugar.\n- **C:** A1 **não** tem cifrão: muda.\n- **D:** A cópia foi para **baixo**, e não para o lado.\n- **E:** O **cifrão** fixa B1.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0023",
+  "topico": "PEINF-10",
+  "enunciado": "A fórmula =SE(B2>=7;\"Aprovado\";\"Reprovado\"), com B2 = 7, mostra",
+  "alternativas": {
+   "A": "Reprovado",
+   "B": "Aprovado",
+   "C": "VERDADEIRO",
+   "D": "7",
+   "E": "#VALOR!"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O sinal >= inclui a igualdade.\n\n- **A:** Seria assim com o sinal **>**, sem igualdade.\n- **C:** Isso apareceria com a fórmula **=B2>=7**.\n- **D:** A função mostra o **texto** definido.\n- **E:** Não há **erro**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0024",
+  "topico": "PEINF-10",
+  "enunciado": "O erro **#DIV/0!** aparece quando a fórmula",
+  "alternativas": {
+   "A": "está em coluna estreita demais.",
+   "B": "não encontra o valor procurado na tabela dada.",
+   "C": "tem referência excluída.",
+   "D": "divide por zero ou por célula vazia.",
+   "E": "usa um nome de função errado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A célula vazia vale zero no cálculo.\n\n- **A:** Isso aparece como **#####**.\n- **B:** Isso é **#N/D**.\n- **C:** Isso é **#REF!**.\n- **E:** Isso é **#NOME?**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0025",
+  "topico": "PEINF-10",
+  "enunciado": "Uma célula com número mostra **#####**. A solução é",
+  "alternativas": {
+   "A": "inserir um gráfico.",
+   "B": "trocar o divisor.",
+   "C": "apagar a fórmula.",
+   "D": "corrigir o nome da função usada.",
+   "E": "aumentar a largura da coluna."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O número não cabe no espaço.\n\n- **A:** Não há **relação**.\n- **B:** O erro seria **#DIV/0!**.\n- **C:** Não há **erro** de cálculo.\n- **D:** O erro seria **#NOME?**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0026",
+  "topico": "PEINF-10",
+  "enunciado": "Para exibir somente as linhas de uma lista em que o município é \"Caruaru\", sem apagar as demais, usa-se",
+  "alternativas": {
+   "A": "o Filtro.",
+   "B": "Mesclar e Centralizar.",
+   "C": "Congelar Painéis.",
+   "D": "a Formatação Condicional.",
+   "E": "a Classificação."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** As outras linhas ficam ocultas.\n\n- **B:** **Une** células.\n- **C:** **Fixa** linhas ou colunas na tela.\n- **D:** Muda a **aparência**.\n- **E:** Muda a **ordem**, sem ocultar.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0027",
+  "topico": "PEINF-10",
+  "enunciado": "Uma planilha de 2.000 linhas perde o cabeçalho de vista quando se rola a tela. O recurso que resolve é",
+  "alternativas": {
+   "A": "Autosoma.",
+   "B": "Quebra de Texto Automática.",
+   "C": "Teste de Hipóteses.",
+   "D": "Validação de Dados.",
+   "E": "Congelar Painéis."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mantém a primeira linha visível.\n\n- **A:** **Soma** valores.\n- **B:** Mostra o texto em **várias linhas** da célula.\n- **C:** **Simula** resultados.\n- **D:** **Restringe** o que se digita.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0028",
+  "topico": "PEINF-10",
+  "enunciado": "Para destacar em vermelho, automaticamente, os estoques abaixo de 10 unidades, o recurso é",
+  "alternativas": {
+   "A": "Tabela Dinâmica.",
+   "B": "Filtro Avançado.",
+   "C": "Cor de Preenchimento.",
+   "D": "Formatação Condicional.",
+   "E": "Pincel de Formatação."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A cor muda conforme o valor.\n\n- **A:** **Resume** dados.\n- **B:** **Seleciona** linhas.\n- **C:** É aplicada **à mão**.\n- **E:** **Copia** formato, sem regra.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0029",
+  "topico": "PEINF-10",
+  "enunciado": "Para mostrar a **participação** de cada tipo de ocorrência no total do ano, o gráfico mais indicado é o",
+  "alternativas": {
+   "A": "de dispersão.",
+   "B": "de radar.",
+   "C": "de pizza.",
+   "D": "de ações.",
+   "E": "de linhas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mostra partes de um todo, com poucas categorias.\n\n- **A:** Mostra relação entre **duas variáveis**.\n- **B:** Compara **vários critérios**.\n- **D:** Mostra variação de **preços**.\n- **E:** Mostra **evolução** no tempo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0030",
+  "topico": "PEINF-10",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma sobre o Excel 2019 e assinale a alternativa com a sequência correta.\n\n( ) =SOMA(A1:A3) e =A1+A2+A3 dão o mesmo resultado, se houver só números.\n\n( ) =MÉDIA ignora células vazias.\n\n( ) Em =B$2, a coluna está fixa.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – F – V.",
+   "C": "F – V – F.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O cifrão fixa o que vem **depois** dele: em B$2, fica fixa a **linha** 2.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0031",
+  "topico": "PEINF-10",
+  "enunciado": "As células A1 a A5 contêm 4, 15, 9, 15 e 7. A fórmula =MAIOR(A1:A5;3) resulta em",
+  "alternativas": {
+   "A": "4",
+   "B": "9",
+   "C": "3",
+   "D": "7",
+   "E": "15"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Em ordem decrescente: 15, 15, **9**, 7, 4.\n\n- **A:** É o **menor**.\n- **C:** É a **posição** pedida.\n- **D:** Contou o 15 repetido só **uma** vez.\n- **E:** É o **primeiro** e o segundo maiores.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0032",
+  "topico": "PEINF-10",
+  "enunciado": "Com A1 = 8 e B1 = 3, a fórmula =SE(E(A1>5;B1>5);A1+B1;A1-B1) resulta em",
+  "alternativas": {
+   "A": "11",
+   "B": "24",
+   "C": "FALSO",
+   "D": "5",
+   "E": "8"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O \"E\" exige as duas condições; B1 > 5 é falsa, então \\(8 - 3\\).\n\n- **A:** Seria com a função **OU**.\n- **B:** **Multiplicou** os valores.\n- **C:** A função SE devolve o **cálculo**.\n- **E:** Mostrou só **A1**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0033",
+  "topico": "PEINF-10",
+  "enunciado": "As células A1:A4 contêm \"Recife\", \"Olinda\", \"Recife\" e \"Paulista\", e B1:B4, 10, 20, 30 e 40. A fórmula =SOMASE(A1:A4;\"Recife\";B1:B4) resulta em",
+  "alternativas": {
+   "A": "40",
+   "B": "100",
+   "C": "20",
+   "D": "10",
+   "E": "2"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(10 + 30\\).\n\n- **B:** Somou **todas** as linhas.\n- **C:** É a **média** dos dois valores.\n- **D:** Usou só a **primeira** ocorrência.\n- **E:** É a **quantidade** de \"Recife\" (CONT.SE).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0034",
+  "topico": "PEINF-10",
+  "enunciado": "A função PROCV(valor; tabela; coluna; FALSO) procura o valor",
+  "alternativas": {
+   "A": "em qualquer coluna.",
+   "B": "na primeira coluna da tabela.",
+   "C": "na primeira linha.",
+   "D": "de modo aproximado.",
+   "E": "na última coluna da tabela."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Com FALSO, exige correspondência exata; depois, devolve o dado da coluna indicada.\n\n- **A:** A busca é sempre na **primeira**.\n- **C:** Isso é **PROCH**.\n- **D:** Isso é com **VERDADEIRO**.\n- **E:** A busca é sempre na **primeira**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0035",
+  "topico": "PEINF-10",
+  "enunciado": "Com A1 = 2, B1 = 3 e C1 = 2, a fórmula =(A1+B1)^C1-B1*2 resulta em",
+  "alternativas": {
+   "A": "4",
+   "B": "31",
+   "C": "44",
+   "D": "5",
+   "E": "19"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(5^2 - 6\\).\n\n- **A:** Multiplicou a base por **2** em vez de elevar.\n- **B:** **Somou** 6.\n- **C:** Subtraiu **antes** de multiplicar por 2.\n- **D:** Calculou \\(2 + 3^2 - 6\\), sem os **parênteses**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0036",
+  "topico": "PEINF-10",
+  "enunciado": "A fórmula =$B2*C$1 está em D2. Copiada para E3, ela fica",
+  "alternativas": {
+   "A": "=$B2*C$1",
+   "B": "=$C3*D$1",
+   "C": "=$B3*D$1",
+   "D": "=$B2*D$1",
+   "E": "=$B3*D$2"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Desceu uma linha e andou uma coluna: só muda o que não tem cifrão.\n\n- **A:** As partes **relativas** mudam.\n- **B:** A coluna **B** está fixa.\n- **D:** A linha de **B** é relativa: muda para 3.\n- **E:** A linha **1** está fixa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0037",
+  "topico": "PEINF-10",
+  "enunciado": "Um setor quer impedir que se digite, na coluna \"Mês\", valor fora de 1 a 12. O recurso é",
+  "alternativas": {
+   "A": "Congelar Painéis.",
+   "B": "Filtro.",
+   "C": "Classificar.",
+   "D": "Formatação Condicional.",
+   "E": "Validação de Dados."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Recusa ou alerta sobre valores inválidos.\n\n- **A:** Só **fixa** a visualização.\n- **B:** Só **oculta** linhas.\n- **C:** Só **ordena**.\n- **D:** Só **destaca**; não impede.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0038",
+  "topico": "PEINF-10",
+  "enunciado": "O arquivo .csv caracteriza-se por",
+  "alternativas": {
+   "A": "manter gráficos e formatação das células e abas.",
+   "B": "impedir a edição.",
+   "C": "guardar só os dados, sem formatação.",
+   "D": "conter várias abas.",
+   "E": "ser exclusivo do Calc."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Separa-os por vírgula ou ponto e vírgula. Não mantém cores, gráficos nem fórmulas.\n\n- **A:** Isso é do **.xlsx** e do .ods.\n- **B:** É texto **editável**.\n- **D:** Guarda **uma** tabela.\n- **E:** Abre em **vários** programas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0039",
+  "topico": "PEINF-10",
+  "enunciado": "A célula A1 contém 7,456. A fórmula =ARRED(A1;1) resulta em",
+  "alternativas": {
+   "A": "7,5",
+   "B": "7,4",
+   "C": "7",
+   "D": "7,46",
+   "E": "8"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Uma casa decimal: o segundo algarismo, 5, arredonda para cima.\n\n- **B:** **Truncou** em vez de arredondar.\n- **C:** Usou **zero** casas.\n- **D:** Usou **duas** casas.\n- **E:** Arredondou para o **inteiro** acima.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0040",
+  "topico": "PEINF-10",
+  "enunciado": "Com A1 = 10, A2 vazia e A3 = 20, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. =MÉDIA(A1:A3) resulta em 15.\n\nII. =(A1+A2+A3)/3 resulta em 15.\n\nIII. =CONT.VALORES(A1:A3) resulta em 2.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A função MÉDIA divide por **2**, pois ignora a vazia. A conta manual divide por 3 e dá **10**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEINF-04-0013",
+  "topico": "PEINF-04",
+  "enunciado": "O programa que procura e remove códigos maliciosos do computador é o",
+  "alternativas": {
+   "A": "navegador.",
+   "B": "editor de fotos.",
+   "C": "compactador.",
+   "D": "antivírus.",
+   "E": "gerenciador de tarefas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** No Windows 11, já vem a Segurança do Windows.\n\n- **A:** Abre **páginas**.\n- **B:** Trata **imagens**.\n- **C:** **Reduz** arquivos.\n- **E:** Mostra **processos** em execução.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0014",
+  "topico": "PEINF-04",
+  "enunciado": "Garantir que a informação não seja alterada de forma indevida corresponde ao princípio da",
+  "alternativas": {
+   "A": "integridade.",
+   "B": "confidencialidade.",
+   "C": "elasticidade.",
+   "D": "disponibilidade.",
+   "E": "portabilidade."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O dado permanece correto e completo.\n\n- **B:** Trata de **quem pode ver**.\n- **C:** É característica da **nuvem**.\n- **D:** Trata do acesso **quando necessário**.\n- **E:** Trata de **levar** dados a outro serviço.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0015",
+  "topico": "PEINF-04",
+  "enunciado": "Um sistema que permanece acessível sempre que os usuários autorizados precisam atende ao princípio da",
+  "alternativas": {
+   "A": "confidencialidade.",
+   "B": "disponibilidade.",
+   "C": "irretratabilidade.",
+   "D": "autenticidade.",
+   "E": "integridade."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Evita interrupções do serviço.\n\n- **A:** Trata do **sigilo**.\n- **C:** Impede **negar** a autoria.\n- **D:** Trata da **origem** da informação.\n- **E:** Trata da **correção** dos dados.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0016",
+  "topico": "PEINF-04",
+  "enunciado": "O programa que registra o que a pessoa digita, para roubar senhas, é um",
+  "alternativas": {
+   "A": "*firewall*.",
+   "B": "*cookie*.",
+   "C": "*backup*.",
+   "D": "*patch*.",
+   "E": "*keylogger*."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É um tipo de *spyware*.\n\n- **A:** É **proteção** de rede.\n- **B:** É arquivo de **site** no navegador.\n- **C:** É **cópia** de segurança.\n- **D:** É **correção** de programa.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0017",
+  "topico": "PEINF-04",
+  "enunciado": "A autenticação em dois fatores combina, por exemplo,",
+  "alternativas": {
+   "A": "senha e código enviado ao celular.",
+   "B": "e-mail e telefone cadastrados no sistema.",
+   "C": "nome completo e CPF.",
+   "D": "senha e nome de usuário.",
+   "E": "duas senhas diferentes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Algo que se sabe e algo que se tem.\n\n- **B:** São **dados** de contato.\n- **C:** São **dados** pessoais, e não fatores.\n- **D:** O nome **não** é fator secreto.\n- **E:** As duas são \"algo que se **sabe**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0018",
+  "topico": "PEINF-04",
+  "enunciado": "Manter o sistema operacional atualizado é importante, principalmente, porque as atualizações",
+  "alternativas": {
+   "A": "apagam os arquivos antigos.",
+   "B": "corrigem falhas de segurança.",
+   "C": "aumentam o tamanho do monitor.",
+   "D": "aceleram a internet contratada.",
+   "E": "dispensam o uso de senha."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Falhas conhecidas são exploradas por invasores.\n\n- **A:** Elas **não** apagam documentos.\n- **C:** Não alteram o **hardware**.\n- **D:** O plano é o **mesmo**.\n- **E:** A senha continua **necessária**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0019",
+  "topico": "PEINF-04",
+  "enunciado": "O programa malicioso que se apresenta como útil ou inofensivo, mas abre caminho para invasões, é o",
+  "alternativas": {
+   "A": "*adware*.",
+   "B": "*worm*.",
+   "C": "*ransomware*.",
+   "D": "cavalo de troia.",
+   "E": "*rootkit*."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Depende de o usuário executá-lo, enganado.\n\n- **A:** Exibe **propaganda**.\n- **B:** **Espalha-se** sozinho pela rede.\n- **C:** **Sequestra** arquivos.\n- **E:** **Esconde** a presença do invasor.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0020",
+  "topico": "PEINF-04",
+  "enunciado": "Um código malicioso se espalha sozinho pela rede, de computador em computador, sem que ninguém abra arquivo. Trata-se de um",
+  "alternativas": {
+   "A": "*hoax*.",
+   "B": "cavalo de troia.",
+   "C": "vírus.",
+   "D": "*keylogger*.",
+   "E": "*worm*."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Explora falhas e se replica por conta própria.\n\n- **A:** É **boato**.\n- **B:** Precisa ser **executado** pelo usuário.\n- **C:** Precisa de um **arquivo hospedeiro** executado.\n- **D:** Registra o que é **digitado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0021",
+  "topico": "PEINF-04",
+  "enunciado": "Um funcionário recebe ligação de alguém que se diz \"do suporte\" e pede sua senha. A atitude correta é",
+  "alternativas": {
+   "A": "informar só metade da senha.",
+   "B": "enviar a senha por e-mail.",
+   "C": "recusar e avisar o setor responsável.",
+   "D": "pedir que ligue mais tarde.",
+   "E": "informar a senha e trocá-la depois."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Suporte legítimo não pede senha: é engenharia social.\n\n- **A:** Facilita a **descoberta**.\n- **B:** **Expõe** a senha por escrito.\n- **D:** Mantém o **risco** e não avisa ninguém.\n- **E:** O invasor já teria **entrado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0022",
+  "topico": "PEINF-04",
+  "enunciado": "Um sistema de prevenção de intrusão (IPS) diferencia-se de um de detecção (IDS) porque o IPS",
+  "alternativas": {
+   "A": "apenas registra o ataque para consulta.",
+   "B": "faz cópias de segurança dos dados.",
+   "C": "substitui o uso de senhas.",
+   "D": "só funciona sem internet.",
+   "E": "pode bloquear o ataque automaticamente."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O IDS detecta e alerta.\n\n- **A:** Isso descreve melhor o **IDS**.\n- **B:** Isso é **backup**.\n- **C:** Não faz **autenticação**.\n- **D:** Analisa justamente o tráfego de **rede**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0023",
+  "topico": "PEINF-04",
+  "enunciado": "Sobre a criptografia **simétrica**, é correto afirmar que",
+  "alternativas": {
+   "A": "é sempre mais lenta que a assimétrica.",
+   "B": "a mesma chave cifra e decifra.",
+   "C": "usa uma chave pública e outra privada.",
+   "D": "não usa chave.",
+   "E": "só serve para imagens."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Por isso, a chave precisa ser compartilhada com segurança.\n\n- **A:** Em geral, é mais **rápida**.\n- **C:** Isso é a **assimétrica**.\n- **D:** Toda cifra desse tipo usa **chave**.\n- **E:** Serve para **qualquer** dado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0024",
+  "topico": "PEINF-04",
+  "enunciado": "A senha **mais** resistente a tentativas de adivinhação, entre as alternativas, é",
+  "alternativas": {
+   "A": "Vento7-lapis-Mar!ola29",
+   "B": "senha123",
+   "C": "12345678",
+   "D": "Bombeiro",
+   "E": "joao1990"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Longa, com palavras sem relação e caracteres variados.\n\n- **B:** Está entre as mais **usadas**.\n- **C:** **Sequência** óbvia.\n- **D:** Palavra **de dicionário**.\n- **E:** Nome e ano de **nascimento**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0025",
+  "topico": "PEINF-04",
+  "enunciado": "Um pen drive encontrado no pátio do quartel deve ser",
+  "alternativas": {
+   "A": "conectado a qualquer computador, para achar o dono.",
+   "B": "formatado no computador do comandante.",
+   "C": "conectado com a internet desligada, por ser seguro.",
+   "D": "entregue ao setor de TI, sem ser conectado.",
+   "E": "usado normalmente após retirar a poeira."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Pode ter sido deixado de propósito, com código malicioso.\n\n- **A:** É o que o **golpista** espera.\n- **B:** Só conectá-lo já traz **risco**.\n- **C:** O código pode agir **sem** internet.\n- **E:** O risco está no **conteúdo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0026",
+  "topico": "PEINF-04",
+  "enunciado": "Um ataque deixou o site da corporação fora do ar porque milhares de máquinas o acessaram ao mesmo tempo. Esse ataque é o",
+  "alternativas": {
+   "A": "*hoax*.",
+   "B": "*spyware*.",
+   "C": "*keylogger*.",
+   "D": "DDoS.",
+   "E": "*phishing*."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Negação de serviço distribuída: atinge a disponibilidade.\n\n- **A:** Espalha **boato**.\n- **B:** **Espiona** o usuário.\n- **C:** Registra a **digitação**.\n- **E:** **Engana** pessoas para obter dados.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0027",
+  "topico": "PEINF-04",
+  "enunciado": "A política de \"privilégio mínimo\" determina que cada usuário tenha",
+  "alternativas": {
+   "A": "a menor senha possível.",
+   "B": "só os acessos necessários à sua função.",
+   "C": "a mesma senha dos colegas de setor.",
+   "D": "acesso somente aos fins de semana.",
+   "E": "acesso total, para agilizar o serviço."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Limita o dano em caso de erro ou invasão.\n\n- **A:** Senha curta é **fraca**.\n- **C:** Impede saber **quem** fez o quê.\n- **D:** Não trata de **horário**.\n- **E:** **Amplia** o risco.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0028",
+  "topico": "PEINF-04",
+  "enunciado": "Assinale a alternativa **INCORRETA** quanto à segurança da informação.",
+  "alternativas": {
+   "A": "O antivírus atualizado elimina todos os riscos.",
+   "B": "Programas piratas podem trazer códigos maliciosos.",
+   "C": "O bloqueio de tela protege o computador na ausência do usuário.",
+   "D": "O backup ajuda a recuperar dados após um ataque.",
+   "E": "O treinamento reduz o sucesso de golpes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Nenhuma ferramenta isolada garante proteção total.\n\n- **B:** **Correta**.\n- **C:** **Correta**.\n- **D:** **Correta**.\n- **E:** **Correta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0029",
+  "topico": "PEINF-04",
+  "enunciado": "O certificado digital, usado em assinaturas eletrônicas, tem a função de",
+  "alternativas": {
+   "A": "apagar vírus de anexos.",
+   "B": "bloquear propagandas.",
+   "C": "vincular uma chave pública à identidade do titular.",
+   "D": "aumentar a velocidade da conexão com o site do órgão.",
+   "E": "guardar cópias dos documentos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É emitido por uma autoridade certificadora.\n\n- **A:** Isso é do **antivírus**.\n- **B:** Isso é de **bloqueador** de anúncios.\n- **D:** Não altera a **rede**.\n- **E:** Isso é **backup**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0030",
+  "topico": "PEINF-04",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O firewall controla o tráfego que entra e sai da rede.\n\n( ) O *spyware* coleta informações do usuário sem autorização.\n\n( ) A biometria é um fator do tipo \"algo que se sabe\".",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – F – F.",
+   "C": "V – V – F.",
+   "D": "F – V – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Digital, rosto e íris são \"algo que se **é**\". Senha é \"algo que se sabe\"; o celular é \"algo que se tem\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0031",
+  "topico": "PEINF-04",
+  "enunciado": "Uma mensagem afirma: \"Sua conta será bloqueada em 1 hora! Clique aqui\". O principal sinal de golpe é",
+  "alternativas": {
+   "A": "o uso da palavra \"conta\".",
+   "B": "a mensagem ser curta.",
+   "C": "o texto estar em português.",
+   "D": "a mensagem ter chegado pela manhã ou de madrugada.",
+   "E": "a urgência para fazer clicar sem pensar."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Técnica típica de *phishing*.\n\n- **A:** É palavra **comum**.\n- **B:** O **tamanho** não indica golpe.\n- **C:** Golpes usam a **língua** da vítima.\n- **D:** O **horário** não indica golpe.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0032",
+  "topico": "PEINF-04",
+  "enunciado": "Ana assina digitalmente um documento e o envia a Beto. Para **conferir** a assinatura, Beto usa",
+  "alternativas": {
+   "A": "a chave pública de Beto.",
+   "B": "a chave privada de Beto.",
+   "C": "a senha do e-mail de Ana.",
+   "D": "a chave pública de Ana.",
+   "E": "a chave privada de Ana."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ana assina com a privada; qualquer pessoa confere com a pública.\n\n- **A:** Serviria para **cifrar** mensagens a ele.\n- **B:** Serviria para **decifrar** mensagens enviadas a ele.\n- **C:** Senha **não** confere assinatura.\n- **E:** Ela é **secreta** e só Ana a possui.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0033",
+  "topico": "PEINF-04",
+  "enunciado": "Um hash de um arquivo foi publicado junto com o download. Depois de baixar, o usuário calcula o hash e obtém valor **diferente**. Conclui-se que",
+  "alternativas": {
+   "A": "o arquivo é maior que o original, com certeza.",
+   "B": "o arquivo está cifrado com a senha do usuário.",
+   "C": "o arquivo baixado não é idêntico ao original.",
+   "D": "a internet do usuário é lenta.",
+   "E": "o arquivo é idêntico, pois o hash muda sempre."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O hash verifica a integridade.\n\n- **A:** O hash não informa **tamanho**.\n- **B:** Hash **não** é cifra reversível.\n- **D:** Não há essa **relação**.\n- **E:** O mesmo conteúdo gera o **mesmo** hash.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0034",
+  "topico": "PEINF-04",
+  "enunciado": "Um invasor obteve a senha de um servidor público, mas não conseguiu entrar no sistema. A explicação mais provável é",
+  "alternativas": {
+   "A": "a exigência de segundo fator de autenticação.",
+   "B": "o site estar em português.",
+   "C": "o backup ter sido feito na véspera pela equipe de TI.",
+   "D": "o uso de monitor com filtro.",
+   "E": "a senha ser muito longa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A senha, sozinha, não bastou.\n\n- **B:** Não influi no **acesso**.\n- **C:** Backup **não** impede acesso.\n- **D:** Protege contra olhares, e **não** contra login.\n- **E:** Ela já havia sido **obtida**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0035",
+  "topico": "PEINF-04",
+  "enunciado": "Após confirmar um ataque de *ransomware* em um computador da rede, a **primeira** medida deve ser",
+  "alternativas": {
+   "A": "pagar o resgate imediatamente.",
+   "B": "reiniciar todos os servidores.",
+   "C": "avisar os criminosos por e-mail.",
+   "D": "conectar o HD de backup à máquina.",
+   "E": "isolar a máquina da rede."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Impede que o ataque alcance outros equipamentos.\n\n- **A:** Não garante a **recuperação** e financia o crime.\n- **B:** Pode **espalhar** ou apagar evidências.\n- **C:** Não **contém** o ataque.\n- **D:** O backup também seria **cifrado**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0036",
+  "topico": "PEINF-04",
+  "enunciado": "Um órgão usa firewall de última geração, mas sofreu vazamento porque um funcionário enviou uma planilha ao e-mail errado. Isso mostra que",
+  "alternativas": {
+   "A": "firewalls são inúteis.",
+   "B": "a segurança depende também de pessoas e processos.",
+   "C": "planilhas não podem ser usadas em órgãos públicos.",
+   "D": "o firewall estava desligado.",
+   "E": "o antivírus deveria corrigir endereços."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Tecnologia não corrige todo erro humano.\n\n- **A:** Eles protegem contra **outras** ameaças.\n- **C:** O problema foi o **envio**.\n- **D:** Ele não impede **todo** envio legítimo.\n- **E:** Não é essa a sua **função**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0037",
+  "topico": "PEINF-04",
+  "enunciado": "No acesso remoto a um sistema, a VPN garante o sigilo dos dados",
+  "alternativas": {
+   "A": "depois de impressos.",
+   "B": "no caminho entre o usuário e a rede da organização.",
+   "C": "dentro do computador infectado do usuário, em qualquer caso.",
+   "D": "mesmo que a senha seja divulgada.",
+   "E": "em qualquer site, por torná-lo confiável."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O túnel cifra a transmissão.\n\n- **A:** O papel está **fora** da rede.\n- **C:** Um *malware* local ainda **vê** os dados.\n- **D:** Quem tem a senha **entra**.\n- **E:** A VPN não **atesta** sites.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0038",
+  "topico": "PEINF-04",
+  "enunciado": "Quanto à Lei Geral de Proteção de Dados (LGPD), é exemplo de dado pessoal **sensível**",
+  "alternativas": {
+   "A": "a informação sobre a saúde de uma pessoa.",
+   "B": "o CNPJ de uma empresa.",
+   "C": "o nome da rua do quartel.",
+   "D": "o número de viaturas da unidade e de suas equipes.",
+   "E": "a previsão do tempo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A lei dá proteção especial a dados de saúde, origem racial, religião e biometria, entre outros.\n\n- **B:** É de **pessoa jurídica**.\n- **C:** Não é dado de **pessoa**.\n- **D:** Não é dado de **pessoa**.\n- **E:** Não é dado de **pessoa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0039",
+  "topico": "PEINF-04",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. *Phishing* direcionado a uma pessoa específica, com dados reais dela, é chamado de *spear phishing*.\n\nII. O *rootkit* tem por finalidade esconder a presença de um invasor.\n\nIII. Um arquivo PDF nunca pode conter código malicioso.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Documentos também podem explorar **falhas** dos leitores ou trazer links maliciosos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-04-0040",
+  "topico": "PEINF-04",
+  "enunciado": "Um servidor registra quem acessou cada prontuário, com data e hora. Esses registros (*logs*) servem, principalmente, para",
+  "alternativas": {
+   "A": "aumentar a memória do servidor.",
+   "B": "substituir as cópias de segurança.",
+   "C": "impedir que os prontuários sejam lidos por qualquer pessoa.",
+   "D": "traduzir os prontuários.",
+   "E": "auditar acessos e apurar responsabilidades."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Permitem reconstruir o que ocorreu.\n\n- **A:** Eles **ocupam** espaço.\n- **B:** Não **copiam** os dados.\n- **C:** Só **registram**; quem impede é o controle de acesso.\n- **D:** Não há essa **função**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEINF-08-0013",
+  "topico": "PEINF-08",
+  "enunciado": "No Windows 11, a barra de tarefas fica, por padrão,",
+  "alternativas": {
+   "A": "na parte superior.",
+   "B": "na parte inferior da tela.",
+   "C": "à esquerda, na vertical.",
+   "D": "escondida até o usuário instalar um programa.",
+   "E": "fora da tela principal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Com os ícones centralizados.\n\n- **A:** Não é a posição **padrão**.\n- **C:** Não é a posição **padrão**.\n- **D:** Ela já vem **visível**.\n- **E:** Ela fica na **principal**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0014",
+  "topico": "PEINF-08",
+  "enunciado": "O atalho Win+E, no Windows 11, abre",
+  "alternativas": {
+   "A": "a pesquisa.",
+   "B": "a área de trabalho.",
+   "C": "a tela de bloqueio.",
+   "D": "as Configurações.",
+   "E": "o Explorador de Arquivos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"E\" de *Explorer*.\n\n- **A:** Isso é **Win+S**.\n- **B:** Isso é **Win+D**.\n- **C:** Isso é **Win+L**.\n- **D:** Isso é **Win+I**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0015",
+  "topico": "PEINF-08",
+  "enunciado": "Para bloquear o computador ao sair da mesa, o atalho é",
+  "alternativas": {
+   "A": "Ctrl+Z.",
+   "B": "Win+D.",
+   "C": "Win+L.",
+   "D": "Alt+Tab.",
+   "E": "Win+V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Exige senha ou PIN para voltar.\n\n- **A:** **Desfaz** a última ação.\n- **B:** Mostra a **área de trabalho**.\n- **D:** **Alterna** janelas.\n- **E:** Abre o **histórico** da área de transferência.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0016",
+  "topico": "PEINF-08",
+  "enunciado": "No Prompt de Comando, o comando que limpa a tela é",
+  "alternativas": {
+   "A": "cls",
+   "B": "cd",
+   "C": "md",
+   "D": "dir",
+   "E": "exit"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Apaga o que está escrito na janela.\n\n- **B:** **Muda** de pasta.\n- **C:** **Cria** pasta.\n- **D:** **Lista** arquivos.\n- **E:** **Fecha** o Prompt.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0017",
+  "topico": "PEINF-08",
+  "enunciado": "O Gerenciador de Tarefas pode ser aberto diretamente com",
+  "alternativas": {
+   "A": "Win+P.",
+   "B": "Ctrl+Shift+Esc.",
+   "C": "Ctrl+Shift+N.",
+   "D": "Win+Setas.",
+   "E": "Alt+F4."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Mostra processos e desempenho.\n\n- **A:** Escolhe o modo de **projeção**.\n- **C:** No Explorador, cria **pasta**.\n- **D:** **Ajusta** a janela na tela.\n- **E:** **Fecha** a janela ativa.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0018",
+  "topico": "PEINF-08",
+  "enunciado": "A Lixeira do Windows serve para",
+  "alternativas": {
+   "A": "guardar arquivos excluídos.",
+   "B": "compactar arquivos antigos.",
+   "C": "desinstalar programas.",
+   "D": "guardar cópias de segurança.",
+   "E": "apagar vírus."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Até que seja esvaziada.\n\n- **B:** Não é essa a **função**.\n- **C:** Isso é em **Configurações**.\n- **D:** Não é **backup**.\n- **E:** Isso é do **antivírus**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0019",
+  "topico": "PEINF-08",
+  "enunciado": "No Windows 11, para capturar só uma parte da tela, usa-se",
+  "alternativas": {
+   "A": "Win+E.",
+   "B": "Ctrl+P.",
+   "C": "Win+Shift+S.",
+   "D": "Win+L.",
+   "E": "Alt+Tab."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Abre a Ferramenta de Captura.\n\n- **A:** Abre o **Explorador**.\n- **B:** **Imprime**.\n- **D:** **Bloqueia** o computador.\n- **E:** **Alterna** janelas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0020",
+  "topico": "PEINF-08",
+  "enunciado": "O histórico da área de transferência, que guarda vários itens copiados, é aberto com",
+  "alternativas": {
+   "A": "Win+C.",
+   "B": "Ctrl+Shift+V.",
+   "C": "Alt+V.",
+   "D": "Ctrl+V.",
+   "E": "Win+V."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Na primeira vez, é preciso ativá-lo.\n\n- **A:** Não é o atalho do **histórico**.\n- **B:** Em alguns programas, cola **sem formatação**.\n- **C:** Não tem essa **função** no sistema.\n- **D:** Cola só o **último** item.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0021",
+  "topico": "PEINF-08",
+  "enunciado": "Um programa parou de responder. A maneira adequada de encerrá-lo é",
+  "alternativas": {
+   "A": "mudar o papel de parede.",
+   "B": "usar \"Finalizar tarefa\" no Gerenciador de Tarefas.",
+   "C": "desinstalar o Windows.",
+   "D": "apagar o atalho do programa.",
+   "E": "desligar o computador da tomada e religar em seguida."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Fecha o programa travado sem desligar o computador.\n\n- **A:** Não há **efeito**.\n- **C:** Medida **desproporcional**.\n- **D:** O processo **continua**.\n- **E:** Pode **corromper** arquivos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0022",
+  "topico": "PEINF-08",
+  "enunciado": "No Prompt, o comando para **criar** uma pasta chamada \"Escalas\" é",
+  "alternativas": {
+   "A": "del Escalas",
+   "B": "rd Escalas",
+   "C": "md Escalas",
+   "D": "ren Escalas",
+   "E": "cd Escalas"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** *Make directory*; também se usa mkdir.\n\n- **A:** **Apaga** arquivos.\n- **B:** **Remove** a pasta.\n- **D:** **Renomeia**, e exige o novo nome.\n- **E:** **Entra** na pasta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0023",
+  "topico": "PEINF-08",
+  "enunciado": "No Prompt, para copiar o arquivo \"nota.txt\" para a pasta D:\\Bkp, usa-se",
+  "alternativas": {
+   "A": "type nota.txt D:\\Bkp",
+   "B": "ren nota.txt D:\\Bkp",
+   "C": "move nota.txt D:\\Bkp",
+   "D": "del nota.txt D:\\Bkp",
+   "E": "copy nota.txt D:\\Bkp"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Copia e mantém o original.\n\n- **A:** **Mostra** o conteúdo.\n- **B:** **Renomeia**.\n- **C:** **Move**: o original sai do lugar.\n- **D:** **Apaga**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0024",
+  "topico": "PEINF-08",
+  "enunciado": "O comando **ipconfig** é usado para",
+  "alternativas": {
+   "A": "mostrar as configurações de rede do computador.",
+   "B": "listar arquivos.",
+   "C": "testar se outro computador responde ao chamado.",
+   "D": "mostrar a versão do Windows.",
+   "E": "formatar um disco."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Endereço IP, máscara e gateway.\n\n- **B:** Isso é **dir**.\n- **C:** Isso é **ping**.\n- **D:** Isso é **ver** ou winver.\n- **E:** Isso é **format**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0025",
+  "topico": "PEINF-08",
+  "enunciado": "No Painel de Controle, para ver os dispositivos de hardware instalados e verificar drivers, usa-se",
+  "alternativas": {
+   "A": "as Opções de Energia.",
+   "B": "as Opções da Internet.",
+   "C": "o Firewall do Windows Defender.",
+   "D": "o Gerenciador de Dispositivos.",
+   "E": "as Contas de Usuário."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mostra alertas nos itens com problema.\n\n- **A:** Tratam de **suspensão** e economia.\n- **B:** Ajustam a **navegação**.\n- **C:** Controla **tráfego** de rede.\n- **E:** Tratam de **usuários**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0026",
+  "topico": "PEINF-08",
+  "enunciado": "Um servidor vai apresentar slides com o notebook ligado a um projetor e quer ver suas anotações no notebook. O modo de projeção (Win+P) adequado é",
+  "alternativas": {
+   "A": "Estender.",
+   "B": "Duplicar.",
+   "C": "Somente segunda tela.",
+   "D": "Somente tela do PC.",
+   "E": "Modo avião."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cada tela mostra um conteúdo diferente.\n\n- **B:** As duas telas ficam **iguais**.\n- **C:** O notebook fica **sem imagem**.\n- **D:** O projetor fica **sem imagem**.\n- **E:** **Desliga** conexões sem fio.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0027",
+  "topico": "PEINF-08",
+  "enunciado": "No Windows 11, o recurso que organiza até quatro janelas (ou mais, conforme a tela) em posições predefinidas chama-se",
+  "alternativas": {
+   "A": "Histórico de Arquivos.",
+   "B": "BitLocker.",
+   "C": "Windows Update.",
+   "D": "Layouts de Ajuste (*Snap*).",
+   "E": "Limpeza de Disco."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Aparecem ao passar o mouse no botão maximizar.\n\n- **A:** Faz **cópias**.\n- **B:** **Criptografa** a unidade.\n- **C:** **Atualiza** o sistema.\n- **E:** Remove arquivos **temporários**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0028",
+  "topico": "PEINF-08",
+  "enunciado": "Assinale a alternativa **INCORRETA** a respeito do Windows 11.",
+  "alternativas": {
+   "A": "Permite várias contas de usuário.",
+   "B": "Não permite trocar o papel de parede.",
+   "C": "Permite abrir abas no Explorador de Arquivos.",
+   "D": "Tem menu Iniciar com aplicativos fixados.",
+   "E": "Traz a Segurança do Windows."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A personalização é permitida.\n\n- **A:** **Correta**.\n- **C:** **Correta**, nas versões atualizadas.\n- **D:** **Correta**.\n- **E:** **Correta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0029",
+  "topico": "PEINF-08",
+  "enunciado": "O **BitLocker**, presente em edições como a Pro do Windows 11, serve para",
+  "alternativas": {
+   "A": "remover programas.",
+   "B": "fazer backup na nuvem da Microsoft.",
+   "C": "acelerar a internet.",
+   "D": "editar vídeos.",
+   "E": "criptografar a unidade de disco."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Protege os dados se o equipamento for roubado.\n\n- **A:** Isso é em **Configurações**.\n- **B:** Isso é do **OneDrive**.\n- **C:** Não altera a **rede**.\n- **D:** Isso é do **Clipchamp**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0030",
+  "topico": "PEINF-08",
+  "enunciado": "Relacione os comandos às funções e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. ren\n\n2. type\n\n3. rd\n\n( ) Remover uma pasta.\n\n( ) Mudar o nome de um arquivo.\n\n( ) Mostrar o conteúdo de um arquivo de texto.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "3 – 2 – 1.",
+   "C": "2 – 1 – 3.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **ren** vem de *rename*; **type** exibe o texto; **rd**, de *remove directory*.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0031",
+  "topico": "PEINF-08",
+  "enunciado": "A opção do Windows 11 que salva o estado dos programas no disco e desliga o computador, para retomar depois de onde parou, é",
+  "alternativas": {
+   "A": "Bloquear.",
+   "B": "Reiniciar.",
+   "C": "Hibernar.",
+   "D": "Suspender.",
+   "E": "Sair."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Não gasta energia e mantém o trabalho.\n\n- **A:** Só **exige** senha para voltar.\n- **B:** **Fecha** os programas e liga de novo.\n- **D:** Mantém os dados na **RAM**, com pequeno consumo.\n- **E:** **Encerra** a sessão do usuário.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0032",
+  "topico": "PEINF-08",
+  "enunciado": "No Prompt, em \"C:\\\", o usuário digita **cd Dados\\2026**. A pasta 2026 existe dentro de Dados. O caminho atual passa a ser",
+  "alternativas": {
+   "A": "C:\\Dados",
+   "B": "C:\\2026\\Dados",
+   "C": "C:\\2026",
+   "D": "C:\\Dados\\2026",
+   "E": "D:\\2026"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O caminho relativo é somado à pasta atual.\n\n- **A:** Parou **antes** de 2026.\n- **B:** A ordem está **invertida**.\n- **C:** Falta a pasta **Dados**.\n- **E:** A unidade **não** mudou.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0033",
+  "topico": "PEINF-08",
+  "enunciado": "O comando `copy *.txt D:\\Textos` faz com que",
+  "alternativas": {
+   "A": "os .txt de todas as pastas do disco sejam copiados.",
+   "B": "todos os .txt da pasta atual sejam copiados.",
+   "C": "os .txt da pasta de destino sejam apagados.",
+   "D": "todos os arquivos da pasta sejam movidos.",
+   "E": "só um arquivo de nome \"asterisco\" seja copiado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O asterisco vale por qualquer nome.\n\n- **A:** Vale só para a pasta **atual**.\n- **C:** Não **apaga** nada.\n- **D:** Copia, e só os **.txt**.\n- **E:** O asterisco é **curinga**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0034",
+  "topico": "PEINF-08",
+  "enunciado": "O computador demora a iniciar porque muitos programas abrem com o Windows. A solução adequada é",
+  "alternativas": {
+   "A": "desativar itens em Aplicativos de Inicialização.",
+   "B": "aumentar o brilho da tela e trocar o papel de parede.",
+   "C": "apagar a pasta Windows.",
+   "D": "desligar o firewall.",
+   "E": "esvaziar a impressora."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pelo Gerenciador de Tarefas ou pelas Configurações.\n\n- **B:** Não há **relação**.\n- **C:** **Inutilizaria** o sistema.\n- **D:** Reduz a **segurança** e não resolve.\n- **E:** Não há **relação**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0035",
+  "topico": "PEINF-08",
+  "enunciado": "Um computador recebe endereço IP, mas não abre sites pelo nome; ao digitar o endereço IP do site, ele abre. O problema está, provavelmente,",
+  "alternativas": {
+   "A": "no cabo de energia.",
+   "B": "na placa de vídeo.",
+   "C": "na resolução de nomes (DNS).",
+   "D": "no teclado.",
+   "E": "no provedor, que está sem sinal."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A conexão funciona; falha a tradução do nome.\n\n- **A:** O computador está **ligado**.\n- **B:** Não afeta a **rede**.\n- **D:** Não há **relação**.\n- **E:** O acesso por IP **funciona**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0036",
+  "topico": "PEINF-08",
+  "enunciado": "A **Restauração do Sistema** do Windows permite",
+  "alternativas": {
+   "A": "instalar o Windows em outro computador pela rede local.",
+   "B": "apagar todos os arquivos pessoais.",
+   "C": "atualizar o antivírus.",
+   "D": "recuperar qualquer documento apagado.",
+   "E": "voltar configurações e programas a um ponto anterior."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Não é feita para recuperar documentos pessoais.\n\n- **A:** Não é essa a **função**.\n- **B:** Eles são **preservados**.\n- **C:** Não é essa a **função**.\n- **D:** Documentos **não** são o alvo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0037",
+  "topico": "PEINF-08",
+  "enunciado": "Para que uma criança use o computador da família com restrição de horário e de sites, o recurso indicado é",
+  "alternativas": {
+   "A": "área de trabalho virtual.",
+   "B": "conta de administrador para a criança.",
+   "C": "compactar os programas.",
+   "D": "modo de segurança.",
+   "E": "conta infantil com controle dos pais."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O Microsoft Family permite definir limites.\n\n- **A:** Só **separa** janelas.\n- **B:** Daria **controle total**.\n- **C:** Não **restringe** o uso.\n- **D:** Serve para **diagnóstico**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0038",
+  "topico": "PEINF-08",
+  "enunciado": "O comando **dir /s relatorio.pdf**, executado em C:\\Users, tem a finalidade de",
+  "alternativas": {
+   "A": "mostrar só arquivos do sistema.",
+   "B": "procurar o arquivo também nas subpastas.",
+   "C": "apagar o arquivo em todas as pastas do usuário.",
+   "D": "salvar o arquivo com outro nome.",
+   "E": "abrir o arquivo no navegador."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A opção /s inclui os subdiretórios.\n\n- **A:** O filtro é pelo **nome** dado.\n- **C:** Isso seria **del /s**.\n- **D:** Isso seria **ren**.\n- **E:** O dir só **lista**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0039",
+  "topico": "PEINF-08",
+  "enunciado": "Analise as assertivas sobre o Prompt de Comando e assinale a alternativa que aponta a(s) correta(s).\n\nI. O comando **cd ..** sobe um nível na estrutura de pastas.\n\nII. O comando **move** mantém o arquivo na pasta de origem.\n\nIII. A tecla de seta para cima repete comandos já digitados.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Quem mantém o original é o **copy**. O move transfere o arquivo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0040",
+  "topico": "PEINF-08",
+  "enunciado": "Um computador antigo, sem TPM 2.0, não atende aos requisitos do Windows 11. O TPM é",
+  "alternativas": {
+   "A": "um cabo de rede.",
+   "B": "um programa de planilhas.",
+   "C": "uma versão do Windows.",
+   "D": "um componente de segurança.",
+   "E": "um tipo de monitor."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Módulo de segurança usado, por exemplo, pelo BitLocker.\n\n- **A:** Não trata de **conexão**.\n- **B:** É componente de **hardware** ou firmware.\n- **C:** É **requisito** do sistema.\n- **E:** É ligado à **segurança**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

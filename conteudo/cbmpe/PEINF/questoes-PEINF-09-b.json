@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEINF-09-0013",
+  "topico": "PEINF-09",
+  "enunciado": "A extensão padrão de um documento salvo no Word 2019 é",
+  "alternativas": {
+   "A": ".txt",
+   "B": ".docx",
+   "C": ".pptx",
+   "D": ".odt",
+   "E": ".xlsx"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Formato atual do Word.\n\n- **A:** É de **texto simples**, sem formatação.\n- **C:** É do **PowerPoint**.\n- **D:** É do **Writer**.\n- **E:** É do **Excel**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0014",
+  "topico": "PEINF-09",
+  "enunciado": "No Word e no Writer, o atalho para **imprimir** é",
+  "alternativas": {
+   "A": "Ctrl+Z.",
+   "B": "Ctrl+X.",
+   "C": "Ctrl+P.",
+   "D": "Ctrl+I.",
+   "E": "Ctrl+V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"P\" de *print*.\n\n- **A:** **Desfaz**.\n- **B:** **Recorta**.\n- **D:** Aplica **itálico**.\n- **E:** **Cola**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0015",
+  "topico": "PEINF-09",
+  "enunciado": "O recurso que coloca um texto em duas ou mais faixas verticais, como em um jornal, é",
+  "alternativas": {
+   "A": "Colunas.",
+   "B": "Cabeçalho.",
+   "C": "Bordas.",
+   "D": "Recuo.",
+   "E": "Marcadores."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Fica na guia Layout, no Word 2019.\n\n- **B:** Fica no **topo** das páginas.\n- **C:** Contornam **texto** ou página.\n- **D:** Afasta o **parágrafo** da margem.\n- **E:** Criam **listas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0016",
+  "topico": "PEINF-09",
+  "enunciado": "O texto que se repete na parte **inferior** de todas as páginas fica no",
+  "alternativas": {
+   "A": "cabeçalho.",
+   "B": "rodapé.",
+   "C": "título.",
+   "D": "sumário.",
+   "E": "comentário."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Costuma trazer o número da página.\n\n- **A:** Fica na parte **superior**.\n- **C:** Aparece no **corpo** do texto.\n- **D:** Lista os **títulos** e as páginas.\n- **E:** Fica na **lateral**, para revisão.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0017",
+  "topico": "PEINF-09",
+  "enunciado": "No Word 2019, o sublinhado ondulado **vermelho** embaixo de uma palavra indica",
+  "alternativas": {
+   "A": "possível erro de ortografia.",
+   "B": "texto excluído.",
+   "C": "palavra traduzida.",
+   "D": "palavra em negrito.",
+   "E": "link para a internet ou para arquivo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O verificador não reconheceu a palavra.\n\n- **B:** Na revisão, aparece **riscado**.\n- **C:** Não há essa **indicação**.\n- **D:** Negrito **engrossa** as letras.\n- **E:** Link costuma ser **azul** e sublinhado.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0018",
+  "topico": "PEINF-09",
+  "enunciado": "Para substituir todas as ocorrências de uma palavra por outra, usa-se o recurso",
+  "alternativas": {
+   "A": "Inserir Tabela.",
+   "B": "Mala Direta.",
+   "C": "Copiar e Colar.",
+   "D": "Quebra de Página.",
+   "E": "Localizar e Substituir."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Substituir Tudo\" troca de uma vez.\n\n- **A:** Cria **linhas e colunas**.\n- **B:** Cria documentos **personalizados** em série.\n- **C:** Trataria **uma** ocorrência por vez.\n- **D:** Inicia **nova página**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0019",
+  "topico": "PEINF-09",
+  "enunciado": "No Word 2019 em português, para selecionar **todo** o documento, usa-se",
+  "alternativas": {
+   "A": "Ctrl+A.",
+   "B": "Ctrl+N.",
+   "C": "Ctrl+T.",
+   "D": "Ctrl+B.",
+   "E": "Ctrl+O."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"T\" de tudo.\n\n- **A:** No Word em português, **abre** documento.\n- **B:** No Word em português, aplica **negrito**.\n- **D:** No Word em português, **salva**.\n- **E:** No Word em português, cria documento **novo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0020",
+  "topico": "PEINF-09",
+  "enunciado": "No Writer do LibreOffice 7, Ctrl+B e Ctrl+U aplicam, respectivamente,",
+  "alternativas": {
+   "A": "sublinhado e negrito.",
+   "B": "itálico e negrito.",
+   "C": "salvar e desfazer.",
+   "D": "negrito e sublinhado.",
+   "E": "busca e tachado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** *Bold* e *underline*.\n\n- **A:** Estão **invertidos**.\n- **B:** Itálico é **Ctrl+I**.\n- **C:** Salvar é **Ctrl+S**; desfazer, Ctrl+Z.\n- **E:** Busca é **Ctrl+F**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0021",
+  "topico": "PEINF-09",
+  "enunciado": "A ferramenta **Pincel de Formatação** do Word serve para",
+  "alternativas": {
+   "A": "copiar a formatação de um trecho para outro.",
+   "B": "desenhar formas livres.",
+   "C": "apagar textos.",
+   "D": "copiar o texto e a imagem de uma só vez para outro lugar.",
+   "E": "pintar o fundo da página."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Copia fonte, cor e estilo, mas não o texto.\n\n- **B:** Isso é da guia **Desenhar**.\n- **C:** Isso é **Delete** ou Backspace.\n- **D:** Isso é **Ctrl+C**.\n- **E:** Isso é **Cor da Página**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0022",
+  "topico": "PEINF-09",
+  "enunciado": "Em um texto, a primeira linha de cada parágrafo deve começar 1,25 cm depois das demais. O recurso correto é o",
+  "alternativas": {
+   "A": "uso repetido da barra de espaço.",
+   "B": "espaçamento entre linhas.",
+   "C": "recuo especial de primeira linha.",
+   "D": "salto de coluna.",
+   "E": "alinhamento centralizado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Aplica-se a todos os parágrafos de forma igual.\n\n- **A:** Fica **irregular** e difícil de ajustar.\n- **B:** Trata da distância **vertical**.\n- **D:** Passa para a **próxima coluna**.\n- **E:** Muda a **posição** de todo o texto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0023",
+  "topico": "PEINF-09",
+  "enunciado": "Um documento deve ter 1,5 de distância entre as linhas. Esse ajuste é feito em",
+  "alternativas": {
+   "A": "Tamanho do Papel.",
+   "B": "Espaçamento Entre Linhas.",
+   "C": "Espaçamento Entre Caracteres.",
+   "D": "Zoom.",
+   "E": "Margens."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Grupo Parágrafo.\n\n- **A:** Define **A4**, Carta etc.\n- **C:** Trata da distância entre **letras**.\n- **D:** Só muda a **visualização**.\n- **E:** Tratam da distância até a **borda** do papel.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0024",
+  "topico": "PEINF-09",
+  "enunciado": "Uma nota de rodapé serve para",
+  "alternativas": {
+   "A": "marcar alterações de revisores.",
+   "B": "repetir o título em todas as páginas do documento, no alto.",
+   "C": "numerar as páginas.",
+   "D": "dar explicação ou fonte, ligada a um ponto do texto.",
+   "E": "listar os capítulos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O número no texto remete à nota no fim da página.\n\n- **A:** Isso é **controle de alterações**.\n- **B:** Isso é **cabeçalho**.\n- **C:** Isso é **número de página**.\n- **E:** Isso é **sumário**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0025",
+  "topico": "PEINF-09",
+  "enunciado": "No Word, ao pressionar **Enter** e **Shift+Enter**, obtém-se, respectivamente,",
+  "alternativas": {
+   "A": "nova seção e nova coluna.",
+   "B": "nova página e novo parágrafo.",
+   "C": "nova linha e novo parágrafo.",
+   "D": "novo parágrafo e nova página.",
+   "E": "parágrafo novo e linha nova."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Shift+Enter quebra a linha sem sair do parágrafo.\n\n- **A:** Exigem comandos de **quebra**.\n- **B:** Nova página é **Ctrl+Enter**.\n- **C:** Estão **invertidos**.\n- **D:** Nova página é **Ctrl+Enter**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0026",
+  "topico": "PEINF-09",
+  "enunciado": "Um colega deve apontar dúvidas em um texto **sem** alterá-lo. O recurso adequado do Word é",
+  "alternativas": {
+   "A": "mudar a cor da fonte.",
+   "B": "salvar em .txt.",
+   "C": "inserir comentários.",
+   "D": "inserir quebra de seção.",
+   "E": "apagar os trechos duvidosos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ficam na margem, ligados ao trecho.\n\n- **A:** **Altera** a formatação.\n- **B:** **Perde** a formatação.\n- **D:** Muda a **estrutura**.\n- **E:** **Altera** o texto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0027",
+  "topico": "PEINF-09",
+  "enunciado": "Em uma tabela do Word, para que duas células vizinhas virem uma só, usa-se",
+  "alternativas": {
+   "A": "Dividir Células.",
+   "B": "Excluir Colunas.",
+   "C": "Classificar.",
+   "D": "Distribuir Linhas.",
+   "E": "Mesclar Células."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Guia Layout da tabela.\n\n- **A:** Faz o **contrário**.\n- **B:** **Remove** dados.\n- **C:** **Ordena** os dados.\n- **D:** Iguala as **alturas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0028",
+  "topico": "PEINF-09",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o Word 2019.",
+  "alternativas": {
+   "A": "Permite proteger o documento com senha.",
+   "B": "Não abre documentos no formato .odt.",
+   "C": "Salva documentos em PDF.",
+   "D": "Conta palavras do texto.",
+   "E": "Permite inserir imagens e tabelas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ele abre e salva em .odt, com possíveis ajustes de layout.\n\n- **A:** **Correta**.\n- **C:** **Correta**.\n- **D:** **Correta**.\n- **E:** **Correta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0029",
+  "topico": "PEINF-09",
+  "enunciado": "Um texto precisa do símbolo de \"metro quadrado\", com o 2 pequeno e elevado. O recurso é o",
+  "alternativas": {
+   "A": "sobrescrito.",
+   "B": "realce.",
+   "C": "versalete.",
+   "D": "tachado.",
+   "E": "subscrito."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** m²: o caractere fica acima da linha.\n\n- **B:** Dá **cor de fundo**.\n- **C:** Usa maiúsculas em tamanho **menor**.\n- **D:** **Risca** o texto.\n- **E:** Fica **abaixo** da linha, como em H₂O.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0030",
+  "topico": "PEINF-09",
+  "enunciado": "Relacione os alinhamentos às descrições e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Centralizado\n\n2. À direita\n\n3. Justificado\n\n( ) As linhas encostam nas duas margens.\n\n( ) O texto fica a igual distância das margens.\n\n( ) O início das linhas fica irregular, e o fim, alinhado.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** No **justificado**, o programa ajusta os espaços entre palavras.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0031",
+  "topico": "PEINF-09",
+  "enunciado": "O recurso do Word que cria a lista de títulos com os números das páginas é",
+  "alternativas": {
+   "A": "a caixa de texto.",
+   "B": "a letra capitular.",
+   "C": "a marca-d'água.",
+   "D": "o sumário automático.",
+   "E": "o índice de população."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Fica na guia Referências.\n\n- **A:** **Posiciona** textos livres.\n- **B:** **Aumenta** a primeira letra.\n- **C:** Põe texto ou imagem ao **fundo**.\n- **E:** Não é recurso de **texto**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0032",
+  "topico": "PEINF-09",
+  "enunciado": "Depois de incluir novos capítulos, o sumário automático continua com os números antigos. É preciso",
+  "alternativas": {
+   "A": "apagar o documento e recomeçar.",
+   "B": "converter em PDF.",
+   "C": "digitar os números à mão.",
+   "D": "mudar a fonte dos capítulos.",
+   "E": "atualizar o sumário."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Botão direito, \"Atualizar Campo\", ou tecla F9.\n\n- **A:** **Desnecessário**.\n- **B:** **Congela** o erro.\n- **C:** Seriam **perdidos** na próxima atualização.\n- **D:** Não **atualiza** as páginas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0033",
+  "topico": "PEINF-09",
+  "enunciado": "Um documento tem capa, e o cabeçalho **não** deve aparecer só nela. O modo mais simples, no Word 2019, é",
+  "alternativas": {
+   "A": "marcar \"Primeira Página Diferente\".",
+   "B": "salvar a capa em outro computador.",
+   "C": "cobrir o cabeçalho com uma forma branca.",
+   "D": "apagar o cabeçalho de todas as páginas.",
+   "E": "diminuir a fonte do cabeçalho."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Vale para a primeira página da seção.\n\n- **B:** Não **resolve**.\n- **C:** **Improviso**: pode falhar na impressão.\n- **D:** Ele sumiria das **outras**.\n- **E:** Ele **continuaria** na capa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0034",
+  "topico": "PEINF-09",
+  "enunciado": "Um usuário seleciona uma palavra no meio de um parágrafo e aplica alinhamento **centralizado**. O resultado é que",
+  "alternativas": {
+   "A": "só a palavra fica centralizada.",
+   "B": "o documento inteiro fica centralizado.",
+   "C": "todo o parágrafo fica centralizado.",
+   "D": "nada acontece.",
+   "E": "a palavra vai para outra linha."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O alinhamento é propriedade do parágrafo.\n\n- **A:** Isso ocorreria com formato de **caractere**, como negrito.\n- **B:** Só o **parágrafo** selecionado muda.\n- **D:** O comando é **aplicado**.\n- **E:** Não há **quebra**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0035",
+  "topico": "PEINF-09",
+  "enunciado": "Um documento foi recebido com alterações controladas de três revisores. Para obter a versão final limpa, deve-se",
+  "alternativas": {
+   "A": "imprimir e digitalizar.",
+   "B": "aceitar ou rejeitar as alterações.",
+   "C": "desligar o verificador ortográfico.",
+   "D": "escolher a exibição \"Sem Marcação\" e enviar.",
+   "E": "mudar a cor das marcas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Só ocultar as marcas não as elimina.\n\n- **A:** **Perde** o texto editável.\n- **C:** Não há **relação**.\n- **D:** As marcas **continuam** no arquivo.\n- **E:** Elas **continuam**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0036",
+  "topico": "PEINF-09",
+  "enunciado": "Um servidor vai mandar um ofício que não deve ser editado e precisa ter a mesma aparência em qualquer computador. O formato mais adequado é",
+  "alternativas": {
+   "A": "DOCX.",
+   "B": "TXT.",
+   "C": "RTF.",
+   "D": "PDF.",
+   "E": "CSV."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Preserva o layout e dificulta a edição casual.\n\n- **A:** É feito para **edição**.\n- **B:** **Perde** a formatação.\n- **C:** Também é **editável**.\n- **E:** É de **dados** em tabela.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0037",
+  "topico": "PEINF-09",
+  "enunciado": "Em uma mala direta, a planilha com nomes e endereços funciona como",
+  "alternativas": {
+   "A": "modelo de estilo.",
+   "B": "documento principal.",
+   "C": "rodapé.",
+   "D": "fonte de dados.",
+   "E": "marca-d'água."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O documento principal traz os campos que ela preenche.\n\n- **A:** Trata de **formatação**.\n- **B:** É o **texto-modelo**.\n- **C:** É área da **página**.\n- **E:** É elemento **visual** de fundo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0038",
+  "topico": "PEINF-09",
+  "enunciado": "Um texto tem espaços duplos entre várias palavras. O modo mais eficiente de corrigir é",
+  "alternativas": {
+   "A": "localizar dois espaços e substituir por um.",
+   "B": "aumentar a margem.",
+   "C": "mudar a fonte.",
+   "D": "reescrever o texto inteiro, com mais atenção.",
+   "E": "justificar o texto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Substituir Tudo\", repetido até não haver ocorrência.\n\n- **B:** Não **remove** espaços.\n- **C:** Não **remove** espaços.\n- **D:** **Demorado** e sujeito a erro.\n- **E:** Só **disfarça** alguns espaços.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0039",
+  "topico": "PEINF-09",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. No Word 2019 em português, Ctrl+B salva o documento.\n\nII. No Writer, Ctrl+S salva o documento.\n\nIII. Uma quebra de seção permite usar orientações de página diferentes no mesmo arquivo.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cuidado com o teclado: Ctrl+**B** é negrito no Writer e salvar no Word em português.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0040",
+  "topico": "PEINF-09",
+  "enunciado": "Ao abrir no Writer 7 um arquivo .docx com layout complexo, é correto esperar que",
+  "alternativas": {
+   "A": "as imagens sejam sempre perdidas.",
+   "B": "ele abra, com possíveis diferenças de layout.",
+   "C": "ele não abra, por ser de outra empresa concorrente.",
+   "D": "ele seja convertido em planilha.",
+   "E": "o arquivo original seja apagado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os programas interpretam alguns recursos de modo distinto.\n\n- **A:** Em geral, são **mantidas**.\n- **C:** O Writer **abre** .docx.\n- **D:** O Writer é editor de **texto**.\n- **E:** Abrir **não** apaga.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

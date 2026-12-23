@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEINF-05-0013",
+  "topico": "PEINF-05",
+  "enunciado": "Fazer backup significa",
+  "alternativas": {
+   "A": "aumentar a memória RAM.",
+   "B": "criar cópia de segurança dos dados.",
+   "C": "mover arquivos para a Lixeira do Windows.",
+   "D": "atualizar o antivírus.",
+   "E": "apagar arquivos repetidos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Permite recuperar o que se perdeu.\n\n- **A:** É troca de **hardware**.\n- **C:** Isso é **excluir**.\n- **D:** É outra **medida** de segurança.\n- **E:** Isso é **limpeza** de disco.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0014",
+  "topico": "PEINF-05",
+  "enunciado": "Assinale a alternativa que apresenta um dispositivo de armazenamento **portátil**.",
+  "alternativas": {
+   "A": "Fonte de alimentação.",
+   "B": "Placa de vídeo.",
+   "C": "Processador.",
+   "D": "Memória RAM.",
+   "E": "Pen drive."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Memória flash com conexão USB.\n\n- **A:** Fornece **energia**.\n- **B:** Trata **imagens**.\n- **C:** Executa **instruções**.\n- **D:** É **volátil** e interna.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0015",
+  "topico": "PEINF-05",
+  "enunciado": "A ordem **crescente** correta das unidades de armazenamento é",
+  "alternativas": {
+   "A": "KB, MB, GB, TB.",
+   "B": "TB, GB, MB, KB.",
+   "C": "MB, KB, GB, TB.",
+   "D": "KB, GB, MB, TB.",
+   "E": "GB, TB, KB, MB."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cada uma é cerca de mil vezes a anterior.\n\n- **B:** Está em ordem **decrescente**.\n- **C:** KB é **menor** que MB.\n- **D:** MB é **menor** que GB.\n- **E:** Está **fora** de ordem.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0016",
+  "topico": "PEINF-05",
+  "enunciado": "O backup que copia **todos** os dados escolhidos, sem levar em conta cópias anteriores, é o",
+  "alternativas": {
+   "A": "incremental.",
+   "B": "parcial automático.",
+   "C": "sintético de rede.",
+   "D": "completo.",
+   "E": "diferencial."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Também chamado de *full*.\n\n- **A:** Copia o que mudou desde o **último backup**.\n- **B:** Não é um dos tipos **clássicos**.\n- **C:** Não descreve a cópia **direta** de tudo.\n- **E:** Copia o que mudou desde o último **completo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0017",
+  "topico": "PEINF-05",
+  "enunciado": "O disco que usa pratos magnéticos giratórios é o",
+  "alternativas": {
+   "A": "SSD.",
+   "B": "HD.",
+   "C": "pen drive.",
+   "D": "cartão SD.",
+   "E": "DVD."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Tem partes mecânicas.\n\n- **A:** Usa memória **flash**, sem partes móveis.\n- **C:** Usa memória **flash**.\n- **D:** Usa memória **flash**.\n- **E:** É mídia **óptica**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0018",
+  "topico": "PEINF-05",
+  "enunciado": "Um HD de 1 TB equivale, considerando múltiplos de mil, a",
+  "alternativas": {
+   "A": "1.000 GB.",
+   "B": "10.000 GB.",
+   "C": "100 GB.",
+   "D": "1.000 MB.",
+   "E": "1.000 KB."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 1 TB = 1.000 GB.\n\n- **B:** Errou **uma** casa a mais.\n- **C:** Errou **uma** casa.\n- **D:** Isso é **1 GB**.\n- **E:** Isso é **1 MB**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0019",
+  "topico": "PEINF-05",
+  "enunciado": "Um backup completo é feito aos domingos, e **diferenciais**, nas demais noites. Se o disco falhar na sexta-feira pela manhã, serão necessários, para restaurar,",
+  "alternativas": {
+   "A": "o diferencial de segunda e o de quinta-feira.",
+   "B": "somente o completo de domingo.",
+   "C": "o completo e o diferencial de quinta-feira.",
+   "D": "o completo e todos os diferenciais da semana.",
+   "E": "somente o diferencial de quinta-feira."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O último diferencial já contém tudo o que mudou desde o completo.\n\n- **A:** Falta o **completo**.\n- **B:** Faltariam as **mudanças** da semana.\n- **D:** Isso é preciso com **incrementais**.\n- **E:** Falta a **base**, o completo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0020",
+  "topico": "PEINF-05",
+  "enunciado": "Em comparação com o backup diferencial, o **incremental**",
+  "alternativas": {
+   "A": "copia sempre todos os arquivos.",
+   "B": "só funciona na nuvem.",
+   "C": "ocupa mais espaço por dia e restaura mais depressa do que o diferencial.",
+   "D": "não precisa de backup completo anterior.",
+   "E": "ocupa menos espaço por dia, mas a restauração é mais longa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É preciso aplicar todos os incrementais em sequência.\n\n- **A:** Isso é o **completo**.\n- **B:** Pode ser feito em **qualquer** mídia.\n- **C:** É o **contrário**.\n- **D:** Ele **depende** de uma base.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0021",
+  "topico": "PEINF-05",
+  "enunciado": "No RAID 1, os dados são",
+  "alternativas": {
+   "A": "espelhados em dois discos.",
+   "B": "divididos entre os discos, sem proteção.",
+   "C": "enviados para a internet.",
+   "D": "guardados em fita magnética.",
+   "E": "cifrados com senha."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Se um falha, o outro tem a cópia.\n\n- **B:** Isso é o **RAID 0**.\n- **C:** RAID é **local**.\n- **D:** RAID usa **discos**.\n- **E:** RAID **não** é criptografia.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0022",
+  "topico": "PEINF-05",
+  "enunciado": "O RAID 0 é indicado quando se deseja",
+  "alternativas": {
+   "A": "usar um único disco.",
+   "B": "máxima segurança contra qualquer falha de disco.",
+   "C": "mais desempenho, aceitando o risco de perda.",
+   "D": "dispensar o backup.",
+   "E": "espelhar os dados em dois discos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Divide os dados, sem redundância: a falha de um disco perde tudo.\n\n- **A:** Exige **dois** ou mais.\n- **B:** Ele **não** tem redundância.\n- **D:** **Nenhum** RAID dispensa.\n- **E:** Isso é o **RAID 1**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0023",
+  "topico": "PEINF-05",
+  "enunciado": "Um órgão mantém o RAID 5 no servidor e, por isso, decidiu parar de fazer backup. A decisão é",
+  "alternativas": {
+   "A": "correta, pois RAID é uma cópia de segurança.",
+   "B": "correta, se o servidor tiver senha forte.",
+   "C": "correta, desde que os discos sejam novos.",
+   "D": "errada, pois RAID não protege contra exclusão nem ataque.",
+   "E": "errada, pois RAID 5 não tolera falha de disco e deveria ser desativado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ele só mantém o serviço quando um disco falha.\n\n- **A:** RAID é **redundância**, e não backup.\n- **B:** A senha não **recupera** dados.\n- **C:** A idade não **resolve** exclusões e ataques.\n- **E:** Ele **tolera** a falha de um.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0024",
+  "topico": "PEINF-05",
+  "enunciado": "Para guardar vídeos de ocorrências por muitos anos, com custo baixo por gigabyte e pouco acesso, é adequado usar",
+  "alternativas": {
+   "A": "área de transferência.",
+   "B": "memória RAM.",
+   "C": "SSD de altíssimo desempenho, sem cópia de segurança.",
+   "D": "memória cache.",
+   "E": "HD de grande capacidade ou fita, com cópia."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Custo por GB menor que o do SSD.\n\n- **A:** É **temporária**.\n- **B:** Perde os dados **sem energia**.\n- **C:** Mais **caro** e sem segurança.\n- **D:** É pequena e **volátil**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0025",
+  "topico": "PEINF-05",
+  "enunciado": "Testar periodicamente a **restauração** do backup é importante porque",
+  "alternativas": {
+   "A": "o teste aumenta o espaço do disco.",
+   "B": "uma cópia que não se restaura não tem utilidade.",
+   "C": "o teste apaga os dados antigos.",
+   "D": "a lei proíbe guardar cópias.",
+   "E": "sem o teste, o computador não liga nem carrega o sistema."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O teste revela falhas antes da emergência.\n\n- **A:** Não altera a **capacidade**.\n- **C:** O teste **não** deve apagar nada.\n- **D:** **Não** há essa proibição.\n- **E:** Não há essa **relação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0026",
+  "topico": "PEINF-05",
+  "enunciado": "Um servidor precisa levar arquivos sigilosos em um pen drive. A medida mais adequada é",
+  "alternativas": {
+   "A": "criptografar o conteúdo.",
+   "B": "usar um pen drive colorido.",
+   "C": "renomear os arquivos.",
+   "D": "escrever \"sigiloso\" no pen drive.",
+   "E": "ocultar a pasta."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Se for perdido, os dados continuam protegidos.\n\n- **B:** Não **protege** os dados.\n- **C:** O conteúdo continua **legível**.\n- **D:** Chama **atenção** e não protege.\n- **E:** Pasta oculta é fácil de **exibir**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0027",
+  "topico": "PEINF-05",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre SSDs.",
+  "alternativas": {
+   "A": "Fazem menos ruído que os HDs.",
+   "B": "Reduzem o tempo de carregamento do sistema.",
+   "C": "Costumam custar mais por GB que os HDs.",
+   "D": "São mais resistentes a impactos que os HDs.",
+   "E": "Têm pratos magnéticos que giram."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Isso é do **HD**; o SSD usa chips de memória.\n\n- **A:** **Correta**: não há motor.\n- **B:** **Correta**.\n- **C:** **Correta**.\n- **D:** **Correta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0028",
+  "topico": "PEINF-05",
+  "enunciado": "Um celular tem 64 GB, dos quais 20 GB são ocupados pelo sistema. Considerando 1 GB = 1.000 MB e fotos de 4 MB, cabem, no máximo,",
+  "alternativas": {
+   "A": "1.100 fotos.",
+   "B": "11.000 fotos.",
+   "C": "176.000 fotos.",
+   "D": "16.000 fotos.",
+   "E": "5.000 fotos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(44.000 \\div 4\\).\n\n- **A:** Errou **uma** casa.\n- **C:** **Multiplicou** por 4.\n- **D:** Esqueceu o espaço do **sistema**.\n- **E:** Usou os **20 GB** ocupados.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0029",
+  "topico": "PEINF-05",
+  "enunciado": "A cópia de segurança guardada em outra cidade protege, sobretudo, contra",
+  "alternativas": {
+   "A": "falta de espaço na RAM.",
+   "B": "erros de digitação.",
+   "C": "senha fraca.",
+   "D": "desastres que atinjam o local original.",
+   "E": "lentidão da impressora compartilhada do setor."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Incêndio, enchente ou furto no prédio.\n\n- **A:** Não há **relação**.\n- **B:** Podem ser **copiados** também.\n- **C:** É problema de **acesso**.\n- **E:** Não há **relação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0030",
+  "topico": "PEINF-05",
+  "enunciado": "Relacione os itens às descrições e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. NAS\n\n2. SSD\n\n3. Fita magnética\n\n( ) Mídia de acesso sequencial, usada em arquivos de longo prazo.\n\n( ) Armazenamento ligado à rede, compartilhado por vários usuários.\n\n( ) Unidade rápida, sem partes móveis.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 1 – 2.",
+   "D": "3 – 2 – 1.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O NAS se conecta à **rede**. A fita é lida em **sequência**, do início ao ponto desejado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0031",
+  "topico": "PEINF-05",
+  "enunciado": "Um setor produz documentos o dia todo e só faz backup às sextas-feiras. Se o disco falhar na quinta, a perda pode chegar a quase uma semana de trabalho. Para reduzir essa perda, deve-se",
+  "alternativas": {
+   "A": "fazer backup só no fim do mês.",
+   "B": "usar fontes de texto menores.",
+   "C": "aumentar a frequência do backup.",
+   "D": "comprar um monitor maior.",
+   "E": "guardar o backup no mesmo disco."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O intervalo entre cópias define quanto se pode perder.\n\n- **A:** **Aumenta** a perda possível.\n- **B:** Não influi na **perda**.\n- **D:** Não há **relação**.\n- **E:** O disco **falha** com as cópias.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0032",
+  "topico": "PEINF-05",
+  "enunciado": "Um arquivo foi alterado na segunda, na terça e na quarta. Há backup completo de domingo e **incrementais** diários à noite. O incremental de terça foi corrompido. Ao restaurar tudo, na quinta, é correto afirmar que",
+  "alternativas": {
+   "A": "só o backup de domingo pode ser usado.",
+   "B": "o de segunda também fica corrompido.",
+   "C": "nada se perde, pois o de quarta contém todas as mudanças.",
+   "D": "pode faltar o que mudou só na terça.",
+   "E": "os arquivos de domingo ficam inacessíveis."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Cada incremental guarda apenas as mudanças do seu dia.\n\n- **A:** O de **segunda** também está íntegro.\n- **B:** Cada cópia é um arquivo **separado**.\n- **C:** Isso valeria para o **diferencial**.\n- **E:** O completo está **íntegro**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0033",
+  "topico": "PEINF-05",
+  "enunciado": "Um conjunto RAID 5 tem quatro discos de 2 TB. A capacidade **útil** é de",
+  "alternativas": {
+   "A": "4 TB.",
+   "B": "7 TB.",
+   "C": "8 TB.",
+   "D": "2 TB.",
+   "E": "6 TB."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O equivalente a um disco guarda a paridade: \\((4 - 1) \\times 2\\).\n\n- **A:** Seria com **espelhamento** (RAID 10).\n- **B:** Descontou metade de um **disco**.\n- **C:** É a capacidade **bruta**.\n- **D:** Contou só **um** disco.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0034",
+  "topico": "PEINF-05",
+  "enunciado": "Um backup de 90 GB será enviado à nuvem por conexão de **upload** de 40 Mbps. Considerando 1 GB = 1.000 MB e 1 byte = 8 bits, o tempo mínimo é de",
+  "alternativas": {
+   "A": "5 horas.",
+   "B": "50 minutos.",
+   "C": "40 horas.",
+   "D": "37,5 minutos.",
+   "E": "2h15min."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(720.000 \\text{ Mb} \\div 40 = 18.000\\) s.\n\n- **B:** Errou a conversão de **segundos**.\n- **C:** Multiplicou por **8** duas vezes.\n- **D:** Esqueceu de converter **bytes em bits**.\n- **E:** **Dividiu** 90 por 40 e leu em horas.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0035",
+  "topico": "PEINF-05",
+  "enunciado": "Um *ransomware* cifrou o servidor e também o HD de backup, que ficava sempre conectado. A lição correta é que",
+  "alternativas": {
+   "A": "backups são inúteis contra esse ataque.",
+   "B": "o HD deveria ser mais rápido.",
+   "C": "uma das cópias deve ficar desconectada ou imutável.",
+   "D": "bastaria mudar o nome do HD.",
+   "E": "o backup deve ficar no próprio servidor principal, por ser rápido."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Assim, o ataque não a alcança.\n\n- **A:** São a **melhor** forma de recuperação, se isolados.\n- **B:** A velocidade não **impede** o ataque.\n- **D:** O ataque atinge **qualquer** unidade conectada.\n- **E:** Seria **igualmente** cifrado.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0036",
+  "topico": "PEINF-05",
+  "enunciado": "Um sistema precisa voltar a funcionar em, no máximo, 1 hora, e pode perder, no máximo, 15 minutos de dados. Esses limites são chamados, respectivamente, de",
+  "alternativas": {
+   "A": "RAID e NAS.",
+   "B": "RTO e RPO.",
+   "C": "LAN e WAN.",
+   "D": "IDS e IPS.",
+   "E": "RPO e RTO."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Tempo de retorno (*recovery time*) e ponto de recuperação (*recovery point*).\n\n- **A:** São tecnologias de **armazenamento**.\n- **C:** São tipos de **rede**.\n- **D:** São ferramentas de **detecção** e prevenção.\n- **E:** Estão **invertidos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0037",
+  "topico": "PEINF-05",
+  "enunciado": "Um arquivo de 5 GB não pode ser copiado para um pen drive de 32 GB vazio, embora haja espaço. A causa mais provável é",
+  "alternativas": {
+   "A": "a impressora desligada.",
+   "B": "o limite de 4 GB do FAT32.",
+   "C": "a falta de internet.",
+   "D": "o arquivo ter nome curto.",
+   "E": "o pen drive estar cheio."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É o sistema de arquivos do pen drive. Em NTFS ou exFAT, a cópia seria possível.\n\n- **A:** Não há **relação**.\n- **C:** A cópia é **local**.\n- **D:** O tamanho do **nome** não impede.\n- **E:** O enunciado diz que está **vazio**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0038",
+  "topico": "PEINF-05",
+  "enunciado": "Entre as estratégias abaixo, a que atende à regra 3-2-1 é:",
+  "alternativas": {
+   "A": "original no servidor, cópia em HD externo e cópia na nuvem.",
+   "B": "três cópias no mesmo disco do servidor.",
+   "C": "original e duas cópias em HDs na mesma sala.",
+   "D": "três cópias em pastas diferentes do mesmo NAS ligado à rede do quartel.",
+   "E": "original no servidor e cópia na nuvem."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Três cópias, duas mídias diferentes e uma fora do local.\n\n- **B:** Uma só **mídia** e um só local.\n- **C:** Nenhuma está **fora** do local.\n- **D:** Um só **equipamento**.\n- **E:** São só **duas** cópias.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0039",
+  "topico": "PEINF-05",
+  "enunciado": "Analise as assertivas sobre armazenamento e assinale a alternativa que aponta a(s) correta(s).\n\nI. O backup incremental depende da sequência das cópias anteriores.\n\nII. Esvaziar a Lixeira do Windows impede, em qualquer caso, a recuperação dos arquivos.\n\nIII. Um SSD pode falhar, por isso também exige backup.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Programas de recuperação às vezes **restauram** arquivos apagados. Para descartar um disco com dados sigilosos, é preciso apagamento seguro.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-05-0040",
+  "topico": "PEINF-05",
+  "enunciado": "Para descartar um HD com dados pessoais de vítimas, o procedimento mais seguro é",
+  "alternativas": {
+   "A": "renomear as pastas.",
+   "B": "mover os arquivos para a Lixeira e depois esvaziá-la.",
+   "C": "apagar com ferramenta segura ou destruir o disco.",
+   "D": "fazer formatação rápida e doar.",
+   "E": "colar uma etiqueta de \"vazio\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A formatação rápida não elimina o conteúdo de fato.\n\n- **A:** O conteúdo **permanece**.\n- **B:** Eles **continuam** no disco.\n- **D:** Os dados podem ser **recuperados**.\n- **E:** Não **altera** os dados.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

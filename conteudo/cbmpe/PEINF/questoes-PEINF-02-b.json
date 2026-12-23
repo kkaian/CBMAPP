@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEINF-02-0013",
+  "topico": "PEINF-02",
+  "enunciado": "O programa usado para acessar páginas da internet é o",
+  "alternativas": {
+   "A": "antivírus.",
+   "B": "compactador.",
+   "C": "navegador.",
+   "D": "editor de texto.",
+   "E": "sistema operacional."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Também chamado de *browser*: Chrome, Edge, Firefox.\n\n- **A:** **Protege** o computador.\n- **B:** **Reduz** arquivos.\n- **D:** Cria **documentos**.\n- **E:** Gerencia o **computador**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0014",
+  "topico": "PEINF-02",
+  "enunciado": "O navegador que já vem instalado no Windows 11 é o",
+  "alternativas": {
+   "A": "Google Chrome.",
+   "B": "Safari.",
+   "C": "Opera.",
+   "D": "Mozilla Firefox.",
+   "E": "Microsoft Edge."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É o navegador padrão do sistema.\n\n- **A:** Precisa ser **instalado**.\n- **B:** É dos aparelhos da **Apple**.\n- **C:** Precisa ser **instalado**.\n- **D:** Precisa ser **instalado**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0015",
+  "topico": "PEINF-02",
+  "enunciado": "Na maioria dos navegadores, a tecla F5 serve para",
+  "alternativas": {
+   "A": "recarregar a página.",
+   "B": "entrar em tela cheia.",
+   "C": "fechar o navegador.",
+   "D": "salvar a página nos favoritos.",
+   "E": "abrir o histórico."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Atualiza o conteúdo exibido.\n\n- **B:** Isso é **F11**.\n- **C:** Isso é **Alt+F4**.\n- **D:** Isso é **Ctrl+D**.\n- **E:** Isso é **Ctrl+H**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0016",
+  "topico": "PEINF-02",
+  "enunciado": "Em um endereço de e-mail, como \"ana@orgao.pe.gov.br\", o trecho depois do símbolo @ indica",
+  "alternativas": {
+   "A": "o assunto da mensagem.",
+   "B": "o domínio do serviço ou da organização.",
+   "C": "a senha do usuário.",
+   "D": "o nome do usuário.",
+   "E": "a cidade onde a pessoa mora ou onde trabalha."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Antes do @ fica o nome da conta.\n\n- **A:** O assunto é um **campo** da mensagem.\n- **C:** A senha **nunca** aparece no endereço.\n- **D:** Ele vem **antes** do @.\n- **E:** Não há essa **informação** obrigatória.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0017",
+  "topico": "PEINF-02",
+  "enunciado": "Para guardar o endereço de uma página e voltar a ela depois com facilidade, usa-se o recurso",
+  "alternativas": {
+   "A": "Lixeira.",
+   "B": "Guia anônima.",
+   "C": "Extensões.",
+   "D": "Downloads.",
+   "E": "Favoritos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Atalho comum: Ctrl+D.\n\n- **A:** Guarda arquivos **excluídos** do computador.\n- **B:** Navega **sem** guardar o histórico local.\n- **C:** **Acrescentam** funções ao navegador.\n- **D:** Mostra arquivos **baixados**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0018",
+  "topico": "PEINF-02",
+  "enunciado": "Um arquivo enviado junto com a mensagem de e-mail é chamado de",
+  "alternativas": {
+   "A": "anexo.",
+   "B": "assunto.",
+   "C": "domínio.",
+   "D": "spam.",
+   "E": "cookie."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pode ser documento, foto ou planilha.\n\n- **B:** É o **título** da mensagem.\n- **C:** É parte do **endereço**.\n- **D:** É mensagem **não solicitada**.\n- **E:** É arquivo de **site** no navegador.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0019",
+  "topico": "PEINF-02",
+  "enunciado": "Um usuário quer pesquisar \"defesa civil\" **somente** em páginas de um portal específico. O operador de busca adequado é",
+  "alternativas": {
+   "A": "filetype:",
+   "B": "O sinal de menos (−)",
+   "C": "site:",
+   "D": "intitle:",
+   "E": "As aspas"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Exemplo: \"defesa civil\" site:pe.gov.br\n\n- **A:** Filtra por **tipo de arquivo**.\n- **B:** **Exclui** um termo.\n- **D:** Busca no **título** das páginas.\n- **E:** Buscam a **expressão exata**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0020",
+  "topico": "PEINF-02",
+  "enunciado": "Na busca **jaguar -carro**, o sinal de menos faz com que",
+  "alternativas": {
+   "A": "a busca seja feita só em PDF.",
+   "B": "páginas com a palavra \"carro\" sejam excluídas.",
+   "C": "os resultados apareçam em ordem alfabética.",
+   "D": "as duas palavras sejam obrigatórias.",
+   "E": "somente páginas sobre carros apareçam."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O operador retira resultados com o termo.\n\n- **A:** Isso é **filetype:pdf**.\n- **C:** O sinal **não** ordena.\n- **D:** \"Carro\" passa a ser **evitada**.\n- **E:** O efeito é o **contrário**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0021",
+  "topico": "PEINF-02",
+  "enunciado": "O comandante recebeu uma mensagem, e a resposta interessa a **todas** as pessoas do campo \"Para\" e do \"Cc\". Ele deve usar",
+  "alternativas": {
+   "A": "Arquivar.",
+   "B": "Responder a todos.",
+   "C": "Responder.",
+   "D": "Marcar como spam.",
+   "E": "Encaminhar."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Envia ao remetente e aos demais destinatários visíveis.\n\n- **A:** Só **guarda** a mensagem.\n- **C:** Envia só ao **remetente**.\n- **D:** **Bloqueia** mensagens parecidas.\n- **E:** Envia a mensagem a **outra** pessoa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0022",
+  "topico": "PEINF-02",
+  "enunciado": "Ao encaminhar uma mensagem com anexo, no comportamento padrão dos serviços de e-mail,",
+  "alternativas": {
+   "A": "o anexo é apagado do servidor.",
+   "B": "o remetente original recebe uma cópia.",
+   "C": "só o texto é enviado.",
+   "D": "o anexo segue com a mensagem.",
+   "E": "o anexo é convertido em PDF."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Já ao **responder**, o anexo normalmente não é incluído.\n\n- **A:** O original **permanece**.\n- **B:** Ele **não** é avisado.\n- **C:** Isso é comum ao **responder**.\n- **E:** O formato **não** muda.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0023",
+  "topico": "PEINF-02",
+  "enunciado": "O bloqueador de *pop-ups* de um navegador serve para",
+  "alternativas": {
+   "A": "acelerar o processador.",
+   "B": "traduzir páginas.",
+   "C": "remover vírus do computador depois de infectado.",
+   "D": "guardar senhas.",
+   "E": "impedir a abertura automática de janelas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Muitas trazem propaganda ou golpes.\n\n- **A:** Não altera o **hardware**.\n- **B:** Isso é do **tradutor**.\n- **C:** Isso é do **antivírus**.\n- **D:** Isso é do **gerenciador** de senhas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0024",
+  "topico": "PEINF-02",
+  "enunciado": "Extensões de navegador são",
+  "alternativas": {
+   "A": "programas que acrescentam funções a ele.",
+   "B": "páginas salvas para leitura posterior.",
+   "C": "cabos que aumentam o alcance do Wi-Fi.",
+   "D": "arquivos temporários de imagens.",
+   "E": "cópias de segurança do histórico."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Exemplo: tradutor, bloqueador de anúncios.\n\n- **B:** Isso são **favoritos** ou páginas baixadas.\n- **C:** São **software**, e não cabos.\n- **D:** Isso é o **cache**.\n- **E:** Não são **backup**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0025",
+  "topico": "PEINF-02",
+  "enunciado": "O **cache** do navegador guarda partes das páginas visitadas. Sua finalidade é",
+  "alternativas": {
+   "A": "impedir a entrada de vírus.",
+   "B": "aumentar a velocidade contratada com o provedor.",
+   "C": "abrir mais rápido páginas já visitadas.",
+   "D": "registrar as senhas digitadas.",
+   "E": "esconder o endereço IP."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Evita baixar de novo imagens e outros arquivos.\n\n- **A:** Não é ferramenta de **segurança**.\n- **B:** O plano continua o **mesmo**.\n- **D:** Isso é do **gerenciador** de senhas.\n- **E:** Isso é papel de **VPN** ou *proxy*.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0026",
+  "topico": "PEINF-02",
+  "enunciado": "A respeito do uso dos campos de e-mail, assinale a alternativa **INCORRETA**.",
+  "alternativas": {
+   "A": "Quem está em Cc não é visto pelos demais.",
+   "B": "É possível enviar para vários destinatários de uma vez.",
+   "C": "Quem está em Cco não é visto pelos demais.",
+   "D": "A mensagem pode ser enviada só com destinatários em Cco.",
+   "E": "O campo Assunto resume o conteúdo da mensagem."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O campo Cc é visível; o oculto é o **Cco**.\n\n- **B:** **Correta**.\n- **C:** **Correta**.\n- **D:** **Correta**, na maioria dos serviços.\n- **E:** **Correta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0027",
+  "topico": "PEINF-02",
+  "enunciado": "A pasta \"Rascunhos\" de um serviço de e-mail guarda",
+  "alternativas": {
+   "A": "mensagens já enviadas.",
+   "B": "mensagens com vírus.",
+   "C": "mensagens excluídas.",
+   "D": "mensagens recebidas de desconhecidos ou suspeitos.",
+   "E": "mensagens escritas e ainda não enviadas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Podem ser retomadas depois.\n\n- **A:** Ficam em **Enviados**.\n- **B:** Costumam ir para o **Spam**.\n- **C:** Ficam na **Lixeira**.\n- **D:** Ficam na **Entrada** ou no Spam.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0028",
+  "topico": "PEINF-02",
+  "enunciado": "Em uma URL como \"https://www.exemplo.com.br/pagina\", o trecho \".br\" indica",
+  "alternativas": {
+   "A": "o nome da pasta do arquivo.",
+   "B": "domínio registrado no Brasil.",
+   "C": "que a página está em português.",
+   "D": "que o site é seguro.",
+   "E": "que o site é do governo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É o código do país.\n\n- **A:** A pasta vem **depois** da barra.\n- **C:** O idioma **não** é definido pelo domínio.\n- **D:** Isso é indicado por **https**, quanto à conexão.\n- **E:** Isso é indicado por **.gov**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0029",
+  "topico": "PEINF-02",
+  "enunciado": "Uma equipe em campo e o comando, em cidades diferentes, precisam se ver e conversar em tempo real, com exibição de mapas na tela. O serviço adequado é",
+  "alternativas": {
+   "A": "o fórum de discussão.",
+   "B": "o site de busca com filtro de imagem ou de vídeo.",
+   "C": "a videoconferência com compartilhamento de tela.",
+   "D": "o e-mail com cópia oculta.",
+   "E": "a lista de favoritos compartilhada."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Atende a imagem, voz e apresentação ao mesmo tempo.\n\n- **A:** As respostas são **demoradas**.\n- **B:** Não permite **conversa**.\n- **D:** Não é em **tempo real**.\n- **E:** Só guarda **endereços**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0030",
+  "topico": "PEINF-02",
+  "enunciado": "Relacione os atalhos do navegador às funções e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Ctrl+T\n\n2. Ctrl+H\n\n3. Ctrl+J\n\n( ) Abrir a lista de downloads.\n\n( ) Abrir uma nova guia.\n\n( ) Abrir o histórico.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ctrl+**T** abre guia (*tab*); Ctrl+**H**, o histórico; Ctrl+**J**, os downloads.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0031",
+  "topico": "PEINF-02",
+  "enunciado": "Ao marcar uma mensagem indesejada como **spam**, o usuário",
+  "alternativas": {
+   "A": "bloqueia todos os e-mails futuros daquele remetente.",
+   "B": "envia uma resposta ao remetente.",
+   "C": "avisa a polícia automaticamente.",
+   "D": "ajuda o filtro a separar mensagens parecidas.",
+   "E": "apaga a conta de quem enviou."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O serviço aprende com as marcações.\n\n- **A:** Só afeta mensagens **semelhantes** ou do remetente.\n- **B:** **Não** há resposta.\n- **C:** Não há esse **aviso**.\n- **E:** O remetente **continua** com a conta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0032",
+  "topico": "PEINF-02",
+  "enunciado": "Um site mostra \"https\" e cadeado, mas o endereço é \"www.banc0-seguro.com\". É correto afirmar que",
+  "alternativas": {
+   "A": "o site não tem criptografia.",
+   "B": "o endereço comprova que é um banco.",
+   "C": "a conexão é cifrada, mas o site pode ser falso.",
+   "D": "o site é verdadeiro, pois tem cadeado.",
+   "E": "o cadeado garante que não há vírus na página."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O cadeado não atesta a honestidade do dono do site.\n\n- **A:** O https **indica** criptografia na conexão.\n- **B:** O **zero** no lugar da letra \"o\" é sinal de fraude.\n- **D:** Golpistas também obtêm **certificado**.\n- **E:** Ele trata só da **conexão**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0033",
+  "topico": "PEINF-02",
+  "enunciado": "A busca **relatório filetype:xlsx site:gov.br -2019** retorna, preferencialmente,",
+  "alternativas": {
+   "A": "páginas do governo sem planilhas.",
+   "B": "planilhas em sites do governo, sem o termo 2019.",
+   "C": "textos do Word em sites do governo de 2019.",
+   "D": "somente relatórios publicados antes de 2019.",
+   "E": "planilhas de qualquer site, publicadas em 2019."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Combina tipo de arquivo, domínio e exclusão.\n\n- **A:** O **filetype** pede planilhas.\n- **C:** **xlsx** é planilha, e 2019 foi excluído.\n- **D:** O sinal exclui o **termo**, sem comparar datas.\n- **E:** O domínio foi **limitado** a gov.br.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0034",
+  "topico": "PEINF-02",
+  "enunciado": "Um usuário acessa o mesmo e-mail no celular e no computador, e o que lê em um aparece como lido no outro. Isso indica o uso do protocolo",
+  "alternativas": {
+   "A": "FTP.",
+   "B": "POP3 com exclusão no servidor.",
+   "C": "SMTP.",
+   "D": "DHCP.",
+   "E": "IMAP."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mantém as mensagens e o estado delas no servidor.\n\n- **A:** Transfere **arquivos**.\n- **B:** As mensagens ficariam em **um** aparelho.\n- **C:** Serve para o **envio**.\n- **D:** Distribui **endereços IP**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0035",
+  "topico": "PEINF-02",
+  "enunciado": "Em um computador compartilhado do quartel, a prática que melhor protege a conta de e-mail do usuário é",
+  "alternativas": {
+   "A": "salvar a senha no navegador, para agilizar o uso.",
+   "B": "usar a mesma senha dos colegas.",
+   "C": "anotar a senha em papel junto ao monitor.",
+   "D": "usar janela privativa e sair da conta ao terminar.",
+   "E": "só fechar a guia, sem sair da conta."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Não deixa sessão aberta nem histórico local.\n\n- **A:** **Expõe** a conta aos demais.\n- **B:** **Elimina** o sigilo.\n- **C:** **Expõe** a senha.\n- **E:** A sessão pode continuar **aberta**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0036",
+  "topico": "PEINF-02",
+  "enunciado": "Uma URL \"https://sistema.pe.gov.br/busca?cidade=Olinda&ano=2026\" contém, depois da interrogação,",
+  "alternativas": {
+   "A": "parâmetros enviados à página.",
+   "B": "o protocolo.",
+   "C": "a senha do usuário.",
+   "D": "o domínio de primeiro nível.",
+   "E": "o nome do servidor."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Informam os valores da consulta.\n\n- **B:** É **https**.\n- **C:** Não há **senha** no exemplo, e não deveria haver.\n- **D:** É **.br**.\n- **E:** Ele vem **antes** da primeira barra simples.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0037",
+  "topico": "PEINF-02",
+  "enunciado": "Um formulário on-line não carrega bem em um navegador, mas funciona em outro. A primeira medida **razoável** é",
+  "alternativas": {
+   "A": "trocar o monitor.",
+   "B": "atualizar o navegador e limpar cache e cookies do site.",
+   "C": "desativar o antivírus de forma permanente ou por vários dias.",
+   "D": "apagar todos os documentos do disco.",
+   "E": "formatar o computador."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Resolve incompatibilidades comuns, sem perder dados do sistema.\n\n- **A:** Não influi no **carregamento**.\n- **C:** Reduz a **segurança**.\n- **D:** Não há **relação**.\n- **E:** Medida **extrema** e desnecessária.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0038",
+  "topico": "PEINF-02",
+  "enunciado": "Quanto ao sincronismo de favoritos e senhas entre aparelhos, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Transfere também o sistema operacional.",
+   "B": "Exige cabo USB entre os aparelhos.",
+   "C": "Só funciona em janelas anônimas.",
+   "D": "Depende de entrar na mesma conta do navegador.",
+   "E": "Ocorre entre quaisquer aparelhos da mesma rede."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os dados são associados à conta do usuário.\n\n- **A:** Só dados do **navegador**.\n- **B:** É feito pela **internet**.\n- **C:** Elas **não** guardam esses dados.\n- **E:** A rede **não** basta.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0039",
+  "topico": "PEINF-02",
+  "enunciado": "Analise as assertivas sobre navegação e assinale a alternativa que aponta a(s) correta(s).\n\nI. A navegação privativa esconde do provedor os sites visitados.\n\nII. Cookies podem ser usados para lembrar preferências.\n\nIII. Links recebidos por mensagem podem levar a páginas falsas.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A janela privativa só evita registros **no aparelho**. O provedor e a rede ainda podem identificar os acessos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0040",
+  "topico": "PEINF-02",
+  "enunciado": "Um setor recebe diariamente um arquivo de 80 MB, mas o e-mail só aceita anexos de até 25 MB. A solução **mais** adequada é",
+  "alternativas": {
+   "A": "usar o campo Cco.",
+   "B": "dividir o arquivo em mil mensagens de texto separadas.",
+   "C": "aumentar o texto da mensagem.",
+   "D": "trocar a extensão do arquivo.",
+   "E": "enviar um link de arquivo guardado na nuvem."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Contorna o limite e permite controlar quem acessa.\n\n- **A:** Não altera o **limite** de tamanho.\n- **B:** É **inviável** e sujeito a erro.\n- **C:** Só **aumenta** o tamanho.\n- **D:** O **tamanho** não muda.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

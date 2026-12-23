@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEINF-07-0013",
+  "topico": "PEINF-07",
+  "enunciado": "O componente conhecido como \"cérebro\" do computador, que executa as instruções, é",
+  "alternativas": {
+   "A": "o processador.",
+   "B": "o gabinete.",
+   "C": "a fonte.",
+   "D": "o teclado.",
+   "E": "o monitor."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Também chamado de CPU.\n\n- **B:** **Abriga** os componentes.\n- **C:** Fornece **energia**.\n- **D:** É dispositivo de **entrada**.\n- **E:** Mostra **imagens**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0014",
+  "topico": "PEINF-07",
+  "enunciado": "São dispositivos apenas de **entrada**:",
+  "alternativas": {
+   "A": "teclado e impressora.",
+   "B": "caixa de som e projetor.",
+   "C": "monitor e impressora.",
+   "D": "mouse e monitor comum.",
+   "E": "teclado e mouse."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Enviam dados ao computador.\n\n- **A:** A impressora é de **saída**.\n- **B:** São de **saída**.\n- **C:** São de **saída**.\n- **D:** O monitor comum é de **saída**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0015",
+  "topico": "PEINF-07",
+  "enunciado": "O dispositivo que transforma documentos em papel em arquivos digitais é o",
+  "alternativas": {
+   "A": "modem.",
+   "B": "scanner.",
+   "C": "projetor.",
+   "D": "nobreak.",
+   "E": "plotter."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Digitaliza a imagem do papel.\n\n- **A:** Liga à **internet**.\n- **C:** **Exibe** imagens ampliadas.\n- **D:** Mantém a **energia**.\n- **E:** **Imprime** em grandes formatos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0016",
+  "topico": "PEINF-07",
+  "enunciado": "A placa que interliga processador, memória e demais componentes é a",
+  "alternativas": {
+   "A": "placa de vídeo.",
+   "B": "placa de rede.",
+   "C": "placa de captura.",
+   "D": "placa-mãe.",
+   "E": "placa de som."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Base da montagem do computador.\n\n- **A:** Processa **imagens**.\n- **B:** Liga o computador à **rede**.\n- **C:** Recebe **vídeo** externo.\n- **E:** Trata **áudio**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0017",
+  "topico": "PEINF-07",
+  "enunciado": "A unidade usada para indicar a frequência de um processador é o",
+  "alternativas": {
+   "A": "polegada.",
+   "B": "gigahertz (GHz).",
+   "C": "gigabyte (GB).",
+   "D": "megapixel (MP).",
+   "E": "watt (W)."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Bilhões de ciclos por segundo.\n\n- **A:** Mede o **monitor**.\n- **C:** Mede **capacidade** de armazenamento.\n- **D:** Mede resolução de **câmera**.\n- **E:** Mede **potência**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0018",
+  "topico": "PEINF-07",
+  "enunciado": "O equipamento que mantém o computador ligado por alguns minutos quando falta energia é o",
+  "alternativas": {
+   "A": "nobreak.",
+   "B": "roteador.",
+   "C": "estabilizador.",
+   "D": "hub USB.",
+   "E": "filtro de linha."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Tem bateria interna.\n\n- **B:** Distribui a **rede**.\n- **C:** Só regula a **tensão**, sem bateria.\n- **D:** Multiplica **portas**.\n- **E:** Só protege contra **surtos** e multiplica tomadas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0019",
+  "topico": "PEINF-07",
+  "enunciado": "Um computador fica lento quando há muitos programas abertos ao mesmo tempo, e o uso da memória chega a 98%. A melhoria mais indicada é",
+  "alternativas": {
+   "A": "trocar o monitor.",
+   "B": "instalar mais programas.",
+   "C": "aumentar a memória RAM.",
+   "D": "diminuir o volume do som.",
+   "E": "comprar outro teclado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A RAM guarda os programas em execução.\n\n- **A:** Não influi na **memória**.\n- **B:** **Piora** o problema.\n- **D:** Não há **relação**.\n- **E:** Não influi no **desempenho**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0020",
+  "topico": "PEINF-07",
+  "enunciado": "A memória **cache** do processador serve para",
+  "alternativas": {
+   "A": "exibir imagens na tela.",
+   "B": "substituir o disco rígido.",
+   "C": "manter dados sem energia.",
+   "D": "armazenar os documentos do usuário por muitos anos.",
+   "E": "guardar dados muito usados perto da CPU."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Reduz a espera pela memória RAM.\n\n- **A:** Isso é da placa de **vídeo**.\n- **B:** É muito **pequena**.\n- **C:** Ela é **volátil**.\n- **D:** Isso fica no **disco**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0021",
+  "topico": "PEINF-07",
+  "enunciado": "Um processador com oito núcleos, em relação a um de dois núcleos de mesma tecnologia, tende a",
+  "alternativas": {
+   "A": "funcionar sem sistema operacional.",
+   "B": "consumir menos espaço em disco.",
+   "C": "executar melhor várias tarefas simultâneas.",
+   "D": "ter mais memória de armazenamento.",
+   "E": "ser sempre quatro vezes mais rápido em tudo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cada núcleo pode cuidar de uma tarefa.\n\n- **A:** O sistema continua **necessário**.\n- **B:** Não há **relação**.\n- **D:** Núcleo não é **armazenamento**.\n- **E:** O ganho **depende** do programa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0022",
+  "topico": "PEINF-07",
+  "enunciado": "A memória que guarda, de forma permanente, o programa inicial do computador (firmware) é do tipo",
+  "alternativas": {
+   "A": "registrador.",
+   "B": "virtual.",
+   "C": "cache.",
+   "D": "RAM.",
+   "E": "ROM/flash."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mantém o conteúdo sem energia.\n\n- **A:** É **volátil** e fica na CPU.\n- **B:** É espaço do **disco** usado como apoio à RAM.\n- **C:** É **volátil**.\n- **D:** Perde o conteúdo **sem energia**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0023",
+  "topico": "PEINF-07",
+  "enunciado": "Para imprimir grande volume de textos em preto, com rapidez e baixo custo por página, a impressora mais indicada é a",
+  "alternativas": {
+   "A": "matricial.",
+   "B": "3D.",
+   "C": "jato de tinta doméstica.",
+   "D": "laser.",
+   "E": "térmica de cupom."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Usa toner; rende muitas páginas.\n\n- **A:** É **lenta** e ruidosa; serve para vias com carbono.\n- **B:** Produz **objetos**.\n- **C:** Custo **maior** por página em grande volume.\n- **E:** Usa papel **especial** e estreito.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0024",
+  "topico": "PEINF-07",
+  "enunciado": "Um projetor antigo só tem entrada VGA, e o notebook só tem saída HDMI. Para ligar os dois, é preciso",
+  "alternativas": {
+   "A": "mais memória RAM.",
+   "B": "um adaptador de vídeo.",
+   "C": "um filtro de linha.",
+   "D": "um antivírus.",
+   "E": "um cabo de rede."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Um sinal é digital, e o outro, analógico.\n\n- **A:** Não muda a **conexão**.\n- **C:** Trata de **energia**.\n- **D:** Não há **relação**.\n- **E:** Não transmite **vídeo** entre eles.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0025",
+  "topico": "PEINF-07",
+  "enunciado": "A conexão **USB-C** caracteriza-se por",
+  "alternativas": {
+   "A": "ter conector reversível, que encaixa dos dois lados.",
+   "B": "ser o conector da rede elétrica de alta tensão.",
+   "C": "servir apenas para impressoras.",
+   "D": "funcionar sem contato físico.",
+   "E": "transmitir somente som."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pode levar dados, energia e, em alguns casos, vídeo.\n\n- **B:** Não é **tomada**.\n- **C:** É de uso **geral**.\n- **D:** É conexão por **cabo**.\n- **E:** Transmite **dados** e energia.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0026",
+  "topico": "PEINF-07",
+  "enunciado": "Quando a RAM não é suficiente, o sistema usa parte do disco como **memória virtual**. O efeito é",
+  "alternativas": {
+   "A": "permitir que os programas continuem, porém mais lentos.",
+   "B": "apagar os documentos do usuário.",
+   "C": "deixar o computador mais rápido que com RAM instalada.",
+   "D": "aumentar a velocidade da internet.",
+   "E": "dispensar o processador."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O disco é mais lento que a RAM.\n\n- **B:** Nada é **apagado**.\n- **C:** O disco é **mais lento**.\n- **D:** Não há **relação**.\n- **E:** Ele continua **necessário**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0027",
+  "topico": "PEINF-07",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre os componentes do computador.",
+  "alternativas": {
+   "A": "O SSD pode usar conexão SATA ou NVMe.",
+   "B": "A placa de vídeo pode ser integrada ou dedicada.",
+   "C": "A RAM é volátil.",
+   "D": "O cooler ajuda a resfriar o processador.",
+   "E": "A fonte de alimentação armazena os arquivos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ela fornece energia; quem armazena é o disco.\n\n- **A:** **Correta**.\n- **B:** **Correta**.\n- **C:** **Correta**.\n- **D:** **Correta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0028",
+  "topico": "PEINF-07",
+  "enunciado": "Um multifuncional que imprime, copia e digitaliza é classificado como dispositivo",
+  "alternativas": {
+   "A": "apenas de saída.",
+   "B": "apenas de entrada.",
+   "C": "de armazenamento.",
+   "D": "de entrada e saída.",
+   "E": "de processamento central."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Digitalizar é entrada; imprimir é saída.\n\n- **A:** Ele também **digitaliza**.\n- **B:** Ele também **imprime**.\n- **C:** Sua função principal não é **guardar** dados.\n- **E:** Isso é a **CPU**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0029",
+  "topico": "PEINF-07",
+  "enunciado": "Relacione os componentes às funções e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. GPU\n\n2. Fonte\n\n3. Cooler\n\n( ) Converter a energia da tomada para os componentes.\n\n( ) Processar gráficos e imagens.\n\n( ) Retirar o calor do processador.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "3 – 2 – 1.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** GPU é a unidade de processamento **gráfico**. A fonte transforma corrente alternada em contínua.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0030",
+  "topico": "PEINF-07",
+  "enunciado": "Uma câmera de monitoramento tem resolução Full HD. Isso significa que a imagem tem",
+  "alternativas": {
+   "A": "640 × 480 pixels.",
+   "B": "1.920 × 1.080 pixels.",
+   "C": "3.840 × 2.160 pixels.",
+   "D": "1.280 × 720 pixels.",
+   "E": "1.080 pixels no total."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Cerca de 2 megapixels.\n\n- **A:** Isso é **VGA**.\n- **C:** Isso é **4K**.\n- **D:** Isso é **HD**.\n- **E:** 1.080 é só a **altura**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0031",
+  "topico": "PEINF-07",
+  "enunciado": "Um notebook será usado em campo, sob chuva e poeira. O critério de escolha mais importante é",
+  "alternativas": {
+   "A": "o papel de parede instalado.",
+   "B": "a cor do gabinete.",
+   "C": "o grau de proteção e a resistência do aparelho.",
+   "D": "o número de adesivos.",
+   "E": "a marca da impressora do quartel onde ele será usado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Há certificações contra água, poeira e quedas.\n\n- **A:** É **irrelevante**.\n- **B:** Não influi na **resistência**.\n- **D:** É **irrelevante**.\n- **E:** Não há **relação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0032",
+  "topico": "PEINF-07",
+  "enunciado": "Um técnico comparou dois computadores: o A tem processador de 3,0 GHz, de geração recente, e o B, de 3,6 GHz, bem antigo. É correto afirmar que",
+  "alternativas": {
+   "A": "a frequência indica a capacidade do disco rígido do computador.",
+   "B": "o A pode ser mais rápido, apesar da frequência menor.",
+   "C": "o B é, com certeza, mais rápido.",
+   "D": "os dois têm o mesmo desempenho.",
+   "E": "o A não executa programas atuais."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Processadores recentes executam mais instruções por ciclo.\n\n- **A:** Mede o ritmo do **processador**.\n- **C:** A frequência **sozinha** não decide.\n- **D:** A arquitetura é **diferente**.\n- **E:** Ele é o mais **recente**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0033",
+  "topico": "PEINF-07",
+  "enunciado": "Um vídeo ocupa 6 MB por minuto. Uma câmera grava 24 horas por dia. Em 10 dias, considerando 1 GB = 1.000 MB, serão ocupados",
+  "alternativas": {
+   "A": "8,64 GB.",
+   "B": "1,44 GB.",
+   "C": "864 GB.",
+   "D": "60 GB.",
+   "E": "86,4 GB."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(6 \\times 1.440 \\times 10 = 86.400\\) MB.\n\n- **A:** Contou **um** dia.\n- **B:** Usou 6 MB por **hora**.\n- **C:** Errou **uma** casa.\n- **D:** Multiplicou 6 por **10** e errou a unidade.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0034",
+  "topico": "PEINF-07",
+  "enunciado": "Um computador liga, faz sons repetidos e não mostra imagem. Os sons (bipes) indicam, em geral,",
+  "alternativas": {
+   "A": "mensagem nova no e-mail.",
+   "B": "atualização do navegador.",
+   "C": "bateria do mouse fraca.",
+   "D": "falha detectada no teste inicial (POST).",
+   "E": "falta de papel na impressora ligada ao computador."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O padrão de bipes aponta o componente, como memória ou vídeo.\n\n- **A:** O sistema nem **carregou**.\n- **B:** O sistema nem **carregou**.\n- **C:** Não gera bipes no **teste** inicial.\n- **E:** Não gera bipes no **computador**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0035",
+  "topico": "PEINF-07",
+  "enunciado": "A data e a hora do computador voltam ao padrão toda vez que ele é desligado da tomada. A causa mais provável é",
+  "alternativas": {
+   "A": "a bateria da placa-mãe descarregada.",
+   "B": "a falta de antivírus.",
+   "C": "o monitor com defeito.",
+   "D": "o disco rígido cheio.",
+   "E": "a memória RAM de tamanho grande e recente."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ela mantém o relógio e as configurações básicas.\n\n- **B:** Não há essa **relação**.\n- **C:** Só **exibe** a hora.\n- **D:** Não afeta o **relógio** desse modo.\n- **E:** O tamanho **não** influi.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0036",
+  "topico": "PEINF-07",
+  "enunciado": "Na sequência de inicialização, a ordem correta é",
+  "alternativas": {
+   "A": "programas, sistema operacional, firmware.",
+   "B": "programas, firmware, sistema operacional.",
+   "C": "firmware, sistema operacional, programas.",
+   "D": "sistema operacional, firmware, programas.",
+   "E": "firmware, programas, sistema operacional."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** BIOS/UEFI testa e carrega o sistema, que abre os programas.\n\n- **A:** Está **invertido**.\n- **B:** Programas dependem do **sistema**.\n- **D:** O firmware vem **primeiro**.\n- **E:** O sistema vem **antes** dos programas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0037",
+  "topico": "PEINF-07",
+  "enunciado": "Uma sala de comando precisa de comunicação rápida e estável entre computadores fixos. Entre as opções, a mais adequada é",
+  "alternativas": {
+   "A": "infravermelho.",
+   "B": "cabo de rede Gigabit Ethernet.",
+   "C": "Bluetooth.",
+   "D": "Wi-Fi público.",
+   "E": "pen drive passado de mão em mão."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Menor interferência e velocidade constante.\n\n- **A:** Exige visada direta e é **lento**.\n- **C:** Curto alcance e **baixa** velocidade.\n- **D:** Instável e **inseguro**.\n- **E:** Não é **comunicação** em rede.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0038",
+  "topico": "PEINF-07",
+  "enunciado": "Um nobreak de 600 W alimentará computadores de 150 W cada, com monitores de 30 W cada. Sem ultrapassar a potência, o número máximo de conjuntos é",
+  "alternativas": {
+   "A": "4",
+   "B": "20",
+   "C": "3",
+   "D": "5",
+   "E": "2"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(600 \\div 180 = 3{,}3\\).\n\n- **A:** Esqueceu os **monitores**.\n- **B:** Contou só os **monitores**.\n- **D:** Dividiu por **120**.\n- **E:** Caberia **mais** um: \\(3 \\times 180 = 540\\) W.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0039",
+  "topico": "PEINF-07",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Um sistema de 32 bits aproveita, em regra, até cerca de 4 GB de RAM.\n\nII. SSD NVMe costuma ser mais rápido que SSD SATA.\n\nIII. Aumentar a RAM aumenta o espaço para guardar documentos.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e II.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Documentos ficam no **disco**. A RAM só mantém o que está em uso.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-07-0040",
+  "topico": "PEINF-07",
+  "enunciado": "Uma tela sensível ao toque instalada em viatura deve ser operada com luvas. A característica a verificar é",
+  "alternativas": {
+   "A": "se a tela tem alto-falante.",
+   "B": "o idioma do manual.",
+   "C": "a cor da moldura.",
+   "D": "se a tela reconhece o toque com luvas.",
+   "E": "se o aparelho tem leitor de DVD ou de CD."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Telas capacitivas comuns exigem contato da pele ou luva própria.\n\n- **A:** Não influi no **toque**.\n- **B:** Não influi no **toque**.\n- **C:** É **irrelevante**.\n- **E:** É **irrelevante**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

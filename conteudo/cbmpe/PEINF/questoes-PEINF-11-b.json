@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEINF-11-0013",
+  "topico": "PEINF-11",
+  "enunciado": "No PowerPoint 2019, a tecla que inicia a apresentação desde o **primeiro** slide é",
+  "alternativas": {
+   "A": "F12.",
+   "B": "F1.",
+   "C": "F7.",
+   "D": "Esc.",
+   "E": "F5."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Shift+F5 inicia do slide atual.\n\n- **A:** Abre **Salvar como**.\n- **B:** Abre a **Ajuda**.\n- **C:** Abre a **verificação ortográfica**.\n- **D:** **Encerra** a exibição.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0014",
+  "topico": "PEINF-11",
+  "enunciado": "Para encerrar uma apresentação em tela cheia, usa-se a tecla",
+  "alternativas": {
+   "A": "Esc.",
+   "B": "Enter.",
+   "C": "Barra de espaço.",
+   "D": "Seta para a direita.",
+   "E": "Page Down."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Volta à edição.\n\n- **B:** **Avança** o slide.\n- **C:** **Avança** o slide.\n- **D:** **Avança** o slide.\n- **E:** **Avança** o slide.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0015",
+  "topico": "PEINF-11",
+  "enunciado": "A extensão padrão das apresentações do PowerPoint 2019 é",
+  "alternativas": {
+   "A": ".docx",
+   "B": ".pptx",
+   "C": ".odp",
+   "D": ".xlsx",
+   "E": ".jpg"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Formato atual do programa.\n\n- **A:** É do **Word**.\n- **C:** É do **Impress**.\n- **D:** É do **Excel**.\n- **E:** É de **imagem**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0016",
+  "topico": "PEINF-11",
+  "enunciado": "O efeito que faz um texto ou uma imagem aparecer, mover-se ou sair **dentro** de um slide é",
+  "alternativas": {
+   "A": "a nota.",
+   "B": "o layout.",
+   "C": "a transição.",
+   "D": "o tema.",
+   "E": "a animação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Aplica-se a objetos.\n\n- **A:** É texto para o **orador**.\n- **B:** Define a **disposição** dos espaços.\n- **C:** Ocorre na **passagem** entre slides.\n- **D:** Define **cores** e fontes.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0017",
+  "topico": "PEINF-11",
+  "enunciado": "O programa de apresentações do pacote LibreOffice é o",
+  "alternativas": {
+   "A": "Calc.",
+   "B": "Base.",
+   "C": "Impress.",
+   "D": "Writer.",
+   "E": "Draw."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Equivale ao PowerPoint.\n\n- **A:** Editor de **planilha**.\n- **B:** **Banco de dados**.\n- **D:** Editor de **texto**.\n- **E:** Editor de **desenho**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0018",
+  "topico": "PEINF-11",
+  "enunciado": "O conjunto de cores, fontes e fundo aplicado a toda a apresentação chama-se",
+  "alternativas": {
+   "A": "tema.",
+   "B": "marcador.",
+   "C": "anotação.",
+   "D": "hiperlink.",
+   "E": "transição."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Dá aparência uniforme aos slides.\n\n- **B:** Símbolo de **lista**.\n- **C:** Texto de **apoio** ao orador.\n- **D:** **Ligação** para outro ponto.\n- **E:** Efeito de **passagem**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0019",
+  "topico": "PEINF-11",
+  "enunciado": "No PowerPoint 2019, para inserir um **novo slide** pelo teclado, usa-se",
+  "alternativas": {
+   "A": "Ctrl+Z.",
+   "B": "Ctrl+F.",
+   "C": "Ctrl+C.",
+   "D": "Ctrl+M.",
+   "E": "Ctrl+P."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Insere depois do slide atual.\n\n- **A:** **Desfaz**.\n- **B:** Não é o atalho de **novo slide**.\n- **C:** **Copia**.\n- **E:** **Imprime**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0020",
+  "topico": "PEINF-11",
+  "enunciado": "O instrutor escreveu lembretes que só ele deve ver durante a aula. Eles devem ficar",
+  "alternativas": {
+   "A": "no título do slide.",
+   "B": "nas anotações do slide.",
+   "C": "em uma caixa de texto no slide.",
+   "D": "no nome do arquivo.",
+   "E": "no rodapé do slide."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Visíveis no modo de exibição do apresentador.\n\n- **A:** O público **veria**.\n- **C:** O público **veria**.\n- **D:** Não serve de **apoio** na aula.\n- **E:** O público **veria**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0021",
+  "topico": "PEINF-11",
+  "enunciado": "Um slide não deve aparecer em uma apresentação específica, mas também não deve ser apagado. O recurso é",
+  "alternativas": {
+   "A": "Compactar Imagens.",
+   "B": "Duplicar Slide.",
+   "C": "Ocultar Slide.",
+   "D": "Excluir Slide.",
+   "E": "Redefinir."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ele permanece no arquivo e é pulado na exibição.\n\n- **A:** Reduz o **tamanho** do arquivo.\n- **B:** Cria uma **cópia**.\n- **D:** **Apaga** o slide.\n- **E:** Volta ao **layout** original.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0022",
+  "topico": "PEINF-11",
+  "enunciado": "Para que a apresentação avance sozinha, em um totem na entrada do quartel, é preciso",
+  "alternativas": {
+   "A": "ocultar todos os slides.",
+   "B": "salvar em .docx.",
+   "C": "inserir muitas animações em todos os objetos.",
+   "D": "aumentar a fonte.",
+   "E": "definir tempo nas transições e exibição em ciclo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O avanço automático e a repetição dispensam operador.\n\n- **A:** **Nada** seria exibido.\n- **B:** Não é formato de **apresentação**.\n- **C:** Não garantem o **avanço**.\n- **D:** Não influi no **avanço**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0023",
+  "topico": "PEINF-11",
+  "enunciado": "Ao imprimir uma apresentação para distribuir ao público, com vários slides por página, escolhe-se a opção",
+  "alternativas": {
+   "A": "Folhetos.",
+   "B": "Transições.",
+   "C": "Exibição de Slides.",
+   "D": "Slides de Página Inteira.",
+   "E": "Slide Mestre."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Permite 2, 3, 4, 6 ou 9 slides por folha.\n\n- **B:** Não são **impressas**.\n- **C:** É a **tela cheia**.\n- **D:** Imprime **um** por folha.\n- **E:** Serve para **editar** o modelo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0024",
+  "topico": "PEINF-11",
+  "enunciado": "O **layout** de um slide define",
+  "alternativas": {
+   "A": "o tempo de exibição de cada tela, em segundos.",
+   "B": "a posição dos espaços para título, texto e imagens.",
+   "C": "o idioma do texto.",
+   "D": "o som de fundo.",
+   "E": "a ordem dos slides."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Exemplo: \"Título e Conteúdo\".\n\n- **A:** Isso é das **transições**.\n- **C:** Isso é da **revisão**.\n- **D:** Isso é de **áudio**.\n- **E:** Isso é da **organização**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0025",
+  "topico": "PEINF-11",
+  "enunciado": "Os recursos **Alinhar** e **Agrupar**, aplicados a formas, servem, respectivamente, para",
+  "alternativas": {
+   "A": "apagar e copiar as formas.",
+   "B": "colorir e animar as formas.",
+   "C": "imprimir e salvar as formas.",
+   "D": "organizar a posição e tratar várias como uma só.",
+   "E": "unir slides e separar slides de uma mesma apresentação."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O grupo pode ser movido e redimensionado junto.\n\n- **A:** Não **apagam** nem copiam.\n- **B:** São outros **recursos**.\n- **C:** São outros **comandos**.\n- **E:** Tratam de **objetos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0026",
+  "topico": "PEINF-11",
+  "enunciado": "Um vídeo incorporado à apresentação não toca em outro computador. Uma medida preventiva adequada é",
+  "alternativas": {
+   "A": "ocultar o slide do vídeo.",
+   "B": "testar antes no equipamento do local.",
+   "C": "salvar a apresentação em .txt antes da aula.",
+   "D": "aumentar o número de slides.",
+   "E": "retirar o som do computador."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** E levar o vídeo também em arquivo separado. Formatos e codecs podem não ser compatíveis.\n\n- **A:** O vídeo **não** seria exibido.\n- **C:** **Perderia** tudo.\n- **D:** Não há **relação**.\n- **E:** Não resolve a **exibição**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0027",
+  "topico": "PEINF-11",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o Impress 7.",
+  "alternativas": {
+   "A": "Exporta em PDF.",
+   "B": "Abre arquivos .pptx.",
+   "C": "Não permite inserir imagens nos slides.",
+   "D": "Permite transições entre slides e o uso de temas.",
+   "E": "Permite usar slides mestres."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O programa aceita imagens, tabelas, gráficos e formas.\n\n- **A:** **Correta**.\n- **B:** **Correta**, com possíveis diferenças.\n- **D:** **Correta**.\n- **E:** **Correta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0028",
+  "topico": "PEINF-11",
+  "enunciado": "No PowerPoint 2019, para transformar uma lista de etapas em um diagrama de processo, usa-se",
+  "alternativas": {
+   "A": "SmartArt.",
+   "B": "Seção.",
+   "C": "WordArt.",
+   "D": "Comentário.",
+   "E": "Clip-art de som."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Traz modelos de processo, ciclo e hierarquia.\n\n- **B:** **Agrupa** slides.\n- **C:** Cria **texto decorado**.\n- **D:** Serve à **revisão**.\n- **E:** Trata de **áudio**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0029",
+  "topico": "PEINF-11",
+  "enunciado": "A respeito de boas práticas em slides, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Quanto mais animações, melhor a compreensão.",
+   "B": "Cada palavra deve ter uma cor diferente.",
+   "C": "Fonte pequena permite mais conteúdo e é preferível.",
+   "D": "O texto completo da fala deve estar no slide.",
+   "E": "Poucas palavras e bom contraste facilitam a leitura."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O slide apoia a fala; não a substitui.\n\n- **A:** O excesso **distrai**.\n- **B:** Causa **poluição** visual.\n- **C:** **Dificulta** a leitura a distância.\n- **D:** **Dispersa** o público.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0030",
+  "topico": "PEINF-11",
+  "enunciado": "Relacione os recursos às funções e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Slide mestre\n\n2. Transição\n\n3. Animação\n\n( ) Efeito na troca de um slide por outro.\n\n( ) Efeito em um objeto do slide.\n\n( ) Modelo que repete elementos em vários slides.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "3 – 2 – 1.",
+   "C": "2 – 3 – 1.",
+   "D": "2 – 1 – 3.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **Transição**: entre slides. **Animação**: em objetos. O que se muda no **mestre** vale para todos os que o usam.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0031",
+  "topico": "PEINF-11",
+  "enunciado": "Um hiperlink em um slide pode levar",
+  "alternativas": {
+   "A": "somente a sites.",
+   "B": "somente ao slide seguinte.",
+   "C": "somente a imagens.",
+   "D": "a outro slide, a um arquivo ou a um site.",
+   "E": "a lugar nenhum durante a exibição em tela cheia."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Útil em menus e materiais de consulta.\n\n- **A:** Também leva a **slides** e arquivos.\n- **B:** Pode levar a **qualquer** slide.\n- **C:** O destino é **variado**.\n- **E:** Ele funciona **na exibição**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0032",
+  "topico": "PEINF-11",
+  "enunciado": "Um objeto deve entrar **logo depois** que o anterior terminar, sem clique. No painel de animação, a opção de início é",
+  "alternativas": {
+   "A": "Após o Anterior.",
+   "B": "Ao Clicar.",
+   "C": "Ao Salvar.",
+   "D": "Antes do Anterior.",
+   "E": "Com o Anterior."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Começa quando a animação anterior acaba.\n\n- **B:** **Espera** o clique.\n- **C:** Essa opção **não** existe.\n- **D:** Essa opção **não** existe.\n- **E:** Começa **ao mesmo tempo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0033",
+  "topico": "PEINF-11",
+  "enunciado": "A apresentação ficou com 300 MB por causa de fotos grandes. Para reduzir o tamanho com pouca perda visível, o recurso é",
+  "alternativas": {
+   "A": "Inserir transições.",
+   "B": "Trocar o tema.",
+   "C": "Ocultar Slides.",
+   "D": "Renomear o arquivo.",
+   "E": "Compactar Imagens."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ajusta a resolução ao uso em tela.\n\n- **A:** Não **reduz**.\n- **B:** Pouco **influi**.\n- **C:** O tamanho **não** muda.\n- **D:** O tamanho **não** muda.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0034",
+  "topico": "PEINF-11",
+  "enunciado": "O logotipo inserido no slide mestre não pode ser apagado quando se clica nele em um slide comum. Isso ocorre porque",
+  "alternativas": {
+   "A": "o programa não apaga imagens.",
+   "B": "o arquivo está corrompido.",
+   "C": "a imagem está protegida por senha definida pelo autor.",
+   "D": "o objeto pertence ao mestre e só é editado nele.",
+   "E": "a apresentação está em tela cheia."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É preciso abrir o modo de exibição Slide Mestre.\n\n- **A:** Apaga as do **próprio** slide.\n- **B:** O comportamento é **normal**.\n- **C:** Não há **senha**.\n- **E:** O caso trata da **edição**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0035",
+  "topico": "PEINF-11",
+  "enunciado": "Um arquivo **.ppsx** difere do **.pptx** porque o primeiro",
+  "alternativas": {
+   "A": "não pode ser editado de forma alguma.",
+   "B": "é um vídeo.",
+   "C": "abre direto em modo de apresentação.",
+   "D": "não contém imagens.",
+   "E": "só abre no Impress."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O conteúdo é o mesmo; muda o modo de abertura.\n\n- **A:** Pode ser aberto **pelo programa** e editado.\n- **B:** Vídeo é **.mp4**.\n- **D:** Pode **conter**.\n- **E:** Abre no **PowerPoint**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0036",
+  "topico": "PEINF-11",
+  "enunciado": "Para apresentar um conteúdo em um local que **não** tem PowerPoint, com animações e tempos preservados, é adequado",
+  "alternativas": {
+   "A": "imprimir em folhetos.",
+   "B": "exportar a apresentação como vídeo.",
+   "C": "salvar em .xlsx.",
+   "D": "salvar como imagem única em alta resolução.",
+   "E": "exportar em PDF."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O .mp4 toca em quase qualquer aparelho.\n\n- **A:** **Perde** o movimento.\n- **C:** É formato de **planilha**.\n- **D:** **Perde** os demais slides.\n- **E:** **Perde** animações e tempos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0037",
+  "topico": "PEINF-11",
+  "enunciado": "O instrutor quer saber quanto tempo gasta em cada slide, para ajustar a aula. O recurso adequado é",
+  "alternativas": {
+   "A": "Ocultar Slide.",
+   "B": "Slide de Resumo por Seção.",
+   "C": "Testar Intervalos.",
+   "D": "Classificação de Slides.",
+   "E": "Verificar Ortografia."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Registra o tempo por slide durante o ensaio.\n\n- **A:** **Pula** o slide.\n- **B:** Cria **navegação**.\n- **D:** Mostra **miniaturas**.\n- **E:** Corrige **palavras**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0038",
+  "topico": "PEINF-11",
+  "enunciado": "Em uma tabela colada do Excel com **vínculo**, quando a planilha original muda,",
+  "alternativas": {
+   "A": "o PowerPoint bloqueia o arquivo.",
+   "B": "nada muda, em nenhuma hipótese.",
+   "C": "o slide é apagado.",
+   "D": "a planilha volta ao valor do slide automaticamente.",
+   "E": "o slide pode ser atualizado com os novos valores."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O vínculo liga os dois arquivos.\n\n- **A:** Não há **bloqueio**.\n- **B:** Isso ocorre na colagem **sem** vínculo.\n- **C:** Só os **dados** mudam.\n- **D:** O sentido é da **planilha** para o slide.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0039",
+  "topico": "PEINF-11",
+  "enunciado": "Analise as assertivas sobre o PowerPoint 2019 e assinale a alternativa que aponta a(s) correta(s).\n\nI. É possível aplicar a mesma transição a todos os slides de uma vez.\n\nII. As anotações do orador aparecem para o público em tela cheia, por padrão.\n\nIII. Uma apresentação pode ter mais de um slide mestre.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** As anotações ficam só na tela do **apresentador**. O botão \"Aplicar a Tudo\" repete a transição.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-11-0040",
+  "topico": "PEINF-11",
+  "enunciado": "Uma equipe edita, ao mesmo tempo, uma apresentação guardada no OneDrive. Essa edição conjunta é chamada de",
+  "alternativas": {
+   "A": "coautoria.",
+   "B": "mala direta.",
+   "C": "redundância.",
+   "D": "mesclagem de células.",
+   "E": "exportação."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cada pessoa vê as mudanças das outras.\n\n- **B:** Cria documentos **em série**.\n- **C:** É **duplicação** contra falhas.\n- **D:** É recurso de **tabela**.\n- **E:** Gera **outro** formato.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
