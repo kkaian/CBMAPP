@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PERLM-05-0013",
+  "topico": "PERLM-05",
+  "enunciado": "\"Todo metal conduz eletricidade. O cobre é um metal. Logo, o cobre conduz eletricidade.\" O argumento é",
+  "alternativas": {
+   "A": "dedutivo e inválido.",
+   "B": "indutivo e provável.",
+   "C": "circular.",
+   "D": "uma analogia.",
+   "E": "dedutivo e válido."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Aplica uma regra geral a um caso particular.\n\n- **A:** A conclusão **decorre** das premissas.\n- **B:** Não parte de **casos** para a regra.\n- **C:** A conclusão não é **premissa**.\n- **D:** Não se baseia em **semelhança**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0014",
+  "topico": "PERLM-05",
+  "enunciado": "Hélio é mais alto que Ivo. Ivo é mais alto que Joel. Então,",
+  "alternativas": {
+   "A": "Hélio é mais alto que Joel.",
+   "B": "Joel é mais alto que Hélio.",
+   "C": "Hélio e Joel têm a mesma altura.",
+   "D": "Joel é mais alto que Ivo.",
+   "E": "Ivo é o mais alto dos três."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A relação \"mais alto que\" é transitiva.\n\n- **B:** É o **contrário**.\n- **C:** Há **Ivo** entre eles.\n- **D:** **Contraria** a segunda informação.\n- **E:** **Hélio** é mais alto que Ivo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0015",
+  "topico": "PERLM-05",
+  "enunciado": "Peixe está para nadadeira assim como ave está para",
+  "alternativas": {
+   "A": "ninho.",
+   "B": "asa.",
+   "C": "céu.",
+   "D": "bico.",
+   "E": "ovo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Relação entre o animal e a parte que usa para se mover.\n\n- **A:** É o **lugar** onde fica.\n- **C:** É o **ambiente**.\n- **D:** Serve para **comer**, e não para se mover.\n- **E:** É o que ela **põe**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0016",
+  "topico": "PERLM-05",
+  "enunciado": "\"Nos últimos dez janeiros, choveu na serra. Provavelmente, choverá no próximo.\" O raciocínio é uma",
+  "alternativas": {
+   "A": "analogia entre objetos diferentes.",
+   "B": "falácia formal.",
+   "C": "dedução.",
+   "D": "indução.",
+   "E": "contradição."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Vai de casos observados a uma previsão provável.\n\n- **A:** Compara o **mesmo** lugar ao longo do tempo.\n- **B:** A conclusão é apresentada como **provável**, o que é adequado.\n- **C:** A conclusão não é **necessária**.\n- **E:** Não há afirmações **opostas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0017",
+  "topico": "PERLM-05",
+  "enunciado": "Se corro, canso. Hoje corri. Logo,",
+  "alternativas": {
+   "A": "amanhã vou correr.",
+   "B": "hoje cansei.",
+   "C": "hoje não cansei.",
+   "D": "só canso quando corro.",
+   "E": "nada se conclui."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** *Modus ponens*: afirma-se o antecedente.\n\n- **A:** Nada foi dito sobre **amanhã**.\n- **C:** **Contraria** a regra.\n- **D:** Posso cansar por **outros** motivos.\n- **E:** A conclusão é **necessária**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0018",
+  "topico": "PERLM-05",
+  "enunciado": "Na sequência 3, 6, 12, 24, …, mantido o padrão, o próximo termo é",
+  "alternativas": {
+   "A": "30",
+   "B": "27",
+   "C": "72",
+   "D": "36",
+   "E": "48"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cada termo é o dobro do anterior.\n\n- **A:** Somou **6**.\n- **B:** Somou **3**.\n- **C:** Multiplicou por **3**.\n- **D:** Somou **12**, a última diferença.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0019",
+  "topico": "PERLM-05",
+  "enunciado": "Se Raul é gerente, então Sônia é caixa. Se Sônia é caixa, então Tadeu é vigia. Sabe-se que Raul **é** gerente. Então,",
+  "alternativas": {
+   "A": "Sônia é caixa, e Tadeu é vigia.",
+   "B": "Sônia não é caixa, e Tadeu é vigia.",
+   "C": "Sônia é caixa, e Tadeu não é vigia.",
+   "D": "Sônia não é caixa, e Tadeu não é vigia.",
+   "E": "nada se conclui sobre Tadeu."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Encadeamento de *modus ponens*.\n\n- **B:** A primeira **obriga** Sônia a ser caixa.\n- **C:** A segunda condicional **obriga** Tadeu a ser vigia.\n- **D:** **Contraria** as duas.\n- **E:** A corrente **chega** a ele.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0020",
+  "topico": "PERLM-05",
+  "enunciado": "Se não chove, Ugo pedala. Se Ugo pedala, Vera caminha. Hoje, Vera **não** caminhou. Conclui-se que",
+  "alternativas": {
+   "A": "choveu, mas não se sabe de Ugo.",
+   "B": "Ugo pedalou, e não choveu.",
+   "C": "Ugo não pedalou, e não choveu.",
+   "D": "Ugo não pedalou, e choveu.",
+   "E": "Ugo pedalou, e choveu."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Volta-se na corrente pela contrapositiva.\n\n- **A:** Ugo **não** pedalou, com certeza.\n- **B:** Se pedalasse, Vera **caminharia**.\n- **C:** Sem chuva, ele **pedalaria**.\n- **E:** Se pedalasse, Vera **caminharia**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0021",
+  "topico": "PERLM-05",
+  "enunciado": "Quatro amigos chegaram em horários diferentes. Wanda chegou antes de Xavier e depois de Yuri. Zeca chegou depois de Xavier. O **segundo** a chegar foi",
+  "alternativas": {
+   "A": "impossível de determinar.",
+   "B": "Xavier.",
+   "C": "Wanda.",
+   "D": "Zeca.",
+   "E": "Yuri."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ordem: Yuri, Wanda, Xavier, Zeca.\n\n- **A:** A ordem é **única**.\n- **B:** Foi o **terceiro**.\n- **D:** Foi o **último**.\n- **E:** Foi o **primeiro**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0022",
+  "topico": "PERLM-05",
+  "enunciado": "Não tenho dinheiro para comprar duas camisas. Uma calça custa mais que uma camisa. É correto concluir que",
+  "alternativas": {
+   "A": "não tenho dinheiro para comprar duas calças.",
+   "B": "tenho dinheiro para comprar uma camisa.",
+   "C": "não tenho dinheiro para comprar uma calça.",
+   "D": "tenho dinheiro para comprar uma calça.",
+   "E": "uma calça custa o dobro de uma camisa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Duas calças custam mais que duas camisas.\n\n- **B:** Isso **não** foi informado.\n- **C:** Posso ter o suficiente para **uma**.\n- **D:** Isso **não** foi informado.\n- **E:** Só se sabe que custa **mais**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0023",
+  "topico": "PERLM-05",
+  "enunciado": "Em uma fila estão Ada, Bruno, Clara, Davi e Enzo. Ada é a terceira. Bruno está logo atrás de Ada, e Clara é a última. Davi não é o primeiro. O primeiro da fila é",
+  "alternativas": {
+   "A": "Ada.",
+   "B": "Enzo.",
+   "C": "Davi.",
+   "D": "Bruno.",
+   "E": "Clara."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ordem: Enzo, Davi, Ada, Bruno, Clara.\n\n- **A:** É a **terceira**.\n- **C:** O enunciado **nega**.\n- **D:** É o **quarto**.\n- **E:** É a **quinta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0024",
+  "topico": "PERLM-05",
+  "enunciado": "\"Se é ferro, enferruja na umidade. Esta peça não enferrujou na umidade.\" A conclusão válida é:",
+  "alternativas": {
+   "A": "Só o ferro enferruja.",
+   "B": "A peça pode ser de ferro.",
+   "C": "A peça ficou no seco.",
+   "D": "A peça é de ferro.",
+   "E": "A peça não é de ferro."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** *Modus tollens*.\n\n- **A:** É a **recíproca**.\n- **B:** As premissas **excluem** isso.\n- **C:** O enunciado diz que houve **umidade**.\n- **D:** **Contraria** as premissas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0025",
+  "topico": "PERLM-05",
+  "enunciado": "Um argumento é **válido** quando",
+  "alternativas": {
+   "A": "tem pelo menos três premissas.",
+   "B": "a conclusão é verdadeira.",
+   "C": "as premissas e a conclusão são verdadeiras.",
+   "D": "a conclusão decorre necessariamente das premissas.",
+   "E": "a conclusão é aceita pela maioria das pessoas que o ouvem."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É questão de forma.\n\n- **A:** O **número** não importa.\n- **B:** Um argumento inválido pode ter conclusão **verdadeira**.\n- **C:** Pode haver tudo verdadeiro **sem** ligação lógica.\n- **E:** Aceitação não é **validade**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0026",
+  "topico": "PERLM-05",
+  "enunciado": "Gil, Hana e Ítalo têm um cão, um gato e um peixe, um animal cada. Gil não tem o cão. Hana tem o peixe. Portanto,",
+  "alternativas": {
+   "A": "não há como saber de quem é o cão.",
+   "B": "Ítalo tem o peixe, e Gil tem o gato.",
+   "C": "Gil tem o cão, e Ítalo tem o gato.",
+   "D": "Gil tem o peixe, e Ítalo tem o cão.",
+   "E": "Gil tem o gato, e Ítalo tem o cão."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sobram cão e gato; Gil não tem o cão.\n\n- **A:** A eliminação dá resposta **única**.\n- **B:** O peixe é de **Hana**.\n- **C:** Gil **não** tem o cão.\n- **D:** O peixe é de **Hana**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0027",
+  "topico": "PERLM-05",
+  "enunciado": "Na sequência 1, 4, 9, 16, 25, …, o décimo termo é",
+  "alternativas": {
+   "A": "100",
+   "B": "81",
+   "C": "121",
+   "D": "50",
+   "E": "34"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** São os quadrados: \\(10^2\\).\n\n- **B:** É o **nono**.\n- **C:** É o **décimo primeiro**.\n- **D:** **Dobrou** o quinto.\n- **E:** Somou a última **diferença**, 9.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0028",
+  "topico": "PERLM-05",
+  "enunciado": "Todos os relatórios de João têm erros. Este relatório **tem** erros. É correto afirmar que o relatório",
+  "alternativas": {
+   "A": "será corrigido por João.",
+   "B": "é de João, com certeza.",
+   "C": "pode ser de João ou de outra pessoa.",
+   "D": "não é de João, com certeza.",
+   "E": "é o único com erros."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Outras pessoas também podem errar.\n\n- **A:** Não há essa **informação**.\n- **B:** Tomou a **recíproca** como verdadeira.\n- **D:** Nada **impede** que seja.\n- **E:** Não há essa **informação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0029",
+  "topico": "PERLM-05",
+  "enunciado": "Lia, Mel e Nina disputaram uma corrida, sem empate. Lia disse: \"Não fui a última\". Mel disse: \"Fui a primeira\". As duas falaram a verdade. A ordem de chegada foi",
+  "alternativas": {
+   "A": "Lia, Mel, Nina.",
+   "B": "Lia, Nina, Mel.",
+   "C": "Mel, Nina, Lia.",
+   "D": "Mel, Lia, Nina.",
+   "E": "Nina, Mel, Lia."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mel em primeiro; Lia não é a última.\n\n- **A:** Mel foi a **primeira**.\n- **B:** Mel foi a **primeira**.\n- **C:** Lia **não** foi a última.\n- **E:** Contraria as **duas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0030",
+  "topico": "PERLM-05",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Na indução, a conclusão é provável, e não certa.\n\n( ) A analogia conclui a partir de semelhanças entre casos.\n\n( ) Um argumento dedutivo válido com premissas falsas tem sempre conclusão falsa.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – F.",
+   "C": "V – V – F.",
+   "D": "V – F – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Todo peixe voa; o sabiá é peixe; logo, o sabiá voa\" é válido, tem premissas falsas e conclusão **verdadeira**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0031",
+  "topico": "PERLM-05",
+  "enunciado": "Se treino pela manhã, não treino à noite. Se não treino à noite, durmo cedo. Ontem **não** dormi cedo. Então, ontem",
+  "alternativas": {
+   "A": "treinei pela manhã e à noite.",
+   "B": "treinei à noite, e não pela manhã.",
+   "C": "não treinei em nenhum horário.",
+   "D": "nada se conclui sobre a manhã.",
+   "E": "treinei pela manhã, e não à noite."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Não dormir cedo implica ter treinado à noite; logo, não treinei pela manhã.\n\n- **A:** A primeira frase **proíbe**.\n- **C:** Sem treino à noite, teria **dormido** cedo.\n- **D:** Treinar à noite **exclui** a manhã.\n- **E:** Assim teria **dormido** cedo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0032",
+  "topico": "PERLM-05",
+  "enunciado": "Três suspeitos falaram. Aldo: \"Foi Bento\". Bento: \"Aldo mente\". Célio: \"Não fui eu\". Sabe-se que há um só culpado e que **apenas um** deles disse a verdade. O culpado é",
+  "alternativas": {
+   "A": "Aldo.",
+   "B": "impossível de determinar.",
+   "C": "Bento.",
+   "D": "Aldo ou Bento, sem certeza.",
+   "E": "Célio."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Aldo e Célio mentem; Bento diz a verdade.\n\n- **A:** Bento **e** Célio diriam a verdade.\n- **B:** Só **um** caso atende à condição.\n- **C:** Aldo **e** Célio diriam a verdade.\n- **D:** Nos dois casos haveria **duas** verdades.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0033",
+  "topico": "PERLM-05",
+  "enunciado": "Se Olga é pintora, então Pablo não é poeta. Pablo é poeta ou Quésia é cantora. Quésia **não** é cantora. Então,",
+  "alternativas": {
+   "A": "Pablo é poeta, e Olga é pintora.",
+   "B": "Pablo é poeta, e Olga não é pintora.",
+   "C": "Pablo não é poeta, e Olga é pintora.",
+   "D": "Pablo não é poeta, e Olga não é pintora.",
+   "E": "Pablo é poeta, e nada se sabe de Olga."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O \"ou\" obriga Pablo a ser poeta; a condicional exclui Olga.\n\n- **A:** Se Olga fosse, Pablo **não** seria poeta.\n- **C:** O \"ou\" ficaria **falso**.\n- **D:** O \"ou\" ficaria **falso**.\n- **E:** Olga **não** é pintora, com certeza.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0034",
+  "topico": "PERLM-05",
+  "enunciado": "Cinco livros foram empilhados: História, Física, Química, Direito e Inglês. O de Física está imediatamente **abaixo** do de História. O de Direito está no topo. O de Inglês está abaixo do de Química e acima do de História. O livro que está na **base** é o de",
+  "alternativas": {
+   "A": "Física.",
+   "B": "História.",
+   "C": "Inglês.",
+   "D": "Direito.",
+   "E": "Química."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** De cima para baixo: Direito, Química, Inglês, História, Física.\n\n- **B:** Está logo **acima** de Física.\n- **C:** Está no **meio**.\n- **D:** Está no **topo**.\n- **E:** É o **segundo**, de cima para baixo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0035",
+  "topico": "PERLM-05",
+  "enunciado": "Três caixas têm etiquetas \"Luvas\", \"Cordas\" e \"Luvas e cordas\", e **todas** as etiquetas estão trocadas. Ao retirar um só item da caixa \"Luvas e cordas\", saiu uma luva. A caixa etiquetada \"Cordas\" contém",
+  "alternativas": {
+   "A": "só luvas.",
+   "B": "só luvas ou só cordas, sem certeza.",
+   "C": "luvas e cordas.",
+   "D": "só cordas.",
+   "E": "nenhum item."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A caixa mista tem só luvas; a \"Luvas\" não pode ter luvas nem o misto, então tem cordas; sobra o misto.\n\n- **A:** As luvas estão na caixa \"**Luvas e cordas**\".\n- **B:** A resposta é **única**.\n- **D:** A etiqueta estaria **certa**.\n- **E:** As três têm os conteúdos das **etiquetas**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0036",
+  "topico": "PERLM-05",
+  "enunciado": "Rui, Saulo e Tito são cabo, sargento e tenente, um de cada. Rui é mais novo que o tenente. Saulo é mais velho que o sargento. O cabo é o mais velho dos três. Assim, Rui é",
+  "alternativas": {
+   "A": "tenente.",
+   "B": "cabo.",
+   "C": "tenente ou sargento, sem certeza.",
+   "D": "sargento.",
+   "E": "sargento ou cabo, sem certeza."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O cabo é o mais velho; Rui é mais novo que o tenente, então é sargento; Saulo é cabo, e Tito, tenente.\n\n- **A:** Ninguém é mais novo que si **mesmo**.\n- **B:** Rui **não** é o mais velho.\n- **C:** Tenente é **impossível**.\n- **E:** Só **uma** das opções é possível.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0037",
+  "topico": "PERLM-05",
+  "enunciado": "\"Ou a viatura A está no pátio, ou a B está\" (só uma). \"Se a B está no pátio, a C está na oficina.\" \"A C **não** está na oficina.\" Conclui-se que",
+  "alternativas": {
+   "A": "a viatura C está no pátio.",
+   "B": "a viatura B está no pátio.",
+   "C": "nenhuma das duas está no pátio.",
+   "D": "as viaturas A e B estão no pátio.",
+   "E": "a viatura A está no pátio."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** C fora da oficina implica B fora do pátio; logo, A está.\n\n- **A:** Só se sabe que não está na **oficina**.\n- **B:** Assim a C **estaria** na oficina.\n- **C:** O \"ou... ou\" **exige** uma.\n- **D:** O \"ou... ou\" **exclui** isso.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0038",
+  "topico": "PERLM-05",
+  "enunciado": "Na sequência 2, 3, 5, 8, 12, 17, …, o oitavo termo é",
+  "alternativas": {
+   "A": "30",
+   "B": "24",
+   "C": "38",
+   "D": "29",
+   "E": "23"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** As diferenças são 1, 2, 3, 4, 5, 6, 7: \\(17 + 6 + 7\\).\n\n- **B:** Somou **7** só uma vez.\n- **C:** É o **nono**.\n- **D:** Somou 6 duas vezes: a diferença **cresce**.\n- **E:** É o **sétimo**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0039",
+  "topico": "PERLM-05",
+  "enunciado": "Considere verdadeiras: \"Se Eva canta, Fábio toca\", \"Se Fábio toca, Gina dança\" e \"Gina não dança ou Hugo filma\". Certa noite, Hugo **não** filmou. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Gina não dançou.\n\nII. Fábio tocou.\n\nIII. Eva não cantou.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sem Hugo filmando, Gina não dança. Voltando na corrente, Fábio **não** toca e Eva não canta.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-05-0040",
+  "topico": "PERLM-05",
+  "enunciado": "Em uma ilha, cada morador sempre diz a verdade ou sempre mente. Um deles, ao lado do irmão, afirma: \"Nós dois mentimos\". Conclui-se que",
+  "alternativas": {
+   "A": "nada se pode concluir.",
+   "B": "quem falou diz a verdade, e o irmão mente.",
+   "C": "quem falou mente, e o irmão diz a verdade.",
+   "D": "os dois mentem.",
+   "E": "os dois dizem a verdade."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Quem diz a verdade não poderia afirmar que mente; logo, a frase é falsa, e um deles não mente.\n\n- **A:** Só **um** caso é possível.\n- **B:** Ele não poderia afirmar que **ele próprio** mente.\n- **D:** A frase seria **verdadeira**, dita por um mentiroso.\n- **E:** A frase seria **falsa**, dita por quem diz a verdade.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

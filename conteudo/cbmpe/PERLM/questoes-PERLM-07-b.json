@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PERLM-07-0013",
+  "topico": "PERLM-07",
+  "enunciado": "Uma caixa tem 7 fichas verdes e 3 amarelas. A probabilidade de retirar uma amarela é",
+  "alternativas": {
+   "A": "70%.",
+   "B": "33%.",
+   "C": "30%.",
+   "D": "43%.",
+   "E": "3%."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(3 \\div 10\\).\n\n- **A:** É a de retirar **verde**.\n- **B:** Dividiu 1 por **3**.\n- **D:** Dividiu **3 por 7**.\n- **E:** Usou o **número** de fichas.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0014",
+  "topico": "PERLM-07",
+  "enunciado": "No lançamento de um dado, a probabilidade de sair número ímpar é",
+  "alternativas": {
+   "A": "\\(\\tfrac23\\)",
+   "B": "\\(\\tfrac12\\)",
+   "C": "\\(\\tfrac16\\)",
+   "D": "\\(\\tfrac13\\)",
+   "E": "\\(\\tfrac35\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 1, 3 e 5: 3 em 6.\n\n- **A:** Contou **quatro** resultados.\n- **C:** Contou só **um** resultado.\n- **D:** Contou só **dois** ímpares.\n- **E:** Usou **5** resultados possíveis.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0015",
+  "topico": "PERLM-07",
+  "enunciado": "A chance de um equipamento falhar é 0,02. A de ele **funcionar** é",
+  "alternativas": {
+   "A": "0,02",
+   "B": "0,8",
+   "C": "98",
+   "D": "0,08",
+   "E": "0,98"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(1 - 0{,}02\\).\n\n- **A:** É a de **falhar**.\n- **B:** Subtraiu **0,2**.\n- **C:** Probabilidade **não** passa de 1.\n- **D:** Errou a **subtração**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0016",
+  "topico": "PERLM-07",
+  "enunciado": "Uma letra da palavra SOCORRO é sorteada. A probabilidade de ser a letra O é",
+  "alternativas": {
+   "A": "\\(\\tfrac37\\)",
+   "B": "\\(\\tfrac17\\)",
+   "C": "\\(\\tfrac14\\)",
+   "D": "\\(\\tfrac34\\)",
+   "E": "\\(\\tfrac27\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Três O em sete letras.\n\n- **B:** Contou só **um** O.\n- **C:** Contou as letras **diferentes**.\n- **D:** Comparou com as **outras** letras: \\(3 : 4\\).\n- **E:** Contou as letras **R**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0017",
+  "topico": "PERLM-07",
+  "enunciado": "De 25 candidatos, 10 são mulheres. Sorteado um, a probabilidade de ser **homem** é",
+  "alternativas": {
+   "A": "1,5",
+   "B": "0,67",
+   "C": "0,6",
+   "D": "0,15",
+   "E": "0,4"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(15 \\div 25\\).\n\n- **A:** Dividiu 15 por **10**; não passa de 1.\n- **B:** Dividiu 10 por **15**.\n- **D:** Usou 100 como **total**.\n- **E:** É a de ser **mulher**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0018",
+  "topico": "PERLM-07",
+  "enunciado": "Dois eventos são **independentes** quando",
+  "alternativas": {
+   "A": "a ocorrência de um não altera a chance do outro.",
+   "B": "a soma das probabilidades é 1.",
+   "C": "têm sempre a mesma probabilidade de ocorrer.",
+   "D": "um deles é impossível.",
+   "E": "não podem ocorrer ao mesmo tempo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Como em dois lançamentos de moeda.\n\n- **B:** Isso vale para **complementares**.\n- **C:** As probabilidades podem ser **diferentes**.\n- **D:** Não é essa a **definição**.\n- **E:** Esses são **mutuamente exclusivos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0019",
+  "topico": "PERLM-07",
+  "enunciado": "A tabela de um curso traz: 24 homens aprovados, 16 homens reprovados, 18 mulheres aprovadas e 2 mulheres reprovadas. Sorteada uma **mulher**, a probabilidade de ter sido aprovada é",
+  "alternativas": {
+   "A": "70%.",
+   "B": "90%.",
+   "C": "43%.",
+   "D": "30%.",
+   "E": "60%."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(18 \\div 20\\).\n\n- **A:** É a de um aluno **qualquer** ter sido aprovado.\n- **C:** Dividiu pelo total de **aprovados**.\n- **D:** Dividiu pelo **total** de 60.\n- **E:** É a dos **homens**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0020",
+  "topico": "PERLM-07",
+  "enunciado": "Em um quartel, 70% das viaturas têm rádio novo, e 40% destas têm GPS. Das que **não** têm rádio novo, 10% têm GPS. A porcentagem de viaturas com GPS é",
+  "alternativas": {
+   "A": "40%.",
+   "B": "50%.",
+   "C": "28%.",
+   "D": "25%.",
+   "E": "31%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(0{,}28 + 0{,}03\\).\n\n- **A:** Ignorou o segundo **grupo**.\n- **B:** **Somou** 40% e 10%.\n- **C:** Contou só as que têm rádio **novo**.\n- **D:** Fez a **média simples**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0021",
+  "topico": "PERLM-07",
+  "enunciado": "Dois guardas verificam, de forma independente, o mesmo portão. Cada um percebe uma falha com chance de 70%. A probabilidade de **nenhum** perceber é",
+  "alternativas": {
+   "A": "91%.",
+   "B": "9%.",
+   "C": "30%.",
+   "D": "60%.",
+   "E": "49%."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(0{,}3 \\times 0{,}3\\).\n\n- **A:** É a de **ao menos um** perceber.\n- **C:** É a de **um** não perceber.\n- **D:** **Somou** 30% e 30%.\n- **E:** É a de **os dois** perceberem.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0022",
+  "topico": "PERLM-07",
+  "enunciado": "Uma urna tem 6 bolas pretas e algumas brancas. A probabilidade de sair preta é 0,25. O número de bolas **brancas** é",
+  "alternativas": {
+   "A": "1,5",
+   "B": "24",
+   "C": "12",
+   "D": "18",
+   "E": "6"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Total: \\(6 \\div 0{,}25 = 24\\).\n\n- **A:** Calculou 25% de **6**.\n- **B:** É o **total**.\n- **C:** **Dobrou** o número de pretas.\n- **E:** Supôs quantidades **iguais**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0023",
+  "topico": "PERLM-07",
+  "enunciado": "Dos 80 inscritos em um treinamento, 50 fizeram o módulo A, 40 fizeram o B, e 10 não fizeram nenhum. Sorteado um inscrito, a probabilidade de ter feito **os dois** é",
+  "alternativas": {
+   "A": "25%.",
+   "B": "87,5%.",
+   "C": "28,6%.",
+   "D": "20%.",
+   "E": "12,5%."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(50 + 40 - 70 = 20\\); \\(20 \\div 80\\).\n\n- **B:** É a de ter feito **ao menos um**.\n- **C:** Dividiu por **70**.\n- **D:** Usou o **número** de inscritos.\n- **E:** Não descontou os que não fizeram **nenhum**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0024",
+  "topico": "PERLM-07",
+  "enunciado": "Retiram-se, sem reposição, duas cartas de um grupo numerado de 1 a 5. A probabilidade de a soma ser **par** é",
+  "alternativas": {
+   "A": "\\(\\tfrac{3}{10}\\)",
+   "B": "\\(\\tfrac{1}{10}\\)",
+   "C": "\\(\\tfrac12\\)",
+   "D": "\\(\\tfrac35\\)",
+   "E": "\\(\\tfrac25\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Dois ímpares: 3 pares possíveis. Dois pares: 1. Total 4 em 10.\n\n- **A:** Contou só os dois **ímpares**.\n- **B:** Contou só os dois **pares**.\n- **C:** Supôs chances **iguais** para par e ímpar.\n- **D:** É a de soma **ímpar**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0025",
+  "topico": "PERLM-07",
+  "enunciado": "A probabilidade de um voo atrasar é de 20%. Em dois voos independentes, a de **exatamente um** atrasar é",
+  "alternativas": {
+   "A": "16%.",
+   "B": "40%.",
+   "C": "32%.",
+   "D": "36%.",
+   "E": "4%."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(2 \\times 0{,}2 \\times 0{,}8\\).\n\n- **A:** Considerou só **uma** das ordens.\n- **B:** **Somou** as chances.\n- **D:** É a de **ao menos um** atrasar.\n- **E:** É a de **os dois** atrasarem.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0026",
+  "topico": "PERLM-07",
+  "enunciado": "Lançam-se dois dados. A probabilidade de o **produto** dos resultados ser ímpar é",
+  "alternativas": {
+   "A": "\\(\\tfrac{1}{36}\\)",
+   "B": "\\(\\tfrac14\\)",
+   "C": "\\(\\tfrac34\\)",
+   "D": "\\(\\tfrac12\\)",
+   "E": "\\(\\tfrac13\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os dois devem ser ímpares: \\(\\tfrac12 \\cdot \\tfrac12\\).\n\n- **A:** Contou só **um** caso.\n- **C:** É a de produto **par**.\n- **D:** Exigiu só **um** ímpar.\n- **E:** Contou **12** casos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0027",
+  "topico": "PERLM-07",
+  "enunciado": "Formam-se, ao acaso, anagramas da palavra ATO. A probabilidade de o anagrama começar por vogal é",
+  "alternativas": {
+   "A": "\\(\\tfrac16\\)",
+   "B": "\\(\\tfrac34\\)",
+   "C": "\\(\\tfrac23\\)",
+   "D": "\\(\\tfrac12\\)",
+   "E": "\\(\\tfrac13\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Duas vogais em três letras.\n\n- **A:** Contou só **um** anagrama.\n- **B:** Usou **quatro** letras.\n- **D:** Supôs metade **vogais**.\n- **E:** É a de começar por **T**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0028",
+  "topico": "PERLM-07",
+  "enunciado": "Em uma sala, há 8 pessoas de Olinda e 12 de Recife. Sorteiam-se duas, **sem** reposição. A probabilidade de a primeira ser de Olinda e a segunda, de Recife é",
+  "alternativas": {
+   "A": "\\(\\tfrac{24}{95}\\)",
+   "B": "\\(\\tfrac{48}{95}\\)",
+   "C": "\\(\\tfrac{14}{95}\\)",
+   "D": "\\(\\tfrac25\\)",
+   "E": "\\(\\tfrac{6}{25}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac{8}{20} \\cdot \\tfrac{12}{19}\\).\n\n- **B:** Contou as **duas** ordens.\n- **C:** É a de as duas serem de **Olinda**.\n- **D:** Considerou só a **primeira**.\n- **E:** Calculou **com** reposição.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0029",
+  "topico": "PERLM-07",
+  "enunciado": "Um sensor tem 90% de chance de funcionar. Para aumentar a segurança, instalam-se **três**, independentes. A probabilidade de pelo menos um funcionar é",
+  "alternativas": {
+   "A": "27%.",
+   "B": "72,9%.",
+   "C": "90%.",
+   "D": "99,9%.",
+   "E": "99%."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(1 - 0{,}1^3\\).\n\n- **A:** É, aproximadamente, a de **exatamente dois** funcionarem.\n- **B:** É a de os **três** funcionarem.\n- **C:** Ignorou os sensores **extras**.\n- **E:** Contou só **dois** sensores.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0030",
+  "topico": "PERLM-07",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Em um sorteio sem reposição, a segunda retirada depende da primeira.\n\n( ) Se A e B não podem ocorrer juntos, \\(P(A \\cup B) = P(A) + P(B)\\).\n\n( ) Uma probabilidade pode valer 1,2.",
+  "alternativas": {
+   "A": "V – F – V.",
+   "B": "F – V – F.",
+   "C": "V – V – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Sem interseção, basta somar. Toda probabilidade fica entre **0 e 1**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0031",
+  "topico": "PERLM-07",
+  "enunciado": "Num grupo, 60% leem jornal, 50% leem revista, e 30% leem os dois. Sorteado alguém que lê **jornal**, a probabilidade de também ler revista é",
+  "alternativas": {
+   "A": "80%.",
+   "B": "20%.",
+   "C": "30%.",
+   "D": "60%.",
+   "E": "50%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(30 \\div 60\\).\n\n- **A:** É a de ler **ao menos um**.\n- **B:** É a dos que leem **só** revista.\n- **C:** Não **reduziu** ao grupo que lê jornal.\n- **D:** É \\(30 \\div \\mathbf{50}\\): a condição trocada.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0032",
+  "topico": "PERLM-07",
+  "enunciado": "Uma urna tem 10 bolas, algumas vermelhas. A probabilidade de retirar duas vermelhas, sem reposição, é \\(\\tfrac{2}{15}\\). O número de vermelhas é",
+  "alternativas": {
+   "A": "3",
+   "B": "12",
+   "C": "4",
+   "D": "5",
+   "E": "6"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(v(v - 1) = \\tfrac{2}{15} \\cdot 90 = 12\\).\n\n- **A:** Daria \\(\\tfrac{6}{90} = \\tfrac{1}{15}\\).\n- **B:** É o **produto** \\(v(v - 1)\\).\n- **D:** Daria \\(\\tfrac{20}{90} = \\tfrac{2}{9}\\).\n- **E:** Daria \\(\\tfrac13\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0033",
+  "topico": "PERLM-07",
+  "enunciado": "De um grupo com 5 bombeiros e 4 policiais, sorteiam-se 3 pessoas. A probabilidade de haver **ao menos um** policial é",
+  "alternativas": {
+   "A": "\\(\\tfrac{1}{21}\\)",
+   "B": "\\(\\tfrac49\\)",
+   "C": "\\(\\tfrac{5}{42}\\)",
+   "D": "\\(\\tfrac{10}{21}\\)",
+   "E": "\\(\\tfrac{37}{42}\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Nenhum: \\(\\tfrac{\\binom53}{\\binom93} = \\tfrac{10}{84} = \\tfrac{5}{42}\\).\n\n- **A:** É a de haver **três** policiais.\n- **B:** Considerou só **um** sorteio.\n- **C:** É a de não haver **nenhum**.\n- **D:** É a de haver **exatamente um**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0034",
+  "topico": "PERLM-07",
+  "enunciado": "Um exame acusa corretamente 80% dos doentes e dá falso positivo em 5% dos sadios. Em uma população, 20% são doentes. Se o exame deu positivo, a probabilidade de a pessoa ser doente é",
+  "alternativas": {
+   "A": "80%.",
+   "B": "16%.",
+   "C": "95%.",
+   "D": "20%.",
+   "E": "94%."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Positivos: \\(16\\% + 4\\% = 20\\%\\); \\(16 \\div 20\\).\n\n- **B:** É a de ser doente **e** dar positivo.\n- **C:** É a de um sadio dar **negativo**.\n- **D:** É a taxa de doentes **antes** do exame.\n- **E:** Dividiu 80 por **85**: ignorou o tamanho dos grupos.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0035",
+  "topico": "PERLM-07",
+  "enunciado": "Três amigos escolhem, cada um e ao acaso, um dos 4 portões de um estádio. A probabilidade de escolherem portões **todos diferentes** é",
+  "alternativas": {
+   "A": "\\(\\tfrac{1}{24}\\)",
+   "B": "\\(\\tfrac38\\)",
+   "C": "\\(\\tfrac{1}{16}\\)",
+   "D": "\\(\\tfrac34\\)",
+   "E": "\\(\\tfrac{5}{8}\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac44 \\cdot \\tfrac34 \\cdot \\tfrac24\\).\n\n- **A:** Fixou os portões de **cada um**.\n- **C:** É a de escolherem o **mesmo**.\n- **D:** Considerou só **dois** amigos.\n- **E:** É a de haver **repetição**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0036",
+  "topico": "PERLM-07",
+  "enunciado": "Uma prova tem 5 questões de certo ou errado. Respondendo ao acaso, a probabilidade de acertar **pelo menos 4** é",
+  "alternativas": {
+   "A": "\\(\\tfrac45\\)",
+   "B": "\\(\\tfrac{5}{32}\\)",
+   "C": "\\(\\tfrac{1}{32}\\)",
+   "D": "\\(\\tfrac{3}{16}\\)",
+   "E": "\\(\\tfrac{13}{16}\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{5 + 1}{32}\\).\n\n- **A:** Usou a **fração** de questões.\n- **B:** Contou só **exatamente** 4.\n- **C:** Contou só as **cinco**.\n- **E:** É a de acertar **menos** de 4.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0037",
+  "topico": "PERLM-07",
+  "enunciado": "Uma família tem 3 filhos. Sabendo que **pelo menos um** é menina, a probabilidade de os três serem meninas é (considere chances iguais)",
+  "alternativas": {
+   "A": "\\(\\tfrac17\\)",
+   "B": "\\(\\tfrac18\\)",
+   "C": "\\(\\tfrac38\\)",
+   "D": "\\(\\tfrac14\\)",
+   "E": "\\(\\tfrac13\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Dos 8 casos, exclui-se o de três meninos.\n\n- **B:** Não **reduziu** o espaço amostral.\n- **C:** É a de haver exatamente **uma** menina, sem condição.\n- **D:** Fixou **qual** filho é menina.\n- **E:** Contou os casos **sem** ordem.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0038",
+  "topico": "PERLM-07",
+  "enunciado": "Em uma gaveta, há 4 pares de luvas de cores diferentes, todas soltas. Retirando duas luvas ao acaso, a probabilidade de formarem um **par da mesma cor** é",
+  "alternativas": {
+   "A": "\\(\\tfrac{1}{28}\\)",
+   "B": "\\(\\tfrac18\\)",
+   "C": "\\(\\tfrac14\\)",
+   "D": "\\(\\tfrac17\\)",
+   "E": "\\(\\tfrac12\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Retirada a primeira, só 1 das 7 restantes combina.\n\n- **A:** Contou só **um** dos quatro pares.\n- **B:** Não descontou a luva já **retirada**.\n- **C:** Usou o número de **cores**.\n- **E:** Supôs só **dois** resultados iguais.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0039",
+  "topico": "PERLM-07",
+  "enunciado": "Um dado comum é lançado duas vezes. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A probabilidade de sair 6 nas duas é \\(\\tfrac{1}{36}\\).\n\nII. A probabilidade de sair 6 em pelo menos uma é \\(\\tfrac13\\).\n\nIII. A probabilidade de o segundo ser maior que o primeiro é \\(\\tfrac{5}{12}\\).",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A II dá \\(1 - \\tfrac{25}{36} = \\mathbf{\\tfrac{11}{36}}\\). Na III, há 30 casos de números diferentes, e em metade o segundo é maior: \\(\\tfrac{15}{36}\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0040",
+  "topico": "PERLM-07",
+  "enunciado": "Duas máquinas, X e Y, embalam o mesmo número de kits. X erra em 3% deles, e Y, em 1%. Um kit com erro foi encontrado. A probabilidade de ter vindo de X é",
+  "alternativas": {
+   "A": "1,5%.",
+   "B": "3%.",
+   "C": "75%.",
+   "D": "50%.",
+   "E": "25%."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(3 \\div (3 + 1)\\), pois as produções são iguais.\n\n- **A:** É a de vir de X **e** ter erro.\n- **B:** É a taxa de erro **de X**.\n- **D:** Ignorou as taxas de **erro**.\n- **E:** É a de ter vindo de **Y**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

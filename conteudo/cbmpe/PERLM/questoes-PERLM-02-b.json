@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PERLM-02-0013",
+  "topico": "PERLM-02",
+  "enunciado": "A negação de \"Algum hidrante está quebrado\" é",
+  "alternativas": {
+   "A": "\"Todos os hidrantes estão quebrados\".",
+   "B": "\"Existe um hidrante quebrado\".",
+   "C": "\"Nenhum hidrante está quebrado\".",
+   "D": "\"Algum hidrante não está quebrado\".",
+   "E": "\"Nem todo hidrante está quebrado\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Negar \"algum é\" dá \"nenhum é\".\n\n- **A:** É outra afirmação, e não a **negação**.\n- **B:** Diz a **mesma** coisa.\n- **D:** As duas podem ser verdadeiras **ao mesmo tempo**.\n- **E:** É compatível com a **original**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0014",
+  "topico": "PERLM-02",
+  "enunciado": "Se \"Todo soldado é militar\" é verdadeira, então é correto concluir que",
+  "alternativas": {
+   "A": "nenhum militar é soldado.",
+   "B": "quem não é militar não é soldado.",
+   "C": "quem não é soldado não é militar.",
+   "D": "algum soldado não é militar.",
+   "E": "todo militar é soldado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É a contrapositiva.\n\n- **A:** **Contraria** a premissa.\n- **C:** Há **outros** militares.\n- **D:** É a **negação** da premissa.\n- **E:** É a **recíproca**: há militares de outros postos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0015",
+  "topico": "PERLM-02",
+  "enunciado": "A frase \"Pelo menos um aluno chegou atrasado\" equivale a",
+  "alternativas": {
+   "A": "\"Algum aluno chegou atrasado\".",
+   "B": "\"Nem todo aluno chegou atrasado\".",
+   "C": "\"Muitos alunos chegaram atrasados\".",
+   "D": "\"Apenas um aluno chegou atrasado\".",
+   "E": "\"Todos os alunos chegaram atrasados\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Pelo menos um\" e \"algum\" têm o mesmo sentido lógico.\n\n- **B:** Pode ser que **todos** tenham chegado.\n- **C:** Basta **um**.\n- **D:** Podem ter sido **vários**.\n- **E:** Pode ter sido só **um**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0016",
+  "topico": "PERLM-02",
+  "enunciado": "Em um diagrama, o conjunto dos cães fica inteiramente **dentro** do conjunto dos mamíferos. Isso representa a proposição",
+  "alternativas": {
+   "A": "\"Só alguns cães são mamíferos\".",
+   "B": "\"Algum cão não é mamífero\".",
+   "C": "\"Todo cão é mamífero\".",
+   "D": "\"Todo mamífero é cão\".",
+   "E": "\"Nenhum cão é mamífero\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Inclusão de um conjunto no outro.\n\n- **A:** **Todos** estão dentro.\n- **B:** Parte dos cães ficaria **fora**.\n- **D:** A inclusão é no sentido **contrário**.\n- **E:** Os conjuntos estariam **separados**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0017",
+  "topico": "PERLM-02",
+  "enunciado": "A proposição \"Nenhum gato é réptil\" é representada por dois conjuntos",
+  "alternativas": {
+   "A": "um dentro do outro.",
+   "B": "com um só elemento em comum.",
+   "C": "iguais.",
+   "D": "sem elementos em comum.",
+   "E": "com parte em comum."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** São disjuntos.\n\n- **A:** Representaria \"**todo**\".\n- **B:** Haveria **um** gato réptil.\n- **C:** Todo gato seria réptil e **vice-versa**.\n- **E:** Representaria \"**algum**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0018",
+  "topico": "PERLM-02",
+  "enunciado": "A proposição \\(\\forall x \\in \\mathbb{N},\\ x \\ge 0\\) lê-se",
+  "alternativas": {
+   "A": "\"para todo x natural, x é maior ou igual a zero\".",
+   "B": "\"existe x natural maior ou igual a zero\".",
+   "C": "\"nenhum x natural é maior ou igual a zero\".",
+   "D": "\"para todo x natural, x é maior que zero\".",
+   "E": "\"existe um único x natural igual a zero\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\forall\\) é o quantificador universal.\n\n- **B:** Isso é \\(\\mathbf{\\exists}\\).\n- **C:** É o **contrário**.\n- **D:** O sinal inclui a **igualdade**.\n- **E:** Isso é \\(\\mathbf{\\exists!}\\).",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0019",
+  "topico": "PERLM-02",
+  "enunciado": "A negação de \"Todo bombeiro que mergulha tem certificado\" é",
+  "alternativas": {
+   "A": "\"Todo bombeiro que mergulha não tem certificado\".",
+   "B": "\"Algum bombeiro que mergulha não tem certificado\".",
+   "C": "\"Nenhum bombeiro que mergulha tem certificado\".",
+   "D": "\"Todo bombeiro que não mergulha tem certificado\".",
+   "E": "\"Algum bombeiro que não mergulha tem certificado\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Troca-se \"todo\" por \"algum\" e nega-se só o predicado.\n\n- **A:** Mantém o \"**todo**\".\n- **C:** Vai **além** da negação.\n- **D:** Não nega **nada** da original.\n- **E:** Negou a parte **errada**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0020",
+  "topico": "PERLM-02",
+  "enunciado": "Considere: \"Todo gerente é formado\" e \"Nenhum formado é analfabeto\". Conclui-se que",
+  "alternativas": {
+   "A": "nenhum formado é gerente.",
+   "B": "algum gerente é analfabeto.",
+   "C": "todo analfabeto é gerente.",
+   "D": "todo formado é gerente.",
+   "E": "nenhum gerente é analfabeto."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Gerentes estão dentro de formados, que não tocam analfabetos.\n\n- **A:** **Contraria** a primeira.\n- **B:** **Contraria** as premissas.\n- **C:** **Contraria** as premissas.\n- **D:** É a **recíproca** da primeira.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0021",
+  "topico": "PERLM-02",
+  "enunciado": "Considere: \"Alguns atletas são estudantes\" e \"Todos os estudantes são jovens\". Conclui-se, com certeza, que",
+  "alternativas": {
+   "A": "todos os atletas são jovens.",
+   "B": "todos os jovens são estudantes.",
+   "C": "nenhum atleta é jovem.",
+   "D": "alguns atletas são jovens.",
+   "E": "alguns jovens não são atletas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os atletas que são estudantes são jovens.\n\n- **A:** Só se sabe dos que são **estudantes**.\n- **B:** É a **recíproca**.\n- **C:** **Contraria** as premissas.\n- **E:** É possível, mas não é **certo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0022",
+  "topico": "PERLM-02",
+  "enunciado": "\"Quem é prudente usa capacete. Ivo **não** usa capacete.\" A conclusão correta é que Ivo",
+  "alternativas": {
+   "A": "nunca usou capacete.",
+   "B": "é prudente.",
+   "C": "não é prudente.",
+   "D": "pode ser prudente.",
+   "E": "não tem capacete."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Se fosse, usaria capacete.\n\n- **A:** Só se sabe da situação **atual**.\n- **B:** **Contraria** as premissas.\n- **D:** A primeira premissa **impede**.\n- **E:** Ele pode **ter** e não usar.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0023",
+  "topico": "PERLM-02",
+  "enunciado": "\"Nem todos os candidatos são aprovados\" significa que",
+  "alternativas": {
+   "A": "pelo menos um candidato não é aprovado.",
+   "B": "todos os candidatos são reprovados.",
+   "C": "pelo menos um candidato é aprovado.",
+   "D": "a maioria dos candidatos não é aprovada.",
+   "E": "nenhum candidato é aprovado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É a negação de \"todos são\".\n\n- **B:** Isso é **mais forte** que a frase.\n- **C:** A frase **não** garante isso.\n- **D:** Basta **um**.\n- **E:** Isso é **mais forte** que a frase.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0024",
+  "topico": "PERLM-02",
+  "enunciado": "Em um grupo de 60 voluntários, 45 sabem nadar e 38 sabem dirigir. O número **mínimo** dos que sabem as duas coisas é",
+  "alternativas": {
+   "A": "22",
+   "B": "23",
+   "C": "38",
+   "D": "7",
+   "E": "0"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(45 + 38 - 60\\).\n\n- **A:** É o número dos que **não** sabem dirigir.\n- **C:** É o número **máximo**.\n- **D:** É a **diferença** entre os grupos.\n- **E:** Os dois grupos somam **mais** de 60: há sobreposição.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0025",
+  "topico": "PERLM-02",
+  "enunciado": "Se \"Todo X é Y\" é falsa, então é necessariamente verdadeira a proposição",
+  "alternativas": {
+   "A": "\"Todo Y é X\".",
+   "B": "\"Algum X é Y\".",
+   "C": "\"Nenhum X é Y\".",
+   "D": "\"Nenhum Y é X\".",
+   "E": "\"Algum X não é Y\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Uma é a negação da outra.\n\n- **A:** A recíproca não tem **relação** direta.\n- **B:** Pode não haver **nenhum**.\n- **C:** Pode haver X que **seja** Y.\n- **D:** Não se conclui da **falsidade** da primeira.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0026",
+  "topico": "PERLM-02",
+  "enunciado": "A negação de \"Existe um número natural maior que todos os outros\" é",
+  "alternativas": {
+   "A": "\"Todo natural é maior que todos os outros\".",
+   "B": "\"Para todo natural, há outro maior ou igual a ele\".",
+   "C": "\"Existe um natural menor que todos os outros\".",
+   "D": "\"Existe um natural igual a todos os outros\".",
+   "E": "\"Não existem números naturais\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Nega-se o \"existe\" com \"para todo\" e nega-se a condição.\n\n- **A:** Trocou só o **quantificador**.\n- **C:** Não é a **negação**: mudou a propriedade.\n- **D:** Não **nega** a original.\n- **E:** Vai **além** da frase.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0027",
+  "topico": "PERLM-02",
+  "enunciado": "Sabe-se que \"Nenhum turista é morador\" e que \"Alguns moradores são guias\". Conclui-se, com certeza, que",
+  "alternativas": {
+   "A": "alguns guias não são turistas.",
+   "B": "alguns guias são turistas.",
+   "C": "alguns turistas são moradores.",
+   "D": "nenhum guia é turista.",
+   "E": "todos os guias são moradores."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Os guias que são moradores não são turistas.\n\n- **B:** É possível, mas não é **certo**.\n- **C:** **Contraria** a primeira.\n- **D:** Pode haver guia que não seja **morador** e seja turista.\n- **E:** Só **alguns** moradores são guias.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0028",
+  "topico": "PERLM-02",
+  "enunciado": "A proposição \\(\\exists x \\in \\mathbb{R},\\ x^2 = -4\\) é",
+  "alternativas": {
+   "A": "uma sentença aberta, sem valor lógico.",
+   "B": "falsa, pois só vale para x natural.",
+   "C": "falsa, pois o quadrado de um real nunca é negativo.",
+   "D": "verdadeira, pois x = 2 satisfaz.",
+   "E": "verdadeira, pois x = −2 satisfaz a igualdade dada."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Não há x que satisfaça.\n\n- **A:** O **quantificador** fecha a sentença.\n- **B:** Também não vale para os **naturais**.\n- **D:** \\(2^2 = \\mathbf{4}\\).\n- **E:** \\((-2)^2 = \\mathbf{4}\\).",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0029",
+  "topico": "PERLM-02",
+  "enunciado": "O diagrama correto para \"Alguns motoristas são socorristas\" e \"Alguns motoristas não são socorristas\", juntas, mostra os dois conjuntos",
+  "alternativas": {
+   "A": "iguais.",
+   "B": "com um só motorista na figura.",
+   "C": "com os motoristas dentro dos socorristas.",
+   "D": "com interseção, e parte dos motoristas fora dela.",
+   "E": "separados um do outro, sem nenhuma interseção entre eles."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** As duas informações são representadas ao mesmo tempo.\n\n- **A:** Não haveria motorista **fora**.\n- **B:** O número **não** foi informado.\n- **C:** Todos os motoristas **seriam** socorristas.\n- **E:** **Alguns** motoristas são socorristas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0030",
+  "topico": "PERLM-02",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) \"Todo A é B\" garante que \"todo B é A\".\n\n( ) \"Nenhum A é B\" garante que \"nenhum B é A\".\n\n( ) \"Algum A é B\" garante que \"algum B é A\".",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – F – V.",
+   "C": "F – F – V.",
+   "D": "F – V – F.",
+   "E": "F – V – V."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Só o \"todo\" **não** pode ser invertido: todo recifense é brasileiro, mas nem todo brasileiro é recifense.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0031",
+  "topico": "PERLM-02",
+  "enunciado": "\"Qualquer pessoa que lê o edital conhece as regras. Duda conhece as regras.\" A respeito de Duda, é correto afirmar que",
+  "alternativas": {
+   "A": "ela escreveu o edital.",
+   "B": "ela conhece só parte das regras.",
+   "C": "ela leu o edital, com certeza.",
+   "D": "ela não leu o edital, com certeza.",
+   "E": "ela pode ter lido o edital ou não."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Há outros modos de conhecer as regras.\n\n- **A:** Não há essa **informação**.\n- **B:** A frase diz que ela **conhece** as regras.\n- **C:** Tomou a **recíproca** como verdadeira.\n- **D:** Nada **impede** que tenha lido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0032",
+  "topico": "PERLM-02",
+  "enunciado": "Considere: \"Todo perito é observador\", \"Nenhum distraído é observador\" e \"Alguns distraídos são engenheiros\". Conclui-se, com certeza, que",
+  "alternativas": {
+   "A": "alguns engenheiros são peritos.",
+   "B": "alguns engenheiros não são peritos.",
+   "C": "nenhum engenheiro é perito.",
+   "D": "todos os observadores são peritos.",
+   "E": "alguns peritos são distraídos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os engenheiros distraídos não são observadores; logo, não são peritos.\n\n- **A:** É possível, mas não é **certo**.\n- **C:** Há engenheiros que podem **não** ser distraídos.\n- **D:** É a **recíproca** da primeira.\n- **E:** **Contraria** as duas primeiras.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0033",
+  "topico": "PERLM-02",
+  "enunciado": "A negação de \"Todos os alunos leram algum livro\" é",
+  "alternativas": {
+   "A": "\"Algum aluno não leu nenhum livro\".",
+   "B": "\"Algum aluno leu algum livro\".",
+   "C": "\"Todos os alunos não leram algum livro\".",
+   "D": "\"Algum aluno não leu todos os livros\".",
+   "E": "\"Nenhum aluno leu algum livro\"."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Nega-se o \"todos\" e, depois, o \"algum livro\".\n\n- **B:** Não **nega** a original.\n- **C:** Mantém o \"**todos**\".\n- **D:** Ele pode ter lido **um**: não nega.\n- **E:** Vai **além** da negação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0034",
+  "topico": "PERLM-02",
+  "enunciado": "Entre 100 moradores, todos os que têm carro têm habilitação. São 70 com habilitação e 25 sem carro que têm habilitação. O número de moradores **sem** carro é",
+  "alternativas": {
+   "A": "30",
+   "B": "75",
+   "C": "55",
+   "D": "25",
+   "E": "45"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Com carro: \\(70 - 25 = 45\\); sem carro: \\(100 - 45\\).\n\n- **A:** É o número dos que não têm **habilitação**.\n- **B:** Subtraiu só os 25 do **total**.\n- **D:** Esqueceu os que não têm carro **nem** habilitação.\n- **E:** É o número dos que **têm** carro.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0035",
+  "topico": "PERLM-02",
+  "enunciado": "Sejam as premissas: \"Todo A é B\", \"Algum C é A\" e \"Nenhum B é D\". Assinale a alternativa que apresenta uma conclusão **necessária**.",
+  "alternativas": {
+   "A": "Algum D é A.",
+   "B": "Nenhum C é D.",
+   "C": "Todo B é A.",
+   "D": "Algum C não é D.",
+   "E": "Todo C é B."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O C que é A também é B e, por isso, não é D.\n\n- **A:** **Contraria**: A está em B, que não toca D.\n- **B:** Outros C podem ser **D**.\n- **C:** É a **recíproca** da primeira.\n- **E:** Só se sabe de **algum** C.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0036",
+  "topico": "PERLM-02",
+  "enunciado": "\"Apenas os inscritos podem fazer a prova\" equivale a dizer que",
+  "alternativas": {
+   "A": "nenhum inscrito deixa de fazer a prova.",
+   "B": "alguns inscritos não fazem a prova.",
+   "C": "quem não faz a prova não é inscrito.",
+   "D": "todo inscrito faz a prova.",
+   "E": "todo aquele que faz a prova é inscrito."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Apenas\" restringe quem faz a prova.\n\n- **A:** Um inscrito pode **faltar**.\n- **B:** Pode ocorrer, mas a frase não **afirma**.\n- **C:** Um inscrito pode **faltar**.\n- **D:** Ser inscrito **permite**, mas não obriga.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0037",
+  "topico": "PERLM-02",
+  "enunciado": "A proposição \"Todo número da lista é par ou múltiplo de 5\" é **falsa** se a lista contém o número",
+  "alternativas": {
+   "A": "30",
+   "B": "15",
+   "C": "25",
+   "D": "8",
+   "E": "21"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Não é par nem múltiplo de 5: um só contraexemplo basta.\n\n- **A:** É par **e** múltiplo de 5.\n- **B:** É múltiplo de **5**.\n- **C:** É múltiplo de **5**.\n- **D:** É **par**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0038",
+  "topico": "PERLM-02",
+  "enunciado": "Em uma empresa, todo engenheiro fala inglês, e nenhum técnico fala inglês. Há 80 funcionários: 18 engenheiros, 30 técnicos e 35 que falam inglês. O número dos que **não** são engenheiros nem técnicos e não falam inglês é",
+  "alternativas": {
+   "A": "15",
+   "B": "17",
+   "C": "5",
+   "D": "32",
+   "E": "45"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Falam inglês: 35 (com os 18 engenheiros). Sobram \\(80 - 35 - 30\\).\n\n- **B:** São os que falam inglês e **não** são engenheiros.\n- **C:** Descontou 10 pessoas a **mais**.\n- **D:** Subtraiu só engenheiros e **técnicos**.\n- **E:** São **todos** os que não falam inglês.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0039",
+  "topico": "PERLM-02",
+  "enunciado": "Considere verdadeiras: \"Todo resgatista é treinado\" e \"Alguns treinados são voluntários\". Analise as assertivas e assinale a alternativa que aponta a(s) que se conclui(em) **com certeza**.\n\nI. Alguns resgatistas são voluntários.\n\nII. Quem não é treinado não é resgatista.\n\nIII. Alguns voluntários são treinados.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os treinados que são voluntários podem **não** ser resgatistas: a I é só possível. A II é a contrapositiva, e a III inverte um \"algum\", o que é permitido.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-02-0040",
+  "topico": "PERLM-02",
+  "enunciado": "Um inspetor afirma: \"Se um equipamento foi vistoriado, então ele tem selo\". Para mostrar que a afirmação é **falsa**, basta encontrar um equipamento",
+  "alternativas": {
+   "A": "com selo, vistoriado há muito tempo.",
+   "B": "vistoriado e sem selo.",
+   "C": "vistoriado e com selo.",
+   "D": "não vistoriado e sem selo.",
+   "E": "não vistoriado e com selo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É o contraexemplo: V → F.\n\n- **A:** **Confirma** a afirmação.\n- **C:** **Confirma** a afirmação.\n- **D:** É **compatível** com a afirmação.\n- **E:** A afirmação não trata dos **não** vistoriados.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

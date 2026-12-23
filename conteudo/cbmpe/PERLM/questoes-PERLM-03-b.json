@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PERLM-03-0013",
+  "topico": "PERLM-03",
+  "enunciado": "\"Não acredite no laudo dessa engenheira: ela nem sabe se vestir.\" A falácia presente é o",
+  "alternativas": {
+   "A": "raciocínio circular.",
+   "B": "ataque à pessoa.",
+   "C": "apelo à multidão.",
+   "D": "falso dilema.",
+   "E": "apelo à ignorância."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** *Ad hominem*: critica quem fala, e não o laudo.\n\n- **A:** Seria usar a **conclusão** como prova.\n- **C:** Seria usar a opinião da **maioria**.\n- **D:** Seria reduzir a **duas** opções.\n- **E:** Seria usar a **falta de prova** como prova.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0014",
+  "topico": "PERLM-03",
+  "enunciado": "\"Milhões de pessoas tomam esse chá; portanto, ele cura.\" O argumento é um caso de",
+  "alternativas": {
+   "A": "divisão.",
+   "B": "ataque à pessoa.",
+   "C": "falso dilema.",
+   "D": "espantalho.",
+   "E": "apelo à multidão."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** *Ad populum*: popularidade não prova eficácia.\n\n- **A:** Não se passa do **todo** para a parte.\n- **B:** Ninguém é **atacado**.\n- **C:** Não há **duas** opções.\n- **D:** Não se **distorce** a fala de ninguém.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0015",
+  "topico": "PERLM-03",
+  "enunciado": "\"Conheci dois cariocas atrasados. Os cariocas são todos atrasados.\" O erro do raciocínio é a",
+  "alternativas": {
+   "A": "generalização apressada.",
+   "B": "falsa analogia.",
+   "C": "falsa causa.",
+   "D": "falsa dicotomia.",
+   "E": "petição de princípio."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Dois casos não bastam para concluir sobre todos.\n\n- **B:** Não se **comparam** situações.\n- **C:** Não se afirma relação de **causa**.\n- **D:** Não há **duas** opções.\n- **E:** A conclusão **não** foi usada como premissa.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0016",
+  "topico": "PERLM-03",
+  "enunciado": "Um argumento é chamado de **falácia** quando",
+  "alternativas": {
+   "A": "usa palavras difíceis.",
+   "B": "parece correto, mas tem um erro de raciocínio.",
+   "C": "tem mais de duas premissas.",
+   "D": "é dito por alguém sem diploma.",
+   "E": "tem conclusão desagradável para quem ouve."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O defeito está na ligação entre premissas e conclusão, ou na relevância delas.\n\n- **A:** O **vocabulário** não determina a validade.\n- **C:** O **número** de premissas não importa.\n- **D:** Rejeitar por isso é que seria **falácia**.\n- **E:** O **gosto** do ouvinte não importa.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0017",
+  "topico": "PERLM-03",
+  "enunciado": "\"Meu amuleto funciona: eu o usei na prova e passei.\" A falácia é a de",
+  "alternativas": {
+   "A": "apelo à autoridade.",
+   "B": "ataque à pessoa.",
+   "C": "falsa causa.",
+   "D": "composição.",
+   "E": "espantalho."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Um fato veio depois do outro, mas não por causa dele.\n\n- **A:** Não se cita **autoridade**.\n- **B:** Ninguém é **atacado**.\n- **D:** Não se passa da **parte** para o todo.\n- **E:** Não se **distorce** posição alheia.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0018",
+  "topico": "PERLM-03",
+  "enunciado": "\"Um ator famoso disse que esse remédio é o melhor; então, deve ser.\" O raciocínio apela",
+  "alternativas": {
+   "A": "à piedade do ouvinte.",
+   "B": "à falta de provas contrárias.",
+   "C": "à opinião da maioria.",
+   "D": "a uma ameaça.",
+   "E": "a uma autoridade fora de sua área."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ser ator não o torna especialista em remédios.\n\n- **A:** Não se desperta **pena**.\n- **B:** Não se fala em **ausência** de prova.\n- **C:** Cita **uma** pessoa.\n- **D:** Não há **intimidação**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0019",
+  "topico": "PERLM-03",
+  "enunciado": "\"Se deixarmos um aluno sair mais cedo hoje, amanhã todos sairão, e em um mês a escola fechará.\" A falácia é a da",
+  "alternativas": {
+   "A": "falsa analogia.",
+   "B": "inversão da causa.",
+   "C": "generalização apressada.",
+   "D": "ladeira escorregadia.",
+   "E": "composição."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Supõe, sem prova, uma cadeia de consequências extremas.\n\n- **A:** Não se **comparam** situações diferentes.\n- **B:** Não se trocam **causa e efeito**.\n- **C:** Não se conclui a partir de **poucos** casos.\n- **E:** Não se passa da **parte** para o todo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0020",
+  "topico": "PERLM-03",
+  "enunciado": "\"Senhor juiz, não me multe: tenho cinco filhos e estou cansado.\" Como **argumento** de que não houve infração, a fala é um apelo",
+  "alternativas": {
+   "A": "à piedade.",
+   "B": "à novidade.",
+   "C": "à força.",
+   "D": "à autoridade.",
+   "E": "à maioria."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Desperta pena, mas não trata de haver ou não infração.\n\n- **B:** Não se fala em algo **novo**.\n- **C:** Não há **ameaça**.\n- **D:** Não cita **especialista**.\n- **E:** Não se fala na opinião de **muitos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0021",
+  "topico": "PERLM-03",
+  "enunciado": "\"Assine o relatório ou eu conto ao comandante o que você fez ontem.\" Quem usa essa frase para provar que o relatório está certo comete",
+  "alternativas": {
+   "A": "falácia da divisão.",
+   "B": "argumento circular.",
+   "C": "falsa causa.",
+   "D": "apelo à força.",
+   "E": "apelo à piedade."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ameaça no lugar de razões.\n\n- **A:** Não se passa do **todo** para a parte.\n- **B:** A conclusão **não** é usada como premissa.\n- **C:** Não há relação de **causa** entre fatos.\n- **E:** Não se busca **compaixão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0022",
+  "topico": "PERLM-03",
+  "enunciado": "\"A orquestra é famosa no mundo todo; logo, cada músico dela é famoso no mundo todo.\" O erro é a falácia da",
+  "alternativas": {
+   "A": "generalização apressada.",
+   "B": "falsa causa.",
+   "C": "falsa dicotomia.",
+   "D": "composição.",
+   "E": "divisão."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Atribui a cada parte o que vale para o todo.\n\n- **A:** Não se parte de **poucos** casos.\n- **B:** Não se fala em **causa**.\n- **C:** Não há **duas** opções.\n- **D:** É o caminho **inverso**: da parte para o todo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0023",
+  "topico": "PERLM-03",
+  "enunciado": "\"Uma cidade é como um corpo humano. O corpo precisa dormir; logo, a cidade deve parar à noite.\" O problema do argumento é a",
+  "alternativas": {
+   "A": "falsa analogia.",
+   "B": "falácia da divisão.",
+   "C": "generalização apressada.",
+   "D": "falsa causa.",
+   "E": "petição de princípio."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A semelhança não se estende ao que se quer concluir.\n\n- **B:** Não se passa do **todo** para a parte.\n- **C:** Não se parte de **poucos** casos.\n- **D:** Não se afirma que uma coisa **causa** a outra.\n- **E:** A conclusão **não** é premissa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0024",
+  "topico": "PERLM-03",
+  "enunciado": "O diretor propõe reduzir o uso de papel. Alguém responde: \"Ele quer que voltemos a escrever em pedra!\". A resposta é um exemplo de",
+  "alternativas": {
+   "A": "apelo à autoridade.",
+   "B": "ladeira escorregadia.",
+   "C": "espantalho.",
+   "D": "falsa causa.",
+   "E": "apelo à maioria."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Troca a proposta real por uma versão absurda, mais fácil de atacar.\n\n- **A:** Não se cita **especialista**.\n- **B:** Não há **cadeia** de consequências.\n- **D:** Não há relação de **causa**.\n- **E:** Não se cita a opinião de **muitos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0025",
+  "topico": "PERLM-03",
+  "enunciado": "\"Sei que ele é culpado porque ele cometeu o crime.\" O argumento é falho porque",
+  "alternativas": {
+   "A": "usa a opinião da maioria.",
+   "B": "repete na premissa aquilo que quer provar.",
+   "C": "compara situações diferentes.",
+   "D": "ataca a aparência e os hábitos do acusado.",
+   "E": "parte de poucos exemplos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Petição de princípio: ser culpado é ter cometido o crime.\n\n- **A:** Não se cita **maioria**.\n- **C:** Não há **comparação**.\n- **D:** Não há **ataque** à aparência.\n- **E:** Não há **exemplos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0026",
+  "topico": "PERLM-03",
+  "enunciado": "\"Você está com a gente ou está contra a gente.\" A frase, usada como argumento, ignora que",
+  "alternativas": {
+   "A": "duas coisas podem ter a mesma causa.",
+   "B": "pode haver posições intermediárias.",
+   "C": "a maioria das pessoas pode estar errada.",
+   "D": "a parte pode diferir do todo.",
+   "E": "o ouvinte pode não ser especialista."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É o falso dilema.\n\n- **A:** Não se trata de **causa**.\n- **C:** Não se citou **maioria**.\n- **D:** Não se trata de **parte e todo**.\n- **E:** Não se trata de **autoridade**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0027",
+  "topico": "PERLM-03",
+  "enunciado": "\"Em dias de muita venda de sorvete, há mais afogamentos. Logo, o sorvete causa afogamentos.\" A melhor crítica ao argumento é a de que",
+  "alternativas": {
+   "A": "quem fez o argumento não é médico.",
+   "B": "o número de afogamentos foi inventado.",
+   "C": "o calor explica os dois fatos.",
+   "D": "nem todos os banhistas gostam de sorvete ou o compram.",
+   "E": "os afogamentos causam a venda de sorvete."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Correlação não é causa.\n\n- **A:** Seria um ataque à **pessoa**.\n- **B:** Os dados podem ser **verdadeiros**.\n- **D:** Isso não atinge o **raciocínio**.\n- **E:** Só **inverte** a causa, sem corrigir o erro.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0028",
+  "topico": "PERLM-03",
+  "enunciado": "\"Ninguém provou que não há vida em outros planetas; logo, há.\" O argumento erra porque",
+  "alternativas": {
+   "A": "a falta de prova contrária não prova a afirmação.",
+   "B": "a conclusão é necessariamente falsa.",
+   "C": "não há planetas além daqueles que já são conhecidos.",
+   "D": "a maioria das pessoas pensa o contrário.",
+   "E": "quem argumenta não é astrônomo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Apelo à ignorância.\n\n- **B:** Ela pode ser verdadeira: o defeito é do **argumento**.\n- **C:** Essa afirmação é **falsa** e não é o ponto.\n- **D:** Seria apelo à **multidão**.\n- **E:** Seria ataque à **pessoa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0029",
+  "topico": "PERLM-03",
+  "enunciado": "\"Se é bombeiro, então é corajoso. Marcos é corajoso. Logo, é bombeiro.\" O erro formal desse argumento é",
+  "alternativas": {
+   "A": "negar o consequente.",
+   "B": "afirmar o antecedente.",
+   "C": "atacar a pessoa.",
+   "D": "afirmar o consequente.",
+   "E": "negar o antecedente."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Há corajosos que não são bombeiros.\n\n- **A:** É forma **válida** (*modus tollens*).\n- **B:** É forma **válida** (*modus ponens*).\n- **C:** Marcos **não** é atacado.\n- **E:** Seria: \"Não é bombeiro; logo, não é **corajoso**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0030",
+  "topico": "PERLM-03",
+  "enunciado": "Relacione os argumentos às falácias e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Apelo à multidão.\n\n2. Falso dilema.\n\n3. Ataque à pessoa.\n\n( ) \"Ou aceitamos o plano dele, ou perdemos tudo.\"\n\n( ) \"Ele é divorciado: não pode falar sobre finanças.\"\n\n( ) \"Todo mundo estaciona aqui; logo, é permitido.\"",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "2 – 3 – 1.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Duas opções como se fossem as únicas: **falso dilema**. Crítica à vida pessoal: **ataque à pessoa**. O costume de muitos como prova: **apelo à multidão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0031",
+  "topico": "PERLM-03",
+  "enunciado": "Assinale a alternativa em que o recurso a um especialista é **adequado**, e não falacioso.",
+  "alternativas": {
+   "A": "Um atleta é citado sobre economia.",
+   "B": "Um cantor é citado sobre vacinas.",
+   "C": "Um físico é citado sobre a melhor dieta.",
+   "D": "Um cozinheiro é citado sobre estruturas.",
+   "E": "Um geólogo é citado sobre o risco de deslizamento."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Fala dentro da própria área.\n\n- **A:** Está fora da **área** dele.\n- **B:** Está fora da **área** dele.\n- **C:** Está fora da **área** dele.\n- **D:** Está fora da **área** dele.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0032",
+  "topico": "PERLM-03",
+  "enunciado": "\"Se estudei, passo. Não estudei. Logo, não passo.\" O argumento é",
+  "alternativas": {
+   "A": "inválido, pois nega o antecedente.",
+   "B": "válido, por *modus ponens*.",
+   "C": "válido, pois as premissas são verdadeiras.",
+   "D": "inválido, pois afirma o consequente.",
+   "E": "válido, por *modus tollens*."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É possível passar sem ter estudado, sem contrariar a primeira premissa.\n\n- **B:** Este **afirma** o antecedente.\n- **C:** Validade depende da **forma**.\n- **D:** O consequente é \"**passo**\", que não foi afirmado.\n- **E:** Este nega o **consequente**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0033",
+  "topico": "PERLM-03",
+  "enunciado": "Um relatório parte da hipótese de que as três bombas funcionariam e deduz, corretamente, que o tanque encheria em 2 horas. O tanque levou 5 horas. É correto concluir que",
+  "alternativas": {
+   "A": "todas as hipóteses são falsas.",
+   "B": "a dedução foi feita de modo errado.",
+   "C": "ao menos uma hipótese usada no relatório é falsa.",
+   "D": "nenhuma das bombas funcionou por completo.",
+   "E": "as três bombas falharam."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Dedução correta com conclusão falsa: alguma premissa falha.\n\n- **A:** Não se pode afirmar **todas**.\n- **B:** O enunciado diz que ela foi **correta**.\n- **D:** Só se sabe que **algo** na hipótese falhou.\n- **E:** Basta que **uma** hipótese tenha falhado.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0034",
+  "topico": "PERLM-03",
+  "enunciado": "\"Quanto mais bombeiros são enviados a um incêndio, maior é o estrago. Logo, enviar menos bombeiros reduz o estrago.\" O erro central é",
+  "alternativas": {
+   "A": "apelar à opinião da maioria.",
+   "B": "trocar efeito por causa.",
+   "C": "usar uma só testemunha.",
+   "D": "atacar os bombeiros.",
+   "E": "repetir a conclusão na premissa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Incêndios maiores exigem mais bombeiros: o tamanho explica os dois.\n\n- **A:** Não se cita **maioria**.\n- **C:** Não há **testemunha**.\n- **D:** A conclusão não os **ofende**.\n- **E:** A premissa traz um **dado**, e não a conclusão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0035",
+  "topico": "PERLM-03",
+  "enunciado": "\"Nossos produtos são naturais; portanto, não fazem mal.\" O pressuposto falso do argumento é o de que",
+  "alternativas": {
+   "A": "a maioria prefere produtos naturais.",
+   "B": "só produtos naturais são bons.",
+   "C": "nada que faz mal é vendido.",
+   "D": "os produtos dos concorrentes são todos artificiais.",
+   "E": "tudo o que é natural é inofensivo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Venenos de plantas são naturais.\n\n- **A:** Não se cita **preferência**.\n- **B:** O argumento trata de não fazer **mal**.\n- **C:** O argumento não depende de **venda**.\n- **D:** Não se fala em **concorrentes**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0036",
+  "topico": "PERLM-03",
+  "enunciado": "Assinale a alternativa que apresenta um argumento **sem** falácia.",
+  "alternativas": {
+   "A": "A ponte é segura, pois meu avô sempre passou por ela.",
+   "B": "A ponte é segura, porque é impossível que não seja.",
+   "C": "A ponte é insegura, pois o engenheiro é antipático.",
+   "D": "A ponte tem fissuras medidas em aumento; convém interditá-la.",
+   "E": "A ponte é segura, pois ninguém provou o contrário."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A conclusão se apoia em evidência relevante.\n\n- **A:** **Um** caso pessoal não prova.\n- **B:** **Repete** a conclusão.\n- **C:** Ataque à **pessoa**.\n- **E:** Apelo à **ignorância**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0037",
+  "topico": "PERLM-03",
+  "enunciado": "\"Você critica o cigarro, mas já fumou. Sua crítica não vale.\" A resposta mais adequada para mostrar a falácia é:",
+  "alternativas": {
+   "A": "\"Fumei porque era moda\".",
+   "B": "\"A maioria dos médicos já fumou\".",
+   "C": "\"Quem critica sou eu, e não você\".",
+   "D": "\"Meu passado não altera os dados\".",
+   "E": "\"Você também já fumou\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mostra que o ataque (*tu quoque*) não atinge o argumento.\n\n- **A:** Só **justifica** o passado.\n- **B:** Traz apelo à **multidão** ou autoridade fora do ponto.\n- **C:** Não **responde** ao raciocínio.\n- **E:** Repete a **mesma** falácia.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0038",
+  "topico": "PERLM-03",
+  "enunciado": "Em um debate, afirma-se: \"Não há como defender o fechamento da rua, pois isso seria indefensável\". O raciocínio é",
+  "alternativas": {
+   "A": "indutivo, pois parte de vários casos.",
+   "B": "circular, pois a razão repete a tese.",
+   "C": "uma falsa causa.",
+   "D": "uma analogia.",
+   "E": "válido e informativo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Não há como defender\" e \"indefensável\" dizem o mesmo.\n\n- **A:** Não há **casos**.\n- **C:** Não há relação de **causa** entre fatos.\n- **D:** Não há **comparação**.\n- **E:** Não acrescenta **razão** nova.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0039",
+  "topico": "PERLM-03",
+  "enunciado": "Analise as assertivas sobre argumentos e assinale a alternativa que aponta a(s) correta(s).\n\nI. \"Os suíços são ricos; logo, meu vizinho suíço é rico\" pode ser falácia da divisão.\n\nII. Um argumento de forma válida pode ter premissa falsa.\n\nIII. Todo argumento que cita estatística está livre de falácias.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O que vale para o grupo, em média, pode não valer para cada um. Validade é questão de **forma**. Estatísticas também podem ser mal **interpretadas**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0040",
+  "topico": "PERLM-03",
+  "enunciado": "\"Proibir motos na ciclovia é injusto, pois carros também causam acidentes.\" O argumento falha porque",
+  "alternativas": {
+   "A": "apresenta só duas opções.",
+   "B": "cita uma autoridade sem formação na área discutida.",
+   "C": "desvia para outro problema, sem tratar da proibição.",
+   "D": "generaliza a partir de um só caso.",
+   "E": "atribui ao grupo o que é do indivíduo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mudança de assunto: o risco dos carros não torna justa a presença de motos.\n\n- **A:** Não há **dilema**.\n- **B:** Não há **autoridade** citada.\n- **D:** Não parte de **um** caso.\n- **E:** Não se passa da **parte** para o todo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
