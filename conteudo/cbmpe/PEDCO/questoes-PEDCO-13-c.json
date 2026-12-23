@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEDCO-13-0041",
+  "topico": "PEDCO-13",
+  "enunciado": "O advogado é, conforme a Constituição,",
+  "alternativas": {
+   "A": "dispensável, em regra.",
+   "B": "indispensável à administração da justiça.",
+   "C": "nomeado pelo juiz, sempre entre os inscritos na comarca.",
+   "D": "servidor do Judiciário.",
+   "E": "subordinado ao promotor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 133.\n\n- **A:** É **indispensável**.\n- **C:** É de **livre** escolha.\n- **D:** É profissional **liberal**.\n- **E:** **Não** há hierarquia.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0042",
+  "topico": "PEDCO-13",
+  "enunciado": "Quem defende gratuitamente quem não pode pagar advogado é",
+  "alternativas": {
+   "A": "a AGU.",
+   "B": "o delegado.",
+   "C": "o Ministério Público.",
+   "D": "a Procuradoria do Estado.",
+   "E": "a Defensoria Pública."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 134.\n\n- **A:** Defende a **União**.\n- **B:** **Investiga**.\n- **C:** **Acusa** e fiscaliza a lei.\n- **D:** Defende o **Estado**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0043",
+  "topico": "PEDCO-13",
+  "enunciado": "O mandato do Procurador-Geral da República é de",
+  "alternativas": {
+   "A": "um ano.",
+   "B": "cinco anos.",
+   "C": "dois anos.",
+   "D": "quatro anos.",
+   "E": "oito anos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Permitida a recondução.\n\n- **A:** São **dois**.\n- **B:** São **dois**.\n- **D:** São **dois**.\n- **E:** São **dois**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0044",
+  "topico": "PEDCO-13",
+  "enunciado": "Os Estados são representados em juízo por seus",
+  "alternativas": {
+   "A": "Procuradores.",
+   "B": "promotores.",
+   "C": "delegados.",
+   "D": "vereadores.",
+   "E": "defensores."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 132.\n\n- **B:** São do **Ministério Público**.\n- **C:** São da **polícia**.\n- **D:** São do **Legislativo** municipal.\n- **E:** Atendem **necessitados**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0045",
+  "topico": "PEDCO-13",
+  "enunciado": "O Ministério Público incumbe-se da defesa da ordem jurídica, do regime democrático e",
+  "alternativas": {
+   "A": "das causas particulares de empresas privadas com contrato público.",
+   "B": "dos interesses do Governador.",
+   "C": "dos interesses sociais e individuais indisponíveis.",
+   "D": "dos interesses financeiros da União.",
+   "E": "da arrecadação de impostos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 127.\n\n- **A:** **Não** é a função.\n- **B:** **Não** é a função.\n- **D:** É da **AGU**.\n- **E:** **Não** é a função.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0046",
+  "topico": "PEDCO-13",
+  "enunciado": "Um grupo de promotores muda de chefia, e a instituição continua una. O princípio ligado à existência de uma só instituição é o da",
+  "alternativas": {
+   "A": "eleição.",
+   "B": "subsidiariedade.",
+   "C": "publicidade.",
+   "D": "vitaliciedade.",
+   "E": "unidade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Membros formam um só corpo.\n\n- **A:** **Não** é princípio.\n- **B:** **Não** é princípio do MP.\n- **C:** É da **administração**.\n- **D:** É **garantia**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0047",
+  "topico": "PEDCO-13",
+  "enunciado": "O Conselho Nacional do Ministério Público é presidido",
+  "alternativas": {
+   "A": "pelo Procurador-Geral da República.",
+   "B": "pelo Presidente do STF.",
+   "C": "pelo Presidente da OAB.",
+   "D": "pelo Ministro da Justiça ou por seu secretário-executivo.",
+   "E": "pelo Defensor-Geral."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 130-A, I.\n\n- **B:** Preside o **CNJ**.\n- **C:** **Não** preside.\n- **D:** **Não** preside.\n- **E:** **Não** preside.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0048",
+  "topico": "PEDCO-13",
+  "enunciado": "Uma comunidade ribeirinha pobre precisa de ação judicial **coletiva** por falta de água. A Defensoria Pública",
+  "alternativas": {
+   "A": "só pode atuar em casos individuais, a pedido de cada morador.",
+   "B": "pode atuar, pois defende direitos individuais e coletivos.",
+   "C": "não pode, por ser função só do MP.",
+   "D": "só pode atuar fora da Justiça.",
+   "E": "só pode atuar em crimes."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 134.\n\n- **A:** Também **coletivos**.\n- **C:** **Pode**.\n- **D:** Atua **dentro** e fora.\n- **E:** Atua em **todas** as áreas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0049",
+  "topico": "PEDCO-13",
+  "enunciado": "O promotor quer ouvir informações e documentos de uma prefeitura em procedimento administrativo. Ele pode",
+  "alternativas": {
+   "A": "aplicar pena.",
+   "B": "prender o prefeito.",
+   "C": "demitir o secretário.",
+   "D": "expedir notificações e requisitar documentos.",
+   "E": "invadir a prefeitura à noite para apreender computadores."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 129, VI.\n\n- **A:** É do **juiz**.\n- **B:** Só em **flagrante** ou por ordem judicial.\n- **C:** **Não** pode.\n- **E:** **Não** pode.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0050",
+  "topico": "PEDCO-13",
+  "enunciado": "A inamovibilidade do membro do Ministério Público pode ceder por",
+  "alternativas": {
+   "A": "mudança de partido no governo do Estado ou da comarca.",
+   "B": "vontade do Governador.",
+   "C": "interesse público, em decisão do órgão colegiado.",
+   "D": "decisão do delegado.",
+   "E": "pedido de réu."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Maioria absoluta, com ampla defesa.\n\n- **A:** **Não** é motivo.\n- **B:** Exige órgão **colegiado**.\n- **D:** Exige órgão **colegiado**.\n- **E:** **Não** é motivo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0051",
+  "topico": "PEDCO-13",
+  "enunciado": "A **consultoria jurídica** do Poder Executivo federal é feita",
+  "alternativas": {
+   "A": "pela OAB.",
+   "B": "pela Advocacia-Geral da União.",
+   "C": "pela Defensoria da União.",
+   "D": "pelo Ministério Público Federal.",
+   "E": "pelo STF."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 131.\n\n- **A:** É entidade de **classe**.\n- **C:** Atende **necessitados**.\n- **D:** É **vedado** a ele.\n- **E:** É do **Judiciário**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0052",
+  "topico": "PEDCO-13",
+  "enunciado": "Um advogado, em audiência, critica com firmeza uma prova apresentada pelo promotor. Quanto a essa manifestação, ele é",
+  "alternativas": {
+   "A": "inviolável, nos limites da lei.",
+   "B": "protegido só se ganhar a causa.",
+   "C": "obrigado a pedir licença ao promotor.",
+   "D": "culpado por desacato, sempre.",
+   "E": "protegido também se agredir o promotor."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Exercício da profissão.\n\n- **B:** **Não** é critério.\n- **C:** **Não** é.\n- **D:** Há **proteção**.\n- **E:** Só nos limites da **lei**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0053",
+  "topico": "PEDCO-13",
+  "enunciado": "Os membros do Ministério Público devem residir",
+  "alternativas": {
+   "A": "na capital do Estado.",
+   "B": "onde quiserem, sem regra.",
+   "C": "em Brasília.",
+   "D": "em imóvel do Estado, sempre, cedido pelo tribunal da comarca.",
+   "E": "na comarca de sua lotação, salvo autorização do chefe."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 129, § 2º.\n\n- **A:** É na **comarca**.\n- **B:** Há a **regra**.\n- **C:** É na **comarca**.\n- **D:** **Não** é a regra.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0054",
+  "topico": "PEDCO-13",
+  "enunciado": "Relacione as carreiras às garantias e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Juiz\n\n2. Defensor público\n\n3. Procurador do Estado\n\n( ) Inamovibilidade, sem vitaliciedade.\n\n( ) Estabilidade após três anos, com avaliação.\n\n( ) Vitaliciedade, inamovibilidade e irredutibilidade.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "3 – 2 – 1.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O membro do **Ministério Público** tem as mesmas três garantias do juiz.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0055",
+  "topico": "PEDCO-13",
+  "enunciado": "Um promotor é candidato a prefeito **sem** deixar a carreira. A Constituição",
+  "alternativas": {
+   "A": "não trata do assunto.",
+   "B": "permite, em cidade pequena, com até vinte mil eleitores.",
+   "C": "veda, pois proíbe atividade político-partidária.",
+   "D": "permite, se não for eleito.",
+   "E": "permite, com licença."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 128, § 5º, II, e.\n\n- **A:** **Trata**.\n- **B:** É **vedado**.\n- **D:** É **vedado**.\n- **E:** É **vedado**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0056",
+  "topico": "PEDCO-13",
+  "enunciado": "A União é ré em ação trabalhista e, em outro processo, cobra imposto não pago. Ela será representada, respectivamente,",
+  "alternativas": {
+   "A": "pela Procuradoria da Fazenda e pela AGU, nessa ordem.",
+   "B": "pela AGU e pela Procuradoria da Fazenda Nacional.",
+   "C": "pelo MPT e pela Receita Federal.",
+   "D": "pela Defensoria e pela AGU.",
+   "E": "pela OAB e pelo MPF."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Dívida ativa tributária: art. 131, § 3º.\n\n- **A:** Está **trocado**.\n- **C:** **Não** representam a União.\n- **D:** A Defensoria atende **necessitados**.\n- **E:** **Não** representam a União.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0057",
+  "topico": "PEDCO-13",
+  "enunciado": "O delegado se recusa a mostrar ao promotor os registros de presos da delegacia. A recusa é",
+  "alternativas": {
+   "A": "correta, pois a polícia é independente.",
+   "B": "correta, se houver sigilo do Governador.",
+   "C": "indevida, pois o promotor chefia a delegacia e dirige os inquéritos.",
+   "D": "indevida, pois o MP faz o controle externo da polícia.",
+   "E": "correta, pois o controle é só interno."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 129, VII.\n\n- **A:** Há **controle**.\n- **B:** **Não** impede.\n- **C:** **Não** chefia.\n- **E:** É também **externo**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0058",
+  "topico": "PEDCO-13",
+  "enunciado": "O Governador recebe lista tríplice para Procurador-Geral de Justiça e quer nomear alguém **fora** dela. Isso é",
+  "alternativas": {
+   "A": "permitido, com aval da Assembleia.",
+   "B": "permitido, se for advogado renomado.",
+   "C": "vedado, pois quem nomeia é o Tribunal.",
+   "D": "permitido, por ser livre nomeação.",
+   "E": "vedado, pois deve escolher entre os três."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 128, § 3º.\n\n- **A:** Há **lista**.\n- **B:** Deve ser da **carreira**.\n- **C:** Nomeia o **Executivo**.\n- **D:** Há **lista**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0059",
+  "topico": "PEDCO-13",
+  "enunciado": "Assinale a alternativa correta sobre Ministério Público, advocacia e Defensoria.",
+  "alternativas": {
+   "A": "A Defensoria Pública tem autonomia funcional e administrativa.",
+   "B": "O Procurador-Geral de Justiça é escolhido pelo STF entre promotores aposentados.",
+   "C": "O advogado é servidor vitalício.",
+   "D": "A AGU promove a ação penal pública.",
+   "E": "O MP pode receber honorários."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 134, § 2º.\n\n- **B:** É do **Governador**, por lista.\n- **C:** **Não** é.\n- **D:** É do **MP**.\n- **E:** É **vedado**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-13-0060",
+  "topico": "PEDCO-13",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. As funções do Ministério Público só podem ser exercidas por integrantes da carreira.\n\nII. O Defensor Público pode ser retirado de sua lotação por simples vontade do Governador.\n\nIII. O Ministério Público elabora sua proposta orçamentária.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O Defensor tem garantia de **inamovibilidade**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

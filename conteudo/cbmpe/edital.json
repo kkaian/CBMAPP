@@ -151,7 +151,7 @@
    "prova": "I",
    "itensProva": 10,
    "exatas": false,
-   "metaPorTopico": 40,
+   "metaPorTopico": 60,
    "topicos": [
     {
      "codigo": "PEPT-01",
@@ -265,7 +265,7 @@
    "prova": "I",
    "itensProva": 10,
    "exatas": true,
-   "metaPorTopico": 40,
+   "metaPorTopico": 60,
    "topicos": [
     {
      "codigo": "PEMAT-01",
@@ -379,7 +379,7 @@
    "prova": "I",
    "itensProva": 5,
    "exatas": true,
-   "metaPorTopico": 40,
+   "metaPorTopico": 60,
    "topicos": [
     {
      "codigo": "PERLM-01",
@@ -437,7 +437,7 @@
    "prova": "I",
    "itensProva": 5,
    "exatas": false,
-   "metaPorTopico": 40,
+   "metaPorTopico": 60,
    "topicos": [
     {
      "codigo": "PEINF-01",
@@ -523,7 +523,7 @@
    "prova": "II",
    "itensProva": 5,
    "exatas": true,
-   "metaPorTopico": 40,
+   "metaPorTopico": 60,
    "topicos": [
     {
      "codigo": "PEFIS-01",
@@ -674,7 +674,7 @@
    "prova": "II",
    "itensProva": 5,
    "exatas": false,
-   "metaPorTopico": 40,
+   "metaPorTopico": 60,
    "topicos": [
     {
      "codigo": "PEBIO-01",
@@ -830,7 +830,7 @@
    "prova": "III",
    "itensProva": 10,
    "exatas": false,
-   "metaPorTopico": 40,
+   "metaPorTopico": 60,
    "topicos": [
     {
      "codigo": "PEDCO-01",
@@ -912,7 +912,7 @@
    "prova": "III",
    "itensProva": 5,
    "exatas": false,
-   "metaPorTopico": 40,
+   "metaPorTopico": 60,
    "topicos": [
     {
      "codigo": "PEATU-01",
@@ -954,7 +954,7 @@
    "prova": "III",
    "itensProva": 5,
    "exatas": false,
-   "metaPorTopico": 40,
+   "metaPorTopico": 60,
    "topicos": [
     {
      "codigo": "PEHIS-01",

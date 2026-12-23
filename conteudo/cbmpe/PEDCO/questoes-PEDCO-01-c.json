@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEDCO-01-0041",
+  "topico": "PEDCO-01",
+  "enunciado": "A Constituição Federal em vigor foi promulgada em",
+  "alternativas": {
+   "A": "1967",
+   "B": "1988",
+   "C": "1946",
+   "D": "1934",
+   "E": "1891"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Em 5 de outubro.\n\n- **A:** É a Constituição do regime **militar**.\n- **C:** É a da **redemocratização** após Vargas.\n- **D:** É da era **Vargas**.\n- **E:** É a primeira da **República**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0042",
+  "topico": "PEDCO-01",
+  "enunciado": "É fundamento da República, previsto no art. 1º, II,",
+  "alternativas": {
+   "A": "a cidadania.",
+   "B": "a solidariedade entre as regiões.",
+   "C": "a independência nacional.",
+   "D": "a defesa da paz.",
+   "E": "o desenvolvimento nacional."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Participação na vida do Estado.\n\n- **B:** Não é termo do **art. 1º**.\n- **C:** É do **art. 4º**.\n- **D:** É do **art. 4º**.\n- **E:** É do **art. 3º**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0043",
+  "topico": "PEDCO-01",
+  "enunciado": "Construir uma sociedade livre, justa e solidária é",
+  "alternativas": {
+   "A": "princípio internacional.",
+   "B": "competência privativa da União.",
+   "C": "fundamento.",
+   "D": "direito social.",
+   "E": "objetivo fundamental."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 3º, I.\n\n- **A:** Estão no **art. 4º**.\n- **B:** Está no **art. 22**.\n- **C:** Estão no **art. 1º**.\n- **D:** Estão no **art. 6º**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0044",
+  "topico": "PEDCO-01",
+  "enunciado": "O sistema de governo adotado no Brasil é o",
+  "alternativas": {
+   "A": "semipresidencialismo.",
+   "B": "absolutismo.",
+   "C": "presidencialismo.",
+   "D": "parlamentarismo.",
+   "E": "diretório."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Presidente é chefe de Estado e de governo.\n\n- **A:** **Não** é o adotado.\n- **B:** É incompatível com a **Constituição**.\n- **D:** Rejeitado no plebiscito de **1993**.\n- **E:** **Não** é o adotado.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0045",
+  "topico": "PEDCO-01",
+  "enunciado": "Um decreto estadual proíbe a venda de jornais que critiquem o governo. Entre os fundamentos da República, o mais atingido é",
+  "alternativas": {
+   "A": "o pluralismo político.",
+   "B": "o valor social da propriedade.",
+   "C": "a autodeterminação dos povos.",
+   "D": "a livre concorrência.",
+   "E": "a soberania."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Convivência de ideias divergentes.\n\n- **B:** Não está no **art. 1º**.\n- **C:** É do **art. 4º**.\n- **D:** Não está no **art. 1º**.\n- **E:** Trata do Estado perante **outros**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0046",
+  "topico": "PEDCO-01",
+  "enunciado": "Uma empresa mantém trabalhadores em alojamento sem água e com jornada exaustiva. O fundamento violado de forma mais direta é",
+  "alternativas": {
+   "A": "a forma federativa de Estado.",
+   "B": "a dignidade da pessoa humana.",
+   "C": "a soberania nacional.",
+   "D": "a solução pacífica dos conflitos.",
+   "E": "o pluralismo político."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Pessoa tratada como coisa.\n\n- **A:** Trata dos **entes**.\n- **C:** Trata do **Estado**.\n- **D:** É do **art. 4º**.\n- **E:** Trata de **ideias**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0047",
+  "topico": "PEDCO-01",
+  "enunciado": "Assinale a alternativa que completa corretamente: \"Promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, ___ e quaisquer outras formas de discriminação.\"",
+  "alternativas": {
+   "A": "profissão",
+   "B": "escolaridade",
+   "C": "idade",
+   "D": "renda",
+   "E": "filiação partidária"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Texto do art. 3º, IV.\n\n- **A:** **Não** está no texto.\n- **B:** **Não** está no texto.\n- **D:** **Não** está no texto.\n- **E:** **Não** está no texto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0048",
+  "topico": "PEDCO-01",
+  "enunciado": "O Brasil propõe que dois países em disputa de fronteira aceitem um mediador, e não a guerra. A postura aplica o princípio da",
+  "alternativas": {
+   "A": "livre iniciativa.",
+   "B": "redução das desigualdades.",
+   "C": "separação dos Poderes.",
+   "D": "concessão de asilo político.",
+   "E": "solução pacífica dos conflitos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 4º, VII.\n\n- **A:** É **fundamento**.\n- **B:** É **objetivo**.\n- **C:** É do **art. 2º**.\n- **D:** Protege **perseguidos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0049",
+  "topico": "PEDCO-01",
+  "enunciado": "Uma colônia vota pela própria independência, e o Brasil a reconhece. O princípio que sustenta o reconhecimento é a",
+  "alternativas": {
+   "A": "união indissolúvel.",
+   "B": "integração latino-americana.",
+   "C": "cooperação militar obrigatória.",
+   "D": "autodeterminação dos povos.",
+   "E": "igualdade tributária."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 4º, III.\n\n- **A:** Vale para a federação **brasileira**.\n- **B:** É do **parágrafo único**.\n- **C:** **Não** está no art. 4º.\n- **E:** **Não** está no art. 4º.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0050",
+  "topico": "PEDCO-01",
+  "enunciado": "O Presidente veta um projeto, o Congresso derruba o veto, e o Supremo depois examina a lei. O exemplo ilustra que os Poderes",
+  "alternativas": {
+   "A": "estão subordinados ao Presidente.",
+   "B": "atuam sem contato entre si.",
+   "C": "se controlam reciprocamente.",
+   "D": "exercem as mesmas funções típicas.",
+   "E": "obedecem ao Judiciário em tudo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Independência com harmonia.\n\n- **A:** **Não** há hierarquia.\n- **B:** Há **controle**.\n- **D:** Cada um tem a **sua**.\n- **E:** **Não** há hierarquia.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0051",
+  "topico": "PEDCO-01",
+  "enunciado": "Quanto à **origem**, a Constituição de 1988 é promulgada porque",
+  "alternativas": {
+   "A": "só pode ser mudada por processo difícil que o da lei ordinária.",
+   "B": "trata de muitos assuntos em detalhe.",
+   "C": "foi imposta pelo governo militar.",
+   "D": "foi escrita em um único documento.",
+   "E": "foi elaborada por Assembleia Constituinte eleita."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Participação popular.\n\n- **A:** Isso é **rigidez**.\n- **B:** Isso é ser **analítica**.\n- **C:** Seria **outorgada**.\n- **D:** Isso é quanto à **forma**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0052",
+  "topico": "PEDCO-01",
+  "enunciado": "É correto afirmar que a **soberania**, como fundamento, significa que o Estado brasileiro",
+  "alternativas": {
+   "A": "é superior à própria Constituição.",
+   "B": "não se submete a outro Estado.",
+   "C": "transfere o poder aos Municípios.",
+   "D": "não assina tratados internacionais.",
+   "E": "pode invadir países vizinhos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Independência externa e supremacia interna.\n\n- **A:** Submete-se a **ela**.\n- **C:** **Não** é o sentido.\n- **D:** **Pode** assinar.\n- **E:** Viola a **não-intervenção**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0053",
+  "topico": "PEDCO-01",
+  "enunciado": "Relacione os princípios às listas da Constituição e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Fundamento\n\n2. Objetivo fundamental\n\n3. Relações internacionais\n\n( ) Igualdade entre os Estados.\n\n( ) Pluralismo político.\n\n( ) Garantir o desenvolvimento nacional.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os objetivos começam por **verbo**: construir, garantir, erradicar, promover.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0054",
+  "topico": "PEDCO-01",
+  "enunciado": "A **livre iniciativa** aparece no art. 1º ao lado",
+  "alternativas": {
+   "A": "dos valores sociais do trabalho.",
+   "B": "da propriedade rural.",
+   "C": "da defesa do consumidor.",
+   "D": "do planejamento estatal da economia nacional.",
+   "E": "do direito de greve."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mesmo inciso, IV.\n\n- **B:** **Não** está no art. 1º.\n- **C:** É do **art. 5º** e da ordem econômica.\n- **D:** **Não** está no art. 1º.\n- **E:** É do **art. 9º**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0055",
+  "topico": "PEDCO-01",
+  "enunciado": "Um tratado prevê que tropas de outro país administrem uma cidade brasileira por dez anos. O obstáculo constitucional mais direto está",
+  "alternativas": {
+   "A": "na liberdade de reunião.",
+   "B": "na soberania, fundamento da República.",
+   "C": "na concessão de asilo político.",
+   "D": "na autonomia sindical.",
+   "E": "no objetivo de erradicar a pobreza."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Reforçada pela independência nacional.\n\n- **A:** É direito **individual**.\n- **C:** **Não** é a relação.\n- **D:** **Não** é a relação.\n- **E:** **Não** é a relação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0056",
+  "topico": "PEDCO-01",
+  "enunciado": "Assinale a alternativa em que os três itens pertencem, na ordem, a fundamento, objetivo e relações internacionais.",
+  "alternativas": {
+   "A": "Livre iniciativa – desenvolvimento nacional – cidadania.",
+   "B": "Dignidade humana – independência nacional – asilo político.",
+   "C": "Cidadania – erradicar a pobreza – defesa da paz.",
+   "D": "Defesa da paz – cidadania – erradicar a pobreza.",
+   "E": "Soberania – pluralismo político – não-intervenção."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Arts. 1º, 3º e 4º.\n\n- **A:** Cidadania é **fundamento**.\n- **B:** Independência é do **art. 4º**.\n- **D:** Está **fora** de ordem.\n- **E:** Pluralismo é **fundamento**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0057",
+  "topico": "PEDCO-01",
+  "enunciado": "Uma lei cria programa de moradia com prioridade para famílias do Semiárido. Um candidato afirma que a lei fere a igualdade. À luz do art. 3º, a prioridade é",
+  "alternativas": {
+   "A": "compatível, só se aprovada em plebiscito.",
+   "B": "proibida, pois todo benefício deve ser idêntico.",
+   "C": "proibida, por criar distinção entre brasileiros sem motivo.",
+   "D": "compatível, por reduzir desigualdades regionais.",
+   "E": "compatível, por ser matéria de relações internacionais."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Tratamento diferente com finalidade constitucional.\n\n- **A:** **Não** é exigido.\n- **B:** A igualdade é também **material**.\n- **C:** **Há** motivo constitucional.\n- **E:** É política **interna**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0058",
+  "topico": "PEDCO-01",
+  "enunciado": "No parágrafo único do art. 1º, a expressão \"nos termos desta Constituição\" indica que o poder do povo",
+  "alternativas": {
+   "A": "pertence só aos eleitos.",
+   "B": "depende de autorização do Judiciário.",
+   "C": "não tem qualquer limite.",
+   "D": "só existe em época de eleição.",
+   "E": "é exercido pelas formas nela previstas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Voto, plebiscito, referendo e iniciativa popular.\n\n- **A:** Emana do **povo**.\n- **B:** **Não** depende.\n- **C:** Segue as **formas** previstas.\n- **D:** Há **outros** instrumentos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0059",
+  "topico": "PEDCO-01",
+  "enunciado": "O Brasil recebe pedido para enviar tropas a uma missão de paz da ONU, com aceitação do país em crise. Isso é compatível com o art. 4º porque",
+  "alternativas": {
+   "A": "há defesa da paz e cooperação, com consentimento do Estado.",
+   "B": "tropas brasileiras não respeitam fronteiras.",
+   "C": "o art. 4º obriga a participar de guerras.",
+   "D": "a decisão é livre de qualquer princípio.",
+   "E": "a não-intervenção vale só na América do Sul e entre países vizinhos do Brasil."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Não se confunde com intervenção.\n\n- **B:** O **consentimento** é essencial.\n- **C:** **Não** obriga.\n- **D:** Segue os do **art. 4º**.\n- **E:** Vale em **geral**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-01-0060",
+  "topico": "PEDCO-01",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Estado Democrático de Direito submete também os governantes à lei.\n\nII. A União é citada no caput do art. 1º entre os entes que formam a República.\n\nIII. O repúdio ao racismo é princípio das relações internacionais.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O caput cita **Estados, Municípios e Distrito Federal**; a União aparece no art. 18.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

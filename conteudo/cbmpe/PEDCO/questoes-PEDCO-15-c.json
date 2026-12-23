@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEDCO-15-0041",
+  "topico": "PEDCO-15",
+  "enunciado": "O efeito vinculante da súmula alcança a administração pública e",
+  "alternativas": {
+   "A": "a imprensa.",
+   "B": "os partidos políticos.",
+   "C": "o Legislativo, ao criar leis.",
+   "D": "os países vizinhos.",
+   "E": "os demais órgãos do Judiciário."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 103-A.\n\n- **A:** **Não** é o texto.\n- **B:** **Não** é o texto.\n- **C:** **Não** o alcança.\n- **D:** **Não** é o texto.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0042",
+  "topico": "PEDCO-15",
+  "enunciado": "No processo administrativo disciplinar, a defesa do servidor é",
+  "alternativas": {
+   "A": "dispensável.",
+   "B": "obrigatória, mesmo sem advogado.",
+   "C": "proibida.",
+   "D": "feita só pelo chefe.",
+   "E": "válida só com advogado inscrito na OAB há cinco anos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Súmula Vinculante 5.\n\n- **A:** É **obrigatória**.\n- **C:** É **garantida**.\n- **D:** **Não** é.\n- **E:** **Não** é exigido.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0043",
+  "topico": "PEDCO-15",
+  "enunciado": "Conforme o STF, o candidato aprovado dentro do número de vagas tem",
+  "alternativas": {
+   "A": "direito à nomeação.",
+   "B": "só esperança.",
+   "C": "direito a dispensa do exame médico.",
+   "D": "direito a escolher a cidade.",
+   "E": "direito a salário antes da posse."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** No prazo de validade do concurso.\n\n- **B:** Tem **direito**.\n- **C:** **Não** tem.\n- **D:** **Não** é garantido.\n- **E:** **Não** tem.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0044",
+  "topico": "PEDCO-15",
+  "enunciado": "A aplicação de medida socioeducativa ao adolescente é competência",
+  "alternativas": {
+   "A": "do promotor.",
+   "B": "do delegado.",
+   "C": "do diretor da escola.",
+   "D": "exclusiva do juiz.",
+   "E": "do Conselho Tutelar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Súmula 108 do STJ.\n\n- **A:** É do **juiz**.\n- **B:** É do **juiz**.\n- **C:** É do **juiz**.\n- **E:** Aplica medidas de **proteção**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0045",
+  "topico": "PEDCO-15",
+  "enunciado": "Um preso idoso, calmo e sem risco de fuga é algemado no hospital, sem justificativa escrita. Conforme a Súmula Vinculante 11,",
+  "alternativas": {
+   "A": "a decisão é livre do policial.",
+   "B": "o uso é ilícito e gera responsabilidade.",
+   "C": "basta explicar de boca ao juiz.",
+   "D": "o uso é lícito, por ser preso.",
+   "E": "só haveria problema se fosse menor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Disciplinar, civil e penal do agente, além da do Estado.\n\n- **A:** Há **limites**.\n- **C:** É por **escrito**.\n- **D:** Exige **motivo**.\n- **E:** Vale para **todos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0046",
+  "topico": "PEDCO-15",
+  "enunciado": "A diretora de um órgão indica o **primo** (parente de quarto grau) para cargo em comissão. Quanto à Súmula Vinculante 13, a nomeação",
+  "alternativas": {
+   "A": "é vedada, pois primo é de terceiro grau.",
+   "B": "é válida, pois a súmula só proíbe cônjuge.",
+   "C": "é vedada, pois todo parente é proibido.",
+   "D": "não é alcançada pelo limite de grau da súmula.",
+   "E": "é vedada, pois primo é de segundo grau."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O limite é o terceiro grau.\n\n- **A:** É de **quarto**.\n- **B:** Proíbe **mais** parentes.\n- **C:** Vai até o **terceiro**.\n- **E:** É de **quarto**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0047",
+  "topico": "PEDCO-15",
+  "enunciado": "O edital de um concurso para bombeiro fixa idade máxima, mas **não** há lei sobre isso. Conforme o STF, o limite é",
+  "alternativas": {
+   "A": "inválido, por falta de previsão legal.",
+   "B": "inválido, pois limite de idade é sempre proibido.",
+   "C": "válido, pois o edital é lei do concurso.",
+   "D": "válido, por ser cargo de risco.",
+   "E": "válido, se for igual ao de outro Estado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Exige lei e justificativa pela natureza do cargo.\n\n- **B:** É **possível**, com lei.\n- **C:** Exige **lei**.\n- **D:** Falta a **lei**.\n- **E:** Falta a **lei**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0048",
+  "topico": "PEDCO-15",
+  "enunciado": "Um candidato pede ao juiz que corrija sua redação no lugar da banca. Conforme o STF, o juiz",
+  "alternativas": {
+   "A": "deve anular o concurso.",
+   "B": "deve corrigir toda prova contestada.",
+   "C": "só atua se a banca permitir.",
+   "D": "pode dar nota livremente.",
+   "E": "não substitui a banca, salvo ilegalidade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Controle de legalidade, e não do mérito.\n\n- **A:** **Não** é a regra.\n- **B:** **Não** é a regra.\n- **C:** Atua em caso de **ilegalidade**.\n- **D:** **Não** pode.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0049",
+  "topico": "PEDCO-15",
+  "enunciado": "Uma lei municipal proíbe abrir farmácia a menos de 500 m de outra. Conforme a Súmula Vinculante 49, a lei",
+  "alternativas": {
+   "A": "ofende a liberdade de crença.",
+   "B": "é válida, por interesse local.",
+   "C": "ofende a livre concorrência.",
+   "D": "é válida para farmácias.",
+   "E": "é válida, se aprovada por dois terços."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Impede estabelecimento do mesmo ramo em certa área.\n\n- **A:** **Não** é o tema.\n- **B:** O **horário** é que é local.\n- **D:** Vale para **qualquer** ramo.\n- **E:** O quórum **não** resolve.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0050",
+  "topico": "PEDCO-15",
+  "enunciado": "Um policial abre o celular de um preso e lê as mensagens, sem autorização. Em regra, a prova é",
+  "alternativas": {
+   "A": "lícita, se o crime for grave.",
+   "B": "lícita, pois houve prisão.",
+   "C": "lícita, se feita em até uma hora.",
+   "D": "ilícita só se o aparelho for novo.",
+   "E": "ilícita."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Exige autorização judicial ou do dono.\n\n- **A:** **Não** basta.\n- **B:** A prisão **não** basta.\n- **C:** **Não** é critério.\n- **D:** **Não** é critério.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0051",
+  "topico": "PEDCO-15",
+  "enunciado": "A abordagem com busca pessoal baseada apenas em \"atitude suspeita\", sem elemento concreto, é considerada",
+  "alternativas": {
+   "A": "regular em bairro com crime recente, segundo as estatísticas.",
+   "B": "irregular só para mulheres.",
+   "C": "regular à noite.",
+   "D": "irregular, por falta de fundada suspeita.",
+   "E": "regular em qualquer caso."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Entendimento do STJ e do STF.\n\n- **A:** O local, sozinho, **não** basta.\n- **B:** Vale para **todos**.\n- **C:** **Não** é critério.\n- **E:** Exige **fundada** suspeita.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0052",
+  "topico": "PEDCO-15",
+  "enunciado": "O prazo para exigir o **diploma** do candidato, conforme a Súmula 266 do STJ, é",
+  "alternativas": {
+   "A": "na posse.",
+   "B": "na prova objetiva.",
+   "C": "na inscrição.",
+   "D": "na publicação do edital.",
+   "E": "um ano após a posse."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** E não na inscrição.\n\n- **B:** É na **posse**.\n- **C:** É na **posse**.\n- **D:** É na **posse**.\n- **E:** É na **posse**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0053",
+  "topico": "PEDCO-15",
+  "enunciado": "O agressor condenado por lesão corporal contra a esposa pede troca da prisão por prestação de serviços. Conforme a Súmula 588 do STJ, o pedido",
+  "alternativas": {
+   "A": "deve ser aceito, com cesta básica.",
+   "B": "deve ser negado.",
+   "C": "deve ser aceito, se a pena for curta.",
+   "D": "deve ser aceito, por ser primário.",
+   "E": "depende da vontade da vítima."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Violência no ambiente doméstico impede a substituição.\n\n- **A:** Também é **vedada**.\n- **C:** **Não** cabe.\n- **D:** **Não** cabe.\n- **E:** **Não** depende.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0054",
+  "topico": "PEDCO-15",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A vítima de dano causado por agente público processa o Estado, e não o agente.\n\n( ) O bombeiro pode fazer greve, desde que mantenha o serviço essencial.\n\n( ) É da União a competência para definir crimes de responsabilidade.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A greve é **proibida** a militares e a quem atua diretamente na segurança pública.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0055",
+  "topico": "PEDCO-15",
+  "enunciado": "O ex-marido de uma Prefeita, divorciado dela **durante** o mandato, quer ser candidato a vereador na mesma cidade. Conforme a Súmula Vinculante 18, ele é",
+  "alternativas": {
+   "A": "elegível, se mudar de partido.",
+   "B": "elegível após seis meses do divórcio ou da eleição, o que vier depois.",
+   "C": "inelegível em todo o Estado.",
+   "D": "elegível, pois não é mais cônjuge.",
+   "E": "inelegível, pois a separação no mandato não afasta a regra."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Evita divórcio de fachada.\n\n- **A:** **Não** é critério.\n- **B:** **Não** é o critério.\n- **C:** Só no **Município**.\n- **D:** A súmula **mantém** a restrição.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0056",
+  "topico": "PEDCO-15",
+  "enunciado": "Um condenado tem direito ao regime **semiaberto**, mas não há vaga. O diretor o mantém no fechado. Conforme a Súmula Vinculante 56, isso é",
+  "alternativas": {
+   "A": "irregular só para presos idosos ou com doença grave comprovada por laudo.",
+   "B": "irregular, pois a falta de vaga não autoriza regime mais grave.",
+   "C": "regular, por necessidade.",
+   "D": "regular por até um ano.",
+   "E": "regular, se ele concordar."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O Estado deve buscar alternativa.\n\n- **A:** Vale para **todos**.\n- **C:** **Não** autoriza.\n- **D:** **Não** autoriza.\n- **E:** **Não** autoriza.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0057",
+  "topico": "PEDCO-15",
+  "enunciado": "Um adolescente em semiliberdade será transferido para internação. Conforme a Súmula 265 do STJ, antes é preciso",
+  "alternativas": {
+   "A": "obter o perdão da vítima.",
+   "B": "avisar a imprensa.",
+   "C": "ouvi-lo.",
+   "D": "esperar os 18 anos.",
+   "E": "pedir autorização ao Conselho Tutelar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Oitiva do adolescente na regressão da medida.\n\n- **A:** **Não** é exigido.\n- **B:** Há **sigilo**.\n- **D:** **Não** é exigido.\n- **E:** Decide o **juiz**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0058",
+  "topico": "PEDCO-15",
+  "enunciado": "Um foragido da prisão, **dois anos** depois da fuga, comete um roubo. A vítima processa o Estado. Conforme o STF, em regra, o Estado",
+  "alternativas": {
+   "A": "não responde, por faltar ligação direta com a fuga.",
+   "B": "só responde se houver morte.",
+   "C": "responde se a vítima for pobre.",
+   "D": "responde em dobro.",
+   "E": "responde sempre por crimes de foragidos, pois tem o dever de guarda."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Exige nexo causal direto.\n\n- **B:** **Não** é critério.\n- **C:** **Não** é critério.\n- **D:** **Não** há essa regra.\n- **E:** Exige **nexo** direto.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0059",
+  "topico": "PEDCO-15",
+  "enunciado": "Uma lei **distrital** aumenta o salário dos bombeiros do Distrito Federal. Conforme a Súmula Vinculante 39, a lei é",
+  "alternativas": {
+   "A": "constitucional para praças apenas.",
+   "B": "constitucional, se houver verba.",
+   "C": "constitucional, por autonomia do DF.",
+   "D": "inconstitucional, pois a competência é da União.",
+   "E": "inconstitucional, pois é do Município e exige lei orgânica."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Vencimentos das polícias e dos bombeiros do DF.\n\n- **A:** É da **União**.\n- **B:** É da **União**.\n- **C:** É da **União**.\n- **E:** É da **União**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-15-0060",
+  "topico": "PEDCO-15",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A confissão do adolescente, sozinha, não dispensa outras provas.\n\nII. A decisão do STF equiparou a injúria racial ao racismo quanto à imprescritibilidade.\n\nIII. Cabe suspensão condicional do processo nos crimes regidos pela Lei Maria da Penha.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A Súmula 536 do STJ **afasta** a suspensão condicional e a transação penal.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEDCO-04-0041",
+  "topico": "PEDCO-04",
+  "enunciado": "É direito social do art. 6º",
+  "alternativas": {
+   "A": "a moradia.",
+   "B": "o direito de reunião.",
+   "C": "a liberdade de crença.",
+   "D": "o sigilo bancário.",
+   "E": "a inviolabilidade da casa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Incluída por emenda em 2000.\n\n- **B:** É do **art. 5º**.\n- **C:** É do **art. 5º**.\n- **D:** **Não** está no art. 6º.\n- **E:** É do **art. 5º**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0042",
+  "topico": "PEDCO-04",
+  "enunciado": "A remuneração da hora extra deve superar a da hora normal em, no mínimo,",
+  "alternativas": {
+   "A": "cem por cento.",
+   "B": "cinquenta por cento.",
+   "C": "vinte por cento.",
+   "D": "trinta por cento.",
+   "E": "dez por cento."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 7º, XVI.\n\n- **A:** O mínimo é **50%**.\n- **C:** São **50%**.\n- **D:** São **50%**.\n- **E:** São **50%**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0043",
+  "topico": "PEDCO-04",
+  "enunciado": "O menor de quatorze anos",
+  "alternativas": {
+   "A": "pode trabalhar com autorização dos pais.",
+   "B": "pode ser aprendiz.",
+   "C": "não pode trabalhar.",
+   "D": "pode ter carteira assinada.",
+   "E": "pode trabalhar de dia."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Nem como aprendiz.\n\n- **A:** A vedação **não** cede.\n- **B:** Só a partir dos **14**.\n- **D:** **Não** pode.\n- **E:** **Não** pode.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0044",
+  "topico": "PEDCO-04",
+  "enunciado": "A filiação a sindicato é",
+  "alternativas": {
+   "A": "condição para receber férias.",
+   "B": "obrigatória.",
+   "C": "proibida a servidores civis.",
+   "D": "exigida para tomar posse.",
+   "E": "livre."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 8º, V.\n\n- **A:** **Não** é condição.\n- **B:** É **livre**.\n- **C:** É **permitida**.\n- **D:** **Não** é exigida.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0045",
+  "topico": "PEDCO-04",
+  "enunciado": "Uma trabalhadora engravida e quer afastar-se após o parto. A Constituição garante licença de 120 dias",
+  "alternativas": {
+   "A": "sem prejuízo do emprego e do salário.",
+   "B": "só a quem tem um ano de casa ou contrato por prazo indeterminado.",
+   "C": "sem garantia do emprego.",
+   "D": "apenas às casadas.",
+   "E": "com metade do salário."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 7º, XVIII.\n\n- **B:** **Não** está no texto.\n- **C:** O emprego é **garantido**.\n- **D:** **Não** há distinção.\n- **E:** É **sem** prejuízo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0046",
+  "topico": "PEDCO-04",
+  "enunciado": "Um empregador quer pagar salário menor a uma pessoa com deficiência só por essa condição. A conduta é",
+  "alternativas": {
+   "A": "permitida por acordo individual.",
+   "B": "proibida.",
+   "C": "permitida, se a jornada for igual.",
+   "D": "proibida só no serviço público.",
+   "E": "permitida, com laudo médico."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 7º, XXXI: salário e admissão.\n\n- **A:** É **vedada**.\n- **C:** É **vedada**.\n- **D:** Vale para **todos**.\n- **E:** É **vedada**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0047",
+  "topico": "PEDCO-04",
+  "enunciado": "Em turnos ininterruptos de revezamento, a jornada constitucional é de",
+  "alternativas": {
+   "A": "seis horas, sem possibilidade de negociação.",
+   "B": "oito horas, sem exceção.",
+   "C": "doze horas, por lei.",
+   "D": "quatro horas.",
+   "E": "seis horas, salvo negociação coletiva."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 7º, XIV.\n\n- **A:** Há a **ressalva**.\n- **B:** São **seis**.\n- **C:** São **seis**.\n- **D:** São **seis**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0048",
+  "topico": "PEDCO-04",
+  "enunciado": "O décimo terceiro salário tem por base",
+  "alternativas": {
+   "A": "o salário mínimo.",
+   "B": "apenas o salário-base do primeiro mês de cada ano trabalhado.",
+   "C": "a remuneração integral ou o valor da aposentadoria.",
+   "D": "metade da remuneração.",
+   "E": "a média das horas extras."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 7º, VIII.\n\n- **A:** É a remuneração **integral**.\n- **B:** É a **integral**.\n- **D:** É a **integral**.\n- **E:** **Não** é o texto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0049",
+  "topico": "PEDCO-04",
+  "enunciado": "A participação dos trabalhadores nos **lucros** da empresa é",
+  "alternativas": {
+   "A": "parte do salário mínimo.",
+   "B": "obrigação de repartir metade do lucro.",
+   "C": "proibida.",
+   "D": "desvinculada da remuneração.",
+   "E": "exclusiva de servidores."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 7º, XI.\n\n- **A:** É **desvinculada**.\n- **B:** **Não** está no texto.\n- **C:** É **prevista**.\n- **E:** É dos **trabalhadores**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0050",
+  "topico": "PEDCO-04",
+  "enunciado": "Um empregado sofre acidente por culpa do empregador. Ele tem direito",
+  "alternativas": {
+   "A": "só à indenização.",
+   "B": "a um deles, por sorteio.",
+   "C": "a nenhum dos dois.",
+   "D": "só ao seguro.",
+   "E": "ao seguro e à indenização."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Um não exclui o outro.\n\n- **A:** Há também o **seguro**.\n- **B:** Tem os **dois**.\n- **C:** Tem os **dois**.\n- **D:** Há **culpa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0051",
+  "topico": "PEDCO-04",
+  "enunciado": "O sindicato defende os interesses da categoria em questões",
+  "alternativas": {
+   "A": "apenas judiciais.",
+   "B": "eleitorais.",
+   "C": "judiciais e administrativas.",
+   "D": "apenas administrativas.",
+   "E": "penais, como acusador."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 8º, III: coletivos e individuais.\n\n- **A:** Também **administrativas**.\n- **B:** É dos **partidos**.\n- **D:** Também **judiciais**.\n- **E:** É do **Ministério Público**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0052",
+  "topico": "PEDCO-04",
+  "enunciado": "A base territorial de um sindicato não pode ser inferior à área de",
+  "alternativas": {
+   "A": "uma empresa.",
+   "B": "um Município.",
+   "C": "um Estado.",
+   "D": "um bairro.",
+   "E": "uma região do País."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 8º, II.\n\n- **A:** **Não** é o critério.\n- **C:** É o **Município**.\n- **D:** É **menor** que o permitido.\n- **E:** É o **Município**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0053",
+  "topico": "PEDCO-04",
+  "enunciado": "Uma categoria de motoristas decide fazer greve. Segundo a Constituição, a decisão sobre os interesses a defender cabe",
+  "alternativas": {
+   "A": "aos trabalhadores.",
+   "B": "à Câmara Municipal.",
+   "C": "ao Presidente da República.",
+   "D": "ao Ministério Público.",
+   "E": "ao empregador."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 9º.\n\n- **B:** É dos **trabalhadores**.\n- **C:** É dos **trabalhadores**.\n- **D:** É dos **trabalhadores**.\n- **E:** É dos **trabalhadores**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0054",
+  "topico": "PEDCO-04",
+  "enunciado": "Relacione as idades às regras de trabalho e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. 14 anos\n\n2. 16 anos\n\n3. 18 anos\n\n( ) Idade mínima para trabalho noturno.\n\n( ) Idade mínima para ser aprendiz.\n\n( ) Idade mínima para o trabalho comum.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Trabalho **perigoso ou insalubre** também só a partir dos 18.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0055",
+  "topico": "PEDCO-04",
+  "enunciado": "Um empregado sai da empresa em junho de 2024 e entra com ação em maio de 2026. Ele pode cobrar parcelas a partir de",
+  "alternativas": {
+   "A": "maio de 2021.",
+   "B": "maio de 2024.",
+   "C": "junho de 2019.",
+   "D": "junho de 2024.",
+   "E": "qualquer data."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cinco anos antes do ajuizamento.\n\n- **B:** Dois anos é o prazo para **ajuizar**.\n- **C:** Contou da **saída**.\n- **D:** Há **cinco** anos de alcance.\n- **E:** Há **prescrição**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0056",
+  "topico": "PEDCO-04",
+  "enunciado": "Uma lei estadual fixa salário mínimo **nacional** diferente para o Nordeste. Ela viola a regra de que o salário mínimo é",
+  "alternativas": {
+   "A": "igual ao teto do STF.",
+   "B": "fixado por decreto municipal.",
+   "C": "vinculado ao preço da cesta básica.",
+   "D": "definido por acordo coletivo.",
+   "E": "fixado em lei e nacionalmente unificado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 7º, IV.\n\n- **A:** **Não** há relação.\n- **B:** É por **lei** federal.\n- **C:** A vinculação como índice é **vedada**.\n- **D:** É por **lei**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0057",
+  "topico": "PEDCO-04",
+  "enunciado": "Um bombeiro militar pede na Justiça hora extra por ter ultrapassado oito horas em ocorrência. Com base no texto constitucional, o pedido",
+  "alternativas": {
+   "A": "encontra apoio, se o sindicato pedir.",
+   "B": "encontra apoio, em dobro, por ser serviço de risco.",
+   "C": "encontra apoio, pois todo trabalhador tem hora extra.",
+   "D": "não encontra apoio, pois o inciso não se estende aos militares.",
+   "E": "não encontra apoio, pois militar não tem nenhum direito social."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 142, § 3º, VIII, não o inclui.\n\n- **A:** Militar **não** tem sindicato.\n- **B:** **Não** há essa regra.\n- **C:** O militar tem lista **própria**.\n- **E:** Tem **vários**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0058",
+  "topico": "PEDCO-04",
+  "enunciado": "Assinale a alternativa correta sobre os direitos dos trabalhadores.",
+  "alternativas": {
+   "A": "A creche é direito até os dez anos do filho.",
+   "B": "O FGTS é direito de trabalhadores urbanos e rurais.",
+   "C": "O adicional de insalubridade foi abolido.",
+   "D": "O repouso semanal não precisa ser remunerado.",
+   "E": "O trabalho noturno vale o mesmo que o diurno."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 7º, III.\n\n- **A:** É até os **cinco**.\n- **C:** Está no **inciso XXIII**.\n- **D:** É **remunerado**.\n- **E:** Vale **mais**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0059",
+  "topico": "PEDCO-04",
+  "enunciado": "A empresa dispensa, sem motivo, empregado que registrou candidatura à direção do sindicato há um mês. A eleição ainda não ocorreu. A dispensa é",
+  "alternativas": {
+   "A": "permitida, se for candidato a suplente.",
+   "B": "permitida, pois ele ainda não foi eleito.",
+   "C": "vedada, pois a proteção começa no registro.",
+   "D": "vedada só depois da posse.",
+   "E": "permitida, com aviso prévio."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 8º, VIII.\n\n- **A:** O suplente **também** é protegido.\n- **B:** A proteção é **anterior** à eleição.\n- **D:** Começa no **registro**.\n- **E:** É **vedada**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-04-0060",
+  "topico": "PEDCO-04",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O salário tem proteção na lei, e sua retenção dolosa é crime.\n\nII. A Constituição proíbe qualquer trabalho a menores de dezoito anos.\n\nIII. O trabalhador rural tem os mesmos prazos de prescrição do urbano.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Aos **16** anos já se pode trabalhar, fora do noturno, perigoso ou insalubre.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

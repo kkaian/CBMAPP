@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEDCO-06-0041",
+  "topico": "PEDCO-06",
+  "enunciado": "Podem votar, mas não são obrigados,",
+  "alternativas": {
+   "A": "os menores de 16 anos.",
+   "B": "os conscritos.",
+   "C": "os eleitores de 30 anos.",
+   "D": "os estrangeiros.",
+   "E": "os analfabetos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Voto facultativo.\n\n- **A:** **Não** podem votar.\n- **B:** **Não** podem votar.\n- **C:** São **obrigados**.\n- **D:** **Não** podem votar.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0042",
+  "topico": "PEDCO-06",
+  "enunciado": "A idade mínima para ser vereador é de",
+  "alternativas": {
+   "A": "30 anos.",
+   "B": "18 anos.",
+   "C": "16 anos.",
+   "D": "35 anos.",
+   "E": "21 anos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 14, § 3º, VI, d.\n\n- **A:** É a do **Governador**.\n- **C:** É para **votar**.\n- **D:** É a do **Senador**.\n- **E:** É a do **Prefeito**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0043",
+  "topico": "PEDCO-06",
+  "enunciado": "A consulta ao povo feita **antes** de criar um novo Estado é",
+  "alternativas": {
+   "A": "um plebiscito.",
+   "B": "uma ação popular.",
+   "C": "uma eleição indireta.",
+   "D": "um referendo.",
+   "E": "um veto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Consulta prévia.\n\n- **B:** É **judicial**.\n- **C:** **Não** é consulta.\n- **D:** É **posterior** ao ato.\n- **E:** É do **Presidente**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0044",
+  "topico": "PEDCO-06",
+  "enunciado": "Os partidos políticos devem prestar contas",
+  "alternativas": {
+   "A": "à OAB.",
+   "B": "à Receita Municipal.",
+   "C": "ao Governador.",
+   "D": "à Justiça Eleitoral.",
+   "E": "ao Senado."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 17, III.\n\n- **A:** É à Justiça **Eleitoral**.\n- **B:** É à Justiça **Eleitoral**.\n- **C:** É à Justiça **Eleitoral**.\n- **E:** É à Justiça **Eleitoral**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0045",
+  "topico": "PEDCO-06",
+  "enunciado": "Um Governador quer disputar o cargo de **Senador**. Ele deve",
+  "alternativas": {
+   "A": "permanecer no cargo até a eleição.",
+   "B": "pedir licença de trinta dias.",
+   "C": "renunciar um ano antes.",
+   "D": "renunciar só após eleito.",
+   "E": "renunciar até seis meses antes do pleito."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Outro cargo: art. 14, § 6º.\n\n- **A:** Isso é na **reeleição**.\n- **B:** Exige **renúncia**.\n- **C:** São **seis meses**.\n- **D:** É **antes**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0046",
+  "topico": "PEDCO-06",
+  "enunciado": "A mãe do Prefeito de Caruaru, sem mandato, quer ser candidata a **Deputada Federal**. Quanto ao parentesco com o Prefeito, ela é",
+  "alternativas": {
+   "A": "elegível, pois a restrição alcança só o Município.",
+   "B": "elegível só se o filho renunciar.",
+   "C": "inelegível em todo o País.",
+   "D": "inelegível em todo o Estado.",
+   "E": "inelegível, por ser parente de primeiro grau."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Território de jurisdição do titular.\n\n- **B:** **Não** é preciso.\n- **C:** Isso seria com o **Presidente**.\n- **D:** Isso seria com o **Governador**.\n- **E:** O **território** importa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0047",
+  "topico": "PEDCO-06",
+  "enunciado": "Um cunhado do Governador (parente por afinidade, segundo grau) quer ser deputado estadual no mesmo Estado, sem ter mandato. Ele é",
+  "alternativas": {
+   "A": "elegível, pois não é parente de sangue.",
+   "B": "elegível, pois o cargo é legislativo.",
+   "C": "inelegível só para prefeito.",
+   "D": "inelegível.",
+   "E": "elegível após o casamento terminar durante o mandato."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Afins até o segundo grau.\n\n- **A:** A regra inclui **afins**.\n- **B:** O **território** é o mesmo.\n- **C:** Vale para cargos no **Estado**.\n- **E:** Súmula Vinculante **18**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0048",
+  "topico": "PEDCO-06",
+  "enunciado": "Um cabo com **doze** anos de serviço registra candidatura e **não** é eleito. Ele",
+  "alternativas": {
+   "A": "passa à reserva de qualquer forma.",
+   "B": "retorna ao serviço, pois estava agregado.",
+   "C": "perde a graduação.",
+   "D": "fica inelegível por oito anos.",
+   "E": "é excluído da corporação."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Só a eleição leva à inatividade.\n\n- **A:** Só se **eleito**.\n- **C:** **Não** perde.\n- **D:** **Não** há essa regra.\n- **E:** Estava **agregado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0049",
+  "topico": "PEDCO-06",
+  "enunciado": "A recusa de cumprir obrigação a todos imposta **e** a prestação alternativa atinge",
+  "alternativas": {
+   "A": "a nacionalidade.",
+   "B": "os direitos políticos.",
+   "C": "a propriedade.",
+   "D": "o direito de herança.",
+   "E": "o poder familiar."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 15, IV.\n\n- **A:** **Não** a atinge.\n- **C:** **Não** a atinge.\n- **D:** **Não** o atinge.\n- **E:** **Não** o atinge.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0050",
+  "topico": "PEDCO-06",
+  "enunciado": "A Constituição assegura aos partidos **autonomia** para",
+  "alternativas": {
+   "A": "criar tropas de segurança armadas.",
+   "B": "cobrar imposto dos filiados.",
+   "C": "receber dinheiro de governo estrangeiro.",
+   "D": "definir sua estrutura interna.",
+   "E": "deixar de prestar contas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 17, § 1º.\n\n- **A:** É **vedado**.\n- **B:** Imposto é do **Estado**.\n- **C:** É **vedado**.\n- **E:** É **obrigatório**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0051",
+  "topico": "PEDCO-06",
+  "enunciado": "O Prefeito que foi reeleito e está no segundo mandato seguido **não** pode",
+  "alternativas": {
+   "A": "filiar-se a partido.",
+   "B": "ser candidato a deputado.",
+   "C": "disputar novamente o cargo de Prefeito na eleição seguinte.",
+   "D": "concluir o mandato.",
+   "E": "votar na eleição seguinte, ainda que more fora da cidade na data."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Só uma reeleição.\n\n- **A:** **Pode**.\n- **B:** **Pode**, com renúncia no prazo.\n- **D:** **Pode**.\n- **E:** **Pode**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0052",
+  "topico": "PEDCO-06",
+  "enunciado": "O domicílio eleitoral na circunscrição é",
+  "alternativas": {
+   "A": "exigência só para eleitores idosos.",
+   "B": "dispensado para Prefeito.",
+   "C": "causa de perda da nacionalidade.",
+   "D": "requisito do referendo.",
+   "E": "condição de elegibilidade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 14, § 3º, IV.\n\n- **A:** **Não** é.\n- **B:** É **exigido**.\n- **C:** **Não** é.\n- **D:** **Não** é.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0053",
+  "topico": "PEDCO-06",
+  "enunciado": "A **incapacidade civil absoluta** gera",
+  "alternativas": {
+   "A": "suspensão dos direitos políticos.",
+   "B": "perda da nacionalidade.",
+   "C": "cassação.",
+   "D": "voto obrigatório por procurador.",
+   "E": "multa eleitoral."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 15, II.\n\n- **B:** **Não** gera.\n- **C:** É **vedada**.\n- **D:** O voto é **pessoal**.\n- **E:** **Não** gera.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0054",
+  "topico": "PEDCO-06",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A ação de impugnação de mandato tramita em segredo de justiça.\n\n( ) O bombeiro militar de carreira não pode votar.\n\n( ) É vedado ao partido subordinar-se a entidade estrangeira.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Só os **conscritos**, no serviço obrigatório, não podem alistar-se.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0055",
+  "topico": "PEDCO-06",
+  "enunciado": "O Presidente da Câmara Municipal assumiu a Prefeitura por **substituição** nos quatro meses anteriores à eleição. O filho dele, sem mandato, quer ser vereador na cidade. O filho é",
+  "alternativas": {
+   "A": "elegível, pois o pai não foi eleito Prefeito nem tomou posse no início do mandato anterior.",
+   "B": "inelegível, pois a regra alcança quem substituiu nos seis meses anteriores.",
+   "C": "inelegível só para Prefeito.",
+   "D": "elegível, se for de outro partido.",
+   "E": "elegível, pois são só quatro meses."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 14, § 7º.\n\n- **A:** A **substituição** conta.\n- **C:** Vale para **cargos** no Município.\n- **D:** **Não** é critério.\n- **E:** Está **dentro** dos seis.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0056",
+  "topico": "PEDCO-06",
+  "enunciado": "Um jovem completa 21 anos em **novembro** e quer ser candidato a Prefeito na eleição de outubro, com posse em janeiro. Pela legislação eleitoral, a idade mínima de Prefeito é verificada na data da posse. Então ele",
+  "alternativas": {
+   "A": "só pode ser vice.",
+   "B": "cumpre só se já for vereador.",
+   "C": "cumpre o requisito de idade.",
+   "D": "não cumpre, por ter 20 anos na eleição.",
+   "E": "não cumpre, pois são exigidos 30 anos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Terá 21 anos na posse; vereador é exceção, na data do registro.\n\n- **A:** A idade do vice é a **mesma**.\n- **B:** **Não** é exigido.\n- **D:** Vale a data da **posse**.\n- **E:** Trinta é para **Governador**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0057",
+  "topico": "PEDCO-06",
+  "enunciado": "Um candidato eleito é acusado de comprar votos. A ação de impugnação do mandato foi proposta **vinte** dias após a diplomação. Ela é",
+  "alternativas": {
+   "A": "incabível, pois compra de votos não é fundamento.",
+   "B": "própria do Supremo.",
+   "C": "tempestiva, pois conta da posse.",
+   "D": "tempestiva, pois o prazo é de trinta dias.",
+   "E": "tardia, pois o prazo é de quinze dias."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 14, § 10.\n\n- **A:** **Corrupção** é.\n- **B:** É da Justiça **Eleitoral**.\n- **C:** Conta da **diplomação**.\n- **D:** São **quinze**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0058",
+  "topico": "PEDCO-06",
+  "enunciado": "Assinale a alternativa correta sobre alistamento, elegibilidade e soberania popular.",
+  "alternativas": {
+   "A": "A soberania popular é exercida também pela iniciativa popular.",
+   "B": "O alistamento é obrigatório a partir dos 16 anos.",
+   "C": "As coligações são obrigatórias em âmbito nacional e estadual.",
+   "D": "O juiz de paz deve ter no mínimo 35 anos.",
+   "E": "A inelegibilidade dos analfabetos os impede de votar."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 14, III.\n\n- **B:** É **facultativo** até 18.\n- **C:** **Não** há essa obrigação.\n- **D:** São **21**.\n- **E:** **Podem** votar.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0059",
+  "topico": "PEDCO-06",
+  "enunciado": "Um condenado por improbidade tem os direitos políticos suspensos por cinco anos. Nesse período, ele",
+  "alternativas": {
+   "A": "mantém a filiação e a candidatura.",
+   "B": "pode votar, mas não ser votado.",
+   "C": "pode ser votado, mas não votar.",
+   "D": "não pode votar nem ser votado.",
+   "E": "perde a nacionalidade brasileira."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A suspensão atinge a capacidade ativa e a passiva.\n\n- **A:** Fica **impedido**.\n- **B:** Atinge as **duas**.\n- **C:** Atinge as **duas**.\n- **E:** **Não** perde.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-06-0060",
+  "topico": "PEDCO-06",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Vice-Governador precisa ter no mínimo 30 anos.\n\nII. O referendo é autorizado pelo Congresso Nacional.\n\nIII. O Governador que busca a reeleição deve renunciar seis meses antes.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A renúncia é exigida para **outro** cargo, e não para a reeleição.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

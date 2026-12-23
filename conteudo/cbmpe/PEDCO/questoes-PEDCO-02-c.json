@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEDCO-02-0041",
+  "topico": "PEDCO-02",
+  "enunciado": "A casa é asilo inviolável do indivíduo. Sem consentimento, durante a noite, pode-se entrar para",
+  "alternativas": {
+   "A": "fazer vistoria de rotina.",
+   "B": "cobrar uma dívida.",
+   "C": "cumprir mandado judicial.",
+   "D": "prestar socorro.",
+   "E": "entregar intimação."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 5º, XI.\n\n- **A:** **Não** é exceção.\n- **B:** **Não** é exceção.\n- **C:** Só de **dia**.\n- **E:** **Não** é exceção.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0042",
+  "topico": "PEDCO-02",
+  "enunciado": "A prática do racismo constitui crime",
+  "alternativas": {
+   "A": "inafiançável e imprescritível.",
+   "B": "que depende de autorização da vítima.",
+   "C": "afiançável e prescritível.",
+   "D": "punido só com multa.",
+   "E": "inafiançável e prescritível."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 5º, XLII.\n\n- **B:** **Não** está no texto.\n- **C:** É o **oposto**.\n- **D:** É pena de **reclusão**.\n- **E:** Também **não** prescreve.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0043",
+  "topico": "PEDCO-02",
+  "enunciado": "Aos litigantes, em processo judicial ou administrativo, são assegurados o contraditório e",
+  "alternativas": {
+   "A": "a gratuidade em todos os casos.",
+   "B": "o sigilo total.",
+   "C": "a absolvição.",
+   "D": "o julgamento pelo júri.",
+   "E": "a ampla defesa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 5º, LV.\n\n- **A:** É para quem **comprova** necessidade.\n- **B:** A regra é a **publicidade**.\n- **C:** **Não** é garantida.\n- **D:** Só nos dolosos contra a **vida**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0044",
+  "topico": "PEDCO-02",
+  "enunciado": "São inadmissíveis, no processo, as provas",
+  "alternativas": {
+   "A": "documentais.",
+   "B": "obtidas por meios ilícitos.",
+   "C": "periciais.",
+   "D": "produzidas pela defesa.",
+   "E": "testemunhais."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 5º, LVI.\n\n- **A:** São **admitidas**.\n- **C:** São **admitidas**.\n- **D:** São **admitidas**.\n- **E:** São **admitidas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0045",
+  "topico": "PEDCO-02",
+  "enunciado": "Bombeiros veem fumaça e ouvem pedidos de ajuda em um apartamento às 2h. A porta está trancada, e não há morador para autorizar. A entrada",
+  "alternativas": {
+   "A": "só é permitida após as 6h.",
+   "B": "depende de ordem judicial.",
+   "C": "depende da autorização do síndico.",
+   "D": "é permitida, por desastre e socorro.",
+   "E": "só cabe à polícia militar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Independe de horário e de mandado.\n\n- **A:** O limite do dia é para **mandado**.\n- **B:** Há **exceção** expressa.\n- **C:** **Não** é exigida.\n- **E:** **Não** há essa restrição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0046",
+  "topico": "PEDCO-02",
+  "enunciado": "Uma pessoa foi ofendida em reportagem falsa. A Constituição assegura",
+  "alternativas": {
+   "A": "o fechamento da empresa.",
+   "B": "a censura prévia do jornal.",
+   "C": "resposta ou indenização, à escolha do jornal, que decide em quinze dias.",
+   "D": "só a indenização por dano material.",
+   "E": "resposta proporcional ao agravo, além de indenização."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 5º, V.\n\n- **A:** **Não** está no texto.\n- **B:** É **vedada**.\n- **C:** As duas se **somam**.\n- **D:** Também **moral** e à imagem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0047",
+  "topico": "PEDCO-02",
+  "enunciado": "Um engenheiro formado precisa de registro no conselho profissional para atuar. A exigência, prevista em lei, é",
+  "alternativas": {
+   "A": "válida, mesmo que prevista só em portaria.",
+   "B": "válida, pois a lei pode fixar qualificações.",
+   "C": "inválida, pois o trabalho é livre sem limites.",
+   "D": "válida só para servidores públicos.",
+   "E": "inválida, por criar taxa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 5º, XIII.\n\n- **A:** O texto exige **lei**.\n- **C:** Há a **ressalva** legal.\n- **D:** Vale em **geral**.\n- **E:** **Não** é o tema.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0048",
+  "topico": "PEDCO-02",
+  "enunciado": "Um órgão público nega informação alegando que ela põe em risco a segurança do Estado. A negativa é",
+  "alternativas": {
+   "A": "possível, se o sigilo for imprescindível.",
+   "B": "sempre ilegal.",
+   "C": "sempre legal, sem necessidade de motivo.",
+   "D": "possível só para estrangeiros.",
+   "E": "possível só se o pedido for verbal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 5º, XXXIII.\n\n- **B:** Há a **ressalva**.\n- **C:** O sigilo é **exceção**.\n- **D:** **Não** é critério.\n- **E:** **Não** é critério.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0049",
+  "topico": "PEDCO-02",
+  "enunciado": "Uma lei nova aumenta a pena de um crime. Ela se aplica",
+  "alternativas": {
+   "A": "a todos os processos em andamento.",
+   "B": "aos fatos praticados após sua vigência.",
+   "C": "aos condenados que já cumprem pena.",
+   "D": "só a reincidentes antigos.",
+   "E": "aos fatos do ano anterior."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A lei penal não retroage para prejudicar.\n\n- **A:** Prejudicaria o **réu**.\n- **C:** Prejudicaria o **réu**.\n- **D:** **Não** é o critério.\n- **E:** **Não** retroage.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0050",
+  "topico": "PEDCO-02",
+  "enunciado": "A Constituição **proíbe** as penas de caráter perpétuo, de banimento e",
+  "alternativas": {
+   "A": "de perda de bens.",
+   "B": "de suspensão de direitos.",
+   "C": "de multa.",
+   "D": "de trabalhos forçados.",
+   "E": "de prestação social alternativa."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 5º, XLVII, também as cruéis.\n\n- **A:** É **permitida**.\n- **B:** É **permitida**.\n- **C:** É **permitida**.\n- **E:** É **permitida**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0051",
+  "topico": "PEDCO-02",
+  "enunciado": "A respeito da associação, a sua **suspensão** e a sua **dissolução** compulsória exigem, respectivamente,",
+  "alternativas": {
+   "A": "aviso prévio e autorização.",
+   "B": "ato do Ministério Público e sentença.",
+   "C": "decisão judicial transitada em julgado, nos dois casos.",
+   "D": "decreto e lei.",
+   "E": "decisão judicial e decisão judicial transitada em julgado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 5º, XIX.\n\n- **A:** É da **reunião**.\n- **B:** As duas são **judiciais**.\n- **C:** Só a **dissolução**.\n- **D:** As duas são **judiciais**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0052",
+  "topico": "PEDCO-02",
+  "enunciado": "A morte de uma pessoa deixa bens a herdeiros. O direito de herança é",
+  "alternativas": {
+   "A": "previsto apenas no Código Civil.",
+   "B": "garantido só a filhos do casamento.",
+   "C": "garantido expressamente no art. 5º.",
+   "D": "vedado em caso de dívida.",
+   "E": "limitado a bens imóveis."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Inciso XXX.\n\n- **A:** Está na **Constituição**.\n- **B:** **Não** há distinção.\n- **D:** As dívidas são pagas até o **limite** da herança.\n- **E:** **Não** há esse limite.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0053",
+  "topico": "PEDCO-02",
+  "enunciado": "A autoridade que prende alguém deve comunicar o fato",
+  "alternativas": {
+   "A": "ao juiz e à família ou pessoa indicada, imediatamente.",
+   "B": "só ao juiz, em dez dias.",
+   "C": "só à família, no dia seguinte, por telefone ou carta registrada.",
+   "D": "ao Governador.",
+   "E": "à imprensa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 5º, LXII.\n\n- **B:** É **imediato** e também à família.\n- **C:** Também ao **juiz**.\n- **D:** **Não** é a regra.\n- **E:** **Não** é a regra.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0054",
+  "topico": "PEDCO-02",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O preso tem direito a saber quem o prendeu.\n\n( ) O júri julga crimes dolosos contra a vida.\n\n( ) A prisão civil por dívida é a regra para todo devedor.",
+  "alternativas": {
+   "A": "V – F – V.",
+   "B": "F – V – V.",
+   "C": "V – V – F.",
+   "D": "V – V – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Só há prisão civil por dívida de **alimentos**, na prática atual.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0055",
+  "topico": "PEDCO-02",
+  "enunciado": "Um sargento comete **transgressão militar** e é preso por ordem do comandante, sem flagrante nem mandado judicial. A prisão",
+  "alternativas": {
+   "A": "só vale se houver flagrante.",
+   "B": "pode ser válida, pois a Constituição ressalva esse caso.",
+   "C": "é válida também para civis que ofendam o quartel.",
+   "D": "é sempre nula, por falta de ordem judicial.",
+   "E": "só vale para oficiais."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 5º, LXI, nos termos da lei.\n\n- **A:** A ressalva **dispensa**.\n- **C:** A ressalva é da esfera **militar**.\n- **D:** Há **ressalva** expressa.\n- **E:** Vale para **militares** em geral.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0056",
+  "topico": "PEDCO-02",
+  "enunciado": "Uma lei estadual impede que se recorra ao Judiciário contra certas multas. Ela viola",
+  "alternativas": {
+   "A": "a individualização da pena.",
+   "B": "a função social da propriedade.",
+   "C": "a inafastabilidade da jurisdição.",
+   "D": "a liberdade de associação.",
+   "E": "o sigilo de correspondência."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 5º, XXXV: lesão ou ameaça a direito.\n\n- **A:** Trata de **pena** criminal.\n- **B:** **Não** é o tema.\n- **D:** **Não** é o tema.\n- **E:** **Não** é o tema.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0057",
+  "topico": "PEDCO-02",
+  "enunciado": "Depois de condenado definitivamente por crime comum praticado em **2018**, um naturalizado em **2021** é alvo de pedido de extradição. Ela é",
+  "alternativas": {
+   "A": "possível também se o crime comum fosse de 2023.",
+   "B": "possível só se o crime fosse tráfico.",
+   "C": "impossível, pois brasileiros nunca são extraditados.",
+   "D": "impossível, pois já se passaram três anos.",
+   "E": "possível, pois o crime é anterior à naturalização."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 5º, LI.\n\n- **A:** Seria **posterior**.\n- **B:** Tráfico vale a **qualquer** tempo; o comum, se anterior.\n- **C:** A vedação total é do **nato**.\n- **D:** **Não** há esse prazo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0058",
+  "topico": "PEDCO-02",
+  "enunciado": "Assinale a alternativa correta, conforme o art. 5º.",
+  "alternativas": {
+   "A": "O júri vota de forma aberta.",
+   "B": "A pena pode passar aos filhos do condenado.",
+   "C": "A prisão ilegal será relaxada pelo delegado, em trinta dias.",
+   "D": "A lei só pode restringir a publicidade dos atos processuais por intimidade ou interesse social.",
+   "E": "É livre a associação para qualquer fim, inclusive paramilitar, desde que registrada em cartório e com estatuto próprio."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Inciso LX.\n\n- **A:** As votações são **sigilosas**.\n- **B:** Só a **reparação**, até a herança.\n- **C:** Pela autoridade **judiciária**, de imediato.\n- **E:** A **paramilitar** é vedada.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0059",
+  "topico": "PEDCO-02",
+  "enunciado": "Uma vítima vê o Ministério Público perder o prazo legal para propor a ação penal pública. A Constituição admite que ela",
+  "alternativas": {
+   "A": "proponha ação privada.",
+   "B": "nada possa fazer.",
+   "C": "julgue o réu.",
+   "D": "prenda o acusado por conta própria.",
+   "E": "peça habeas data."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 5º, LIX: ação subsidiária.\n\n- **B:** Há **previsão** expressa.\n- **C:** É do **juiz**.\n- **D:** Só em **flagrante**.\n- **E:** Trata de **dados**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-02-0060",
+  "topico": "PEDCO-02",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Os direitos expressos na Constituição não excluem outros decorrentes dos seus princípios.\n\nII. As normas de direitos fundamentais têm aplicação imediata.\n\nIII. A desapropriação dispensa indenização quando houver interesse social.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A indenização é **justa e prévia**, ressalvados os casos da Constituição.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

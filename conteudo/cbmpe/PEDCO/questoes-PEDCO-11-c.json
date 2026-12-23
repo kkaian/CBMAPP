@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEDCO-11-0041",
+  "topico": "PEDCO-11",
+  "enunciado": "O Presidente da República acumula as funções de chefe de Estado e",
+  "alternativas": {
+   "A": "líder do Congresso.",
+   "B": "comandante só da Marinha.",
+   "C": "chefe de governo.",
+   "D": "chefe do Judiciário.",
+   "E": "presidente do Senado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Presidencialismo.\n\n- **A:** **Não** é.\n- **B:** Comanda as **três** Forças.\n- **D:** É do **STF**.\n- **E:** **Não** é.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0042",
+  "topico": "PEDCO-11",
+  "enunciado": "O Vice-Presidente, em viagem do Presidente ao exterior,",
+  "alternativas": {
+   "A": "convoca eleição.",
+   "B": "substitui-o.",
+   "C": "fecha o governo.",
+   "D": "sucede-o.",
+   "E": "renuncia."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Substituição é temporária.\n\n- **A:** **Substitui**.\n- **C:** **Substitui**.\n- **D:** É no caso de **vaga**.\n- **E:** **Não** renuncia.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0043",
+  "topico": "PEDCO-11",
+  "enunciado": "O Presidente da República deve ser brasileiro nato e ter, no mínimo,",
+  "alternativas": {
+   "A": "35 anos.",
+   "B": "25 anos.",
+   "C": "30 anos.",
+   "D": "40 anos.",
+   "E": "21 anos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mesma idade do Senador.\n\n- **B:** São **35**.\n- **C:** É a do **Governador**.\n- **D:** São **35**.\n- **E:** É a do **Ministro** de Estado.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0044",
+  "topico": "PEDCO-11",
+  "enunciado": "Sancionar e vetar leis compete",
+  "alternativas": {
+   "A": "ao Vice, sempre.",
+   "B": "ao Ministro da Justiça.",
+   "C": "ao Senado.",
+   "D": "ao STF.",
+   "E": "ao Presidente."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 84, IV e V.\n\n- **A:** Só em **substituição**.\n- **B:** **Não** compete.\n- **C:** **Vota**.\n- **D:** **Não** compete.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0045",
+  "topico": "PEDCO-11",
+  "enunciado": "O Presidente edita decreto que **reorganiza** um ministério, sem criar órgão nem gastar mais. O decreto é",
+  "alternativas": {
+   "A": "inválido, pois exige plebiscito.",
+   "B": "válido, por ser matéria de decreto autônomo.",
+   "C": "válido só no primeiro ano de governo.",
+   "D": "inválido, pois exige lei.",
+   "E": "válido só com aval do STF."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 84, VI, a.\n\n- **A:** **Não** exige.\n- **C:** **Não** há esse limite.\n- **D:** Há **permissão** expressa.\n- **E:** **Não** exige.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0046",
+  "topico": "PEDCO-11",
+  "enunciado": "Um Ministro de Estado precisa ter mais de",
+  "alternativas": {
+   "A": "18 anos.",
+   "B": "25 anos.",
+   "C": "21 anos.",
+   "D": "30 anos.",
+   "E": "35 anos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 87.\n\n- **A:** São **21**.\n- **B:** São **21**.\n- **D:** São **21**.\n- **E:** É a do **AGU**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0047",
+  "topico": "PEDCO-11",
+  "enunciado": "Representar o Brasil em cerimônia internacional e celebrar tratados são atos do Presidente como",
+  "alternativas": {
+   "A": "legislador.",
+   "B": "comandante de tropa estadual.",
+   "C": "chefe de governo.",
+   "D": "juiz.",
+   "E": "chefe de Estado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Relações externas.\n\n- **A:** **Não** é.\n- **B:** **Não** é.\n- **C:** É na administração **interna**.\n- **D:** **Não** é.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0048",
+  "topico": "PEDCO-11",
+  "enunciado": "A eleição do Presidente ocorre, em primeiro turno,",
+  "alternativas": {
+   "A": "no primeiro domingo de outubro.",
+   "B": "em julho.",
+   "C": "no último domingo de outubro.",
+   "D": "em 1º de janeiro.",
+   "E": "em 15 de novembro."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 77.\n\n- **B:** **Não** é a data.\n- **C:** É o **segundo** turno.\n- **D:** **Não** é a data.\n- **E:** **Não** é a data.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0049",
+  "topico": "PEDCO-11",
+  "enunciado": "Um candidato teve 60% dos votos **válidos** no primeiro turno. Ele",
+  "alternativas": {
+   "A": "depende do Congresso.",
+   "B": "vai ao segundo turno.",
+   "C": "só se elege se vencer em todos os Estados.",
+   "D": "está eleito.",
+   "E": "precisa de dois terços."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mais da metade dos válidos.\n\n- **A:** **Não** depende.\n- **B:** Teve **maioria** absoluta.\n- **C:** **Não** é critério.\n- **E:** Basta a **maioria**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0050",
+  "topico": "PEDCO-11",
+  "enunciado": "O Conselho da República inclui os líderes da maioria e da minoria e",
+  "alternativas": {
+   "A": "os Ministros do STF.",
+   "B": "os Comandantes militares.",
+   "C": "dez empresários.",
+   "D": "todos os Governadores.",
+   "E": "seis cidadãos brasileiros natos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Com mais de 35 anos.\n\n- **A:** **Não** integram.\n- **B:** São do Conselho de **Defesa**.\n- **C:** **Não** integram.\n- **D:** **Não** integram.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0051",
+  "topico": "PEDCO-11",
+  "enunciado": "O Presidente nomeia, **depois** de aprovação do Senado,",
+  "alternativas": {
+   "A": "o presidente do Banco Central.",
+   "B": "o Ministro da Defesa.",
+   "C": "o Ministro da Educação.",
+   "D": "o Advogado-Geral da União.",
+   "E": "o chefe de gabinete."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 84, XIV.\n\n- **B:** É **livre**, mas nato.\n- **C:** É **livre**.\n- **D:** É **livre**.\n- **E:** É **livre**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0052",
+  "topico": "PEDCO-11",
+  "enunciado": "A pena principal na condenação por crime de responsabilidade é",
+  "alternativas": {
+   "A": "o exílio.",
+   "B": "a perda do cargo.",
+   "C": "a prisão perpétua.",
+   "D": "a multa em dinheiro.",
+   "E": "a perda da nacionalidade."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Com inabilitação por oito anos.\n\n- **A:** É **vedado**.\n- **C:** É **vedada**.\n- **D:** **Não** é a pena.\n- **E:** **Não** é a pena.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0053",
+  "topico": "PEDCO-11",
+  "enunciado": "Conceder indulto e comutar penas é ato",
+  "alternativas": {
+   "A": "do Presidente, sem possibilidade de delegar.",
+   "B": "do Congresso.",
+   "C": "do Presidente, que pode delegar.",
+   "D": "do Governador.",
+   "E": "do Supremo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Art. 84, XII e parágrafo único.\n\n- **A:** **Pode** delegar.\n- **B:** Concede **anistia**, por lei.\n- **D:** É do **Presidente**.\n- **E:** **Não** concede.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0054",
+  "topico": "PEDCO-11",
+  "enunciado": "Relacione os crimes do Presidente às fases e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Câmara dos Deputados\n\n2. Senado Federal\n\n3. Supremo Tribunal Federal\n\n( ) Julga os crimes comuns.\n\n( ) Autoriza o processo, por dois terços.\n\n( ) Julga os crimes de responsabilidade.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A autorização da Câmara vale para os **dois** tipos de crime.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0055",
+  "topico": "PEDCO-11",
+  "enunciado": "A Câmara tem 513 deputados. Para autorizar processo contra o Presidente são necessários, no mínimo,",
+  "alternativas": {
+   "A": "257 votos.",
+   "B": "400 votos.",
+   "C": "342 votos.",
+   "D": "171 votos.",
+   "E": "308 votos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Dois terços de 513.\n\n- **A:** É a maioria **absoluta**.\n- **B:** São **342**.\n- **D:** É um **terço**.\n- **E:** São três **quintos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0056",
+  "topico": "PEDCO-11",
+  "enunciado": "Presidente e Vice renunciam no **terceiro** ano e dois meses do mandato. A nova escolha será",
+  "alternativas": {
+   "A": "indireta, pelo Congresso, em trinta dias.",
+   "B": "feita pelo STF.",
+   "C": "feita pelo Senado, em um ano, por maioria absoluta.",
+   "D": "desnecessária.",
+   "E": "direta, em noventa dias."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Vacância nos dois últimos anos.\n\n- **B:** É do **Congresso**.\n- **C:** É do **Congresso**, em 30 dias.\n- **D:** Há **eleição**.\n- **E:** É nos dois **primeiros**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0057",
+  "topico": "PEDCO-11",
+  "enunciado": "Um Ministro de Estado comete crime de responsabilidade **conexo** com o do Presidente. Será julgado",
+  "alternativas": {
+   "A": "pela Câmara.",
+   "B": "pelo próprio Presidente.",
+   "C": "pelo Tribunal de Contas.",
+   "D": "pelo Senado Federal.",
+   "E": "pelo STJ."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 52, I; sem conexão, pelo STF.\n\n- **A:** Ela **autoriza**.\n- **B:** **Não** julga.\n- **C:** **Não** julga isso.\n- **E:** **Não** é a competência.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0058",
+  "topico": "PEDCO-11",
+  "enunciado": "O Presidente é denunciado por corrupção no cargo, e a Câmara **não** autoriza o processo. Então",
+  "alternativas": {
+   "A": "o Presidente é absolvido em definitivo.",
+   "B": "o processo não pode seguir durante o mandato.",
+   "C": "o Senado assume o julgamento do crime comum.",
+   "D": "o STF julga mesmo assim, de imediato.",
+   "E": "o Vice toma posse."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Falta condição prevista no art. 86.\n\n- **A:** **Não** há julgamento.\n- **C:** É do **STF**.\n- **D:** Exige **autorização**.\n- **E:** **Não** há vaga.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0059",
+  "topico": "PEDCO-11",
+  "enunciado": "Assinale a alternativa correta sobre as atribuições e os limites do Presidente da República.",
+  "alternativas": {
+   "A": "O Vice é escolhido pelo Senado.",
+   "B": "O decreto pode criar crimes.",
+   "C": "O Presidente nomeia juízes estaduais.",
+   "D": "O Presidente pode dissolver o Congresso Nacional em caso de crise política.",
+   "E": "O Presidente decreta a intervenção federal e a executa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 84, X.\n\n- **A:** É eleito na **chapa**.\n- **B:** Só **lei**.\n- **C:** **Não** nomeia.\n- **D:** **Não** pode.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEDCO-11-0060",
+  "topico": "PEDCO-11",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Presidente não pode ser preso, nos crimes comuns, antes da sentença condenatória.\n\nII. Votos nulos são contados para saber se houve maioria absoluta.\n\nIII. O Conselho de Defesa Nacional opina sobre declaração de guerra.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Brancos e nulos **não** são computados (art. 77, § 2º).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
