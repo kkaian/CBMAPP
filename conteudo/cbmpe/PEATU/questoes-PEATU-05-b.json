@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEATU-05-0013",
+  "topico": "PEATU-05",
+  "enunciado": "A sigla Mercosul significa Mercado Comum do",
+  "alternativas": {
+   "A": "Caribe.",
+   "B": "Atlântico.",
+   "C": "Pacífico.",
+   "D": "Sudeste.",
+   "E": "Sul."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Bloco criado em 1991.\n\n- **A:** Lembra a **Caricom**.\n- **B:** **Não** é o nome.\n- **C:** Lembra a **Aliança** do Pacífico.\n- **D:** É de **países**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0014",
+  "topico": "PEATU-05",
+  "enunciado": "O país vizinho cuja crise levou milhões de pessoas a migrar, muitas para Roraima, é",
+  "alternativas": {
+   "A": "o Chile.",
+   "B": "a Venezuela.",
+   "C": "o Paraguai.",
+   "D": "o Uruguai.",
+   "E": "o Suriname."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Quase 8 milhões saíram.\n\n- **A:** **Não** faz fronteira com o Brasil.\n- **C:** **Não** teve esse fluxo.\n- **D:** **Não** teve esse fluxo.\n- **E:** **Não** teve esse fluxo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0015",
+  "topico": "PEATU-05",
+  "enunciado": "O maior parceiro comercial do Brasil é",
+  "alternativas": {
+   "A": "a China.",
+   "B": "Portugal.",
+   "C": "a Argentina.",
+   "D": "o Japão.",
+   "E": "os Estados Unidos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Compra soja, minério e petróleo.\n\n- **B:** Fica **atrás**.\n- **C:** É a maior parceira na América do **Sul**.\n- **D:** Fica **atrás**.\n- **E:** São o **segundo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0016",
+  "topico": "PEATU-05",
+  "enunciado": "O presidente da Argentina eleito em 2023, conhecido pela defesa de cortes no Estado, é",
+  "alternativas": {
+   "A": "Javier Milei.",
+   "B": "José Antonio Kast.",
+   "C": "Nicolás Maduro.",
+   "D": "Rodrigo Paz.",
+   "E": "Nayib Bukele."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Assumiu em dezembro de 2023.\n\n- **B:** É do **Chile**.\n- **C:** Governou a **Venezuela**.\n- **D:** É da **Bolívia**.\n- **E:** É de **El Salvador**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0017",
+  "topico": "PEATU-05",
+  "enunciado": "A primeira mulher a governar o México é",
+  "alternativas": {
+   "A": "Michelle Bachelet.",
+   "B": "María Corina Machado.",
+   "C": "Claudia Sheinbaum.",
+   "D": "Cristina Kirchner.",
+   "E": "Delcy Rodríguez."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Assumiu em 2024.\n\n- **A:** Governou o **Chile**.\n- **B:** É opositora **venezuelana**.\n- **D:** Governou a **Argentina**.\n- **E:** É da **Venezuela**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0018",
+  "topico": "PEATU-05",
+  "enunciado": "O idioma falado pela maior parte dos países da América do Sul é o",
+  "alternativas": {
+   "A": "português.",
+   "B": "inglês.",
+   "C": "francês.",
+   "D": "espanhol.",
+   "E": "holandês."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O português é do Brasil.\n\n- **A:** É do **Brasil**.\n- **B:** É da **Guiana**.\n- **C:** É da Guiana **Francesa**.\n- **E:** É do **Suriname**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0019",
+  "topico": "PEATU-05",
+  "enunciado": "A **cláusula democrática** do Mercosul está no Protocolo de",
+  "alternativas": {
+   "A": "Assunção.",
+   "B": "Ouro Preto.",
+   "C": "Montreal.",
+   "D": "Kyoto.",
+   "E": "Ushuaia."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Assinado em 1998.\n\n- **A:** **Criou** o bloco, em 1991.\n- **B:** Deu **personalidade** jurídica, em 1994.\n- **C:** Trata do **ozônio**.\n- **D:** Trata do **clima**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0020",
+  "topico": "PEATU-05",
+  "enunciado": "A personalidade jurídica internacional do Mercosul, que lhe permite negociar acordos como bloco, veio com o",
+  "alternativas": {
+   "A": "Tratado de Tordesilhas.",
+   "B": "Protocolo de Ouro Preto.",
+   "C": "Tratado de Assunção.",
+   "D": "Protocolo de Ushuaia.",
+   "E": "Acordo de Paris, assinado pelos países do bloco."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** De 1994.\n\n- **A:** É de **1494**.\n- **C:** **Criou** o bloco.\n- **D:** Trata da **democracia**.\n- **E:** Trata do **clima**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0021",
+  "topico": "PEATU-05",
+  "enunciado": "É país **associado**, e não membro pleno, do Mercosul",
+  "alternativas": {
+   "A": "o Chile.",
+   "B": "a Argentina.",
+   "C": "a Bolívia.",
+   "D": "o Paraguai.",
+   "E": "o Uruguai."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Participa de acordos do bloco.\n\n- **B:** É **plena**.\n- **C:** É plena desde **2024**.\n- **D:** É **pleno**.\n- **E:** É **pleno**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0022",
+  "topico": "PEATU-05",
+  "enunciado": "A presidência do Mercosul é",
+  "alternativas": {
+   "A": "vitalícia do país com o maior produto interno bruto.",
+   "B": "escolhida por voto popular.",
+   "C": "da União Europeia.",
+   "D": "fixa do Brasil.",
+   "E": "rotativa, por seis meses."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Passa de um país a outro.\n\n- **A:** É **rotativa**.\n- **B:** É **rotativa**.\n- **C:** É de **outro** bloco.\n- **D:** É **rotativa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0023",
+  "topico": "PEATU-05",
+  "enunciado": "\"No acordo com a União Europeia, a expectativa é de que o Mercosul amplie a venda de ___, e os europeus, a de ___.\" Completam o trecho, respectivamente,",
+  "alternativas": {
+   "A": "produtos industrializados – produtos agrícolas.",
+   "B": "produtos agrícolas – produtos industrializados.",
+   "C": "aviões de guerra – minério de ferro bruto.",
+   "D": "automóveis – soja.",
+   "E": "petróleo – café."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Perfil das duas economias.\n\n- **A:** Está **invertido**.\n- **C:** **Não** é o perfil.\n- **D:** Está **invertido**.\n- **E:** A Europa **não** exporta café em grão próprio.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0024",
+  "topico": "PEATU-05",
+  "enunciado": "A maior resistência ao acordo entre o Mercosul e a União Europeia veio",
+  "alternativas": {
+   "A": "de fabricantes de carros alemães.",
+   "B": "dos exportadores brasileiros de carne e de soja.",
+   "C": "do governo da Bolívia, que assinou o acordo.",
+   "D": "de agricultores europeus, sobretudo franceses.",
+   "E": "de pescadores japoneses."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Temem a concorrência.\n\n- **A:** Tendem a **ganhar**.\n- **B:** Tendem a **ganhar**.\n- **C:** **Não** faz parte.\n- **E:** **Não** participam.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0025",
+  "topico": "PEATU-05",
+  "enunciado": "O **Brics** é formado originalmente por Brasil, Rússia, Índia, China e",
+  "alternativas": {
+   "A": "Argentina.",
+   "B": "Austrália.",
+   "C": "África do Sul.",
+   "D": "Suécia.",
+   "E": "Coreia do Sul."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ampliado desde 2024.\n\n- **A:** **Desistiu** de entrar.\n- **B:** **Não** faz parte.\n- **D:** **Não** faz parte.\n- **E:** O \"S\" é de **South Africa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0026",
+  "topico": "PEATU-05",
+  "enunciado": "A **Celac** se diferencia da OEA porque",
+  "alternativas": {
+   "A": "inclui países da Europa.",
+   "B": "tem sede em Washington e é presidida pelos Estados Unidos.",
+   "C": "é bloco com moeda única.",
+   "D": "reúne só países do Mercosul.",
+   "E": "não inclui Estados Unidos e Canadá."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Reúne América Latina e Caribe.\n\n- **A:** **Não** inclui.\n- **B:** É a **OEA**.\n- **C:** **Não** é.\n- **D:** É mais **ampla**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0027",
+  "topico": "PEATU-05",
+  "enunciado": "A **Operação Acolhida** é",
+  "alternativas": {
+   "A": "a resposta brasileira à chegada de venezuelanos.",
+   "B": "a campanha de vacinação do SUS.",
+   "C": "um programa de reforma agrária.",
+   "D": "a ação militar em Caracas.",
+   "E": "a missão de paz da ONU no Haiti comandada pelo Brasil."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Recepção, abrigo e interiorização.\n\n- **B:** **Não** é o tema.\n- **C:** **Não** é o tema.\n- **D:** Foi dos **Estados Unidos**.\n- **E:** Foi a **Minustah**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0028",
+  "topico": "PEATU-05",
+  "enunciado": "O governo de Nayib Bukele, em El Salvador, é citado no debate sobre segurança porque",
+  "alternativas": {
+   "A": "acabou com as prisões.",
+   "B": "elevou a taxa de homicídios à maior do mundo em seu mandato.",
+   "C": "entregou a segurança à ONU.",
+   "D": "reduziu a violência, com denúncias de violação de direitos.",
+   "E": "legalizou as gangues."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Prisões em massa sob regime de exceção.\n\n- **A:** **Ampliou**.\n- **B:** Ela **caiu**.\n- **C:** **Não** entregou.\n- **E:** Ele as **combate**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0029",
+  "topico": "PEATU-05",
+  "enunciado": "O **Haiti** vive grave crise de segurança, marcada",
+  "alternativas": {
+   "A": "pela guerra com o Brasil.",
+   "B": "pela disputa do lítio.",
+   "C": "pelo controle de áreas da capital por gangues.",
+   "D": "pelo excesso de tropas russas.",
+   "E": "pela invasão da Venezuela ao seu território em 2025."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Porto Príncipe.\n\n- **A:** **Não** há.\n- **B:** É no **Cone Sul**.\n- **D:** **Não** é o caso.\n- **E:** **Não** ocorreu.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0030",
+  "topico": "PEATU-05",
+  "enunciado": "Relacione os países aos governantes que assumiram entre 2023 e 2026 e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Chile\n\n2. Bolívia\n\n3. Argentina\n\n( ) Rodrigo Paz.\n\n( ) Javier Milei.\n\n( ) José Antonio Kast.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "3 – 2 – 1.",
+   "C": "2 – 3 – 1.",
+   "D": "2 – 1 – 3.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A eleição de Rodrigo Paz encerrou quase vinte anos de governos do **MAS** na Bolívia.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0031",
+  "topico": "PEATU-05",
+  "enunciado": "A **EFTA**, com a qual o Mercosul também negociou, reúne",
+  "alternativas": {
+   "A": "China, Japão e Coreia do Sul.",
+   "B": "Suíça, Noruega, Islândia e Liechtenstein.",
+   "C": "França, Alemanha e Itália.",
+   "D": "Estados Unidos, México e Canadá.",
+   "E": "Chile, Peru e Colômbia, na costa do Pacífico."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Países europeus fora da União Europeia.\n\n- **A:** São da **Ásia**.\n- **C:** São da União **Europeia**.\n- **D:** São do **USMCA**.\n- **E:** São da **Aliança** do Pacífico.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0032",
+  "topico": "PEATU-05",
+  "enunciado": "O Brasil criticou a ação militar dos Estados Unidos na Venezuela, em janeiro de 2026, mesmo sem reconhecer como limpa a eleição de Maduro. A posição se baseia",
+  "alternativas": {
+   "A": "na cláusula democrática, que proíbe criticar vizinhos.",
+   "B": "no interesse de anexar o Estado de Roraima à Venezuela.",
+   "C": "em tratado de defesa com a Rússia.",
+   "D": "na soberania e na não-intervenção.",
+   "E": "no apoio militar ao governo venezuelano."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Art. 4º da Constituição.\n\n- **A:** **Não** proíbe.\n- **B:** **Não** faz sentido.\n- **C:** **Não** existe.\n- **E:** **Não** houve.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0033",
+  "topico": "PEATU-05",
+  "enunciado": "Um país vende minério bruto e compra máquinas caras. Quando o preço do minério cai no mundo, sua economia sofre. Uma forma de reduzir essa dependência é",
+  "alternativas": {
+   "A": "vender só para um comprador.",
+   "B": "proibir qualquer tipo de importação de máquinas e remédios.",
+   "C": "diversificar a economia e agregar valor aos produtos.",
+   "D": "parar de investir em educação.",
+   "E": "exportar ainda mais minério, sem processar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Indústria e tecnologia.\n\n- **A:** **Aumenta** a dependência.\n- **B:** **Prejudica** a produção.\n- **D:** **Piora**.\n- **E:** **Mantém** a dependência.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0034",
+  "topico": "PEATU-05",
+  "enunciado": "A união aduaneira vai além da zona de livre-comércio. A diferença essencial é a adoção de",
+  "alternativas": {
+   "A": "parlamento eleito.",
+   "B": "livre circulação de trabalhadores e capitais entre os países.",
+   "C": "moeda única.",
+   "D": "exército comum.",
+   "E": "tarifa externa comum."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mesma taxa para produtos de fora do bloco.\n\n- **A:** **Não** é o critério.\n- **B:** É do mercado **comum**.\n- **C:** É da união **monetária**.\n- **D:** **Não** é o critério.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0035",
+  "topico": "PEATU-05",
+  "enunciado": "Por que se diz que o Mercosul é uma união aduaneira **imperfeita**?",
+  "alternativas": {
+   "A": "Porque a Venezuela ainda não foi suspensa.",
+   "B": "Porque há exceções na tarifa comum e barreiras internas.",
+   "C": "Porque os países usam a mesma moeda.",
+   "D": "Porque não tem nenhuma tarifa comum.",
+   "E": "Porque os produtos circulam sem qualquer restrição dentro do bloco."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O nome \"mercado comum\" ainda é objetivo.\n\n- **A:** Ela **está** suspensa.\n- **C:** **Não** usam.\n- **D:** **Tem**, com exceções.\n- **E:** Ainda há **barreiras**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0036",
+  "topico": "PEATU-05",
+  "enunciado": "\"O acordo comercial já é aplicado, mas pode deixar de valer se for rejeitado pelo Parlamento Europeu.\" O trecho se refere a uma aplicação",
+  "alternativas": {
+   "A": "provisória.",
+   "B": "retroativa.",
+   "C": "definitiva.",
+   "D": "secreta.",
+   "E": "obrigatória para todos os países do mundo que integram a OMC."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Situação do acordo Mercosul–União Europeia em 2026.\n\n- **B:** **Não** é o sentido.\n- **C:** Depende da **aprovação**.\n- **D:** É **pública**.\n- **E:** Só para as **partes**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0037",
+  "topico": "PEATU-05",
+  "enunciado": "Os resultados eleitorais na América do Sul em 2025 e 2026 mostraram avanço da direita e da centro-direita. Uma explicação frequente entre analistas é",
+  "alternativas": {
+   "A": "a ausência de eleições nesses países.",
+   "B": "a insatisfação com segurança, economia e governos em exercício.",
+   "C": "a proibição de partidos de esquerda.",
+   "D": "o fim da desigualdade social em toda a região depois de 2025.",
+   "E": "a ordem do Mercosul para trocar governos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Voto de mudança.\n\n- **A:** **Houve** eleições.\n- **C:** **Não** houve.\n- **D:** Ela **permanece**.\n- **E:** **Não** existe.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0038",
+  "topico": "PEATU-05",
+  "enunciado": "O triângulo do lítio é estratégico para a transição energética. O desafio dos países que o possuem é",
+  "alternativas": {
+   "A": "encontrar uso para o lítio.",
+   "B": "vender o lítio como combustível fóssil.",
+   "C": "substituir o lítio por petróleo nas baterias dos carros elétricos.",
+   "D": "explorar o mineral com ganho social e cuidado ambiental.",
+   "E": "transportar o lítio pelo Estreito de Ormuz."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Uso de água e participação das comunidades.\n\n- **A:** Já há **muita** demanda.\n- **B:** É usado em **baterias**.\n- **C:** **Não** é possível.\n- **E:** **Não** é a rota.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0039",
+  "topico": "PEATU-05",
+  "enunciado": "Colômbia, Brasil, Chile e México fazem parte da América Latina. Um elemento histórico comum que ajuda a explicar a desigualdade atual é",
+  "alternativas": {
+   "A": "a industrialização anterior à europeia.",
+   "B": "a ausência de povos indígenas.",
+   "C": "a colonização baseada em grandes propriedades e trabalho forçado.",
+   "D": "a independência conquistada apenas no século XXI.",
+   "E": "a colonização de povoamento, com pequenas propriedades familiares voltadas ao mercado interno."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Herança de concentração de renda.\n\n- **A:** Foi **tardia**.\n- **B:** **Havia** muitos.\n- **D:** É do século **XIX**, em geral.\n- **E:** Lembra o norte dos **Estados Unidos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-05-0040",
+  "topico": "PEATU-05",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O brasileiro pode viajar aos países do Mercosul com documento de identidade.\n\nII. O Brics tem tarifa externa comum e livre circulação de pessoas.\n\nIII. A Venezuela está suspensa do Mercosul.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O Brics é grupo de **cooperação** política e econômica, e não bloco comercial.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

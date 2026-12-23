@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEATU-03-0013",
+  "topico": "PEATU-03",
+  "enunciado": "O aquecimento global é agravado, principalmente, pela",
+  "alternativas": {
+   "A": "plantação de árvores em áreas degradadas.",
+   "B": "rotação da Terra.",
+   "C": "reciclagem do lixo.",
+   "D": "energia solar.",
+   "E": "queima de combustíveis fósseis."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Petróleo, carvão e gás.\n\n- **A:** **Absorve** carbono.\n- **B:** **Não** é a causa.\n- **C:** **Reduz** impactos.\n- **D:** É **limpa**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0014",
+  "topico": "PEATU-03",
+  "enunciado": "A maior floresta tropical do mundo é a",
+  "alternativas": {
+   "A": "Mata Atlântica.",
+   "B": "Amazônia.",
+   "C": "floresta de coníferas do Canadá.",
+   "D": "Caatinga.",
+   "E": "Mata dos Cocais."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Regula chuvas do continente.\n\n- **A:** É a mais **devastada** do País.\n- **C:** **Não** é tropical.\n- **D:** É **semiárida**.\n- **E:** É área de **transição**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0015",
+  "topico": "PEATU-03",
+  "enunciado": "Separar o lixo, evitar desperdício e recusar sacolas são atitudes de",
+  "alternativas": {
+   "A": "consciência ambiental.",
+   "B": "greenwashing.",
+   "C": "desertificação.",
+   "D": "consumismo.",
+   "E": "protecionismo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Consumo responsável.\n\n- **B:** É propaganda **enganosa**.\n- **C:** É degradação do **solo**.\n- **D:** É o **oposto**.\n- **E:** Trata de **comércio**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0016",
+  "topico": "PEATU-03",
+  "enunciado": "O gás de efeito estufa ligado à criação de gado e aos lixões é",
+  "alternativas": {
+   "A": "o hélio.",
+   "B": "o cloro da água tratada.",
+   "C": "o oxigênio.",
+   "D": "o nitrogênio.",
+   "E": "o metano."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** CH₄.\n\n- **A:** **Não** é de efeito estufa.\n- **B:** **Não** é o gás citado.\n- **C:** **Não** é de efeito estufa.\n- **D:** **Não** é de efeito estufa.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0017",
+  "topico": "PEATU-03",
+  "enunciado": "A camada de ozônio protege a Terra",
+  "alternativas": {
+   "A": "dos raios ultravioleta.",
+   "B": "da chuva ácida.",
+   "C": "dos terremotos e vulcões.",
+   "D": "dos meteoros.",
+   "E": "do efeito estufa."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Foi atacada pelos CFCs.\n\n- **B:** Tem **outra** causa.\n- **C:** **Não** há relação.\n- **D:** **Não** é a função.\n- **E:** São fenômenos **diferentes**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0018",
+  "topico": "PEATU-03",
+  "enunciado": "A reunião anual dos países sobre o clima é chamada de",
+  "alternativas": {
+   "A": "OMC.",
+   "B": "IPCC.",
+   "C": "COP.",
+   "D": "BNCC.",
+   "E": "PIB."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Conferência das Partes.\n\n- **A:** Trata do **comércio**.\n- **B:** É o painel de **cientistas**.\n- **D:** É da **educação**.\n- **E:** Mede a **produção**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0019",
+  "topico": "PEATU-03",
+  "enunciado": "Os cinco erres do consumo consciente começam por",
+  "alternativas": {
+   "A": "reciclar e reutilizar.",
+   "B": "reclamar e registrar.",
+   "C": "revender e reformar.",
+   "D": "repensar e recusar.",
+   "E": "reduzir e reciclar, únicos que evitam o lixo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Reciclar vem por último.\n\n- **A:** Vêm **depois**.\n- **B:** **Não** são os termos.\n- **C:** **Não** são os termos.\n- **E:** Há **outros** antes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0020",
+  "topico": "PEATU-03",
+  "enunciado": "A **NDC**, no Acordo de Paris, é",
+  "alternativas": {
+   "A": "um tribunal ambiental.",
+   "B": "a meta climática que cada país apresenta.",
+   "C": "um imposto mundial sobre o carbono.",
+   "D": "uma lista de animais em risco de extinção.",
+   "E": "o fundo criado na COP30."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Contribuição Nacionalmente Determinada.\n\n- **A:** **Não** é tribunal.\n- **C:** **Não** é tributo.\n- **D:** **Não** é o sentido.\n- **E:** É o **TFFF**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0021",
+  "topico": "PEATU-03",
+  "enunciado": "O **IPCC** tem a função de",
+  "alternativas": {
+   "A": "multar países poluidores.",
+   "B": "votar as metas obrigatórias de cada país na COP.",
+   "C": "reunir e avaliar a pesquisa científica sobre o clima.",
+   "D": "organizar a Copa do Mundo sustentável.",
+   "E": "financiar usinas a carvão."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Não negocia acordos.\n\n- **A:** **Não** pune.\n- **B:** Quem negocia são os **países**.\n- **D:** **Não** é a função.\n- **E:** **Não** é a função.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0022",
+  "topico": "PEATU-03",
+  "enunciado": "\"O solo permanentemente congelado do Ártico começa a derreter e libera gases e microrganismos antigos.\" O trecho trata do",
+  "alternativas": {
+   "A": "permafrost.",
+   "B": "El Niño.",
+   "C": "massapê.",
+   "D": "arrecife de corais.",
+   "E": "pré-sal."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Libera metano e CO₂.\n\n- **B:** É aquecimento do **Pacífico**.\n- **C:** É solo da Zona da **Mata**.\n- **D:** É ambiente **marinho**.\n- **E:** É **petróleo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0023",
+  "topico": "PEATU-03",
+  "enunciado": "A cidade do **Recife** é considerada muito vulnerável às mudanças climáticas porque",
+  "alternativas": {
+   "A": "não tem encostas nem rios em sua área urbana.",
+   "B": "fica a mais de mil metros de altitude.",
+   "C": "está no Semiárido.",
+   "D": "tem inverno com neve.",
+   "E": "é baixa, costeira e cortada por rios."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Risco com o aumento do nível do mar e das chuvas.\n\n- **A:** **Tem** os dois.\n- **B:** Está ao nível do **mar**.\n- **C:** É **litoral** úmido.\n- **D:** **Não** tem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0024",
+  "topico": "PEATU-03",
+  "enunciado": "Um exemplo de **adaptação** às mudanças climáticas é",
+  "alternativas": {
+   "A": "diminuir o uso de carros a gasolina.",
+   "B": "reduzir o desmatamento.",
+   "C": "capturar o metano dos aterros sanitários.",
+   "D": "instalar sirenes e alertas em áreas de risco.",
+   "E": "trocar carvão por energia eólica."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Lida com o efeito.\n\n- **A:** É **mitigação**.\n- **B:** É **mitigação**.\n- **C:** É **mitigação**.\n- **E:** É **mitigação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0025",
+  "topico": "PEATU-03",
+  "enunciado": "O **Protocolo de Montreal** (1987) é considerado um sucesso porque",
+  "alternativas": {
+   "A": "acabou com o desmatamento.",
+   "B": "reduziu os gases que destroem o ozônio.",
+   "C": "proibiu o uso de petróleo em todos os países.",
+   "D": "criou os 17 ODS.",
+   "E": "definiu metas de CO₂ para todos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A camada vem se recuperando.\n\n- **A:** **Não** é o tema.\n- **C:** **Não** proibiu.\n- **D:** São de **2015**.\n- **E:** É o Acordo de **Paris**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0026",
+  "topico": "PEATU-03",
+  "enunciado": "O mercado de carbono, regulado no Brasil pela Lei 15.042/2024, funciona assim: quem emite acima do limite",
+  "alternativas": {
+   "A": "vende créditos a quem emitiu menos.",
+   "B": "compra créditos de quem emitiu menos.",
+   "C": "deve plantar soja em áreas de floresta nativa.",
+   "D": "é preso em todos os casos.",
+   "E": "recebe dinheiro do governo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Incentivo econômico à redução.\n\n- **A:** Está **invertido**.\n- **C:** **Não** é a regra.\n- **D:** **Não** é a regra.\n- **E:** Precisa **compensar**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0027",
+  "topico": "PEATU-03",
+  "enunciado": "O bioma conhecido como \"berço das águas\", pressionado pela expansão agrícola, é o",
+  "alternativas": {
+   "A": "Pampa.",
+   "B": "Manguezal.",
+   "C": "Pantanal.",
+   "D": "Mata Atlântica.",
+   "E": "Cerrado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Nascentes de grandes bacias.\n\n- **A:** São os **campos** do Sul.\n- **B:** É ecossistema **costeiro**.\n- **C:** É a **planície** alagada.\n- **D:** É a mais **devastada**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0028",
+  "topico": "PEATU-03",
+  "enunciado": "As enchentes de maio de **2024**, consideradas o maior desastre climático da região, atingiram",
+  "alternativas": {
+   "A": "o Ceará.",
+   "B": "Goiás.",
+   "C": "o Rio Grande do Norte.",
+   "D": "o Rio Grande do Sul.",
+   "E": "o Acre."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mais de dois milhões de pessoas afetadas.\n\n- **A:** **Não** é o evento.\n- **B:** **Não** é o evento.\n- **C:** **Não** é o evento.\n- **E:** **Não** é o evento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0029",
+  "topico": "PEATU-03",
+  "enunciado": "A **logística reversa** obriga, por exemplo,",
+  "alternativas": {
+   "A": "o consumidor a enterrar o lixo eletrônico.",
+   "B": "a prefeitura a comprar produtos novos.",
+   "C": "o fabricante a receber de volta pilhas e pneus usados.",
+   "D": "o catador a pagar pelo material.",
+   "E": "a escola a trocar livros por aparelhos eletrônicos novos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Lei 12.305/2010.\n\n- **A:** **Contamina**.\n- **B:** **Não** é o sentido.\n- **D:** **Não** é o sentido.\n- **E:** **Não** é o sentido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0030",
+  "topico": "PEATU-03",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O efeito estufa natural torna a Terra habitável.\n\n( ) O Protocolo de Kyoto fixou metas obrigatórias iguais para todos os países.\n\n( ) A desertificação ameaça parte do Semiárido nordestino.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Em Kyoto, as metas eram só dos países **desenvolvidos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0031",
+  "topico": "PEATU-03",
+  "enunciado": "A Agenda 2030, aprovada em 2015, reúne",
+  "alternativas": {
+   "A": "17 Objetivos de Desenvolvimento Sustentável.",
+   "B": "193 leis penais internacionais.",
+   "C": "27 princípios da Rio-92.",
+   "D": "8 Objetivos do Milênio.",
+   "E": "5 metas de comércio do Mercosul com a União Europeia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sociais, econômicos e ambientais.\n\n- **B:** **193** é o número de países.\n- **C:** São da Declaração do **Rio**.\n- **D:** Valeram de **2000 a 2015**.\n- **E:** **Não** é o tema.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0032",
+  "topico": "PEATU-03",
+  "enunciado": "A COP30 foi a primeira realizada na Amazônia. Para os organizadores, a escolha do local tinha valor simbólico porque",
+  "alternativas": {
+   "A": "a região não tem problemas ambientais.",
+   "B": "a cidade tem a maior rede hoteleira do País.",
+   "C": "o Brasil havia zerado o desmatamento naquele ano.",
+   "D": "a ONU tem sede em Belém.",
+   "E": "colocava a floresta e seus povos no centro do debate."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Indígenas tiveram participação de destaque.\n\n- **A:** **Tem**.\n- **B:** Foi um dos **problemas**.\n- **C:** Houve queda, mas **não** zerou.\n- **D:** É em **Nova York**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0033",
+  "topico": "PEATU-03",
+  "enunciado": "O texto final da COP30 foi criticado por organizações ambientais, principalmente, por",
+  "alternativas": {
+   "A": "acabar com o Acordo de Paris.",
+   "B": "obrigar os países pobres a pagar pela poluição dos ricos.",
+   "C": "não trazer plano para abandonar os combustíveis fósseis.",
+   "D": "ignorar por completo as florestas.",
+   "E": "proibir a energia solar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Principal causa do aquecimento.\n\n- **A:** Ele **continua**.\n- **B:** **Não** é o conteúdo.\n- **D:** Lançou-se o **TFFF**.\n- **E:** **Não** proibiu.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0034",
+  "topico": "PEATU-03",
+  "enunciado": "Em janeiro de 2026, os Estados Unidos deixaram, pela segunda vez, o Acordo de Paris. A preocupação de outros países se explica porque eles são",
+  "alternativas": {
+   "A": "um dos maiores emissores de gases do planeta.",
+   "B": "a sede do IPCC.",
+   "C": "o país com menor emissão por habitante.",
+   "D": "o único país a ter metas.",
+   "E": "os donos da maior floresta tropical do mundo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Atrás apenas da China nas emissões anuais.\n\n- **B:** É na **Suíça**.\n- **C:** Está entre as **maiores**.\n- **D:** **Todos** têm.\n- **E:** É a **Amazônia**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0035",
+  "topico": "PEATU-03",
+  "enunciado": "Uma prefeitura asfalta margens de rio e canaliza o leito. Com chuvas mais fortes, as enchentes pioram. A explicação é que",
+  "alternativas": {
+   "A": "o asfalto absorve a água.",
+   "B": "o solo impermeável aumenta o volume e a velocidade da água.",
+   "C": "o clima muda só naquela rua.",
+   "D": "a vegetação retirada das margens aumentava as enchentes.",
+   "E": "o rio canalizado deixa de receber chuva."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Faltam áreas de infiltração.\n\n- **A:** Ele **impede** a infiltração.\n- **C:** **Não** é a causa.\n- **D:** Ela as **reduzia**.\n- **E:** **Recebe** mais depressa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0036",
+  "topico": "PEATU-03",
+  "enunciado": "\"Países insulares do Pacífico, que quase não emitem gases, podem desaparecer com a elevação do mar.\" O trecho exemplifica",
+  "alternativas": {
+   "A": "a justiça tributária.",
+   "B": "o negacionismo.",
+   "C": "o crescimento sustentável.",
+   "D": "a injustiça climática.",
+   "E": "a eficiência do mercado de carbono nesses países."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Quem menos causou sofre mais.\n\n- **A:** Trata de **impostos**.\n- **B:** É **negar** a ciência.\n- **C:** É **outro** conceito.\n- **E:** **Não** é o tema.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0037",
+  "topico": "PEATU-03",
+  "enunciado": "O fundo **TFFF** difere do modelo comum de compensação ambiental porque paga",
+  "alternativas": {
+   "A": "só por reflorestamento de áreas já destruídas no passado.",
+   "B": "por animais exportados.",
+   "C": "por floresta mantida em pé, e não por dano reparado.",
+   "D": "por árvores cortadas.",
+   "E": "por carbono emitido por indústrias."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Valoriza a conservação.\n\n- **A:** Paga a **conservação**.\n- **B:** **Não** é o tema.\n- **D:** É o **oposto**.\n- **E:** É o **oposto**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0038",
+  "topico": "PEATU-03",
+  "enunciado": "Uma onda de calor atinge mais os moradores de bairros sem árvores e com casas de telha fina. Isso mostra que os efeitos do clima",
+  "alternativas": {
+   "A": "só ocorrem em áreas rurais.",
+   "B": "dependem também da desigualdade social.",
+   "C": "são resolvidos apenas com a compra de aparelhos de ar-condicionado.",
+   "D": "não têm relação com a cidade.",
+   "E": "são iguais para todos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Vulnerabilidade.\n\n- **A:** O caso é **urbano**.\n- **C:** Exigem **planejamento**.\n- **D:** **Têm**.\n- **E:** O texto mostra **diferença**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0039",
+  "topico": "PEATU-03",
+  "enunciado": "Coloque em ordem: 1) Acordo de Paris; 2) Conferência de Estocolmo; 3) Protocolo de Kyoto; 4) Rio-92. A sequência é",
+  "alternativas": {
+   "A": "4, 2, 3, 1.",
+   "B": "3, 4, 2, 1.",
+   "C": "2, 3, 4, 1.",
+   "D": "2, 4, 1, 3.",
+   "E": "2, 4, 3, 1."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 1972, 1992, 1997 e 2015.\n\n- **A:** **Estocolmo** vem primeiro.\n- **B:** **Estocolmo** vem primeiro.\n- **C:** A **Rio-92** vem antes de Kyoto.\n- **D:** **Kyoto** vem antes de Paris.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-03-0040",
+  "topico": "PEATU-03",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O El Niño é um fenômeno natural de aquecimento do Pacífico equatorial.\n\nII. A Mata Atlântica é o bioma brasileiro mais preservado.\n\nIII. O aumento de CO₂ torna os oceanos mais ácidos.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A Mata Atlântica é o bioma mais **devastado** do País.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

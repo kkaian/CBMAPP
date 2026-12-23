@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEATU-08-0013",
+  "topico": "PEATU-08",
+  "enunciado": "O telefone para orientação e denúncia de violência contra a mulher é",
+  "alternativas": {
+   "A": "180",
+   "B": "193",
+   "C": "192",
+   "D": "199",
+   "E": "188"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Central de Atendimento à Mulher.\n\n- **B:** É dos **Bombeiros**.\n- **C:** É do **Samu**.\n- **D:** É da **Defesa Civil**.\n- **E:** É do **CVV**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0014",
+  "topico": "PEATU-08",
+  "enunciado": "Matar uma mulher por razões da condição do sexo feminino é",
+  "alternativas": {
+   "A": "infanticídio.",
+   "B": "feminicídio.",
+   "C": "lesão corporal.",
+   "D": "injúria.",
+   "E": "latrocínio."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Crime autônomo desde 2024.\n\n- **A:** É da mãe contra o **recém-nascido**.\n- **C:** **Não** há morte.\n- **D:** É crime contra a **honra**.\n- **E:** É roubo com **morte**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0015",
+  "topico": "PEATU-08",
+  "enunciado": "Maria da Penha, que deu nome à lei, ficou",
+  "alternativas": {
+   "A": "viúva de um policial.",
+   "B": "cega em um acidente de trânsito.",
+   "C": "conhecida como deputada federal e autora da própria lei.",
+   "D": "presa injustamente.",
+   "E": "paraplégica após ser atacada pelo marido."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Em 1983, no Ceará.\n\n- **A:** **Não** é a história.\n- **B:** Foi **tentativa** de homicídio.\n- **C:** É **farmacêutica**.\n- **D:** **Não** é a história.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0016",
+  "topico": "PEATU-08",
+  "enunciado": "Roubo seguido de morte é chamado de",
+  "alternativas": {
+   "A": "feminicídio.",
+   "B": "furto.",
+   "C": "homicídio culposo.",
+   "D": "estelionato.",
+   "E": "latrocínio."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Crime contra o patrimônio com resultado morte.\n\n- **A:** Envolve a condição de **mulher**.\n- **B:** É **sem** violência.\n- **C:** É **sem** intenção.\n- **D:** É **fraude**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0017",
+  "topico": "PEATU-08",
+  "enunciado": "Perseguir alguém repetidamente, pela internet ou pessoalmente, é crime conhecido como",
+  "alternativas": {
+   "A": "*spam*.",
+   "B": "*streaming*.",
+   "C": "*bullying*.",
+   "D": "*stalking*.",
+   "E": "*phishing*."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Lei 14.132/2021.\n\n- **A:** É mensagem **indesejada**.\n- **B:** É **transmissão** de conteúdo.\n- **C:** É intimidação **sistemática**, típica do ambiente escolar.\n- **E:** É **golpe** para roubar dados.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0018",
+  "topico": "PEATU-08",
+  "enunciado": "A maior parte dos feminicídios no Brasil é cometida por",
+  "alternativas": {
+   "A": "assaltantes durante roubos a residências.",
+   "B": "turistas.",
+   "C": "parceiro ou ex-parceiro.",
+   "D": "desconhecidos.",
+   "E": "policiais em serviço."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cerca de oito em cada dez casos.\n\n- **A:** Seria **latrocínio**.\n- **B:** É a **minoria**.\n- **D:** É a **minoria**.\n- **E:** **Não** é o padrão.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0019",
+  "topico": "PEATU-08",
+  "enunciado": "Em um assalto, uma mulher é morta por criminosos que queriam seu carro, sem qualquer razão ligada ao gênero. O crime é, em regra,",
+  "alternativas": {
+   "A": "feminicídio, por ser mulher a vítima.",
+   "B": "latrocínio.",
+   "C": "violência vicária.",
+   "D": "violência doméstica e familiar prevista na Lei Maria da Penha.",
+   "E": "importunação sexual."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O fim era patrimonial.\n\n- **A:** Exige razão de **gênero**.\n- **C:** Atinge mulher por meio de **outro**.\n- **D:** **Não** há esse vínculo.\n- **E:** **Não** é o caso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0020",
+  "topico": "PEATU-08",
+  "enunciado": "A pena do feminicídio, desde a Lei 14.994/2024, é de",
+  "alternativas": {
+   "A": "20 a 40 anos.",
+   "B": "12 a 30 anos.",
+   "C": "1 a 3 anos.",
+   "D": "2 a 5 anos.",
+   "E": "6 a 20 anos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Crime autônomo, art. 121-A.\n\n- **B:** Era a do homicídio **qualificado**.\n- **C:** É a do homicídio **culposo**.\n- **D:** É a do **descumprimento** de medida protetiva.\n- **E:** É a do homicídio **simples**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0021",
+  "topico": "PEATU-08",
+  "enunciado": "A pena do feminicídio aumenta quando o crime é cometido",
+  "alternativas": {
+   "A": "em cidade pequena.",
+   "B": "na presença de filhos da vítima.",
+   "C": "por pessoa sem emprego.",
+   "D": "à noite, em qualquer caso.",
+   "E": "contra mulher com ensino superior completo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Também contra gestante ou com descumprimento de medida protetiva.\n\n- **A:** **Não** é a causa prevista.\n- **C:** **Não** é a causa prevista.\n- **D:** **Não** é a causa prevista.\n- **E:** **Não** é a causa prevista.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0022",
+  "topico": "PEATU-08",
+  "enunciado": "O ciclo da violência doméstica tem, em ordem, as fases de",
+  "alternativas": {
+   "A": "agressão, denúncia e prisão.",
+   "B": "agressão, tensão e reconciliação.",
+   "C": "namoro, casamento e divórcio.",
+   "D": "tensão, agressão e arrependimento.",
+   "E": "arrependimento, tensão e separação."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A \"lua de mel\" dificulta o rompimento.\n\n- **A:** **Não** é o ciclo descrito.\n- **B:** A **tensão** vem antes.\n- **C:** **Não** é o ciclo.\n- **E:** A ordem é **outra**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0023",
+  "topico": "PEATU-08",
+  "enunciado": "Um passageiro se esfrega de propósito em uma mulher dentro do ônibus, sem consentimento. O crime é",
+  "alternativas": {
+   "A": "importunação sexual.",
+   "B": "perturbação do sossego, por ocorrer em transporte coletivo.",
+   "C": "violência patrimonial.",
+   "D": "feminicídio.",
+   "E": "calúnia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Lei 13.718/2018.\n\n- **B:** É crime **sexual**.\n- **C:** Atinge **bens**.\n- **D:** **Não** há morte.\n- **E:** É crime contra a **honra**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0024",
+  "topico": "PEATU-08",
+  "enunciado": "A lei conhecida como **Carolina Dieckmann** (12.737/2012) trata da",
+  "alternativas": {
+   "A": "violência em estádios.",
+   "B": "meia-entrada.",
+   "C": "guarda compartilhada.",
+   "D": "venda de bebidas alcoólicas a adolescentes em festas.",
+   "E": "invasão de celulares e computadores."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Crimes digitais.\n\n- **A:** **Não** é o tema.\n- **B:** **Não** é o tema.\n- **C:** **Não** é o tema.\n- **D:** Está no **ECA**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0025",
+  "topico": "PEATU-08",
+  "enunciado": "\"O Anuário de 2026 mostra que o País teve 19,1 mortes violentas por 100 mil habitantes em 2025, a menor taxa desde 2012.\" A taxa serve para",
+  "alternativas": {
+   "A": "medir a riqueza do País.",
+   "B": "indicar o número de policiais.",
+   "C": "comparar lugares com populações diferentes.",
+   "D": "contar o total de presos.",
+   "E": "mostrar quantas cidades não tiveram crimes no ano."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Melhor que o número absoluto.\n\n- **A:** É o **PIB**.\n- **B:** **Não** mede isso.\n- **D:** **Não** mede isso.\n- **E:** **Não** mede isso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0026",
+  "topico": "PEATU-08",
+  "enunciado": "O programa **Pacto pela Vida**, lançado em Pernambuco em 2007, ficou conhecido por",
+  "alternativas": {
+   "A": "extinguir a polícia civil.",
+   "B": "combater a dengue.",
+   "C": "distribuir armas à população.",
+   "D": "substituir a escola pública por ensino militar em todo o Estado.",
+   "E": "metas e integração das polícias na redução de homicídios."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Referência nacional na época.\n\n- **A:** **Não** extinguiu.\n- **B:** **Não** é o tema.\n- **C:** **Não** era.\n- **D:** **Não** é o tema.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0027",
+  "topico": "PEATU-08",
+  "enunciado": "O **Susp**, criado em 2018, é o sistema que",
+  "alternativas": {
+   "A": "integra os órgãos de segurança pública.",
+   "B": "cuida da assistência social.",
+   "C": "seleciona alunos.",
+   "D": "controla o trânsito das rodovias estaduais e municipais.",
+   "E": "organiza a saúde."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sistema Único de Segurança Pública.\n\n- **B:** É o **Suas**.\n- **C:** É o **Sisu**.\n- **D:** **Não** é a função.\n- **E:** É o **SUS**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0028",
+  "topico": "PEATU-08",
+  "enunciado": "A **Lei Antifacção** (15.358/2026) tem como objetivo",
+  "alternativas": {
+   "A": "acabar com os presídios.",
+   "B": "legalizar as milícias.",
+   "C": "endurecer penas e atingir os bens do crime organizado.",
+   "D": "transferir aos Municípios o comando das polícias militares.",
+   "E": "reduzir a pena de líderes de facção."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Facções e milícias.\n\n- **A:** **Não** é o objetivo.\n- **B:** Ela as **combate**.\n- **D:** **Não** transfere.\n- **E:** Ela a **aumenta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0029",
+  "topico": "PEATU-08",
+  "enunciado": "Além dos feminicídios, cresceram em 2025, contra a tendência geral de queda, as mortes",
+  "alternativas": {
+   "A": "por homicídio doloso em geral.",
+   "B": "no trânsito, incluídas nas mortes violentas intencionais.",
+   "C": "por latrocínio.",
+   "D": "por intervenção policial.",
+   "E": "por raio."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Dado do Anuário Brasileiro de Segurança Pública.\n\n- **A:** **Caíram**.\n- **B:** **Não** entram nesse índice.\n- **C:** Seguiram a **queda**.\n- **E:** **Não** entram no índice.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0030",
+  "topico": "PEATU-08",
+  "enunciado": "Relacione as leis aos temas e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Lei do Minuto Seguinte\n\n2. Lei Maria da Penha\n\n3. Lei 14.994/2024\n\n( ) Feminicídio como crime autônomo.\n\n( ) Atendimento imediato à vítima de violência sexual no SUS.\n\n( ) Medidas protetivas de urgência.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O atendimento no SUS **não** depende de boletim de ocorrência.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0031",
+  "topico": "PEATU-08",
+  "enunciado": "Uma medida de **prevenção** à violência urbana é",
+  "alternativas": {
+   "A": "aumentar a pena de um crime já cometido.",
+   "B": "iluminar ruas e abrir escolas à noite e nos fins de semana.",
+   "C": "prender em flagrante.",
+   "D": "construir mais celas.",
+   "E": "fazer operação para cumprir mandados de prisão contra suspeitos de homicídio."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Atua antes do crime.\n\n- **A:** É **repressão**.\n- **C:** É **repressão**.\n- **D:** É **repressão** e execução penal.\n- **E:** É **repressão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0032",
+  "topico": "PEATU-08",
+  "enunciado": "Em 2001, a Comissão Interamericana de Direitos Humanos responsabilizou o Brasil no caso Maria da Penha. O motivo foi",
+  "alternativas": {
+   "A": "a rapidez excessiva da Justiça.",
+   "B": "a condenação de Maria da Penha.",
+   "C": "a ausência de hospitais no Ceará.",
+   "D": "a aprovação da Lei 11.340, considerada contrária à igualdade.",
+   "E": "a omissão do Estado, com demora no julgamento do agressor."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Quase vinte anos de processo.\n\n- **A:** Foi a **demora**.\n- **B:** Ela era a **vítima**.\n- **C:** **Não** foi o motivo.\n- **D:** A lei veio **depois**, em 2006.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0033",
+  "topico": "PEATU-08",
+  "enunciado": "A cidade A tem 90 homicídios e 300 mil habitantes; a cidade B tem 150 homicídios e 1 milhão. As taxas por 100 mil são, respectivamente,",
+  "alternativas": {
+   "A": "30 e 15.",
+   "B": "27 e 15.",
+   "C": "3 e 1,5.",
+   "D": "90 e 150.",
+   "E": "15 e 30."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A é proporcionalmente mais violenta.\n\n- **B:** Multiplicou **90 por 0,3**.\n- **C:** Errou **uma** casa.\n- **D:** São números **absolutos**.\n- **E:** Estão **trocadas**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0034",
+  "topico": "PEATU-08",
+  "enunciado": "Os dados de 2025 mostram queda dos homicídios e recorde de feminicídios. Uma conclusão adequada é que",
+  "alternativas": {
+   "A": "a redução geral resolve todos os tipos de violência.",
+   "B": "os números são iguais em todos os Estados.",
+   "C": "a violência contra a mulher exige políticas próprias.",
+   "D": "a Lei Maria da Penha causou o aumento.",
+   "E": "o policiamento de rua basta para impedir crimes dentro de casa."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ocorre, sobretudo, em casa e por conhecidos.\n\n- **A:** Os dados mostram **diferença**.\n- **B:** **Variam**.\n- **D:** **Não** se conclui.\n- **E:** **Não** basta.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0035",
+  "topico": "PEATU-08",
+  "enunciado": "Um texto afirma: \"62% das vítimas de feminicídio em 2025 eram negras\". O dado indica que a violência",
+  "alternativas": {
+   "A": "é causada pela própria vítima.",
+   "B": "não tem relação com a raça.",
+   "C": "diminuiu entre mulheres negras depois das leis aprovadas.",
+   "D": "também se relaciona com desigualdade racial e social.",
+   "E": "atinge só mulheres negras."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Vulnerabilidades que se somam.\n\n- **A:** É culpa do **agressor**.\n- **B:** O dado mostra **relação**.\n- **C:** O dado não mostra **isso**.\n- **E:** Atinge **todas**, em proporções diferentes.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0036",
+  "topico": "PEATU-08",
+  "enunciado": "Um vizinho ouve gritos e pedidos de socorro de uma mulher, **naquele momento**. A atitude mais adequada é",
+  "alternativas": {
+   "A": "esperar o dia seguinte e ligar para o 180.",
+   "B": "ligar para o 190.",
+   "C": "postar um vídeo na internet.",
+   "D": "entrar armado na casa para resolver a situação sozinho.",
+   "E": "não se envolver, por ser briga de casal."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Emergência em andamento exige polícia.\n\n- **A:** É para **orientação** e denúncia.\n- **C:** Expõe a **vítima** e não a socorre.\n- **D:** Aumenta o **risco**.\n- **E:** Há dever de **ajudar**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0037",
+  "topico": "PEATU-08",
+  "enunciado": "A respeito de facções criminosas, especialistas defendem ações além da prisão. A medida que ataca sua **força econômica** é",
+  "alternativas": {
+   "A": "transferir os presos sem avaliar os vínculos entre eles.",
+   "B": "permitir celulares nas celas.",
+   "C": "reduzir a vigilância das fronteiras.",
+   "D": "trocar a cor das viaturas.",
+   "E": "rastrear e bloquear dinheiro e bens."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Asfixia financeira.\n\n- **A:** Pode **espalhar** a facção.\n- **B:** **Fortalece** as facções.\n- **C:** **Facilita** o tráfico.\n- **D:** **Não** afeta.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0038",
+  "topico": "PEATU-08",
+  "enunciado": "A violência urbana é maior em bairros com pouca presença do Estado. \"Presença do Estado\", nesse contexto, significa",
+  "alternativas": {
+   "A": "serviços como escola, saúde, iluminação, lazer e segurança.",
+   "B": "apenas viaturas.",
+   "C": "apenas cobrança de impostos.",
+   "D": "a instalação de barreiras para impedir a saída dos moradores.",
+   "E": "propaganda política."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Não só polícia.\n\n- **B:** É mais **amplo**.\n- **C:** É mais **amplo**.\n- **D:** Viola **direitos**.\n- **E:** **Não** é o sentido.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0039",
+  "topico": "PEATU-08",
+  "enunciado": "Em redação sobre violência contra a mulher, a proposta de intervenção mais completa entre as opções é",
+  "alternativas": {
+   "A": "deixar que cada família resolva seus conflitos sem interferência do poder público ou da sociedade.",
+   "B": "acabar com o divórcio.",
+   "C": "só aumentar as penas.",
+   "D": "educação nas escolas, abrigos, delegacias especializadas e monitoramento de agressores.",
+   "E": "orientar as mulheres a não sair de casa."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Combina prevenção, proteção e punição.\n\n- **A:** É **omissão**.\n- **B:** **Aumenta** o risco.\n- **C:** Falta **prevenção** e proteção.\n- **E:** **Culpa** a vítima.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-08-0040",
+  "topico": "PEATU-08",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O feminicídio é crime hediondo.\n\nII. A taxa de mortes violentas de Pernambuco caiu em 2025, mas segue entre as maiores do País.\n\nIII. A violência psicológica contra a mulher ainda não é crime no Brasil.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É crime próprio desde **2021** (Lei 14.188).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

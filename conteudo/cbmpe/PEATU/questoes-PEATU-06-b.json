@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEATU-06-0013",
+  "topico": "PEATU-06",
+  "enunciado": "A alta geral e contínua dos preços chama-se",
+  "alternativas": {
+   "A": "inflação.",
+   "B": "recessão.",
+   "C": "deflação.",
+   "D": "superávit.",
+   "E": "câmbio."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reduz o poder de compra.\n\n- **B:** É a queda da **atividade**.\n- **C:** É a **queda** geral.\n- **D:** É **sobra** nas contas.\n- **E:** É a troca de **moedas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0014",
+  "topico": "PEATU-06",
+  "enunciado": "O valor de tudo o que o País produz em um ano é o",
+  "alternativas": {
+   "A": "IDH.",
+   "B": "IPCA.",
+   "C": "FGTS.",
+   "D": "IBS.",
+   "E": "PIB."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Bens e serviços finais.\n\n- **A:** Mede **desenvolvimento** humano.\n- **B:** Mede a **inflação**.\n- **C:** É fundo do **trabalhador**.\n- **D:** É **imposto**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0015",
+  "topico": "PEATU-06",
+  "enunciado": "O movimento que lutou pelo voto direto para presidente, em 1984, foi",
+  "alternativas": {
+   "A": "Ligas Camponesas.",
+   "B": "caras-pintadas.",
+   "C": "Jornadas de Junho.",
+   "D": "Diretas Já.",
+   "E": "Revolta da Vacina."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ainda na ditadura militar.\n\n- **A:** São dos anos **1950**.\n- **B:** É de **1992**.\n- **C:** São de **2013**.\n- **E:** É de **1904**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0016",
+  "topico": "PEATU-06",
+  "enunciado": "O líder seringueiro assassinado em 1988, símbolo da defesa da floresta, é",
+  "alternativas": {
+   "A": "Paulo Freire.",
+   "B": "Chico Mendes.",
+   "C": "Zumbi.",
+   "D": "Francisco Julião.",
+   "E": "Betinho."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Em Xapuri, no Acre.\n\n- **A:** Foi **educador**.\n- **C:** É do século **XVII**.\n- **D:** É das **Ligas** Camponesas.\n- **E:** Lutou contra a **fome**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0017",
+  "topico": "PEATU-06",
+  "enunciado": "O programa que transfere renda e exige frequência escolar e vacinação é o",
+  "alternativas": {
+   "A": "Minha Casa, Minha Vida.",
+   "B": "Pé-de-Meia.",
+   "C": "FGTS.",
+   "D": "Bolsa Família.",
+   "E": "Fundeb."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Tem condicionalidades.\n\n- **A:** É de **moradia**.\n- **B:** É **poupança** do ensino médio.\n- **C:** É do **trabalhador** com carteira.\n- **E:** Financia a **educação** básica.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0018",
+  "topico": "PEATU-06",
+  "enunciado": "O trabalhador **informal** é aquele que",
+  "alternativas": {
+   "A": "recebe mais que o salário mínimo todos os meses.",
+   "B": "não tem carteira assinada nem proteção.",
+   "C": "trabalha sem uniforme.",
+   "D": "trabalha só pela internet.",
+   "E": "é servidor público."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Fica sem direitos trabalhistas garantidos.\n\n- **A:** **Não** é o critério.\n- **C:** **Não** é o sentido.\n- **D:** Pode ser **formal**.\n- **E:** Tem vínculo **formal**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0019",
+  "topico": "PEATU-06",
+  "enunciado": "A taxa Selic é definida",
+  "alternativas": {
+   "A": "pelo IBGE.",
+   "B": "pelo Congresso Nacional.",
+   "C": "pelo Ministério da Fazenda.",
+   "D": "pela Bolsa de Valores de São Paulo.",
+   "E": "pelo Copom, do Banco Central."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Reuniões a cada 45 dias, aproximadamente.\n\n- **A:** Calcula a **inflação** e o PIB.\n- **B:** **Não** define.\n- **C:** **Não** define.\n- **D:** **Não** define.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0020",
+  "topico": "PEATU-06",
+  "enunciado": "A meta de inflação no Brasil tem centro de",
+  "alternativas": {
+   "A": "3%, com tolerância de 1,5 ponto.",
+   "B": "10%, sem tolerância.",
+   "C": "6%, com tolerância de 3 pontos.",
+   "D": "0%, pois a inflação é proibida.",
+   "E": "13,75%, igual à taxa de juros."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Vai de 1,5% a 4,5%.\n\n- **B:** É **3%**.\n- **C:** É **3%**.\n- **D:** É **3%**.\n- **E:** É a **Selic** de setembro de 2026.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0021",
+  "topico": "PEATU-06",
+  "enunciado": "\"Em setembro de 2026, o Banco Central voltou a reduzir a Selic.\" Com juros menores, espera-se",
+  "alternativas": {
+   "A": "crédito mais caro.",
+   "B": "queda imediata do PIB.",
+   "C": "crédito mais barato e estímulo ao consumo.",
+   "D": "aumento automático do salário mínimo no mês seguinte.",
+   "E": "menor investimento das empresas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O cuidado é com a volta da inflação.\n\n- **A:** É o efeito da **alta**.\n- **B:** Tende a **estimular**.\n- **D:** **Não** há essa ligação.\n- **E:** Tende a **aumentar**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0022",
+  "topico": "PEATU-06",
+  "enunciado": "Na reforma tributária, a **CBS** e o **IBS** serão, respectivamente,",
+  "alternativas": {
+   "A": "dos Estados com os Municípios e da União.",
+   "B": "impostos sobre carros e imóveis.",
+   "C": "taxas cobradas só de produtos importados.",
+   "D": "da União e dos Estados com os Municípios.",
+   "E": "impostos sobre a renda e sobre herança."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Tributos sobre o consumo.\n\n- **A:** Está **trocado**.\n- **B:** São **IPVA** e IPTU.\n- **C:** Atingem o consumo em **geral**.\n- **E:** São sobre o **consumo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0023",
+  "topico": "PEATU-06",
+  "enunciado": "O **Imposto Seletivo**, conhecido como \"imposto do pecado\", incide sobre",
+  "alternativas": {
+   "A": "produtos nocivos à saúde ou ao ambiente.",
+   "B": "alimentos da cesta básica.",
+   "C": "livros e jornais.",
+   "D": "salários.",
+   "E": "todos os produtos vendidos pela internet."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Exemplo: cigarros e bebidas alcoólicas.\n\n- **B:** Têm alíquota **zero**.\n- **C:** São **imunes**.\n- **D:** É o Imposto de **Renda**.\n- **E:** **Não** é o critério.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0024",
+  "topico": "PEATU-06",
+  "enunciado": "O ***cashback***, na reforma tributária, consiste em",
+  "alternativas": {
+   "A": "isentar grandes empresas.",
+   "B": "dar desconto a quem paga à vista.",
+   "C": "pagar imposto com pontos do cartão de crédito.",
+   "D": "cobrar imposto em dobro.",
+   "E": "devolver parte do imposto a famílias de baixa renda."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Reduz a desigualdade do tributo.\n\n- **A:** O foco é a **baixa renda**.\n- **B:** É do **comércio**.\n- **C:** **Não** é o sentido.\n- **D:** É **devolução**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0025",
+  "topico": "PEATU-06",
+  "enunciado": "Uma pessoa sem emprego desistiu de procurar vaga porque acha que não vai conseguir. O IBGE a classifica como",
+  "alternativas": {
+   "A": "ocupada informal.",
+   "B": "desalentada.",
+   "C": "aposentada.",
+   "D": "subocupada, por trabalhar menos horas do que gostaria.",
+   "E": "desocupada."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Não entra na taxa de desocupação.\n\n- **A:** **Não** está trabalhando.\n- **C:** **Não** é o caso.\n- **D:** **Não** trabalha.\n- **E:** Precisa ter **procurado** trabalho.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0026",
+  "topico": "PEATU-06",
+  "enunciado": "O movimento **indígena** tem como principal pauta",
+  "alternativas": {
+   "A": "o fim da reforma agrária.",
+   "B": "a demarcação de terras.",
+   "C": "a redução da taxa Selic.",
+   "D": "a reforma tributária.",
+   "E": "o passe livre nos ônibus."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Acampamento Terra Livre, em Brasília.\n\n- **A:** **Não** é a pauta.\n- **C:** **Não** é a principal.\n- **D:** **Não** é a principal.\n- **E:** É do movimento de **2013**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0027",
+  "topico": "PEATU-06",
+  "enunciado": "A tese do **marco temporal** sustenta que os indígenas só teriam direito às terras que ocupavam em",
+  "alternativas": {
+   "A": "5 de outubro de 1988.",
+   "B": "13 de maio de 1888.",
+   "C": "31 de março de 1964.",
+   "D": "22 de abril de 1500.",
+   "E": "7 de setembro de 1822."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Data da Constituição; o STF rejeitou a tese em 2023.\n\n- **B:** É a **abolição**.\n- **C:** É o **golpe** militar.\n- **D:** É a chegada dos **portugueses**.\n- **E:** É a **Independência**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0028",
+  "topico": "PEATU-06",
+  "enunciado": "O movimento dos **caras-pintadas**, de 1992, pedia",
+  "alternativas": {
+   "A": "eleições diretas.",
+   "B": "a criação do SUS.",
+   "C": "o impeachment de Fernando Collor.",
+   "D": "a queda da tarifa de ônibus.",
+   "E": "a volta dos militares ao governo do País."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mobilização de estudantes.\n\n- **A:** É de **1984**.\n- **B:** É dos anos **1980**.\n- **D:** É de **2013**.\n- **E:** **Não** pedia.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0029",
+  "topico": "PEATU-06",
+  "enunciado": "Em 2025, segundo a ONU, o Brasil",
+  "alternativas": {
+   "A": "foi o país com mais fome do mundo.",
+   "B": "entrou no Mapa da Fome pela primeira vez.",
+   "C": "acabou com a insegurança alimentar em todos os níveis.",
+   "D": "saiu novamente do Mapa da Fome.",
+   "E": "deixou de ter desigualdade."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Havia saído em 2014 e voltado.\n\n- **A:** **Não** foi.\n- **B:** **Saiu**.\n- **C:** Ela ainda **existe**.\n- **E:** Ela **continua**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0030",
+  "topico": "PEATU-06",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A inflação pesa mais, em proporção, para os mais pobres.\n\n( ) O PIB per capita mostra como a renda está distribuída.\n\n( ) O presidente do Banco Central tem mandato fixo.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O PIB per capita é uma **média**; quem mede a desigualdade é o Gini.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0031",
+  "topico": "PEATU-06",
+  "enunciado": "Em 8 de janeiro de 2023, em Brasília, ocorreu",
+  "alternativas": {
+   "A": "a promulgação da reforma tributária.",
+   "B": "a votação do impeachment de Dilma Rousseff no Senado.",
+   "C": "a posse do presidente.",
+   "D": "a primeira Marcha das Margaridas.",
+   "E": "a invasão das sedes dos Três Poderes."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Participantes foram condenados.\n\n- **A:** Foi em **dezembro** de 2023.\n- **B:** Foi em **2016**.\n- **C:** Foi em **1º** de janeiro.\n- **D:** É de **2000**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0032",
+  "topico": "PEATU-06",
+  "enunciado": "Uma pessoa ganhava R$ 2.000 e teve reajuste de 5%, em ano de inflação de 8%. Seu poder de compra",
+  "alternativas": {
+   "A": "aumentou 5%.",
+   "B": "aumentou 13%.",
+   "C": "dobrou, pois houve reajuste e inflação no mesmo ano.",
+   "D": "não mudou.",
+   "E": "diminuiu."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O salário subiu menos que os preços.\n\n- **A:** É só o aumento **nominal**.\n- **B:** **Somou** as taxas.\n- **C:** **Diminuiu**.\n- **D:** A inflação foi **maior**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0033",
+  "topico": "PEATU-06",
+  "enunciado": "Um imposto de renda com alíquotas maiores para quem ganha mais é chamado de progressivo. Ele se aproxima da ideia de",
+  "alternativas": {
+   "A": "isenção dos mais ricos.",
+   "B": "imposto igual para todos, qualquer que seja a renda.",
+   "C": "cobrança só sobre alimentos.",
+   "D": "justiça fiscal, conforme a capacidade de pagar.",
+   "E": "imposto regressivo, que pesa mais sobre quem tem menos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O do consumo tende a ser regressivo.\n\n- **A:** Eles pagam **mais**.\n- **B:** É **proporcional** à capacidade.\n- **C:** É sobre a **renda**.\n- **E:** É o **oposto**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0034",
+  "topico": "PEATU-06",
+  "enunciado": "Entregadores de aplicativo param por um dia e pedem taxa mínima por entrega e seguro contra acidentes. O caso ilustra",
+  "alternativas": {
+   "A": "a organização de trabalhadores diante da precarização.",
+   "B": "a estabilidade garantida pela legislação aos trabalhadores de aplicativo.",
+   "C": "o fim dos movimentos sociais.",
+   "D": "a criação de um partido político.",
+   "E": "uma greve proibida por serem militares."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Novas formas de trabalho e de luta.\n\n- **B:** Falta **proteção**.\n- **C:** Mostra um movimento **novo**.\n- **D:** **Não** é partido.\n- **E:** **Não** são militares.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0035",
+  "topico": "PEATU-06",
+  "enunciado": "O PIB de um país cresceu 4%, e o índice de Gini passou de 0,50 para 0,54. Isso indica que",
+  "alternativas": {
+   "A": "a economia encolheu.",
+   "B": "todos ficaram mais ricos na mesma proporção.",
+   "C": "a economia cresceu, mas a renda ficou mais concentrada.",
+   "D": "a economia cresceu, e a desigualdade caiu.",
+   "E": "a população diminuiu, e o desenvolvimento humano chegou ao máximo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Crescimento não é o mesmo que distribuição.\n\n- **A:** O PIB **cresceu**.\n- **B:** A concentração **aumentou**.\n- **D:** O Gini **subiu**.\n- **E:** **Não** se conclui.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0036",
+  "topico": "PEATU-06",
+  "enunciado": "A Lei de Cotas para o ensino superior federal é defendida como ação afirmativa porque",
+  "alternativas": {
+   "A": "garante diploma sem frequência aos alunos cotistas.",
+   "B": "busca corrigir desigualdades históricas de acesso.",
+   "C": "substitui o investimento na escola básica.",
+   "D": "reserva vagas a quem pode pagar.",
+   "E": "acaba com o vestibular."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Igualdade material.\n\n- **A:** **Não** garante.\n- **C:** As duas são **necessárias**.\n- **D:** É para escola **pública**.\n- **E:** Ele **continua**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0037",
+  "topico": "PEATU-06",
+  "enunciado": "\"O protesto bloqueou a rua por duas horas, sem violência, com aviso prévio à prefeitura.\" À luz da Constituição, o ato",
+  "alternativas": {
+   "A": "é ilegal, pois reuniões só podem ocorrer em locais fechados.",
+   "B": "é crime contra o Estado Democrático.",
+   "C": "depende de autorização que não foi dada.",
+   "D": "só seria legal se feito por sindicato.",
+   "E": "está dentro do direito de reunião."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Pacífico, sem armas e com aviso.\n\n- **A:** Fala em locais **abertos** ao público.\n- **B:** É ato **pacífico**.\n- **C:** Exige só **aviso**.\n- **D:** É direito de **todos**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0038",
+  "topico": "PEATU-06",
+  "enunciado": "O movimento social e o partido político podem defender a mesma causa. A diferença central é que o partido",
+  "alternativas": {
+   "A": "é proibido na democracia.",
+   "B": "disputa eleições para governar.",
+   "C": "atua só em protestos de rua, sem participar do Congresso.",
+   "D": "não tem programa.",
+   "E": "não precisa de registro."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O movimento pressiona por direitos.\n\n- **A:** É **essencial**.\n- **C:** **Participa**.\n- **D:** **Tem**.\n- **E:** **Precisa**, no TSE.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0039",
+  "topico": "PEATU-06",
+  "enunciado": "A economia brasileira manteve juros de 15% ao ano por vários meses, até março de 2026. Um efeito colateral criticado por setores produtivos foi",
+  "alternativas": {
+   "A": "a queda do valor das dívidas do governo.",
+   "B": "a proibição de empréstimos a pessoas físicas.",
+   "C": "o encarecimento dos investimentos e do crédito.",
+   "D": "o aumento da inflação por excesso de crédito barato.",
+   "E": "o estímulo ao consumo a prazo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Freia a inflação e também a atividade.\n\n- **A:** Elas ficam **mais** caras.\n- **B:** **Não** há proibição.\n- **D:** O crédito ficou **caro**.\n- **E:** Fica mais **caro**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-06-0040",
+  "topico": "PEATU-06",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O IPCA é calculado pelo IBGE.\n\nII. O MTST tem como pauta principal a moradia.\n\nIII. A balança comercial tem superávit quando o país importa mais do que exporta.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Superávit é quando as **exportações** superam as importações.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

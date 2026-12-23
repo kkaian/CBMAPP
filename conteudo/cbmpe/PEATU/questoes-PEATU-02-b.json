@@ -1,0 +1,534 @@
+[
+ {
+  "id": "PEATU-02-0013",
+  "topico": "PEATU-02",
+  "enunciado": "O grupo Hezbollah atua principalmente",
+  "alternativas": {
+   "A": "no Iêmen.",
+   "B": "no Líbano.",
+   "C": "na Nigéria.",
+   "D": "na Faixa de Gaza.",
+   "E": "na Somália."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Xiita, aliado do Irã.\n\n- **A:** São os **Houthis**.\n- **C:** É o **Boko Haram**.\n- **D:** É o **Hamas**.\n- **E:** É o **Al-Shabaab**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0014",
+  "topico": "PEATU-02",
+  "enunciado": "O atentado de 11 de setembro de 2001, nos Estados Unidos, foi praticado",
+  "alternativas": {
+   "A": "pela Al-Qaeda.",
+   "B": "pelo M23.",
+   "C": "pelo Hamas.",
+   "D": "pelo Boko Haram.",
+   "E": "pelos Houthis."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Liderada por Osama bin Laden.\n\n- **B:** Atua na **RD Congo**.\n- **C:** Atua em **Gaza**.\n- **D:** Atua na **Nigéria**.\n- **E:** Atuam no **Iêmen**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0015",
+  "topico": "PEATU-02",
+  "enunciado": "A capital e o maior símbolo de disputa religiosa entre israelenses e palestinos é a cidade de",
+  "alternativas": {
+   "A": "Cairo.",
+   "B": "Beirute.",
+   "C": "Teerã.",
+   "D": "Cartum.",
+   "E": "Jerusalém."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sagrada para judeus, cristãos e muçulmanos.\n\n- **A:** É capital do **Egito**.\n- **B:** É capital do **Líbano**.\n- **C:** É capital do **Irã**.\n- **D:** É capital do **Sudão**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0016",
+  "topico": "PEATU-02",
+  "enunciado": "O Irã é um país de maioria",
+  "alternativas": {
+   "A": "hindu.",
+   "B": "judaica.",
+   "C": "cristã.",
+   "D": "persa e muçulmana xiita.",
+   "E": "árabe e sunita."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Não é árabe.\n\n- **A:** É a **Índia**.\n- **B:** É **Israel**.\n- **C:** É **muçulmana**.\n- **E:** Lembra a **Arábia Saudita**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0017",
+  "topico": "PEATU-02",
+  "enunciado": "A guerra na Ucrânia começou, em sua fase de invasão em larga escala, em 2022, com o ataque",
+  "alternativas": {
+   "A": "da Rússia.",
+   "B": "da China.",
+   "C": "da Alemanha.",
+   "D": "da Turquia.",
+   "E": "da Síria."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Causou milhões de refugiados na Europa.\n\n- **B:** **Não** é a parte invasora.\n- **C:** **Apoia** a Ucrânia.\n- **D:** **Não** é a parte invasora.\n- **E:** **Não** é a parte invasora.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0018",
+  "topico": "PEATU-02",
+  "enunciado": "O país mais novo do mundo reconhecido pela ONU, separado em 2011, é",
+  "alternativas": {
+   "A": "a Palestina.",
+   "B": "o Sudão do Sul.",
+   "C": "o Mali.",
+   "D": "Ruanda.",
+   "E": "o Níger."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Separou-se do Sudão.\n\n- **A:** É Estado **observador** na ONU.\n- **C:** Independente em **1960**.\n- **D:** Independente em **1962**.\n- **E:** Independente em **1960**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0019",
+  "topico": "PEATU-02",
+  "enunciado": "A Conferência de **Berlim** (1884 e 1885) está ligada",
+  "alternativas": {
+   "A": "ao cessar-fogo na Faixa de Gaza.",
+   "B": "à criação de Israel.",
+   "C": "ao fim da Segunda Guerra.",
+   "D": "à criação da ONU.",
+   "E": "à partilha da África entre europeus."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Fronteiras traçadas sem os povos locais.\n\n- **A:** É de **2025**.\n- **B:** É de **1948**.\n- **C:** É de **1945**.\n- **D:** É de **1945**, em São Francisco.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0020",
+  "topico": "PEATU-02",
+  "enunciado": "No Sahel, as juntas militares de Mali, Burkina Faso e Níger afastaram-se da França e se aproximaram",
+  "alternativas": {
+   "A": "dos Estados Unidos.",
+   "B": "de Portugal, antiga metrópole dos três.",
+   "C": "da Rússia.",
+   "D": "de Israel.",
+   "E": "da Ucrânia."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** E deixaram a Cedeao.\n\n- **A:** **Não** foi a aproximação principal.\n- **B:** A metrópole era a **França**.\n- **D:** **Não** foi a aproximação principal.\n- **E:** **Não** foi a aproximação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0021",
+  "topico": "PEATU-02",
+  "enunciado": "Os **Houthis**, do Iêmen, ganharam destaque internacional por",
+  "alternativas": {
+   "A": "atacar navios no mar Vermelho.",
+   "B": "derrubar Bashar al-Assad.",
+   "C": "tomar Goma.",
+   "D": "controlar o Darfur com apoio do Exército sudanês.",
+   "E": "governar Gaza."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Afeta a rota do canal de Suez.\n\n- **B:** Foram grupos **sírios**.\n- **C:** É o **M23**.\n- **D:** É a **RSF**, contra o Exército.\n- **E:** É o **Hamas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0022",
+  "topico": "PEATU-02",
+  "enunciado": "\"Em janeiro de 2025, o grupo M23 tomou a cidade de Goma. Relatórios da ONU apontam que ele recebe apoio de ___.\" Completa o trecho:",
+  "alternativas": {
+   "A": "Marrocos.",
+   "B": "Angola, que atuou como mediadora.",
+   "C": "Moçambique.",
+   "D": "África do Sul.",
+   "E": "Ruanda."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** País vizinho da RD Congo.\n\n- **A:** **Não** é vizinho.\n- **B:** Foi **mediadora**.\n- **C:** Enfrenta insurgência em **Cabo Delgado**.\n- **D:** **Não** é a acusada.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0023",
+  "topico": "PEATU-02",
+  "enunciado": "A **solução de dois Estados** propõe",
+  "alternativas": {
+   "A": "dois governos em Israel.",
+   "B": "a divisão do Irã em duas partes.",
+   "C": "Israel e Palestina como países independentes, lado a lado.",
+   "D": "a união de Gaza ao Egito e da Cisjordânia à Síria.",
+   "E": "a separação do Sudão."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Defendida historicamente pelo Brasil.\n\n- **A:** **Não** é o tema.\n- **B:** **Não** é o tema.\n- **D:** **Não** é a proposta.\n- **E:** Já **ocorreu**, em 2011.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0024",
+  "topico": "PEATU-02",
+  "enunciado": "A **Autoridade Palestina** administra partes da",
+  "alternativas": {
+   "A": "região das colinas de Golã, no norte.",
+   "B": "Faixa de Gaza, desde 2007.",
+   "C": "península do Sinai.",
+   "D": "Cisjordânia.",
+   "E": "Síria."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Criada após os Acordos de Oslo, em 1993.\n\n- **A:** É ocupada por **Israel**.\n- **B:** Ali o controle passou ao **Hamas**.\n- **C:** É do **Egito**.\n- **E:** **Não** administra.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0025",
+  "topico": "PEATU-02",
+  "enunciado": "Bashar al-Assad deixou o poder em dezembro de 2024. Ele governava",
+  "alternativas": {
+   "A": "o Egito.",
+   "B": "a Síria.",
+   "C": "o Iêmen, com apoio dos Houthis.",
+   "D": "a Líbia.",
+   "E": "o Iraque."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Depois de treze anos de guerra civil.\n\n- **A:** Era **Mubarak**, até 2011.\n- **C:** **Não** governava.\n- **D:** Era **Kadafi**, até 2011.\n- **E:** O ditador era **Saddam Hussein**, até 2003.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0026",
+  "topico": "PEATU-02",
+  "enunciado": "O grupo extremista **Boko Haram** surgiu na",
+  "alternativas": {
+   "A": "Síria.",
+   "B": "Palestina.",
+   "C": "África do Sul.",
+   "D": "Somália.",
+   "E": "Nigéria."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Atua também em países vizinhos.\n\n- **A:** Lá atuou o **Estado Islâmico**.\n- **B:** Lá atua o **Hamas**.\n- **C:** **Não** é a origem.\n- **D:** Lá atua o **Al-Shabaab**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0027",
+  "topico": "PEATU-02",
+  "enunciado": "O **canal de Suez** e o **Estreito de Ormuz** são diferentes. O canal de Suez liga",
+  "alternativas": {
+   "A": "o mar Báltico ao mar do Norte.",
+   "B": "o Mediterrâneo ao mar Vermelho.",
+   "C": "o golfo Pérsico ao golfo de Omã.",
+   "D": "o Atlântico ao Pacífico.",
+   "E": "o mar Negro ao Mediterrâneo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Fica no Egito.\n\n- **A:** São estreitos da **Dinamarca**.\n- **C:** É **Ormuz**.\n- **D:** É o do **Panamá**.\n- **E:** São os estreitos **turcos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0028",
+  "topico": "PEATU-02",
+  "enunciado": "A lei brasileira que define o crime de terrorismo (13.260/2016) **não** se aplica",
+  "alternativas": {
+   "A": "a atentados com explosivos.",
+   "B": "a brasileiros.",
+   "C": "a manifestações políticas e movimentos sociais.",
+   "D": "a atos preparatórios de atentados contra pessoas.",
+   "E": "a crimes por razões de xenofobia."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Exclusão expressa.\n\n- **A:** **Pode** se aplicar.\n- **B:** **Aplica-se**.\n- **D:** **São** punidos.\n- **E:** **Está** na definição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0029",
+  "topico": "PEATU-02",
+  "enunciado": "Em junho de 2025 e em 2026, o principal ponto de tensão entre Estados Unidos, Israel e Irã envolvia",
+  "alternativas": {
+   "A": "a disputa por ilhas no Pacífico.",
+   "B": "o controle do canal do Panamá pela marinha iraniana.",
+   "C": "a produção de café.",
+   "D": "o programa nuclear iraniano.",
+   "E": "a entrada do Irã na União Europeia."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Além do apoio do Irã a grupos armados.\n\n- **A:** **Não** é o tema.\n- **B:** **Não** é o tema.\n- **C:** **Não** é o tema.\n- **E:** **Não** é o tema.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0030",
+  "topico": "PEATU-02",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Sunitas e xiitas são ramos do Islã.\n\n( ) Todo árabe é muçulmano, e todo muçulmano é árabe.\n\n( ) A maioria dos muçulmanos do mundo é sunita.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Árabe se refere a **povo e língua**; muçulmano, à **religião**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0031",
+  "topico": "PEATU-02",
+  "enunciado": "O termo \"**lobo solitário**\" é usado para",
+  "alternativas": {
+   "A": "quem planeja e executa um ataque sozinho.",
+   "B": "refugiados sem família.",
+   "C": "grupos que controlam grandes territórios, como fez o Estado Islâmico.",
+   "D": "exércitos regulares.",
+   "E": "espiões da ONU."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Muitas vezes, radicalizado pela internet.\n\n- **B:** **Não** é o sentido.\n- **C:** Age **só**.\n- **D:** São forças do **Estado**.\n- **E:** **Não** é o sentido.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0032",
+  "topico": "PEATU-02",
+  "enunciado": "A guerra no Sudão é travada entre dois generais que antes dividiam o poder. Isso mostra que o conflito é, sobretudo,",
+  "alternativas": {
+   "A": "uma guerra contra a colonização inglesa no século XXI.",
+   "B": "uma guerra entre dois países.",
+   "C": "um conflito entre cristãos e judeus.",
+   "D": "uma luta pela independência do Sudão do Sul.",
+   "E": "uma disputa interna pelo controle do Estado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Com interferência externa e base em riquezas como o ouro.\n\n- **A:** A independência é de **1956**.\n- **B:** É **interna**.\n- **C:** **Não** é a causa.\n- **D:** Ela ocorreu em **2011**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0033",
+  "topico": "PEATU-02",
+  "enunciado": "\"Embora haja cessar-fogo em Gaza desde outubro de 2025, moradores relatam ataques e falta de alimentos.\" O trecho indica que",
+  "alternativas": {
+   "A": "a guerra foi resolvida em definitivo.",
+   "B": "a trégua reduziu, mas não eliminou, a violência e a crise humanitária.",
+   "C": "a ajuda humanitária sobra em Gaza.",
+   "D": "os moradores são contrários ao fim dos combates na região depois de dois anos de guerra.",
+   "E": "não houve acordo algum."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Embora\" marca o contraste.\n\n- **A:** O trecho **nega**.\n- **C:** **Falta** alimento.\n- **D:** **Não** é dito.\n- **E:** **Houve** cessar-fogo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0034",
+  "topico": "PEATU-02",
+  "enunciado": "A alta do petróleo em 2026, ligada a Ormuz, atingiu países que não participam da guerra. Isso ocorre porque",
+  "alternativas": {
+   "A": "o preço é definido no mercado internacional.",
+   "B": "o Irã é o único produtor de petróleo do golfo Pérsico.",
+   "C": "a ONU fixa o preço do barril.",
+   "D": "os países em paz pagam uma taxa de guerra.",
+   "E": "todos os países compram só do Irã."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Redução da oferta e medo elevam a cotação.\n\n- **B:** Há **outros**.\n- **C:** **Não** fixa.\n- **D:** **Não** existe.\n- **E:** Há **vários** produtores.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0035",
+  "topico": "PEATU-02",
+  "enunciado": "Fronteiras africanas herdadas da colonização reuniram povos rivais e separaram povos iguais. O efeito mais direto disso foi",
+  "alternativas": {
+   "A": "acelerar a industrialização do continente.",
+   "B": "eliminar as diferenças culturais.",
+   "C": "favorecer disputas internas e movimentos separatistas.",
+   "D": "impedir o comércio de ouro, petróleo e diamantes entre os países.",
+   "E": "garantir governos democráticos estáveis."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Estados nacionais frágeis.\n\n- **A:** **Não** é o efeito.\n- **B:** Elas **permaneceram**.\n- **D:** **Não** impediu.\n- **E:** **Não** garantiu.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0036",
+  "topico": "PEATU-02",
+  "enunciado": "Um candidato escreve que \"a África é um país em guerra\". Os dois erros da frase são tratar o continente como",
+  "alternativas": {
+   "A": "parte da Ásia e da Europa.",
+   "B": "colônia portuguesa e francesa.",
+   "C": "pacífico e desenvolvido em todas as suas regiões.",
+   "D": "um só país e reduzi-lo a conflitos.",
+   "E": "rico e populoso."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** São 54 países, com realidades diversas.\n\n- **A:** **Não** é o que a frase diz.\n- **B:** **Não** é o que a frase diz.\n- **C:** A frase diz o **contrário**.\n- **E:** **Não** é o que a frase diz.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0037",
+  "topico": "PEATU-02",
+  "enunciado": "No Índice Global de Terrorismo de 2026, quase 70% das mortes de 2025 ocorreram em cinco países. Quatro deles são africanos, e o quinto é",
+  "alternativas": {
+   "A": "Israel.",
+   "B": "a Arábia Saudita, por causa da guerra no Iêmen.",
+   "C": "os Estados Unidos.",
+   "D": "a França.",
+   "E": "o Paquistão."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Com Burkina Faso, Nigéria, Níger e RD Congo.\n\n- **A:** **Não** está entre os cinco.\n- **B:** **Não** está entre os cinco.\n- **C:** **Não** estão entre os cinco.\n- **D:** **Não** está entre os cinco.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0038",
+  "topico": "PEATU-02",
+  "enunciado": "O Brasil reconhece o Estado palestino desde 2010 e condena ataques a civis dos dois lados. A posição se apoia em princípios do art. 4º da Constituição, como",
+  "alternativas": {
+   "A": "livre iniciativa e pluralismo político.",
+   "B": "intervenção militar e neutralidade absoluta.",
+   "C": "autodeterminação dos povos e solução pacífica dos conflitos.",
+   "D": "supremacia dos países mais ricos.",
+   "E": "integração econômica obrigatória com o Oriente Médio."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Além do repúdio ao terrorismo.\n\n- **A:** São **fundamentos** internos.\n- **B:** O princípio é a **não-intervenção**.\n- **D:** O princípio é a **igualdade** entre os Estados.\n- **E:** A integração citada é com a América **Latina**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0039",
+  "topico": "PEATU-02",
+  "enunciado": "A respeito de Israel e Palestina, coloque em ordem: 1) Acordos de Oslo; 2) ataque do Hamas e guerra em Gaza; 3) Guerra dos Seis Dias; 4) criação de Israel. A sequência é",
+  "alternativas": {
+   "A": "4, 3, 1, 2.",
+   "B": "4, 3, 2, 1.",
+   "C": "4, 1, 3, 2.",
+   "D": "3, 4, 1, 2.",
+   "E": "1, 4, 3, 2."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 1948, 1967, 1993 e 2023.\n\n- **B:** **Oslo** vem antes de 2023.\n- **C:** **1967** vem antes de 1993.\n- **D:** **1948** vem primeiro.\n- **E:** **1948** vem primeiro.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEATU-02-0040",
+  "topico": "PEATU-02",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Estado Islâmico chegou a controlar áreas da Síria e do Iraque.\n\nII. As Forças de Apoio Rápido são o exército oficial do Sudão.\n\nIII. Em Moçambique, há insurgência armada na região de Cabo Delgado.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A RSF é grupo **paramilitar**, em guerra contra o Exército.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
