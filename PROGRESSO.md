@@ -747,6 +747,7 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **`cobraMetas` ligado no CBMPE** (pedido do usuário): meta não cumprida tira XP como no CBMAL (−20 dia, −100 matérias da semana, −50 trilha, −150 cada meta do mês). Sem retroativo: dias desde 24/12/2026, semanas desde 28/12, meses desde janeiro de 2027. As datas de início agora ficam por concurso, em `inicioMetas`. Testado com histórico simulado; o CBMAL não mudou.
 - **23/12** — **Atualidades do CBMPE na meta: 320 questões, 40 em cada um dos 8 tópicos; com isso, todas as matérias do CBMPE (menos Redação) têm 40 questões por tópico.** Lote b com 224, só com fato até 29/09/2026, a partir da teoria pesquisada em 23/12. 300 das 320 respondidas na tela, sem erro. Falta decidir com o usuário se liga `cobraMetas` do CBMPE (tira XP de meta não cumprida).
 - **23/12** — **História de Pernambuco do CBMPE na meta: 320 questões, 40 em cada um dos 8 tópicos.** Lote b com 224 (48 fáceis, 104 médias, 72 difíceis), com erradas que são a descrição de outro episódio, ordem cronológica e colunas. 298 das 320 respondidas na tela, sem erro.
 - **23/12** — **Direito Constitucional do CBMPE na meta: 720 questões, 40 em cada um dos 18 tópicos.** Lote b com 504 (108 fáceis, 234 médias, 162 difíceis), com a Constituição do Planalto reaberta e artigos relidos no dia; ECA, Estatuto da Juventude, Maria da Penha e súmulas pela teoria conferida em 23/12. Nada posterior ao edital (Emendas 141 a 143) é cobrado. Cerca de 60% respondida na tela, sem erro.

@@ -52,7 +52,7 @@ Tudo em **português do Brasil**: conversa, conteúdo, comentários de questão 
 - **Matemática do CBMPE tem geometria, funções e trigonometria**, ao contrário da do CBMAL.
 - **Redação:** 15 a 20 linhas, 40 pontos (4 critérios de 10), mínimo 12. Sem comandos e sem NPD: o tema traz uma palavra-chave (impactos, desafios, obstáculos, importância) que define o tipo de argumento, e o texto defende uma tese. Temas em `PERED/temas-aocp.json` (títulos no formato da banca; `caiu` marca os reais) e modelos em `PERED/modelos-aocp.json` (o build recusa modelo fora de 15 a 20 linhas).
 - **Atualidades envelhece:** cada tópico tem "De olho: depois do edital" com a data. Revisar os oito perto da prova; questão só com fato até 29/09/2026.
-- Quando o banco estiver pronto, ligar `cobraMetas` do CBMPE em `concurso.ts` (hoje meta não cumprida não tira XP lá).
+- Meta não cumprida tira XP também no CBMPE desde 24/12/2026; as datas de início de cada concurso ficam em `inicioMetas` (`concurso.ts`).
 
 ## Ao terminar uma tarefa
 Atualizar `PROGRESSO.md`: estado atual, o que foi feito nesta sessão (com data), decisões e por quê, próximos passos e pendências.

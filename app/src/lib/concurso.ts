@@ -22,6 +22,7 @@ export interface Concurso {
   ordemCaderno: string[]
   resumoProva: string
   cobraMetas: boolean // meta não cumprida tira XP
+  inicioMetas: { dia: string; semana: string; trilha: string; mes: string } // nada antes destas datas é cobrado
   minRespostas: number // respostas no tópico para o status aparecer
   metaPadrao: number // meta diária de quem nunca mudou
   chaveMeta: string // cada concurso guarda a sua meta
@@ -39,6 +40,9 @@ export const CONCURSOS: Record<ConcursoId, Concurso> = {
     // P1 primeiro, na ordem do caderno do Cebraspe; depois P2
     ordemCaderno: ['PT', 'ING', 'INF', 'MAT', 'RLM', 'LEG', 'CDH', 'FIS', 'QUI', 'BIO', 'MEC'],
     resumoProva: '120 itens (50 da P1 + 70 da P2) · 4h30', cobraMetas: true,
+    // A cobrança começou em 29/10/2026: dias a partir dali, a semana em andamento (26/10 a 1/11) e os meses a partir
+    // de novembro. A trilha passou de mensal a semanal em 4/11/2026 e é cobrada a partir da semana de 2/11.
+    inicioMetas: { dia: '2026-10-29', semana: '2026-10-26', trilha: '2026-11-02', mes: '2026-11' },
     minRespostas: 10, metaPadrao: 40, chaveMeta: 'metaDiaria',
     redacao: { materia: 'RED', max: 30, minimo: 15, linhasMin: 0, linhasMax: 30, porCriterio: false, metas: [15, 18, 20, 22, 25, 28] },
   },
@@ -48,7 +52,9 @@ export const CONCURSOS: Record<ConcursoId, Concurso> = {
     mini: { dist: { PEPT: 5, PEINF: 3, PEMAT: 5, PERLM: 2, PEFIS: 3, PEBIO: 2, PEDCO: 5, PEATU: 3, PEHIS: 2 }, limiteMs: 75 * MIN },
     porItemMs: 150_000,
     ordemCaderno: ['PEPT', 'PEINF', 'PEMAT', 'PERLM', 'PEFIS', 'PEBIO', 'PEDCO', 'PEATU', 'PEHIS'],
-    resumoProva: '60 questões (30 + 10 + 20) · 4h, já descontada 1h para a redação', cobraMetas: false, // ligar quando o banco estiver pronto
+    resumoProva: '60 questões (30 + 10 + 20) · 4h, já descontada 1h para a redação', cobraMetas: true,
+    // Ligada em 23/12/2026, com o banco completo: vale do dia seguinte, da primeira semana inteira e do primeiro mês inteiro.
+    inicioMetas: { dia: '2026-12-24', semana: '2026-12-28', trilha: '2026-12-28', mes: '2027-01' },
     minRespostas: 20, metaPadrao: 20, chaveMeta: 'metaDiaria.cbmpe',
     redacao: { materia: 'PERED', max: 40, minimo: 12, linhasMin: 15, linhasMax: 20, porCriterio: true, metas: [12, 20, 25, 30, 34, 38] },
   },
