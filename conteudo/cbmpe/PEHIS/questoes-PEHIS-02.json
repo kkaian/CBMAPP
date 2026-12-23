@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEHIS-02-0001",
+  "topico": "PEHIS-02",
+  "enunciado": "O modelo de produção açucareira implantado em Pernambuco no período colonial, conhecido como *plantation*, caracterizou-se por",
+  "alternativas": {
+   "A": "pequena propriedade, monocultura, trabalho familiar e produção para as cidades.",
+   "B": "pequena propriedade, policultura, trabalho livre e produção para consumo local.",
+   "C": "terras coletivas, criação de gado, trabalho servil e produção para a Igreja.",
+   "D": "latifúndio, policultura, trabalho assalariado e produção para exportação.",
+   "E": "latifúndio, monocultura, trabalho escravizado e produção para exportação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** São as quatro peças do sistema.\n\n- **A:** Predominava a **grande** propriedade.\n- **B:** É o **oposto** do modelo.\n- **C:** Não descreve a economia açucareira.\n- **D:** Era **monocultura**, com trabalho **escravizado**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0002",
+  "topico": "PEHIS-02",
+  "enunciado": "O solo escuro, argiloso e fértil da Zona da Mata, que favoreceu o cultivo da cana-de-açúcar em Pernambuco, é chamado de",
+  "alternativas": {
+   "A": "várzea.",
+   "B": "restinga.",
+   "C": "terra roxa.",
+   "D": "massapê.",
+   "E": "caatinga."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É rico em matéria orgânica e retém água.\n\n- **A:** É a **planície** que margeia os rios.\n- **B:** É uma formação do **litoral**, de solo arenoso.\n- **C:** É típica do Sul e do Sudeste, ligada ao **café**.\n- **E:** É o **bioma** do Sertão, não um solo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0003",
+  "topico": "PEHIS-02",
+  "enunciado": "No engenho colonial, a etapa em que o açúcar era clareado, em formas de barro, ocorria na",
+  "alternativas": {
+   "A": "moenda.",
+   "B": "casa das caldeiras.",
+   "C": "casa de purgar.",
+   "D": "senzala.",
+   "E": "casa-grande."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ali o melado escorria e o açúcar ficava mais claro.\n\n- **A:** Servia para **esmagar** a cana e extrair o caldo.\n- **B:** Servia para **cozinhar** o caldo.\n- **D:** Era o **alojamento** das pessoas escravizadas.\n- **E:** Era a **moradia** do senhor.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0004",
+  "topico": "PEHIS-02",
+  "enunciado": "Antes da invasão de Pernambuco, os holandeses já participavam da economia açucareira, principalmente por meio",
+  "alternativas": {
+   "A": "do financiamento, do transporte e do refino do açúcar.",
+   "B": "da criação de gado no Sertão para abastecer a colônia.",
+   "C": "do fornecimento de mão de obra indígena aos engenhos.",
+   "D": "da administração das câmaras de Olinda e do Recife.",
+   "E": "da posse de sesmarias doadas por Duarte Coelho."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A proibição desse comércio, na União Ibérica, foi uma das causas da invasão.\n\n- **B:** Não era atividade deles.\n- **C:** Isso não foi função dos holandeses.\n- **D:** Só tiveram poder político **depois** da invasão.\n- **E:** As sesmarias foram para **colonos portugueses**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0005",
+  "topico": "PEHIS-02",
+  "enunciado": "A crise da economia açucareira pernambucana na segunda metade do século XVII está associada",
+  "alternativas": {
+   "A": "à transferência dos engenhos para o Sertão do São Francisco.",
+   "B": "à proibição do cultivo da cana pela Coroa portuguesa.",
+   "C": "à abolição da escravidão nos engenhos da capitania.",
+   "D": "à substituição da cana pelo café na Zona da Mata.",
+   "E": "à concorrência do açúcar produzido nas Antilhas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Os holandeses, expulsos em 1654, levaram capital e técnica para o Caribe.\n\n- **A:** A cana continuou na **Zona da Mata**.\n- **B:** Não houve essa proibição.\n- **C:** A abolição é de **1888**.\n- **D:** Isso não ocorreu no período.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0006",
+  "topico": "PEHIS-02",
+  "enunciado": "Sobre a ocupação econômica do território pernambucano no período colonial, é correto afirmar que",
+  "alternativas": {
+   "A": "a cana e o gado dividiram a Zona da Mata, por determinação da Coroa.",
+   "B": "a cana se concentrou na Zona da Mata, e o gado avançou para o interior.",
+   "C": "o Agreste concentrou os engenhos por ter mais chuva que o litoral.",
+   "D": "o Sertão permaneceu sem ocupação econômica até o século XX.",
+   "E": "o gado se concentrou na Zona da Mata, e a cana avançou para o Sertão."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O gado precisava de espaço e não podia destruir os canaviais.\n\n- **A:** Uma ordem de 1701 **afastou** o gado do litoral.\n- **C:** O litoral é **mais úmido**.\n- **D:** A **pecuária** o ocupou desde o período colonial.\n- **E:** Está **invertido**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0007",
+  "topico": "PEHIS-02",
+  "enunciado": "Um agricultor livre plantava cana em terras de um engenho e moía a produção ali mesmo, entregando ao proprietário parte do açúcar obtido. Na sociedade açucareira, esse personagem era",
+  "alternativas": {
+   "A": "o feitor.",
+   "B": "o mascate.",
+   "C": "o usineiro.",
+   "D": "o lavrador de cana.",
+   "E": "o mestre de açúcar."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Não tinha moenda própria e dependia do senhor de engenho.\n\n- **A:** **Vigiava** o trabalho das pessoas escravizadas.\n- **B:** Era o **comerciante**, ligado ao Recife.\n- **C:** É figura do fim do século **XIX** em diante.\n- **E:** Era o **técnico** que controlava a fabricação.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0008",
+  "topico": "PEHIS-02",
+  "enunciado": "Quanto à força que os movia, os engenhos coloniais dividiam-se em reais e trapiches. É correto afirmar que",
+  "alternativas": {
+   "A": "o engenho real era movido por animais, e o trapiche, a água.",
+   "B": "os dois eram movidos a vapor, e a diferença estava no tamanho.",
+   "C": "o engenho real era movido a água, e o trapiche, por animais.",
+   "D": "o engenho real era movido a vapor, e o trapiche, pelo vento.",
+   "E": "os dois eram movidos a água, e a diferença estava no dono."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O engenho real produzia mais e custava mais caro.\n\n- **A:** Está **invertido**.\n- **B:** Não havia vapor nesse período.\n- **D:** O **vapor** só chega no século XIX.\n- **E:** O trapiche usava **animais**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0009",
+  "topico": "PEHIS-02",
+  "enunciado": "A passagem do engenho tradicional para a usina, em Pernambuco, a partir do fim do século XIX, teve como uma de suas consequências",
+  "alternativas": {
+   "A": "a perda de espaço de muitos senhores de engenho, que viraram fornecedores de cana.",
+   "B": "o fim do latifúndio, com a divisão das terras entre os trabalhadores rurais.",
+   "C": "o abandono da Zona da Mata, com a mudança da produção para o Agreste.",
+   "D": "a substituição da cana pelo algodão, produto mais adequado às máquinas.",
+   "E": "a volta do trabalho escravizado, permitido nas fábricas de maior produção."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A usina concentrou a fabricação e a terra.\n\n- **B:** A terra ficou ainda mais **concentrada**.\n- **C:** A Zona da Mata **continuou** produtora.\n- **D:** A usina processa **cana**.\n- **E:** A escravidão tinha sido abolida em **1888**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0010",
+  "topico": "PEHIS-02",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre a economia açucareira em Pernambuco.",
+  "alternativas": {
+   "A": "A monocultura contribuiu para a escassez e o encarecimento de alimentos.",
+   "B": "Após a expulsão dos holandeses, o açúcar deixou de ser produzido em Pernambuco.",
+   "C": "A expansão dos canaviais causou forte destruição da Mata Atlântica.",
+   "D": "Os engenhos utilizaram mão de obra indígena e, sobretudo, africana.",
+   "E": "O Instituto do Açúcar e do Álcool foi criado no governo de Getúlio Vargas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O açúcar perdeu o monopólio e entrou em **crise**, mas **continuou** como base da economia local. As demais estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0011",
+  "topico": "PEHIS-02",
+  "enunciado": "Diz-se que a economia açucareira deixou marcas que ultrapassaram o período colonial. Qual alternativa apresenta uma dessas marcas em Pernambuco?",
+  "alternativas": {
+   "A": "A industrialização do Recife no século XVI, ligada às fábricas de tecidos.",
+   "B": "A preservação da Mata Atlântica, ligada ao cuidado dos senhores com a lenha.",
+   "C": "A distribuição igualitária de terras na Zona da Mata, ligada ao cultivo familiar.",
+   "D": "A ausência de população negra no litoral, ligada ao uso do trabalho indígena.",
+   "E": "A concentração de terras na Zona da Mata, ligada a conflitos no campo no século XX."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As **Ligas Camponesas** surgiram nesse cenário.\n\n- **A:** Não houve industrialização nesse período.\n- **B:** A mata foi **devastada**.\n- **C:** A terra permaneceu **concentrada**.\n- **D:** A presença negra é **marcante**, pelo tráfico.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-02-0012",
+  "topico": "PEHIS-02",
+  "enunciado": "A substituição da mão de obra indígena pela africana, nos engenhos, teve entre suas causas",
+  "alternativas": {
+   "A": "a falta de resistência dos africanos à escravidão.",
+   "B": "os altos lucros gerados pelo tráfico atlântico.",
+   "C": "a inexistência de indígenas no litoral pernambucano.",
+   "D": "a recusa dos senhores em pagar salário aos indígenas.",
+   "E": "a proibição do tráfico de africanos pela Coroa."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Somam-se as mortes por epidemias, as fugas e a pressão da Igreja contra a escravização indígena.\n\n- **A:** Houve **resistência** constante: fugas, revoltas e quilombos.\n- **C:** O litoral era **habitado** por caetés e tabajaras.\n- **D:** Indígenas também foram **escravizados**.\n- **E:** A Coroa **lucrava** com o tráfico.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

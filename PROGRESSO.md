@@ -747,6 +747,12 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **História de Pernambuco do CBMPE: 8 tópicos e 96 questões** (12 por tópico; meta 30). Banco do CBMPE: **1.524 questões**.
+  - **Teoria:** PEHIS-05 abre com linha do tempo desenhada das revoltas, com o período de cada uma, e traz quadro comparativo. PEHIS-04 separa as três fases holandesas; PEHIS-07 separa o que é do Iphan e o que é da UNESCO.
+  - **Depois do edital:** o Maracatu Nação entrou na UNESCO em 02/12/2026, e a governadora foi reeleita em 10/2026. Estão na teoria, sem questão.
+  - **Conferido na internet:** datas e nomes das revoltas, Cabanos, Praieira, bolo Souza Leão (lei estadual de 2008), Catucá, Pai Adão, Xambá, Ave Libertas, bandeira (1917), Noronha. **Escrito sem abrir fonte:** anos de registro do mamulengo (2015) e do caboclinho (2016) e parte dos detalhes da República (Agamenon, 1945, cangaço); reler ao povoar.
+  - **Divergência conhecida:** "primeira república" de Bernardo Vieira de Melo (1710) é tradição, tratada como "teria proposto".
+  - **Próxima:** Atualidades (8 tópicos), a última matéria. Com ela o simulado completo abre; então avaliar ligar `cobraMetas`.
 - **23/12** — **Direito Constitucional do CBMPE: 18 tópicos e 216 questões** (12 por tópico; meta 40), incluindo ECA, Estatuto da Juventude e Maria da Penha.
   - **Fonte:** texto vigente lido direto no Planalto pelo navegador em 23/12 (páginas, artigos e data em `conteudo/_fontes/leis/LEIAME.md`). O usuário não precisa mais enviar as leis.
   - **Data de corte:** o edital é de 29/09/2026 e não trata de lei posterior. As Emendas 141, 142 e 143 e as Leis 15.555 e 15.556 vieram depois: a teoria avisa ("Mudou depois do edital") e nenhuma questão cobra. Se sair retificação do edital, rever.

@@ -45,5 +45,12 @@ Lido em quatro provas de 2023 enviadas pelo usuário: CBMPE Soldado, CBMPE 2º T
 - **Na prova de soldado**, competência sobre bombeiros militares e art. 144 já caíram juntas.
 - **Ao povoar:** o primeiro lote tem mais questões de um tema só; criar as de cinco temas e os casos longos.
 
+## História de Pernambuco
+- **O golpe principal:** cada alternativa errada é a descrição correta de **outro** episódio. Quem sabe a definição, mas não o período, erra.
+- **Contexto antes do detalhe:** "a que período se liga a revolta?" (Colônia, corte no Brasil, 1º Reinado, Regência, 2º Reinado, República).
+- **Formatos:** definição curta (Mascates), causa de 1817, personagem por descrição (Duarte Coelho), sequência V/F (Cabanos), "qual NÃO é de Pernambuco" (patrimônio), doce típico entre doces de outros Estados.
+- **Trocas:** Índias Orientais × Ocidentais; Rosa e Silva × Dantas Barreto; Conselheiro no lugar de Vicente de Paula; Insurreição × Revolução Pernambucana.
+- **Ao povoar:** textos-base curtos, mais V/F e relação de colunas, e questões que comparem duas revoltas.
+
 ## Outras matérias
 A preencher quando cada uma for produzida (as mesmas quatro provas trazem as demais matérias).

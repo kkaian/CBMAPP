@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEHIS-03-0001",
+  "topico": "PEHIS-03",
+  "enunciado": "No período colonial, Olinda e Recife tiveram funções diferentes. É correto afirmar que",
+  "alternativas": {
+   "A": "Olinda era a sede dos senhores de engenho, e o Recife, o porto e centro do comércio.",
+   "B": "Olinda era o porto e centro do comércio, e o Recife, a sede dos senhores de engenho.",
+   "C": "Olinda e o Recife eram capitanias separadas, com donatários diferentes.",
+   "D": "Olinda e o Recife foram fundados pelos holandeses como bases militares.",
+   "E": "Olinda era uma vila mineradora, e o Recife, um centro de criação de gado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Essa diferença está na base da Guerra dos Mascates.\n\n- **B:** Está **invertido**.\n- **C:** Estavam na **mesma** capitania.\n- **D:** São de origem **portuguesa**.\n- **E:** Nenhuma das duas teve essa função.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0002",
+  "topico": "PEHIS-03",
+  "enunciado": "O nome da cidade do Recife tem origem",
+  "alternativas": {
+   "A": "no título de nobreza de Maurício de Nassau.",
+   "B": "na barreira de pedras que protege o porto.",
+   "C": "em uma palavra holandesa que significa \"ponte\".",
+   "D": "em um engenho construído às margens do Capibaribe.",
+   "E": "no sobrenome do seu primeiro donatário."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São os **arrecifes**, citados já no Foral de 1537.\n\n- **A:** O nome ligado a ele é **Cidade Maurícia**.\n- **C:** O nome é anterior aos holandeses.\n- **D:** Não tem relação com engenho.\n- **E:** O donatário foi **Duarte Coelho**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0003",
+  "topico": "PEHIS-03",
+  "enunciado": "Em 1631, os holandeses incendiaram Olinda e concentraram-se no Recife. Entre as razões dessa escolha está o fato de o Recife",
+  "alternativas": {
+   "A": "ficar no interior, longe do alcance dos navios espanhóis.",
+   "B": "estar em uma colina alta, de onde se controlava toda a região.",
+   "C": "ser a capital da capitania desde a chegada de Duarte Coelho.",
+   "D": "ter porto e terreno plano cercado de águas, mais fácil de defender.",
+   "E": "ter mais igrejas católicas, usadas como quartéis pelos invasores."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Lembrava as cidades holandesas e abrigava o porto do açúcar.\n\n- **A:** O Recife fica no **litoral**.\n- **B:** Quem fica na colina é **Olinda**.\n- **C:** A sede era **Olinda**.\n- **E:** As igrejas ricas estavam em **Olinda**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0004",
+  "topico": "PEHIS-03",
+  "enunciado": "A chamada Cidade Maurícia (*Mauritsstad*) corresponde",
+  "alternativas": {
+   "A": "à vila fundada por Duarte Coelho no alto das colinas de Olinda.",
+   "B": "ao povoado principal do Quilombo dos Palmares, em Alagoas.",
+   "C": "ao forte construído pelos holandeses na ilha de Itamaracá.",
+   "D": "à área urbanizada por Nassau na ilha de Antônio Vaz, no Recife.",
+   "E": "ao arraial onde Matias de Albuquerque organizou a resistência."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Teve ruas planejadas, canais, pontes e palácios.\n\n- **A:** Essa é **Olinda**.\n- **B:** Esse é o **Macaco**.\n- **C:** Esse é o **Forte Orange**.\n- **E:** Esse é o **Arraial do Bom Jesus**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0005",
+  "topico": "PEHIS-03",
+  "enunciado": "Em que ano o Recife passou a ser a capital da província de Pernambuco?",
+  "alternativas": {
+   "A": "Ano de 1710.",
+   "B": "Ano de 1537.",
+   "C": "Ano de 1827.",
+   "D": "Ano de 1654.",
+   "E": "Ano de 1889."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Quatro anos antes, em 1823, havia sido elevado a cidade.\n\n- **A:** É o ano ligado à elevação a **vila** e à Guerra dos Mascates.\n- **B:** É o ano do **Foral de Olinda**.\n- **D:** É o ano da **expulsão dos holandeses**.\n- **E:** É o ano da **Proclamação da República**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0006",
+  "topico": "PEHIS-03",
+  "enunciado": "Olinda e Recife comemoram aniversário no mesmo dia, 12 de março. Isso se explica porque",
+  "alternativas": {
+   "A": "as duas formavam um só município, dividido apenas no século XX.",
+   "B": "o Foral de Olinda, de 1537, menciona também o porto dos arrecifes.",
+   "C": "as duas aderiram à Revolução Pernambucana nessa data.",
+   "D": "as duas foram elevadas a cidade por D. Pedro I, em 1823.",
+   "E": "as duas foram libertadas dos holandeses nessa data."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O documento é a referência para as duas cidades.\n\n- **A:** Já eram separadas desde o século **XVIII**.\n- **C:** A revolução começou em **6 de março** de 1817.\n- **D:** Em 1823, só o **Recife** foi elevado a cidade.\n- **E:** A rendição foi em **janeiro** de 1654.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0007",
+  "topico": "PEHIS-03",
+  "enunciado": "O centro histórico de Olinda foi reconhecido em 1982 como",
+  "alternativas": {
+   "A": "Patrimônio Mundial, pela UNESCO.",
+   "B": "Patrimônio Imaterial, pelo Iphan.",
+   "C": "Capital Brasileira da Cultura, pela UNESCO.",
+   "D": "Reserva da Biosfera, pela ONU.",
+   "E": "Capital de Pernambuco, pela Assembleia estadual."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Foi o segundo centro histórico brasileiro com o título, após Ouro Preto.\n\n- **B:** Centro histórico é bem **material**.\n- **C:** Esse título é de **2006** e não é da UNESCO.\n- **D:** Trata-se de título **ambiental**.\n- **E:** A capital é o **Recife**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0008",
+  "topico": "PEHIS-03",
+  "enunciado": "Criados pela lei de 11 de agosto de 1827, os primeiros cursos jurídicos do Brasil foram instalados em",
+  "alternativas": {
+   "A": "Olinda e Salvador.",
+   "B": "Igarassu e São Vicente.",
+   "C": "Recife e Rio de Janeiro.",
+   "D": "Salvador e Ouro Preto.",
+   "E": "Olinda e São Paulo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O curso de Olinda foi transferido para o Recife em 1854.\n\n- **A:** O segundo curso foi em **São Paulo**.\n- **B:** São vilas do século XVI, sem relação com os cursos.\n- **C:** O curso pernambucano nasceu em **Olinda**, e o outro, em São Paulo.\n- **D:** Nenhuma das duas recebeu esses primeiros cursos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0009",
+  "topico": "PEHIS-03",
+  "enunciado": "Entre 1837 e 1844, o Recife passou por um conjunto de obras de modernização, com abertura de ruas e contratação de engenheiros franceses, como Vauthier, autor do projeto do Teatro de Santa Isabel. Governava a província",
+  "alternativas": {
+   "A": "o Conde da Boa Vista.",
+   "B": "o Conde de Nassau.",
+   "C": "Paes de Andrade.",
+   "D": "o Conde da Cunha.",
+   "E": "Agamenon Magalhães."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** É Francisco do Rego Barros, presidente da província no período.\n\n- **B:** Governou de **1637 a 1644**, dois séculos antes.\n- **C:** Liderou a Confederação do Equador, em **1824**.\n- **D:** Foi vice-rei do Brasil no século **XVIII**.\n- **E:** Foi interventor de **1937 a 1945**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0010",
+  "topico": "PEHIS-03",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre a formação de Olinda e do Recife.",
+  "alternativas": {
+   "A": "Olinda foi construída sobre colinas, posição favorável à defesa.",
+   "B": "A sinagoga Kahal Zur Israel, no Recife, data do período holandês.",
+   "C": "O Recife cresceu entre os rios Capibaribe e Beberibe.",
+   "D": "A elevação do Recife a vila contrariou os interesses da elite de Olinda.",
+   "E": "Maurício de Nassau ordenou o incêndio de Olinda ao chegar a Pernambuco."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O incêndio foi em **1631**, e Nassau só chegou em **1637**. As demais afirmações estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0011",
+  "topico": "PEHIS-03",
+  "enunciado": "Relacione as colunas e assinale a alternativa com a sequência correta.\n\n1. Olinda\n\n2. Recife\n\n( ) Sede inicial da capitania de Pernambuco.\n\n( ) Local da Cidade Maurícia.\n\n( ) Povoado dos comerciantes chamados de mascates.\n\n( ) Vila associada à nobreza da terra.",
+  "alternativas": {
+   "A": "2 – 1 – 1 – 2.",
+   "B": "1 – 1 – 2 – 2.",
+   "C": "1 – 2 – 2 – 1.",
+   "D": "2 – 2 – 1 – 1.",
+   "E": "1 – 2 – 1 – 2."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **Olinda** foi a sede da capitania e reunia a nobreza da terra. No **Recife** ficavam a Cidade Maurícia e os mascates.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-03-0012",
+  "topico": "PEHIS-03",
+  "enunciado": "O Recife é conhecido como \"Veneza Brasileira\" em razão",
+  "alternativas": {
+   "A": "da imigração italiana ocorrida no século XVI.",
+   "B": "das colinas onde a cidade foi construída.",
+   "C": "dos rios, canais e pontes que cortam a cidade.",
+   "D": "da república proclamada em 1817 com esse nome.",
+   "E": "do carnaval de máscaras trazido pelos holandeses."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A paisagem urbana lembra a da cidade italiana.\n\n- **A:** Não houve essa imigração.\n- **B:** Colinas são marca de **Olinda**.\n- **D:** Não houve república com esse nome.\n- **E:** O apelido não vem do carnaval.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEHIS-07-0001",
+  "topico": "PEHIS-07",
+  "enunciado": "Assinale a alternativa que apresenta um doce típico de Pernambuco, feito com camadas finas de massa e recheio de goiabada.",
+  "alternativas": {
+   "A": "Rocambole de Lagoa Dourada",
+   "B": "Cocada baiana",
+   "C": "Torta Marta Rocha",
+   "D": "Cuca",
+   "E": "Bolo de rolo"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É patrimônio imaterial do Estado.\n\n- **A:** É de **Minas Gerais** e tem massa grossa.\n- **B:** É feita de **coco**, sem massa em camadas.\n- **C:** É do **Paraná**.\n- **D:** É de tradição **alemã**, comum no Sul.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0002",
+  "topico": "PEHIS-07",
+  "enunciado": "O nome \"frevo\" está associado à ideia de",
+  "alternativas": {
+   "A": "frevoada, nome de um pássaro do mangue.",
+   "B": "freio, pela marcha lenta dos blocos.",
+   "C": "fervura, pela agitação dos foliões.",
+   "D": "frio, por ser dançado nas madrugadas.",
+   "E": "freguesia, por ter surgido nas paróquias."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Vem de \"ferver\", na fala popular \"frever\".\n\n- **A:** Não tem relação com pássaro.\n- **B:** O ritmo é **acelerado**.\n- **D:** O sentido é o **contrário**.\n- **E:** Surgiu nas **ruas** do Recife.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0003",
+  "topico": "PEHIS-07",
+  "enunciado": "Sobre os dois tipos de maracatu existentes em Pernambuco, é correto afirmar que",
+  "alternativas": {
+   "A": "o Maracatu Rural nasceu nos portos, e o Nação, nos canaviais.",
+   "B": "o Maracatu Nação é de baque virado, e o Rural, de baque solto.",
+   "C": "o Maracatu Nação é de baque solto, e o Rural, de baque virado.",
+   "D": "o caboclo de lança é a figura central do Maracatu Nação.",
+   "E": "os dois são danças juninas, próprias do Sertão do Araripe."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O Nação é ligado ao Recife; o Rural, à Zona da Mata Norte.\n\n- **A:** O **Rural** nasceu entre trabalhadores dos canaviais.\n- **C:** Está **invertido**.\n- **D:** É figura do Maracatu **Rural**.\n- **E:** Pertencem ao **carnaval**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0004",
+  "topico": "PEHIS-07",
+  "enunciado": "O cortejo com rei, rainha, dama do paço e calunga, ao som das alfaias, com origem na coroação dos Reis do Congo, caracteriza",
+  "alternativas": {
+   "A": "a ciranda.",
+   "B": "o pastoril.",
+   "C": "o caboclinho.",
+   "D": "o cavalo-marinho.",
+   "E": "o Maracatu Nação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A calunga é a boneca que guarda a força espiritual do grupo.\n\n- **A:** É dança de **roda**.\n- **B:** É auto de **Natal**, com cordões azul e encarnado.\n- **C:** Tem inspiração **indígena**, com penas e preaca.\n- **D:** É teatro com música e dança da **Mata Norte**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0005",
+  "topico": "PEHIS-07",
+  "enunciado": "Entre os tipos de frevo, o de rua distingue-se por ser",
+  "alternativas": {
+   "A": "cantado por um coral feminino.",
+   "B": "tocado só com pau e corda.",
+   "C": "instrumental, sem letra.",
+   "D": "tocado com alfaias e gonguê.",
+   "E": "cantado por um solista."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É tocado por orquestra de metais e serve à dança, o passo.\n\n- **A:** É o frevo de **bloco**.\n- **B:** É o frevo de **bloco**.\n- **D:** São instrumentos do **maracatu**.\n- **E:** É o frevo-**canção**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0006",
+  "topico": "PEHIS-07",
+  "enunciado": "Assinale a alternativa que apresenta um bem cultural que NÃO é originário de Pernambuco.",
+  "alternativas": {
+   "A": "Maracatu de Baque Solto",
+   "B": "Paneleiras de Goiabeiras",
+   "C": "Feira de Caruaru",
+   "D": "Frevo",
+   "E": "Cavalo-Marinho"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É de Vitória, no **Espírito Santo**.\n\n- **A:** É da Zona da Mata Norte pernambucana.\n- **C:** É de Pernambuco, registrada pelo Iphan em 2006.\n- **D:** Surgiu no Recife.\n- **E:** É tradição da Zona da Mata Norte pernambucana.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0007",
+  "topico": "PEHIS-07",
+  "enunciado": "O frevo recebeu dois reconhecimentos como patrimônio imaterial. Assinale a alternativa que os indica corretamente.",
+  "alternativas": {
+   "A": "UNESCO, em 2007, e Iphan, em 2012",
+   "B": "UNESCO, em 1978, e Iphan, em 2007",
+   "C": "Iphan, em 2014, e UNESCO, em 2021",
+   "D": "Iphan, em 2007, e UNESCO, em 2012",
+   "E": "Iphan, em 1982, e UNESCO, em 2006"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O primeiro é nacional; o segundo, mundial.\n\n- **A:** Está **invertido**.\n- **B:** 1978 é o ano do **Galo da Madrugada**.\n- **C:** 2014 é o ano do registro dos **maracatus**.\n- **E:** 1982 é o ano do título de **Olinda**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0008",
+  "topico": "PEHIS-07",
+  "enunciado": "Assinale a alternativa que associa corretamente o município à sua manifestação tradicional.",
+  "alternativas": {
+   "A": "Bezerros – papangus",
+   "B": "Nazaré da Mata – caretas",
+   "C": "Serrita – bonecos gigantes",
+   "D": "Triunfo – maracatu rural",
+   "E": "Pesqueira – Paixão de Cristo"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Os mascarados são a marca do carnaval da cidade.\n\n- **B:** Em Nazaré, é o **maracatu rural**.\n- **C:** Em Serrita, é a **Missa do Vaqueiro**.\n- **D:** Em Triunfo, são os **caretas**.\n- **E:** Em Pesqueira, são os **caiporas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0009",
+  "topico": "PEHIS-07",
+  "enunciado": "Um grupo de turistas deseja assistir ao espetáculo da Paixão de Cristo encenado ao ar livre em Nova Jerusalém. O destino correto é o município de",
+  "alternativas": {
+   "A": "Igarassu.",
+   "B": "Olinda.",
+   "C": "Exu.",
+   "D": "Caruaru.",
+   "E": "Brejo da Madre de Deus."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A cidade-teatro fica no distrito de Fazenda Nova.\n\n- **A:** É um dos primeiros núcleos da **colonização**.\n- **B:** É conhecida pelo **carnaval** e pelo centro histórico.\n- **C:** É a terra de **Luiz Gonzaga**.\n- **D:** É conhecida pela **feira** e pelo **São João**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0010",
+  "topico": "PEHIS-07",
+  "enunciado": "Relacione os nomes às áreas de atuação e assinale a alternativa com a sequência correta.\n\n1. Mestre Vitalino\n\n2. J. Borges\n\n3. Capiba\n\n4. Lia de Itamaracá\n\n( ) Xilogravura e cordel.\n\n( ) Ciranda.\n\n( ) Bonecos de barro.\n\n( ) Composição de frevos.",
+  "alternativas": {
+   "A": "2 – 4 – 1 – 3.",
+   "B": "1 – 4 – 2 – 3.",
+   "C": "2 – 3 – 1 – 4.",
+   "D": "3 – 4 – 1 – 2.",
+   "E": "2 – 1 – 4 – 3."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** **J. Borges**: xilogravura e cordel. **Lia de Itamaracá**: ciranda. **Mestre Vitalino**: barro, em Caruaru. **Capiba**: frevos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0011",
+  "topico": "PEHIS-07",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre a cultura popular pernambucana.",
+  "alternativas": {
+   "A": "O passo do frevo tem relação com os movimentos da capoeira.",
+   "B": "O mamulengo é uma forma de teatro de bonecos.",
+   "C": "A cartola é um doce feito com banana e queijo.",
+   "D": "O xaxado é uma dança de roda típica do litoral, criada por pescadores.",
+   "E": "O bolo Souza Leão leva massa de mandioca e leite de coco."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O **xaxado** é dança do **Sertão**, ligada aos cangaceiros. A dança de roda do litoral é a **ciranda**. As demais estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-07-0012",
+  "topico": "PEHIS-07",
+  "enunciado": "O bolo Souza Leão combina técnica de confeitaria europeia com massa de mandioca e leite de coco e surgiu em engenhos da Zona da Mata. Por essas características, ele é um bom exemplo",
+  "alternativas": {
+   "A": "da preservação de receitas europeias sem adaptação local.",
+   "B": "da influência holandesa, trazida no governo de Nassau.",
+   "C": "da mistura de influências culturais na culinária açucareira.",
+   "D": "da culinária de imigrantes italianos do século XX.",
+   "E": "da culinária sertaneja, baseada na carne e no queijo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Junta saberes europeus, indígenas e o trabalho das cozinhas dos engenhos.\n\n- **A:** A receita foi **adaptada** com mandioca e coco.\n- **B:** Surgiu no século **XIX**.\n- **D:** Não tem essa origem.\n- **E:** Vem da **Zona da Mata**.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

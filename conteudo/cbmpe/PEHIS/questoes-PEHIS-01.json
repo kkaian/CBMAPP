@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEHIS-01-0001",
+  "topico": "PEHIS-01",
+  "enunciado": "A capitania de Pernambuco foi doada, em 1534, a um fidalgo que se instalou na região com a família e fundou Olinda. Trata-se de",
+  "alternativas": {
+   "A": "Tomé de Sousa.",
+   "B": "Duarte Coelho.",
+   "C": "Pero Lopes de Sousa.",
+   "D": "Martim Afonso de Sousa.",
+   "E": "Matias de Albuquerque."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Recebeu a carta de doação em 1534 e desembarcou em 1535, com a esposa, Brites de Albuquerque.\n\n- **A:** Foi o primeiro **governador-geral**, com sede em Salvador, a partir de 1549.\n- **C:** Foi donatário de **Itamaracá**, entre outras terras.\n- **D:** Foi donatário de **São Vicente**.\n- **E:** Organizou a resistência aos **holandeses**, no século XVII.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0002",
+  "topico": "PEHIS-01",
+  "enunciado": "Nas primeiras décadas do século XVI, antes da ocupação efetiva do território, a principal atividade econômica dos portugueses no litoral pernambucano foi",
+  "alternativas": {
+   "A": "a extração do pau-brasil, por meio do escambo com os indígenas.",
+   "B": "a produção de café, feita por imigrantes assalariados vindos da Europa.",
+   "C": "o cultivo do algodão, destinado às fábricas inglesas.",
+   "D": "a mineração de ouro, com mão de obra africana.",
+   "E": "a criação de gado, voltada para a exportação de carne."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O indígena cortava e transportava a madeira em troca de ferramentas e tecidos.\n\n- **B:** É do século **XIX**, no Sudeste.\n- **C:** Isso cresceu no fim do século **XVIII**.\n- **D:** O ouro ganhou peso só no fim do século XVII, em **Minas Gerais**.\n- **E:** A pecuária veio depois e servia ao consumo **interno**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0003",
+  "topico": "PEHIS-01",
+  "enunciado": "No sistema de capitanias hereditárias, o documento que estabelecia os direitos e os deveres do donatário, inclusive quanto aos tributos, era",
+  "alternativas": {
+   "A": "o Regimento de 1548.",
+   "B": "o Tratado de Tordesilhas.",
+   "C": "o foral.",
+   "D": "a sesmaria.",
+   "E": "a carta de doação."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Fixava obrigações, impostos e direitos na capitania.\n\n- **A:** Criou o **Governo-Geral**.\n- **B:** Dividiu terras entre **Portugal e Espanha**, em 1494.\n- **D:** Era o **lote de terra** que o donatário distribuía para cultivo.\n- **E:** Era o documento que **entregava** a capitania ao donatário.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0004",
+  "topico": "PEHIS-01",
+  "enunciado": "Sobre os poderes do donatário em uma capitania hereditária, é correto afirmar que ele",
+  "alternativas": {
+   "A": "perdia a capitania ao morrer, sem deixá-la aos filhos.",
+   "B": "era escolhido pelos colonos, em eleição na câmara.",
+   "C": "recebia salário da Coroa para administrar a região.",
+   "D": "era proprietário da terra e podia vendê-la a estrangeiros.",
+   "E": "podia distribuir sesmarias, mas não vender a capitania."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Tinha a **posse** hereditária; o rei continuava dono da terra.\n\n- **A:** A posse era **hereditária**.\n- **B:** Era escolhido pelo **rei**.\n- **C:** Colonizava com **recursos próprios**.\n- **D:** Não tinha a propriedade e **não podia vender**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0005",
+  "topico": "PEHIS-01",
+  "enunciado": "A maior parte das capitanias hereditárias fracassou. Entre as que prosperaram no século XVI, destacaram-se",
+  "alternativas": {
+   "A": "Itamaracá e Ilhéus.",
+   "B": "Bahia e Espírito Santo.",
+   "C": "Pernambuco e São Vicente.",
+   "D": "Maranhão e Ceará.",
+   "E": "Porto Seguro e Rio Grande."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** As duas tiveram ocupação efetiva e produção de açúcar.\n\n- **A:** Tiveram grandes dificuldades e baixa ocupação.\n- **B:** A capitania da Bahia fracassou, e a Coroa a retomou para instalar o Governo-Geral.\n- **D:** A colonização dessas áreas não avançou no período.\n- **E:** Não prosperaram no período.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0006",
+  "topico": "PEHIS-01",
+  "enunciado": "Entre os fatores que ajudam a explicar o êxito inicial da capitania de Pernambuco, é correto citar",
+  "alternativas": {
+   "A": "a ausência de conflitos com indígenas, que aceitaram a ocupação de modo pacífico.",
+   "B": "o apoio militar dos franceses, aliados de Duarte Coelho contra os espanhóis.",
+   "C": "a proibição do trabalho escravo, que atraiu imigrantes livres para as lavouras.",
+   "D": "a presença do donatário, a produção de açúcar e a aliança com os tabajaras.",
+   "E": "a descoberta de minas de prata, exploradas pela Coroa desde a chegada do donatário."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Duarte Coelho veio pessoalmente, atraiu colonos, plantou cana e fez alianças.\n\n- **A:** Houve **guerra**, sobretudo com os caetés.\n- **B:** Os franceses eram **rivais** dos portugueses.\n- **C:** A lavoura se baseou na **escravidão**.\n- **E:** Não houve essa descoberta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0007",
+  "topico": "PEHIS-01",
+  "enunciado": "Nos primeiros tempos da colonização de Pernambuco, os povos indígenas tiveram posições diferentes diante dos portugueses. A esse respeito, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Os caetés resistiram aos portugueses, enquanto os tabajaras se aliaram a eles.",
+   "B": "Caetés e tabajaras se uniram para expulsar os franceses da capitania.",
+   "C": "Os dois povos foram trazidos da Bahia para trabalhar nos engenhos.",
+   "D": "Os dois povos viviam no Sertão e só conheceram os europeus no século XVIII.",
+   "E": "Os tabajaras resistiram aos portugueses, enquanto os caetés se aliaram a eles."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A aliança com os tabajaras foi reforçada pela união de Jerônimo de Albuquerque com a filha de Arcoverde.\n\n- **B:** Os caetés tiveram proximidade com os **franceses**.\n- **C:** Já **habitavam** a região.\n- **D:** Os dois viviam no **litoral** e tiveram contato desde o século XVI.\n- **E:** Está **invertido**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0008",
+  "topico": "PEHIS-01",
+  "enunciado": "Após a partida e a morte de Duarte Coelho, a administração da capitania de Pernambuco ficou, por um período, com",
+  "alternativas": {
+   "A": "Maurício de Nassau, conde alemão.",
+   "B": "Brites de Albuquerque, sua esposa.",
+   "C": "Mem de Sá, fidalgo português.",
+   "D": "Clara Camarão, líder indígena.",
+   "E": "Maria do Espírito Santo, filha de Arcoverde."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Governou com o apoio do irmão, Jerônimo de Albuquerque, enquanto os filhos eram menores.\n\n- **A:** Governou de **1637 a 1644**, pela Companhia das Índias Ocidentais.\n- **C:** Foi **governador-geral** do Brasil.\n- **D:** É lembrada pela luta contra os **holandeses**, no século XVII.\n- **E:** Uniu-se a **Jerônimo de Albuquerque**; não governou a capitania.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0009",
+  "topico": "PEHIS-01",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre a colonização de Pernambuco no século XVI.",
+  "alternativas": {
+   "A": "Duarte Coelho deu à capitania o nome de Nova Lusitânia.",
+   "B": "Igarassu e Olinda estão entre os primeiros núcleos de povoamento da capitania.",
+   "C": "A presença de franceses no litoral contribuiu para a decisão de ocupar a terra.",
+   "D": "A criação do Governo-Geral, em 1548, extinguiu de imediato as capitanias hereditárias.",
+   "E": "As epidemias trazidas pelos europeus causaram grande mortalidade entre os indígenas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O **Governo-Geral** centralizou a administração, mas as capitanias **continuaram existindo**. As demais afirmações estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0010",
+  "topico": "PEHIS-01",
+  "enunciado": "Analise as assertivas sobre os primeiros contatos e a colonização de Pernambuco e assinale a alternativa que aponta as corretas.\n\nI. As feitorias eram depósitos no litoral, usados no comércio do pau-brasil.\n\nII. Itamaracá e Pernambuco foram, na origem, uma única capitania, doada a Duarte Coelho.\n\nIII. A capitania de Pernambuco incluía terras que hoje pertencem a Alagoas.\n\nIV. O escambo consistia na troca de trabalho e produtos por objetos, sem pagamento de salário.",
+  "alternativas": {
+   "A": "Apenas I e II.",
+   "B": "Apenas II e III.",
+   "C": "Apenas I, II e IV.",
+   "D": "Apenas II, III e IV.",
+   "E": "Apenas I, III e IV."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A II está errada: **Itamaracá** era outra capitania, doada a **Pero Lopes de Sousa**. As demais estão corretas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0011",
+  "topico": "PEHIS-01",
+  "enunciado": "Um historiador escreve que o contato entre europeus e nativos, no litoral de Pernambuco, \"não teve uma só face\". Qual conjunto de fatos sustenta melhor essa afirmação?",
+  "alternativas": {
+   "A": "Houve isolamento, pois os povos do litoral se mudaram para o Sertão antes de 1500.",
+   "B": "Houve apenas guerras, pois nenhum povo indígena aceitou negociar com os europeus.",
+   "C": "Houve apenas cooperação, já que os indígenas receberam terras e salários dos colonos.",
+   "D": "Houve igualdade jurídica, garantida aos indígenas pela carta de doação da capitania.",
+   "E": "Houve escambo, alianças por casamento, guerras, escravização e mortes por epidemias."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Reúne cooperação, conflito e violência, o que mostra várias faces do contato.\n\n- **A:** Os contatos e conflitos se deram no próprio **litoral**.\n- **B:** Os **tabajaras** se aliaram aos portugueses.\n- **C:** Houve guerra e **escravização**.\n- **D:** A carta tratava dos poderes do **donatário**.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-01-0012",
+  "topico": "PEHIS-01",
+  "enunciado": "A decisão da Coroa portuguesa de implantar as capitanias hereditárias, na década de 1530, relaciona-se principalmente com",
+  "alternativas": {
+   "A": "a derrota dos holandeses, que haviam destruído os engenhos do litoral.",
+   "B": "a chegada da família real ao Brasil, que exigiu nova divisão das terras.",
+   "C": "o receio de perder a terra e a falta de recursos próprios para colonizá-la.",
+   "D": "a crise do açúcar das Antilhas, que abriu mercado para o Brasil.",
+   "E": "o desejo de libertar os indígenas e reduzir o tráfico de africanos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Entregar a tarefa a particulares ocupava o território com pouco gasto da Coroa.\n\n- **A:** Os holandeses foram expulsos em **1654**.\n- **B:** A família real chegou em **1808**.\n- **D:** A concorrência das Antilhas é da segunda metade do século **XVII**.\n- **E:** Não era o objetivo; a colonização ampliou a **escravidão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

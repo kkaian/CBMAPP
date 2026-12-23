@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEHIS-04-0001",
+  "topico": "PEHIS-04",
+  "enunciado": "A ocupação holandesa em Pernambuco, no século XVII, foi conduzida por uma empresa de comércio e guerra. Trata-se da Companhia",
+  "alternativas": {
+   "A": "das Índias Orientais.",
+   "B": "Geral de Comércio do Brasil.",
+   "C": "de Jesus.",
+   "D": "das Índias Ocidentais.",
+   "E": "de Comércio de Pernambuco e Paraíba."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Criada em 1621, atuava na América e na África.\n\n- **A:** Atuava na **Ásia**.\n- **B:** Era **portuguesa** e ajudou na expulsão dos holandeses.\n- **C:** É uma **ordem religiosa** católica.\n- **E:** É do século **XVIII**, criada por Pombal.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0002",
+  "topico": "PEHIS-04",
+  "enunciado": "O principal interesse dos holandeses ao invadir Pernambuco, em 1630, era",
+  "alternativas": {
+   "A": "libertar as pessoas escravizadas nos engenhos.",
+   "B": "apoiar a independência da colônia.",
+   "C": "controlar a produção e o comércio do açúcar.",
+   "D": "converter os indígenas ao catolicismo.",
+   "E": "explorar as minas de ouro do Sertão."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Pernambuco era a principal região produtora.\n\n- **A:** Eles **mantiveram** e ampliaram a escravidão.\n- **B:** Queriam **dominar** a região.\n- **D:** Os holandeses eram **protestantes**.\n- **E:** O ouro foi achado depois, em **Minas Gerais**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0003",
+  "topico": "PEHIS-04",
+  "enunciado": "A União Ibérica (1580–1640) ajuda a explicar a invasão holandesa em Pernambuco porque",
+  "alternativas": {
+   "A": "uniu Portugal à Espanha, inimiga da Holanda, que perdeu acesso ao açúcar.",
+   "B": "entregou o Nordeste aos franceses, aliados dos holandeses.",
+   "C": "transferiu a corte portuguesa para o Recife, o que atraiu os invasores.",
+   "D": "separou Portugal da Espanha, o que deixou o Brasil sem governo.",
+   "E": "uniu Portugal à Holanda, que recebeu Pernambuco como pagamento de dívida."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O rei espanhol proibiu o comércio dos holandeses com as terras portuguesas.\n\n- **B:** Isso não ocorreu.\n- **C:** A corte só veio ao Brasil em **1808**, e para o Rio.\n- **D:** O fim da união é que separou os dois, em **1640**.\n- **E:** A união foi com a **Espanha**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0004",
+  "topico": "PEHIS-04",
+  "enunciado": "Entre as ações do governo de Maurício de Nassau (1637–1644), é correto citar",
+  "alternativas": {
+   "A": "a mudança da sede do governo para Olinda e a destruição do Recife.",
+   "B": "a abolição da escravidão e a divisão das terras dos engenhos.",
+   "C": "a troca da cana pelo café e o fim das exportações.",
+   "D": "a proibição do culto católico e a expulsão de todos os judeus.",
+   "E": "o crédito aos senhores de engenho e a relativa tolerância religiosa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As medidas buscavam recuperar a produção e reduzir conflitos.\n\n- **A:** Ele **urbanizou** o Recife.\n- **B:** Ele **ampliou** o tráfico de africanos.\n- **C:** A economia seguiu baseada no **açúcar**.\n- **D:** Houve **tolerância** a católicos e judeus.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0005",
+  "topico": "PEHIS-04",
+  "enunciado": "Artistas e cientistas acompanharam o governo de Nassau. Assinale a alternativa que associa corretamente o nome à atuação.",
+  "alternativas": {
+   "A": "Willem Piso – pintura de paisagens",
+   "B": "Domingos Calabar – arquitetura",
+   "C": "Albert Eckhout – medicina",
+   "D": "Georg Marcgraf – comando militar",
+   "E": "Frans Post – pintura de paisagens"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Pintou engenhos, vilas e a natureza da região.\n\n- **A:** Foi **médico** e estudou doenças e plantas.\n- **B:** Foi o morador que passou para o **lado holandês**.\n- **C:** Foi **pintor** de pessoas, frutas e animais.\n- **D:** Foi **naturalista** e astrônomo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0006",
+  "topico": "PEHIS-04",
+  "enunciado": "A Insurreição Pernambucana, encerrada em 1654, teve como resultado",
+  "alternativas": {
+   "A": "a proclamação de uma república em Pernambuco.",
+   "B": "a volta de D. Pedro I ao trono do Brasil.",
+   "C": "a expulsão dos holandeses de Pernambuco.",
+   "D": "a perda da comarca de Alagoas por Pernambuco.",
+   "E": "a elevação do Recife à categoria de vila."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A rendição foi assinada na Campina do Taborda.\n\n- **A:** Isso ocorreu em **1817**.\n- **B:** Era o objetivo dos **Cabanos**, no século XIX.\n- **D:** Foi castigo pela revolução de **1817**.\n- **E:** Está ligada a **1710**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0007",
+  "topico": "PEHIS-04",
+  "enunciado": "Entre os líderes da luta contra os holandeses, na Insurreição Pernambucana, estão",
+  "alternativas": {
+   "A": "Domingos José Martins, Padre João Ribeiro e Leão Coroado.",
+   "B": "André Vidal de Negreiros, Henrique Dias e Filipe Camarão.",
+   "C": "Ganga Zumba, Zumbi e Domingos Jorge Velho.",
+   "D": "Pedro Ivo, Nunes Machado e Borges da Fonseca.",
+   "E": "Frei Caneca, Paes de Andrade e Cipriano Barata."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Com João Fernandes Vieira, são os nomes mais lembrados.\n\n- **A:** São da **Revolução de 1817**.\n- **C:** Ligam-se a **Palmares**; o último o destruiu.\n- **D:** São da **Praieira** (1848).\n- **E:** São da **Confederação do Equador** (1824).",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0008",
+  "topico": "PEHIS-04",
+  "enunciado": "As batalhas dos Guararapes, ocorridas em 1648 e 1649, foram travadas entre",
+  "alternativas": {
+   "A": "luso-brasileiros e holandeses.",
+   "B": "praieiros e guabirus.",
+   "C": "olindenses e mascates.",
+   "D": "cabanos e tropas da Regência.",
+   "E": "quilombolas e bandeirantes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** As vitórias abriram caminho para a rendição de 1654.\n\n- **B:** É a **Praieira** (1848).\n- **C:** É a **Guerra dos Mascates** (1710).\n- **D:** É a **Guerra dos Cabanos** (1832 a 1835).\n- **E:** É a guerra contra **Palmares**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0009",
+  "topico": "PEHIS-04",
+  "enunciado": "Após a saída de Nassau, em 1644, a relação entre a Companhia e os senhores de engenho piorou, sobretudo por causa",
+  "alternativas": {
+   "A": "da nomeação de Calabar para governar a capitania.",
+   "B": "da entrega dos engenhos aos indígenas aliados dos holandeses.",
+   "C": "da transferência do governo holandês para Salvador.",
+   "D": "da cobrança das dívidas feitas para recuperar os engenhos.",
+   "E": "da abolição do tráfico, que deixou os engenhos sem mão de obra."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A Companhia queria reduzir gastos e receber o que havia emprestado.\n\n- **A:** Calabar foi executado em **1635**.\n- **B:** Isso não ocorreu.\n- **C:** Salvador foi retomada em **1625**.\n- **E:** O tráfico **continuou**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0010",
+  "topico": "PEHIS-04",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma sobre a presença holandesa em Pernambuco e assinale a alternativa com a sequência correta.\n\n( ) Durou de 1630 a 1654, com mais tempo de guerra do que de paz.\n\n( ) Nassau governou durante todo esse período.\n\n( ) A religião oficial dos invasores era protestante.\n\n( ) A expulsão contou com o apoio aberto da Coroa portuguesa desde 1645.",
+  "alternativas": {
+   "A": "V – V – F – F.",
+   "B": "V – F – V – F.",
+   "C": "F – V – V – V.",
+   "D": "F – F – V – F.",
+   "E": "V – F – F – V."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Nassau governou só de **1637 a 1644**. No início, a Coroa **não apoiou abertamente** a revolta, pois negociava com a Holanda. A primeira e a terceira são verdadeiras.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0011",
+  "topico": "PEHIS-04",
+  "enunciado": "Terminada a guerra, espalhou-se em Pernambuco a ideia de que a terra havia sido restaurada \"à custa do sangue, das vidas e das fazendas\" de seus moradores. Essa ideia contribuiu para",
+  "alternativas": {
+   "A": "encerrar as disputas entre as elites de Olinda e do Recife.",
+   "B": "acabar com a escravidão nos engenhos destruídos pela guerra.",
+   "C": "defender o retorno dos holandeses ao governo da capitania.",
+   "D": "fortalecer o nativismo e a cobrança por privilégios diante da Coroa.",
+   "E": "fortalecer a gratidão à Coroa, vista como única autora da vitória."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O orgulho pela vitória alimentou conflitos posteriores com Portugal.\n\n- **A:** As disputas **cresceram** e levaram à Guerra dos Mascates.\n- **B:** A escravidão **continuou**.\n- **C:** A memória exaltava a **expulsão** deles.\n- **E:** O sentido é o **contrário**: o mérito era dos moradores.",
+  "dificuldade": 3,
+  "tipo": "interpretacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEHIS-04-0012",
+  "topico": "PEHIS-04",
+  "enunciado": "Uma das consequências da expulsão dos holandeses para a economia pernambucana foi",
+  "alternativas": {
+   "A": "a concorrência do açúcar das Antilhas.",
+   "B": "o aumento imediato do preço do açúcar.",
+   "C": "a descoberta de ouro na Zona da Mata.",
+   "D": "o fim do tráfico de africanos escravizados.",
+   "E": "a troca da cana pela fruticultura irrigada."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Os holandeses levaram para o Caribe a técnica e o capital.\n\n- **B:** O preço **caiu**.\n- **C:** Não houve essa descoberta.\n- **D:** O tráfico seguiu até **1850**.\n- **E:** É atividade **recente**, no São Francisco.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
