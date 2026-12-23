@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-16-0001",
+  "topico": "PEMAT-16",
+  "enunciado": "O valor numérico do polinômio \\(P(x) = 2x^3 - x^2 + 4\\) para \\(x = -1\\) é",
+  "alternativas": {
+   "A": "−3",
+   "B": "3",
+   "C": "7",
+   "D": "5",
+   "E": "1"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(2 \\cdot (-1) - 1 + 4 = 1\\).\n\n- **A:** Errou o sinal do termo independente ao somar.\n- **B:** Errou o sinal do termo \\(x^2\\).\n- **C:** Usou \\((-1)^3 = 1\\) e somou o \\(x^2\\).\n- **D:** É o valor em \\(x = 1\\).",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0002",
+  "topico": "PEMAT-16",
+  "enunciado": "Assinale a alternativa que apresenta um polinômio na variável \\(x\\).",
+  "alternativas": {
+   "A": "\\(x^{-2} + 4x\\)",
+   "B": "\\(\\tfrac{x^3}{2} - 5x + 1\\)",
+   "C": "\\(\\sqrt{x} + 2\\)",
+   "D": "\\(\\tfrac{3}{x} + x\\)",
+   "E": "\\(2^x + 1\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os expoentes de \\(x\\) são naturais. Coeficiente fracionário é permitido.\n\n- **A:** O expoente é negativo.\n- **C:** O expoente é \\(\\tfrac12\\).\n- **D:** O expoente é −1.\n- **E:** A variável está no expoente: é exponencial.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0003",
+  "topico": "PEMAT-16",
+  "enunciado": "O resto da divisão de \\(P(x) = x^4 - 3x^2 + x + 5\\) por \\(x + 2\\) é",
+  "alternativas": {
+   "A": "11",
+   "B": "31",
+   "C": "5",
+   "D": "7",
+   "E": "0"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(P(-2) = 16 - 12 - 2 + 5 = 7\\).\n\n- **A:** Calculou \\(P(2)\\).\n- **B:** Somou o termo \\(3x^2\\) em vez de subtrair.\n- **C:** É o termo independente.\n- **E:** Só seria zero se −2 fosse raiz.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0004",
+  "topico": "PEMAT-16",
+  "enunciado": "O polinômio \\(P(x) = x^3 + kx^2 - 4x - 12\\) é divisível por \\(x - 2\\). O valor de \\(k\\) é",
+  "alternativas": {
+   "A": "3",
+   "B": "−1",
+   "C": "−3",
+   "D": "12",
+   "E": "2"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(P(2) = 8 + 4k - 8 - 12 = 0\\), e \\(k = 3\\).\n\n- **B:** Não satisfaz \\(P(2) = 0\\).\n- **C:** Errou o sinal ao isolar \\(k\\).\n- **D:** Esqueceu de dividir por 4.\n- **E:** Confundiu a raiz com o coeficiente.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0005",
+  "topico": "PEMAT-16",
+  "enunciado": "O domínio da função \\(f(x) = \\dfrac{x - 1}{x^2 - 16}\\), nos números reais, é o conjunto dos reais diferentes de",
+  "alternativas": {
+   "A": "16",
+   "B": "4, apenas",
+   "C": "1",
+   "D": "4 e −4",
+   "E": "1, 4 e −4"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** São os valores que zeram o denominador.\n\n- **A:** 16 é \\(x^2\\), e não \\(x\\).\n- **B:** Esqueceu a raiz negativa.\n- **C:** O 1 zera o numerador: é a **raiz** da função.\n- **E:** O numerador pode ser zero.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0006",
+  "topico": "PEMAT-16",
+  "enunciado": "O grau do polinômio obtido no produto \\((x^3 - 2)(x^2 + x + 1)\\) é",
+  "alternativas": {
+   "A": "5",
+   "B": "1",
+   "C": "3",
+   "D": "6",
+   "E": "2"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O grau do produto é a soma dos graus: \\(3 + 2\\).\n\n- **B:** É a diferença, que valeria para a divisão.\n- **C:** É o maior dos dois graus.\n- **D:** Multiplicou os graus.\n- **E:** É o menor dos dois graus.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0007",
+  "topico": "PEMAT-16",
+  "enunciado": "Sabendo que 1 é raiz de \\(x^3 - 6x^2 + 11x - 6 = 0\\), a soma das **outras** duas raízes é",
+  "alternativas": {
+   "A": "11",
+   "B": "1",
+   "C": "5",
+   "D": "6",
+   "E": "−5"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Dividindo por \\(x - 1\\): \\(x^2 - 5x + 6\\), com raízes 2 e 3.\n\n- **A:** É o coeficiente de \\(x\\) na equação.\n- **B:** É a raiz já conhecida.\n- **D:** É a soma das três raízes, e também o produto das outras duas.\n- **E:** É o coeficiente de \\(x\\) no quociente.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0008",
+  "topico": "PEMAT-16",
+  "enunciado": "A assíntota horizontal do gráfico de \\(f(x) = \\dfrac{6x - 5}{2x + 8}\\) é a reta",
+  "alternativas": {
+   "A": "\\(y = 0\\)",
+   "B": "\\(y = 3\\)",
+   "C": "\\(x = -4\\)",
+   "D": "\\(x = \\tfrac56\\)",
+   "E": "\\(y = -\\tfrac58\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Graus iguais: razão dos coeficientes principais, \\(\\tfrac62\\).\n\n- **A:** Seria assim se o grau do numerador fosse menor.\n- **C:** É a assíntota **vertical**.\n- **D:** É a raiz da função.\n- **E:** É o valor de \\(f(0)\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0009",
+  "topico": "PEMAT-16",
+  "enunciado": "O custo de produção de \\(x\\) coletes é \\(C(x) = 1.200 + 50x\\) reais. Para que o custo médio por colete seja de R$ 60, devem ser produzidos",
+  "alternativas": {
+   "A": "1.200 coletes.",
+   "B": "24 coletes.",
+   "C": "20 coletes.",
+   "D": "11 coletes.",
+   "E": "120 coletes."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{1.200 + 50x}{x} = 60 \\Rightarrow 1.200 = 10x\\).\n\n- **A:** Esqueceu de dividir por 10.\n- **B:** Dividiu 1.200 por 50.\n- **C:** Dividiu 1.200 por 60, sem o custo variável.\n- **D:** Dividiu 1.200 por 110.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0010",
+  "topico": "PEMAT-16",
+  "enunciado": "Sobre as raízes de polinômios com coeficientes reais, é correto afirmar que",
+  "alternativas": {
+   "A": "todo polinômio de grau 3 tem exatamente três raízes reais distintas.",
+   "B": "todo polinômio de grau 4 tem ao menos uma raiz real.",
+   "C": "o termo independente é sempre uma das raízes.",
+   "D": "um polinômio de grau 2 pode ter três raízes reais.",
+   "E": "todo polinômio de grau 3 tem ao menos uma raiz real."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Em grau ímpar, as pontas do gráfico vão para lados opostos, e ele cruza o eixo \\(x\\).\n\n- **A:** \\(x^3\\) tem só o zero, e \\(x^3 + x\\) também.\n- **B:** \\(x^4 + 1\\) não tem nenhuma.\n- **C:** Ele é o valor \\(P(0)\\).\n- **D:** O máximo é o próprio grau: duas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0011",
+  "topico": "PEMAT-16",
+  "enunciado": "Para \\(x \\ne 3\\), a expressão \\(\\dfrac{x^2 - 9}{x - 3}\\) é igual a",
+  "alternativas": {
+   "A": "\\(x + 3\\)",
+   "B": "\\(x - 3\\)",
+   "C": "\\(x + 9\\)",
+   "D": "\\(x^2 + 3\\)",
+   "E": "\\(x^2 - 3\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac{(x + 3)(x - 3)}{x - 3}\\).\n\n- **B:** Cancelou o fator errado.\n- **C:** Fatorou como se fosse \\(x \\cdot x - 9\\) com erro.\n- **D:** Não fatorou o numerador.\n- **E:** Cancelou termo de soma, o que não é permitido.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0012",
+  "topico": "PEMAT-16",
+  "enunciado": "Considere \\(P(x) = (x - 2)^2(x + 1)\\). Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O número 2 é raiz dupla.\n\nII. O termo independente é 4.\n\nIII. A soma dos coeficientes é 0.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: o fator \\((x - 2)\\) aparece duas vezes. **II**: \\(P(0) = (-2)^2 \\cdot 1 = 4\\). **III** está errada: \\(P(1) = (-1)^2 \\cdot 2 = 2\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

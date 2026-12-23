@@ -228,13 +228,11 @@
      "nome": "Conjuntos numéricos, operações e desigualdades",
      "reaproveita": [
       "MAT-01"
-     ],
-     "falta": "operações entre conjuntos (união, interseção) e desigualdades"
+     ]
     },
     {
      "codigo": "PEMAT-02",
-     "nome": "Divisibilidade e fatoração",
-     "falta": "o tópico completo (MMC e MDC estão em Conjuntos numéricos)"
+     "nome": "Divisibilidade e fatoração"
     },
     {
      "codigo": "PEMAT-03",
@@ -261,11 +259,7 @@
     },
     {
      "codigo": "PEMAT-06",
-     "nome": "Sequências e progressões (PA e PG)",
-     "reaproveita": [
-      "RLM-06"
-     ],
-     "falta": "PA e PG, com termo geral e soma (o aproveitado é de sequências lógicas)"
+     "nome": "Sequências e progressões (PA e PG)"
     },
     {
      "codigo": "PEMAT-07",
@@ -284,8 +278,7 @@
     },
     {
      "codigo": "PEMAT-10",
-     "nome": "Unidades de medida e escalas",
-     "falta": "o tópico completo (as conversões básicas estão em Conjuntos numéricos)"
+     "nome": "Unidades de medida e escalas"
     },
     {
      "codigo": "PEMAT-11",

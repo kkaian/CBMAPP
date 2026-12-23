@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-06-0001",
+  "topico": "PEMAT-06",
+  "enunciado": "O 15º termo da progressão aritmética 5, 9, 13, 17, … é",
+  "alternativas": {
+   "A": "65",
+   "B": "75",
+   "C": "57",
+   "D": "61",
+   "E": "60"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(a_{15} = 5 + 14 \\times 4 = 61\\).\n\n- **A:** Usou 15 passos em vez de 14.\n- **B:** Multiplicou 15 por 5.\n- **C:** É o 14º termo.\n- **E:** Multiplicou 15 por 4 e ignorou o primeiro termo.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0002",
+  "topico": "PEMAT-06",
+  "enunciado": "Na primeira meia hora, o fogo avança 3,0 km; na segunda, 2,8 km; na terceira, 2,6 km; e assim por diante, sempre 200 m a menos. Até parar de avançar, o fogo percorre",
+  "alternativas": {
+   "A": "22,5 km.",
+   "B": "24 km.",
+   "C": "45 km.",
+   "D": "48 km.",
+   "E": "16 km."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** PA com \\(a_1 = 3{,}0\\) e \\(r = -0{,}2\\). O 15º termo é 0,2, e o 16º, zero. \\(S_{15} = \\tfrac{(3{,}0 + 0{,}2) \\cdot 15}{2} = 24\\).\n\n- **A:** Usou média de 1,5 km, com o termo zero no lugar do 0,2.\n- **C:** Supôs avanço constante de 3 km.\n- **D:** Esqueceu de dividir a soma por 2.\n- **E:** Errou o número de termos.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0003",
+  "topico": "PEMAT-06",
+  "enunciado": "Na progressão geométrica 3, 6, 12, …, o 8º termo é",
+  "alternativas": {
+   "A": "192",
+   "B": "24",
+   "C": "768",
+   "D": "128",
+   "E": "384"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(a_8 = 3 \\cdot 2^7 = 3 \\times 128\\).\n\n- **A:** É o 7º termo.\n- **B:** Tratou como PA de razão 3: \\(3 + 7 \\times 3\\).\n- **C:** Usou expoente 8.\n- **D:** Esqueceu de multiplicar pelo primeiro termo.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0004",
+  "topico": "PEMAT-06",
+  "enunciado": "A soma dos 20 primeiros números ímpares positivos é",
+  "alternativas": {
+   "A": "400",
+   "B": "210",
+   "C": "800",
+   "D": "420",
+   "E": "380"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Vão de 1 a 39: \\(\\tfrac{(1 + 39) \\cdot 20}{2} = 400\\). A soma dos \\(n\\) primeiros ímpares é \\(n^2\\).\n\n- **B:** É a soma de 1 a 20.\n- **C:** Não dividiu por 2.\n- **D:** É a soma dos 20 primeiros **pares**.\n- **E:** Usou 37 como último termo.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0005",
+  "topico": "PEMAT-06",
+  "enunciado": "Uma cultura de bactérias dobra a cada 20 minutos. Se havia 50 bactérias às 10h, às 12h haverá",
+  "alternativas": {
+   "A": "600",
+   "B": "1.600",
+   "C": "3.200",
+   "D": "200",
+   "E": "6.400"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Em 2 horas, há 6 períodos de 20 minutos: \\(50 \\cdot 2^6 = 3.200\\).\n\n- **A:** Multiplicou 50 por \\(2 \\times 6\\).\n- **B:** Contou 5 períodos.\n- **D:** Dobrou uma vez por hora.\n- **E:** Contou 7 períodos.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0006",
+  "topico": "PEMAT-06",
+  "enunciado": "Três números estão em progressão aritmética. A soma deles é 30, e o produto do menor pelo maior é 64. O maior é",
+  "alternativas": {
+   "A": "4",
+   "B": "10",
+   "C": "6",
+   "D": "16",
+   "E": "32"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O do meio é 10. \\((10 - r)(10 + r) = 64\\), então \\(r^2 = 36\\) e \\(r = 6\\). São 4, 10 e 16.\n\n- **A:** É o menor.\n- **B:** É o termo do meio.\n- **C:** É a razão.\n- **E:** \\(2 \\times 32 = 64\\), mas a soma não seria 30.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0007",
+  "topico": "PEMAT-06",
+  "enunciado": "A quantidade de múltiplos de 6 entre 100 e 300 é",
+  "alternativas": {
+   "A": "33",
+   "B": "200",
+   "C": "32",
+   "D": "50",
+   "E": "34"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Primeiro: 102. Último: 294. \\(\\tfrac{294 - 102}{6} + 1 = 32 + 1\\).\n\n- **B:** É a diferença entre os extremos.\n- **C:** Esqueceu de somar 1.\n- **D:** Dividiu 300 por 6.\n- **E:** Contou o 300, que não está **entre** os extremos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0008",
+  "topico": "PEMAT-06",
+  "enunciado": "A soma infinita \\(12 + 4 + \\tfrac43 + \\tfrac49 + \\dots\\) vale",
+  "alternativas": {
+   "A": "17",
+   "B": "18",
+   "C": "16",
+   "D": "infinito",
+   "E": "36"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** PG com \\(q = \\tfrac13\\): \\(\\tfrac{12}{1 - \\frac13} = 12 \\cdot \\tfrac32 = 18\\).\n\n- **A:** É só uma aproximação com os primeiros termos.\n- **C:** Somou só os dois primeiros termos.\n- **D:** A razão está entre −1 e 1, e a soma tem limite.\n- **E:** Multiplicou 12 por 3.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0009",
+  "topico": "PEMAT-06",
+  "enunciado": "Um salário recebe, todo ano, aumento de 5% sobre o valor do ano anterior. A sequência dos salários anuais é uma",
+  "alternativas": {
+   "A": "progressão geométrica de razão 0,05.",
+   "B": "progressão geométrica de razão 5.",
+   "C": "progressão aritmética de razão 1,05.",
+   "D": "progressão aritmética de razão 5.",
+   "E": "progressão geométrica de razão 1,05."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Aumentar 5% é multiplicar por 1,05.\n\n- **A:** Multiplicar por 0,05 reduziria o salário a 5% do anterior.\n- **B:** Multiplicar por 5 seria aumentar 400%.\n- **C:** O aumento em reais muda a cada ano.\n- **D:** A PA soma sempre a mesma **quantia**, e não a mesma porcentagem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0010",
+  "topico": "PEMAT-06",
+  "enunciado": "Em um auditório, a primeira fila tem 12 cadeiras, e cada fila seguinte tem 2 a mais que a anterior. Se há 10 filas, é correto afirmar que",
+  "alternativas": {
+   "A": "há 210 cadeiras no total.",
+   "B": "as cinco primeiras filas têm metade das cadeiras.",
+   "C": "há 220 cadeiras no total.",
+   "D": "a quinta fila tem 22 cadeiras.",
+   "E": "a última fila tem 32 cadeiras."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(a_{10} = 12 + 9 \\times 2 = 30\\). \\(S = \\tfrac{(12 + 30) \\cdot 10}{2} = 210\\).\n\n- **B:** Têm 80, menos que a metade.\n- **C:** Corresponde a supor a última fila com 32.\n- **D:** Tem \\(12 + 4 \\times 2 = 20\\).\n- **E:** Tem 30: são 9 aumentos, e não 10.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0011",
+  "topico": "PEMAT-06",
+  "enunciado": "Uma sequência tem \\(a_1 = 3\\) e \\(a_{n+1} = 2a_n - 1\\). O quarto termo é",
+  "alternativas": {
+   "A": "9",
+   "B": "24",
+   "C": "17",
+   "D": "7",
+   "E": "33"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 3; \\(2 \\cdot 3 - 1 = 5\\); \\(2 \\cdot 5 - 1 = 9\\); \\(2 \\cdot 9 - 1 = 17\\).\n\n- **A:** É o terceiro termo.\n- **B:** Só multiplicou por 2, sem subtrair 1.\n- **D:** Usou \\(2n - 1\\), com \\(n = 4\\).\n- **E:** É o quinto termo.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-06-0012",
+  "topico": "PEMAT-06",
+  "enunciado": "Sobre a sequência 2, 6, 18, 54, …, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O sexto termo é 486.\n\nII. A soma dos quatro primeiros termos é 80.\n\nIII. A diferença entre termos consecutivos é constante.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** PG de razão 3. **I**: \\(2 \\cdot 3^5 = 486\\). **II**: \\(2 + 6 + 18 + 54 = 80\\). **III** está errada: constante é o **quociente**; as diferenças são 4, 12, 36…",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

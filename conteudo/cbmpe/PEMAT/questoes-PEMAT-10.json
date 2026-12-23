@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-10-0001",
+  "topico": "PEMAT-10",
+  "enunciado": "Um caminhão-tanque leva 4,8 m³ de água. Em litros, isso corresponde a",
+  "alternativas": {
+   "A": "0,0048",
+   "B": "4.800",
+   "C": "48.000",
+   "D": "480",
+   "E": "48"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 1 m³ = 1.000 L.\n\n- **A:** Dividiu por 1.000 em vez de multiplicar.\n- **C:** Multiplicou por 10.000.\n- **D:** Multiplicou por 100.\n- **E:** Multiplicou por 10.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0002",
+  "topico": "PEMAT-10",
+  "enunciado": "O tempo de 2,4 horas equivale a",
+  "alternativas": {
+   "A": "2 h 4 min",
+   "B": "4 h 20 min",
+   "C": "2 h 30 min",
+   "D": "2 h 24 min",
+   "E": "2 h 40 min"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(0{,}4 \\times 60 = 24\\) minutos.\n\n- **A:** Leu 0,4 como 4 minutos.\n- **B:** Não corresponde à parte decimal.\n- **C:** Seriam 2,5 horas.\n- **E:** Leu 0,4 como 40 minutos.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0003",
+  "topico": "PEMAT-10",
+  "enunciado": "Em um mapa de escala 1:250.000, a distância entre dois quartéis é de 6 cm. A distância real é de",
+  "alternativas": {
+   "A": "25 km",
+   "B": "150 km",
+   "C": "1,5 km",
+   "D": "41,7 km",
+   "E": "15 km"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(6 \\times 250.000 = 1.500.000\\) cm = 15 km.\n\n- **A:** Considerou só a escala, sem a medida.\n- **B:** Errou uma casa na conversão.\n- **C:** Errou uma casa na conversão.\n- **D:** Dividiu 250 por 6.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0004",
+  "topico": "PEMAT-10",
+  "enunciado": "Uma viatura a 90 km/h percorre, em um segundo,",
+  "alternativas": {
+   "A": "25 m",
+   "B": "90 m",
+   "C": "1,5 m",
+   "D": "324 m",
+   "E": "250 m"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(90 \\div 3{,}6 = 25\\) m/s.\n\n- **B:** Não converteu.\n- **C:** Dividiu por 60.\n- **D:** Multiplicou por 3,6.\n- **E:** Errou uma casa.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0005",
+  "topico": "PEMAT-10",
+  "enunciado": "Uma área queimada de 3,5 km² corresponde a",
+  "alternativas": {
+   "A": "35 hectares.",
+   "B": "3.500 hectares.",
+   "C": "35.000 hectares.",
+   "D": "0,035 hectare.",
+   "E": "350 hectares."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 1 km² = 100 ha.\n\n- **A:** Multiplicou por 10.\n- **B:** Multiplicou por 1.000.\n- **C:** Multiplicou por 10.000.\n- **D:** Dividiu por 100.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0006",
+  "topico": "PEMAT-10",
+  "enunciado": "Na planta de um quartel, na escala 1:100, uma sala ocupa 30 cm². A área real da sala é de",
+  "alternativas": {
+   "A": "0,3 m²",
+   "B": "30 m²",
+   "C": "300 m²",
+   "D": "3.000 m²",
+   "E": "3 m²"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(30 \\times 100^2 = 300.000\\) cm² = 30 m².\n\n- **A:** Usou a escala sem elevar ao quadrado.\n- **C:** Errou uma casa na conversão.\n- **D:** Usou a escala ao quadrado e converteu como comprimento.\n- **E:** Errou uma casa na conversão de cm² para m².",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0007",
+  "topico": "PEMAT-10",
+  "enunciado": "Uma bomba tem vazão de 45 m³ por hora. Em litros por minuto, essa vazão é de",
+  "alternativas": {
+   "A": "75",
+   "B": "12,5",
+   "C": "45.000",
+   "D": "750",
+   "E": "2.700"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(45.000 \\div 60 = 750\\).\n\n- **A:** Errou uma casa.\n- **B:** Calculou litros por segundo.\n- **C:** Não passou de hora para minuto.\n- **E:** Multiplicou 45 por 60.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0008",
+  "topico": "PEMAT-10",
+  "enunciado": "Um frasco tem 1,5 litro de solução. O número de doses de 30 mL que ele fornece é",
+  "alternativas": {
+   "A": "20",
+   "B": "5",
+   "C": "50",
+   "D": "500",
+   "E": "45"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(1.500 \\div 30 = 50\\).\n\n- **A:** Dividiu 30 por 1,5.\n- **B:** Errou uma casa.\n- **D:** Usou 15.000 mL.\n- **E:** Multiplicou 30 por 1,5.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0009",
+  "topico": "PEMAT-10",
+  "enunciado": "O fogo avança 150 metros a cada 20 minutos. Mantido o ritmo, ele levará, para avançar 3,6 km,",
+  "alternativas": {
+   "A": "8 horas.",
+   "B": "24 horas.",
+   "C": "4,8 horas.",
+   "D": "1,2 hora.",
+   "E": "48 horas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(3.600 \\div 150 = 24\\) períodos. \\(24 \\times 20 = 480\\) minutos.\n\n- **B:** Confundiu períodos de 20 minutos com horas.\n- **C:** Leu 480 minutos como 4,8 horas.\n- **D:** Dividiu 24 por 20.\n- **E:** Errou a conversão.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0010",
+  "topico": "PEMAT-10",
+  "enunciado": "Comparando os mapas de escalas 1:50.000 e 1:200.000, impressos em folhas de mesmo tamanho, é correto afirmar que o primeiro",
+  "alternativas": {
+   "A": "representa cada quilômetro com metade do tamanho usado no segundo.",
+   "B": "mostra a mesma área que o segundo.",
+   "C": "tem a menor escala, pois 50.000 é menor que 200.000.",
+   "D": "mostra uma área menor, com mais detalhes.",
+   "E": "mostra uma área maior, com menos detalhes."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{1}{50.000}\\) é a escala **maior**: o real é menos reduzido.\n\n- **A:** Representa com **quatro vezes** o tamanho: 2 cm contra 0,5 cm.\n- **B:** As reduções são diferentes.\n- **C:** Quanto menor o denominador, **maior** a fração.\n- **E:** Isso vale para o segundo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0011",
+  "topico": "PEMAT-10",
+  "enunciado": "Uma equipe trabalhou 3 h 45 min pela manhã e 2 h 50 min à tarde. Em um terço desse tempo total, ela trabalhou",
+  "alternativas": {
+   "A": "2 h 19 min",
+   "B": "2 h 11 min 40 s",
+   "C": "6 h 35 min",
+   "D": "2 h 11 min 66 s",
+   "E": "1 h 58 min 20 s"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Total: 395 min. \\(395 \\div 3 = 131\\) min e 40 s, isto é, 2 h 11 min 40 s.\n\n- **A:** Não corresponde a um terço do total.\n- **C:** É o tempo total.\n- **D:** Leu a dízima 0,66… como segundos.\n- **E:** Somou o total como 5 h 55 min, e não 6 h 35 min.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0012",
+  "topico": "PEMAT-10",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. 0,5 m² equivale a 5.000 cm².\n\nII. 1 dm³ equivale a 1 litro.\n\nIII. 20 m/s equivalem a 36 km/h.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: \\(0{,}5 \\times 10.000 = 5.000\\). **II**: é a equivalência básica entre volume e capacidade. **III** está errada: \\(20 \\times 3{,}6 = 72\\) km/h.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

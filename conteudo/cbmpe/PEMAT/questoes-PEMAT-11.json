@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-11-0001",
+  "topico": "PEMAT-11",
+  "enunciado": "Uma escada de 13 m está apoiada em uma parede, com o pé a 5 m dela. A altura alcançada é",
+  "alternativas": {
+   "A": "144 m",
+   "B": "12 m",
+   "C": "18 m",
+   "D": "\\(\\sqrt{194}\\) m",
+   "E": "8 m"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\sqrt{13^2 - 5^2} = \\sqrt{144}\\).\n\n- **A:** Esqueceu de tirar a raiz.\n- **C:** Somou as medidas.\n- **D:** Somou os quadrados. A escada é a hipotenusa.\n- **E:** Subtraiu as medidas.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0002",
+  "topico": "PEMAT-11",
+  "enunciado": "Ao mesmo tempo, um hidrante de 80 cm projeta sombra de 1,2 m, e um prédio projeta sombra de 18 m. A altura do prédio é",
+  "alternativas": {
+   "A": "15 m",
+   "B": "14,4 m",
+   "C": "12 m",
+   "D": "27 m",
+   "E": "21,6 m"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tfrac{H}{0{,}8} = \\tfrac{18}{1{,}2} = 15\\), e \\(H = 12\\).\n\n- **A:** É só a razão entre as sombras.\n- **B:** Multiplicou 18 por 0,8, sem dividir por 1,2.\n- **D:** Inverteu a proporção: \\(18 \\times 1{,}5\\).\n- **E:** Multiplicou 18 por 1,2.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0003",
+  "topico": "PEMAT-11",
+  "enunciado": "Assinale a alternativa que apresenta medidas que **não** podem ser os lados de um triângulo.",
+  "alternativas": {
+   "A": "4, 5 e 10",
+   "B": "6, 8 e 10",
+   "C": "7, 7 e 7",
+   "D": "4, 5 e 8",
+   "E": "3, 6 e 8"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(4 + 5 = 9\\), menor que 10: os lados não se fecham.\n\n- **B:** \\(6 + 8 = 14 > 10\\). É retângulo.\n- **C:** É equilátero.\n- **D:** \\(4 + 5 = 9 > 8\\).\n- **E:** \\(3 + 6 = 9 > 8\\).",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0004",
+  "topico": "PEMAT-11",
+  "enunciado": "Dois triângulos são semelhantes, com lados correspondentes na razão 3:5. Se a área do menor é 27 cm², a do maior é",
+  "alternativas": {
+   "A": "135 cm²",
+   "B": "125 cm²",
+   "C": "29 cm²",
+   "D": "45 cm²",
+   "E": "75 cm²"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Áreas na razão \\(3^2 : 5^2 = 9 : 25\\). \\(27 \\div 9 \\times 25 = 75\\).\n\n- **A:** Multiplicou 27 por 5.\n- **B:** Usou o cubo da razão.\n- **C:** Somou 2 à área.\n- **D:** Usou a razão dos lados.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0005",
+  "topico": "PEMAT-11",
+  "enunciado": "Três ruas paralelas são cortadas por duas avenidas. Na primeira avenida, elas determinam trechos consecutivos de 80 m e 120 m. Se, na segunda, o trecho correspondente ao de 80 m mede 100 m, o outro trecho mede",
+  "alternativas": {
+   "A": "140 m",
+   "B": "250 m",
+   "C": "150 m",
+   "D": "96 m",
+   "E": "66,7 m"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Tales: \\(\\tfrac{80}{120} = \\tfrac{100}{x}\\), e \\(x = 150\\).\n\n- **A:** Somou a mesma diferença, em vez de usar a proporção.\n- **B:** É a soma dos dois trechos da segunda avenida.\n- **D:** Inverteu a proporção.\n- **E:** Trocou a ordem dos trechos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0006",
+  "topico": "PEMAT-11",
+  "enunciado": "Em um triângulo retângulo, os catetos medem 9 cm e 12 cm. A altura relativa à hipotenusa mede",
+  "alternativas": {
+   "A": "7,5 cm",
+   "B": "15 cm",
+   "C": "5,4 cm",
+   "D": "10,5 cm",
+   "E": "7,2 cm"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Hipotenusa: 15. \\(h = \\tfrac{9 \\cdot 12}{15} = 7{,}2\\).\n\n- **A:** É a **mediana** relativa à hipotenusa.\n- **B:** É a hipotenusa.\n- **C:** É a projeção do cateto menor.\n- **D:** É a média dos catetos.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0007",
+  "topico": "PEMAT-11",
+  "enunciado": "Em um triângulo, dois ângulos internos medem 48° e 67°. O ângulo **externo** adjacente ao terceiro ângulo mede",
+  "alternativas": {
+   "A": "113°",
+   "B": "132°",
+   "C": "65°",
+   "D": "115°",
+   "E": "245°"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O externo é a soma dos dois internos não vizinhos: \\(48° + 67°\\).\n\n- **A:** É o externo vizinho ao de 67°.\n- **B:** É o externo vizinho ao de 48°.\n- **C:** É o terceiro ângulo interno.\n- **E:** Subtraiu 115 de 360.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0008",
+  "topico": "PEMAT-11",
+  "enunciado": "Um caminhão tem escada de 25 m, cuja base fica a 2 m do solo. Estacionado de modo que a base da escada fique a 7 m do prédio, o ponto mais alto que a escada alcança está a",
+  "alternativas": {
+   "A": "22 m do solo.",
+   "B": "26 m do solo.",
+   "C": "24 m do solo.",
+   "D": "27 m do solo.",
+   "E": "18 m do solo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\sqrt{25^2 - 7^2} = 24\\) m acima da base. \\(24 + 2 = 26\\).\n\n- **A:** Subtraiu os 2 m.\n- **C:** Esqueceu a altura da base.\n- **D:** Somou 2 ao comprimento da escada.\n- **E:** Subtraiu 7 de 25.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0009",
+  "topico": "PEMAT-11",
+  "enunciado": "O segmento que une os pontos médios de dois lados de um triângulo mede 9 cm. O terceiro lado mede",
+  "alternativas": {
+   "A": "18 cm",
+   "B": "13,5 cm",
+   "C": "27 cm",
+   "D": "4,5 cm",
+   "E": "9 cm"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A base média é metade do terceiro lado.\n\n- **B:** Multiplicou por 1,5.\n- **C:** Triplicou.\n- **D:** Dividiu em vez de multiplicar.\n- **E:** Confundiu a base média com o próprio lado.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0010",
+  "topico": "PEMAT-11",
+  "enunciado": "Dois lados de um triângulo medem 6 m e 10 m e formam ângulo de 120°. O terceiro lado mede",
+  "alternativas": {
+   "A": "14 m",
+   "B": "16 m",
+   "C": "\\(\\sqrt{136}\\) m",
+   "D": "\\(\\sqrt{76}\\) m",
+   "E": "196 m"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Lei dos cossenos: \\(36 + 100 - 2 \\cdot 60 \\cdot (-\\tfrac12) = 196\\).\n\n- **B:** Somou os lados.\n- **C:** Usou Pitágoras, que só vale para 90°.\n- **D:** Usou cosseno positivo: \\(136 - 60\\).\n- **E:** Esqueceu de tirar a raiz.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0011",
+  "topico": "PEMAT-11",
+  "enunciado": "Para garantir que dois triângulos são **semelhantes**, basta que eles tenham",
+  "alternativas": {
+   "A": "um lado igual.",
+   "B": "dois ângulos respectivamente iguais.",
+   "C": "a mesma área.",
+   "D": "um ângulo igual e áreas iguais.",
+   "E": "o mesmo perímetro."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O terceiro será igual também. É o caso AA.\n\n- **A:** Um lado não determina a forma.\n- **C:** Triângulos de formas diferentes podem ter a mesma área.\n- **D:** O ângulo comum e a área igual não obrigam os lados a serem proporcionais.\n- **E:** Formas diferentes podem ter o mesmo perímetro.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0012",
+  "topico": "PEMAT-11",
+  "enunciado": "Um triângulo tem lados de 7 cm, 8 cm e 9 cm. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. É acutângulo.\n\nII. É isósceles.\n\nIII. Um triângulo semelhante a ele, com menor lado de 21 cm, tem perímetro de 72 cm.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I**: \\(9^2 = 81 < 49 + 64 = 113\\). **II** está errada: os três lados são diferentes. **III**: razão 3, e \\(24 \\times 3 = 72\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -14,5 +14,10 @@ Lido em quatro provas de 2023 enviadas pelo usuário: CBMPE Soldado, CBMPE 2º T
 - **Alternativas erradas:** palavras absolutas ("exclusivamente", "elimina"), medida única de segurança, funções trocadas (IDS × IPS, RAID 0 × RAID 5).
 - Nomes que ela usa: NGFW, IDS, segmentação de rede, VPN, NAS, RAID, SSD. As provas de 2023 cobravam Windows 10; o edital de 2026 pede o 11.
 
+## Matemática
+- **História longa com cinco afirmações** ("é correto afirmar que"): uma conta só, e cada alternativa interpreta o resultado (total, partes, diferença, comparação). Também há questões diretas, de resposta única.
+- **Assuntos das provas de 2023:** frações do total e resto; sistema com dois tipos de caminhão; PA decrescente (avanço do fogo); mistura com retirada e reposição; perímetro com ponto sobre o lado; inequação que perde o zero ao simplificar; potência com expoente desmembrado; probabilidade de "pelo menos um"; porcentagem do que restou; lucro como função do 2º grau; reta e circunferência; líquido que muda de cilindro.
+- **Alternativas erradas:** o valor intermediário da conta (juros × montante, tamanho × quantidade, "quando" × "quanto"), a unidade errada e o erro clássico de cada assunto.
+
 ## Outras matérias
 A preencher quando cada uma for produzida (as mesmas quatro provas trazem as demais matérias).

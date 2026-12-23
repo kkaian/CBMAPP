@@ -44,3 +44,5 @@ button { cursor: pointer; }
 .rico th, .rico td { border: 1px solid var(--color-linha); padding: 4px 8px; text-align: left; overflow-wrap: break-word; } /* sem partir palavra: a tabela larga rola para o lado */
 .rico .katex-display { overflow-x: auto; overflow-y: hidden; padding: 6px 0; margin: 0.4em 0; background: var(--color-card2); border-radius: 10px; }
 .rico .katex { font-size: 1.05em; }
+.rico .figura { margin: 0.8em 0; text-align: center; }
+.rico .figura svg { width: 100%; max-width: 360px; }

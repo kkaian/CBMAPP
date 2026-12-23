@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-02-0001",
+  "topico": "PEMAT-02",
+  "enunciado": "Assinale a alternativa em que todos os números são primos.",
+  "alternativas": {
+   "A": "3, 13, 29 e 51",
+   "B": "2, 13, 29 e 47",
+   "C": "1, 13, 29 e 47",
+   "D": "7, 19, 29 e 91",
+   "E": "2, 13, 27 e 47"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Cada um só é divisível por 1 e por ele mesmo.\n\n- **A:** \\(51 = 3 \\times 17\\).\n- **C:** O 1 não é primo: tem um só divisor.\n- **D:** \\(91 = 7 \\times 13\\).\n- **E:** \\(27 = 3^3\\).",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0002",
+  "topico": "PEMAT-02",
+  "enunciado": "Três equipes fazem rondas a cada 12, 18 e 30 minutos. Se saíram juntas às 6h, voltarão a sair juntas, pela primeira vez, às",
+  "alternativas": {
+   "A": "7h",
+   "B": "12h",
+   "C": "7h30",
+   "D": "8h",
+   "E": "9h"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\text{MMC}(12, 18, 30) = 2^2 \\cdot 3^2 \\cdot 5 = 180\\) minutos = 3 horas.\n\n- **A:** 60 não é múltiplo de 18.\n- **B:** 360 minutos é o **segundo** encontro.\n- **C:** 90 não é múltiplo de 12.\n- **D:** 120 não é múltiplo de 18.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0003",
+  "topico": "PEMAT-02",
+  "enunciado": "Dois rolos de corda, de 84 m e 126 m, serão cortados em pedaços iguais, do maior comprimento possível e sem sobra. O número total de pedaços será",
+  "alternativas": {
+   "A": "5",
+   "B": "42",
+   "C": "252",
+   "D": "10",
+   "E": "6"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\text{MDC}(84, 126) = 42\\) m. Pedaços: \\(2 + 3 = 5\\).\n\n- **B:** É o **comprimento** de cada pedaço.\n- **C:** É o MMC.\n- **D:** Corresponde a pedaços de 21 m, que não são os maiores.\n- **E:** Multiplicou 2 por 3 em vez de somar.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0004",
+  "topico": "PEMAT-02",
+  "enunciado": "A quantidade de divisores positivos do número 180 é",
+  "alternativas": {
+   "A": "4",
+   "B": "3",
+   "C": "12",
+   "D": "18",
+   "E": "5"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(180 = 2^2 \\cdot 3^2 \\cdot 5\\). Então, \\((2+1)(2+1)(1+1) = 18\\).\n\n- **A:** Multiplicou os expoentes sem somar 1.\n- **B:** Contou só os fatores primos diferentes.\n- **C:** Contou um dos expoentes a menos.\n- **E:** Somou os expoentes.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0005",
+  "topico": "PEMAT-02",
+  "enunciado": "O menor número natural que se deve somar a 1.234 para obter um múltiplo de 9 é",
+  "alternativas": {
+   "A": "1",
+   "B": "5",
+   "C": "8",
+   "D": "10",
+   "E": "2"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(1 + 2 + 3 + 4 = 10\\). O próximo múltiplo de 9 é 18: faltam 8.\n\n- **A:** É o resto da divisão. Serve para **subtrair**, e não para somar.\n- **B:** A soma seria 15.\n- **D:** É a soma dos algarismos.\n- **E:** A soma seria 12, que não é múltiplo de 9.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0006",
+  "topico": "PEMAT-02",
+  "enunciado": "Ao contar as viaturas de 6 em 6, de 8 em 8 ou de 10 em 10, sobram sempre 5. Sabendo que há mais de 200 e menos de 300 viaturas, o total é",
+  "alternativas": {
+   "A": "245",
+   "B": "235",
+   "C": "125",
+   "D": "285",
+   "E": "240"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\text{MMC}(6, 8, 10) = 120\\). O número é múltiplo de 120 mais 5: \\(240 + 5\\).\n\n- **B:** Subtraiu o 5 em vez de somar.\n- **C:** Está fora do intervalo pedido.\n- **D:** Não deixa resto 5 na divisão por 6 e por 8 ao mesmo tempo.\n- **E:** Esqueceu de somar o resto.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0007",
+  "topico": "PEMAT-02",
+  "enunciado": "Sem fazer as multiplicações, o valor de \\(502^2 - 498^2\\) é",
+  "alternativas": {
+   "A": "8.000",
+   "B": "16",
+   "C": "4.000",
+   "D": "400",
+   "E": "1.000"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Diferença de quadrados: \\((502 + 498)(502 - 498) = 1.000 \\times 4\\).\n\n- **A:** Dobrou o produto.\n- **B:** Calculou \\((502 - 498)^2\\).\n- **D:** Errou uma casa na multiplicação.\n- **E:** É só a soma \\(502 + 498\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0008",
+  "topico": "PEMAT-02",
+  "enunciado": "O número 5.7X2, em que X é um algarismo, é divisível por 3. A soma de todos os valores possíveis de X é",
+  "alternativas": {
+   "A": "4",
+   "B": "1",
+   "C": "7",
+   "D": "12",
+   "E": "15"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(5 + 7 + 2 = 14\\). X pode ser 1, 4 ou 7: soma 12.\n\n- **A:** É só o valor do meio.\n- **B:** É só o menor valor.\n- **C:** É só o maior valor.\n- **E:** Corresponderia a 2, 5 e 8, que dão somas 16, 19 e 22.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0009",
+  "topico": "PEMAT-02",
+  "enunciado": "O menor número natural pelo qual se deve multiplicar 540 para obter um quadrado perfeito é",
+  "alternativas": {
+   "A": "30",
+   "B": "3",
+   "C": "5",
+   "D": "60",
+   "E": "15"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(540 = 2^2 \\cdot 3^3 \\cdot 5\\). Faltam um 3 e um 5 para os expoentes ficarem pares.\n\n- **A:** Tornaria ímpar o expoente do 2.\n- **B:** Ainda sobraria o 5 com expoente ímpar.\n- **C:** Ainda sobraria o 3 com expoente ímpar.\n- **D:** Também resolve (\\(60 = 4 \\times 15\\)), mas não é o **menor**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0010",
+  "topico": "PEMAT-02",
+  "enunciado": "Com 96 luvas, 72 máscaras e 60 óculos, serão montados kits iguais, no maior número possível, sem sobrar material. Cada kit terá",
+  "alternativas": {
+   "A": "38 itens.",
+   "B": "19 itens.",
+   "C": "24 itens.",
+   "D": "12 itens.",
+   "E": "8 itens."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\text{MDC} = 12\\) kits. Cada um: 8 luvas, 6 máscaras e 5 óculos: 19 itens.\n\n- **A:** Corresponde a 6 kits, que não é o maior número possível.\n- **C:** Não corresponde à divisão por 12.\n- **D:** 12 é o número de **kits**.\n- **E:** São só as luvas.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0011",
+  "topico": "PEMAT-02",
+  "enunciado": "O MDC de dois números é 6, e o MMC é 180. Se um deles é 36, o outro é",
+  "alternativas": {
+   "A": "216",
+   "B": "90",
+   "C": "5",
+   "D": "60",
+   "E": "30"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\text{MDC} \\times \\text{MMC} = 36 \\cdot b\\). \\(b = 1.080 \\div 36 = 30\\).\n\n- **A:** Multiplicou 36 por 6.\n- **B:** O MDC entre 36 e 90 é 18.\n- **C:** Dividiu 180 por 36, sem usar o MDC.\n- **D:** O MDC entre 36 e 60 é 12.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0012",
+  "topico": "PEMAT-02",
+  "enunciado": "Assinale a alternativa que apresenta um par de números **primos entre si**.",
+  "alternativas": {
+   "A": "12 e 20",
+   "B": "8 e 15",
+   "C": "6 e 9",
+   "D": "15 e 25",
+   "E": "14 e 21"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O único divisor comum é 1, embora nenhum dos dois seja primo.\n\n- **A:** Os dois são divisíveis por 4.\n- **C:** Os dois são divisíveis por 3.\n- **D:** Os dois são divisíveis por 5.\n- **E:** Os dois são divisíveis por 7.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

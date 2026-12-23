@@ -8,6 +8,7 @@
 //   = alternativa certa || por que está certa
 //   - alternativa errada || por que está errada   (quatro)
 //   > comentário livre (obrigatório nas "fixo")
+//   % conta em Python que confirma o gabarito (não vai para o app; conferida por scripts/conferir-contas.py)
 //
 // As alternativas são embaralhadas de modo que o gabarito fique dividido entre as cinco letras. Com "fixo"
 // (assertivas I, II e III; sequências V/F) a ordem do rascunho é mantida. O comentário já sai com a letra certa.
@@ -27,6 +28,7 @@ const itens = readFileSync(arq, 'utf8').split(/^## /m).slice(1).map((bloco, i) =
     const m = l.match(/^([=-]) (.+)$/)
     if (m) { const [texto, motivo] = m[2].split(' || '); q.alt.push({ certa: m[1] === '=', texto: texto.trim(), motivo: motivo?.trim() }) }
     else if (l.startsWith('> ')) q.livre.push(l.slice(2))
+    else if (l.startsWith('% ')) continue // conta de conferência, lida por scripts/conferir-contas.py
     else if (!q.alt.length) q.enun.push(l)
     else if (l.trim()) falha(i + 1, `linha solta: ${l}`)
   }

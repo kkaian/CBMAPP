@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-07-0001",
+  "topico": "PEMAT-07",
+  "enunciado": "Com 4 camisas, 3 calças e 2 pares de botas, o número de uniformes completos diferentes que se podem montar é",
+  "alternativas": {
+   "A": "9",
+   "B": "24",
+   "C": "48",
+   "D": "12",
+   "E": "14"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Princípio multiplicativo: \\(4 \\times 3 \\times 2\\).\n\n- **A:** Somou as opções em vez de multiplicar.\n- **C:** Dobrou o resultado.\n- **D:** Não considerou as botas.\n- **E:** Fez \\(4 \\times 3 + 2\\).",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0002",
+  "topico": "PEMAT-07",
+  "enunciado": "O número de anagramas da palavra CARUARU é",
+  "alternativas": {
+   "A": "630",
+   "B": "5.040",
+   "C": "2.520",
+   "D": "1.260",
+   "E": "840"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** São 7 letras, com A, R e U repetidas 2 vezes cada: \\(\\tfrac{7!}{2! \\cdot 2! \\cdot 2!} = \\tfrac{5.040}{8}\\).\n\n- **B:** Não descontou as repetições.\n- **C:** Descontou só uma letra repetida.\n- **D:** Descontou só duas letras repetidas.\n- **E:** Dividiu por \\(3!\\) em vez de \\(2! \\cdot 2! \\cdot 2!\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0003",
+  "topico": "PEMAT-07",
+  "enunciado": "De um grupo de 10 bombeiros, serão escolhidos 3 para uma equipe de busca, sem função definida. O número de equipes possíveis é",
+  "alternativas": {
+   "A": "30",
+   "B": "720",
+   "C": "1.000",
+   "D": "240",
+   "E": "120"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A ordem não importa: \\(\\tfrac{10 \\cdot 9 \\cdot 8}{3 \\cdot 2 \\cdot 1} = 120\\).\n\n- **A:** Multiplicou 10 por 3.\n- **B:** É o arranjo, em que a ordem importa.\n- **C:** Permitiu repetir pessoas.\n- **D:** Dividiu 720 por 3 em vez de 6.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0004",
+  "topico": "PEMAT-07",
+  "enunciado": "Entre 9 oficiais, serão escolhidos um comandante, um subcomandante e um chefe de operações. O número de escolhas possíveis é",
+  "alternativas": {
+   "A": "24",
+   "B": "729",
+   "C": "504",
+   "D": "27",
+   "E": "84"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Os cargos são diferentes, e a ordem importa: \\(9 \\times 8 \\times 7\\).\n\n- **A:** Somou 9, 8 e 7.\n- **B:** Permitiu a mesma pessoa em mais de um cargo.\n- **D:** Multiplicou 9 por 3.\n- **E:** É a combinação, que ignora os cargos.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0005",
+  "topico": "PEMAT-07",
+  "enunciado": "Cinco pessoas vão se sentar em cinco cadeiras em fila. O número de maneiras de fazer isso é",
+  "alternativas": {
+   "A": "24",
+   "B": "120",
+   "C": "3.125",
+   "D": "15",
+   "E": "25"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(5! = 5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1\\).\n\n- **A:** Seria em volta de uma mesa redonda.\n- **C:** Permitiu repetição: \\(5^5\\).\n- **D:** Somou de 1 a 5.\n- **E:** Calculou \\(5^2\\).",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0006",
+  "topico": "PEMAT-07",
+  "enunciado": "Uma comissão de 4 pessoas será formada a partir de 5 homens e 4 mulheres, com **pelo menos uma** mulher. O número de comissões é",
+  "alternativas": {
+   "A": "126",
+   "B": "5",
+   "C": "40",
+   "D": "121",
+   "E": "224"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Total: \\(C_{9,4} = 126\\). Só homens: \\(C_{5,4} = 5\\). \\(126 - 5\\).\n\n- **A:** Não retirou as comissões só de homens.\n- **B:** São as comissões **sem** mulheres.\n- **C:** Contou só as que têm exatamente uma mulher.\n- **E:** Fixou uma mulher e contou comissões repetidas: \\(4 \\cdot C_{8,3}\\).",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0007",
+  "topico": "PEMAT-07",
+  "enunciado": "O número de anagramas da palavra OLINDA em que as vogais aparecem **juntas**, em qualquer ordem, é",
+  "alternativas": {
+   "A": "24",
+   "B": "120",
+   "C": "144",
+   "D": "720",
+   "E": "36"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O bloco OIA conta como uma letra, junto com L, N e D: \\(4! = 24\\). Dentro do bloco: \\(3! = 6\\). \\(24 \\times 6\\).\n\n- **A:** Não permutou as vogais dentro do bloco.\n- **B:** Usou \\(5!\\).\n- **D:** É o total de anagramas.\n- **E:** Fez \\(3! \\times 3!\\), sem contar a posição do bloco.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0008",
+  "topico": "PEMAT-07",
+  "enunciado": "Quantas senhas de 4 algarismos **distintos** podem ser formadas com os algarismos de 0 a 9, admitindo-se o zero no início?",
+  "alternativas": {
+   "A": "5.040",
+   "B": "10.000",
+   "C": "210",
+   "D": "4.536",
+   "E": "40"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(10 \\times 9 \\times 8 \\times 7\\).\n\n- **B:** Permitiu repetição.\n- **C:** Ignorou a ordem.\n- **D:** Proibiu o zero no início, o que não foi pedido.\n- **E:** Multiplicou 10 por 4.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0009",
+  "topico": "PEMAT-07",
+  "enunciado": "Em uma reunião, cada uma das 8 pessoas cumprimentou todas as outras uma única vez. O total de cumprimentos foi",
+  "alternativas": {
+   "A": "16",
+   "B": "56",
+   "C": "64",
+   "D": "36",
+   "E": "28"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cada cumprimento é uma dupla: \\(\\tfrac{8 \\times 7}{2}\\).\n\n- **A:** Multiplicou 8 por 2.\n- **B:** Contou cada cumprimento duas vezes.\n- **C:** Incluiu a pessoa cumprimentando a si mesma, nos dois sentidos.\n- **D:** Somou de 1 a 8.",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0010",
+  "topico": "PEMAT-07",
+  "enunciado": "Com os algarismos 1, 2, 3, 4 e 5, sem repetição, a quantidade de números **pares** de três algarismos é",
+  "alternativas": {
+   "A": "24",
+   "B": "12",
+   "C": "50",
+   "D": "60",
+   "E": "36"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Última posição: 2 ou 4 (2 opções). As outras: \\(4 \\times 3\\). \\(2 \\times 12\\).\n\n- **B:** Contou só uma opção para o final.\n- **C:** Permitiu repetição.\n- **D:** É o total, sem exigir que sejam pares.\n- **E:** São os **ímpares**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0011",
+  "topico": "PEMAT-07",
+  "enunciado": "Uma placa tem 3 letras, escolhidas entre 26, seguidas de 2 algarismos, com repetição permitida. O número de placas possíveis é",
+  "alternativas": {
+   "A": "\\(3^{26} \\cdot 2^{10}\\)",
+   "B": "\\(3 \\cdot 26 + 2 \\cdot 10\\)",
+   "C": "\\(26 \\cdot 25 \\cdot 24 \\cdot 10 \\cdot 9\\)",
+   "D": "\\(26^3 \\cdot 10^2\\)",
+   "E": "\\(26^3 + 10^2\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Três posições com 26 opções e duas com 10, todas multiplicadas.\n\n- **A:** Trocou a base com o expoente.\n- **B:** Somou em vez de multiplicar.\n- **C:** Seria sem repetição.\n- **E:** As escolhas são sucessivas: multiplicam-se.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0012",
+  "topico": "PEMAT-07",
+  "enunciado": "Sobre os anagramas da palavra BREJO, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. São 120 no total.\n\nII. Os que começam por B são 24.\n\nIII. Os que começam por vogal são 60.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas I e II.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I**: \\(5! = 120\\). **II**: fixado o B, \\(4! = 24\\). **III** está errada: há 2 vogais (E e O), e \\(2 \\times 24 = 48\\).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

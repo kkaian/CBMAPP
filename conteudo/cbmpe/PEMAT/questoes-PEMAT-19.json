@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-19-0001",
+  "topico": "PEMAT-19",
+  "enunciado": "O ângulo de 120° corresponde, em radianos, a",
+  "alternativas": {
+   "A": "\\(\\tfrac{5\\pi}{6}\\)",
+   "B": "\\(\\tfrac{2\\pi}{3}\\)",
+   "C": "\\(\\tfrac{3\\pi}{2}\\)",
+   "D": "\\(\\tfrac{3\\pi}{4}\\)",
+   "E": "\\(\\tfrac{\\pi}{3}\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(120 \\cdot \\tfrac{\\pi}{180} = \\tfrac{2\\pi}{3}\\).\n\n- **A:** Corresponde a 150°.\n- **C:** Corresponde a 270°.\n- **D:** Corresponde a 135°.\n- **E:** Corresponde a 60°.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0002",
+  "topico": "PEMAT-19",
+  "enunciado": "No ciclo trigonométrico, o seno é negativo e o cosseno é positivo no",
+  "alternativas": {
+   "A": "3º quadrante.",
+   "B": "2º quadrante.",
+   "C": "eixo vertical.",
+   "D": "1º quadrante.",
+   "E": "4º quadrante."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Abaixo do eixo horizontal (seno −) e à direita (cosseno +).\n\n- **A:** Os dois são negativos.\n- **B:** Seno positivo e cosseno negativo.\n- **C:** Nele, o cosseno é zero.\n- **D:** Os dois são positivos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0003",
+  "topico": "PEMAT-19",
+  "enunciado": "O valor de \\(\\cos 210°\\) é",
+  "alternativas": {
+   "A": "\\(\\tfrac{\\sqrt3}{2}\\)",
+   "B": "\\(-\\tfrac12\\)",
+   "C": "\\(\\tfrac12\\)",
+   "D": "\\(-\\tfrac{\\sqrt3}{2}\\)",
+   "E": "\\(-\\tfrac{\\sqrt2}{2}\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Referência: 30°. No 3º quadrante, o cosseno é negativo.\n\n- **A:** Esqueceu o sinal do quadrante.\n- **B:** É o **seno** de 210°.\n- **C:** Trocou seno com cosseno e errou o sinal.\n- **E:** É o cosseno de 225°.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0004",
+  "topico": "PEMAT-19",
+  "enunciado": "A altura da maré em um porto, em metros, é dada por \\(h(t) = 1{,}4 + 0{,}9 \\operatorname{sen}\\left(\\tfrac{\\pi t}{6}\\right)\\), com \\(t\\) em horas. A altura máxima é",
+  "alternativas": {
+   "A": "2,3 m",
+   "B": "1,4 m",
+   "C": "0,5 m",
+   "D": "3,2 m",
+   "E": "0,9 m"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O maior valor do seno é 1: \\(1{,}4 + 0{,}9\\).\n\n- **B:** É a altura média.\n- **C:** É a altura **mínima**.\n- **D:** Somou duas vezes a amplitude à média.\n- **E:** É a amplitude.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0005",
+  "topico": "PEMAT-19",
+  "enunciado": "O período da função \\(f(x) = 5\\cos(4x)\\) é",
+  "alternativas": {
+   "A": "\\(4\\pi\\)",
+   "B": "\\(8\\pi\\)",
+   "C": "\\(\\tfrac{2\\pi}{5}\\)",
+   "D": "\\(\\tfrac{\\pi}{2}\\)",
+   "E": "\\(2\\pi\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{2\\pi}{4}\\).\n\n- **A:** Não corresponde à fórmula do período.\n- **B:** Multiplicou \\(2\\pi\\) por 4 em vez de dividir.\n- **C:** Usou a amplitude no lugar do 4.\n- **E:** Ignorou o 4.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0006",
+  "topico": "PEMAT-19",
+  "enunciado": "Se \\(\\operatorname{sen} x = \\tfrac{5}{13}\\) e \\(x\\) está no 2º quadrante, então \\(\\operatorname{tg} x\\) é",
+  "alternativas": {
+   "A": "\\(-\\tfrac{12}{5}\\)",
+   "B": "\\(-\\tfrac{5}{12}\\)",
+   "C": "\\(\\tfrac{8}{13}\\)",
+   "D": "\\(-\\tfrac{12}{13}\\)",
+   "E": "\\(\\tfrac{5}{12}\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\cos x = -\\tfrac{12}{13}\\), pois está no 2º quadrante. \\(\\tfrac{5}{13} \\div (-\\tfrac{12}{13})\\).\n\n- **A:** Inverteu a fração.\n- **C:** Calculou \\(1 - \\tfrac{5}{13}\\).\n- **D:** É o cosseno.\n- **E:** Esqueceu o sinal do cosseno.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0007",
+  "topico": "PEMAT-19",
+  "enunciado": "No intervalo de 0° a 360°, as soluções de \\(2\\operatorname{sen} x - 1 = 0\\) são",
+  "alternativas": {
+   "A": "30° e 330°",
+   "B": "60° e 120°",
+   "C": "30°, apenas",
+   "D": "60° e 300°",
+   "E": "30° e 150°"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\operatorname{sen} x = \\tfrac12\\): 1º e 2º quadrantes.\n\n- **A:** O seno de 330° é negativo.\n- **B:** São os ângulos em que o seno vale \\(\\tfrac{\\sqrt3}{2}\\).\n- **C:** Esqueceu a solução do 2º quadrante.\n- **D:** São os ângulos em que o **cosseno** vale \\(\\tfrac12\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0008",
+  "topico": "PEMAT-19",
+  "enunciado": "O valor de \\(\\operatorname{sen} 90° + \\cos 180°\\) é",
+  "alternativas": {
+   "A": "−1",
+   "B": "1",
+   "C": "0",
+   "D": "−2",
+   "E": "2"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(1 + (-1)\\).\n\n- **A:** Usou \\(\\operatorname{sen} 90° = 0\\).\n- **B:** Usou \\(\\cos 180° = 0\\).\n- **D:** Errou o sinal do seno.\n- **E:** Usou \\(\\cos 180° = 1\\).",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0009",
+  "topico": "PEMAT-19",
+  "enunciado": "O ângulo de 1.500° é côngruo a um ângulo da primeira volta. Seu seno é igual a",
+  "alternativas": {
+   "A": "\\(\\tfrac{\\sqrt3}{2}\\)",
+   "B": "\\(\\tfrac{\\sqrt2}{2}\\)",
+   "C": "\\(\\tfrac12\\)",
+   "D": "0",
+   "E": "\\(-\\tfrac{\\sqrt3}{2}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(1.500 = 4 \\cdot 360 + 60\\). \\(\\operatorname{sen} 60°\\).\n\n- **B:** Errou o resto da divisão por 360.\n- **C:** É o cosseno de 60°.\n- **D:** Supôs número inteiro de voltas.\n- **E:** Errou o quadrante.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0010",
+  "topico": "PEMAT-19",
+  "enunciado": "Uma roda-gigante tem raio de 10 m, e seu ponto mais baixo fica a 2 m do solo. Ela dá uma volta a cada 8 minutos. A função que descreve a altura de um passageiro que parte do ponto mais **baixo** em \\(t = 0\\), com \\(t\\) em minutos, é",
+  "alternativas": {
+   "A": "\\(h(t) = 12 + 10\\cos\\left(\\tfrac{\\pi t}{4}\\right)\\)",
+   "B": "\\(h(t) = 12 - 10\\cos\\left(8t\\right)\\)",
+   "C": "\\(h(t) = 10 - 2\\cos\\left(\\tfrac{\\pi t}{4}\\right)\\)",
+   "D": "\\(h(t) = 12 + 10\\operatorname{sen}\\left(\\tfrac{\\pi t}{4}\\right)\\)",
+   "E": "\\(h(t) = 12 - 10\\cos\\left(\\tfrac{\\pi t}{4}\\right)\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Centro a 12 m, amplitude 10 e período \\(2\\pi \\div \\tfrac{\\pi}{4} = 8\\). Em \\(t = 0\\): \\(12 - 10 = 2\\).\n\n- **A:** Em \\(t = 0\\), daria 22 m: o ponto mais **alto**.\n- **B:** O período seria \\(\\tfrac{\\pi}{4}\\), e não 8.\n- **C:** Trocou o raio com a altura do ponto mais baixo.\n- **D:** Em \\(t = 0\\), daria 12 m: a altura do centro.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0011",
+  "topico": "PEMAT-19",
+  "enunciado": "Assinale a alternativa que apresenta uma igualdade **impossível** para \\(x\\) real.",
+  "alternativas": {
+   "A": "\\(\\operatorname{sen} x = 1{,}2\\)",
+   "B": "\\(\\operatorname{tg} x = 5\\)",
+   "C": "\\(\\operatorname{sen} x = -0{,}9\\)",
+   "D": "\\(\\cos x = 0\\)",
+   "E": "\\(\\cos x = -1\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O seno varia de −1 a 1.\n\n- **B:** A tangente pode ter qualquer valor real.\n- **C:** Está entre −1 e 1.\n- **D:** Ocorre em 90° e em 270°.\n- **E:** Ocorre em 180°.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-19-0012",
+  "topico": "PEMAT-19",
+  "enunciado": "Sobre \\(f(x) = 3 + 2\\operatorname{sen} x\\), analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Sua imagem é o intervalo \\([1, 5]\\).\n\nII. Seu período é \\(\\pi\\).\n\nIII. Seu valor mínimo ocorre em \\(x = \\tfrac{3\\pi}{2}\\).",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: de \\(3 - 2\\) a \\(3 + 2\\). **II** está errada: o período é \\(2\\pi\\), pois \\(x\\) não é multiplicado por outro número. **III**: em \\(\\tfrac{3\\pi}{2}\\), o seno vale −1.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

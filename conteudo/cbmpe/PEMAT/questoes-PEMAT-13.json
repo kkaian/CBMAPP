@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-13-0001",
+  "topico": "PEMAT-13",
+  "enunciado": "Os tempos de resposta de cinco chamadas foram 6, 9, 7, 12 e 6 minutos. A média é",
+  "alternativas": {
+   "A": "6 minutos.",
+   "B": "9 minutos.",
+   "C": "40 minutos.",
+   "D": "8 minutos.",
+   "E": "7 minutos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(40 \\div 5 = 8\\).\n\n- **A:** É a moda.\n- **B:** É a média entre o maior e o menor valor.\n- **C:** É a soma.\n- **E:** É a mediana.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0002",
+  "topico": "PEMAT-13",
+  "enunciado": "A mediana do conjunto 15, 8, 20, 11, 9, 13 é",
+  "alternativas": {
+   "A": "11",
+   "B": "12",
+   "C": "15,5",
+   "D": "13",
+   "E": "12,7"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Em ordem: 8, 9, 11, 13, 15, 20. Média dos dois centrais: \\((11 + 13) \\div 2\\).\n\n- **A:** Escolheu só um dos centrais.\n- **C:** Usou os termos centrais sem ordenar: 20 e 11.\n- **D:** Escolheu só um dos centrais.\n- **E:** É, aproximadamente, a média.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0003",
+  "topico": "PEMAT-13",
+  "enunciado": "Em 20 plantões, houve 2 ocorrências em 6 deles, 3 em 10 e 6 em 4. A média de ocorrências por plantão é",
+  "alternativas": {
+   "A": "22",
+   "B": "66",
+   "C": "3",
+   "D": "3,7",
+   "E": "3,3"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{12 + 30 + 24}{20} = \\tfrac{66}{20}\\).\n\n- **A:** Dividiu o total por 3.\n- **B:** É o total de ocorrências.\n- **C:** É a moda e também a mediana.\n- **D:** Fez a média simples de 2, 3 e 6.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0004",
+  "topico": "PEMAT-13",
+  "enunciado": "A média de idade de 9 soldados é 24 anos. Com a chegada de um sargento, a média do grupo passa a 26 anos. A idade do sargento é",
+  "alternativas": {
+   "A": "44 anos.",
+   "B": "34 anos.",
+   "C": "50 anos.",
+   "D": "28 anos.",
+   "E": "26 anos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Soma nova: \\(26 \\times 10 = 260\\). Soma antiga: \\(24 \\times 9 = 216\\). \\(260 - 216\\).\n\n- **B:** Somou 10 à média antiga.\n- **C:** Somou as duas médias.\n- **D:** Somou a diferença duas vezes à média.\n- **E:** Se tivesse a idade média, a média não subiria tanto.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0005",
+  "topico": "PEMAT-13",
+  "enunciado": "Todos os servidores de um setor receberam aumento fixo de R$ 200. Em relação aos salários do setor,",
+  "alternativas": {
+   "A": "a média aumentou R$ 200, e o desvio-padrão não mudou.",
+   "B": "a média não mudou, e o desvio-padrão aumentou.",
+   "C": "a mediana não mudou, e a média aumentou R$ 200.",
+   "D": "a média e o desvio-padrão aumentaram R$ 200.",
+   "E": "a média aumentou, e a variância dobrou."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Somar uma constante desloca os dados sem mudar as distâncias entre eles.\n\n- **B:** Está invertido.\n- **C:** A mediana também aumenta R$ 200.\n- **D:** O desvio-padrão não muda com soma de constante.\n- **E:** A variância não muda.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0006",
+  "topico": "PEMAT-13",
+  "enunciado": "O desvio-padrão populacional dos valores 2, 4, 6 e 8 é",
+  "alternativas": {
+   "A": "20",
+   "B": "\\(\\sqrt5\\)",
+   "C": "5",
+   "D": "0",
+   "E": "2"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Média: 5. Desvios ao quadrado: 9, 1, 1 e 9. Variância: \\(20 \\div 4 = 5\\).\n\n- **A:** É a soma dos quadrados.\n- **C:** É a variância (e também a média).\n- **D:** É a soma dos desvios, sem elevar ao quadrado.\n- **E:** É o desvio **médio** absoluto.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0007",
+  "topico": "PEMAT-13",
+  "enunciado": "O número de chamadas recebidas por dia em uma central é uma variável",
+  "alternativas": {
+   "A": "qualitativa contínua.",
+   "B": "qualitativa ordinal.",
+   "C": "quantitativa discreta.",
+   "D": "qualitativa nominal.",
+   "E": "quantitativa contínua."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É uma **contagem**, com valores inteiros.\n\n- **A:** Variável qualitativa não se classifica como contínua.\n- **B:** Seria uma categoria com ordem, como o grau de risco.\n- **D:** Seria uma categoria sem ordem, como o tipo de ocorrência.\n- **E:** Seria uma medida, como o tempo de duração da chamada.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0008",
+  "topico": "PEMAT-13",
+  "enunciado": "As notas de um candidato foram 7, com peso 2; 5, com peso 3; e 9, com peso 5. A média ponderada é",
+  "alternativas": {
+   "A": "24,7",
+   "B": "7,0",
+   "C": "9,0",
+   "D": "6,8",
+   "E": "7,4"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{14 + 15 + 45}{10} = 7{,}4\\).\n\n- **A:** Dividiu 74 por 3.\n- **B:** É a média simples.\n- **C:** Considerou só a nota de maior peso.\n- **D:** Trocou os pesos 2 e 5: \\(\\tfrac{35 + 15 + 18}{10}\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0009",
+  "topico": "PEMAT-13",
+  "enunciado": "O grupo A tem média 50 e desvio-padrão 5. O grupo B tem média 10 e desvio-padrão 2. Quanto à dispersão **relativa**,",
+  "alternativas": {
+   "A": "A é mais disperso, com coeficiente de variação de 10%.",
+   "B": "A é mais disperso, pois tem o maior desvio-padrão.",
+   "C": "os dois têm a mesma dispersão relativa.",
+   "D": "B é mais disperso, com coeficiente de variação de 20%.",
+   "E": "não é possível comparar, pois as médias são diferentes."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A: \\(5 \\div 50 = 10\\%\\). B: \\(2 \\div 10 = 20\\%\\).\n\n- **A:** 10% é o valor de A, mas ele é o **menos** disperso.\n- **B:** O desvio absoluto não leva em conta a média.\n- **C:** 10% e 20% são diferentes.\n- **E:** O coeficiente de variação existe para isso.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0010",
+  "topico": "PEMAT-13",
+  "enunciado": "Em uma prova com 40 candidatos, a média foi 6,0. Entre os 25 aprovados, a média foi 7,5. A média dos reprovados foi",
+  "alternativas": {
+   "A": "4,5",
+   "B": "1,5",
+   "C": "3,5",
+   "D": "6,75",
+   "E": "5,25"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Soma total: 240. Aprovados: 187,5. Reprovados: \\(52{,}5 \\div 15 = 3{,}5\\).\n\n- **A:** Fez \\(2 \\times 6 - 7{,}5\\), ignorando o tamanho dos grupos.\n- **B:** É a diferença entre as médias.\n- **D:** É a média entre 6,0 e 7,5.\n- **E:** Dividiu 52,5 por 10, e não por 15 reprovados.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0011",
+  "topico": "PEMAT-13",
+  "enunciado": "Assinale a alternativa **incorreta** sobre medidas de posição e dispersão.",
+  "alternativas": {
+   "A": "O desvio-padrão nunca é negativo.",
+   "B": "A mediana é sempre igual à média.",
+   "C": "Se todos os dados são iguais, a variância é zero.",
+   "D": "Um conjunto pode ter mais de uma moda.",
+   "E": "A média é sensível a valores muito altos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Só coincidem em certos casos, como em dados simétricos.\n\n- **A:** Correta: é uma raiz quadrada.\n- **C:** Correta: não há dispersão.\n- **D:** Correta: há conjuntos bimodais.\n- **E:** Correta: um valor extremo a puxa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-13-0012",
+  "topico": "PEMAT-13",
+  "enunciado": "Considere os dados 3, 5, 5, 7 e 10. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A média é maior que a moda.\n\nII. A amplitude é 7.\n\nIII. Se o valor 12 for incluído, a mediana passará a ser 7.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** **I**: média 6 e moda 5. **II**: \\(10 - 3 = 7\\). **III** está errada: com 3, 5, 5, 7, 10 e 12, a mediana é \\((5 + 7) \\div 2 = 6\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-09-0001",
+  "topico": "PEMAT-09",
+  "enunciado": "Uma cisterna em forma de paralelepípedo mede 5 m × 3 m × 2 m. Sua capacidade, em litros, é",
+  "alternativas": {
+   "A": "10.000",
+   "B": "30",
+   "C": "3.000",
+   "D": "62.000",
+   "E": "30.000"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(5 \\cdot 3 \\cdot 2 = 30\\) m³, e 1 m³ = 1.000 L.\n\n- **A:** Somou as medidas.\n- **B:** É o volume em m³.\n- **C:** Usou 1 m³ = 100 L.\n- **D:** Usou a área total (62) no lugar do volume.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0002",
+  "topico": "PEMAT-09",
+  "enunciado": "Um reservatório cilíndrico de raio \\(R\\) contém água até a altura de 12 m. Toda a água é transferida para outro cilindro, vazio, de raio \\(2R\\). A altura da água no segundo será de",
+  "alternativas": {
+   "A": "3 m",
+   "B": "12 m",
+   "C": "48 m",
+   "D": "6 m",
+   "E": "24 m"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\pi R^2 \\cdot 12 = \\pi (2R)^2 h\\), e \\(h = 12 \\div 4\\).\n\n- **B:** Supôs que a altura não muda.\n- **C:** Multiplicou por 4.\n- **D:** Dividiu por 2, sem elevar o raio ao quadrado.\n- **E:** Multiplicou por 2.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0003",
+  "topico": "PEMAT-09",
+  "enunciado": "Um cone tem raio da base de 6 cm e altura de 8 cm. O seu volume é",
+  "alternativas": {
+   "A": "\\(288\\pi\\) cm³",
+   "B": "\\(48\\pi\\) cm³",
+   "C": "\\(60\\pi\\) cm³",
+   "D": "\\(96\\pi\\) cm³",
+   "E": "\\(16\\pi\\) cm³"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{\\pi \\cdot 36 \\cdot 8}{3} = 96\\pi\\).\n\n- **A:** Esqueceu de dividir por 3: é o volume do cilindro.\n- **B:** Não elevou o raio ao quadrado e não dividiu por 3.\n- **C:** É o valor da área **lateral**, com geratriz 10.\n- **E:** Não elevou o raio ao quadrado.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0004",
+  "topico": "PEMAT-09",
+  "enunciado": "Se a aresta de um cubo é multiplicada por 3, o seu volume fica multiplicado por",
+  "alternativas": {
+   "A": "9",
+   "B": "81",
+   "C": "27",
+   "D": "3",
+   "E": "6"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O volume varia com o cubo da razão: \\(3^3\\).\n\n- **A:** É o fator da área.\n- **B:** É \\(3^4\\).\n- **D:** É o fator do comprimento.\n- **E:** Multiplicou 3 por 2.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0005",
+  "topico": "PEMAT-09",
+  "enunciado": "Uma caixa **sem tampa**, em forma de paralelepípedo, tem base de 4 m × 3 m e altura de 1 m. A área de chapa usada em suas faces é",
+  "alternativas": {
+   "A": "12 m²",
+   "B": "26 m²",
+   "C": "24 m²",
+   "D": "38 m²",
+   "E": "14 m²"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Base: 12. Laterais: \\(2(4 + 3) = 14\\). Total: 26.\n\n- **A:** É o valor da base e também o do volume, em m³.\n- **C:** Contou as duas bases, sem as laterais.\n- **D:** Incluiu a tampa.\n- **E:** Contou só as laterais.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0006",
+  "topico": "PEMAT-09",
+  "enunciado": "Um tanque cilíndrico de raio 1 m e altura 2 m está cheio. Usando \\(\\pi = 3\\), uma bomba de 200 litros por minuto o esvazia em",
+  "alternativas": {
+   "A": "3 minutos.",
+   "B": "30 minutos.",
+   "C": "10 minutos.",
+   "D": "15 minutos.",
+   "E": "60 minutos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(V = 3 \\cdot 1 \\cdot 2 = 6\\) m³ = 6.000 L. \\(6.000 \\div 200 = 30\\).\n\n- **A:** Usou 1 m³ = 100 L.\n- **C:** Dividiu por 3, como se fosse cone.\n- **D:** Usou altura de 1 m.\n- **E:** Usou o diâmetro no lugar da altura ou dobrou o volume.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0007",
+  "topico": "PEMAT-09",
+  "enunciado": "A diagonal de um paralelepípedo de dimensões 2 m, 3 m e 6 m mede",
+  "alternativas": {
+   "A": "\\(\\sqrt{13}\\) m",
+   "B": "49 m",
+   "C": "7 m",
+   "D": "11 m",
+   "E": "36 m"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\sqrt{4 + 9 + 36} = \\sqrt{49}\\).\n\n- **A:** É a diagonal da face 2 × 3.\n- **B:** Esqueceu de tirar a raiz.\n- **D:** Somou as três dimensões.\n- **E:** É o volume, em m³.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0008",
+  "topico": "PEMAT-09",
+  "enunciado": "Uma pirâmide de base quadrada tem aresta da base de 6 m e altura de 4 m. A área **total** da pirâmide é",
+  "alternativas": {
+   "A": "60 m²",
+   "B": "84 m²",
+   "C": "48 m²",
+   "D": "156 m²",
+   "E": "96 m²"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Apótema: \\(\\sqrt{3^2 + 4^2} = 5\\). Laterais: \\(4 \\cdot \\tfrac{6 \\cdot 5}{2} = 60\\). Base: 36.\n\n- **A:** É só a área lateral.\n- **B:** Usou a altura 4 no lugar do apótema.\n- **C:** É o valor do volume, em m³.\n- **D:** Esqueceu de dividir por 2 a área dos triângulos.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0009",
+  "topico": "PEMAT-09",
+  "enunciado": "Uma esfera de raio 6 cm tem volume igual a",
+  "alternativas": {
+   "A": "\\(216\\pi\\) cm³",
+   "B": "\\(48\\pi\\) cm³",
+   "C": "\\(144\\pi\\) cm³",
+   "D": "\\(288\\pi\\) cm³",
+   "E": "\\(864\\pi\\) cm³"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{4\\pi \\cdot 216}{3} = 288\\pi\\).\n\n- **A:** Usou só \\(\\pi r^3\\).\n- **B:** Usou \\(r^2\\) no lugar de \\(r^3\\).\n- **C:** É o valor da **área**: \\(4\\pi \\cdot 36\\).\n- **E:** Esqueceu de dividir por 3.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0010",
+  "topico": "PEMAT-09",
+  "enunciado": "Um cone e um cilindro têm a mesma base e a mesma altura. A quantidade de cones cheios de água necessária para encher o cilindro é",
+  "alternativas": {
+   "A": "3",
+   "B": "4",
+   "C": "depende do raio",
+   "D": "\\(\\pi\\)",
+   "E": "2"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O volume do cone é um terço do volume do cilindro.\n\n- **B:** A razão não é um quarto.\n- **C:** Raio e altura são iguais e se cancelam.\n- **D:** O \\(\\pi\\) aparece nos dois volumes e se cancela.\n- **E:** A razão não é um meio.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0011",
+  "topico": "PEMAT-09",
+  "enunciado": "Um aquário tem base retangular de 60 cm × 40 cm. Ao mergulhar totalmente uma pedra, o nível da água sobe 2,5 cm, sem transbordar. O volume da pedra é de",
+  "alternativas": {
+   "A": "2,4 litros.",
+   "B": "6.000 litros.",
+   "C": "6 litros.",
+   "D": "60 litros.",
+   "E": "0,6 litro."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(60 \\cdot 40 \\cdot 2{,}5 = 6.000\\) cm³ = 6 L.\n\n- **A:** Esqueceu de multiplicar por 2,5.\n- **B:** Confundiu cm³ com litro.\n- **D:** Usou 1 L = 100 cm³.\n- **E:** Usou 1 L = 10.000 cm³.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0012",
+  "topico": "PEMAT-09",
+  "enunciado": "Um depósito cilíndrico terá o raio dobrado e a altura reduzida à metade. Em relação ao original, é correto afirmar que o novo depósito",
+  "alternativas": {
+   "A": "tem o dobro da área da base.",
+   "B": "tem o mesmo volume.",
+   "C": "tem o dobro da área lateral.",
+   "D": "tem o quádruplo do volume.",
+   "E": "tem o dobro do volume."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(2^2 \\cdot \\tfrac12 = 2\\).\n\n- **A:** A base quadruplica.\n- **B:** O raio pesa ao quadrado: as mudanças não se compensam.\n- **C:** A área lateral é \\(2\\pi r h\\): \\(2 \\cdot \\tfrac12 = 1\\), a mesma.\n- **D:** Esqueceu a redução da altura.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -747,6 +747,12 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Matemática do CBMPE: 20 tópicos e 240 questões** (12 por tópico; meta 50).
+  - **Conteúdo:** 13 tópicos com texto próprio completo (PEMAT-02, 06, 08 a 12 e 15 a 20); os outros 7 mantêm a teoria do CBMAL com um complemento sobre a AOCP. Dez figuras em SVG (Venn, paralelas, ângulo inscrito, cilindro, Tales, relações métricas, trigonometria, parábola, ciclo, reta e circunferência).
+  - **Contas:** gabaritos com conta conferidos por programa (`scripts/conferir-contas.py`). As explicações das alternativas erradas não passam por essa conferência.
+  - **Validador:** recusa alternativa que o Markdown leria como lista ou título (`3.`), porque sumiria da tela.
+  - **Testado:** as 240 questões e os 20 tópicos na tela, em largura de celular. **Não testado:** conta real.
+  - **Próxima:** Raciocínio Lógico (7 tópicos), na ordem do caderno. Depois, Física e Biologia. Constitucional, atualidades jurídicas e afins esperam os textos oficiais.
 - **23/12** — **Informática do CBMPE e três ajustes pedidos pelo usuário.**
   - **Informática:** 11 tópicos com conteúdo e 132 questões inéditas (12 por tópico; meta 35). PEINF-07 (hardware e periféricos) é novo; Windows 11, Painel de Controle e Prompt entraram como complemento do PEINF-08; os outros 9 mantêm a teoria do CBMAL com um complemento sobre a AOCP.
   - **Teoria em partes:** cada título abre e fecha ao toque, com "Expandir tudo". Vale para o CBMAL também.

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-03-0001",
+  "topico": "PEMAT-03",
+  "enunciado": "Em uma turma, a razão entre homens e mulheres é de 3 para 2. Se há 45 alunos, o número de mulheres é",
+  "alternativas": {
+   "A": "18",
+   "B": "9",
+   "C": "30",
+   "D": "27",
+   "E": "15"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** São 5 partes: \\(45 \\div 5 = 9\\). Mulheres: \\(2 \\times 9 = 18\\).\n\n- **B:** É o valor de uma parte.\n- **C:** Calculou \\(\\tfrac23\\) do total.\n- **D:** É o número de homens.\n- **E:** Dividiu o total por 3.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0002",
+  "topico": "PEMAT-03",
+  "enunciado": "Uma bomba esvazia uma área alagada em 12 horas. Usando 3 bombas iguais a ela, ao mesmo tempo, o serviço levará",
+  "alternativas": {
+   "A": "9 horas.",
+   "B": "36 horas.",
+   "C": "4 horas.",
+   "D": "6 horas.",
+   "E": "3 horas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Grandezas inversas: triplicando as bombas, o tempo cai para um terço.\n\n- **A:** Subtraiu 3 de 12.\n- **B:** Tratou as grandezas como diretas.\n- **D:** Seria com 2 bombas.\n- **E:** Seria com 4 bombas.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0003",
+  "topico": "PEMAT-03",
+  "enunciado": "Oito bombeiros abrem 120 m de aceiro em 5 horas. No mesmo ritmo, 10 bombeiros abrirão 180 m em",
+  "alternativas": {
+   "A": "5 horas.",
+   "B": "9 horas.",
+   "C": "4 horas.",
+   "D": "6 horas.",
+   "E": "7,5 horas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Cada bombeiro abre \\(120 \\div (8 \\times 5) = 3\\) m por hora. Dez abrem 30 m por hora: \\(180 \\div 30 = 6\\).\n\n- **A:** Supôs que o tempo não muda.\n- **B:** Não corresponde às razões do problema.\n- **C:** Seria o tempo para 120 m.\n- **E:** Só considerou o aumento da distância.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0004",
+  "topico": "PEMAT-03",
+  "enunciado": "Uma verba de R$ 6.200 será dividida entre três seções em partes **inversamente** proporcionais a 2, 3 e 5. A maior parte será de",
+  "alternativas": {
+   "A": "R$ 3.100",
+   "B": "R$ 1.240",
+   "C": "R$ 2.000",
+   "D": "R$ 1.200",
+   "E": "R$ 3.000"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Pesos \\(\\tfrac12, \\tfrac13, \\tfrac15\\), ou seja, 15, 10 e 6: soma 31. \\(6.200 \\div 31 = 200\\); \\(15 \\times 200 = 3.000\\).\n\n- **A:** É a metade, e seria a divisão **direta** com peso 5 em 10.\n- **B:** Dividiu direto, com peso 2 em 10.\n- **C:** É a parte da seção de número 3.\n- **D:** É a menor parte.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0005",
+  "topico": "PEMAT-03",
+  "enunciado": "Um pelotão tem 24 militares, e a terça parte está de férias. Dos que ficaram, a quarta parte está em curso. O número de militares que não estão de férias nem em curso é",
+  "alternativas": {
+   "A": "12",
+   "B": "16",
+   "C": "4",
+   "D": "10",
+   "E": "14"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Férias: 8. Ficaram 16. Em curso: 4. Restam 12.\n\n- **B:** Não descontou os que estão em curso.\n- **C:** É o número dos que estão em curso.\n- **D:** Tirou um quarto do total (6) em vez de um quarto dos que ficaram.\n- **E:** Não corresponde às frações dadas.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0006",
+  "topico": "PEMAT-03",
+  "enunciado": "Um tanque contém 200 litros de uma mistura homogênea com 70% de água e 30% de espumógeno. Retiram-se 40 litros da mistura e acrescentam-se 40 litros de água pura. A porcentagem de espumógeno passa a ser",
+  "alternativas": {
+   "A": "10%",
+   "B": "24%",
+   "C": "30%",
+   "D": "26%",
+   "E": "20%"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Espumógeno: 60 L. Saem \\(30\\% \\times 40 = 12\\) L. Restam 48 L em 200 L: 24%.\n\n- **A:** Subtraiu 20 pontos percentuais.\n- **C:** A retirada não muda a porcentagem, mas a água acrescentada muda.\n- **D:** Não corresponde à retirada proporcional.\n- **E:** Retirou 20 L de espumógeno em vez de 12.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0007",
+  "topico": "PEMAT-03",
+  "enunciado": "Uma torneira enche um tanque em 6 horas, e outra, em 3 horas. Abertas juntas, com o tanque vazio, elas o encherão em",
+  "alternativas": {
+   "A": "9 horas.",
+   "B": "4,5 horas.",
+   "C": "3 horas.",
+   "D": "1,5 hora.",
+   "E": "2 horas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Em 1 hora, enchem \\(\\tfrac16 + \\tfrac13 = \\tfrac12\\) do tanque.\n\n- **A:** Somou os tempos.\n- **B:** É a média dos tempos.\n- **C:** Seria só a segunda torneira.\n- **D:** Dividiu 3 por 2.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0008",
+  "topico": "PEMAT-03",
+  "enunciado": "Um caminhão leva 5.000 litros de água e outro, 8.000 litros. Em uma operação, o número de viagens dos dois foi inversamente proporcional às capacidades. Se fizeram 26 viagens ao todo, a água transportada, em litros, foi de",
+  "alternativas": {
+   "A": "178.000",
+   "B": "80.000",
+   "C": "160.000",
+   "D": "130.000",
+   "E": "169.000"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Viagens na razão 8:5: 16 do menor e 10 do maior. \\(16 \\times 5.000 + 10 \\times 8.000 = 160.000\\).\n\n- **A:** Inverteu: 10 viagens do menor e 16 do maior.\n- **B:** É o que **cada** caminhão transportou.\n- **D:** Multiplicou 26 por 5.000.\n- **E:** Supôs 13 viagens de cada um.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0009",
+  "topico": "PEMAT-03",
+  "enunciado": "Na proporção \\(\\dfrac{x}{12} = \\dfrac{15}{20}\\), o valor de \\(x\\) é",
+  "alternativas": {
+   "A": "16",
+   "B": "7",
+   "C": "25",
+   "D": "9",
+   "E": "8"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(20x = 12 \\times 15 = 180\\), e \\(x = 9\\).\n\n- **A:** Calculou \\(12 \\times 20 \\div 15\\).\n- **B:** Tirou 5 dos dois lados.\n- **C:** Calculou \\(15 \\times 20 \\div 12\\).\n- **E:** Não satisfaz a proporção.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0010",
+  "topico": "PEMAT-03",
+  "enunciado": "Há alimento para 30 desabrigados por 12 dias. Se chegarem mais 10 pessoas logo no início, com o mesmo consumo por pessoa, o alimento durará",
+  "alternativas": {
+   "A": "9 dias.",
+   "B": "16 dias.",
+   "C": "4 dias.",
+   "D": "10 dias.",
+   "E": "8 dias."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** São \\(30 \\times 12 = 360\\) porções. \\(360 \\div 40 = 9\\).\n\n- **B:** Tratou como grandezas diretas.\n- **C:** Tirou só um terço do tempo.\n- **D:** Seria para 36 pessoas.\n- **E:** Tirou um terço de 12, mas o consumo passa a ser \\(\\tfrac43\\) do anterior.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0011",
+  "topico": "PEMAT-03",
+  "enunciado": "Sabe-se que \\(\\dfrac{a}{2} = \\dfrac{b}{3} = \\dfrac{c}{7}\\) e que \\(2a + b + c = 70\\). O valor de \\(c\\) é",
+  "alternativas": {
+   "A": "49",
+   "B": "5",
+   "C": "10",
+   "D": "35",
+   "E": "15"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Com \\(a = 2k\\), \\(b = 3k\\) e \\(c = 7k\\): \\(14k = 70\\), e \\(k = 5\\).\n\n- **A:** Dividiu 70 por 10 em vez de 14.\n- **B:** É o valor da constante.\n- **C:** É o valor de \\(a\\).\n- **E:** É o valor de \\(b\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-03-0012",
+  "topico": "PEMAT-03",
+  "enunciado": "Uma equipe de 6 bombeiros faz um serviço em 10 dias, com 8 horas de trabalho por dia. Mantido o ritmo, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Com 12 bombeiros e 8 horas por dia, o serviço leva 5 dias.\n\nII. Com 5 bombeiros e 12 horas por dia, o serviço leva 8 dias.\n\nIII. Dobrar o número de bombeiros e o de horas por dia reduz o prazo à metade.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O serviço exige \\(6 \\times 10 \\times 8 = 480\\) horas de trabalho. **I**: \\(480 \\div 96 = 5\\). **II**: \\(480 \\div 60 = 8\\). **III** está errada: dobrar os dois reduz o prazo à **quarta** parte.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

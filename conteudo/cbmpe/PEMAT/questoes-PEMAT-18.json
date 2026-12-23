@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-18-0001",
+  "topico": "PEMAT-18",
+  "enunciado": "A solução da equação \\(\\dfrac{x}{4} + \\dfrac{x}{6} = 5\\) é",
+  "alternativas": {
+   "A": "30",
+   "B": "12",
+   "C": "10",
+   "D": "60",
+   "E": "25"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Multiplicando por 12: \\(3x + 2x = 60\\).\n\n- **A:** Multiplicou 5 pelo denominador da segunda fração.\n- **C:** É só o denominador comum errado, \\(4 + 6\\).\n- **D:** Esqueceu de dividir por 5.\n- **E:** Somou os denominadores: \\(\\tfrac{2x}{10} = 5\\).",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0002",
+  "topico": "PEMAT-18",
+  "enunciado": "Uma empresa tem caminhões do tipo P, com capacidade de 4 m³, e do tipo G, de 7 m³. Uma frota com 4 caminhões P a mais do que G leva, cheia, 60 m³. É correto afirmar que",
+  "alternativas": {
+   "A": "os caminhões G, juntos, levam mais água que os P.",
+   "B": "8 caminhões G bastariam para levar toda a água.",
+   "C": "com metade da carga em cada caminhão, a frota levaria 25 m³.",
+   "D": "há 11 caminhões na frota.",
+   "E": "há 12 caminhões na frota."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(4(G + 4) + 7G = 60 \\Rightarrow G = 4\\) e \\(P = 8\\).\n\n- **A:** P: 32 m³. G: 28 m³.\n- **B:** Levariam 56 m³. Seriam necessários 9.\n- **C:** Levaria metade de 60: 30 m³.\n- **D:** O total é \\(4 + 8 = 12\\).",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0003",
+  "topico": "PEMAT-18",
+  "enunciado": "Em um estacionamento, há 30 veículos, entre carros e motos, e 94 rodas. O número de motos é",
+  "alternativas": {
+   "A": "17",
+   "B": "4",
+   "C": "13",
+   "D": "47",
+   "E": "15"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(c + m = 30\\) e \\(4c + 2m = 94\\): \\(c = 17\\) e \\(m = 13\\).\n\n- **A:** É o número de carros.\n- **B:** É a diferença entre carros e motos.\n- **D:** Dividiu 94 por 2.\n- **E:** Dividiu os veículos ao meio: daria 90 rodas.",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0004",
+  "topico": "PEMAT-18",
+  "enunciado": "A quantidade de números inteiros que são solução de \\(\\dfrac{x \\cdot x \\cdot x \\cdot x}{x \\cdot x} \\le 9\\) é",
+  "alternativas": {
+   "A": "6",
+   "B": "9",
+   "C": "3",
+   "D": "7",
+   "E": "18"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Para \\(x \\ne 0\\), fica \\(x^2 \\le 9\\): −3, −2, −1, 1, 2 e 3. O zero anula o denominador.\n\n- **B:** Confundiu o limite com a quantidade.\n- **C:** Contou só os positivos.\n- **D:** Incluiu o zero.\n- **E:** Contou de −9 a 9, sem o zero.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0005",
+  "topico": "PEMAT-18",
+  "enunciado": "A soma das soluções da equação \\(2x^2 - 12x + 10 = 0\\) é",
+  "alternativas": {
+   "A": "12",
+   "B": "6",
+   "C": "−6",
+   "D": "5",
+   "E": "10"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(S = -\\tfrac{b}{a} = \\tfrac{12}{2}\\). As raízes são 1 e 5.\n\n- **A:** Esqueceu de dividir por \\(a\\).\n- **C:** Errou o sinal.\n- **D:** É o **produto** das soluções.\n- **E:** É o termo independente.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0006",
+  "topico": "PEMAT-18",
+  "enunciado": "O conjunto solução da inequação \\(3(x - 2) \\ge 5x + 4\\) é",
+  "alternativas": {
+   "A": "\\(x \\le -3\\)",
+   "B": "\\(x \\ge 5\\)",
+   "C": "\\(x \\ge -5\\)",
+   "D": "\\(x \\le -5\\)",
+   "E": "\\(x \\le 5\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(-2x \\ge 10\\). Dividindo por −2, inverte: \\(x \\le -5\\).\n\n- **A:** Não distribuiu o 3 no −2.\n- **B:** Errou o sinal e não inverteu.\n- **C:** Não inverteu o sinal.\n- **E:** Errou o sinal do quociente.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0007",
+  "topico": "PEMAT-18",
+  "enunciado": "Um reservatório tem \\(x\\) litros. Gastou-se \\(\\tfrac13\\) da água e, depois, \\(\\tfrac14\\) **do que restou**. Sobraram 900 litros. O valor de \\(x\\) é",
+  "alternativas": {
+   "A": "2.160",
+   "B": "3.600",
+   "C": "1.800",
+   "D": "1.200",
+   "E": "1.350"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Restou \\(\\tfrac23 \\cdot \\tfrac34 = \\tfrac12\\) do total.\n\n- **A:** Somou as frações do total: sobraria \\(\\tfrac{5}{12}\\).\n- **B:** Dobrou o resultado, usando \\(\\tfrac14\\) no lugar de \\(\\tfrac12\\).\n- **D:** É o que havia depois do primeiro gasto.\n- **E:** Desfez só uma das etapas.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0008",
+  "topico": "PEMAT-18",
+  "enunciado": "A equação \\(\\sqrt{2x + 3} = x\\), nos números reais, tem como solução",
+  "alternativas": {
+   "A": "apenas 3.",
+   "B": "1 e −3.",
+   "C": "apenas −1.",
+   "D": "nenhum número.",
+   "E": "3 e −1."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(x^2 - 2x - 3 = 0\\) dá 3 e −1. Com −1: \\(\\sqrt1 = 1 \\ne -1\\).\n\n- **B:** Trocou os sinais das raízes.\n- **C:** Escolheu a raiz estranha.\n- **D:** O 3 satisfaz: \\(\\sqrt9 = 3\\).\n- **E:** Não conferiu o −1 na equação original.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0009",
+  "topico": "PEMAT-18",
+  "enunciado": "A solução do sistema \\(\\begin{cases} x + y = 11 \\\\ x - y = 5 \\end{cases}\\) é o par \\((x, y)\\) igual a",
+  "alternativas": {
+   "A": "(16, 6)",
+   "B": "(7, 2)",
+   "C": "(3, 8)",
+   "D": "(6, 5)",
+   "E": "(8, 3)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Somando: \\(2x = 16\\).\n\n- **A:** Esqueceu de dividir por 2.\n- **B:** Satisfaz só a segunda equação.\n- **C:** Trocou a ordem do par.\n- **D:** Satisfaz só a primeira equação.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0010",
+  "topico": "PEMAT-18",
+  "enunciado": "O conjunto solução de \\(\\dfrac{x + 2}{x - 5} \\le 0\\), nos números reais, é",
+  "alternativas": {
+   "A": "\\(x \\le -2\\) ou \\(x > 5\\)",
+   "B": "\\(-2 \\le x < 5\\)",
+   "C": "\\(x \\le -2\\)",
+   "D": "\\(-2 \\le x \\le 5\\)",
+   "E": "\\(-5 < x \\le 2\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O quociente é negativo entre −2 e 5. O −2 zera o numerador e entra; o 5 zera o denominador e não entra.\n\n- **A:** Aí o quociente é positivo ou zero.\n- **C:** Multiplicou cruzado sem analisar o sinal do denominador.\n- **D:** Incluiu o 5, que anula o denominador.\n- **E:** Trocou os sinais das raízes.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0011",
+  "topico": "PEMAT-18",
+  "enunciado": "Há 5 anos, a idade de um pai era o quádruplo da idade do filho. Hoje, a soma das idades é 60. A idade atual do filho é",
+  "alternativas": {
+   "A": "15 anos.",
+   "B": "45 anos.",
+   "C": "20 anos.",
+   "D": "10 anos.",
+   "E": "12 anos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(p - 5 = 4(f - 5)\\) e \\(p + f = 60\\): \\(55 - f = 4f - 20\\), e \\(f = 15\\).\n\n- **B:** É a idade do pai.\n- **C:** Somou 5 à idade atual.\n- **D:** É a idade do filho há 5 anos.\n- **E:** Usou o quádruplo nas idades de hoje.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0012",
+  "topico": "PEMAT-18",
+  "enunciado": "Sobre \\(\\lvert x - 4 \\rvert < 3\\), com \\(x\\) real, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A solução é \\(1 < x < 7\\).\n\nII. Há 5 soluções inteiras.\n\nIII. O número 7 é solução.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e II.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(-3 < x - 4 < 3\\), ou seja, \\(1 < x < 7\\): **I** está certa. **II**: 2, 3, 4, 5 e 6. **III** está errada: \\(\\lvert 7 - 4 \\rvert = 3\\), que não é menor que 3.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

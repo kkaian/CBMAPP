@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-01-0001",
+  "topico": "PEMAT-01",
+  "enunciado": "Em um curso com 60 alunos, 35 fazem natação, 28 fazem corrida e 12 fazem as duas atividades. O número de alunos que não fazem nenhuma das duas é",
+  "alternativas": {
+   "A": "21",
+   "B": "3",
+   "C": "9",
+   "D": "12",
+   "E": "51"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(35 + 28 - 12 = 51\\) fazem ao menos uma. \\(60 - 51 = 9\\).\n\n- **A:** Subtraiu os 12 duas vezes: \\(60 - (23 + 16)\\).\n- **B:** Diferença entre \\(35 + 28 = 63\\) e 60, sem descontar a interseção.\n- **D:** É o número dos que fazem **as duas**.\n- **E:** É o número dos que fazem **ao menos uma**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0002",
+  "topico": "PEMAT-01",
+  "enunciado": "A quantidade de números **inteiros** que satisfazem \\(-4 < x \\le 3\\) é",
+  "alternativas": {
+   "A": "3",
+   "B": "5",
+   "C": "6",
+   "D": "8",
+   "E": "7"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** São −3, −2, −1, 0, 1, 2 e 3. O −4 não entra, e o 3 entra.\n\n- **A:** Contou só os positivos.\n- **B:** Tirou os dois extremos e o zero.\n- **C:** Esqueceu o zero ou o 3.\n- **D:** Incluiu o −4.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0003",
+  "topico": "PEMAT-01",
+  "enunciado": "O conjunto solução da inequação \\(7 - 3x > 1\\), nos números reais, é",
+  "alternativas": {
+   "A": "\\(x < 2\\)",
+   "B": "\\(x < 6\\)",
+   "C": "\\(x > 2\\)",
+   "D": "\\(x < -2\\)",
+   "E": "\\(x > -2\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(-3x > -6\\). Ao dividir por −3, o sinal inverte: \\(x < 2\\).\n\n- **B:** Não dividiu por 3.\n- **C:** Não inverteu o sinal ao dividir por número negativo.\n- **D:** Errou o sinal do quociente \\(-6 \\div -3\\).\n- **E:** Errou o sinal e não inverteu.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0004",
+  "topico": "PEMAT-01",
+  "enunciado": "Dados \\(A = \\{1, 3, 5, 7\\}\\) e \\(B = \\{3, 4, 5\\}\\), o conjunto \\(A - B\\) é",
+  "alternativas": {
+   "A": "\\(\\{3, 5\\}\\)",
+   "B": "\\(\\{1, 7\\}\\)",
+   "C": "\\(\\{1, 4, 7\\}\\)",
+   "D": "\\(\\{1, 3, 4, 5, 7\\}\\)",
+   "E": "\\(\\{4\\}\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São os elementos de A que **não** estão em B.\n\n- **A:** É a interseção.\n- **C:** Reúne os que estão em só um dos conjuntos.\n- **D:** É a união.\n- **E:** É \\(B - A\\).",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0005",
+  "topico": "PEMAT-01",
+  "enunciado": "Assinale a alternativa correta sobre os conjuntos numéricos.",
+  "alternativas": {
+   "A": "Todo número racional é inteiro.",
+   "B": "A soma de dois números irracionais é sempre irracional.",
+   "C": "A raiz quadrada de qualquer número natural é irracional.",
+   "D": "Toda dízima periódica é um número racional.",
+   "E": "O zero não pertence ao conjunto dos números inteiros."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ela pode ser escrita como fração: \\(0{,}333\\ldots = \\tfrac13\\).\n\n- **A:** \\(\\tfrac12\\) é racional e não é inteiro.\n- **B:** \\(\\sqrt2 + (-\\sqrt2) = 0\\), que é racional.\n- **C:** \\(\\sqrt9 = 3\\).\n- **E:** O zero é inteiro.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "absoluto",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0006",
+  "topico": "PEMAT-01",
+  "enunciado": "O valor da expressão \\(2 + 3 \\times (8 - 2 \\times 3)^2 \\div 4\\) é",
+  "alternativas": {
+   "A": "11",
+   "B": "5",
+   "C": "245",
+   "D": "3",
+   "E": "20"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Parênteses: \\(8 - 6 = 2\\). Potência: 4. Depois, \\(3 \\times 4 \\div 4 = 3\\), e \\(2 + 3 = 5\\).\n\n- **A:** Multiplicou 3 por 2 antes de elevar ao quadrado: \\(6^2 \\div 4 = 9\\).\n- **C:** Fez \\(8 - 2 = 6\\) antes de multiplicar por 3 dentro dos parênteses, e usou 18 no lugar de 2.\n- **D:** Esqueceu de somar o 2.\n- **E:** Somou \\(2 + 3\\) antes de multiplicar, sem dividir por 4.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0007",
+  "topico": "PEMAT-01",
+  "enunciado": "Entre 100 candidatos, 70 acertaram a questão 1, 60 acertaram a questão 2, e 10 erraram as duas. O número de candidatos que acertaram **exatamente uma** das questões é",
+  "alternativas": {
+   "A": "30",
+   "B": "90",
+   "C": "20",
+   "D": "40",
+   "E": "50"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ao menos uma: 90. As duas: \\(70 + 60 - 90 = 40\\). Exatamente uma: \\(90 - 40 = 50\\).\n\n- **A:** São só os que acertaram **apenas** a questão 1.\n- **B:** É o número dos que acertaram ao menos uma.\n- **C:** São só os que acertaram **apenas** a questão 2.\n- **D:** É o número dos que acertaram as **duas**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0008",
+  "topico": "PEMAT-01",
+  "enunciado": "Se \\(x\\) é um número real tal que \\(0 < x < 1\\), é correto afirmar que",
+  "alternativas": {
+   "A": "\\(\\tfrac{1}{x} < x < x^2\\)",
+   "B": "\\(\\sqrt{x} < x < 1\\)",
+   "C": "\\(x^2 < x < \\tfrac{1}{x}\\)",
+   "D": "\\(x^2 < \\tfrac{1}{x} < x\\)",
+   "E": "\\(x < x^2 < \\tfrac{1}{x}\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Teste com 0,5: \\(0{,}25 < 0{,}5 < 2\\). Entre 0 e 1, o quadrado diminui e o inverso passa de 1.\n\n- **A:** O inverso é maior que 1.\n- **B:** Entre 0 e 1, a raiz é **maior** que \\(x\\): \\(\\sqrt{0{,}25} = 0{,}5\\).\n- **D:** O inverso é maior que \\(x\\).\n- **E:** O quadrado é **menor** que \\(x\\) nesse intervalo.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0009",
+  "topico": "PEMAT-01",
+  "enunciado": "O intervalo real \\([-2, 5[\\) representa os números \\(x\\) tais que",
+  "alternativas": {
+   "A": "\\(-2 \\le x < 5\\)",
+   "B": "\\(x \\le -2\\) ou \\(x > 5\\)",
+   "C": "\\(-2 < x < 5\\)",
+   "D": "\\(-2 \\le x \\le 5\\)",
+   "E": "\\(-2 < x \\le 5\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O colchete voltado para dentro inclui o −2; o voltado para fora exclui o 5.\n\n- **B:** Descreve a região de fora.\n- **C:** Excluiu o −2.\n- **D:** Incluiu o 5.\n- **E:** Trocou os extremos incluídos.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0010",
+  "topico": "PEMAT-01",
+  "enunciado": "De um grupo de bombeiros, a metade foi para o combate, a quinta parte para o apoio, um quarto para o rescaldo, e os 4 restantes para a logística. É correto afirmar que",
+  "alternativas": {
+   "A": "foram 20 para o rescaldo.",
+   "B": "72 não foram para a logística.",
+   "C": "o grupo tinha 100 bombeiros.",
+   "D": "foram 50 para o combate.",
+   "E": "foram 20 para o apoio."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Frações: \\(\\tfrac12 + \\tfrac15 + \\tfrac14 = \\tfrac{19}{20}\\). O resto, \\(\\tfrac{1}{20}\\), vale 4: total de 80. Rescaldo: \\(80 \\div 4 = 20\\).\n\n- **B:** São \\(80 - 4 = 76\\).\n- **C:** O total é \\(4 \\times 20 = 80\\).\n- **D:** A metade de 80 é 40.\n- **E:** A quinta parte de 80 é 16.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0011",
+  "topico": "PEMAT-01",
+  "enunciado": "Considere a inequação \\(\\dfrac{x \\cdot x}{x} < 4\\), com \\(x\\) inteiro. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O número 0 é solução.\n\nII. O número −5 é solução.\n\nIII. Há exatamente três soluções positivas.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Para \\(x \\ne 0\\), a expressão vale \\(x\\), e a condição é \\(x < 4\\). **I** está errada: o zero anula o denominador. **II** está certa: \\(-5 < 4\\). **III** está certa: 1, 2 e 3.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0012",
+  "topico": "PEMAT-01",
+  "enunciado": "Um conjunto tem 32 subconjuntos. Se forem acrescentados 2 novos elementos a ele, o número de subconjuntos passará a ser",
+  "alternativas": {
+   "A": "1.024",
+   "B": "64",
+   "C": "34",
+   "D": "36",
+   "E": "128"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(2^n = 32\\), e \\(n = 5\\). Com 7 elementos: \\(2^7 = 128\\).\n\n- **A:** Elevou 32 ao quadrado: \\(2^{10}\\).\n- **B:** Corresponde a acrescentar 1 elemento.\n- **C:** Somou 2 aos subconjuntos.\n- **D:** Não corresponde a nenhuma potência de 2.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

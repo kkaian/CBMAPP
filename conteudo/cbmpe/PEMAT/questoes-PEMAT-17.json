@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-17-0001",
+  "topico": "PEMAT-17",
+  "enunciado": "O valor de \\(\\log_2 64\\) é",
+  "alternativas": {
+   "A": "6",
+   "B": "5",
+   "C": "128",
+   "D": "32",
+   "E": "8"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(2^6 = 64\\).\n\n- **B:** \\(2^5 = 32\\).\n- **C:** Multiplicou 64 por 2.\n- **D:** Dividiu 64 por 2.\n- **E:** É a raiz quadrada de 64.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0002",
+  "topico": "PEMAT-17",
+  "enunciado": "Se \\(7^x = 25\\), então \\(7^{0{,}5x + 1}\\) é igual a",
+  "alternativas": {
+   "A": "175",
+   "B": "12",
+   "C": "35",
+   "D": "87,5",
+   "E": "5"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\((7^x)^{0{,}5} \\cdot 7 = \\sqrt{25} \\cdot 7 = 5 \\cdot 7\\).\n\n- **A:** Multiplicou 25 por 7, sem a raiz.\n- **B:** Somou \\(5 + 7\\).\n- **D:** Tomou metade de 25 em vez da raiz.\n- **E:** Esqueceu o fator 7.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0003",
+  "topico": "PEMAT-17",
+  "enunciado": "A solução da equação \\(3^{x - 2} = 81\\) é",
+  "alternativas": {
+   "A": "4",
+   "B": "29",
+   "C": "27",
+   "D": "6",
+   "E": "2"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(81 = 3^4\\), e \\(x - 2 = 4\\).\n\n- **A:** Esqueceu de somar 2.\n- **B:** Dividiu 81 por 3 e somou 2.\n- **C:** Dividiu 81 por 3.\n- **E:** Subtraiu 2 em vez de somar.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0004",
+  "topico": "PEMAT-17",
+  "enunciado": "Uma substância tem meia-vida de 8 dias. De uma amostra de 160 g, restarão, após 32 dias,",
+  "alternativas": {
+   "A": "0 g",
+   "B": "10 g",
+   "C": "20 g",
+   "D": "5 g",
+   "E": "40 g"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São 4 meias-vidas: \\(160 \\cdot \\tfrac{1}{16}\\).\n\n- **A:** A quantidade cai à metade a cada período. Não some.\n- **C:** Contou 3 meias-vidas.\n- **D:** Contou 5 meias-vidas.\n- **E:** Dividiu 160 por 4, o número de períodos.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0005",
+  "topico": "PEMAT-17",
+  "enunciado": "Adotando \\(\\log 2 = 0{,}30\\) e \\(\\log 3 = 0{,}48\\), o valor de \\(\\log 12\\) é",
+  "alternativas": {
+   "A": "0,78",
+   "B": "0,29",
+   "C": "1,26",
+   "D": "1,08",
+   "E": "0,96"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(12 = 2^2 \\cdot 3\\): \\(2 \\cdot 0{,}30 + 0{,}48\\).\n\n- **A:** É \\(\\log 6\\).\n- **B:** Multiplicou os logaritmos em vez de somar.\n- **C:** É \\(\\log 18\\).\n- **E:** É \\(\\log 9\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0006",
+  "topico": "PEMAT-17",
+  "enunciado": "A solução da inequação \\(\\left(\\tfrac13\\right)^x > \\tfrac{1}{27}\\) é",
+  "alternativas": {
+   "A": "\\(x < 9\\)",
+   "B": "\\(x < -3\\)",
+   "C": "\\(x < 3\\)",
+   "D": "\\(x > 3\\)",
+   "E": "\\(x > -3\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\left(\\tfrac13\\right)^x > \\left(\\tfrac13\\right)^3\\). Base entre 0 e 1: o sinal inverte.\n\n- **A:** Dividiu 27 por 3 em vez de achar o expoente.\n- **B:** Errou o sinal do expoente.\n- **D:** Não inverteu a desigualdade.\n- **E:** Errou o sinal do expoente e não inverteu.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0007",
+  "topico": "PEMAT-17",
+  "enunciado": "A equação \\(\\log_3 (x - 2) + \\log_3 (x + 4) = 3\\) tem como solução",
+  "alternativas": {
+   "A": "\\(x = 5\\) e \\(x = -7\\)",
+   "B": "apenas \\(x = 7\\)",
+   "C": "apenas \\(x = -7\\)",
+   "D": "nenhum número real",
+   "E": "apenas \\(x = 5\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\((x - 2)(x + 4) = 27 \\Rightarrow x^2 + 2x - 35 = 0\\), com \\(x = 5\\) ou −7. O −7 daria logaritmo de número negativo.\n\n- **A:** Não testou o domínio.\n- **B:** Trocou o sinal das raízes.\n- **C:** Escolheu a raiz que não serve.\n- **D:** O 5 satisfaz: \\(\\log_3 3 + \\log_3 9 = 1 + 2\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0008",
+  "topico": "PEMAT-17",
+  "enunciado": "O gráfico da função \\(f(x) = 5^x\\)",
+  "alternativas": {
+   "A": "é crescente e passa pelo ponto (0, 1).",
+   "B": "é decrescente e passa pelo ponto (0, 1).",
+   "C": "assume valores negativos quando \\(x\\) é negativo.",
+   "D": "é crescente e passa pelo ponto (1, 0).",
+   "E": "corta o eixo \\(x\\) no ponto (5, 0)."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Base maior que 1, e \\(5^0 = 1\\).\n\n- **B:** A base é maior que 1.\n- **C:** \\(5^{-1} = \\tfrac15\\), que é positivo.\n- **D:** Esse ponto é do logaritmo.\n- **E:** A exponencial nunca é zero.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0009",
+  "topico": "PEMAT-17",
+  "enunciado": "O número de mensagens de alerta compartilhadas triplica a cada 2 horas. Se eram 200 às 8h, serão 16.200 às",
+  "alternativas": {
+   "A": "14h",
+   "B": "16h",
+   "C": "12h",
+   "D": "20h",
+   "E": "18h"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac{16.200}{200} = 81 = 3^4\\): 4 períodos de 2 horas.\n\n- **A:** Contou 3 períodos.\n- **C:** Contou 4 **horas**, e não 4 períodos.\n- **D:** Contou 6 períodos.\n- **E:** Contou 5 períodos.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0010",
+  "topico": "PEMAT-17",
+  "enunciado": "O domínio da função \\(f(x) = \\log (2x - 10)\\) é formado pelos números reais tais que",
+  "alternativas": {
+   "A": "\\(x > 10\\)",
+   "B": "\\(x \\ge 5\\)",
+   "C": "\\(x \\ne 5\\)",
+   "D": "\\(x > 0\\)",
+   "E": "\\(x > 5\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O logaritmando tem de ser positivo: \\(2x - 10 > 0\\).\n\n- **A:** Esqueceu de dividir por 2.\n- **B:** Com \\(x = 5\\), seria logaritmo de zero, que não existe.\n- **C:** Valores menores que 5 dariam logaritmo de negativo.\n- **D:** É o domínio de \\(\\log x\\).",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0011",
+  "topico": "PEMAT-17",
+  "enunciado": "As soluções de \\(4^x - 10 \\cdot 2^x + 16 = 0\\) têm soma igual a",
+  "alternativas": {
+   "A": "16",
+   "B": "3",
+   "C": "10",
+   "D": "4",
+   "E": "2"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(y = 2^x\\): \\(y^2 - 10y + 16 = 0\\), com \\(y = 2\\) ou 8. Então, \\(x = 1\\) ou 3.\n\n- **A:** É o produto dos valores de \\(y\\).\n- **B:** É o produto das soluções, ou só a maior delas.\n- **C:** É a soma dos valores de \\(y\\).\n- **E:** É a diferença entre as soluções.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-17-0012",
+  "topico": "PEMAT-17",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s), considerando \\(a\\) e \\(b\\) maiores que 1.\n\nI. \\(\\log (a \\cdot b) = \\log a + \\log b\\)\n\nII. \\(\\log (a + b) = \\log a \\cdot \\log b\\)\n\nIII. \\(\\log a^5 = 5 \\log a\\)",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I** e **III** são propriedades. **II** está errada: não existe regra para o logaritmo da soma.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

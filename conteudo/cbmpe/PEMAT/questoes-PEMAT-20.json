@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-20-0001",
+  "topico": "PEMAT-20",
+  "enunciado": "A distância entre os pontos A(−1, 2) e B(5, 10) é",
+  "alternativas": {
+   "A": "100",
+   "B": "\\(\\sqrt{80}\\)",
+   "C": "10",
+   "D": "2",
+   "E": "14"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Diferenças: 6 e 8. \\(\\sqrt{36 + 64}\\).\n\n- **A:** Esqueceu de tirar a raiz.\n- **B:** Usou diferença 4 em \\(x\\), por erro de sinal: \\(5 - 1\\).\n- **D:** Subtraiu as diferenças.\n- **E:** Somou as diferenças.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0002",
+  "topico": "PEMAT-20",
+  "enunciado": "O ponto médio do segmento de extremos (3, −4) e (7, 10) é",
+  "alternativas": {
+   "A": "(2, 7)",
+   "B": "(10, 6)",
+   "C": "(5, 7)",
+   "D": "(4, 14)",
+   "E": "(5, 3)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Média das coordenadas: \\(\\tfrac{10}{2}\\) e \\(\\tfrac{6}{2}\\).\n\n- **A:** Usou metade das diferenças.\n- **B:** Esqueceu de dividir por 2.\n- **C:** Ignorou o sinal do −4.\n- **D:** Calculou as diferenças.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0003",
+  "topico": "PEMAT-20",
+  "enunciado": "A equação da reta que passa pelos pontos (2, 1) e (4, 7) é",
+  "alternativas": {
+   "A": "\\(y = 3x - 5\\)",
+   "B": "\\(y = 3x + 5\\)",
+   "C": "\\(y = 3x + 1\\)",
+   "D": "\\(y = \\tfrac13 x + \\tfrac13\\)",
+   "E": "\\(y = -3x + 7\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(m = \\tfrac{6}{2} = 3\\). \\(y - 1 = 3(x - 2)\\).\n\n- **B:** Errou o sinal do termo independente.\n- **C:** Usou a ordenada do ponto no lugar do \\(n\\).\n- **D:** Inverteu o coeficiente angular.\n- **E:** Errou o sinal do coeficiente.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0004",
+  "topico": "PEMAT-20",
+  "enunciado": "A reta perpendicular a \\(y = 2x + 3\\) que passa pelo ponto (4, 1) é",
+  "alternativas": {
+   "A": "\\(y = \\tfrac12 x - 1\\)",
+   "B": "\\(y = -\\tfrac12 x + 3\\)",
+   "C": "\\(y = -\\tfrac12 x + 1\\)",
+   "D": "\\(y = 2x - 7\\)",
+   "E": "\\(y = -2x + 9\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(m = -\\tfrac12\\). \\(1 = -2 + n\\), e \\(n = 3\\).\n\n- **A:** Inverteu a fração, mas não trocou o sinal.\n- **C:** Usou a ordenada do ponto como \\(n\\).\n- **D:** É a reta **paralela**.\n- **E:** Trocou o sinal, mas não inverteu a fração.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0005",
+  "topico": "PEMAT-20",
+  "enunciado": "O centro e o raio da circunferência \\((x + 3)^2 + (y - 2)^2 = 49\\) são, respectivamente,",
+  "alternativas": {
+   "A": "(3, −2) e 7.",
+   "B": "(−3, 2) e 49.",
+   "C": "(−3, 2) e 7.",
+   "D": "(−3, 2) e 24,5.",
+   "E": "(3, −2) e 49."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Os sinais trocam, e \\(r = \\sqrt{49}\\).\n\n- **A:** Não trocou os sinais.\n- **B:** 49 é o raio ao **quadrado**.\n- **D:** Dividiu 49 por 2.\n- **E:** Errou o centro e o raio.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0006",
+  "topico": "PEMAT-20",
+  "enunciado": "Uma circunferência tangencia o eixo \\(x\\) em (2, 0) e o eixo \\(y\\) em (0, 2). As retas que passam pela origem e **não** têm ponto em comum com ela têm coeficiente angular \\(m\\) tal que",
+  "alternativas": {
+   "A": "\\(m \\le 0\\)",
+   "B": "\\(0 < m < 1\\)",
+   "C": "\\(m > 0\\)",
+   "D": "\\(m < 0\\)",
+   "E": "\\(m > 1\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Centro (2, 2) e raio 2. Com \\(m > 0\\), a reta entra no 1º quadrante e corta a curva; com \\(m = 0\\), é o eixo \\(x\\), que a tangencia.\n\n- **A:** Com \\(m = 0\\), há um ponto comum: (2, 0).\n- **B:** Essas retas também cortam a circunferência.\n- **C:** Essas retas cortam a circunferência.\n- **E:** Essas retas também cortam a circunferência.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0007",
+  "topico": "PEMAT-20",
+  "enunciado": "As retas \\(y = 2x - 1\\) e \\(y = -x + 8\\) encontram-se no ponto",
+  "alternativas": {
+   "A": "(7, 13)",
+   "B": "(3, 5)",
+   "C": "(5, 3)",
+   "D": "(9, 17)",
+   "E": "(3, 8)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(2x - 1 = -x + 8 \\Rightarrow x = 3\\). \\(y = 5\\).\n\n- **A:** Errou o sinal ao juntar os termos com \\(x\\).\n- **C:** Trocou a ordem das coordenadas.\n- **D:** Esqueceu de dividir por 3.\n- **E:** Usou o termo independente como \\(y\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0008",
+  "topico": "PEMAT-20",
+  "enunciado": "A distância do ponto (3, 4) à reta \\(6x + 8y - 10 = 0\\) é",
+  "alternativas": {
+   "A": "4",
+   "B": "5",
+   "C": "40",
+   "D": "6",
+   "E": "0,4"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac{\\lvert 18 + 32 - 10 \\rvert}{\\sqrt{36 + 64}} = \\tfrac{40}{10}\\).\n\n- **B:** É a distância do ponto à origem.\n- **C:** Esqueceu de dividir por \\(\\sqrt{A^2 + B^2}\\).\n- **D:** Somou 10 em vez de subtrair.\n- **E:** Dividiu por 100, sem tirar a raiz.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0009",
+  "topico": "PEMAT-20",
+  "enunciado": "A área do triângulo de vértices (0, 0), (8, 0) e (3, 6) é",
+  "alternativas": {
+   "A": "17",
+   "B": "9",
+   "C": "48",
+   "D": "12",
+   "E": "24"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Base 8, sobre o eixo \\(x\\), e altura 6.\n\n- **A:** Somou as coordenadas.\n- **B:** Usou base 3.\n- **C:** Esqueceu de dividir por 2.\n- **D:** Usou base 4 ou dividiu por 2 duas vezes.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0010",
+  "topico": "PEMAT-20",
+  "enunciado": "Em um mapa com coordenadas em km, o quartel fica em (1, 2), e seu raio de atendimento é de 5 km. Assinale a alternativa que apresenta um ponto **fora** da área atendida.",
+  "alternativas": {
+   "A": "(5, 6)",
+   "B": "(1, 7)",
+   "C": "(3, −1)",
+   "D": "(−2, 0)",
+   "E": "(4, 6)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Distância: \\(\\sqrt{16 + 16} \\approx 5{,}7\\) km.\n\n- **B:** Distância: 5 km. Está no limite.\n- **C:** Distância: \\(\\sqrt{4 + 9} \\approx 3{,}6\\) km.\n- **D:** Distância: \\(\\sqrt{9 + 4} \\approx 3{,}6\\) km.\n- **E:** Distância: \\(\\sqrt{9 + 16} = 5\\) km. Está no limite.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0011",
+  "topico": "PEMAT-20",
+  "enunciado": "O valor de \\(k\\) para que os pontos (1, 2), (3, 8) e (5, \\(k\\)) estejam **alinhados** é",
+  "alternativas": {
+   "A": "16",
+   "B": "11",
+   "C": "10",
+   "D": "14",
+   "E": "15"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(m = \\tfrac{8 - 2}{3 - 1} = 3\\). De \\(x = 3\\) para \\(x = 5\\), \\(y\\) sobe 6.\n\n- **A:** Dobrou 8.\n- **B:** Subiu só uma vez o coeficiente.\n- **C:** Somou 2 em vez de 6.\n- **E:** Multiplicou 5 por 3, sem o termo independente.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0012",
+  "topico": "PEMAT-20",
+  "enunciado": "Considere a circunferência \\(x^2 + y^2 - 4x - 6y - 12 = 0\\). Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O centro é (2, 3).\n\nII. O raio é 25.\n\nIII. O ponto (5, 7) pertence a ela.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I**: metade de 4 e de 6, com sinais trocados. **II** está errada: \\(r^2 = 4 + 9 + 12 = 25\\), e \\(r = 5\\). **III**: a distância ao centro é \\(\\sqrt{9 + 16} = 5\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

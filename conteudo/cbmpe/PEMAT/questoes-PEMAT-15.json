@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-15-0001",
+  "topico": "PEMAT-15",
+  "enunciado": "Um serviço de reboque cobra taxa fixa de R$ 90 mais R$ 6 por quilômetro. Um cliente que pagou R$ 240 percorreu",
+  "alternativas": {
+   "A": "40 km",
+   "B": "25 km",
+   "C": "55 km",
+   "D": "15 km",
+   "E": "150 km"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(6x + 90 = 240\\), e \\(x = 150 \\div 6\\).\n\n- **A:** Dividiu 240 por 6, sem tirar a taxa fixa.\n- **C:** Somou a taxa antes de dividir.\n- **D:** Dividiu 90 por 6.\n- **E:** Esqueceu de dividir por 6.",
+  "dificuldade": 1,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0002",
+  "topico": "PEMAT-15",
+  "enunciado": "A função \\(f(x) = -3x + 12\\)",
+  "alternativas": {
+   "A": "é decrescente e tem raiz 4.",
+   "B": "corta o eixo \\(y\\) em −3.",
+   "C": "é crescente e tem raiz 4.",
+   "D": "é decrescente e tem raiz 12.",
+   "E": "é decrescente e tem raiz −4."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(a = -3 < 0\\). Raiz: \\(-3x + 12 = 0\\), e \\(x = 4\\).\n\n- **B:** Corta em 12, o valor de \\(f(0)\\).\n- **C:** O coeficiente de \\(x\\) é negativo.\n- **D:** 12 é onde ela corta o eixo \\(y\\).\n- **E:** Errou o sinal ao isolar \\(x\\).",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0003",
+  "topico": "PEMAT-15",
+  "enunciado": "A reta que é gráfico de uma função do 1º grau passa pelos pontos (1, 5) e (4, 14). O valor de \\(f(10)\\) é",
+  "alternativas": {
+   "A": "28",
+   "B": "30",
+   "C": "32",
+   "D": "35",
+   "E": "50"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(a = \\tfrac{9}{3} = 3\\) e \\(b = 2\\). \\(f(10) = 30 + 2\\).\n\n- **A:** É o dobro de 14.\n- **B:** Esqueceu o \\(b\\).\n- **D:** Somou 5 no lugar de 2.\n- **E:** Tratou como proporção direta: 5 por unidade.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0004",
+  "topico": "PEMAT-15",
+  "enunciado": "Um projétil tem altura, em metros, dada por \\(h(t) = -5t^2 + 30t\\), com \\(t\\) em segundos. A altura máxima atingida é",
+  "alternativas": {
+   "A": "3 m",
+   "B": "90 m",
+   "C": "6 m",
+   "D": "45 m",
+   "E": "30 m"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(t_v = \\tfrac{-30}{-10} = 3\\) s. \\(h(3) = -45 + 90 = 45\\).\n\n- **A:** É o **instante**, em segundos, em que ocorre o máximo.\n- **B:** Esqueceu de subtrair o termo \\(5t^2\\).\n- **C:** É o instante em que volta ao solo.\n- **E:** É o coeficiente de \\(t\\).",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0005",
+  "topico": "PEMAT-15",
+  "enunciado": "O lucro mensal de uma loja, em reais, ao dar um desconto de \\(x\\) reais em um produto, é \\(L(x) = (20 - x)(80 + 10x)\\). É correto afirmar que",
+  "alternativas": {
+   "A": "o desconto que maximiza o lucro é de R$ 20.",
+   "B": "o lucro máximo é de R$ 1.600.",
+   "C": "sem desconto, o lucro é de R$ 2.000.",
+   "D": "o desconto que maximiza o lucro é de R$ 6.",
+   "E": "quanto maior o desconto, maior o lucro."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Raízes: 20 e −8. Vértice: \\(\\tfrac{20 - 8}{2} = 6\\).\n\n- **A:** Com \\(x = 20\\), o lucro é zero.\n- **B:** É \\(L(6) = 14 \\cdot 140 = 1.960\\).\n- **C:** \\(L(0) = 20 \\cdot 80 = 1.600\\).\n- **E:** O lucro só cresce até o vértice.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0006",
+  "topico": "PEMAT-15",
+  "enunciado": "As raízes da função \\(f(x) = x^2 - 7x + 10\\) são",
+  "alternativas": {
+   "A": "2 e 5",
+   "B": "3 e 4",
+   "C": "−2 e −5",
+   "D": "−2 e 5",
+   "E": "1 e 10"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Soma 7 e produto 10.\n\n- **B:** A soma é 7, mas o produto é 12.\n- **C:** A soma seria −7.\n- **D:** O produto seria −10.\n- **E:** O produto é 10, mas a soma é 11.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0007",
+  "topico": "PEMAT-15",
+  "enunciado": "Com 40 m de tela, será cercada uma área retangular encostada em um muro, de modo que o lado do muro não precise de tela. A maior área possível é",
+  "alternativas": {
+   "A": "150 m²",
+   "B": "200 m²",
+   "C": "100 m²",
+   "D": "400 m²",
+   "E": "178 m²"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Lados \\(x\\), \\(x\\) e \\(40 - 2x\\). \\(A = x(40 - 2x)\\), com vértice em \\(x = 10\\): \\(10 \\cdot 20\\).\n\n- **A:** Não corresponde ao vértice.\n- **C:** Cercou os quatro lados com quadrado de lado 10.\n- **D:** Esqueceu que há dois lados iguais a \\(x\\).\n- **E:** Usou os três lados iguais.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0008",
+  "topico": "PEMAT-15",
+  "enunciado": "A função \\(f(x) = 2x^2 - 4x + 5\\)",
+  "alternativas": {
+   "A": "tem duas raízes reais e mínimo 1.",
+   "B": "tem uma raiz real dupla.",
+   "C": "tem duas raízes reais, pois sua parábola é voltada para cima.",
+   "D": "não tem raízes reais e tem valor máximo 3.",
+   "E": "não tem raízes reais e tem valor mínimo 3."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\Delta = 16 - 40 < 0\\). \\(x_v = 1\\) e \\(f(1) = 3\\).\n\n- **A:** O discriminante é negativo, e 1 é o \\(x_v\\).\n- **B:** Seria assim com \\(\\Delta = 0\\).\n- **C:** A abertura não garante raízes.\n- **D:** \\(a > 0\\): o vértice é ponto de **mínimo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0009",
+  "topico": "PEMAT-15",
+  "enunciado": "A empresa A cobra R$ 50 fixos mais R$ 2 por hora; a empresa B cobra R$ 20 fixos mais R$ 5 por hora. A empresa A é mais barata quando o tempo é",
+  "alternativas": {
+   "A": "maior que 6 horas.",
+   "B": "menor que 10 horas.",
+   "C": "maior que 10 horas.",
+   "D": "maior que 30 horas.",
+   "E": "igual a 10 horas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(50 + 2x < 20 + 5x \\Rightarrow 30 < 3x \\Rightarrow x > 10\\).\n\n- **A:** Dividiu 30 por 5.\n- **B:** Nesse caso, B é mais barata.\n- **D:** Esqueceu de dividir por 3.\n- **E:** Com 10 horas, os preços são iguais.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0010",
+  "topico": "PEMAT-15",
+  "enunciado": "A função \\(f(x) = x^2 + bx + c\\) tem raízes −1 e 5. O valor de \\(b + c\\) é",
+  "alternativas": {
+   "A": "−9",
+   "B": "9",
+   "C": "−1",
+   "D": "1",
+   "E": "−5"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(b = -(−1 + 5) = -4\\) e \\(c = (-1) \\cdot 5 = -5\\).\n\n- **B:** Errou os dois sinais.\n- **C:** Usou \\(b = 4\\).\n- **D:** Usou \\(c = 5\\).\n- **E:** É só o valor de \\(c\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0011",
+  "topico": "PEMAT-15",
+  "enunciado": "Os valores reais de \\(x\\) para os quais \\(x^2 - 5x + 6 < 0\\) são",
+  "alternativas": {
+   "A": "\\(x > 2\\)",
+   "B": "\\(-3 < x < -2\\)",
+   "C": "\\(x < 3\\)",
+   "D": "\\(x < 2\\) ou \\(x > 3\\)",
+   "E": "\\(2 < x < 3\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Raízes 2 e 3. Com \\(a > 0\\), a função é negativa **entre** elas.\n\n- **A:** Considerou só uma raiz.\n- **B:** Errou o sinal das raízes.\n- **C:** Considerou só uma raiz.\n- **D:** Aí a função é positiva.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-15-0012",
+  "topico": "PEMAT-15",
+  "enunciado": "Sobre a função \\(f(x) = -x^2 + 6x - 5\\), analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Seu valor máximo é 4.\n\nII. É positiva para \\(1 < x < 5\\).\n\nIII. É crescente para \\(x > 3\\).",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas II e III.",
+   "D": "I, II e III.",
+   "E": "Apenas I e II."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(x_v = 3\\) e \\(f(3) = 4\\): **I** está certa. Raízes 1 e 5, com \\(a < 0\\): positiva entre elas, e **II** está certa. **III** está errada: depois do vértice, ela **decresce**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

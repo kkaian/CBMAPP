@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-14-0001",
+  "topico": "PEMAT-14",
+  "enunciado": "Uma urna tem 4 bolas vermelhas, 5 azuis e 1 branca. A probabilidade de retirar, ao acaso, uma bola azul é",
+  "alternativas": {
+   "A": "50%",
+   "B": "55,6%",
+   "C": "5%",
+   "D": "33,3%",
+   "E": "100%"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac{5}{10}\\).\n\n- **B:** Tirou uma bola do total: \\(\\tfrac59\\).\n- **C:** Errou uma casa.\n- **D:** Considerou só as três cores, como igualmente prováveis.\n- **E:** Comparou as azuis com as outras, em vez do total.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0002",
+  "topico": "PEMAT-14",
+  "enunciado": "Lançam-se dois dados comuns. A probabilidade de a soma ser 7 é",
+  "alternativas": {
+   "A": "\\(\\tfrac{1}{11}\\)",
+   "B": "\\(\\tfrac16\\)",
+   "C": "\\(\\tfrac{1}{12}\\)",
+   "D": "\\(\\tfrac{5}{36}\\)",
+   "E": "\\(\\tfrac{7}{36}\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São 6 pares favoráveis em 36: (1,6), (2,5), (3,4), (4,3), (5,2) e (6,1).\n\n- **A:** Tratou as 11 somas possíveis como igualmente prováveis.\n- **C:** Contou só 3 pares, sem a ordem.\n- **D:** É a probabilidade de soma 6 ou de soma 8.\n- **E:** Usou a soma como número de casos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0003",
+  "topico": "PEMAT-14",
+  "enunciado": "A chance de cada um de dois alarmes independentes falhar é de 10%. A probabilidade de que **pelo menos um** funcione é",
+  "alternativas": {
+   "A": "80%",
+   "B": "1%",
+   "C": "99%",
+   "D": "81%",
+   "E": "90%"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Os dois falham: \\(0{,}1 \\times 0{,}1 = 0{,}01\\). \\(1 - 0{,}01\\).\n\n- **A:** Subtraiu 20% de 100%.\n- **B:** É a chance de os dois falharem.\n- **D:** É a chance de **os dois** funcionarem.\n- **E:** É a chance de um alarme específico funcionar.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0004",
+  "topico": "PEMAT-14",
+  "enunciado": "De uma equipe com 6 homens e 4 mulheres, sorteiam-se duas pessoas, sem reposição. A probabilidade de que sejam duas mulheres é",
+  "alternativas": {
+   "A": "\\(\\tfrac{2}{5}\\)",
+   "B": "\\(\\tfrac{4}{25}\\)",
+   "C": "\\(\\tfrac{11}{15}\\)",
+   "D": "\\(\\tfrac13\\)",
+   "E": "\\(\\tfrac{2}{15}\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{4}{10} \\cdot \\tfrac{3}{9} = \\tfrac{12}{90}\\).\n\n- **A:** É a chance de uma mulher em um sorteio.\n- **B:** Calculou com reposição: \\(\\tfrac{4}{10} \\cdot \\tfrac{4}{10}\\).\n- **C:** Somou as frações em vez de multiplicar.\n- **D:** É a chance de saírem dois **homens**: \\(\\tfrac{6}{10} \\cdot \\tfrac{5}{9}\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0005",
+  "topico": "PEMAT-14",
+  "enunciado": "Escolhe-se, ao acaso, um número inteiro \\(x\\) que satisfaz \\(-5 < x \\le 5\\). A probabilidade de que \\(x^2 > 4\\) é",
+  "alternativas": {
+   "A": "60%",
+   "B": "70%",
+   "C": "45,5%",
+   "D": "30%",
+   "E": "50%"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** São 10 inteiros, de −4 a 5. Servem −4, −3, 3, 4 e 5: 5 em 10.\n\n- **A:** Incluiu também o −5, fora do conjunto, sem mudar o total.\n- **B:** Incluiu −2 e 2, cujo quadrado é 4, e não maior que 4.\n- **C:** Usou 11 inteiros no total.\n- **D:** Considerou só os positivos.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0006",
+  "topico": "PEMAT-14",
+  "enunciado": "Se a probabilidade de chover amanhã é de 35%, a de não chover é de",
+  "alternativas": {
+   "A": "65%",
+   "B": "35%",
+   "C": "135%",
+   "D": "50%",
+   "E": "75%"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Eventos complementares somam 100%.\n\n- **B:** Só seria igual se fosse 50%.\n- **C:** Probabilidade não passa de 100%.\n- **D:** Ter duas opções não as torna igualmente prováveis.\n- **E:** Errou a subtração.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0007",
+  "topico": "PEMAT-14",
+  "enunciado": "Em um curso, 70% dos alunos passam em Física, 60% passam em Química, e 50% passam nas duas. Escolhido um aluno que passou em Química, a probabilidade de que ele tenha passado em Física é",
+  "alternativas": {
+   "A": "\\(\\tfrac12\\)",
+   "B": "\\(\\tfrac{21}{50}\\)",
+   "C": "\\(\\tfrac56\\)",
+   "D": "\\(\\tfrac{7}{10}\\)",
+   "E": "\\(\\tfrac57\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Condicional: \\(\\tfrac{50\\%}{60\\%}\\). O total passa a ser quem passou em Química.\n\n- **A:** Não reduziu o total.\n- **B:** Multiplicou 0,7 por 0,6.\n- **D:** É a probabilidade de Física no curso todo.\n- **E:** Dividiu pelos que passaram em Física.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0008",
+  "topico": "PEMAT-14",
+  "enunciado": "De um baralho com 52 cartas, retira-se uma. A probabilidade de ser um rei **ou** uma carta de copas é",
+  "alternativas": {
+   "A": "\\(\\tfrac{1}{52}\\)",
+   "B": "\\(\\tfrac14\\)",
+   "C": "\\(\\tfrac{1}{13}\\)",
+   "D": "\\(\\tfrac{4}{13}\\)",
+   "E": "\\(\\tfrac{17}{52}\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(4 + 13 - 1 = 16\\) cartas: o rei de copas foi contado uma vez só. \\(\\tfrac{16}{52}\\).\n\n- **A:** É a chance de rei **e** copas.\n- **B:** Considerou só as copas.\n- **C:** Considerou só os reis.\n- **E:** Contou o rei de copas duas vezes.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0009",
+  "topico": "PEMAT-14",
+  "enunciado": "Entre os bombeiros de uma unidade, 30% dos homens e 40% das mulheres têm curso de resgate em altura. Sorteiam-se 1 homem e 2 mulheres, de grupos grandes. A probabilidade de que **nenhum** tenha o curso é",
+  "alternativas": {
+   "A": "29,4%",
+   "B": "25,2%",
+   "C": "4,8%",
+   "D": "74,8%",
+   "E": "42%"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(0{,}7 \\times 0{,}6 \\times 0{,}6\\).\n\n- **A:** Trocou os grupos: 2 homens e 1 mulher.\n- **C:** É a chance de **todos** terem o curso.\n- **D:** É a chance de **pelo menos um** ter o curso.\n- **E:** Considerou só uma mulher.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0010",
+  "topico": "PEMAT-14",
+  "enunciado": "Um número inteiro de 1 a 20 é sorteado. A probabilidade de ser múltiplo de 6 é",
+  "alternativas": {
+   "A": "10%",
+   "B": "30%",
+   "C": "6%",
+   "D": "15%",
+   "E": "20%"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** São 6, 12 e 18: 3 em 20.\n\n- **A:** Contou só dois múltiplos.\n- **B:** Contou os múltiplos de 3.\n- **C:** Confundiu o número com a probabilidade.\n- **E:** Contou quatro múltiplos.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0011",
+  "topico": "PEMAT-14",
+  "enunciado": "Uma moeda honesta é lançada 4 vezes. A probabilidade de saírem exatamente 2 caras é",
+  "alternativas": {
+   "A": "\\(\\tfrac38\\)",
+   "B": "\\(\\tfrac{5}{16}\\)",
+   "C": "\\(\\tfrac{1}{16}\\)",
+   "D": "\\(\\tfrac14\\)",
+   "E": "\\(\\tfrac12\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Posições das caras: \\(C_{4,2} = 6\\). Total: \\(2^4 = 16\\). \\(\\tfrac{6}{16}\\).\n\n- **B:** Contou 5 posições em vez de 6.\n- **C:** Contou uma única ordem.\n- **D:** Calculou como em 2 lançamentos.\n- **E:** Metade das moedas não quer dizer metade da probabilidade.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0012",
+  "topico": "PEMAT-14",
+  "enunciado": "Uma gaveta tem 3 chaves, e só uma abre o depósito. As chaves são testadas uma a uma, sem repetir. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A chance de abrir na primeira tentativa é \\(\\tfrac13\\).\n\nII. A chance de abrir **exatamente** na segunda tentativa é \\(\\tfrac12\\).\n\nIII. A chance de abrir em até duas tentativas é \\(\\tfrac23\\).",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **I** está certa. **II** está errada: é preciso errar a primeira e acertar a segunda: \\(\\tfrac23 \\cdot \\tfrac12 = \\tfrac13\\). **III**: \\(\\tfrac13 + \\tfrac13 = \\tfrac23\\).",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

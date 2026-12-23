@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-08-0001",
+  "topico": "PEMAT-08",
+  "enunciado": "Um terreno retangular mede 25 m por 40 m. Para cercá-lo com 3 voltas de arame, são necessários",
+  "alternativas": {
+   "A": "130 m",
+   "B": "195 m",
+   "C": "390 m",
+   "D": "3.000 m",
+   "E": "1.000 m"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Perímetro: \\(2(25 + 40) = 130\\) m. Três voltas: 390 m.\n\n- **A:** É uma volta só.\n- **B:** Somou só dois lados.\n- **D:** Multiplicou a área por 3.\n- **E:** É a área, em m².",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0002",
+  "topico": "PEMAT-08",
+  "enunciado": "Uma pista contorna um campo retangular ABCD, com \\(AB = 80\\) m e \\(BC = 200\\) m. Um ponto P está no lado AD, e o trajeto que sai de P, passa por A e B e volta a P em linha reta mede 240 m. Se \\(PA = 60\\) m, é correto afirmar que",
+  "alternativas": {
+   "A": "o trecho PB mede 100 m.",
+   "B": "a área do triângulo PAB é de 4.800 m².",
+   "C": "P é o ponto médio de AD.",
+   "D": "o triângulo PAB é isósceles.",
+   "E": "o trecho PD mede 60 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O triângulo PAB é retângulo em A: \\(PB = \\sqrt{60^2 + 80^2} = 100\\). Confere: \\(60 + 80 + 100 = 240\\).\n\n- **B:** É \\(\\tfrac{60 \\cdot 80}{2} = 2.400\\) m².\n- **C:** O ponto médio ficaria a 100 m de A.\n- **D:** Os lados medem 60, 80 e 100 m.\n- **E:** Mede \\(200 - 60 = 140\\) m.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0003",
+  "topico": "PEMAT-08",
+  "enunciado": "A soma dos ângulos internos de um polígono de 7 lados é",
+  "alternativas": {
+   "A": "1.260°",
+   "B": "900°",
+   "C": "720°",
+   "D": "1.080°",
+   "E": "360°"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\((7 - 2) \\cdot 180° = 900°\\).\n\n- **A:** Multiplicou 7 por 180.\n- **C:** É a do hexágono.\n- **D:** É a do octógono.\n- **E:** É a soma dos ângulos **externos**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0004",
+  "topico": "PEMAT-08",
+  "enunciado": "Duas retas paralelas são cortadas por uma transversal e formam dois ângulos **colaterais internos** de medidas \\(3x + 10°\\) e \\(2x + 20°\\). O valor de \\(x\\) é",
+  "alternativas": {
+   "A": "100°",
+   "B": "12°",
+   "C": "80°",
+   "D": "30°",
+   "E": "10°"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Colaterais internos somam 180°: \\(5x + 30° = 180°\\).\n\n- **A:** É a medida do maior ângulo.\n- **B:** Usou soma de 90°.\n- **C:** É a medida do menor ângulo.\n- **E:** Igualou os ângulos, como se fossem alternos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0005",
+  "topico": "PEMAT-08",
+  "enunciado": "Um trapézio tem bases de 14 cm e 6 cm e altura de 5 cm. Sua área é",
+  "alternativas": {
+   "A": "100 cm²",
+   "B": "420 cm²",
+   "C": "50 cm²",
+   "D": "25 cm²",
+   "E": "70 cm²"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tfrac{(14 + 6) \\cdot 5}{2} = 50\\).\n\n- **A:** Esqueceu de dividir por 2.\n- **B:** Multiplicou as três medidas.\n- **D:** Dividiu por 2 duas vezes.\n- **E:** Usou só a base maior.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0006",
+  "topico": "PEMAT-08",
+  "enunciado": "Se o raio de um círculo aumenta 50%, a sua área aumenta",
+  "alternativas": {
+   "A": "225%",
+   "B": "125%",
+   "C": "25%",
+   "D": "50%",
+   "E": "100%"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(1{,}5^2 = 2{,}25\\): a área passa a 225% da inicial, um aumento de 125%.\n\n- **A:** É a área final em relação à inicial, e não o aumento.\n- **C:** Elevou 50% ao quadrado.\n- **D:** Esse é o aumento do **comprimento**.\n- **E:** Dobrou o percentual do raio.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0007",
+  "topico": "PEMAT-08",
+  "enunciado": "Um quadrado de lado 8 m tem um círculo inscrito. Usando \\(\\pi = 3\\), a área da região do quadrado que fica fora do círculo é",
+  "alternativas": {
+   "A": "40 m²",
+   "B": "4 m²",
+   "C": "48 m²",
+   "D": "16 m²",
+   "E": "64 m²"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Quadrado: 64. Círculo de raio 4: \\(3 \\cdot 16 = 48\\). \\(64 - 48\\).\n\n- **A:** Usou o comprimento da circunferência (24) no lugar da área.\n- **B:** É a área de **um** dos quatro cantos.\n- **C:** É a área do círculo.\n- **E:** É a área do quadrado.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0008",
+  "topico": "PEMAT-08",
+  "enunciado": "Assinale a alternativa correta a respeito dos quadriláteros.",
+  "alternativas": {
+   "A": "As diagonais de qualquer retângulo são perpendiculares.",
+   "B": "Todo paralelogramo é um retângulo.",
+   "C": "Todo losango é um quadrado.",
+   "D": "O trapézio tem dois pares de lados paralelos.",
+   "E": "Todo quadrado é um losango."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Tem os quatro lados iguais, que é o que define o losango.\n\n- **A:** São iguais. Só são perpendiculares se ele for quadrado.\n- **B:** Faltam os ângulos retos.\n- **C:** O losango pode não ter ângulos retos.\n- **D:** Tem um só par.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0009",
+  "topico": "PEMAT-08",
+  "enunciado": "Em uma circunferência, um ângulo inscrito de medida \\(2x + 5°\\) enxerga o mesmo arco que um ângulo central de \\(5x - 10°\\). A medida do ângulo central é",
+  "alternativas": {
+   "A": "90°",
+   "B": "20°",
+   "C": "45°",
+   "D": "15°",
+   "E": "180°"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Central = 2 × inscrito: \\(5x - 10 = 4x + 10\\), e \\(x = 20\\). Central: \\(5 \\cdot 20 - 10 = 90°\\).\n\n- **B:** É o valor de \\(x\\).\n- **C:** É o ângulo **inscrito**.\n- **D:** Igualou os dois ângulos.\n- **E:** Dobrou o central.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0010",
+  "topico": "PEMAT-08",
+  "enunciado": "O ângulo interno de um polígono regular mede 144°. O número de diagonais desse polígono é",
+  "alternativas": {
+   "A": "10",
+   "B": "35",
+   "C": "70",
+   "D": "27",
+   "E": "45"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Externo: 36°. Lados: \\(360 \\div 36 = 10\\). Diagonais: \\(\\tfrac{10 \\cdot 7}{2} = 35\\).\n\n- **A:** É o número de lados.\n- **C:** Esqueceu de dividir por 2.\n- **D:** É o número de diagonais do eneágono.\n- **E:** Fez \\(\\tfrac{10 \\cdot 9}{2}\\), que conta também os lados.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0011",
+  "topico": "PEMAT-08",
+  "enunciado": "Uma praça circular tem raio de 20 m. Um setor de 90° será reservado para treinamento. Com \\(\\pi = 3{,}14\\), a área do setor é",
+  "alternativas": {
+   "A": "31,4 m²",
+   "B": "78,5 m²",
+   "C": "314 m²",
+   "D": "1.256 m²",
+   "E": "628 m²"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tfrac14 \\cdot 3{,}14 \\cdot 400 = 314\\).\n\n- **A:** É o comprimento do arco, em metros, com a unidade errada.\n- **B:** Usou raio de 10 m.\n- **D:** É a área da praça inteira.\n- **E:** É a área de um setor de 180°.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0012",
+  "topico": "PEMAT-08",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Um pentágono tem 5 diagonais.\n\nII. A soma dos ângulos externos de um polígono convexo aumenta com o número de lados.\n\nIII. Retângulos de mesmo perímetro podem ter áreas diferentes.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas II e III.",
+   "D": "I, II e III.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I**: \\(\\tfrac{5 \\cdot 2}{2} = 5\\). **II** está errada: a soma é sempre 360°. **III**: com perímetro 20, o retângulo 1 × 9 tem área 9, e o 5 × 5, área 25.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

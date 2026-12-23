@@ -71,6 +71,8 @@ const porMateria = {}
 function normalizarMultipla(q, onde) {
   const alt = q.alternativas ?? {}
   for (const l of LETRAS) if (!alt[l]) erros.push(`${onde}: falta a alternativa ${l}`)
+  // "3.", "- x" e "# x" virariam lista ou título no Markdown e sumiriam da tela
+  for (const l of LETRAS) if (/^(\d+[.)](\s|$)|[-+*#]\s|[-+*#]$)/.test(alt[l] ?? '')) erros.push(`${onde}: a alternativa ${l} seria lida como lista ou título: "${alt[l]}"`)
   if (Object.keys(alt).some((l) => !LETRAS.includes(l))) erros.push(`${onde}: alternativas devem ser de A a E`)
   if (!LETRAS.includes(q.gabarito)) erros.push(`${onde}: gabarito deve ser uma letra de A a E`)
   q.alternativas = Object.fromEntries(LETRAS.filter((l) => alt[l]).map((l) => [l.toLowerCase(), alt[l]]))

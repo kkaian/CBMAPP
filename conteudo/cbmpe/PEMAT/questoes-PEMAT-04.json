@@ -1,0 +1,230 @@
+[
+ {
+  "id": "PEMAT-04-0001",
+  "topico": "PEMAT-04",
+  "enunciado": "Uma mangueira de R$ 480 está com 15% de desconto. O preço final é",
+  "alternativas": {
+   "A": "R$ 72",
+   "B": "R$ 552",
+   "C": "R$ 465",
+   "D": "R$ 408",
+   "E": "R$ 400"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(480 \\times 0{,}85 = 408\\).\n\n- **A:** É o valor do desconto.\n- **B:** Somou os 15%.\n- **C:** Subtraiu 15 reais, e não 15%.\n- **E:** Arredondou o desconto para 80 reais.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0002",
+  "topico": "PEMAT-04",
+  "enunciado": "Um equipamento teve aumento de 20% e, depois, desconto de 20%. Em relação ao preço inicial, o preço final é",
+  "alternativas": {
+   "A": "2% menor.",
+   "B": "4% menor.",
+   "C": "igual.",
+   "D": "4% maior.",
+   "E": "40% menor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(1{,}2 \\times 0{,}8 = 0{,}96\\).\n\n- **A:** A diferença é \\(0{,}2^2 = 4\\%\\).\n- **C:** Os percentuais incidem sobre bases diferentes.\n- **D:** O fator final é menor que 1.\n- **E:** Somou os percentuais.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0003",
+  "topico": "PEMAT-04",
+  "enunciado": "Em janeiro, uma equipe vistoriou 40% dos hidrantes da cidade. Em fevereiro, vistoriou 50% dos **restantes** e, em março, 80% dos que ainda faltavam. A porcentagem que ainda não foi vistoriada é",
+  "alternativas": {
+   "A": "6%",
+   "B": "10%",
+   "C": "24%",
+   "D": "0,6%",
+   "E": "30%"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Sobras: \\(0{,}6 \\times 0{,}5 \\times 0{,}2 = 0{,}06\\).\n\n- **B:** Somou 40% e 50% e subtraiu de 100%.\n- **C:** É o que foi vistoriado em março.\n- **D:** Errou a posição da vírgula.\n- **E:** É o que faltava no fim de fevereiro.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0004",
+  "topico": "PEMAT-04",
+  "enunciado": "Dos 250 candidatos a uma vaga, 90 foram aprovados na primeira fase. A porcentagem de aprovados foi de",
+  "alternativas": {
+   "A": "27,7%",
+   "B": "64%",
+   "C": "36%",
+   "D": "90%",
+   "E": "45%"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(90 \\div 250 = 0{,}36\\).\n\n- **A:** Dividiu 250 por 90 e errou a leitura do resultado.\n- **B:** É a porcentagem de reprovados.\n- **D:** Confundiu o número com a porcentagem.\n- **E:** Dividiu 90 por 200.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0005",
+  "topico": "PEMAT-04",
+  "enunciado": "Depois de um aumento de 25%, uma taxa passou a custar R$ 150. Antes, ela custava",
+  "alternativas": {
+   "A": "R$ 120",
+   "B": "R$ 125",
+   "C": "R$ 112,50",
+   "D": "R$ 130",
+   "E": "R$ 187,50"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(150 \\div 1{,}25 = 120\\).\n\n- **B:** Subtraiu 25 reais.\n- **C:** Tirou 25% de 150. A base do aumento é o valor antigo.\n- **D:** Não corresponde ao fator 1,25.\n- **E:** Aplicou outro aumento de 25%.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0006",
+  "topico": "PEMAT-04",
+  "enunciado": "Em um batalhão, 60% são homens. Entre os homens, 30% têm curso de mergulho; entre as mulheres, 20%. A porcentagem do batalhão que tem o curso é",
+  "alternativas": {
+   "A": "24%",
+   "B": "25%",
+   "C": "18%",
+   "D": "50%",
+   "E": "26%"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(0{,}6 \\times 0{,}3 + 0{,}4 \\times 0{,}2 = 0{,}18 + 0{,}08\\).\n\n- **A:** Trocou os pesos: 40% para homens e 60% para mulheres.\n- **B:** É a média simples de 30% e 20%, que ignora o tamanho dos grupos.\n- **C:** Contou só os homens.\n- **D:** Somou as duas porcentagens.",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0007",
+  "topico": "PEMAT-04",
+  "enunciado": "Uma loja compra um extintor por R$ 80 e o vende por R$ 100. O lucro, calculado sobre o preço de **venda**, é de",
+  "alternativas": {
+   "A": "16%",
+   "B": "80%",
+   "C": "20%",
+   "D": "25%",
+   "E": "125%"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(20 \\div 100 = 20\\%\\).\n\n- **A:** Não corresponde à razão pedida.\n- **B:** É a parte do custo no preço de venda.\n- **D:** É o lucro sobre o **custo**.\n- **E:** É a venda em relação ao custo.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0008",
+  "topico": "PEMAT-04",
+  "enunciado": "A taxa de evasão de um curso caiu de 20% para 15%. A queda foi de",
+  "alternativas": {
+   "A": "75%, já que 15 é 75% de 20.",
+   "B": "5 pontos percentuais, ou 25% do valor inicial.",
+   "C": "15 pontos percentuais.",
+   "D": "5 pontos percentuais, ou 33,3% do valor inicial, já que a base de comparação é a taxa final.",
+   "E": "5%, ou 25 pontos percentuais."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Diferença entre taxas: pontos percentuais. Variação relativa: \\(5 \\div 20 = 25\\%\\).\n\n- **A:** 75% é o que restou, e não a queda.\n- **C:** É o valor final da taxa.\n- **D:** A base é o valor **inicial**: 20%.\n- **E:** As duas expressões estão trocadas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0009",
+  "topico": "PEMAT-04",
+  "enunciado": "Um tanque perdeu 20% da água por vazamento. Para voltar ao volume inicial, a água que restou deve aumentar em",
+  "alternativas": {
+   "A": "80%",
+   "B": "22%",
+   "C": "40%",
+   "D": "25%",
+   "E": "20%"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Restou 0,8 do volume. \\(1 \\div 0{,}8 = 1{,}25\\).\n\n- **A:** É a parte que restou.\n- **B:** Não satisfaz \\(0{,}8 \\times f = 1\\).\n- **C:** Dobrou a porcentagem da perda.\n- **E:** A base mudou: 20% de um valor menor não repõe a perda.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "numero",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0010",
+  "topico": "PEMAT-04",
+  "enunciado": "Uma solução tem 500 mL, dos quais 40 mL são de cloro. Para que a concentração de cloro caia para 5%, deve-se acrescentar água até que o volume total seja de",
+  "alternativas": {
+   "A": "1.000 mL",
+   "B": "300 mL",
+   "C": "540 mL",
+   "D": "625 mL",
+   "E": "800 mL"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O cloro não muda: 40 mL são 5% do novo volume. \\(40 \\div 0{,}05 = 800\\).\n\n- **A:** Daria concentração de 4%.\n- **B:** É a **água acrescentada**, e não o volume total.\n- **C:** Somou o cloro ao volume.\n- **D:** Daria concentração de 6,4%.",
+  "dificuldade": 2,
+  "tipo": "situacao",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0011",
+  "topico": "PEMAT-04",
+  "enunciado": "O preço \\(P\\) de um colete recebeu descontos sucessivos de 10% e 20%, e o cliente pagou R$ 180. É correto afirmar que",
+  "alternativas": {
+   "A": "após o primeiro desconto, o preço era R$ 200.",
+   "B": "o segundo desconto foi de R$ 50.",
+   "C": "o preço inicial era R$ 250.",
+   "D": "o cliente economizou R$ 54.",
+   "E": "o desconto total foi de 30%."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(0{,}9 \\times 0{,}8 = 0{,}72\\), e \\(180 \\div 0{,}72 = 250\\).\n\n- **A:** Era \\(250 \\times 0{,}9 = 225\\) reais.\n- **B:** Foi de 20% de 225: R$ 45.\n- **D:** Economizou \\(250 - 180 = 70\\) reais.\n- **E:** Foi de \\(1 - 0{,}72 = 28\\%\\).",
+  "dificuldade": 3,
+  "tipo": "situacao",
+  "armadilha": "inversao",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0012",
+  "topico": "PEMAT-04",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. 30% de 30% é igual a 9%.\n\nII. 40% de 25 é igual a 25% de 40.\n\nIII. Dois aumentos sucessivos de 50% equivalem a dobrar o valor.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e III.",
+   "D": "I, II e III.",
+   "E": "Apenas I e II."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **I**: \\(0{,}3 \\times 0{,}3 = 0{,}09\\). **II**: as duas contas dão 10. **III** está errada: \\(1{,}5 \\times 1{,}5 = 2{,}25\\), ou seja, aumento de 125%.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "excecao",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
