@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEFIS-18-0041",
+  "topico": "PEFIS-18",
+  "enunciado": "O calor que sentimos do Sol na pele chega por",
+  "alternativas": {
+   "A": "condução pelo ar.",
+   "B": "irradiação.",
+   "C": "fusão.",
+   "D": "convecção no vácuo.",
+   "E": "dilatação."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ondas eletromagnéticas.\n\n- **A:** O ar é **mau** condutor.\n- **C:** É mudança de **estado**.\n- **D:** **Não** ocorre no vácuo.\n- **E:** É **aumento** de tamanho.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0042",
+  "topico": "PEFIS-18",
+  "enunciado": "Um bom condutor de calor é",
+  "alternativas": {
+   "A": "o ar parado.",
+   "B": "a madeira.",
+   "C": "o cobre.",
+   "D": "o isopor.",
+   "E": "a lã."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Metal.\n\n- **A:** É **isolante**.\n- **B:** É **isolante**.\n- **D:** É **isolante**.\n- **E:** É **isolante**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0043",
+  "topico": "PEFIS-18",
+  "enunciado": "O processo de propagação do calor com movimento do próprio fluido é a",
+  "alternativas": {
+   "A": "indução.",
+   "B": "condução.",
+   "C": "irradiação.",
+   "D": "refração.",
+   "E": "convecção."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Líquidos e gases.\n\n- **A:** É do **eletromagnetismo**.\n- **B:** Vai de partícula a **partícula**.\n- **C:** É por **ondas**.\n- **D:** É da **luz**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0044",
+  "topico": "PEFIS-18",
+  "enunciado": "O isopor mantém a bebida gelada porque",
+  "alternativas": {
+   "A": "dificulta a entrada de calor.",
+   "B": "reflete o som.",
+   "C": "aumenta o calor específico da água.",
+   "D": "atrai o gelo.",
+   "E": "produz frio."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Tem ar preso.\n\n- **B:** **Não** é a razão.\n- **C:** **Não** altera.\n- **D:** **Não** atrai.\n- **E:** Frio **não** é produzido.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0045",
+  "topico": "PEFIS-18",
+  "enunciado": "O ar quente sobe porque, ao aquecer,",
+  "alternativas": {
+   "A": "é atraído pelo Sol durante o dia e pela Lua.",
+   "B": "se expande e fica menos denso.",
+   "C": "vira vapor de água.",
+   "D": "perde massa.",
+   "E": "fica mais denso."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É empurrado para cima.\n\n- **A:** **Não** é a causa.\n- **C:** **Não** vira.\n- **D:** A massa **não** some.\n- **E:** Fica **menos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0046",
+  "topico": "PEFIS-18",
+  "enunciado": "Uma placa conduz 300 W. Se a **área** dobrar e a espessura também dobrar, o fluxo será de",
+  "alternativas": {
+   "A": "300 W.",
+   "B": "600 W.",
+   "C": "75 W.",
+   "D": "150 W.",
+   "E": "1.200 W."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Os efeitos se compensam.\n\n- **B:** Contou só a **área**.\n- **C:** **Dividiu** pelos dois.\n- **D:** Contou só a **espessura**.\n- **E:** **Multiplicou** os dois.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0047",
+  "topico": "PEFIS-18",
+  "enunciado": "Uma camiseta preta esquenta mais ao sol que uma branca porque a preta",
+  "alternativas": {
+   "A": "é mais pesada.",
+   "B": "produz calor sozinha.",
+   "C": "reflete mais radiação.",
+   "D": "conduz calor pelo vácuo.",
+   "E": "absorve mais radiação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Reflete pouca luz.\n\n- **A:** **Não** é a razão.\n- **B:** **Não** produz.\n- **C:** É a **branca**.\n- **D:** **Não** é a razão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0048",
+  "topico": "PEFIS-18",
+  "enunciado": "Uma barra de cobre tem \\(k = 400\\) W/(m·K), área de 5 cm² e 0,5 m de comprimento, com 100 °C entre as pontas. O fluxo é",
+  "alternativas": {
+   "A": "400.000 W.",
+   "B": "4 W.",
+   "C": "40 W.",
+   "D": "80 W.",
+   "E": "10 W."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 400 × \\(5 \\times 10^{-4}\\) × 100 ÷ 0,5.\n\n- **A:** **Não** converteu a área.\n- **B:** Errou a **vírgula**.\n- **D:** **Não** corresponde.\n- **E:** **Multiplicou** pelo comprimento.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0049",
+  "topico": "PEFIS-18",
+  "enunciado": "O fogo passa de um cômodo a outro através de uma **viga metálica** que atravessa a parede. O processo é a",
+  "alternativas": {
+   "A": "condução.",
+   "B": "convecção.",
+   "C": "sublimação.",
+   "D": "evaporação.",
+   "E": "irradiação do teto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O metal aquece materiais do outro lado.\n\n- **B:** Exige **fluido** em movimento.\n- **C:** É mudança de **estado**.\n- **D:** É mudança de **estado**.\n- **E:** O caminho é o **metal**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0050",
+  "topico": "PEFIS-18",
+  "enunciado": "O bombeiro sente o calor do fogo no rosto mesmo com o vento soprando de suas costas. O processo principal é a",
+  "alternativas": {
+   "A": "fusão.",
+   "B": "condução pelo chão.",
+   "C": "convecção, trazida pelo vento.",
+   "D": "ebulição.",
+   "E": "irradiação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Independe do ar.\n\n- **A:** **Não** é propagação.\n- **B:** **Não** é o principal.\n- **C:** O vento sopra ao **contrário**.\n- **D:** **Não** é propagação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0051",
+  "topico": "PEFIS-18",
+  "enunciado": "Janelas com **vidro duplo** isolam melhor porque",
+  "alternativas": {
+   "A": "os vidros ficam frios para sempre.",
+   "B": "o ar entre os vidros circula para fora.",
+   "C": "o ar preso entre os vidros conduz pouco calor.",
+   "D": "a luz deixa de entrar.",
+   "E": "o vidro duplo é mais transparente."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Camada isolante.\n\n- **A:** **Não** ficam.\n- **B:** Fica **preso**.\n- **D:** **Entra**.\n- **E:** **Não** é a razão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0052",
+  "topico": "PEFIS-18",
+  "enunciado": "Em uma sala, o aquecedor deve ficar perto do **chão** porque",
+  "alternativas": {
+   "A": "o teto absorve todo o frio.",
+   "B": "o calor só anda para os lados.",
+   "C": "o ar quente desce.",
+   "D": "o ar quente sobe e circula.",
+   "E": "o chão produz calor."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Convecção.\n\n- **A:** Frio **não** é absorvido.\n- **B:** **Não** é assim.\n- **C:** **Sobe**.\n- **E:** **Não** produz.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0053",
+  "topico": "PEFIS-18",
+  "enunciado": "Uma parede perde 1.200 W quando a diferença de temperatura é de 24 °C. Com diferença de 10 °C, perde",
+  "alternativas": {
+   "A": "600 W.",
+   "B": "500 W.",
+   "C": "120 W.",
+   "D": "1.186 W.",
+   "E": "2.880 W."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Proporcional à diferença.\n\n- **A:** Dividiu por **2**.\n- **C:** Dividiu por **10**.\n- **D:** **Subtraiu** 14.\n- **E:** **Inverteu**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0054",
+  "topico": "PEFIS-18",
+  "enunciado": "Relacione as medidas de proteção contra incêndio aos processos que elas reduzem e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Condução\n\n2. Convecção\n\n3. Irradiação\n\n( ) Cortina de água entre o fogo e o prédio vizinho.\n\n( ) Revestimento isolante em viga metálica.\n\n( ) Porta corta-fogo fechada na escada.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A porta impede a passagem da **fumaça** quente.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0055",
+  "topico": "PEFIS-18",
+  "enunciado": "A radiação que chega de uma fonte pequena cai com o quadrado da distância. A 2 m do fogo, recebem-se 8 kW/m². Para receber 0,5 kW/m², é preciso ficar a",
+  "alternativas": {
+   "A": "8 m.",
+   "B": "6 m.",
+   "C": "4 m.",
+   "D": "16 m.",
+   "E": "32 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Dezesseis vezes menor: distância × 4.\n\n- **B:** **Não** corresponde.\n- **C:** Recebem-se **2** kW/m².\n- **D:** **Não** corresponde.\n- **E:** **Esqueceu** a raiz.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0056",
+  "topico": "PEFIS-18",
+  "enunciado": "Uma caixa térmica recebe 20 W do ambiente e tem 3 kg de gelo a 0 °C. Com \\(L_f = 340\\) kJ/kg, o gelo dura cerca de",
+  "alternativas": {
+   "A": "1,4 h.",
+   "B": "51 h.",
+   "C": "4,7 h.",
+   "D": "14 h.",
+   "E": "28 h."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 1.020 kJ ÷ 20 W = 51.000 s.\n\n- **A:** Errou a **vírgula**.\n- **B:** **Não** converteu segundos corretamente.\n- **C:** É para **1 kg**.\n- **E:** É o **dobro**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0057",
+  "topico": "PEFIS-18",
+  "enunciado": "Um corpo passa de 27 °C para 327 °C. A potência irradiada fica multiplicada por",
+  "alternativas": {
+   "A": "4",
+   "B": "12",
+   "C": "2",
+   "D": "8",
+   "E": "16"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 300 K para 600 K.\n\n- **A:** Usou o **quadrado**.\n- **B:** Usou a razão em **Celsius**.\n- **C:** **Esqueceu** a quarta potência.\n- **D:** Usou o **cubo**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0058",
+  "topico": "PEFIS-18",
+  "enunciado": "Duas barras de mesmas dimensões, de condutividades 200 e 50 W/(m·K), estão em **série** entre 100 °C e 0 °C. A barra de 200 está no lado quente. Na junção, a temperatura é",
+  "alternativas": {
+   "A": "50 °C.",
+   "B": "80 °C.",
+   "C": "20 °C.",
+   "D": "25 °C.",
+   "E": "75 °C."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 200(100 − T) = 50T.\n\n- **A:** Seria com barras **iguais**.\n- **C:** **Trocou** as barras.\n- **D:** Usou a razão de **50/200**.\n- **E:** **Não** corresponde.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0059",
+  "topico": "PEFIS-18",
+  "enunciado": "Em uma cozinha, uma panela de óleo pega fogo. Tampar a panela é correto porque",
+  "alternativas": {
+   "A": "eleva a temperatura até o óleo acabar.",
+   "B": "faz o óleo conduzir calor para fora.",
+   "C": "abafa o fogo, ao cortar o oxigênio.",
+   "D": "transforma o óleo em água.",
+   "E": "aumenta a convecção e espalha o calor."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Nunca jogar água.\n\n- **A:** **Não** é o objetivo.\n- **B:** **Não** é o efeito.\n- **D:** **Não** transforma.\n- **E:** **Não** é o objetivo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-18-0060",
+  "topico": "PEFIS-18",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Todo corpo acima do zero absoluto emite radiação térmica.\n\nII. A convecção pode ocorrer nos sólidos.\n\nIII. Uma camada de fuligem na panela dificulta a passagem do calor.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A convecção exige **fluido**: líquido ou gás.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

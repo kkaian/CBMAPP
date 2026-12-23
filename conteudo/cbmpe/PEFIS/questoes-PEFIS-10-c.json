@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEFIS-10-0041",
+  "topico": "PEFIS-10",
+  "enunciado": "Uma pessoa no alto de uma escada tem, em relação ao chão, energia",
+  "alternativas": {
+   "A": "potencial gravitacional.",
+   "B": "nuclear.",
+   "C": "luminosa.",
+   "D": "cinética.",
+   "E": "elástica."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Depende da altura.\n\n- **B:** É do **núcleo**.\n- **C:** É da **luz**.\n- **D:** Ela está **parada**.\n- **E:** É da **mola**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0042",
+  "topico": "PEFIS-10",
+  "enunciado": "Um corpo de 10 kg está a 3 m de altura. Com \\(g = 10\\) m/s², sua energia potencial é",
+  "alternativas": {
+   "A": "30 J.",
+   "B": "300 J.",
+   "C": "450 J.",
+   "D": "150 J.",
+   "E": "13 J."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(mgh\\).\n\n- **A:** **Esqueceu** a gravidade.\n- **C:** Usou a **cinética**.\n- **D:** Usou o **meio** da cinética.\n- **E:** **Somou**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0043",
+  "topico": "PEFIS-10",
+  "enunciado": "Em um ventilador ligado, a energia elétrica vira, principalmente, energia",
+  "alternativas": {
+   "A": "nuclear.",
+   "B": "potencial elástica.",
+   "C": "gravitacional.",
+   "D": "química.",
+   "E": "cinética."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Movimento das pás.\n\n- **A:** **Não** é.\n- **B:** É da **mola**.\n- **C:** **Não** é.\n- **D:** É da **pilha**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0044",
+  "topico": "PEFIS-10",
+  "enunciado": "Quando um corpo cai sem resistência do ar, sua energia cinética",
+  "alternativas": {
+   "A": "fica nula.",
+   "B": "não muda.",
+   "C": "desaparece.",
+   "D": "aumenta.",
+   "E": "diminui."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A potencial diminui.\n\n- **A:** É nula só no **início**.\n- **B:** **Muda**.\n- **C:** Se **transforma**.\n- **E:** É a **potencial**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0045",
+  "topico": "PEFIS-10",
+  "enunciado": "Um corpo de 4 kg tem energia cinética de 72 J. Sua velocidade é",
+  "alternativas": {
+   "A": "18 m/s.",
+   "B": "6 m/s.",
+   "C": "4,2 m/s.",
+   "D": "9 m/s.",
+   "E": "36 m/s."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(v^2 = 36\\).\n\n- **A:** Dividiu 72 por **4**.\n- **C:** **Esqueceu** o 2.\n- **D:** **Não** corresponde.\n- **E:** **Esqueceu** a raiz.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0046",
+  "topico": "PEFIS-10",
+  "enunciado": "Um menino desce um escorregador de 1,8 m de altura, sem atrito, a partir do repouso. Com \\(g = 10\\) m/s², chega a",
+  "alternativas": {
+   "A": "3 m/s.",
+   "B": "18 m/s.",
+   "C": "6 m/s.",
+   "D": "4,2 m/s.",
+   "E": "36 m/s."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\sqrt{2gh}\\).\n\n- **A:** É a **metade**.\n- **B:** Usou **gh**.\n- **D:** **Esqueceu** o 2.\n- **E:** **Esqueceu** a raiz.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0047",
+  "topico": "PEFIS-10",
+  "enunciado": "Uma mola armazena 9 J quando deformada em 10 cm. Deformada em 20 cm, armazenará",
+  "alternativas": {
+   "A": "4,5 J.",
+   "B": "27 J.",
+   "C": "18 J.",
+   "D": "9 J.",
+   "E": "36 J."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Varia com o quadrado.\n\n- **A:** **Dividiu**.\n- **B:** **Triplicou**.\n- **C:** Dobrou **sem** elevar ao quadrado.\n- **D:** **Depende** da deformação.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0048",
+  "topico": "PEFIS-10",
+  "enunciado": "Um carro de 800 kg a 15 m/s sobe, sem motor nem atrito, até a altura máxima de, com \\(g = 10\\) m/s²,",
+  "alternativas": {
+   "A": "11,25 m.",
+   "B": "7,5 m.",
+   "C": "90 m.",
+   "D": "1,5 m.",
+   "E": "22,5 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 225 ÷ 20.\n\n- **B:** **Esqueceu** o quadrado.\n- **C:** Usou a **massa**.\n- **D:** É o **tempo**.\n- **E:** **Esqueceu** o 2.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0049",
+  "topico": "PEFIS-10",
+  "enunciado": "A energia mecânica de uma bola que quica cada vez mais baixo",
+  "alternativas": {
+   "A": "deixa de existir no Universo.",
+   "B": "diminui, pois parte vira calor e som.",
+   "C": "aumenta a cada batida.",
+   "D": "vira massa.",
+   "E": "é constante, pois a bola não muda."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A energia total se conserva.\n\n- **A:** **Transforma-se**.\n- **C:** **Diminui**.\n- **D:** **Não** vira.\n- **E:** Há **dissipação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0050",
+  "topico": "PEFIS-10",
+  "enunciado": "Um corpo de 1 kg cai de 20 m e chega ao solo a 16 m/s. Com \\(g = 10\\) m/s², a energia dissipada é",
+  "alternativas": {
+   "A": "200 J.",
+   "B": "328 J.",
+   "C": "36 J.",
+   "D": "128 J.",
+   "E": "72 J."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 200 − 128.\n\n- **A:** É a energia **inicial**.\n- **B:** **Somou**.\n- **C:** É a **metade**.\n- **D:** É a **cinética** final.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0051",
+  "topico": "PEFIS-10",
+  "enunciado": "A altura de queda da água é importante na hidrelétrica porque",
+  "alternativas": {
+   "A": "diminui a massa da água.",
+   "B": "resfria o gerador.",
+   "C": "aumenta a energia potencial disponível.",
+   "D": "elimina o atrito nos tubos.",
+   "E": "aumenta a densidade da água que cai sobre a turbina."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(mgh\\).\n\n- **A:** **Não** muda.\n- **B:** **Não** é a razão.\n- **D:** **Não** elimina.\n- **E:** **Não** muda.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0052",
+  "topico": "PEFIS-10",
+  "enunciado": "Um bloco de 2 kg, a 5 m/s, desliza e para por atrito em 5 m. A força de atrito tem módulo de",
+  "alternativas": {
+   "A": "125 N.",
+   "B": "20 N.",
+   "C": "10 N.",
+   "D": "5 N.",
+   "E": "25 N."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 25 J ÷ 5 m.\n\n- **A:** **Multiplicou**.\n- **B:** É o **peso**.\n- **C:** Usou \\(mv^2\\) sem o **meio**.\n- **E:** É a **energia**, em J.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0053",
+  "topico": "PEFIS-10",
+  "enunciado": "Uma criança de 30 kg se balança e, no ponto mais baixo, tem 4 m/s. A altura que atinge acima desse ponto, com \\(g = 10\\) m/s² e sem atrito, é",
+  "alternativas": {
+   "A": "0,8 m.",
+   "B": "8 m.",
+   "C": "24 m.",
+   "D": "0,4 m.",
+   "E": "1,6 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 16 ÷ 20.\n\n- **B:** Errou a **vírgula**.\n- **C:** Usou a **massa**.\n- **D:** É o **tempo**.\n- **E:** **Esqueceu** o 2.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0054",
+  "topico": "PEFIS-10",
+  "enunciado": "Relacione os equipamentos às transformações e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Pilha\n\n2. Painel solar\n\n3. Freio de um carro\n\n( ) Cinética em térmica.\n\n( ) Química em elétrica.\n\n( ) Luminosa em elétrica.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O **dínamo** transforma energia cinética em elétrica.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0055",
+  "topico": "PEFIS-10",
+  "enunciado": "Uma mola de 1.000 N/m, comprimida em 20 cm, lança na vertical uma esfera de 0,1 kg. Com \\(g = 10\\) m/s² e sem atrito, a altura, medida da posição **comprimida**, é",
+  "alternativas": {
+   "A": "10 m.",
+   "B": "20 m.",
+   "C": "40 m.",
+   "D": "200 m.",
+   "E": "2 m."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 20 J ÷ 1 N.\n\n- **A:** É a **metade**.\n- **C:** **Esqueceu** o meio.\n- **D:** **Esqueceu** a gravidade.\n- **E:** Errou a **vírgula**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0056",
+  "topico": "PEFIS-10",
+  "enunciado": "Um esquiador parte do repouso a 15 m de altura e chega a uma segunda colina de 10 m, sem atrito. Sua velocidade no topo da segunda, com \\(g = 10\\) m/s², é",
+  "alternativas": {
+   "A": "5 m/s.",
+   "B": "0 m/s.",
+   "C": "14,1 m/s.",
+   "D": "10 m/s.",
+   "E": "17,3 m/s."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Desnível de 5 m.\n\n- **A:** **Repetiu** o desnível.\n- **B:** Seria com alturas **iguais**.\n- **C:** Usou os **10 m**.\n- **E:** Usou os **15 m**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0057",
+  "topico": "PEFIS-10",
+  "enunciado": "Um carrinho entra em um *loop* sem atrito com 15 m/s na base. O raio é 4 m. Com \\(g = 10\\) m/s², no ponto mais **alto**, sua velocidade é",
+  "alternativas": {
+   "A": "\\(\\sqrt{65}\\) m/s, suficiente para completar a volta.",
+   "B": "\\(\\sqrt{145}\\) m/s, suficiente.",
+   "C": "0 m/s, e o carrinho cai.",
+   "D": "15 m/s, pois não há atrito.",
+   "E": "\\(\\sqrt{65}\\) m/s, insuficiente para completar a volta."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mínimo de \\(\\sqrt{40}\\).\n\n- **B:** Usou altura de **4 m**.\n- **C:** **Não** é nula.\n- **D:** Parte vira **potencial**.\n- **E:** O mínimo é \\(\\sqrt{40}\\) m/s.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0058",
+  "topico": "PEFIS-10",
+  "enunciado": "Um bloco de 4 kg desce uma rampa de 3 m de altura e 5 m de comprimento com atrito de 12 N. Partindo do repouso, com \\(g = 10\\) m/s², chega à base a",
+  "alternativas": {
+   "A": "\\(\\sqrt{90}\\) m/s.",
+   "B": "\\(\\sqrt{42}\\) m/s.",
+   "C": "\\(\\sqrt{30}\\) m/s.",
+   "D": "\\(\\sqrt{60}\\) m/s.",
+   "E": "30 m/s."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** (120 − 60) ÷ 2.\n\n- **A:** **Somou** o atrito.\n- **B:** Usou 3 m para o **atrito**.\n- **D:** Ignorou o **atrito**.\n- **E:** **Esqueceu** a raiz.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0059",
+  "topico": "PEFIS-10",
+  "enunciado": "Para a mesma frenagem, a distância de parada a 100 km/h, comparada à de 80 km/h, é maior em cerca de",
+  "alternativas": {
+   "A": "20%.",
+   "B": "36%.",
+   "C": "100%.",
+   "D": "25%.",
+   "E": "56%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\((100/80)^2 = 1{,}5625\\).\n\n- **A:** É a **redução** de 100 para 80.\n- **B:** É a **redução** do quadrado.\n- **C:** Seria o **dobro**.\n- **D:** Comparou só as **velocidades**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-10-0060",
+  "topico": "PEFIS-10",
+  "enunciado": "Uma pedra de 2 kg é solta de 45 m, sem resistência do ar, com \\(g = 10\\) m/s². Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A energia mecânica é de 900 J durante toda a queda.\n\nII. A 20 m do solo, a energia cinética é de 500 J.\n\nIII. A velocidade ao chegar ao solo é de 45 m/s.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A velocidade é \\(\\sqrt{900}\\) = **30 m/s**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

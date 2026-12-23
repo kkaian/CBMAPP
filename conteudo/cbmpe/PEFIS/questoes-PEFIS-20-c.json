@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEFIS-20-0041",
+  "topico": "PEFIS-20",
+  "enunciado": "Ao aquecer um gás em recipiente fechado e rígido, sua pressão",
+  "alternativas": {
+   "A": "não muda.",
+   "B": "depende da cor do gás.",
+   "C": "vira zero.",
+   "D": "diminui.",
+   "E": "aumenta."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Partículas mais rápidas.\n\n- **A:** **Muda**.\n- **B:** **Não** depende.\n- **C:** Só no **zero absoluto**, em teoria.\n- **D:** É no **resfriamento**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0042",
+  "topico": "PEFIS-20",
+  "enunciado": "O motor de um carro a gasolina é uma máquina",
+  "alternativas": {
+   "A": "térmica.",
+   "B": "elétrica.",
+   "C": "solar.",
+   "D": "simples, como a alavanca.",
+   "E": "hidráulica."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Calor em trabalho.\n\n- **B:** Usa **corrente**.\n- **C:** Usa **luz**.\n- **D:** É mais **complexa**.\n- **E:** Usa **líquido** sob pressão.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0043",
+  "topico": "PEFIS-20",
+  "enunciado": "Um gás a 2 atm ocupa 9 L. Com temperatura constante, a 6 atm ocupará",
+  "alternativas": {
+   "A": "12 L.",
+   "B": "3 L.",
+   "C": "27 L.",
+   "D": "9 L.",
+   "E": "1,5 L."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 18 ÷ 6.\n\n- **A:** **Não** corresponde.\n- **C:** **Inverteu**.\n- **D:** O volume **muda**.\n- **E:** **Não** corresponde.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0044",
+  "topico": "PEFIS-20",
+  "enunciado": "Na transformação **isotérmica**, não varia",
+  "alternativas": {
+   "A": "nenhuma grandeza.",
+   "B": "a quantidade de trabalho, que é zero.",
+   "C": "a temperatura.",
+   "D": "a pressão.",
+   "E": "o volume."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Lei de Boyle.\n\n- **A:** Pressão e volume **variam**.\n- **B:** **Há** trabalho.\n- **D:** É na **isobárica**.\n- **E:** É na **isocórica**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0045",
+  "topico": "PEFIS-20",
+  "enunciado": "Um gás a 300 K ocupa 5 L. Para ocupar 8 L sob a mesma pressão, sua temperatura deve ser de",
+  "alternativas": {
+   "A": "480 K.",
+   "B": "187,5 K.",
+   "C": "303 K.",
+   "D": "800 K.",
+   "E": "375 K."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 300 × 8/5.\n\n- **B:** **Inverteu**.\n- **C:** **Somou** a diferença.\n- **D:** **Não** corresponde.\n- **E:** **Não** corresponde.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0046",
+  "topico": "PEFIS-20",
+  "enunciado": "Uma máquina térmica rejeita 600 J e realiza 200 J por ciclo. Seu rendimento é",
+  "alternativas": {
+   "A": "40%.",
+   "B": "33%.",
+   "C": "75%.",
+   "D": "25%.",
+   "E": "20%."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 200 ÷ 800.\n\n- **A:** **Não** corresponde.\n- **B:** Dividiu pelo calor **rejeitado**.\n- **C:** É a parte **rejeitada**.\n- **E:** **Não** corresponde.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0047",
+  "topico": "PEFIS-20",
+  "enunciado": "Um gás é **comprimido**: recebe 250 J de trabalho e cede 100 J de calor. Sua energia interna",
+  "alternativas": {
+   "A": "diminui 350 J.",
+   "B": "aumenta 150 J.",
+   "C": "não muda.",
+   "D": "diminui 150 J.",
+   "E": "aumenta 350 J."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** ΔU = −100 + 250.\n\n- **A:** Errou os **sinais**.\n- **C:** **Muda**.\n- **D:** O trabalho é **recebido**.\n- **E:** **Somou**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0048",
+  "topico": "PEFIS-20",
+  "enunciado": "O gás de cozinha é guardado líquido no botijão porque",
+  "alternativas": {
+   "A": "está muito frio.",
+   "B": "foi misturado com água.",
+   "C": "o botijão é feito de gelo.",
+   "D": "perdeu a energia química.",
+   "E": "está sob alta pressão."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ocupa menos espaço.\n\n- **A:** Fica à temperatura **ambiente**.\n- **B:** **Não** é.\n- **C:** É de **aço**.\n- **D:** **Mantém**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0049",
+  "topico": "PEFIS-20",
+  "enunciado": "Um cilindro de 9 L a 300 atm fornece ar a uma equipe que consome 54 L por minuto a 1 atm. O tempo total, com temperatura constante, é de",
+  "alternativas": {
+   "A": "6 min.",
+   "B": "50 min.",
+   "C": "45 min.",
+   "D": "33 min.",
+   "E": "5 min."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 2.700 ÷ 54.\n\n- **A:** Dividiu 300 por **50**.\n- **C:** **Não** corresponde.\n- **D:** **Não** corresponde.\n- **E:** Errou a **vírgula**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0050",
+  "topico": "PEFIS-20",
+  "enunciado": "A **entropia** de um sistema isolado, segundo a segunda lei, tende a",
+  "alternativas": {
+   "A": "oscilar como um pêndulo.",
+   "B": "transformar-se em massa.",
+   "C": "ser sempre nula.",
+   "D": "aumentar.",
+   "E": "diminuir até zero."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Processos naturais são irreversíveis.\n\n- **A:** **Não** oscila.\n- **B:** **Não** se transforma.\n- **C:** **Não** é.\n- **E:** **Aumenta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0051",
+  "topico": "PEFIS-20",
+  "enunciado": "Um gás sofre expansão isobárica a \\(10^5\\) Pa, de 3 L para 11 L, e recebe 2.000 J de calor. A variação da energia interna é",
+  "alternativas": {
+   "A": "2.800 J.",
+   "B": "800 J.",
+   "C": "1.200 J.",
+   "D": "2.000 J.",
+   "E": "900 J."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Trabalho de 800 J.\n\n- **A:** **Somou** o trabalho.\n- **B:** É o **trabalho**.\n- **D:** Ignorou o **trabalho**.\n- **E:** Usou o volume **final**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0052",
+  "topico": "PEFIS-20",
+  "enunciado": "Um pneu foi calibrado com 3 atm (absoluta) a 300 K. Depois da viagem, está a 330 K, com o mesmo volume. A pressão é",
+  "alternativas": {
+   "A": "33 atm.",
+   "B": "3,03 atm.",
+   "C": "2,7 atm.",
+   "D": "3,0 atm.",
+   "E": "3,3 atm."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Aumentou 10%.\n\n- **A:** Errou a **vírgula**.\n- **B:** Usou **1%**.\n- **C:** **Diminuiu**, por engano.\n- **D:** **Aumenta** com a temperatura.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0053",
+  "topico": "PEFIS-20",
+  "enunciado": "Um spray desodorante parece gelado porque o gás, ao sair,",
+  "alternativas": {
+   "A": "se expande rapidamente e esfria.",
+   "B": "queima no ar.",
+   "C": "é guardado no gelo junto com o frasco antes da venda.",
+   "D": "comprime a pele.",
+   "E": "absorve luz."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Expansão quase adiabática.\n\n- **B:** **Não** queima.\n- **C:** **Não** é.\n- **D:** **Não** é a razão.\n- **E:** **Não** é a razão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0054",
+  "topico": "PEFIS-20",
+  "enunciado": "Relacione as transformações às características e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Isobárica\n\n2. Isocórica\n\n3. Adiabática\n\n( ) Não há troca de calor.\n\n( ) Pressão constante.\n\n( ) Trabalho nulo.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Na isocórica, todo o calor muda a **energia interna**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0055",
+  "topico": "PEFIS-20",
+  "enunciado": "Uma máquina de Carnot recebe 1.200 J a 400 K e rejeita calor a 300 K. O calor **rejeitado** por ciclo é",
+  "alternativas": {
+   "A": "1.200 J.",
+   "B": "900 J.",
+   "C": "1.600 J.",
+   "D": "600 J.",
+   "E": "300 J."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 1.200 × 300/400.\n\n- **A:** **Não** haveria trabalho.\n- **C:** **Inverteu**.\n- **D:** É a **metade**.\n- **E:** É o **trabalho**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0056",
+  "topico": "PEFIS-20",
+  "enunciado": "Um recipiente rígido tem gás a 5 atm e 27 °C. Metade do gás escapa, e a temperatura sobe para 87 °C. A pressão final é",
+  "alternativas": {
+   "A": "8 atm.",
+   "B": "2,5 atm.",
+   "C": "6 atm.",
+   "D": "3 atm.",
+   "E": "2,1 atm."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 5 × 0,5 × 360/300.\n\n- **A:** Usou a razão em **Celsius** e a metade.\n- **B:** Ignorou a **temperatura**.\n- **C:** Ignorou o **vazamento**.\n- **E:** **Inverteu** as temperaturas.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0057",
+  "topico": "PEFIS-20",
+  "enunciado": "Uma geladeira retira 900 J do interior e gasta 300 J de trabalho por ciclo. O calor lançado na cozinha e o coeficiente de eficiência são",
+  "alternativas": {
+   "A": "1.200 J e 3.",
+   "B": "1.200 J e 4.",
+   "C": "600 J e 3.",
+   "D": "900 J e 0,33.",
+   "E": "1.200 J e 0,25."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 900 + 300; 900 ÷ 300.\n\n- **B:** Usou o calor **total**.\n- **C:** **Subtraiu**.\n- **D:** **Inverteu** e esqueceu o trabalho.\n- **E:** Usou a fórmula do **rendimento**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0058",
+  "topico": "PEFIS-20",
+  "enunciado": "Uma bolha de 2 cm³ sai do fundo de um lago, a 20 m de profundidade, e sobe com temperatura constante. Com 1 atm a cada 10 m de água, seu volume na superfície é",
+  "alternativas": {
+   "A": "40 cm³.",
+   "B": "4 cm³.",
+   "C": "2 cm³.",
+   "D": "0,67 cm³.",
+   "E": "6 cm³."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 3 atm para 1 atm.\n\n- **A:** **Multiplicou** pela profundidade.\n- **B:** Esqueceu a pressão **atmosférica**.\n- **C:** O volume **muda**.\n- **D:** **Inverteu**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0059",
+  "topico": "PEFIS-20",
+  "enunciado": "Um gás percorre um ciclo triangular no gráfico p × V, com vértices (1 m³, 100 Pa), (4 m³, 100 Pa) e (4 m³, 500 Pa). O módulo do trabalho no ciclo é",
+  "alternativas": {
+   "A": "1.200 J.",
+   "B": "0 J.",
+   "C": "600 J.",
+   "D": "300 J.",
+   "E": "900 J."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 3 × 400 ÷ 2.\n\n- **A:** Usou o **retângulo**.\n- **B:** O ciclo tem **área**.\n- **D:** É a área sob o trecho a **100 Pa**.\n- **E:** **Somou** 300 e 600.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-20-0060",
+  "topico": "PEFIS-20",
+  "enunciado": "Um gás ideal, com volume dobrado sob pressão constante, parte de 27 °C. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A temperatura final é de 54 °C.\n\nII. O gás realizou trabalho.\n\nIII. A energia interna aumentou.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas II e III.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 300 K dobram para 600 K, que são **327 °C**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

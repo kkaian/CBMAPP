@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEFIS-21-0041",
+  "topico": "PEFIS-21",
+  "enunciado": "O aparelho que mede a quantidade de chuva é o",
+  "alternativas": {
+   "A": "termômetro.",
+   "B": "barômetro.",
+   "C": "pluviômetro.",
+   "D": "anemômetro.",
+   "E": "higrômetro."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Em milímetros.\n\n- **A:** Mede a **temperatura**.\n- **B:** Mede a **pressão**.\n- **D:** Mede o **vento**.\n- **E:** Mede a **umidade**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0042",
+  "topico": "PEFIS-21",
+  "enunciado": "O fenômeno que faz a roupa secar no varal é a",
+  "alternativas": {
+   "A": "solidificação.",
+   "B": "fusão.",
+   "C": "sublimação.",
+   "D": "condensação.",
+   "E": "evaporação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Líquido para vapor.\n\n- **A:** É do líquido para o **sólido**.\n- **B:** É do **sólido** para o líquido.\n- **C:** É do **sólido** para o vapor.\n- **D:** É do vapor para o **líquido**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0043",
+  "topico": "PEFIS-21",
+  "enunciado": "A camada da atmosfera em que vivemos e ocorrem as chuvas é a",
+  "alternativas": {
+   "A": "troposfera.",
+   "B": "estratosfera.",
+   "C": "mesosfera.",
+   "D": "litosfera.",
+   "E": "termosfera."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A mais próxima do solo.\n\n- **B:** Fica **acima**; tem o ozônio.\n- **C:** Fica **mais** acima.\n- **D:** É a parte **sólida**.\n- **E:** Fica **mais** acima.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0044",
+  "topico": "PEFIS-21",
+  "enunciado": "Chuva de **1 mm** significa que, em cada metro quadrado, caiu",
+  "alternativas": {
+   "A": "1 gota.",
+   "B": "1 litro de água.",
+   "C": "1.000 litros de água.",
+   "D": "10 litros de água.",
+   "E": "1 mL de água."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 1 m² × 0,001 m.\n\n- **A:** **Não** é.\n- **C:** Seria **1 m**.\n- **D:** São **10 mm**.\n- **E:** É **mil** vezes mais.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0045",
+  "topico": "PEFIS-21",
+  "enunciado": "A **maresia** acelera a ferrugem de equipamentos no litoral porque o ar traz",
+  "alternativas": {
+   "A": "calor suficiente para fundir o metal.",
+   "B": "umidade e sal.",
+   "C": "raios ultravioleta que atraem ferro.",
+   "D": "areia que derrete o ferro.",
+   "E": "mais oxigênio que o ar do interior."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Facilitam a oxidação.\n\n- **A:** **Não** funde.\n- **C:** **Não** atraem.\n- **D:** **Não** derrete.\n- **E:** A proporção é **igual**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0046",
+  "topico": "PEFIS-21",
+  "enunciado": "Um **ventilador** não esfria o ar da sala, mas alivia o calor porque",
+  "alternativas": {
+   "A": "diminui a gravidade.",
+   "B": "reduz a umidade a zero.",
+   "C": "retira calor do ar e o joga fora.",
+   "D": "produz ar gelado.",
+   "E": "acelera a evaporação do suor."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** E renova o ar junto à pele.\n\n- **A:** **Não** diminui.\n- **B:** **Não** reduz.\n- **C:** É o **ar-condicionado**.\n- **D:** **Não** produz.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0047",
+  "topico": "PEFIS-21",
+  "enunciado": "As **chuvas de convecção**, comuns em tardes quentes, formam-se quando",
+  "alternativas": {
+   "A": "o ar úmido aquecido sobe e esfria.",
+   "B": "a água do solo congela.",
+   "C": "o ar seco desce do espaço.",
+   "D": "o vento para em todo o planeta.",
+   "E": "a Lua se aproxima da Terra."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pancadas fortes e rápidas.\n\n- **B:** **Não** é a causa.\n- **C:** **Não** é a causa.\n- **D:** **Não** é a causa.\n- **E:** **Não** é a causa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0048",
+  "topico": "PEFIS-21",
+  "enunciado": "O ar a certa temperatura pode ter até 25 g/m³ de vapor. Com umidade relativa de 40%, há",
+  "alternativas": {
+   "A": "62,5 g/m³.",
+   "B": "40 g/m³.",
+   "C": "10 g/m³.",
+   "D": "1 g/m³.",
+   "E": "15 g/m³."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 0,4 × 25.\n\n- **A:** **Dividiu**.\n- **B:** **Repetiu** a porcentagem.\n- **D:** Errou a **vírgula**.\n- **E:** É o que **falta** para saturar.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0049",
+  "topico": "PEFIS-21",
+  "enunciado": "Um **raio** aquece o ar a milhares de graus em instantes. O trovão é o som causado",
+  "alternativas": {
+   "A": "pelo vento nas árvores.",
+   "B": "pelo choque de duas nuvens sólidas.",
+   "C": "pela expansão brusca desse ar.",
+   "D": "pelo eco da luz.",
+   "E": "pela queda do granizo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Onda de choque.\n\n- **A:** **Não** é a causa.\n- **B:** Nuvens **não** são sólidas.\n- **D:** Luz **não** faz eco sonoro.\n- **E:** **Não** é a causa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0050",
+  "topico": "PEFIS-21",
+  "enunciado": "Em dias frios, \"sai fumaça\" da boca porque o vapor do ar expirado",
+  "alternativas": {
+   "A": "vira gás carbônico.",
+   "B": "se condensa em gotículas.",
+   "C": "se transforma em gelo seco.",
+   "D": "fica mais quente.",
+   "E": "queima ao tocar o ar."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ao encontrar ar frio.\n\n- **A:** **Não** vira.\n- **C:** É CO₂ **sólido**.\n- **D:** Ele **esfria**.\n- **E:** **Não** queima.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0051",
+  "topico": "PEFIS-21",
+  "enunciado": "Choveu 45 mm sobre um telhado de 80 m². O volume de água captado é de",
+  "alternativas": {
+   "A": "1.780 L.",
+   "B": "125 L.",
+   "C": "36.000 L.",
+   "D": "360 L.",
+   "E": "3.600 L."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 45 L por m².\n\n- **A:** **Dividiu**.\n- **B:** **Somou**.\n- **C:** Errou a **vírgula**.\n- **D:** Errou a **vírgula**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0052",
+  "topico": "PEFIS-21",
+  "enunciado": "A umidade relativa cai no meio da tarde, mesmo sem mudar a quantidade de vapor, porque",
+  "alternativas": {
+   "A": "o ar quente comporta mais vapor.",
+   "B": "o Sol destrói a água.",
+   "C": "o vapor vira oxigênio.",
+   "D": "a pressão fica nula.",
+   "E": "o ar quente comporta menos vapor."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O máximo aumenta.\n\n- **B:** **Não** destrói.\n- **C:** **Não** vira.\n- **D:** **Não** fica.\n- **E:** Comporta **mais**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0053",
+  "topico": "PEFIS-21",
+  "enunciado": "O **asfalto** parece molhado ao longe, em dia quente. A miragem ocorre porque a luz",
+  "alternativas": {
+   "A": "vem de uma lagoa subterrânea que fica embaixo da estrada.",
+   "B": "evapora a água da pista.",
+   "C": "é absorvida pelo ar frio.",
+   "D": "se desvia nas camadas de ar quente perto do chão.",
+   "E": "congela no asfalto."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Refração e reflexão total.\n\n- **A:** É ilusão **óptica**.\n- **B:** Não há **água**.\n- **C:** **Não** é a causa.\n- **E:** **Não** congela.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0054",
+  "topico": "PEFIS-21",
+  "enunciado": "Relacione os fenômenos às formações e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Orvalho\n\n2. Geada\n\n3. Neve\n\n( ) Cristais de gelo que caem das nuvens.\n\n( ) Gotas líquidas sobre superfícies frias.\n\n( ) Gelo formado sobre superfícies abaixo de 0 °C.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O **granizo** são pedras de gelo formadas em nuvens altas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0055",
+  "topico": "PEFIS-21",
+  "enunciado": "Um aquecedor solar de 3 m² recebe 700 W/m² por 5 h, com rendimento de 60%. A energia captada é de",
+  "alternativas": {
+   "A": "6,3 kWh.",
+   "B": "2,1 kWh.",
+   "C": "4,2 kWh.",
+   "D": "10,5 kWh.",
+   "E": "63 kWh."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 0,7 × 3 × 5 × 0,6.\n\n- **B:** É a **potência**, em kW.\n- **C:** É a parte **perdida**.\n- **D:** Ignorou o **rendimento**.\n- **E:** Errou a **vírgula**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0056",
+  "topico": "PEFIS-21",
+  "enunciado": "Um açude de 2 km² perde 8 mm de água por dia por evaporação. O volume perdido em 30 dias é de",
+  "alternativas": {
+   "A": "4.800.000 m³.",
+   "B": "48.000 m³.",
+   "C": "240.000 m³.",
+   "D": "16.000 m³.",
+   "E": "480.000 m³."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 0,24 m × \\(2 \\times 10^6\\) m².\n\n- **A:** Errou a **vírgula**.\n- **B:** Errou a **vírgula**.\n- **C:** Usou **1 km²**.\n- **D:** É a perda de **um** dia.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0057",
+  "topico": "PEFIS-21",
+  "enunciado": "Uma nuvem carregada está a 1.500 m do solo, e a diferença de potencial é de \\(3 \\times 10^8\\) V. O campo elétrico médio é de",
+  "alternativas": {
+   "A": "\\(4{,}5 \\times 10^{11}\\) V/m.",
+   "B": "\\(5 \\times 10^{-6}\\) V/m.",
+   "C": "\\(2 \\times 10^5\\) V/m.",
+   "D": "\\(2 \\times 10^8\\) V/m.",
+   "E": "\\(3 \\times 10^5\\) V/m."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** U ÷ d.\n\n- **A:** **Multiplicou**.\n- **B:** **Inverteu**.\n- **D:** Errou a **potência**.\n- **E:** Usou **1.000 m**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0058",
+  "topico": "PEFIS-21",
+  "enunciado": "Um copo com gelo e água é deixado em sala com ar muito **seco**. A parte externa quase não molha porque",
+  "alternativas": {
+   "A": "o vidro absorve o frio.",
+   "B": "há pouco vapor para condensar.",
+   "C": "o gelo não derrete em ar seco.",
+   "D": "o ar seco é mais frio que o gelo.",
+   "E": "a água atravessa o vidro para dentro."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ponto de orvalho baixo.\n\n- **A:** Frio **não** é absorvido.\n- **C:** **Derrete**.\n- **D:** **Não** é.\n- **E:** **Não** atravessa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0059",
+  "topico": "PEFIS-21",
+  "enunciado": "Pernambuco tem muito sol, e a produção de um painel fotovoltaico cai um pouco nos dias de calor extremo. Isso ocorre porque",
+  "alternativas": {
+   "A": "o painel vira aquecedor de água.",
+   "B": "o calor transforma a luz em som.",
+   "C": "o painel funciona com o frio da noite e descansa durante o dia.",
+   "D": "a eficiência das células diminui com a temperatura.",
+   "E": "a luz do Sol para ao meio-dia."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Usa a luz, e não o calor.\n\n- **A:** É outro **equipamento**.\n- **B:** **Não** transforma.\n- **C:** Funciona com **luz**.\n- **E:** **Não** para.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-21-0060",
+  "topico": "PEFIS-21",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O vento sopra das áreas de alta para as de baixa pressão.\n\nII. Clima é o estado do ar em um dia, e tempo é o padrão de muitos anos.\n\nIII. Telhados verdes ajudam a reduzir as ilhas de calor.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** **Tempo** é o estado momentâneo; **clima**, o padrão de longo prazo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

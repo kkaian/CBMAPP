@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEFIS-13-0041",
+  "topico": "PEFIS-13",
+  "enunciado": "Uma lâmpada tem 12 V e 0,5 A. Sua potência é",
+  "alternativas": {
+   "A": "0,6 W.",
+   "B": "24 W.",
+   "C": "12,5 W.",
+   "D": "6 W.",
+   "E": "60 W."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(P = Ui\\).\n\n- **A:** Errou a **vírgula**.\n- **B:** **Dividiu**.\n- **C:** **Somou**.\n- **E:** Errou a **vírgula**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0042",
+  "topico": "PEFIS-13",
+  "enunciado": "A unidade de resistência elétrica é o",
+  "alternativas": {
+   "A": "watt.",
+   "B": "ohm.",
+   "C": "ampère.",
+   "D": "volt.",
+   "E": "joule."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ω.\n\n- **A:** É de **potência**.\n- **C:** É de **corrente**.\n- **D:** É de **tensão**.\n- **E:** É de **energia**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0043",
+  "topico": "PEFIS-13",
+  "enunciado": "Antes de trocar uma lâmpada, é seguro",
+  "alternativas": {
+   "A": "usar escada de metal encostada no fio.",
+   "B": "manter o interruptor ligado.",
+   "C": "ficar descalço.",
+   "D": "molhar as mãos.",
+   "E": "desligar o disjuntor."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Corta a energia do circuito.\n\n- **A:** **Aumenta** o risco.\n- **B:** **Aumenta** o risco.\n- **C:** **Aumenta** o risco.\n- **D:** **Aumenta** o risco.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0044",
+  "topico": "PEFIS-13",
+  "enunciado": "Dois resistores de 8 Ω em **paralelo** equivalem a",
+  "alternativas": {
+   "A": "4 Ω.",
+   "B": "16 Ω.",
+   "C": "2 Ω.",
+   "D": "64 Ω.",
+   "E": "8 Ω."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Metade, por serem iguais.\n\n- **B:** É em **série**.\n- **C:** Seriam **quatro** em paralelo.\n- **D:** **Multiplicou**.\n- **E:** Divide-se por **2**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0045",
+  "topico": "PEFIS-13",
+  "enunciado": "Um ferro de 1.200 W em 120 V tem resistência de",
+  "alternativas": {
+   "A": "10 Ω.",
+   "B": "0,1 Ω.",
+   "C": "1.080 Ω.",
+   "D": "12 Ω.",
+   "E": "144 Ω."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(U^2/P\\).\n\n- **A:** É a **corrente**, em A.\n- **B:** **Inverteu**.\n- **C:** **Subtraiu**.\n- **E:** **Não** corresponde.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0046",
+  "topico": "PEFIS-13",
+  "enunciado": "Um circuito em série tem resistores de 5 Ω, 7 Ω e 8 Ω, ligados a 40 V. A corrente é",
+  "alternativas": {
+   "A": "8 A.",
+   "B": "2 A.",
+   "C": "800 A.",
+   "D": "0,5 A.",
+   "E": "5 A."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 40 ÷ 20.\n\n- **A:** Usou só os **5 Ω**.\n- **C:** **Multiplicou**.\n- **D:** **Inverteu**.\n- **E:** Usou só os **8 Ω**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0047",
+  "topico": "PEFIS-13",
+  "enunciado": "Uma carga de 90 C passa por um fio em 1 minuto. A corrente é",
+  "alternativas": {
+   "A": "90 A.",
+   "B": "5.400 A.",
+   "C": "15 A.",
+   "D": "0,67 A.",
+   "E": "1,5 A."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 90 ÷ 60.\n\n- **A:** Usou **1 s**.\n- **B:** **Multiplicou**.\n- **C:** Errou a **vírgula**.\n- **D:** **Inverteu**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0048",
+  "topico": "PEFIS-13",
+  "enunciado": "Em uma extensão elétrica fina ligada a aparelho potente, o risco é de incêndio porque",
+  "alternativas": {
+   "A": "o fio fino tem maior resistência e aquece.",
+   "B": "o fio fino não conduz corrente.",
+   "C": "o aparelho consome menos energia quando ligado por ela.",
+   "D": "o cobre pega fogo com a luz.",
+   "E": "a tensão da rede dobra."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Efeito Joule.\n\n- **B:** **Conduz**.\n- **C:** **Não** é a razão.\n- **D:** **Não** é a razão.\n- **E:** **Não** dobra.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0049",
+  "topico": "PEFIS-13",
+  "enunciado": "Um resistor de 5 Ω é percorrido por 4 A durante 10 s. O calor produzido é",
+  "alternativas": {
+   "A": "200 J.",
+   "B": "80 J.",
+   "C": "2.000 J.",
+   "D": "20 J.",
+   "E": "800 J."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(Ri^2t\\).\n\n- **A:** **Esqueceu** o quadrado.\n- **B:** É a **potência**, em W.\n- **C:** **Trocou** R e i.\n- **D:** É a **tensão**, em V.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0050",
+  "topico": "PEFIS-13",
+  "enunciado": "Um pássaro pousa com as duas patas em um só fio de alta tensão e não leva choque porque",
+  "alternativas": {
+   "A": "o ar conduz toda a corrente.",
+   "B": "o fio de alta tensão não tem corrente, mesmo com lâmpadas ligadas.",
+   "C": "quase não há diferença de potencial entre as patas.",
+   "D": "suas penas geram corrente contrária.",
+   "E": "os pássaros não têm sangue condutor."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sem ddp, sem corrente relevante.\n\n- **A:** O ar é **isolante**.\n- **B:** **Tem**.\n- **D:** **Não** geram.\n- **E:** **Têm**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0051",
+  "topico": "PEFIS-13",
+  "enunciado": "Uma casa usa, ao mesmo tempo, chuveiro de 4.400 W e ferro de 1.100 W em 220 V. A corrente total é",
+  "alternativas": {
+   "A": "20 A.",
+   "B": "25 A.",
+   "C": "15 A.",
+   "D": "5 A.",
+   "E": "50 A."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 5.500 ÷ 220.\n\n- **A:** Só o **chuveiro**.\n- **C:** **Subtraiu**.\n- **D:** Só o **ferro**.\n- **E:** Usou **110 V**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0052",
+  "topico": "PEFIS-13",
+  "enunciado": "O **dispositivo DR** (diferencial residual) é instalado para",
+  "alternativas": {
+   "A": "desligar o circuito quando há fuga de corrente.",
+   "B": "guardar energia para apagões.",
+   "C": "medir o consumo de energia da casa.",
+   "D": "aumentar a tensão dos chuveiros.",
+   "E": "substituir todos os fios da instalação por outros mais grossos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Protege contra choque.\n\n- **B:** É a **bateria**.\n- **C:** É o **medidor**.\n- **D:** **Não** aumenta.\n- **E:** **Não** substitui.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0053",
+  "topico": "PEFIS-13",
+  "enunciado": "Um fio de 50 m tem resistência de 2 Ω. Outro, do mesmo material e espessura, com 200 m, tem",
+  "alternativas": {
+   "A": "4 Ω.",
+   "B": "0,5 Ω.",
+   "C": "2 Ω.",
+   "D": "8 Ω.",
+   "E": "32 Ω."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Quatro vezes o comprimento.\n\n- **A:** **Dobrou** apenas.\n- **B:** **Inverteu**.\n- **C:** **Depende** do comprimento.\n- **E:** Usou o **quadrado**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0054",
+  "topico": "PEFIS-13",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Na associação em série, a corrente é a mesma em todos os resistores.\n\n( ) Na associação em paralelo, a tensão é a mesma em todos os resistores.\n\n( ) Adicionar resistores em paralelo aumenta a resistência equivalente.",
+  "alternativas": {
+   "A": "V – F – V.",
+   "B": "F – V – V.",
+   "C": "V – V – F.",
+   "D": "V – V – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Em paralelo, a resistência equivalente **diminui**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0055",
+  "topico": "PEFIS-13",
+  "enunciado": "Resistores de 3 Ω e 6 Ω, em paralelo, estão em série com um de 4 Ω, ligados a 18 V. A corrente no de **6 Ω** é",
+  "alternativas": {
+   "A": "3 A.",
+   "B": "0,5 A.",
+   "C": "1 A.",
+   "D": "1,5 A.",
+   "E": "2 A."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Total de 3 A; um terço vai para o de 6 Ω.\n\n- **A:** É a corrente **total**.\n- **B:** **Não** corresponde.\n- **D:** Dividiu ao **meio**.\n- **E:** É a do de **3 Ω**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0056",
+  "topico": "PEFIS-13",
+  "enunciado": "Um gerador tem 20 V em circuito aberto e fornece 16 V quando passa corrente de 2 A. Sua resistência interna é",
+  "alternativas": {
+   "A": "2 Ω.",
+   "B": "4 Ω.",
+   "C": "10 Ω.",
+   "D": "0,5 Ω.",
+   "E": "8 Ω."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 4 V ÷ 2 A.\n\n- **B:** É a **queda** de tensão, em V.\n- **C:** Dividiu os **20 V**.\n- **D:** **Inverteu**.\n- **E:** É a resistência **externa**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0057",
+  "topico": "PEFIS-13",
+  "enunciado": "Uma chaleira de 2.100 W aquece 1 L de água de 20 °C a 100 °C, sem perdas, com \\(c = 4.200\\) J/(kg·°C). O tempo e o custo, a R$ 0,90 por kWh, são de cerca de",
+  "alternativas": {
+   "A": "160 min e 5 reais.",
+   "B": "160 s e 8 centavos.",
+   "C": "200 s e 10 centavos.",
+   "D": "160 s e 84 centavos.",
+   "E": "80 s e 8 centavos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 336.000 J = 0,093 kWh.\n\n- **A:** Trocou segundos por **minutos**.\n- **C:** Aqueceu desde **0 °C**.\n- **D:** Errou a **vírgula** no custo.\n- **E:** É a **metade** do tempo.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0058",
+  "topico": "PEFIS-13",
+  "enunciado": "Três lâmpadas iguais, de resistência R, são ligadas a uma tensão U: todas em série ou todas em paralelo. A potência total em paralelo, em relação à em série, é",
+  "alternativas": {
+   "A": "6 vezes maior.",
+   "B": "igual.",
+   "C": "9 vezes menor.",
+   "D": "9 vezes maior.",
+   "E": "3 vezes maior."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** R/3 contra 3R.\n\n- **A:** **Não** corresponde.\n- **B:** A **resistência** muda.\n- **C:** **Inverteu**.\n- **E:** Comparou só **uma** troca.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0059",
+  "topico": "PEFIS-13",
+  "enunciado": "Um banco de baterias de 12 V e 100 A·h alimenta um rádio de 24 W e uma lanterna de 36 W. Descarregando no máximo 80%, ele dura",
+  "alternativas": {
+   "A": "40 h.",
+   "B": "20 h.",
+   "C": "8 h.",
+   "D": "1,3 h.",
+   "E": "16 h."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 960 Wh ÷ 60 W.\n\n- **A:** Contou só o **rádio**.\n- **B:** Usou **100%** da carga.\n- **C:** É a **metade**.\n- **D:** Dividiu 80 por **60**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-13-0060",
+  "topico": "PEFIS-13",
+  "enunciado": "Um resistor de 10 Ω está em série com dois de 20 Ω em paralelo, ligados a 60 V. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A corrente total é de 3 A.\n\nII. A tensão em cada resistor de 20 Ω é de 30 V.\n\nIII. A potência total é de 60 W.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A potência é 60 × 3 = **180 W**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEFIS-01-0041",
+  "topico": "PEFIS-01",
+  "enunciado": "Um tanque de 3 m³ tem capacidade, em litros, de",
+  "alternativas": {
+   "A": "30.000 L.",
+   "B": "30 L.",
+   "C": "300 L.",
+   "D": "3 L.",
+   "E": "3.000 L."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 1 m³ = 1.000 L.\n\n- **A:** Usou **10.000** L por m³.\n- **B:** Usou **10** L por m³.\n- **C:** Usou **100** L por m³.\n- **D:** **Não** converteu.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0042",
+  "topico": "PEFIS-01",
+  "enunciado": "A unidade de massa no Sistema Internacional é o",
+  "alternativas": {
+   "A": "newton.",
+   "B": "quilograma.",
+   "C": "metro cúbico.",
+   "D": "litro.",
+   "E": "grama."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Símbolo kg.\n\n- **A:** É de **força**.\n- **C:** É de **volume**.\n- **D:** É de **volume**.\n- **E:** É **submúltiplo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0043",
+  "topico": "PEFIS-01",
+  "enunciado": "Uma tonelada corresponde, em quilogramas, a",
+  "alternativas": {
+   "A": "\\(10^3\\)",
+   "B": "\\(10^4\\)",
+   "C": "\\(10^{-3}\\)",
+   "D": "\\(10^2\\)",
+   "E": "\\(10^6\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 1.000 kg.\n\n- **B:** São **10.000** kg.\n- **C:** **Inverteu** a relação.\n- **D:** São **100** kg.\n- **E:** É em **gramas**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0044",
+  "topico": "PEFIS-01",
+  "enunciado": "O prefixo que multiplica a unidade por um milhão é o",
+  "alternativas": {
+   "A": "micro (µ).",
+   "B": "quilo (k).",
+   "C": "mega (M).",
+   "D": "centi (c).",
+   "E": "giga (G)."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(10^6\\).\n\n- **A:** É \\(10^{-6}\\).\n- **B:** É \\(10^3\\).\n- **D:** É \\(10^{-2}\\).\n- **E:** É \\(10^9\\).",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0045",
+  "topico": "PEFIS-01",
+  "enunciado": "Um hidrante de vazão 900 L/min fornece, em m³ por hora,",
+  "alternativas": {
+   "A": "540 m³/h.",
+   "B": "5,4 m³/h.",
+   "C": "15 m³/h.",
+   "D": "90 m³/h.",
+   "E": "54 m³/h."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 0,9 m³ × 60.\n\n- **A:** Errou a **vírgula**.\n- **B:** Errou a **vírgula**.\n- **C:** **Dividiu** por 60.\n- **D:** **Não** converteu o tempo.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0046",
+  "topico": "PEFIS-01",
+  "enunciado": "A aceleração de 36 km/h por segundo equivale, no SI, a",
+  "alternativas": {
+   "A": "0,6 m/s².",
+   "B": "10 m/s².",
+   "C": "36 m/s².",
+   "D": "1 m/s².",
+   "E": "129,6 m/s²."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 36 ÷ 3,6.\n\n- **A:** Dividiu por **60**.\n- **C:** **Não** converteu.\n- **D:** Errou por fator **10**.\n- **E:** **Multiplicou** por 3,6.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0047",
+  "topico": "PEFIS-01",
+  "enunciado": "O volume de uma gota é 0,05 mL. Em metros cúbicos, ele vale",
+  "alternativas": {
+   "A": "\\(5 \\times 10^{-8}\\)",
+   "B": "\\(5 \\times 10^{-5}\\)",
+   "C": "\\(5 \\times 10^{-11}\\)",
+   "D": "\\(5 \\times 10^{-2}\\)",
+   "E": "\\(5 \\times 10^{-6}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 1 mL = \\(10^{-6}\\) m³.\n\n- **B:** É em **litros**.\n- **C:** Dividiu **mais** do que devia.\n- **D:** **Não** converteu.\n- **E:** Trocou 0,05 por **5**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0048",
+  "topico": "PEFIS-01",
+  "enunciado": "A ordem de grandeza de \\(7 \\times 10^5\\) é",
+  "alternativas": {
+   "A": "\\(10^7\\)",
+   "B": "\\(10^4\\)",
+   "C": "\\(10^6\\)",
+   "D": "\\(10^{12}\\)",
+   "E": "\\(10^5\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 7 é maior que 3,16.\n\n- **A:** Passou **uma** potência.\n- **B:** **Reduziu** a potência.\n- **D:** **Somou** 7 e 5.\n- **E:** Só se o fator fosse menor que **3,16**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0049",
+  "topico": "PEFIS-01",
+  "enunciado": "A grandeza **densidade** é o quociente entre",
+  "alternativas": {
+   "A": "volume e massa.",
+   "B": "peso e área.",
+   "C": "energia e tempo de uso.",
+   "D": "força e tempo.",
+   "E": "massa e volume."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** kg/m³ no SI.\n\n- **A:** **Inverteu**.\n- **B:** É a **pressão**.\n- **C:** É a **potência**.\n- **D:** **Não** define densidade.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0050",
+  "topico": "PEFIS-01",
+  "enunciado": "Um pascal equivale a 1 N/m². Uma pressão de 3 N/cm² corresponde a",
+  "alternativas": {
+   "A": "\\(3 \\times 10^6\\) Pa.",
+   "B": "3 Pa.",
+   "C": "\\(3 \\times 10^2\\) Pa.",
+   "D": "\\(3 \\times 10^4\\) Pa.",
+   "E": "\\(3 \\times 10^{-4}\\) Pa."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 1 cm² = \\(10^{-4}\\) m².\n\n- **A:** Usou \\(10^{-6}\\).\n- **B:** **Não** converteu.\n- **C:** Usou \\(10^{-2}\\) para a **área**.\n- **E:** **Inverteu** a conversão.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0051",
+  "topico": "PEFIS-01",
+  "enunciado": "O resultado de \\((3 \\times 10^{-3})^2\\), em notação científica, é",
+  "alternativas": {
+   "A": "\\(9 \\times 10^{-6}\\)",
+   "B": "\\(9 \\times 10^{-3}\\)",
+   "C": "\\(9 \\times 10^{-9}\\)",
+   "D": "\\(9 \\times 10^{6}\\)",
+   "E": "\\(6 \\times 10^{-6}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Eleva-se o 3 e dobra-se o expoente.\n\n- **B:** **Manteve** o expoente.\n- **C:** Elevou o **expoente** ao quadrado.\n- **D:** Perdeu o **sinal**.\n- **E:** **Dobrou** o 3.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0052",
+  "topico": "PEFIS-01",
+  "enunciado": "Uma medida de tempo foi escrita como **12,40 s**. O zero final indica que",
+  "alternativas": {
+   "A": "o valor foi arredondado para dezenas.",
+   "B": "o instrumento mede centésimos de segundo.",
+   "C": "o zero é inútil e deve ser cortado.",
+   "D": "a medida tem só três algarismos significativos.",
+   "E": "o cronômetro está com defeito."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É algarismo significativo.\n\n- **A:** **Não** é o que indica.\n- **C:** Mostra a **precisão**.\n- **D:** São **quatro**.\n- **E:** **Não** indica defeito.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0053",
+  "topico": "PEFIS-01",
+  "enunciado": "Uma bomba d'água funciona 2 h 45 min por dia. Em segundos, isso equivale a",
+  "alternativas": {
+   "A": "8.820 s.",
+   "B": "14.700 s.",
+   "C": "9.900 s.",
+   "D": "165 s.",
+   "E": "7.200 s."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 165 min × 60.\n\n- **A:** Usou **2,45 h**.\n- **B:** Usou **245** minutos.\n- **D:** É o valor em **minutos**.\n- **E:** Contou só as **2 h**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0054",
+  "topico": "PEFIS-01",
+  "enunciado": "Relacione os prefixos às potências e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. nano\n\n2. micro\n\n3. giga\n\n( ) \\(10^{9}\\)\n\n( ) \\(10^{-9}\\)\n\n( ) \\(10^{-6}\\)",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O **mili** é \\(10^{-3}\\), e o **quilo**, \\(10^3\\).",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0055",
+  "topico": "PEFIS-01",
+  "enunciado": "A força elástica é \\(F = kx\\), e a energia da mola é \\(E = \\tfrac{kx^2}{2}\\). A unidade de \\(\\tfrac{E}{F}\\) no SI é",
+  "alternativas": {
+   "A": "metro.",
+   "B": "newton.",
+   "C": "newton por metro.",
+   "D": "segundo.",
+   "E": "joule."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac{kx^2/2}{kx} = \\tfrac{x}{2}\\).\n\n- **B:** É a unidade de **F**.\n- **C:** É a unidade de **k**.\n- **D:** **Não** há tempo.\n- **E:** É a unidade de **E**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0056",
+  "topico": "PEFIS-01",
+  "enunciado": "Um grão de areia tem 0,1 mm³. O número de grãos em um balde de 8 litros, sem espaços vazios, é de",
+  "alternativas": {
+   "A": "\\(8 \\times 10^{10}\\)",
+   "B": "\\(8 \\times 10^4\\)",
+   "C": "\\(8 \\times 10^6\\)",
+   "D": "\\(8 \\times 10^7\\)",
+   "E": "\\(8 \\times 10^5\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 8 L = \\(8 \\times 10^6\\) mm³.\n\n- **A:** Usou **m³** no lugar do litro.\n- **B:** Errou a conversão de **litros**.\n- **C:** Usou grão de **1** mm³.\n- **E:** **Multiplicou** por 0,1.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0057",
+  "topico": "PEFIS-01",
+  "enunciado": "Se \\(P = \\tfrac{F}{A}\\) e a área é medida em cm², o valor de P em N/cm², comparado ao valor em N/m², fica",
+  "alternativas": {
+   "A": "mil vezes menor.",
+   "B": "igual.",
+   "C": "dez mil vezes menor.",
+   "D": "cem vezes menor.",
+   "E": "dez mil vezes maior."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 1 m² = \\(10^4\\) cm².\n\n- **A:** É relação de **volume** em litros.\n- **B:** A unidade **muda** o número.\n- **D:** Usou a relação de **comprimento**.\n- **E:** **Inverteu**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0058",
+  "topico": "PEFIS-01",
+  "enunciado": "Um reservatório de 1.200 L tem vazamento de 5 gotas por segundo, cada uma com 0,05 mL. O tempo para esvaziar é de, aproximadamente,",
+  "alternativas": {
+   "A": "80 dias.",
+   "B": "56 dias.",
+   "C": "5,6 dias.",
+   "D": "560 dias.",
+   "E": "28 dias."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 0,25 mL/s: \\(4{,}8 \\times 10^6\\) s.\n\n- **A:** Dividiu por **60.000** s por dia.\n- **C:** Errou a **vírgula**.\n- **D:** Errou a **vírgula**.\n- **E:** É a **metade**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0059",
+  "topico": "PEFIS-01",
+  "enunciado": "A equação \\(v^2 = v_0^2 + 2ad\\) é dimensionalmente correta porque todos os termos têm unidade de",
+  "alternativas": {
+   "A": "m/s",
+   "B": "m/s²",
+   "C": "m²",
+   "D": "m²/s",
+   "E": "m²/s²"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Velocidade ao quadrado.\n\n- **A:** É de **velocidade**.\n- **B:** É de **aceleração**.\n- **C:** Falta o **tempo**.\n- **D:** **Não** corresponde.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-01-0060",
+  "topico": "PEFIS-01",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O litro equivale a 1 dm³.\n\nII. \\(4 \\times 10^{-3}\\) é maior que \\(3 \\times 10^{-2}\\).\n\nIII. O símbolo correto de quilograma é kg, com letras minúsculas.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(4 \\times 10^{-3} = 0{,}004\\) é **menor** que 0,03.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

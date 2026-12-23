@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEFIS-06-0041",
+  "topico": "PEFIS-06",
+  "enunciado": "Um carro de 1.000 kg a 10 m/s tem quantidade de movimento de",
+  "alternativas": {
+   "A": "1.010 kg·m/s.",
+   "B": "10.000 kg·m/s.",
+   "C": "50.000 kg·m/s.",
+   "D": "1.000 kg·m/s.",
+   "E": "100 kg·m/s."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(Q = mv\\).\n\n- **A:** **Somou**.\n- **C:** Usou a fórmula da **energia**.\n- **D:** Esqueceu a **velocidade**.\n- **E:** **Dividiu**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0042",
+  "topico": "PEFIS-06",
+  "enunciado": "O impulso de uma força depende",
+  "alternativas": {
+   "A": "da força e do tempo em que ela age.",
+   "B": "da temperatura.",
+   "C": "da altura do corpo.",
+   "D": "só da massa do corpo.",
+   "E": "da força e da distância percorrida pelo corpo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(I = F\\Delta t\\).\n\n- **B:** **Não** depende.\n- **C:** É da energia **potencial**.\n- **D:** **Não** é o que define.\n- **E:** É o **trabalho**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0043",
+  "topico": "PEFIS-06",
+  "enunciado": "Um corpo em **repouso** tem quantidade de movimento",
+  "alternativas": {
+   "A": "negativa.",
+   "B": "máxima.",
+   "C": "igual à sua massa.",
+   "D": "igual ao seu peso.",
+   "E": "nula."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(v = 0\\).\n\n- **A:** É **zero**.\n- **B:** É **zero**.\n- **C:** Depende da **velocidade**.\n- **D:** São grandezas **diferentes**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0044",
+  "topico": "PEFIS-06",
+  "enunciado": "O jogador de vôlei \"amortece\" a bola recuando os braços. Com isso, ele",
+  "alternativas": {
+   "A": "aumenta a massa da bola.",
+   "B": "aumenta o tempo de contato.",
+   "C": "aumenta a força sobre os braços.",
+   "D": "inverte a gravidade.",
+   "E": "elimina o impulso."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Força média menor.\n\n- **A:** A massa **não** muda.\n- **C:** **Diminui**.\n- **D:** **Não** inverte.\n- **E:** O impulso **continua**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0045",
+  "topico": "PEFIS-06",
+  "enunciado": "Um corpo de 5 kg, em repouso, recebe impulso de 60 N·s. Sua velocidade passa a ser",
+  "alternativas": {
+   "A": "6 m/s.",
+   "B": "0,083 m/s.",
+   "C": "300 m/s.",
+   "D": "12 m/s.",
+   "E": "55 m/s."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 60 ÷ 5.\n\n- **A:** Dividiu por **10**.\n- **B:** **Inverteu**.\n- **C:** **Multiplicou**.\n- **E:** **Subtraiu**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0046",
+  "topico": "PEFIS-06",
+  "enunciado": "Uma bola de 0,15 kg chega a 30 m/s e é rebatida a 40 m/s no sentido **oposto**. O contato dura 0,01 s. A força média é",
+  "alternativas": {
+   "A": "450 N.",
+   "B": "10,5 N.",
+   "C": "1.050 N.",
+   "D": "600 N.",
+   "E": "150 N."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 0,15 × 70 ÷ 0,01.\n\n- **A:** Usou só os **30** m/s.\n- **B:** É o **impulso**.\n- **D:** Usou só os **40** m/s.\n- **E:** Usou a **diferença** de 10 m/s.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0047",
+  "topico": "PEFIS-06",
+  "enunciado": "Um vagão de 30 t a 4 m/s engata em outro de 10 t que anda no **mesmo sentido** a 2 m/s. A velocidade final é",
+  "alternativas": {
+   "A": "3 m/s.",
+   "B": "2,5 m/s.",
+   "C": "6 m/s.",
+   "D": "4 m/s.",
+   "E": "3,5 m/s."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** (120 + 20) ÷ 40.\n\n- **A:** Fez a **média** simples.\n- **B:** Considerou sentidos **opostos**.\n- **C:** **Somou** as velocidades.\n- **D:** Usou só o vagão **maior**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0048",
+  "topico": "PEFIS-06",
+  "enunciado": "Uma arma de 4 kg dispara um projétil de 10 g a 600 m/s. O recuo da arma tem velocidade de",
+  "alternativas": {
+   "A": "1,5 m/s.",
+   "B": "0,15 m/s.",
+   "C": "24 m/s.",
+   "D": "15 m/s.",
+   "E": "150 m/s."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 6 ÷ 4.\n\n- **B:** Errou a **vírgula**.\n- **C:** **Multiplicou**.\n- **D:** Errou a **vírgula**.\n- **E:** Errou a conversão de **gramas**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0049",
+  "topico": "PEFIS-06",
+  "enunciado": "A força média em uma queda cresce quando a pessoa cai em piso duro, e não em gramado, porque",
+  "alternativas": {
+   "A": "a quantidade de movimento é nula antes do impacto.",
+   "B": "o gramado tem gravidade menor.",
+   "C": "o tempo de parada é menor.",
+   "D": "a velocidade na chegada é maior.",
+   "E": "o peso dela aumenta no piso duro."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mesmo impulso.\n\n- **A:** É **máxima**.\n- **B:** É a **mesma**.\n- **D:** É a **mesma**.\n- **E:** O peso **não** muda.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0050",
+  "topico": "PEFIS-06",
+  "enunciado": "Um caminhão de 6.000 kg a 5 m/s e um carro de 1.000 kg têm a **mesma** quantidade de movimento. A velocidade do carro é",
+  "alternativas": {
+   "A": "30 m/s.",
+   "B": "5 m/s.",
+   "C": "0,83 m/s.",
+   "D": "6 m/s.",
+   "E": "12,2 m/s."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 30.000 ÷ 1.000.\n\n- **B:** Igualou as **velocidades**.\n- **C:** **Inverteu**.\n- **D:** Dividiu as **massas**.\n- **E:** Igualou as **energias**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0051",
+  "topico": "PEFIS-06",
+  "enunciado": "Uma força de 8 N atua em um corpo de 2 kg por 3 s, no sentido do movimento. Se a velocidade inicial era 5 m/s, a final é",
+  "alternativas": {
+   "A": "12 m/s.",
+   "B": "24 m/s.",
+   "C": "29 m/s.",
+   "D": "7 m/s.",
+   "E": "17 m/s."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 5 + 24 ÷ 2.\n\n- **A:** **Esqueceu** a inicial.\n- **B:** É o **impulso**.\n- **C:** **Não** dividiu pela massa.\n- **D:** **Subtraiu**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0052",
+  "topico": "PEFIS-06",
+  "enunciado": "Em um sistema isolado, uma bomba parada explode em vários pedaços. Logo após, a soma vetorial das quantidades de movimento é",
+  "alternativas": {
+   "A": "negativa.",
+   "B": "zero.",
+   "C": "igual à do maior pedaço.",
+   "D": "igual à energia da explosão.",
+   "E": "maior que antes."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Igual à de antes.\n\n- **A:** É **nula**.\n- **C:** É a soma de **todos**.\n- **D:** São grandezas **diferentes**.\n- **E:** **Conserva-se**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0053",
+  "topico": "PEFIS-06",
+  "enunciado": "Um jato de 12 kg/s atinge uma placa a 15 m/s e **volta** com a mesma rapidez. A força sobre a placa é",
+  "alternativas": {
+   "A": "1.350 N.",
+   "B": "180 N.",
+   "C": "0 N.",
+   "D": "360 N.",
+   "E": "27 N."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 12 × 30.\n\n- **A:** Usou a **energia**.\n- **B:** Seria se a água só **parasse**.\n- **C:** Há variação de **sentido**.\n- **E:** **Somou**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0054",
+  "topico": "PEFIS-06",
+  "enunciado": "Relacione os choques às características e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Perfeitamente elástico\n\n2. Parcialmente elástico\n\n3. Perfeitamente inelástico\n\n( ) Os corpos seguem juntos.\n\n( ) Coeficiente de restituição igual a 1.\n\n( ) Coeficiente de restituição entre 0 e 1.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A quantidade de movimento se conserva nos **três**, em sistema isolado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0055",
+  "topico": "PEFIS-06",
+  "enunciado": "Uma bola solta de 1,25 m volta até 0,80 m. Com \\(g = 10\\) m/s², o coeficiente de restituição é",
+  "alternativas": {
+   "A": "1",
+   "B": "0,8",
+   "C": "0,64",
+   "D": "1,25",
+   "E": "0,45"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 4 m/s ÷ 5 m/s.\n\n- **A:** Houve **perda**.\n- **C:** É a razão das **alturas**.\n- **D:** **Inverteu**.\n- **E:** É a **diferença** das alturas.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0056",
+  "topico": "PEFIS-06",
+  "enunciado": "Um projétil de 10 g atinge e fica preso em um bloco de 0,99 kg suspenso, que sobe 0,20 m. Com \\(g = 10\\) m/s², a velocidade do projétil era",
+  "alternativas": {
+   "A": "200 m/s.",
+   "B": "14 m/s.",
+   "C": "2 m/s.",
+   "D": "20 m/s.",
+   "E": "400 m/s."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Conjunto a 2 m/s; × 100.\n\n- **B:** **Conservou** a energia no choque.\n- **C:** É a do **conjunto**.\n- **D:** Errou a **razão** das massas.\n- **E:** **Esqueceu** a raiz.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0057",
+  "topico": "PEFIS-06",
+  "enunciado": "Um patinador de 70 kg, parado, arremessa uma bola de 5 kg a 14 m/s na horizontal. A velocidade dele e a energia cinética **total** do sistema são",
+  "alternativas": {
+   "A": "1 m/s e 0 J.",
+   "B": "1 m/s e 490 J.",
+   "C": "14 m/s e 525 J.",
+   "D": "0,5 m/s e 499 J.",
+   "E": "1 m/s e 525 J."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 35 J + 490 J.\n\n- **A:** A energia **não** é nula.\n- **B:** Esqueceu a energia **dele**.\n- **C:** **Repetiu** a velocidade da bola.\n- **D:** Errou a **velocidade**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0058",
+  "topico": "PEFIS-06",
+  "enunciado": "Dois carros de massas iguais batem em um cruzamento, um a 12 m/s para o norte e outro a 16 m/s para o leste, e seguem juntos. A velocidade após a batida é",
+  "alternativas": {
+   "A": "14 m/s.",
+   "B": "28 m/s.",
+   "C": "10 m/s.",
+   "D": "4 m/s.",
+   "E": "20 m/s."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\sqrt{12^2+16^2} ÷ 2\\).\n\n- **A:** Fez a **média** simples.\n- **B:** **Somou**.\n- **D:** **Subtraiu**.\n- **E:** **Não** dividiu pela massa total.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0059",
+  "topico": "PEFIS-06",
+  "enunciado": "Uma força de 100 N age em um corpo de 25 kg no primeiro segundo e de −50 N nos dois segundos seguintes. Se partiu do repouso, sua velocidade ao fim é",
+  "alternativas": {
+   "A": "4 m/s.",
+   "B": "2 m/s.",
+   "C": "−4 m/s.",
+   "D": "nula.",
+   "E": "8 m/s."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Impulsos de +100 e −100 N·s.\n\n- **A:** Contou só o **primeiro** impulso.\n- **B:** Usou **1 s** na segunda força.\n- **C:** Contou só o **segundo** impulso.\n- **E:** **Somou** os impulsos.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-06-0060",
+  "topico": "PEFIS-06",
+  "enunciado": "Um corpo de 2 kg tem energia cinética de 64 J. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Sua velocidade é de 8 m/s.\n\nII. Sua quantidade de movimento é de 16 kg·m/s.\n\nIII. Para pará-lo em 2 s, é necessária força média de 32 N.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A força é 16 ÷ 2 = **8 N**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEFIS-14-0041",
+  "topico": "PEFIS-14",
+  "enunciado": "Os polos de um ímã são chamados de",
+  "alternativas": {
+   "A": "leste e oeste.",
+   "B": "quente e frio.",
+   "C": "norte e sul.",
+   "D": "positivo e negativo.",
+   "E": "ativo e passivo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sempre em par.\n\n- **A:** **Não** são.\n- **B:** **Não** são.\n- **D:** São da **eletricidade**.\n- **E:** **Não** são.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0042",
+  "topico": "PEFIS-14",
+  "enunciado": "Um ímã **não** atrai",
+  "alternativas": {
+   "A": "um pedaço de madeira.",
+   "B": "uma peça de níquel.",
+   "C": "um clipe de aço.",
+   "D": "uma barra de cobalto.",
+   "E": "um prego de ferro."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Material não magnético.\n\n- **B:** É **atraída**.\n- **C:** É **atraído**.\n- **D:** É **atraída**.\n- **E:** É **atraído**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0043",
+  "topico": "PEFIS-14",
+  "enunciado": "O aparelho que usa um campo magnético para indicar direções é",
+  "alternativas": {
+   "A": "o termômetro.",
+   "B": "o cronômetro.",
+   "C": "o barômetro.",
+   "D": "a balança.",
+   "E": "a bússola."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Agulha imantada.\n\n- **A:** Mede **temperatura**.\n- **B:** Mede **tempo**.\n- **C:** Mede **pressão**.\n- **D:** Mede **massa**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0044",
+  "topico": "PEFIS-14",
+  "enunciado": "O aparelho que muda o valor da tensão alternada é o",
+  "alternativas": {
+   "A": "interruptor.",
+   "B": "transformador.",
+   "C": "disjuntor.",
+   "D": "capacitor.",
+   "E": "resistor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Dois enrolamentos.\n\n- **A:** Liga e **desliga**.\n- **C:** **Protege** o circuito.\n- **D:** Guarda **carga**.\n- **E:** Produz **calor**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0045",
+  "topico": "PEFIS-14",
+  "enunciado": "Um fio de 0,5 m, com 8 A, forma 30° com um campo de 0,3 T. A força magnética é",
+  "alternativas": {
+   "A": "2,4 N.",
+   "B": "1,04 N.",
+   "C": "1,2 N.",
+   "D": "0,06 N.",
+   "E": "0,6 N."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 0,3 × 8 × 0,5 × 0,5.\n\n- **A:** **Esqueceu** o comprimento.\n- **B:** Usou o **cosseno**.\n- **C:** Seria **perpendicular**.\n- **D:** Errou a **vírgula**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0046",
+  "topico": "PEFIS-14",
+  "enunciado": "Para deixar um **eletroímã** mais forte, pode-se",
+  "alternativas": {
+   "A": "desligar a pilha.",
+   "B": "aumentar a corrente e o número de voltas do fio.",
+   "C": "diminuir a corrente.",
+   "D": "trocar o núcleo de ferro por madeira, com o mesmo número de voltas.",
+   "E": "desenrolar o fio."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** E usar núcleo de ferro.\n\n- **A:** O campo **some**.\n- **C:** **Enfraquece**.\n- **D:** **Enfraquece**.\n- **E:** **Enfraquece**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0047",
+  "topico": "PEFIS-14",
+  "enunciado": "O campo a 5 cm de um fio longo é \\(6 \\times 10^{-5}\\) T. A 15 cm, será de",
+  "alternativas": {
+   "A": "\\(3 \\times 10^{-5}\\) T.",
+   "B": "\\(6{,}7 \\times 10^{-6}\\) T.",
+   "C": "\\(2 \\times 10^{-5}\\) T.",
+   "D": "\\(6 \\times 10^{-5}\\) T.",
+   "E": "\\(1{,}8 \\times 10^{-4}\\) T."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Inverso da distância.\n\n- **A:** Dividiu por **2**.\n- **B:** Usou o **quadrado**.\n- **D:** **Depende** da distância.\n- **E:** **Multiplicou**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0048",
+  "topico": "PEFIS-14",
+  "enunciado": "A força magnética sobre uma carga em movimento é sempre perpendicular à velocidade. Por isso, ela",
+  "alternativas": {
+   "A": "não realiza trabalho.",
+   "B": "faz a carga desaparecer.",
+   "C": "freia a carga até parar.",
+   "D": "atua mesmo com a carga parada.",
+   "E": "aumenta a energia cinética."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Só muda a direção.\n\n- **B:** **Não** faz.\n- **C:** **Não** freia.\n- **D:** Exige **movimento**.\n- **E:** **Não** altera.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0049",
+  "topico": "PEFIS-14",
+  "enunciado": "Um carregador reduz 220 V para 5 V e fornece 2 A, em um transformador ideal. A corrente no primário é de cerca de",
+  "alternativas": {
+   "A": "0,045 A.",
+   "B": "0,45 A.",
+   "C": "44 A.",
+   "D": "88 A.",
+   "E": "2 A."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 10 W ÷ 220 V.\n\n- **B:** Errou a **vírgula**.\n- **C:** É a **razão** das tensões.\n- **D:** **Inverteu** a razão.\n- **E:** A corrente **muda**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0050",
+  "topico": "PEFIS-14",
+  "enunciado": "Os cartões com tarja magnética são lidos porque a tarja em movimento",
+  "alternativas": {
+   "A": "aquece o leitor.",
+   "B": "atrai elétrons do ar.",
+   "C": "induz corrente na bobina do leitor.",
+   "D": "emite luz visível.",
+   "E": "pesa mais que o cartão comum, sem a tarja."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Indução eletromagnética.\n\n- **A:** **Não** é o princípio.\n- **B:** **Não** é o princípio.\n- **D:** **Não** emite.\n- **E:** **Não** é o princípio.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0051",
+  "topico": "PEFIS-14",
+  "enunciado": "O **polo sul geográfico** da Terra fica próximo do polo",
+  "alternativas": {
+   "A": "leste.",
+   "B": "norte magnético.",
+   "C": "sul magnético.",
+   "D": "equatorial.",
+   "E": "positivo de uma pilha gigante."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Por isso, a bússola se orienta.\n\n- **A:** **Não** é polo.\n- **C:** Fica perto do **norte** geográfico.\n- **D:** **Não** é polo.\n- **E:** **Não** é.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0052",
+  "topico": "PEFIS-14",
+  "enunciado": "Uma espira de 0,03 m² está perpendicular a um campo de 0,4 T. O fluxo magnético é",
+  "alternativas": {
+   "A": "0,43 Wb.",
+   "B": "0 Wb.",
+   "C": "0,12 Wb.",
+   "D": "13,3 Wb.",
+   "E": "0,012 Wb."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(BA\\).\n\n- **A:** **Somou**.\n- **B:** Seria com a espira **paralela** ao campo.\n- **C:** Errou a **vírgula**.\n- **D:** **Dividiu**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0053",
+  "topico": "PEFIS-14",
+  "enunciado": "O fogão por **indução** aquece a panela de ferro porque",
+  "alternativas": {
+   "A": "o ferro produz calor sozinho.",
+   "B": "a panela atrai raios solares guardados no vidro do fogão.",
+   "C": "o vidro fica incandescente.",
+   "D": "o campo variável cria correntes no fundo dela.",
+   "E": "a chama passa pelo vidro."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Correntes parasitas.\n\n- **A:** Precisa do **campo** variável.\n- **B:** **Não** é.\n- **C:** O aquecimento é na **panela**.\n- **E:** **Não** há chama.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0054",
+  "topico": "PEFIS-14",
+  "enunciado": "Relacione os cientistas às contribuições e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Oersted\n\n2. Faraday\n\n3. Lenz\n\n( ) Sentido da corrente induzida.\n\n( ) Corrente elétrica desvia a agulha da bússola.\n\n( ) Variação do fluxo gera força eletromotriz.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "3 – 2 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "1 – 3 – 2."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A lei de Lenz expressa a **conservação** da energia.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0055",
+  "topico": "PEFIS-14",
+  "enunciado": "Um próton com velocidade \\(4 \\times 10^5\\) m/s entra perpendicularmente em um campo de 0,02 T. Com \\(m = 1{,}6 \\times 10^{-27}\\) kg e \\(q = 1{,}6 \\times 10^{-19}\\) C, o raio é",
+  "alternativas": {
+   "A": "0,02 m.",
+   "B": "0,4 m.",
+   "C": "5 m.",
+   "D": "0,2 m.",
+   "E": "2 m."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(mv/(qB)\\).\n\n- **A:** Errou a **vírgula**.\n- **B:** É o **diâmetro**.\n- **C:** **Inverteu**.\n- **E:** Errou a **vírgula**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0056",
+  "topico": "PEFIS-14",
+  "enunciado": "Uma barra de 0,5 m move-se a 6 m/s, perpendicular a um campo de 0,4 T, sobre trilhos ligados a resistor de 3 Ω. A corrente induzida é",
+  "alternativas": {
+   "A": "0,4 A.",
+   "B": "4 A.",
+   "C": "1,2 A.",
+   "D": "0,8 A.",
+   "E": "3,6 A."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 1,2 V ÷ 3 Ω.\n\n- **B:** Errou a **vírgula**.\n- **C:** É a **tensão**, em V.\n- **D:** **Esqueceu** o comprimento.\n- **E:** **Multiplicou** pela resistência.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0057",
+  "topico": "PEFIS-14",
+  "enunciado": "Dois fios longos e paralelos, a 20 cm, têm 5 A e 15 A, no **mesmo** sentido. O campo se anula, entre eles, a que distância do fio de 5 A?",
+  "alternativas": {
+   "A": "15 cm.",
+   "B": "6,7 cm.",
+   "C": "5 cm.",
+   "D": "4 cm.",
+   "E": "10 cm."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 5/x = 15/(20 − x).\n\n- **A:** É do fio de **15 A**.\n- **B:** **Não** corresponde.\n- **D:** **Não** corresponde.\n- **E:** Seria com correntes **iguais**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0058",
+  "topico": "PEFIS-14",
+  "enunciado": "Uma usina transmite 2 MW. Ao elevar a tensão de 20 kV para 200 kV, a perda por efeito Joule nos fios fica",
+  "alternativas": {
+   "A": "100 vezes maior.",
+   "B": "100 vezes menor.",
+   "C": "1.000 vezes menor.",
+   "D": "igual, pois a potência é a mesma.",
+   "E": "10 vezes menor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Corrente 10 vezes menor, ao quadrado.\n\n- **A:** A corrente **diminui**.\n- **C:** **Não** corresponde.\n- **D:** A **corrente** muda.\n- **E:** **Esqueceu** o quadrado.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0059",
+  "topico": "PEFIS-14",
+  "enunciado": "Um ímã com o polo **norte** voltado para uma espira se **afasta** dela. A face da espira voltada para o ímã se comporta como polo",
+  "alternativas": {
+   "A": "neutro, pois não há corrente.",
+   "B": "alternado, conforme o peso da espira.",
+   "C": "norte, para acelerar o ímã.",
+   "D": "norte, para repelir o ímã.",
+   "E": "sul, para atrair o ímã."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Opõe-se ao afastamento.\n\n- **A:** Há **variação** de fluxo.\n- **B:** **Não** depende do peso.\n- **C:** Contraria **Lenz**.\n- **D:** Seria na **aproximação**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-14-0060",
+  "topico": "PEFIS-14",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O motor elétrico funciona pela força magnética sobre fios com corrente.\n\nII. Uma espira parada em campo constante tem corrente induzida.\n\nIII. O alto-falante transforma sinal elétrico em som por meio de ímã e bobina.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É preciso **variar** o fluxo magnético.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

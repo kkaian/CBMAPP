@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEFIS-04-0041",
+  "topico": "PEFIS-04",
+  "enunciado": "Um disco completa 45 voltas em 1 minuto. Sua frequência, em hertz, é",
+  "alternativas": {
+   "A": "7,5",
+   "B": "1,33",
+   "C": "2.700",
+   "D": "45",
+   "E": "0,75"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 45 ÷ 60.\n\n- **A:** Errou a **vírgula**.\n- **B:** É o **período**.\n- **C:** **Multiplicou**.\n- **D:** É em **rpm**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0042",
+  "topico": "PEFIS-04",
+  "enunciado": "No lançamento oblíquo sem resistência do ar, a aceleração do corpo é",
+  "alternativas": {
+   "A": "para a frente, na subida.",
+   "B": "a da gravidade, sempre para baixo.",
+   "C": "dirigida para o ponto de lançamento.",
+   "D": "maior na descida que na subida.",
+   "E": "nula no ponto mais alto."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Constante em todo o voo.\n\n- **A:** É **vertical**.\n- **C:** É para **baixo**.\n- **D:** É **constante**.\n- **E:** Continua **igual**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0043",
+  "topico": "PEFIS-04",
+  "enunciado": "O tempo de uma volta completa, no movimento circular, é",
+  "alternativas": {
+   "A": "o período.",
+   "B": "o raio.",
+   "C": "a velocidade angular.",
+   "D": "a frequência.",
+   "E": "o alcance."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Unidade: segundo.\n\n- **B:** É uma **distância**.\n- **C:** É ângulo por **tempo**.\n- **D:** São as **voltas** por segundo.\n- **E:** É do **projétil**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0044",
+  "topico": "PEFIS-04",
+  "enunciado": "Uma volta completa corresponde, em radianos, a",
+  "alternativas": {
+   "A": "\\(\\tfrac{\\pi}{2}\\)",
+   "B": "\\(4\\pi\\)",
+   "C": "\\(\\pi\\)",
+   "D": "\\(2\\pi\\)",
+   "E": "360"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 360°.\n\n- **A:** É um **quarto** de volta.\n- **B:** São **duas** voltas.\n- **C:** É **meia** volta.\n- **E:** É em **graus**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0045",
+  "topico": "PEFIS-04",
+  "enunciado": "Uma pedra sai de um penhasco na horizontal a 15 m/s e cai 4 s depois. A distância horizontal percorrida é",
+  "alternativas": {
+   "A": "60 m.",
+   "B": "100 m.",
+   "C": "80 m.",
+   "D": "40 m.",
+   "E": "3,75 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 15 × 4.\n\n- **B:** Combinou as duas por **Pitágoras**.\n- **C:** É a **altura**, com g = 10 m/s².\n- **D:** É a velocidade **vertical**, em m/s.\n- **E:** **Dividiu**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0046",
+  "topico": "PEFIS-04",
+  "enunciado": "Uma bola lançada horizontalmente a 6 m/s chega ao solo com velocidade **vertical** de 8 m/s. A velocidade total no impacto é",
+  "alternativas": {
+   "A": "14 m/s.",
+   "B": "6 m/s.",
+   "C": "2 m/s.",
+   "D": "8 m/s.",
+   "E": "10 m/s."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Pitágoras.\n\n- **A:** **Somou**.\n- **B:** Só a **horizontal**.\n- **C:** **Subtraiu**.\n- **D:** Só a **vertical**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0047",
+  "topico": "PEFIS-04",
+  "enunciado": "Um projétil é lançado a 30 m/s, com ângulo de 30°. Com \\(g = 10\\) m/s², o tempo total de voo é",
+  "alternativas": {
+   "A": "6 s.",
+   "B": "3 s.",
+   "C": "1,5 s.",
+   "D": "4,5 s.",
+   "E": "5,2 s."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(2 \\cdot 15 / 10\\).\n\n- **A:** Usou a velocidade **total**.\n- **C:** É só a **subida**.\n- **D:** **Não** corresponde.\n- **E:** Usou o **cosseno**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0048",
+  "topico": "PEFIS-04",
+  "enunciado": "A hélice de um drone gira a 100 rad/s. Um ponto a 12 cm do eixo tem velocidade de",
+  "alternativas": {
+   "A": "1,2 m/s.",
+   "B": "1.200 m/s.",
+   "C": "120 m/s.",
+   "D": "12 m/s.",
+   "E": "8,3 m/s."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(v = \\omega r\\).\n\n- **A:** Errou a **vírgula**.\n- **B:** **Não** converteu cm em m.\n- **C:** Errou a **vírgula**.\n- **E:** **Dividiu**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0049",
+  "topico": "PEFIS-04",
+  "enunciado": "Um carro faz uma rotatória de raio 20 m a 36 km/h. A aceleração centrípeta é",
+  "alternativas": {
+   "A": "2.000 m/s².",
+   "B": "0,5 m/s².",
+   "C": "5 m/s².",
+   "D": "10 m/s².",
+   "E": "64,8 m/s²."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 100 ÷ 20.\n\n- **A:** **Multiplicou** pelo raio.\n- **B:** **Esqueceu** o quadrado.\n- **D:** Dividiu por **10**.\n- **E:** **Não** converteu a velocidade.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0050",
+  "topico": "PEFIS-04",
+  "enunciado": "A velocidade de um corpo em movimento circular uniforme é representada por um vetor",
+  "alternativas": {
+   "A": "que aponta para o centro.",
+   "B": "tangente à trajetória.",
+   "C": "que aponta para fora.",
+   "D": "nulo.",
+   "E": "vertical em todos os pontos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Muda de direção a cada ponto.\n\n- **A:** É a **aceleração**.\n- **C:** **Não** é.\n- **D:** O corpo se **move**.\n- **E:** **Varia**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0051",
+  "topico": "PEFIS-04",
+  "enunciado": "Um satélite dá 16 voltas na Terra por dia. Seu período é de",
+  "alternativas": {
+   "A": "2,5 h.",
+   "B": "0,67 h.",
+   "C": "384 h.",
+   "D": "16 h.",
+   "E": "1,5 h."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 24 ÷ 16.\n\n- **A:** **Não** corresponde.\n- **B:** **Inverteu**.\n- **C:** **Multiplicou**.\n- **D:** **Repetiu** o número.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0052",
+  "topico": "PEFIS-04",
+  "enunciado": "Um jato é lançado com componentes \\(v_x = 9\\) m/s e \\(v_y = 12\\) m/s. Com \\(g = 10\\) m/s², a altura **máxima** é",
+  "alternativas": {
+   "A": "7,2 m.",
+   "B": "14,4 m.",
+   "C": "11,25 m.",
+   "D": "4,05 m.",
+   "E": "1,2 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 144 ÷ 20.\n\n- **B:** **Esqueceu** o 2.\n- **C:** Usou a velocidade **total**.\n- **D:** Usou a **horizontal**.\n- **E:** É o **tempo** de subida, em s.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0053",
+  "topico": "PEFIS-04",
+  "enunciado": "Em uma bicicleta, a coroa (maior) e a catraca (menor) são ligadas pela corrente. Os pontos das bordas das duas têm em comum",
+  "alternativas": {
+   "A": "a aceleração centrípeta.",
+   "B": "a velocidade angular.",
+   "C": "o período.",
+   "D": "a velocidade linear.",
+   "E": "a frequência."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A corrente não desliza.\n\n- **A:** Depende do **raio**.\n- **B:** A menor gira **mais** rápido.\n- **C:** O da menor é **menor**.\n- **E:** A da menor é **maior**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0054",
+  "topico": "PEFIS-04",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A frequência é o inverso do período.\n\n( ) No MCU, a aceleração é nula, pois a rapidez não muda.\n\n( ) Rodas no mesmo eixo têm a mesma velocidade angular.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – F – V.",
+   "D": "V – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Há aceleração **centrípeta**, que muda a direção da velocidade.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0055",
+  "topico": "PEFIS-04",
+  "enunciado": "Um jato sai do solo a 25 m/s, com \\(\\operatorname{sen}\\theta = 0{,}6\\) e \\(\\cos\\theta = 0{,}8\\). Com \\(g = 10\\) m/s², ele atinge a altura de 10 m, **subindo**, no instante",
+  "alternativas": {
+   "A": "1 s.",
+   "B": "3 s.",
+   "C": "1,5 s.",
+   "D": "2 s.",
+   "E": "0,67 s."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(15t - 5t^2 = 10\\).\n\n- **B:** É a volta ao **solo**.\n- **C:** É o ponto mais **alto**.\n- **D:** É na **descida**.\n- **E:** Ignorou a **gravidade**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0056",
+  "topico": "PEFIS-04",
+  "enunciado": "Um jato sai a 20 m/s, a 53° (\\(\\operatorname{sen} = 0{,}8\\); \\(\\cos = 0{,}6\\)), de um ponto no solo a 24 m de um prédio. Com \\(g = 10\\) m/s², atinge a parede a uma altura de",
+  "alternativas": {
+   "A": "24 m.",
+   "B": "12 m.",
+   "C": "12,8 m.",
+   "D": "20 m.",
+   "E": "32 m."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** t = 2 s: 32 − 20.\n\n- **A:** **Repetiu** a distância.\n- **C:** É a altura **máxima**.\n- **D:** É só a **queda**.\n- **E:** Ignorou a **gravidade**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0057",
+  "topico": "PEFIS-04",
+  "enunciado": "Um ventilador passa de 0 a 10 voltas por segundo em 4 s, com aceleração constante. Nesse intervalo, o número de voltas foi de",
+  "alternativas": {
+   "A": "2,5",
+   "B": "40",
+   "C": "10",
+   "D": "20",
+   "E": "80"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Média de 5 voltas/s × 4 s.\n\n- **A:** **Dividiu**.\n- **B:** Usou a rapidez **final**.\n- **C:** **Repetiu** a rapidez.\n- **E:** **Dobrou** em vez de tirar a média.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0058",
+  "topico": "PEFIS-04",
+  "enunciado": "Em um globo da morte de raio 3,6 m, a **menor** velocidade da moto no ponto mais alto, com \\(g = 10\\) m/s², é",
+  "alternativas": {
+   "A": "12 m/s.",
+   "B": "1,9 m/s.",
+   "C": "3,6 m/s.",
+   "D": "36 m/s.",
+   "E": "6 m/s."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(v^2 = rg\\).\n\n- **A:** É o **dobro**.\n- **B:** **Esqueceu** a gravidade.\n- **C:** **Repetiu** o raio.\n- **D:** **Esqueceu** a raiz.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0059",
+  "topico": "PEFIS-04",
+  "enunciado": "Um projétil é lançado do solo e, 1 s depois, tem \\(v_x = 24\\) m/s e \\(v_y = 8\\) m/s, subindo. Com \\(g = 10\\) m/s², a velocidade de lançamento foi de",
+  "alternativas": {
+   "A": "32 m/s.",
+   "B": "24 m/s.",
+   "C": "30 m/s.",
+   "D": "25,3 m/s.",
+   "E": "42 m/s."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(v_{0y} = 18\\): \\(\\sqrt{576 + 324}\\).\n\n- **A:** **Somou** 24 e 8.\n- **B:** Só a **horizontal**.\n- **D:** É a velocidade **após** 1 s.\n- **E:** **Somou** 24 e 18.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEFIS-04-0060",
+  "topico": "PEFIS-04",
+  "enunciado": "Uma polia A, de raio 20 cm, gira a 120 rpm e está ligada por correia à polia B, de raio 5 cm. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A polia B gira a 480 rpm.\n\nII. As bordas têm a mesma velocidade linear.\n\nIII. A aceleração centrípeta na borda é igual nas duas.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A aceleração \\(\\tfrac{v^2}{r}\\) é **maior** na polia menor.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
