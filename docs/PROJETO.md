@@ -298,7 +298,7 @@ Matéria → tópico → abas:
 - Botões: "reportar erro na questão" (vai para uma lista de revisão), "favoritar", "anotar".
 
 ### 4.4 Diagnóstico por tópico (o coração do app)
-Para cada tópico, calculado sobre as **últimas 30 respostas** (as recentes pesam mais):
+Para cada tópico, calculado sobre as **últimas 30 respostas** (20 no CBMPE, `janela` em `concurso.ts`) (as recentes pesam mais):
 
 - **% de acerto** e **nota líquida Cebraspe** = (acertos − erros) ÷ itens respondidos.
 - **Status e recomendação:**
@@ -310,7 +310,7 @@ Para cada tópico, calculado sobre as **últimas 30 respostas** (as recentes pes
 | 70–85% | 🟡 Bom | Itens difíceis |
 | > 85% | 🟢 Dominado | Só manutenção: revisão espaçada e simulados |
 
-- Com menos de 10 respostas no tópico (20 no CBMPE, `minRespostas` em `concurso.ts`): status **⚪ Sem dados** (não dá para julgar ainda).
+- Com menos de 10 respostas no tópico (`minRespostas` em `concurso.ts`): status **⚪ Sem dados** (não dá para julgar ainda).
 - **Gráfico semanal** por tópico e por matéria (ex.: "FIS-12 saiu de 45% para 72% em 3 semanas").
 - **Mapa do edital:** os 138 tópicos como mosaico colorido pelo status. Ver o mapa ficando verde.
 

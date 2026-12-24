@@ -4,7 +4,7 @@ import { Cabecalho, Card, Carregando, Pill, Secao, StatusPill, pct } from '../co
 import { concurso } from '../lib/concurso'
 import { useIndice } from '../lib/conteudo'
 import {
-  ARMADILHA_ROTULO, MIN_RESPOSTAS, armadilhasMaisErradas, chutesPorMateria, diagnosticoPorTopico,
+  ARMADILHA_ROTULO, JANELA, MIN_RESPOSTAS, armadilhasMaisErradas, chutesPorMateria, diagnosticoPorTopico,
   excessoConfianca, serieSemanal,
 } from '../lib/stats'
 import { useRespostas } from '../lib/useDados'
@@ -68,7 +68,7 @@ export default function Desempenho() {
             <StatusPill status={diag[t.codigo].status} acerto={diag[t.codigo].acerto} />
           </Link>
         ))}
-        <div className="text-suave text-xs mt-2">Status aparece a partir de {MIN_RESPOSTAS} respostas no tópico, pelas 30 mais recentes.</div>
+        <div className="text-suave text-xs mt-2">Status aparece a partir de {MIN_RESPOSTAS} respostas no tópico, pelas {JANELA} mais recentes.</div>
       </Card>
 
       <Secao>Vale a pena chutar?</Secao>

@@ -15,7 +15,7 @@ export const STATUS_INFO: Record<Status, { rotulo: string; cor: string; emoji: s
 }
 
 export const MIN_RESPOSTAS = concurso.minRespostas
-const JANELA = 30
+export const JANELA = concurso.janela
 
 export interface Diagnostico {
   status: Status
@@ -32,7 +32,7 @@ export function statusPorAcerto(acerto: number | null, n: number): Status {
   return 'dominado'
 }
 
-// respostas devem vir em ordem cronológica; usa as 30 mais recentes, com peso maior para as últimas
+// respostas devem vir em ordem cronológica; usa as mais recentes (JANELA), com peso maior para as últimas
 export function diagnosticar(respostas: RegistroResposta[]): Diagnostico {
   const recentes = respostas.slice(-JANELA)
   const julgadas = recentes.filter((r) => r.correta !== null)
@@ -65,7 +65,7 @@ export function diagnosticoPorTopico(respostas: RegistroResposta[]): Record<stri
 }
 
 export function diagnosticoPorMateria(respostas: RegistroResposta[]): Record<string, Diagnostico> {
-  // para a matéria usa uma janela maior (as 30 mais recentes de cada tópico, juntas)
+  // para a matéria usa uma janela maior (as mais recentes de cada tópico, juntas)
   const porMateria = agruparPor(respostas, (r) => r.materia)
   return Object.fromEntries(
     Object.entries(porMateria).map(([m, rs]) => {

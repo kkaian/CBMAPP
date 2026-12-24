@@ -26,6 +26,7 @@ export interface Concurso {
   cobraMetas: boolean // meta não cumprida tira XP
   inicioMetas: { dia: string; semana: string; trilha: string; mes: string } // nada antes destas datas é cobrado
   minRespostas: number // respostas no tópico para o status aparecer
+  janela: number // quantas respostas, das mais recentes do tópico, entram na porcentagem de acerto
   metaPadrao: number // meta diária de quem nunca mudou
   chaveMeta: string // cada concurso guarda a sua meta
   redacao: { materia: string; max: number; minimo: number; linhasMin: number; linhasMax: number; porCriterio: boolean; metas: number[] }
@@ -45,7 +46,7 @@ export const CONCURSOS: Record<ConcursoId, Concurso> = {
     // A cobrança começou em 29/10/2026: dias a partir dali, a semana em andamento (26/10 a 1/11) e os meses a partir
     // de novembro. A trilha passou de mensal a semanal em 4/11/2026 e é cobrada a partir da semana de 2/11.
     inicioMetas: { dia: '2026-10-29', semana: '2026-10-26', trilha: '2026-11-02', mes: '2026-11' },
-    minRespostas: 10, metaPadrao: 40, chaveMeta: 'metaDiaria',
+    minRespostas: 10, janela: 30, metaPadrao: 40, chaveMeta: 'metaDiaria',
     redacao: { materia: 'RED', max: 30, minimo: 15, linhasMin: 0, linhasMax: 30, porCriterio: false, metas: [15, 18, 20, 22, 25, 28] },
   },
   cbmpe: {
@@ -57,7 +58,7 @@ export const CONCURSOS: Record<ConcursoId, Concurso> = {
     resumoProva: '60 questões (30 + 10 + 20) · 4h, já descontada 1h para a redação', cobraMetas: true,
     // Ligada em 23/12/2026, com o banco completo: vale do dia seguinte, da primeira semana inteira e do primeiro mês inteiro.
     inicioMetas: { dia: '2026-12-24', semana: '2026-12-28', trilha: '2026-12-28', mes: '2027-01' },
-    minRespostas: 20, metaPadrao: 20, chaveMeta: 'metaDiaria.cbmpe',
+    minRespostas: 10, janela: 20, metaPadrao: 20, chaveMeta: 'metaDiaria.cbmpe',
     redacao: { materia: 'PERED', max: 40, minimo: 12, linhasMin: 15, linhasMax: 20, porCriterio: true, metas: [12, 20, 25, 30, 34, 38] },
   },
 }
