@@ -19,6 +19,7 @@ export default function Questoes() {
       <h2 className="text-[22px] font-bold">Questões</h2>
       <div className="text-suave text-sm mb-3">{total.toLocaleString('pt-BR')} itens no banco</div>
 
+      <Opcao icone="📈" titulo="Desempenho" sub="seus acertos por matéria e tópico, evolução e pontos fracos" onClick={() => nav('/desempenho')} />
       {total === 0 && <Card className="text-sm text-suave">{TEXTO_SEM_BANCO}</Card>}
       {total > 0 && <>
       <Opcao icone="⚡" titulo="Relâmpago" sub="5 itens rápidos, puxando dos seus pontos fracos" onClick={() => nav('/quiz?modo=relampago&n=5')} />
@@ -27,7 +28,6 @@ export default function Questoes() {
       <Opcao icone="🤔" titulo="Caderno de dúvidas" sub="acertos na dúvida, para voltar quando quiser" onClick={() => nav('/duvidas')} />
       <Opcao icone="📝" titulo="Simulados" sub={concurso.multipla ? 'completo (60 questões · 4h), mini e pontos fracos' : 'completo (120 itens · 4h30), mini, pontos fracos e os simulados 01–05'} onClick={() => nav('/simulados')} />
       </>}
-      <Opcao icone="📈" titulo="Desempenho" sub="seus acertos por matéria e tópico, evolução e pontos fracos" onClick={() => nav('/desempenho')} />
       <Opcao icone="✍️" titulo="Redação" sub={concurso.redacao.porCriterio ? 'estudo, temas e correção pelos critérios da AOCP' : 'estudo, temas e calculadora da nota'} onClick={() => nav('/redacao')} />
 
       <Secao>Por matéria</Secao>
