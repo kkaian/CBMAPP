@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PERED-05-0001",
+  "topico": "PERED-05",
+  "enunciado": "Na redação, **repertório** é",
+  "alternativas": {
+   "A": "a lista de erros gramaticais do texto cometidos pelo candidato.",
+   "B": "o título escolhido pelo candidato.",
+   "C": "o conhecimento usado para sustentar o argumento.",
+   "D": "o conjunto de conectivos do texto.",
+   "E": "a letra usada na folha definitiva."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Leis, fatos, autores e dados conhecidos.\n\n- **A:** Isso é a **correção**.\n- **B:** O título apenas **nomeia** o texto.\n- **D:** Conectivos cuidam da **coesão**.\n- **E:** **Não** tem relação com o conteúdo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0002",
+  "topico": "PERED-05",
+  "enunciado": "O autor de *O Povo Brasileiro*, obra sobre a formação e a desigualdade do país, é",
+  "alternativas": {
+   "A": "Zygmunt Bauman.",
+   "B": "Darcy Ribeiro.",
+   "C": "Machado de Assis.",
+   "D": "Milton Santos.",
+   "E": "Ulrich Beck."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Antropólogo brasileiro; livro de 1995.\n\n- **A:** Escreveu *Modernidade **líquida***.\n- **C:** Escreveu romances e contos, como *Dom **Casmurro***.\n- **D:** Escreveu *O espaço do **cidadão***.\n- **E:** Escreveu *Sociedade de **risco***.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0003",
+  "topico": "PERED-05",
+  "enunciado": "A lei que trata da prevenção e do combate a incêndio em locais de reunião de público, criada após a tragédia da boate em Santa Maria, é conhecida como",
+  "alternativas": {
+   "A": "Lei Kiss.",
+   "B": "Lei Maria da Penha.",
+   "C": "Lei do Voluntariado.",
+   "D": "Lei das Águas.",
+   "E": "Lei Lucas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Lei nº 13.425/2017.\n\n- **B:** Trata da **violência doméstica**.\n- **C:** Trata do **serviço voluntário**.\n- **D:** Trata dos **recursos hídricos**.\n- **E:** Trata de **primeiros socorros** em escolas.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0004",
+  "topico": "PERED-05",
+  "enunciado": "Para o tema \"A saúde como direito de todos\", o repertório da Constituição Federal mais direto é o artigo que afirma que a saúde é",
+  "alternativas": {
+   "A": "dever apenas da família de cada doente.",
+   "B": "serviço exclusivo da rede particular.",
+   "C": "benefício só de quem tem carteira assinada.",
+   "D": "favor concedido pelos municípios.",
+   "E": "direito de todos e dever do Estado."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Art. 196.\n\n- **A:** O dever é do **Estado**.\n- **B:** **Contraria** a Constituição.\n- **C:** É para **todos**.\n- **D:** É **direito**, e não favor.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0005",
+  "topico": "PERED-05",
+  "enunciado": "O conceito de **sociedade de risco**, de Ulrich Beck, ajuda a argumentar que",
+  "alternativas": {
+   "A": "os riscos atingem todas as pessoas exatamente da mesma forma.",
+   "B": "o próprio desenvolvimento produz novos perigos, como os industriais e ambientais.",
+   "C": "as sociedades antigas não conheciam nenhum tipo de perigo.",
+   "D": "os desastres são castigos sem qualquer relação com a ação humana nem com o modo de vida das cidades.",
+   "E": "a tecnologia já eliminou os riscos da vida moderna."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É a ideia central do autor.\n\n- **A:** A distribuição é **desigual**.\n- **C:** O autor **não** afirma isso.\n- **D:** Ele aponta riscos **produzidos** pela sociedade.\n- **E:** Ela também **cria** riscos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0006",
+  "topico": "PERED-05",
+  "enunciado": "Assinale a alternativa em que o repertório está **ligado ao argumento**.",
+  "alternativas": {
+   "A": "Como dizia um filósofo, tudo muda. As encostas desabam no período chuvoso.",
+   "B": "Milton Santos, Bauman, Beck e Darcy Ribeiro falaram da sociedade.",
+   "C": "A desigualdade empurra famílias para as encostas, o que confirma a tese de Milton Santos de que o lugar de moradia define o acesso a direitos.",
+   "D": "A Constituição tem muitos artigos. As encostas são perigosas.",
+   "E": "As chuvas são fortes no verão. Milton Santos foi um grande geógrafo brasileiro, premiado no exterior e autor de muitos livros importantes."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O autor explica o argumento.\n\n- **A:** Citação **vaga** e sem ligação.\n- **B:** Só **lista** nomes.\n- **D:** A menção **não** explica nada.\n- **E:** A informação sobre o autor fica **solta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0007",
+  "topico": "PERED-05",
+  "enunciado": "Citar um autor por **paráfrase**, sem aspas, é uma escolha segura porque",
+  "alternativas": {
+   "A": "apresenta a ideia sem o risco de errar as palavras exatas.",
+   "B": "é a única forma aceita, pois as aspas são proibidas.",
+   "C": "dispensa dizer de quem é a ideia apresentada no texto.",
+   "D": "aumenta o número de linhas do texto.",
+   "E": "permite atribuir ao autor qualquer opinião do candidato sobre o tema."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Aspas exigem a frase literal.\n\n- **B:** Aspas são **permitidas**, com frase conferida.\n- **C:** O autor **deve** ser citado.\n- **D:** O **tamanho** não é o objetivo.\n- **E:** A ideia precisa ser **mesmo** do autor.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0008",
+  "topico": "PERED-05",
+  "enunciado": "Um candidato lembra que \"muita gente\" vive sem esgoto, mas não sabe o número. Ele deve escrever",
+  "alternativas": {
+   "A": "que todos os brasileiros vivem sem coleta de esgoto.",
+   "B": "que o esgoto não é um problema no Brasil, para não errar.",
+   "C": "que ele não sabe dizer quantas pessoas vivem sem esgoto.",
+   "D": "que 73,4% dos brasileiros vivem sem esgoto, segundo o IBGE.",
+   "E": "que milhões de brasileiros ainda vivem sem coleta de esgoto."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Informação verdadeira, sem número arriscado.\n\n- **A:** A generalização é **falsa**.\n- **B:** **Contraria** o argumento.\n- **C:** **Enfraquece** o texto.\n- **D:** **Inventa** dado e fonte.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0009",
+  "topico": "PERED-05",
+  "enunciado": "*Modernidade líquida*, de Zygmunt Bauman, é repertório mais adequado ao tema",
+  "alternativas": {
+   "A": "\"Obstáculos para o combate a incêndios florestais\".",
+   "B": "\"Desafios para a gestão das águas nas secas\".",
+   "C": "\"O papel das barragens na geração de energia elétrica\".",
+   "D": "\"A importância da vistoria em casas de espetáculo\".",
+   "E": "\"Os efeitos das redes sociais nas relações humanas\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O autor trata de vínculos frágeis e passageiros.\n\n- **A:** **Não** se liga ao conceito.\n- **B:** Aqui cabe a **Lei das Águas**.\n- **C:** **Não** se liga ao conceito.\n- **D:** Aqui cabe a **Lei Kiss**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0010",
+  "topico": "PERED-05",
+  "enunciado": "O **Marco de Sendai** é útil em temas de desastres porque é um acordo da ONU que",
+  "alternativas": {
+   "A": "define as regras da Previdência Social.",
+   "B": "trata somente da reconstrução de cidades depois de guerras.",
+   "C": "dá prioridade à prevenção e à redução do risco.",
+   "D": "cria um exército internacional de bombeiros.",
+   "E": "obriga os países a receberem turistas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Vale de 2015 a 2030.\n\n- **A:** **Não** trata desse assunto.\n- **B:** Trata do **risco de desastres**.\n- **D:** **Não** cria tropa.\n- **E:** **Não** trata de turismo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0011",
+  "topico": "PERED-05",
+  "enunciado": "Em um texto de 20 linhas, usar três autores e quatro leis tende a",
+  "alternativas": {
+   "A": "garantir a nota máxima no primeiro critério, pela quantidade.",
+   "B": "transformar o texto em lista, sem espaço para explicar.",
+   "C": "zerar a redação por excesso de cultura geral.",
+   "D": "ser obrigatório, segundo o edital do concurso.",
+   "E": "melhorar a coesão, por aproximar assuntos diferentes."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Um repertório por parágrafo basta.\n\n- **A:** Conta a **ligação** com o argumento.\n- **C:** **Não** é causa de nota zero.\n- **D:** **Não** há essa exigência.\n- **E:** Costuma **quebrar** a sequência.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0012",
+  "topico": "PERED-05",
+  "enunciado": "Para defender que a **dignidade** das vítimas deve orientar o atendimento em abrigos, o repertório constitucional mais adequado é",
+  "alternativas": {
+   "A": "o fundamento da dignidade da pessoa humana, no artigo 1º.",
+   "B": "o artigo que define as cores da bandeira nacional.",
+   "C": "o artigo sobre a criação de novos estados e territórios.",
+   "D": "a regra sobre a eleição do presidente da República.",
+   "E": "o artigo sobre a política de desenvolvimento das cidades."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Art. 1º, III.\n\n- **B:** **Não** se liga ao argumento.\n- **C:** **Não** se liga ao argumento.\n- **D:** **Não** se liga ao argumento.\n- **E:** É o art. **182**, sobre cidades.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0013",
+  "topico": "PERED-05",
+  "enunciado": "Assinale o fato que melhor sustenta o argumento \"a falta de fiscalização pode terminar em tragédia\".",
+  "alternativas": {
+   "A": "A publicação de *O Povo Brasileiro*, em 1995.",
+   "B": "A realização da COP30 em Belém, em 2025.",
+   "C": "O envelhecimento da população brasileira.",
+   "D": "O incêndio da boate Kiss, em 2013.",
+   "E": "A criação do Marco de Sendai, em 2015."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Havia falhas de segurança e de fiscalização.\n\n- **A:** É uma **obra** sobre a formação do país.\n- **B:** Trata de **clima** e diplomacia.\n- **C:** É uma mudança **demográfica**.\n- **E:** É um **acordo** de prevenção.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0014",
+  "topico": "PERED-05",
+  "enunciado": "Relacione os autores às ideias e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Milton Santos.\n\n2. Ulrich Beck.\n\n3. Darcy Ribeiro.\n\n( ) A formação do povo brasileiro foi marcada por profunda desigualdade.\n\n( ) O lugar onde se mora interfere no acesso aos direitos.\n\n( ) O desenvolvimento moderno gera riscos.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "2 – 1 – 3.",
+   "C": "2 – 3 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "3 – 2 – 1."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Obras: *O Povo Brasileiro*, *O espaço do cidadão* e *Sociedade de **risco***.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0015",
+  "topico": "PERED-05",
+  "enunciado": "Leia: \"Darcy Ribeiro explica que o Brasil é desigual. Por isso, é preciso usar cinto de segurança.\" O problema do trecho é que",
+  "alternativas": {
+   "A": "o uso do cinto de segurança não pode ser tema de redação.",
+   "B": "o nome do autor deveria vir sempre depois do título da obra.",
+   "C": "a ideia atribuída ao autor é falsa, pois ele negava a desigualdade.",
+   "D": "a ligação entre a ideia do autor e a conclusão não se sustenta.",
+   "E": "o conectivo \"por isso\" só pode ser usado na conclusão do texto."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O repertório foi forçado em um tema a que não serve.\n\n- **A:** **Pode**.\n- **B:** **Não** há essa regra.\n- **C:** Ele **tratou** da desigualdade.\n- **E:** Ele indica **consequência** em qualquer ponto.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0016",
+  "topico": "PERED-05",
+  "enunciado": "O rompimento da barragem de Brumadinho pode ilustrar **melhor** a tese de que",
+  "alternativas": {
+   "A": "a prevenção é inútil, pois nenhuma tragédia pode ser evitada.",
+   "B": "as barragens deixaram de oferecer perigo depois de 2015.",
+   "C": "decisões econômicas podem criar riscos que recaem sobre trabalhadores e vizinhos.",
+   "D": "os desastres no Brasil são sempre causados pelo excesso de chuva, sobretudo no verão.",
+   "E": "os corpos de bombeiros não atuam em desastres tecnológicos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Exemplo de risco produzido pela atividade humana.\n\n- **A:** Ele mostra a **falta** que a prevenção faz.\n- **B:** O caso é de **2019**.\n- **D:** Foi um desastre **tecnológico**.\n- **E:** Os bombeiros **atuaram** nas buscas.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0017",
+  "topico": "PERED-05",
+  "enunciado": "Um parágrafo defende que **a educação salva vidas em emergências**. A sequência que melhor o desenvolve é:",
+  "alternativas": {
+   "A": "as escolas precisam de reforma, merenda e novos professores.",
+   "B": "a Lei Kiss obriga as escolas a ensinar natação aos alunos.",
+   "C": "a educação é importante porque é muito importante para todos.",
+   "D": "a Lei Lucas existe; as escolas existem; os socorros existem; a educação é tudo na vida de uma pessoa em sociedade.",
+   "E": "quem aprende a agir ganha tempo até o socorro; por isso, a Lei Lucas levou os primeiros socorros às escolas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Explica o porquê e traz repertório ligado.\n\n- **A:** **Desvia** do argumento.\n- **B:** **Informação falsa** sobre a lei.\n- **C:** Raciocínio **circular**.\n- **D:** Frases **soltas**, sem explicação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0018",
+  "topico": "PERED-05",
+  "enunciado": "Para o tema \"Desafios da moradia segura nas cidades\", dois candidatos usaram Milton Santos. Teve melhor resultado quem escreveu:",
+  "alternativas": {
+   "A": "\"Para Milton Santos, o lugar define direitos; quem vive na encosta convive com o risco porque a cidade segura lhe é cara.\"",
+   "B": "\"Milton Santos concorda comigo: moradia é um problema sério.\"",
+   "C": "\"Milton Santos nasceu na Bahia, foi professor em vários países e ganhou um prêmio muito importante de Geografia fora do país.\"",
+   "D": "\"Segundo Milton Santos, em 2024, 81% das encostas do país desabaram.\"",
+   "E": "\"Milton Santos disse tudo o que havia para dizer sobre moradia.\""
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Traz a ideia e a aplica ao tema.\n\n- **B:** Falta a ideia do autor, e há **primeira pessoa**.\n- **C:** **Biografia** não é argumento.\n- **D:** Atribui ao autor um dado **inventado**.\n- **E:** **Não** apresenta a ideia.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0019",
+  "topico": "PERED-05",
+  "enunciado": "Assinale a alternativa em que a **generalização** enfraquece o argumento.",
+  "alternativas": {
+   "A": "Prédios antigos sem manutenção tendem a oferecer mais risco.",
+   "B": "Todos os prédios antigos do país são armadilhas mortais.",
+   "C": "Parte dos prédios antigos passou por reforma e ficou segura.",
+   "D": "Muitos prédios antigos não têm saída de emergência adequada.",
+   "E": "Em geral, prédios antigos exigem vistoria mais frequente."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O \"todos\" é fácil de contestar.\n\n- **A:** Usa \"**tendem**\" e uma condição.\n- **C:** Afirmação **moderada**.\n- **D:** Afirmação **moderada** e defensável.\n- **E:** Usa \"**em geral**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-05-0020",
+  "topico": "PERED-05",
+  "enunciado": "Analise as assertivas sobre o uso de repertório e assinale a alternativa que aponta a(s) correta(s).\n\nI. Um fato real, sem número exato, pode sustentar um argumento.\n\nII. O repertório substitui a explicação do argumento.\n\nIII. Um artigo da Constituição é repertório válido quando se liga à tese.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O repertório **apoia**: quem defende a tese é a explicação do candidato.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

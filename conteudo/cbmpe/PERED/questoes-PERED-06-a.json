@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PERED-06-0001",
+  "topico": "PERED-06",
+  "enunciado": "A Política Nacional de Proteção e Defesa Civil, repertório para temas de desastres, foi instituída pela",
+  "alternativas": {
+   "A": "Lei nº 11.340/2006.",
+   "B": "Lei nº 13.425/2017.",
+   "C": "Lei nº 13.709/2018.",
+   "D": "Lei nº 12.608/2012.",
+   "E": "Lei nº 9.433/1997."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Orienta prevenção, mitigação, preparação, resposta e recuperação.\n\n- **A:** É a Lei **Maria da Penha**.\n- **B:** É a **Lei Kiss**, de prevenção de incêndio.\n- **C:** É a lei de proteção de **dados pessoais**.\n- **E:** É a Lei das **Águas**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0002",
+  "topico": "PERED-06",
+  "enunciado": "Chuva extrema é uma **ameaça**. Uma casa mal construída na encosta é exemplo de",
+  "alternativas": {
+   "A": "vulnerabilidade.",
+   "B": "recuperação.",
+   "C": "resposta.",
+   "D": "mitigação.",
+   "E": "previsão do tempo."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Condição que aumenta os danos quando a ameaça ocorre.\n\n- **B:** Vem **depois** do desastre.\n- **C:** É o **socorro** durante o desastre.\n- **D:** É a ação de **reduzir** danos.\n- **E:** É a **informação** sobre a chuva.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0003",
+  "topico": "PERED-06",
+  "enunciado": "Limpar canais e bueiros **antes** do período chuvoso é uma ação de",
+  "alternativas": {
+   "A": "recuperação.",
+   "B": "resposta.",
+   "C": "resgate de vítimas.",
+   "D": "reconstrução.",
+   "E": "prevenção."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Evita ou diminui o alagamento.\n\n- **A:** Ocorre **depois** da emergência.\n- **B:** Ocorre **durante** a emergência.\n- **C:** É parte da **resposta**.\n- **D:** É parte da **recuperação**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0004",
+  "topico": "PERED-06",
+  "enunciado": "Em 2024, um estado brasileiro viveu enchentes de enormes proporções, com grande mobilização de voluntários. Trata-se",
+  "alternativas": {
+   "A": "do Rio Grande do Sul.",
+   "B": "do Ceará.",
+   "C": "do Acre.",
+   "D": "do Distrito Federal.",
+   "E": "do Tocantins."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Considerada a maior catástrofe climática do estado.\n\n- **B:** **Não** é o caso descrito.\n- **C:** **Não** é o caso descrito no enunciado.\n- **D:** **Não** é o caso descrito.\n- **E:** **Não** é o caso descrito.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0005",
+  "topico": "PERED-06",
+  "enunciado": "A frase \"Desastre natural também é social\" pode ser justificada pela ideia de que",
+  "alternativas": {
+   "A": "a sociedade nada pode fazer diante de um evento extremo.",
+   "B": "a chuva é provocada pela conversa entre os moradores do bairro.",
+   "C": "os fenômenos da natureza deixaram de existir com o avanço da tecnologia e das cidades.",
+   "D": "a mesma chuva causa mais danos onde faltam drenagem, alerta e moradia segura.",
+   "E": "os desastres só acontecem em cidades com muitos habitantes."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A vulnerabilidade define o tamanho da tragédia.\n\n- **A:** A prevenção **reduz** os danos.\n- **B:** **Não** tem sentido causal.\n- **C:** Eles **continuam**.\n- **E:** Também ocorrem em cidades **pequenas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0006",
+  "topico": "PERED-06",
+  "enunciado": "A diferença entre **mitigação** e **adaptação** às mudanças do clima é que a primeira",
+  "alternativas": {
+   "A": "prepara as cidades para os efeitos, e a segunda reduz as emissões.",
+   "B": "elimina todos os riscos, e a segunda aceita que nada pode ser feito em nenhum lugar.",
+   "C": "é dever dos bombeiros, e a segunda, dos meteorologistas.",
+   "D": "acontece só depois do desastre, e a segunda, só durante ele.",
+   "E": "busca reduzir as emissões, e a segunda prepara as cidades para os efeitos."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ex.: energia limpa e drenagem, na ordem.\n\n- **A:** **Inverteu** os conceitos.\n- **B:** Mitigar é **atenuar**, e não eliminar.\n- **C:** Envolvem **toda** a sociedade.\n- **D:** Ambas são ações de **antecipação**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0007",
+  "topico": "PERED-06",
+  "enunciado": "O tema é \"Desafios da prevenção de desastres no Brasil\". Assinale o argumento que **responde** ao tema.",
+  "alternativas": {
+   "A": "A prevenção é importante, pois salva muitas vidas todos os anos em todo o mundo.",
+   "B": "As chuvas de verão costumam ser mais intensas no fim da tarde.",
+   "C": "A cultura de agir só depois da tragédia desvia recursos da prevenção.",
+   "D": "As tragédias deixam famílias desabrigadas e escolas fechadas.",
+   "E": "Os bombeiros atuam com coragem em ocorrências de grande porte."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Aponta uma barreira.\n\n- **A:** É **importância**, e não desafio.\n- **B:** É **informação** sobre o clima.\n- **D:** São **impactos**, e não desafios.\n- **E:** É **elogio** à resposta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0008",
+  "topico": "PERED-06",
+  "enunciado": "Segundo a Constituição, além das atribuições definidas em lei, cabe aos corpos de bombeiros militares a execução de atividades de",
+  "alternativas": {
+   "A": "patrulhamento das rodovias federais.",
+   "B": "defesa civil.",
+   "C": "polícia ostensiva nas ruas.",
+   "D": "polícia judiciária.",
+   "E": "defesa da Pátria."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Art. 144, § 5º.\n\n- **A:** Cabe à **Polícia Rodoviária Federal**.\n- **C:** Cabe à **Polícia Militar**.\n- **D:** Cabe à **Polícia Civil**.\n- **E:** Cabe às **Forças Armadas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0009",
+  "topico": "PERED-06",
+  "enunciado": "Alertas de chuva forte enviados ao celular só funcionam bem quando a população",
+  "alternativas": {
+   "A": "conhece todas as leis de defesa civil.",
+   "B": "já deixou de morar em cidades.",
+   "C": "espera a confirmação de um vizinho para sair.",
+   "D": "sabe o que fazer ao recebê-los.",
+   "E": "desliga o aparelho para poupar bateria."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Alerta sem orientação perde o efeito.\n\n- **A:** **Não** é preciso saber as leis.\n- **B:** O alerta serve a **quem mora** ali.\n- **C:** **Perde** tempo precioso.\n- **E:** **Não** receberia o aviso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0010",
+  "topico": "PERED-06",
+  "enunciado": "O afundamento do solo em bairros de Maceió, ligado à extração de sal-gema, serve de exemplo para a tese de que",
+  "alternativas": {
+   "A": "as chuvas de granizo destroem as cidades do Nordeste.",
+   "B": "o litoral está livre de desastres causados pela ação humana.",
+   "C": "a atividade econômica pode produzir riscos para quem mora no entorno.",
+   "D": "a retirada de moradores nunca é necessária em áreas de risco ou perto de minas.",
+   "E": "os desastres resultam sempre das mudanças do clima."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Aproxima-se da \"sociedade de risco\", de Beck.\n\n- **A:** **Não** tem relação com o caso.\n- **B:** O caso mostra o **contrário**.\n- **D:** Bairros foram **evacuados**.\n- **E:** A causa apontada é a **mineração**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0011",
+  "topico": "PERED-06",
+  "enunciado": "A ordem que acompanha a gestão do risco, do **antes** para o **depois**, é",
+  "alternativas": {
+   "A": "resposta, prevenção e recuperação.",
+   "B": "recuperação, prevenção e resposta.",
+   "C": "recuperação, resposta e prevenção.",
+   "D": "resposta, recuperação e alerta.",
+   "E": "prevenção, resposta e recuperação."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Evitar, socorrer e reconstruir.\n\n- **A:** Prevenir vem **antes**.\n- **B:** Recuperar vem **depois** do socorro.\n- **C:** A ordem está **invertida**.\n- **D:** O alerta vem **antes** da resposta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0012",
+  "topico": "PERED-06",
+  "enunciado": "Um candidato escreveu: \"Em 2024, morreram 9.214 pessoas nas enchentes do país, segundo pesquisas.\" O maior problema da frase é",
+  "alternativas": {
+   "A": "trazer número exato sem fonte confiável, que o avaliador pode contestar.",
+   "B": "usar o ano em algarismos, e não por extenso, na frase.",
+   "C": "mencionar mortes, assunto proibido em textos dissertativos e, por isso, zera a nota.",
+   "D": "escrever \"segundo\" em vez de \"conforme\".",
+   "E": "citar um fato recente, o que não é aceito em redação."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Prefira \"centenas de vítimas\", se for o caso conhecido.\n\n- **B:** Anos **podem** vir em algarismos.\n- **C:** **Não** é proibido.\n- **D:** As duas formas são **aceitas**.\n- **E:** Fatos recentes são **bem-vindos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0013",
+  "topico": "PERED-06",
+  "enunciado": "Para o tema \"Os impactos das secas prolongadas no Nordeste\", os dois argumentos adequados são",
+  "alternativas": {
+   "A": "a construção de cisternas e o reúso da água.",
+   "B": "a perda de renda no campo e a dificuldade de acesso à água potável.",
+   "C": "a localização do semiárido e o nome de seus rios principais e açudes mais conhecidos.",
+   "D": "a beleza da caatinga e a força de seu povo.",
+   "E": "a falta de poços e o desvio de verbas de obras."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São consequências, como pede \"impactos\".\n\n- **A:** São **medidas**.\n- **C:** São **informações** geográficas.\n- **D:** São **elogios**, e não impactos.\n- **E:** São **causas** ou obstáculos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0014",
+  "topico": "PERED-06",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O Marco de Sendai trata da redução do risco de desastres.\n\n( ) O Acordo de Paris trata das mudanças climáticas.\n\n( ) A COP30 foi realizada em Recife.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "V – F – V.",
+   "D": "F – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A COP30 ocorreu em **Belém** (PA), em 2025.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0015",
+  "topico": "PERED-06",
+  "enunciado": "Leia: \"O maior desafio é a ocupação de encostas. Sem renda para morar em área segura, famílias constroem onde o terreno é instável.\" Para completar com repertório **ligado** ao argumento, cabe:",
+  "alternativas": {
+   "A": "\"O Brasil também tem um litoral extenso e muitas praias visitadas por turistas nas férias de verão.\"",
+   "B": "\"A Lei Lucas prevê primeiros socorros nas escolas de todo o país.\"",
+   "C": "\"Portanto, conclui-se que este é um tema de grande relevância social.\"",
+   "D": "\"Esse quadro confirma a visão de Darcy Ribeiro sobre a desigualdade na formação do país.\"",
+   "E": "\"Milton Santos, Beck, Bauman e a ONU também falam disso.\""
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Explica a raiz do problema citado.\n\n- **A:** **Desvia** do argumento.\n- **B:** Trata de **outro** assunto.\n- **C:** **Encerra** sem comprovar.\n- **E:** Só **lista** nomes.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0016",
+  "topico": "PERED-06",
+  "enunciado": "O tema \"Desafios para o trabalho dos bombeiros em eventos climáticos extremos\" foi pedido em prova. A tese **mais adequada** é:",
+  "alternativas": {
+   "A": "\"Os bombeiros são heróis, e a sociedade deve ser grata a eles em todas as ocasiões.\"",
+   "B": "\"A falta de equipes e o acesso difícil às áreas atingidas limitam o trabalho dos bombeiros nesses eventos.\"",
+   "C": "\"A população deve economizar água e energia para ajudar o planeta.\"",
+   "D": "\"O aquecimento do planeta decorre da emissão de gases, sobretudo por carros e indústrias nos países mais ricos.\"",
+   "E": "\"Os eventos climáticos extremos destroem plantações e aumentam o preço dos alimentos.\""
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Aponta dois desafios do trabalho pedido.\n\n- **A:** É **homenagem**, sem desafios.\n- **C:** É **conselho** sobre outro tema.\n- **D:** Trata de **causas** do clima.\n- **E:** Fala de **impactos** na economia.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0017",
+  "topico": "PERED-06",
+  "enunciado": "Leia: \"Investir em prevenção custa menos do que reconstruir. No entanto, obras de drenagem evitam perdas de casas e estradas.\" O conectivo destacado pela leitura está errado porque a segunda frase",
+  "alternativas": {
+   "A": "contradiz a primeira; caberia \"Porém\", com o mesmo valor.",
+   "B": "trata de outro assunto; caberia começar um novo parágrafo.",
+   "C": "confirma a primeira; caberia \"Afinal\" ou \"Por exemplo\".",
+   "D": "repete a primeira com as mesmas palavras, e deveria ser cortada.",
+   "E": "apresenta a conclusão do texto; caberia o uso de \"Primeiramente\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Não há oposição entre elas.\n\n- **A:** **Não** há contradição.\n- **B:** O assunto é o **mesmo**.\n- **D:** Ela **acrescenta** um exemplo.\n- **E:** \"Primeiramente\" **inicia** uma série.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0018",
+  "topico": "PERED-06",
+  "enunciado": "Um texto defende que \"o Brasil reage mais do que previne\". O fato que **mais enfraquece** essa tese, e que o candidato deve evitar ou explicar, é",
+  "alternativas": {
+   "A": "a ausência de mapas de risco em muitos municípios do país.",
+   "B": "o envio de verbas somente depois da decretação de emergência pelo governo federal.",
+   "C": "a retirada de famílias só depois dos primeiros deslizamentos.",
+   "D": "a reconstrução repetida de pontes no mesmo local.",
+   "E": "a existência de uma cidade que reduziu mortes com sirenes e simulados."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mostra prevenção que funcionou; pode virar ressalva.\n\n- **A:** **Reforça** a tese.\n- **B:** **Reforça** a tese.\n- **C:** **Reforça** a tese.\n- **D:** **Reforça** a tese.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0019",
+  "topico": "PERED-06",
+  "enunciado": "Assinale o parágrafo que **melhor** une argumento, explicação e repertório.",
+  "alternativas": {
+   "A": "\"O calor extremo agrava a desigualdade. Quem trabalha na rua não tem como se proteger. Beck já apontava que os riscos recaem mais sobre os vulneráveis.\"",
+   "B": "\"Beck, Milton Santos e Darcy Ribeiro explicam o calor. Por isso, o calor é um problema muito sério para todos nós.\"",
+   "C": "\"O calor extremo agrava a desigualdade. Beck escreveu *Sociedade de risco*. Trata-se de um livro importante da Sociologia do século passado e muito lido até hoje.\"",
+   "D": "\"O calor extremo agrava a desigualdade, a fome, o trânsito, a violência, a inflação e o desemprego em todo o mundo.\"",
+   "E": "\"Está cada vez mais quente. Todos reclamam do calor. O governo deveria fazer algo, e a população também.\""
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** As três partes tratam da mesma ideia.\n\n- **B:** **Atribui** aos autores algo vago.\n- **C:** O repertório **não** é ligado ao argumento.\n- **D:** **Enumera** sem explicar.\n- **E:** Falta **explicação** e repertório.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-06-0020",
+  "topico": "PERED-06",
+  "enunciado": "Analise as assertivas sobre temas de desastre e assinale a alternativa que aponta a(s) correta(s).\n\nI. Risco combina ameaça e vulnerabilidade.\n\nII. Simulados com a população são exemplo de preparação.\n\nIII. A atuação dos bombeiros começa somente depois que o desastre ocorre.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Os bombeiros também atuam **antes**, com vistorias, orientação e apoio ao mapeamento de áreas de risco.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,8 +1,9 @@
-import { useLiveQuery } from 'dexie-react-hooks'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Card, Pill } from './ui'
-import { gravarConfig, lerConfig } from '../lib/db'
 import { diaLocal, inicioSemana } from '../lib/datas'
+import { migrarMissoesPessoais, salvarMissaoPessoal } from '../lib/plano'
+import { usePlanos } from '../lib/useDados'
+import type { MissaoPessoal } from '../lib/types'
 
 // ---------- tipos de missão e cores ----------
 
@@ -22,12 +23,29 @@ export interface ItemMissao {
   feita: boolean
   onClick?: () => void
   pessoal?: boolean
+  doPlano?: boolean // posta pela pessoa no plano de hoje
+  planejavel?: { tipo: 'trilha' | 'simulado' | 'redacao'; dia: string | null } // dá para marcar o dia no plano; dia já marcado
   obrigatoria?: boolean // não cumprir no prazo tira XP; as outras são sugestão
   onRemover?: () => void
   onMarcar?: () => void
 }
 
-export function LinhaMissao({ m }: { m: ItemMissao }) {
+const rotuloDia = (dia: string) => {
+  const [a, m, d] = dia.split('-').map(Number)
+  return new Date(a, m - 1, d).toLocaleDateString('pt-BR', { weekday: 'long', day: '2-digit', month: '2-digit' })
+}
+
+// Botão que abre o calendário do aparelho.
+export function EscolherDia({ rotulo, min, max, onEscolher }: { rotulo: string; min: string; max: string; onEscolher: (dia: string) => void }) {
+  return (
+    <label className="relative inline-block px-3 py-1.5 rounded-lg bg-card2 text-sm whitespace-nowrap">{rotulo}
+      <input type="date" aria-label={rotulo} min={min} max={max} onChange={(e) => { const v = e.target.value; if (v >= min && v <= max) onEscolher(v) }}
+        onClick={(e) => { try { e.currentTarget.showPicker() } catch { /* navegador sem showPicker */ } }} className="absolute inset-0 opacity-0 w-full" />
+    </label>
+  )
+}
+
+export function LinhaMissao({ m, planejar }: { m: ItemMissao; planejar?: { min: string; max: string; onEscolher: (dia: string) => void } }) {
   const p = PERIODO[m.periodo]
   const clicavel = m.onClick || m.onMarcar
   return (
@@ -47,12 +65,16 @@ export function LinhaMissao({ m }: { m: ItemMissao }) {
           <Pill cor={p.pill}>{p.rotulo}</Pill>
           {m.pessoal
             ? <span className="text-suave text-[11px]">✎ sua</span>
+            : m.doPlano
+            ? <span className="text-[#8ab4ff] text-[11px] font-semibold">🗓️ do seu plano</span>
             : m.obrigatoria
               ? <span className="text-destaque/90 text-[11px] font-semibold">obrigatória</span>
               : <span className="text-suave text-[11px]">sugestão</span>}
         </div>
         <div className={`font-semibold leading-snug ${m.feita ? 'text-suave line-through decoration-1' : ''}`}>{m.titulo}</div>
         {m.sub && <div className="text-suave text-[13px]">{m.sub}</div>}
+        {m.planejavel?.dia && !m.feita && <div className="text-[#8ab4ff] text-[13px]">🗓️ no plano: {rotuloDia(m.planejavel.dia)}</div>}
+        {planejar && m.planejavel && !m.feita && <div className="mt-1.5" onClick={(e) => e.stopPropagation()}><EscolherDia rotulo={m.planejavel.dia ? 'Mudar o dia' : 'Marcar o dia'} {...planejar} /></div>}
       </div>
       {m.onRemover
         ? <button type="button" onClick={m.onRemover} aria-label="remover missão" className="text-suave px-1 text-lg leading-none">×</button>
@@ -63,42 +85,32 @@ export function LinhaMissao({ m }: { m: ItemMissao }) {
 
 // ---------- missões pessoais (lembretes do próprio usuário) ----------
 
-interface MissaoPessoal {
-  id: string
-  texto: string
-  periodo: Periodo
-  criadaEm: string
-  concluidas: string[] // chaves dos períodos em que foi marcada (dia, semana ou mês)
+function chavePeriodo(periodo: Periodo, dia: string) {
+  return periodo === 'dia' ? dia : periodo === 'semana' ? inicioSemana(dia) : dia.slice(0, 7)
 }
 
-const CHAVE_CONFIG = 'missoes.pessoais'
-
-function chavePeriodo(periodo: Periodo, hoje = diaLocal()) {
-  return periodo === 'dia' ? hoje : periodo === 'semana' ? inicioSemana(hoje) : hoje.slice(0, 7)
-}
-
-export function useMissoesPessoais(): { itens: ItemMissao[]; adicionar: (texto: string, periodo: Periodo) => void } {
-  const lista = useLiveQuery(() => lerConfig<MissaoPessoal[]>(CHAVE_CONFIG, []), []) ?? []
-  const salvar = (nova: MissaoPessoal[]) => void gravarConfig(CHAVE_CONFIG, nova)
-  const itens = lista.map((x): ItemMissao => {
-    const chave = chavePeriodo(x.periodo)
+// Missões pessoais vistas de um dia: sem data, as de agora; o Plano passa outros dias, semanas e meses.
+export function useMissoesPessoais(dia = diaLocal()): { itens: ItemMissao[]; adicionar: (texto: string, periodo: Periodo) => void } {
+  useEffect(() => { void migrarMissoesPessoais() }, [])
+  const planos = usePlanos() ?? []
+  const lista = planos.flatMap((p) => (p.missao && !p.missao.excluida ? [p.missao] : [])).sort((a, b) => a.criadaEm.localeCompare(b.criadaEm))
+  const atual = (x: MissaoPessoal) => chavePeriodo(x.periodo, dia) === chavePeriodo(x.periodo, diaLocal())
+  const itens = lista.filter((x) => chavePeriodo(x.periodo, dia) >= chavePeriodo(x.periodo, diaLocal(new Date(x.criadaEm)))).map((x): ItemMissao => {
+    const chave = chavePeriodo(x.periodo, dia)
     const feita = x.concluidas.includes(chave)
     return {
       chave: x.id,
       periodo: x.periodo,
       titulo: x.texto,
-      sub: feita ? 'feita' : x.periodo === 'dia' ? 'toque para marcar hoje' : x.periodo === 'semana' ? 'toque para marcar nesta semana' : 'toque para marcar neste mês',
+      sub: feita ? 'feita' : !atual(x) ? 'não marcada' : x.periodo === 'dia' ? 'toque para marcar hoje' : x.periodo === 'semana' ? 'toque para marcar nesta semana' : 'toque para marcar neste mês',
       feita,
       pessoal: true,
-      onMarcar: () => salvar(lista.map((y) => y.id !== x.id ? y : {
-        ...y,
-        concluidas: feita ? y.concluidas.filter((c) => c !== chave) : [...y.concluidas, chave].slice(-60),
-      })),
-      onRemover: () => { if (confirm(`Remover a missão "${x.texto}"?`)) salvar(lista.filter((y) => y.id !== x.id)) },
+      onMarcar: () => void salvarMissaoPessoal({ ...x, concluidas: feita ? x.concluidas.filter((c) => c !== chave) : [...x.concluidas, chave].slice(-120) }),
+      onRemover: () => { if (confirm(`Remover a missão "${x.texto}"?`)) void salvarMissaoPessoal({ ...x, excluida: true }) },
     }
   })
   const adicionar = (texto: string, periodo: Periodo) =>
-    salvar([...lista, { id: crypto.randomUUID(), texto, periodo, criadaEm: new Date().toISOString(), concluidas: [] }])
+    void salvarMissaoPessoal({ id: crypto.randomUUID(), texto, periodo, criadaEm: new Date().toISOString(), concluidas: [] })
   return { itens, adicionar }
 }
 

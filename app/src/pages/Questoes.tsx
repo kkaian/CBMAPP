@@ -27,6 +27,7 @@ export default function Questoes() {
       <Opcao icone="🤔" titulo="Caderno de dúvidas" sub="acertos na dúvida, para voltar quando quiser" onClick={() => nav('/duvidas')} />
       <Opcao icone="📝" titulo="Simulados" sub={concurso.multipla ? 'completo (60 questões · 4h), mini e pontos fracos' : 'completo (120 itens · 4h30), mini, pontos fracos e os simulados 01–05'} onClick={() => nav('/simulados')} />
       </>}
+      <Opcao icone="📈" titulo="Desempenho" sub="seus acertos por matéria e tópico, evolução e pontos fracos" onClick={() => nav('/desempenho')} />
       <Opcao icone="✍️" titulo="Redação" sub={concurso.redacao.porCriterio ? 'estudo, temas e correção pelos critérios da AOCP' : 'estudo, temas e calculadora da nota'} onClick={() => nav('/redacao')} />
 
       <Secao>Por matéria</Secao>

@@ -54,6 +54,9 @@ const CONCURSOS = [
   { id: 'cbmal', edital: editalAL, pasta: CONTEUDO, indice: 'index.json', multipla: false },
   { id: 'cbmpe', edital: editalPE, pasta: join(CONTEUDO, 'cbmpe'), indice: 'index-cbmpe.json', multipla: true },
 ]
+// a data da prova também fica no código do app: as duas têm de bater
+const codigoConcursos = readFileSync(join(ROOT, 'app', 'src', 'lib', 'concurso.ts'), 'utf8')
+for (const c of CONCURSOS) if (!codigoConcursos.includes(`indice: '/data/${c.indice}', dataProva: '${c.edital.dataProva}'`)) erros.push(`${c.id}: dataProva do edital difere da de app/src/lib/concurso.ts`)
 const topicoDaMateria = new Map()
 const nomeDoTopico = new Map()
 for (const { id, edital } of CONCURSOS) for (const m of edital.materias) {

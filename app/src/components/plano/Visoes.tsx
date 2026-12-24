@@ -1,10 +1,61 @@
 import { Card, Secao } from '../ui'
-import { inicioSemana } from '../../lib/datas'
-import { diasDoMes, intervalo, mesesEntre, planejado, somarProducao } from '../../lib/plano'
+import { concurso, ehCompleto } from '../../lib/concurso'
+import { inicioSemana, somarDias } from '../../lib/datas'
+import { materiasPlanejadas } from '../../lib/missoes'
+import { diaPlanejado, diasDoMes, intervalo, mesesEntre, planejado, planejarUnica, somarProducao } from '../../lib/plano'
+import { ITENS_PARA_CONTAR_MATERIA, ITENS_POR_TRILHA, META_MATERIAS_SEMANA } from '../../lib/stats'
+import { LinhaMissao, useMissoesPessoais, type ItemMissao } from '../Missoes'
 import { SELO, Totais, ddmm, diaSemana, fundoProducao, nomeMes, plural, type DadosPlano } from './comum'
 
 const SEMANA = ['S', 'T', 'Q', 'Q', 'S', 'S', 'D']
 const vaziosAntes = (primeiroDia: string) => intervalo(inicioSemana(primeiroDia), 7).indexOf(primeiroDia)
+
+// ---------- missões da semana e do mês, ligadas ao plano ----------
+
+// No período atual, são as mesmas da tela Início. Nos outros, a situação sai do histórico (passado) ou do plano (futuro).
+function MetasPeriodo({ d, periodo, dias }: { d: DadosPlano; periodo: 'semana' | 'mes'; dias: string[] }) {
+  const de = dias[0], ate = dias[dias.length - 1]
+  const atual = de <= d.hoje && d.hoje <= ate
+  const futuro = de > d.hoje
+  const pessoais = useMissoesPessoais(atual ? d.hoje : de).itens.filter((x) => x.periodo === periodo)
+  let itens: ItemMissao[]
+  if (atual) itens = d.missoes.filter((x) => x.periodo === periodo)
+  else {
+    const respostas = dias.flatMap((x) => d.producao[x]?.respostas ?? [])
+    const situacao = (feita: boolean) => (feita ? 'feita' : futuro ? 'a fazer' : 'não feita')
+    if (periodo === 'semana') {
+      const porMateria: Record<string, number> = {}
+      for (const r of respostas) porMateria[r.materia] = (porMateria[r.materia] ?? 0) + 1
+      const n = futuro ? materiasPlanejadas(d.metasDia, de, ate).size : Object.values(porMateria).filter((x) => x >= ITENS_PARA_CONTAR_MATERIA).length
+      const trilha = respostas.filter((r) => r.modo === 'trilha').length >= ITENS_POR_TRILHA
+      itens = [
+        { chave: 'semana', periodo, obrigatoria: true, feita: !futuro && n >= META_MATERIAS_SEMANA, titulo: `${META_MATERIAS_SEMANA} matérias na semana`, sub: futuro ? `${n} no plano` : `${n} de ${META_MATERIAS_SEMANA} visitadas` },
+        { chave: 'trilha', periodo, obrigatoria: true, feita: trilha, titulo: '1 trilha de revisão', sub: situacao(trilha), planejavel: { tipo: 'trilha', dia: futuro ? diaPlanejado(d.metasDia, 'trilha', de, ate) : null } },
+      ]
+    } else {
+      const simulado = dias.some((x) => d.producao[x]?.simulados.some(ehCompleto))
+      const redacao = dias.some((x) => d.producao[x]?.redacoes.length)
+      itens = [
+        { chave: 'simulado', periodo, obrigatoria: true, feita: simulado, titulo: '1 simulado completo', sub: simulado ? 'feito' : futuro ? 'a fazer' : 'não feito', planejavel: { tipo: 'simulado', dia: futuro ? diaPlanejado(d.metasDia, 'simulado', de, ate) : null } },
+        { chave: 'redacao', periodo, obrigatoria: true, feita: redacao, titulo: '1 redação corrigida', sub: situacao(redacao), planejavel: { tipo: 'redacao', dia: futuro ? diaPlanejado(d.metasDia, 'redacao', de, ate) : null } },
+      ]
+    }
+    if (!concurso.cobraMetas) itens = itens.map((x) => ({ ...x, obrigatoria: false }))
+  }
+  // planeja de hoje até o fim do período, sem passar da antevéspera da prova
+  const min = de > d.hoje ? de : d.hoje
+  const max = [ate, somarDias(concurso.dataProva, -2)].sort()[0]
+  return (
+    <>
+      <Secao>Missões {periodo === 'semana' ? 'da semana' : 'do mês'}</Secao>
+      <Card>
+        {[...itens, ...pessoais.map((x) => (futuro ? { ...x, onMarcar: undefined, sub: 'a fazer' } : x))].map((x) => (
+          <LinhaMissao key={x.chave} m={x} planejar={x.planejavel && min <= max ? { min, max, onEscolher: (v) => void planejarUnica(x.planejavel!.tipo, v, x.planejavel!.dia) } : undefined} />
+        ))}
+      </Card>
+    </>
+  )
+}
 
 // ---------- semana: um cartão por dia, só com tópicos e questões ----------
 
@@ -52,6 +103,7 @@ export function Semana({ d, dia }: { d: DadosPlano; dia: string }) {
           </button>
         )
       })}
+      <MetasPeriodo d={d} periodo="semana" dias={dias} />
     </>
   )
 }
@@ -105,6 +157,7 @@ export function Mes({ d, mes }: { d: DadosPlano; mes: string }) {
         </div>
         <div className="text-suave text-[11px] mt-2 px-1">tóp = tópicos lidos · q = questões · tracejado = planejado · 📝 = simulado · ✏️ = anotação</div>
       </Card>
+      <MetasPeriodo d={d} periodo="mes" dias={dias} />
       {notas.length > 0 && (
         <>
           <Secao>Diário do mês</Secao>

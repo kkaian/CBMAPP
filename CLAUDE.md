@@ -50,6 +50,9 @@ Tudo em **português do Brasil**: conversa, conteúdo, comentários de questão 
 - **Direito Constitucional, ECA, Estatuto da Juventude e Lei Maria da Penha:** só com o texto vigente do Planalto aberto (páginas em `conteudo/_fontes/leis/LEIAME.md`). O edital é de 29/09/2026: mudança posterior vai em "Mudou depois do edital", sem questão.
 - **Figuras:** SVG em uma linha só, dentro de `<div class="figura">`, com `currentColor` nas linhas.
 - **Matemática do CBMPE tem geometria, funções e trigonometria**, ao contrário da do CBMAL.
+- **Missões e plano andam juntos:** `lib/missoes.ts` monta a lista usada na tela Início e no Plano. Tipo novo de meta: `TipoMeta` + `avaliarMeta`, `descreverMeta` e `destinoMeta` (`lib/plano.ts`). Missões pessoais ficam na tabela `planos`.
+- **Véspera e dia da prova** (`DIAS_LIVRES`, em `concurso.ts`) não cobram meta diária nem quebram a sequência; a cobrança acaba na prova. A data fica no edital e em `concurso.ts` (o build confere).
+- **Questões de Redação (`PERED`)** treinam a técnica, 20 por tópico, e não entram na prova objetiva (`itensProva` 0).
 - **Redação:** 15 a 20 linhas, 40 pontos (4 critérios de 10), mínimo 12. Sem comandos e sem NPD: o tema traz uma palavra-chave (impactos, desafios, obstáculos, importância) que define o tipo de argumento, e o texto defende uma tese. Temas em `PERED/temas-aocp.json` (títulos no formato da banca; `caiu` marca os reais) e modelos em `PERED/modelos-aocp.json` (o build recusa modelo fora de 15 a 20 linhas).
 - **Atualidades envelhece:** cada tópico tem "De olho: depois do edital" com a data. Revisar os oito perto da prova; questão só com fato até 29/09/2026.
 - Meta não cumprida tira XP também no CBMPE desde 24/12/2026; as datas de início de cada concurso ficam em `inicioMetas` (`concurso.ts`).

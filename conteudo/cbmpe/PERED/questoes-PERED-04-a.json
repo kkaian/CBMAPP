@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PERED-04-0001",
+  "topico": "PERED-04",
+  "enunciado": "O conectivo que indica **oposição** é",
+  "alternativas": {
+   "A": "contudo.",
+   "B": "por exemplo.",
+   "C": "ademais.",
+   "D": "portanto.",
+   "E": "uma vez que."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Equivale a \"mas\".\n\n- **B:** Introduz **exemplo**.\n- **C:** Indica **adição**.\n- **D:** Indica **conclusão**.\n- **E:** Indica **causa**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0002",
+  "topico": "PERED-04",
+  "enunciado": "Assinale a frase escrita de forma **impessoal**.",
+  "alternativas": {
+   "A": "Você já observou que o problema é antigo?",
+   "B": "Observa-se que o problema é antigo.",
+   "C": "A gente vê que o problema é antigo.",
+   "D": "Eu observo que o problema é antigo.",
+   "E": "Nós observamos que o problema é antigo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Sem marca de quem fala.\n\n- **A:** Dirige-se ao **leitor**.\n- **C:** É **informal** e pessoal.\n- **D:** Primeira pessoa do **singular**.\n- **E:** Primeira pessoa do **plural**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0003",
+  "topico": "PERED-04",
+  "enunciado": "Para introduzir a **conclusão** do texto, cabe o conectivo",
+  "alternativas": {
+   "A": "além disso.",
+   "B": "em primeiro lugar.",
+   "C": "visto que.",
+   "D": "no entanto.",
+   "E": "dessa forma."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Indica fechamento.\n\n- **A:** Indica **adição**.\n- **B:** Indica **início** de sequência.\n- **C:** Indica **causa**.\n- **D:** Indica **oposição**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0004",
+  "topico": "PERED-04",
+  "enunciado": "A palavra **onde** está usada corretamente em:",
+  "alternativas": {
+   "A": "Vive-se uma época onde há muita pressa.",
+   "B": "Houve um caso onde o alarme falhou.",
+   "C": "Visitei o quartel onde ele trabalha.",
+   "D": "Esse é o argumento onde me apoio.",
+   "E": "Foi uma reunião onde todos concordaram."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Refere-se a lugar.\n\n- **A:** Época é **tempo**.\n- **B:** Caso **não** é lugar.\n- **D:** Argumento **não** é lugar.\n- **E:** O certo é \"**em que**\": reunião não é lugar físico.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0005",
+  "topico": "PERED-04",
+  "enunciado": "Leia: \"As enchentes destruíram casas. As enchentes também fecharam escolas.\" A melhor forma de evitar a repetição é",
+  "alternativas": {
+   "A": "\"As enchentes destruíram casas. Também fecharam-se as enchentes nas escolas.\"",
+   "B": "\"As enchentes destruíram casas. As mesmas também fecharam escolas.\"",
+   "C": "\"As enchentes destruíram casas. Ele também fechou escolas.\"",
+   "D": "\"As enchentes destruíram casas. Onde também fecharam escolas.\"",
+   "E": "\"As enchentes destruíram casas. Esses eventos também fecharam escolas.\""
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Retoma por expressão equivalente.\n\n- **A:** Muda o **sentido**.\n- **B:** O uso de \"**as mesmas**\" para retomar é desaconselhado.\n- **C:** O pronome não **concorda** com \"enchentes\".\n- **D:** \"**Onde**\" não retoma \"enchentes\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0006",
+  "topico": "PERED-04",
+  "enunciado": "Em \"O município investiu em drenagem; ___, os alagamentos diminuíram\", a lacuna pede um conectivo de **consequência**, como",
+  "alternativas": {
+   "A": "porquanto.",
+   "B": "em contrapartida.",
+   "C": "consequentemente.",
+   "D": "entretanto.",
+   "E": "a exemplo disso."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O investimento gerou o resultado.\n\n- **A:** Indicaria **causa**.\n- **B:** Indicaria **contraste**.\n- **D:** Indicaria **oposição**.\n- **E:** Introduziria **exemplo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0007",
+  "topico": "PERED-04",
+  "enunciado": "Há emprego inadequado de conectivo em:",
+  "alternativas": {
+   "A": "O combate demora, visto que faltam hidrantes.",
+   "B": "Faltam hidrantes. Portanto, faltam também escadas de emergência.",
+   "C": "Há falhas na cidade, a exemplo da falta de hidrantes.",
+   "D": "Faltam hidrantes. Por isso, o combate ao fogo demora e aumenta o prejuízo.",
+   "E": "Há hidrantes, porém muitos estão quebrados."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A segunda frase soma um dado; caberia \"Além disso\".\n\n- **A:** Causa **bem** indicada.\n- **C:** Exemplo **bem** introduzido.\n- **D:** Consequência **bem** indicada.\n- **E:** Oposição **bem** indicada.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0008",
+  "topico": "PERED-04",
+  "enunciado": "A expressão \"**através de**\" foi usada com seu sentido próprio em:",
+  "alternativas": {
+   "A": "A luz passou através do vidro.",
+   "B": "Aprende-se através do treino diário.",
+   "C": "O pedido foi feito através do telefone.",
+   "D": "O aviso foi dado através de mensagens.",
+   "E": "A verba veio através de um convênio com o estado."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** De um lado a outro.\n\n- **B:** Prefira \"**por meio do**\".\n- **C:** Prefira \"**por**\" ou \"por meio do\".\n- **D:** Prefira \"**por meio de**\".\n- **E:** Prefira \"**por meio de**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0009",
+  "topico": "PERED-04",
+  "enunciado": "Assinale a alternativa que traz a expressão correta para indicar **proporção**.",
+  "alternativas": {
+   "A": "O risco cresce à medida em que a chuva aumenta.",
+   "B": "O risco cresce na medida que a chuva aumenta.",
+   "C": "O risco cresce à medida que a chuva aumenta.",
+   "D": "O risco cresce na medida em que a chuva aumenta.",
+   "E": "O risco cresce a medida que a chuva aumenta."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Indica que as duas coisas crescem juntas.\n\n- **A:** Essa forma **não** existe na norma.\n- **B:** Falta o \"**em**\", e o sentido seria de causa.\n- **D:** A expressão indica **causa**.\n- **E:** Falta o acento de **crase**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0010",
+  "topico": "PERED-04",
+  "enunciado": "O trecho \"Ademais, faltam recursos. Ademais, falta pessoal. Ademais, falta treino\" é fraco porque",
+  "alternativas": {
+   "A": "repete o mesmo conectivo e apenas lista problemas.",
+   "B": "usa \"ademais\", que é palavra errada na norma culta.",
+   "C": "mostra problemas, o que a banca não quer ver no texto.",
+   "D": "deveria estar escrito na primeira pessoa do plural.",
+   "E": "traz frases curtas, que são proibidas em textos formais."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pobreza de coesão e falta de explicação.\n\n- **B:** A palavra é **correta**.\n- **C:** Apontar problemas **pode** ser necessário.\n- **D:** Isso **não** resolveria.\n- **E:** Frases curtas são **permitidas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0011",
+  "topico": "PERED-04",
+  "enunciado": "Em \"Os militares chegaram cedo e orientaram os moradores, que **os** agradeceram\", o pronome destacado pode gerar dúvida. A reescrita mais **clara** é:",
+  "alternativas": {
+   "A": "Os militares chegaram cedo e os orientaram, que os agradeceram.",
+   "B": "Os militares chegaram cedo e orientaram os moradores, que agradeceram a ajuda da equipe.",
+   "C": "Os militares chegaram cedo, orientaram, e agradeceram.",
+   "D": "Os militares chegaram cedo e orientaram eles, que agradeceram eles.",
+   "E": "Os militares chegaram cedo e orientaram os mesmos, que agradeceram os mesmos pela ajuda dada."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Diz com clareza a quem se agradece.\n\n- **A:** Fica **mais** confusa.\n- **C:** **Muda** quem agradece.\n- **D:** Pronomes **inadequados** e ainda confusos.\n- **E:** Uso **desaconselhado** de \"os mesmos\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0012",
+  "topico": "PERED-04",
+  "enunciado": "Assinale a frase com registro **adequado** a um texto dissertativo.",
+  "alternativas": {
+   "A": "A procrastinação hodierna do múnus salvífico obnubila o resgate.",
+   "B": "Aí o atendimento demora e dá tudo errado mesmo.",
+   "C": "A demora no atendimento é um absurdo total!",
+   "D": "A demora no atendimento, tipo, atrapalha muito o resgate.",
+   "E": "A demora no atendimento compromete o resgate."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Clara, formal e sem exagero.\n\n- **A:** Rebuscamento que **prejudica** a clareza.\n- **B:** Registro **informal**.\n- **C:** **Exagero** e exclamação.\n- **D:** Marca de **oralidade**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0013",
+  "topico": "PERED-04",
+  "enunciado": "Em qual par o conectivo da segunda frase pode **substituir** o da primeira sem mudar o sentido?",
+  "alternativas": {
+   "A": "\"Além de chover, ventou.\" / \"Apesar de chover, ventou.\"",
+   "B": "\"Se chover, haverá alerta.\" / \"Já que choveu, haverá alerta.\"",
+   "C": "\"Choveu muito, mas não alagou.\" / \"Choveu muito, pois não alagou naquele dia.\"",
+   "D": "\"Choveu muito, logo houve alagamento.\" / \"Choveu muito, portanto houve alagamento.\"",
+   "E": "\"Alagou porque choveu.\" / \"Alagou embora tenha chovido.\""
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os dois indicam conclusão.\n\n- **A:** Troca adição por **concessão**.\n- **B:** Troca condição por **causa**.\n- **C:** Troca oposição por **causa**.\n- **E:** Troca causa por **concessão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0014",
+  "topico": "PERED-04",
+  "enunciado": "Relacione os conectivos às funções e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Outrossim.\n\n2. Dado que.\n\n3. Todavia.\n\n( ) Causa.\n\n( ) Contraste.\n\n( ) Adição.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "1 – 3 – 2.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "3 – 2 – 1."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \"Outrossim\" equivale a \"além disso\"; \"dado que\", a \"já que\"; \"todavia\", a **\"mas\"**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0015",
+  "topico": "PERED-04",
+  "enunciado": "Leia: \"O prédio não tinha saída de emergência. ___, a brigada conseguiu retirar todos a tempo. ___, o caso serve de alerta.\" Os conectivos que completam o trecho, na ordem, são",
+  "alternativas": {
+   "A": "\"Dessa forma\" e \"Por exemplo\".",
+   "B": "\"Por isso\" e \"No entanto\".",
+   "C": "\"Ainda assim\" e \"Portanto\".",
+   "D": "\"Uma vez que\" e \"Contudo\".",
+   "E": "\"Além disso\" e \"Visto que\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O resgate contraria o esperado; a última frase conclui.\n\n- **A:** **Não** há consequência nem exemplo.\n- **B:** A falta de saída **não** causou o sucesso.\n- **D:** A primeira frase ficaria **sem** oração principal.\n- **E:** \"Visto que\" deixaria a última frase **incompleta**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0016",
+  "topico": "PERED-04",
+  "enunciado": "Para retomar \"a Lei nº 12.608/2012\", sem repetir o nome e sem perder a clareza, cabe",
+  "alternativas": {
+   "A": "\"aquilo que foi dito há algumas linhas neste mesmo texto\".",
+   "B": "\"ela mesma\".",
+   "C": "\"o citado cujo\".",
+   "D": "\"tal coisa\".",
+   "E": "\"essa norma\"."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Expressão curta e precisa.\n\n- **A:** É longo e **impreciso**.\n- **B:** **Não** é forma adequada de retomada.\n- **C:** \"Cujo\" **não** se usa assim.\n- **D:** É **vago** demais para o texto formal.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0017",
+  "topico": "PERED-04",
+  "enunciado": "Leia: \"O treinamento é importante. O treinamento salva vidas. O treinamento deve ser frequente.\" A versão com **melhor coesão** é:",
+  "alternativas": {
+   "A": "\"O treinamento é importante, pois salva vidas; por isso, deve ser frequente.\"",
+   "B": "\"O treinamento é importante, o mesmo salva vidas, o mesmo deve ser frequente.\"",
+   "C": "\"O treinamento é importante, onde salva vidas, onde deve ser frequente.\"",
+   "D": "\"O treinamento é importante, mas salva vidas; porém, deve ser frequente.\"",
+   "E": "\"O treinamento é importante e salva vidas e deve ser frequente e é bom.\""
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Une as ideias e mostra causa e consequência.\n\n- **B:** Uso desaconselhado de \"**o mesmo**\".\n- **C:** Uso errado de \"**onde**\".\n- **D:** Cria **oposições** que não existem.\n- **E:** Só **enfileira** as ideias.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0018",
+  "topico": "PERED-04",
+  "enunciado": "Assinale a alternativa em que há **contradição** entre as ideias.",
+  "alternativas": {
+   "A": "A prevenção é barata; mesmo assim, recebe poucos recursos do governo.",
+   "B": "A prevenção é inútil; por isso, deve receber mais recursos do que o socorro.",
+   "C": "A prevenção depende da escola e também da família de cada aluno.",
+   "D": "A prevenção reduz os danos, embora não elimine todos os riscos.",
+   "E": "A prevenção exige tempo; logo, precisa começar antes do período de chuva."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Se é inútil, não faz sentido investir mais.\n\n- **A:** Há **contraste**, e não contradição.\n- **C:** Soma **coerente**.\n- **D:** Ressalva **coerente**.\n- **E:** Conclusão **coerente**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0019",
+  "topico": "PERED-04",
+  "enunciado": "Um candidato escreveu: \"Nosso país precisa mudar, e nós, brasileiros, temos que cobrar.\" A reescrita **impessoal** que mantém a ideia é:",
+  "alternativas": {
+   "A": "\"O Brasil não precisa mudar, e ninguém deve cobrar.\"",
+   "B": "\"Nosso país precisa mudar, e a gente tem que cobrar essa mudança.\"",
+   "C": "\"Será que o Brasil precisa mudar? Será que devemos cobrar?\"",
+   "D": "\"O Brasil precisa mudar, e cabe à sociedade cobrar essa mudança.\"",
+   "E": "\"O Brasil precisa mudar, e eu, como brasileiro, vou cobrar essa mudança.\""
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Tira as marcas de primeira pessoa.\n\n- **A:** **Inverte** a ideia.\n- **B:** Continua **pessoal** e fica informal.\n- **C:** Troca a afirmação por **perguntas**.\n- **E:** **Mantém** a primeira pessoa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-04-0020",
+  "topico": "PERED-04",
+  "enunciado": "Analise as assertivas sobre coesão e assinale a alternativa que aponta a(s) correta(s).\n\nI. Sinônimos e pronomes evitam a repetição da mesma palavra.\n\nII. Quanto mais conectivos em uma frase, melhor a coesão.\n\nIII. Um conectivo com sentido errado pode prejudicar mais do que a ausência dele.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O que conta é o sentido **certo** no lugar certo. O excesso deixa o texto artificial.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PERED-02-0001",
+  "topico": "PERED-02",
+  "enunciado": "Em um texto de quatro parágrafos, a tese deve aparecer, de preferência,",
+  "alternativas": {
+   "A": "em nenhum lugar, para o leitor adivinhar.",
+   "B": "em um título separado do texto.",
+   "C": "no meio do segundo desenvolvimento.",
+   "D": "só na última linha da conclusão.",
+   "E": "no fim da introdução."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O leitor já sabe o que será defendido.\n\n- **A:** A tese precisa ser **clara**.\n- **B:** A tese faz parte do **texto**.\n- **C:** Ali cabe um **argumento**.\n- **D:** O texto ficaria **sem rumo** até o fim.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0002",
+  "topico": "PERED-02",
+  "enunciado": "A frase que abre o parágrafo de desenvolvimento e diz qual é o argumento chama-se",
+  "alternativas": {
+   "A": "vocativo.",
+   "B": "tópico frasal.",
+   "C": "nota de rodapé.",
+   "D": "rascunho.",
+   "E": "epígrafe."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Apresenta a ideia central do parágrafo.\n\n- **A:** É um **chamamento**.\n- **C:** Fica **fora** do texto.\n- **D:** É a versão **anterior** à final.\n- **E:** É a **citação** no início de uma obra.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0003",
+  "topico": "PERED-02",
+  "enunciado": "A função da conclusão é",
+  "alternativas": {
+   "A": "retomar a tese com outras palavras e fechar o texto.",
+   "B": "pedir desculpas ao leitor pela falta de tempo.",
+   "C": "fazer três perguntas para o leitor pensar.",
+   "D": "repetir a introdução, palavra por palavra.",
+   "E": "apresentar o argumento mais forte, ainda inédito no texto."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mostra a que os argumentos levaram.\n\n- **B:** **Não** cabe no texto.\n- **C:** Deixa o texto **aberto**.\n- **D:** Repetir **não** é retomar.\n- **E:** Argumento novo ali fica **sem defesa**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0004",
+  "topico": "PERED-02",
+  "enunciado": "Em um texto de até 20 linhas, o número de argumentos mais indicado é",
+  "alternativas": {
+   "A": "oito, um para cada duas linhas.",
+   "B": "dois, um em cada parágrafo de desenvolvimento.",
+   "C": "cinco, todos em um só parágrafo.",
+   "D": "nenhum, desde que haja bons exemplos e uma boa introdução ao tema.",
+   "E": "um para cada linha do texto."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Há espaço para explicar os dois.\n\n- **A:** **Não** há espaço para explicar.\n- **C:** Viram uma **lista** sem explicação.\n- **D:** Exemplo sem argumento **não** defende a tese.\n- **E:** **Não** há espaço para explicar.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0005",
+  "topico": "PERED-02",
+  "enunciado": "O tema é \"Os impactos do uso excessivo de telas na infância\". Os dois argumentos devem ser",
+  "alternativas": {
+   "A": "duas leis sobre fabricação de celulares.",
+   "B": "duas histórias pessoais do candidato com o seu primeiro celular.",
+   "C": "duas causas do barateamento dos aparelhos.",
+   "D": "dois argumentos a favor da compra de telas maiores.",
+   "E": "duas consequências desse uso."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Impactos\" pede efeitos.\n\n- **A:** **Não** respondem à palavra \"impactos\".\n- **B:** Relato **não** é argumento.\n- **C:** O tema pede **efeitos**, e não causas.\n- **D:** **Fogem** do recorte.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0006",
+  "topico": "PERED-02",
+  "enunciado": "Assinale a tese mais adequada ao tema \"Desafios para a doação de sangue no Brasil\".",
+  "alternativas": {
+   "A": "A doação de sangue salva vidas e ajuda pacientes em cirurgias, além de quem sofre acidentes graves.",
+   "B": "Este texto vai mostrar os desafios da doação de sangue.",
+   "C": "Todos devem doar sangue, pois é um gesto muito bonito e nobre.",
+   "D": "A doação esbarra na desinformação da população e na distância dos postos de coleta.",
+   "E": "O sangue é formado por plasma, glóbulos e plaquetas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Duas barreiras, como pede a palavra \"desafios\".\n\n- **A:** Trata da **importância**, e não dos desafios.\n- **B:** Só **anuncia** o tema.\n- **C:** É um **apelo**, sem apontar desafios.\n- **E:** É uma **informação** de Biologia.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0007",
+  "topico": "PERED-02",
+  "enunciado": "Na introdução \"Desde os primórdios da humanidade, o homem convive com o fogo\", o principal defeito é",
+  "alternativas": {
+   "A": "gastar linhas com uma frase genérica, que serve para quase qualquer tema.",
+   "B": "citar um fato histórico, o que é proibido em redação.",
+   "C": "usar a palavra \"fogo\", que é informal demais para o texto do concurso de bombeiro.",
+   "D": "conter erro de concordância entre \"homem\" e \"convive\".",
+   "E": "começar por um adjunto adverbial separado por vírgula."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Não leva à tese.\n\n- **B:** Fato histórico **pode** ser citado.\n- **C:** A palavra é **comum** e adequada.\n- **D:** A concordância está **correta**.\n- **E:** A vírgula está **certa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0008",
+  "topico": "PERED-02",
+  "enunciado": "Leia o desenvolvimento: \"O segundo obstáculo é a falta de treinamento. Sem preparo, a população não sabe agir nos primeiros minutos.\" Para completar o parágrafo, o passo que falta é",
+  "alternativas": {
+   "A": "uma pergunta para que o próprio leitor pense nas causas.",
+   "B": "um novo argumento, sobre a falta de viaturas nos quartéis e sobre os salários da equipe.",
+   "C": "um repertório ligado ao argumento, como a lei que leva primeiros socorros às escolas.",
+   "D": "a apresentação do tema geral ao leitor.",
+   "E": "a retomada da tese, com a palavra \"portanto\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Já há tópico frasal e explicação.\n\n- **A:** **Não** sustenta o argumento.\n- **B:** Cada parágrafo deve ter **uma** ideia.\n- **D:** Isso cabe à **introdução**.\n- **E:** Isso cabe à **conclusão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0009",
+  "topico": "PERED-02",
+  "enunciado": "O tema traz a expressão \"**Limites** do uso de drones em operações de resgate\". A abordagem mais adequada é",
+  "alternativas": {
+   "A": "falar apenas da história da aviação no Brasil.",
+   "B": "descrever as peças do drone e o modo de pilotar o aparelho.",
+   "C": "elogiar os drones do início ao fim do texto.",
+   "D": "reconhecer a utilidade, apontar o que o drone não faz e tomar posição.",
+   "E": "defender que o tema não deveria ter sido proposto pela banca, por ser técnico demais."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Tema de limites pede os dois lados e uma conclusão.\n\n- **A:** **Foge** ao recorte.\n- **B:** Vira **manual**, sem argumentar.\n- **C:** **Ignora** os limites.\n- **E:** **Não** atende à proposta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0010",
+  "topico": "PERED-02",
+  "enunciado": "Um candidato escreveu 28 linhas no rascunho e precisa cortar para 20. O corte mais adequado é",
+  "alternativas": {
+   "A": "eliminar frases que só repetem a anterior e reduzir os exemplos a um por argumento.",
+   "B": "juntar tudo em um parágrafo único, com letra menor.",
+   "C": "tirar os conectivos, que ocupam muito espaço na linha.",
+   "D": "retirar a tese e deixar somente os exemplos.",
+   "E": "apagar a conclusão inteira, que é a parte menos importante do texto e a que menos vale pontos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mantém tese, argumentos e conclusão.\n\n- **B:** Prejudica a estrutura e a **leitura**.\n- **C:** Prejudica a **coesão**.\n- **D:** O texto ficaria **sem ponto de vista**.\n- **E:** Prejudica a **estrutura**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0011",
+  "topico": "PERED-02",
+  "enunciado": "Quanto à **proposta de intervenção** na redação do CBMPE, é correto afirmar que ela",
+  "alternativas": {
+   "A": "substitui a tese, quando o tema é polêmico.",
+   "B": "deve ocupar os dois parágrafos de desenvolvimento.",
+   "C": "é obrigatória e deve ter agente, ação, meio e finalidade.",
+   "D": "é proibida e zera a redação que a apresentar.",
+   "E": "pode aparecer em uma frase na conclusão, mas não é exigida."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O edital não a cobra.\n\n- **A:** A tese é **sempre** necessária.\n- **B:** Eles são para os **argumentos**.\n- **C:** Essa é a exigência do **Enem**.\n- **D:** **Não** há essa proibição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0012",
+  "topico": "PERED-02",
+  "enunciado": "O texto de apoio informa que as mortes por afogamento são mais comuns em rios e lagos do que no mar. A melhor forma de usar essa informação é",
+  "alternativas": {
+   "A": "ignorar o texto de apoio, pois usá-lo é proibido.",
+   "B": "citar o dado na conclusão, como argumento novo.",
+   "C": "escrever com as próprias palavras e ligá-la ao argumento sobre prevenção.",
+   "D": "copiar o trecho entre aspas, ocupando cinco das vinte linhas do texto e sem comentário.",
+   "E": "contestar o dado, inventando um número diferente."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Uso produtivo do texto de apoio.\n\n- **A:** O uso é **permitido**.\n- **B:** Argumento novo fica **sem defesa** ali.\n- **D:** Cópia longa **não** conta como argumentação.\n- **E:** Dado inventado **enfraquece** o texto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0013",
+  "topico": "PERED-02",
+  "enunciado": "Assinale a abertura mais adequada para o **segundo** parágrafo de desenvolvimento.",
+  "alternativas": {
+   "A": "Portanto, conclui-se que os equipamentos precisam de manutenção todos os meses.",
+   "B": "Além disso, a falta de manutenção dos equipamentos aumenta o perigo.",
+   "C": "Respondendo à segunda pergunta da banca, a manutenção é falha.",
+   "D": "Enfim, era isso que eu tinha a dizer sobre os equipamentos.",
+   "E": "Primeiramente, cabe apresentar o tema deste texto ao leitor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Soma um novo argumento ao anterior.\n\n- **A:** Anuncia a **conclusão**.\n- **C:** Não há **perguntas** na proposta.\n- **D:** Registro **informal** de encerramento.\n- **E:** Cabe ao **início** do texto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0014",
+  "topico": "PERED-02",
+  "enunciado": "Relacione as partes do texto às funções e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Introdução.\n\n2. Desenvolvimento.\n\n3. Conclusão.\n\n( ) Explica e comprova um argumento.\n\n( ) Retoma a tese e encerra.\n\n( ) Apresenta o tema e a tese.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "1 – 3 – 2.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "3 – 2 – 1."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A introdução abre o tema e diz o que será defendido, o desenvolvimento **prova**, e a conclusão fecha.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0015",
+  "topico": "PERED-02",
+  "enunciado": "Leia a tese: \"A segurança nas praias depende de sinalização adequada e de educação dos banhistas.\" O esqueleto **coerente** com ela é",
+  "alternativas": {
+   "A": "D1: a sinalização falha expõe ao risco; D2: o banhista desinformado ignora o perigo.",
+   "B": "D1: os peixes do litoral; D2: a educação dos banhistas nas escolas.",
+   "C": "D1: a sinalização é cara; D2: a sinalização é colorida e feita de material resistente.",
+   "D": "D1: a história do turismo no litoral; D2: os preços dos hotéis na alta temporada.",
+   "E": "D1: educação; D2: educação, com outros exemplos do mesmo problema."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Cada parágrafo desenvolve um ponto anunciado.\n\n- **B:** Falta a **sinalização**.\n- **C:** Falta a **educação**.\n- **D:** **Nenhum** ponto da tese é tratado.\n- **E:** Repete um ponto e **omite** o outro.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0016",
+  "topico": "PERED-02",
+  "enunciado": "O tema é \"Caminhos para reduzir os acidentes domésticos com crianças\". Um candidato escreveu só sobre as **estatísticas** desses acidentes. O problema central é que",
+  "alternativas": {
+   "A": "ele usou dados, o que não é permitido em texto argumentativo.",
+   "B": "ele fugiu ao tipo de texto, por não contar um caso real em detalhes.",
+   "C": "ele deveria ter tratado também dos acidentes com adultos no trabalho ou no trânsito.",
+   "D": "ele deveria ter escrito em primeira pessoa, por ser tema familiar.",
+   "E": "ele mostrou o tamanho do problema, mas não apontou ações para reduzi-lo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Caminhos\" pede medidas, com o porquê.\n\n- **A:** Dados **podem** ser usados.\n- **B:** O tipo pedido **não** é narrativo.\n- **C:** O recorte é de **crianças**, em casa.\n- **D:** A **pessoa** do verbo não é o problema.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0017",
+  "topico": "PERED-02",
+  "enunciado": "Leia a conclusão: \"Portanto, a prevenção exige fiscalização e educação. Outro ponto grave, que ainda não foi citado, é a corrupção nas licitações.\" O defeito é",
+  "alternativas": {
+   "A": "a retomada da tese, que deveria ficar somente na introdução.",
+   "B": "a falta de uma pergunta final que faça o leitor refletir.",
+   "C": "a entrada de um argumento novo, sem espaço para ser explicado.",
+   "D": "o uso de \"portanto\", que indica oposição e não conclusão.",
+   "E": "o tamanho, pois toda conclusão deve ter no mínimo oito linhas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A conclusão deve só retomar e fechar.\n\n- **A:** Retomar a tese é **função** da conclusão.\n- **B:** Pergunta final **não** é necessária.\n- **D:** \"Portanto\" **indica** conclusão.\n- **E:** Em 20 linhas, bastam **3 ou 4**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0018",
+  "topico": "PERED-02",
+  "enunciado": "Leia: \"Outro impacto é a perda de aulas. As escolas alagadas fecham por semanas, e os alunos mais pobres, sem internet em casa, ficam sem estudar.\" Esse trecho",
+  "alternativas": {
+   "A": "contradiz a ideia de que a chuva provoca impactos.",
+   "B": "traz tópico frasal e explicação do porquê do argumento.",
+   "C": "é uma conclusão, pois retoma a tese com outras palavras.",
+   "D": "é uma introdução, pois apresenta o tema geral ao leitor.",
+   "E": "traz só exemplos, sem dizer qual é o argumento defendido."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A segunda frase mostra como o impacto acontece.\n\n- **A:** Ele **reforça** essa ideia.\n- **C:** Ele **desenvolve** um ponto.\n- **D:** \"Outro impacto\" indica **continuação**.\n- **E:** A **primeira frase** diz o argumento.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0019",
+  "topico": "PERED-02",
+  "enunciado": "A tese é \"A tecnologia auxilia o bombeiro, mas não substitui o preparo humano\". O parágrafo que defende a **segunda** parte dela é o que mostra que",
+  "alternativas": {
+   "A": "drones localizam vítimas em áreas de difícil acesso.",
+   "B": "os aparelhos ficaram mais baratos nos últimos anos, em todo o mundo, inclusive no Brasil.",
+   "C": "câmeras térmicas ajudam a enxergar no meio da fumaça.",
+   "D": "decisões sob pressão e o cuidado com a vítima dependem de treino e julgamento.",
+   "E": "satélites avisam sobre a chegada de tempestades."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Aponta o que a máquina não faz.\n\n- **A:** Defende a **primeira** parte.\n- **B:** **Não** defende nenhuma das partes.\n- **C:** Defende a **primeira** parte.\n- **E:** Defende a **primeira** parte.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-02-0020",
+  "topico": "PERED-02",
+  "enunciado": "Considere o tema \"A importância do trabalho voluntário em desastres\" e analise as assertivas. Assinale a alternativa que aponta a(s) correta(s).\n\nI. A palavra \"importância\" pede razões que mostrem por que o voluntariado é relevante.\n\nII. Uma tese possível é: \"O voluntariado amplia o alcance do socorro e fortalece os laços da comunidade\".\n\nIII. O texto deve, obrigatoriamente, apontar duas falhas do voluntariado.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Falhas caberiam em um tema de **desafios** ou limites. Aqui, os argumentos são razões.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

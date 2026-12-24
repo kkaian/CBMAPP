@@ -216,7 +216,7 @@ export interface RegistroRedacao {
 
 // ---- plano de estudos (calendário) ----
 
-export type TipoMeta = 'topico' | 'questoes' | 'simulado' | 'redacao' | 'livre'
+export type TipoMeta = 'topico' | 'questoes' | 'trilha' | 'simulado' | 'redacao' | 'livre'
 
 export interface MetaPlano {
   id: string
@@ -225,17 +225,30 @@ export interface MetaPlano {
   materia?: string
   n?: number // questoes: quantas
   completo?: boolean // simulado: só vale o completo
+  tema?: number // redacao: id do tema (o título fica em texto)
   texto?: string // livre
   feito?: boolean // livre: marcada à mão (as outras se cumprem sozinhas, pelo que foi estudado)
 }
 
-// Uma linha por dia e concurso com as metas ("cbmpe:2026-12-24") e uma por dia com o diário ("geral:2026-12-24").
+// Missão criada pela pessoa, que se repete a cada dia, semana ou mês.
+export interface MissaoPessoal {
+  id: string
+  texto: string
+  periodo: 'dia' | 'semana' | 'mes'
+  criadaEm: string
+  concluidas: string[] // chaves dos períodos em que foi marcada (dia, semana ou mês)
+  excluida?: boolean
+}
+
+// Uma linha por dia e concurso com as metas ("cbmpe:2026-12-24") uma por dia com o diário ("geral:2026-12-24")
+// e uma por missão pessoal ("missao:<id>", com dia vazio).
 export interface RegistroPlano {
   id: string
   dia: string // AAAA-MM-DD
   metas: MetaPlano[]
   nota: string
   preparo: string[] // véspera da prova: itens já conferidos
+  missao?: MissaoPessoal
   atualizadaEm: string
   sincronizada: 0 | 1
 }

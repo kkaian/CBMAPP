@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PERED-07-0001",
+  "topico": "PERED-07",
+  "enunciado": "A meta do **Marco do Saneamento** (Lei nº 14.026/2020) é ampliar o acesso a",
+  "alternativas": {
+   "A": "internet e telefonia móvel.",
+   "B": "transporte aéreo regional.",
+   "C": "energia solar nas residências rurais e nas escolas do campo.",
+   "D": "cinemas e teatros públicos.",
+   "E": "água potável e coleta e tratamento de esgoto."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Metas de universalização até 2033.\n\n- **A:** São **outros** serviços.\n- **B:** É da área de **transportes**.\n- **C:** É da área de **energia**.\n- **D:** São da área da **cultura**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0002",
+  "topico": "PERED-07",
+  "enunciado": "O direito ao meio ambiente ecologicamente equilibrado está na Constituição Federal, no artigo",
+  "alternativas": {
+   "A": "196",
+   "B": "225",
+   "C": "205",
+   "D": "144",
+   "E": "1º"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Impõe ao poder público e à coletividade o dever de protegê-lo.\n\n- **A:** Trata da **saúde**.\n- **C:** Trata da **educação**.\n- **D:** Trata da **segurança pública**.\n- **E:** Traz os **fundamentos** da República.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0003",
+  "topico": "PERED-07",
+  "enunciado": "Em uma redação, a ideia de **desenvolvimento sustentável** deve ser apresentada como a do desenvolvimento que",
+  "alternativas": {
+   "A": "atende ao presente sem comprometer as gerações futuras.",
+   "B": "ocorre apenas em países sem indústrias.",
+   "C": "cuida só do lucro das empresas de energia.",
+   "D": "proíbe qualquer uso dos recursos naturais.",
+   "E": "deixa os problemas de hoje para as gerações futuras resolverem."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Conceito difundido pelo Relatório Brundtland.\n\n- **B:** Vale para **todos** os países.\n- **C:** Une as dimensões **ambiental, social e econômica**.\n- **D:** O uso **responsável** é permitido.\n- **E:** É o **oposto**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0004",
+  "topico": "PERED-07",
+  "enunciado": "A falta de esgoto tratado favorece doenças como",
+  "alternativas": {
+   "A": "gripe e catapora.",
+   "B": "diabetes e hipertensão.",
+   "C": "hepatite A e leptospirose.",
+   "D": "catarata e artrose.",
+   "E": "asma e miopia."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ligadas à água contaminada.\n\n- **A:** Transmitem-se, sobretudo, pelo **ar** e contato.\n- **B:** São doenças **crônicas** não transmissíveis.\n- **D:** Ligadas, em geral, ao **envelhecimento**.\n- **E:** **Não** se transmitem pela água.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0005",
+  "topico": "PERED-07",
+  "enunciado": "Pela **Lei das Águas** (Lei nº 9.433/1997), em situação de escassez, o uso prioritário da água é para",
+  "alternativas": {
+   "A": "geração de energia elétrica e navegação.",
+   "B": "consumo humano e dessedentação de animais.",
+   "C": "lazer em represas e parques aquáticos.",
+   "D": "lavagem de ruas e enchimento de piscinas públicas.",
+   "E": "irrigação de lavouras de exportação."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Matar a sede vem primeiro.\n\n- **A:** São usos possíveis, mas **não** prioritários na escassez.\n- **C:** **Não** é a prioridade.\n- **D:** **Não** é a prioridade.\n- **E:** **Não** é a prioridade.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0006",
+  "topico": "PERED-07",
+  "enunciado": "Assinale a tese adequada ao tema \"Os impactos da falta de saneamento básico na vida da população\".",
+  "alternativas": {
+   "A": "A falta de saneamento adoece a população e afasta crianças da escola.",
+   "B": "O saneamento não avança por falta de investimento e de planejamento.",
+   "C": "É preciso construir redes de esgoto e fiscalizar as empresas.",
+   "D": "O saneamento é um assunto que merece a atenção de todos.",
+   "E": "Saneamento básico inclui água, esgoto, lixo e drenagem urbana."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Duas consequências.\n\n- **B:** São **causas** ou desafios.\n- **C:** São **medidas**.\n- **D:** É uma frase **vaga**.\n- **E:** É uma **definição**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0007",
+  "topico": "PERED-07",
+  "enunciado": "O argumento \"saneamento é saúde pública\" fica **bem explicado** em:",
+  "alternativas": {
+   "A": "as doenças existem desde a Antiguidade.",
+   "B": "o saneamento é muito importante para a saúde de todas as pessoas do país em todas as épocas.",
+   "C": "a saúde e o saneamento são duas áreas do governo.",
+   "D": "os hospitais precisam de mais médicos e de ambulâncias novas.",
+   "E": "sem esgoto tratado, a água contaminada espalha doenças e lota os postos de saúde."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mostra como uma coisa leva à outra.\n\n- **A:** **Não** explica a relação.\n- **B:** Só **repete** a ideia.\n- **C:** **Não** mostra a ligação.\n- **D:** **Desvia** do argumento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0008",
+  "topico": "PERED-07",
+  "enunciado": "Para defender que o descarte irregular de lixo **agrava alagamentos**, o melhor repertório é",
+  "alternativas": {
+   "A": "a lei do serviço voluntário.",
+   "B": "o Estatuto da Pessoa Idosa, que garante prioridade no atendimento.",
+   "C": "a Lei Geral de Proteção de Dados, que protege informações pessoais em poder das empresas.",
+   "D": "a Política Nacional de Resíduos Sólidos, que trata da destinação adequada do lixo.",
+   "E": "a Lei Kiss, sobre incêndio em locais com reunião de público."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Lei nº 12.305/2010.\n\n- **A:** Trata de **voluntariado**.\n- **B:** Trata da pessoa **idosa**.\n- **C:** Trata de **dados**, e não de lixo.\n- **E:** Trata de **incêndio**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0009",
+  "topico": "PERED-07",
+  "enunciado": "Os **conflitos pelo uso da água** em uma bacia hidrográfica ocorrem porque",
+  "alternativas": {
+   "A": "a água do rio muda de dono a cada ano, por sorteio.",
+   "B": "o volume dos rios é sempre igual, em qualquer estação.",
+   "C": "abastecimento, irrigação e energia disputam o mesmo recurso limitado.",
+   "D": "só uma cidade pode usar cada rio, segundo a lei.",
+   "E": "a lei proíbe a irrigação em todo o território nacional durante a seca."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** São usos múltiplos que competem na escassez.\n\n- **A:** A água é bem **público**.\n- **B:** O volume **varia**.\n- **D:** A gestão envolve **todos** os usuários da bacia.\n- **E:** **Não** há essa proibição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0010",
+  "topico": "PERED-07",
+  "enunciado": "\"O Brasil tem muita água; logo, não precisa se preocupar com a falta dela.\" Esse raciocínio é **frágil** porque",
+  "alternativas": {
+   "A": "a água é distribuída de forma desigual, e há regiões com seca frequente.",
+   "B": "a água do mar é usada em todas as casas do litoral.",
+   "C": "a palavra \"logo\" não pode ser usada para concluir uma ideia.",
+   "D": "o texto dissertativo não aceita raciocínios sobre geografia.",
+   "E": "o Brasil não tem rios importantes para o abastecimento da população nas cidades."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Abundância no total não significa acesso em toda parte.\n\n- **B:** **Não** é.\n- **C:** \"Logo\" **indica** conclusão.\n- **D:** **Aceita**.\n- **E:** **Tem**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0011",
+  "topico": "PERED-07",
+  "enunciado": "Um candidato afirma que uma campanha vai \"**mitigar** a poluição do rio, acabando com ela para sempre\". O erro está em",
+  "alternativas": {
+   "A": "associar campanha e meio ambiente na mesma frase.",
+   "B": "empregar o gerúndio \"acabando\" depois de uma vírgula.",
+   "C": "escrever \"rio\" com letra minúscula.",
+   "D": "usar \"mitigar\" como sinônimo de eliminar.",
+   "E": "usar \"poluição\", palavra que não existe no singular."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mitigar é diminuir, atenuar.\n\n- **A:** A associação é **adequada**.\n- **B:** A construção é **possível**.\n- **C:** Como nome comum, a minúscula está **certa**.\n- **E:** A palavra **existe** e está bem usada.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0012",
+  "topico": "PERED-07",
+  "enunciado": "O tema \"Desafios para a preservação dos manguezais\" é muito próximo de Pernambuco. Um argumento **pertinente** é:",
+  "alternativas": {
+   "A": "os manguezais protegem a costa contra a força das marés.",
+   "B": "os manguezais abrigam caranguejos e muitas espécies de peixes de valor comercial.",
+   "C": "os manguezais já inspiraram músicos e poetas do estado.",
+   "D": "os manguezais ficam em regiões de encontro entre rio e mar.",
+   "E": "a ocupação irregular e o despejo de esgoto destroem áreas de mangue."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Aponta barreiras à preservação.\n\n- **A:** É a **importância** deles.\n- **B:** É uma **característica**, e não um desafio.\n- **C:** Valor **cultural**, e não desafio.\n- **D:** É uma **informação** geográfica.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0013",
+  "topico": "PERED-07",
+  "enunciado": "A **Agenda 2030** da ONU pode ser citada em temas ambientais porque",
+  "alternativas": {
+   "A": "é um livro de Darcy Ribeiro sobre a Amazônia e seus povos.",
+   "B": "reúne objetivos de desenvolvimento sustentável, como água limpa e ação climática.",
+   "C": "é uma lei brasileira que pune o desmatamento ilegal com prisão e multa sem direito a defesa.",
+   "D": "proíbe o uso de plástico em todos os países a partir de 2020.",
+   "E": "é um calendário de provas de concursos ambientais."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São 17 objetivos.\n\n- **A:** **Não** é obra dele.\n- **C:** **Não** é lei brasileira.\n- **D:** **Não** traz essa proibição.\n- **E:** **Não** tem essa função.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0014",
+  "topico": "PERED-07",
+  "enunciado": "Relacione os instrumentos aos assuntos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Lei nº 9.433/1997.\n\n2. Lei nº 12.305/2010.\n\n3. Lei nº 9.605/1998.\n\n( ) Crimes ambientais.\n\n( ) Recursos hídricos.\n\n( ) Resíduos sólidos.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "1 – 3 – 2.",
+   "C": "2 – 3 – 1.",
+   "D": "3 – 1 – 2.",
+   "E": "3 – 2 – 1."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A Lei das Águas é de 1997; a de Crimes **Ambientais**, de 1998; a de Resíduos Sólidos, de 2010.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0015",
+  "topico": "PERED-07",
+  "enunciado": "Leia: \"O desmatamento das margens provoca assoreamento. Com o leito mais raso, o rio transborda com menos chuva.\" A relação lógica do trecho é de",
+  "alternativas": {
+   "A": "condição, já que o rio só existe se houver margens.",
+   "B": "oposição, pois a segunda frase nega o que diz a primeira.",
+   "C": "simples soma de fatos independentes, sem ligação entre si ou relação de sentido.",
+   "D": "causa e consequência em cadeia: desmatar, assorear e transbordar.",
+   "E": "comparação entre dois rios de regiões diferentes do país."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Cada fato leva ao seguinte.\n\n- **A:** **Não** é essa a relação.\n- **B:** Ela **continua** a ideia.\n- **C:** Os fatos são **ligados**.\n- **E:** Trata do **mesmo** rio.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0016",
+  "topico": "PERED-07",
+  "enunciado": "O tema é \"Caminhos para universalizar o acesso à água potável\". O parágrafo que **responde** ao tema é:",
+  "alternativas": {
+   "A": "\"A falta de água causa doenças e prejudica o aprendizado das crianças em muitas cidades.\"",
+   "B": "\"É preciso reduzir as perdas nas redes, pois a água que vaza em tubulações antigas deixa de chegar às casas.\"",
+   "C": "\"Milton Santos estudou as cidades, e as cidades precisam de água para existir.\"",
+   "D": "\"O problema da água é antigo e já foi vivido por várias civilizações ao longo da história.\"",
+   "E": "\"A água potável é aquela própria para o consumo, sem cor, sem cheiro e sem micróbios nocivos ao nosso organismo.\""
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ação com o seu porquê.\n\n- **A:** Mostra **impactos**.\n- **C:** Repertório **solto**, sem ação.\n- **D:** É **contexto** genérico.\n- **E:** É uma **definição**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0017",
+  "topico": "PERED-07",
+  "enunciado": "Leia a frase de um rascunho: \"As empresas que polui os rios devem serem punidas com rigor.\" A versão correta é:",
+  "alternativas": {
+   "A": "\"As empresas, que poluem os rios devem ser punidas com rigor.\"",
+   "B": "\"As empresas que poluem os rios devem serem punidas com rigor.\"",
+   "C": "\"As empresas que poluem os rios devem ser punidas com rigor.\"",
+   "D": "\"As empresas que polui os rios devem ser punida com rigor.\"",
+   "E": "\"As empresas que poluem os rios deve ser punidas com rigor.\""
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Poluem\" concorda com \"empresas\"; na locução, só o auxiliar flexiona.\n\n- **A:** Falta a **segunda** vírgula, e a primeira muda o sentido.\n- **B:** O infinitivo da locução **não** flexiona.\n- **D:** Falta concordância em \"poluem\" e \"**punidas**\".\n- **E:** O auxiliar deve ir ao plural: \"**devem**\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0018",
+  "topico": "PERED-07",
+  "enunciado": "Milton Santos ajuda a argumentar sobre saneamento porque sua obra permite mostrar que",
+  "alternativas": {
+   "A": "bairros pobres recebem menos serviços, e isso limita a cidadania de quem mora neles.",
+   "B": "o saneamento depende só do clima e do relevo de cada região.",
+   "C": "as cidades deixaram de ter desigualdade depois da urbanização.",
+   "D": "a água potável deve ser vendida pelo maior preço em cada bairro.",
+   "E": "a cidadania é igual em todos os lugares, qualquer que seja o serviço oferecido pela prefeitura."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O lugar interfere nos direitos.\n\n- **B:** A questão é **social** e política.\n- **C:** Ele mostra a **permanência** dela.\n- **D:** **Contraria** a visão do autor.\n- **E:** O autor aponta o **contrário**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0019",
+  "topico": "PERED-07",
+  "enunciado": "Um candidato quer usar o dado de cobertura de esgoto, mas só lembra de um percentual de anos atrás. O melhor é",
+  "alternativas": {
+   "A": "arredondar o percentual para 100%, para dar mais força ao texto.",
+   "B": "usar o percentual antigo como se fosse de hoje, sem citar o ano nem a fonte da pesquisa.",
+   "C": "desistir do tema e escrever sobre outro assunto.",
+   "D": "citar o percentual e dizer que pode estar errado.",
+   "E": "escrever que grande parte da população ainda não tem coleta de esgoto."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Afirmação verdadeira que não envelhece.\n\n- **A:** Torna a frase **falsa**.\n- **B:** O dado pode estar **desatualizado**.\n- **C:** Seria **fuga ao tema**.\n- **D:** **Enfraquece** o argumento.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-07-0020",
+  "topico": "PERED-07",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O desenvolvimento sustentável considera os aspectos ambiental, social e econômico.\n\nII. A água, segundo a Lei nº 9.433/1997, é um bem de domínio público.\n\nIII. A meta do Marco do Saneamento é atender só as capitais.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A meta é de **universalização**, para todo o país.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

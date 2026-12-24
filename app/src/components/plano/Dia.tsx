@@ -4,9 +4,10 @@ import { Barra, Card, Pill, Secao } from '../ui'
 import { concurso, ehCompleto } from '../../lib/concurso'
 import { acharTopico } from '../../lib/conteudo'
 import { diaLocal, somarDias } from '../../lib/datas'
-import { SEM_PRODUCAO, avaliarMeta, linhaDoTempo, marcarMeta, marcarPreparo, moverMeta, removerMeta, salvarNota, type Bloco } from '../../lib/plano'
+import { SEM_PRODUCAO, adicionarMeta, avaliarMeta, descreverMeta, destinoMeta, linhaDoTempo, marcarMeta, marcarPreparo, moverMeta, removerMeta, salvarNota, type Bloco } from '../../lib/plano'
 import { agruparPor } from '../../lib/stats'
-import type { MetaPlano, RegistroResposta } from '../../lib/types'
+import type { RegistroResposta } from '../../lib/types'
+import { EscolherDia, useMissoesPessoais } from '../Missoes'
 import NovaMeta from './NovaMeta'
 import { Totais, itensOuQuestoes, nomeMateria, plural, tempoCurto, type DadosPlano } from './comum'
 
@@ -39,7 +40,7 @@ export default function Dia({ d, dia, xp, outras, todasNoDia, revisoes }: {
       )}
       {esp?.tipo === 'vespera' && <Preparativos d={d} dia={dia} />}
 
-      <Metas d={d} dia={dia} todasNoDia={todasNoDia} descanso={!!esp} />
+      <Metas d={d} dia={dia} todasNoDia={todasNoDia} descanso={!!esp} revisoes={revisoes} />
 
       {!futuro && (
         <>
@@ -83,27 +84,7 @@ export default function Dia({ d, dia, xp, outras, todasNoDia, revisoes }: {
 
 // ---------- metas ----------
 
-function descrever(d: DadosPlano, m: MetaPlano): string {
-  const nome = m.topico ? `${m.topico} ${acharTopico(d.ind, m.topico)?.nome ?? ''}` : ''
-  switch (m.tipo) {
-    case 'topico': return `Ler · ${nome}`
-    case 'questoes': return `${m.n} ${itensOuQuestoes}${m.topico ? ` · ${nome}` : m.materia ? ` · ${nomeMateria(d.ind, m.materia)}` : ''}`
-    case 'simulado': return m.completo ? 'Simulado completo' : 'Fazer um simulado'
-    case 'redacao': return 'Escrever uma redação'
-    case 'livre': return m.texto ?? ''
-  }
-}
-function destino(m: MetaPlano): string | null {
-  switch (m.tipo) {
-    case 'topico': return `/t/${m.topico}`
-    case 'questoes': return m.topico ? `/quiz?modo=topico&t=${m.topico}&n=${Math.min(60, m.n!)}` : m.materia ? `/m/${m.materia}` : '/questoes'
-    case 'simulado': return '/simulados'
-    case 'redacao': return '/redacao/escrever'
-    case 'livre': return null
-  }
-}
-
-function Metas({ d, dia, todasNoDia, descanso }: { d: DadosPlano; dia: string; todasNoDia: number; descanso: boolean }) {
+function Metas({ d, dia, todasNoDia, descanso, revisoes }: { d: DadosPlano; dia: string; todasNoDia: number; descanso: boolean; revisoes: number }) {
   const nav = useNavigate()
   const [aberto, setAberto] = useState(false)
   const [menu, setMenu] = useState<string | null>(null)
@@ -112,36 +93,49 @@ function Metas({ d, dia, todasNoDia, descanso }: { d: DadosPlano; dia: string; t
   const metas = (d.planos[dia]?.metas ?? []).map((m) => ({ m, s: avaliarMeta(m, dia, p, d.lidos, d.itensDoTopico) }))
   const feitas = metas.filter((x) => x.s.feita).length
   const passado = dia < d.hoje
+  const pessoais = useMissoesPessoais(dia).itens.filter((x) => x.periodo === 'dia')
+  const pede = metas.length + pessoais.length
+  const cumpridas = feitas + pessoais.filter((x) => x.feita).length
 
   return (
     <>
-      <Secao>Metas do dia{metas.length ? ` · ${feitas} de ${metas.length}` : ''}</Secao>
+      <Secao>Metas do dia{pede ? ` · ${cumpridas} de ${pede}` : ''}</Secao>
       <Card>
+        {descanso && <Linha feita={todasNoDia > 0} titulo="Questões livres" sub={todasNoDia ? `${todasNoDia} feitas · sem cobrança neste dia` : 'sem cobrança neste dia: faça só se quiser'} progresso={0} onAbrir={dia === d.hoje ? () => nav('/questoes') : undefined} />}
         {!descanso && (
-          <Linha feita={todasNoDia >= d.meta} titulo={`Meta diária · ${d.meta} ${itensOuQuestoes}`} sub={dia > d.hoje ? 'todos os dias; muda em Perfil' : `${todasNoDia} de ${d.meta} feitas`} progresso={todasNoDia / d.meta} />
+          <Linha feita={todasNoDia >= d.meta} titulo={`Meta diária · ${d.meta} ${itensOuQuestoes}`} sub={dia > d.hoje ? 'todos os dias; muda em Perfil' : `${todasNoDia} de ${d.meta} feitas`} progresso={todasNoDia / d.meta} onAbrir={dia === d.hoje ? () => nav('/questoes') : undefined} />
         )}
+        {dia === d.hoje && !descanso && revisoes > 0 && <Linha feita={false} titulo={`Revisão · ${plural(revisoes, 'questão', 'questões')} do caderno de erros`} sub="vencem hoje" progresso={0} onAbrir={() => nav('/quiz?modo=revisao&n=20')} />}
         {metas.map(({ m, s }) => (
           <div key={m.id}>
             <Linha
-              feita={s.feita} atraso={passado && !s.feita} titulo={descrever(d, m)} sub={s.depois ? s.texto : passado && !s.feita ? `não cumprida · ${s.texto}` : s.texto} progresso={s.progresso}
+              feita={s.feita} atraso={passado && !s.feita} titulo={descreverMeta(d.ind, m)} sub={s.depois ? s.texto : passado && !s.feita ? `não cumprida · ${s.texto}` : s.texto} progresso={s.progresso}
               onMarcar={m.tipo === 'livre' ? () => void marcarMeta(dia, m.id, !m.feito) : undefined}
-              onAbrir={destino(m) ? () => nav(destino(m)!) : undefined}
+              onAbrir={destinoMeta(m) ? () => nav(destinoMeta(m)!) : undefined}
               onMenu={() => setMenu(menu === m.id ? null : m.id)}
             />
             {menu === m.id && (
               <div className="flex flex-wrap gap-2 items-center pb-3 pl-[34px] text-sm">
                 {dia !== d.hoje && !s.feita && <button type="button" onClick={() => void moverMeta(dia, d.hoje, m)} className="px-3 py-1.5 rounded-lg bg-card2">Passar para hoje</button>}
                 {dia === d.hoje && somarDias(dia, 1) < d.prova && <button type="button" onClick={() => void moverMeta(dia, somarDias(dia, 1), m)} className="px-3 py-1.5 rounded-lg bg-card2">Passar para amanhã</button>}
-                <label className="relative px-3 py-1.5 rounded-lg bg-card2">Outro dia
-                  <input type="date" aria-label="mover para" min={d.hoje} max={d.prova} defaultValue={dia} onChange={(e) => { const v = e.target.value; if (v >= d.hoje && v <= d.prova) void moverMeta(dia, v, m) }}
-                    onClick={(e) => { try { e.currentTarget.showPicker() } catch { /* navegador sem showPicker */ } }} className="absolute inset-0 opacity-0 w-full" />
-                </label>
+                <EscolherDia rotulo="Outro dia" min={d.hoje} max={d.prova} onEscolher={(v) => void moverMeta(dia, v, m)} />
                 <button type="button" onClick={() => void removerMeta(dia, m.id)} className="px-3 py-1.5 rounded-lg bg-card2 text-[#ff8a8d]">Excluir</button>
               </div>
             )}
           </div>
         ))}
-        {descanso && !metas.length && !aberto && <div className="text-suave text-sm pb-1">Sem meta de estudo neste dia.</div>}
+        {pessoais.map((x) => <Linha key={x.chave} feita={x.feita} atraso={passado && !x.feita} titulo={x.titulo} sub={x.feita ? 'missão sua · feita' : passado ? 'missão sua · não marcada' : 'missão sua · repete todo dia'} progresso={0} onMarcar={dia > d.hoje ? undefined : x.onMarcar} />)}
+        {dia === d.hoje && !aberto && d.sugestoes.length > 0 && (
+          <div className="pt-3 mt-1 border-t border-linha">
+            <div className="text-suave text-[12px] font-semibold mb-1.5">Sugestões para hoje</div>
+            {d.sugestoes.map((x) => (
+              <div key={x.tipo} className="flex items-center gap-2 py-1.5">
+                <span className="flex-1 min-w-0 text-sm">{descreverMeta(d.ind, { ...x, id: '' })}</span>
+                <button type="button" onClick={() => void adicionarMeta([dia], x)} className="shrink-0 px-3 py-1.5 rounded-lg bg-card2 text-azul text-sm font-semibold">＋ Pôr no plano</button>
+              </div>
+            ))}
+          </div>
+        )}
         {aberto
           ? <NovaMeta d={d} dia={dia} fechar={() => setAberto(false)} />
           : !passado && <button type="button" onClick={() => setAberto(true)} className="w-full text-left text-azul text-sm font-semibold pt-3 mt-1 border-t border-linha">＋ Planejar tópico, questões, simulado…</button>}
@@ -266,7 +260,7 @@ function LinhaTempo({ d, blocos }: { d: DadosPlano; blocos: Bloco[] }) {
             <div className="w-11 shrink-0 text-right text-suave text-[12px] pt-0.5">{hora(b.inicio)}</div>
             <div className="flex flex-col items-center"><i className={`w-2.5 h-2.5 rounded-full mt-1.5 ${cor[b.tipo]}`} />{i < blocos.length - 1 && <i className="w-px flex-1 bg-linha" />}</div>
             <div className="flex-1 min-w-0 pb-3 text-sm">
-              {b.tipo === 'questoes' && <><b>{nomeMateria(d.ind, b.materia!)}</b><div className="text-suave text-[13px]">{plural(b.certas! + b.erradas! + b.brancos!, 'questão', 'questões')} · <span className="text-verde">{plural(b.certas!, 'acerto', 'acertos')}</span> · <span className="text-[#ff8a8d]">{plural(b.erradas!, 'erro', 'erros')}</span> · até {hora(b.fim!)}</div><div className="text-suave text-[12px]">{b.topicos!.slice(0, 6).join(', ')}{b.topicos!.length > 6 ? ` e mais ${b.topicos!.length - 6}` : ''}</div></>}
+              {b.tipo === 'questoes' && <><b>{b.materia ? nomeMateria(d.ind, b.materia) : b.modo === 'trilha' ? 'Trilha de revisão' : b.modo === 'revisao' ? 'Caderno de erros' : 'Relâmpago'}</b><div className="text-suave text-[13px]">{plural(b.certas! + b.erradas! + b.brancos!, 'questão', 'questões')} · <span className="text-verde">{plural(b.certas!, 'acerto', 'acertos')}</span> · <span className="text-[#ff8a8d]">{plural(b.erradas!, 'erro', 'erros')}</span> · até {hora(b.fim!)}</div><div className="text-suave text-[12px]">{b.topicos!.slice(0, 6).join(', ')}{b.topicos!.length > 6 ? ` e mais ${b.topicos!.length - 6}` : ''}</div></>}
               {b.tipo === 'leitura' && <><b>Marcou como lido</b><div className="text-suave text-[13px]">{b.aba} · {b.topicos![0]} {acharTopico(d.ind, b.topicos![0])?.nome}</div></>}
               {b.tipo === 'simulado' && <><b>Entregou {b.simulado!.titulo}</b><div className="text-suave text-[13px]">{tempoCurto(b.simulado!.gastoMs)} de prova</div></>}
               {b.tipo === 'redacao' && <><b>Redação</b><div className="text-suave text-[13px]">{b.redacao!.tema} · nota {b.redacao!.npd!.toLocaleString('pt-BR', { maximumFractionDigits: 1 })} de {concurso.redacao.max}</div></>}

@@ -25,6 +25,10 @@ function contagem(principal) {
   const faltam = Math.round((Date.parse(dia) - Date.parse(hoje)) / 86400000)
   return faltam > 0 ? ` ${faltam === 1 ? 'Falta 1 dia' : `Faltam ${faltam} dias`} para a prova do ${sigla}.` : ''
 }
+// véspera e dia da prova: sem cobrança (igual ao app)
+function diasParaProva(principal) {
+  return Math.round((Date.parse((PROVAS[principal] ?? PROVAS.cbmal)[1]) - Date.parse(hoje)) / 86400000)
+}
 // permite rodar à mão para testar: HORA=19 node scripts/enviar-lembretes.mjs
 const horaAlvo = process.env.HORA ? Number(process.env.HORA) : hora
 
@@ -46,15 +50,20 @@ for (const i of inscricoes) {
        (select count(*) from public.revisoes where user_id = $1 and proxima is not null and proxima <= $2::date)::int as revisoes`,
     [i.user_id, hoje, FUSO],
   )
-  if (r.feitos >= META && r.revisoes === 0) { console.log('  meta batida, sem lembrete'); continue }
+  const faltam = diasParaProva(i.principal)
+  const vespera = faltam === 1
+  if (faltam === 0) { console.log('  dia da prova, sem lembrete'); continue }
+  if (!vespera && r.feitos >= META && r.revisoes === 0) { console.log('  meta batida, sem lembrete'); continue }
 
-  const corpo = r.feitos === 0
+  const corpo = vespera
+    ? 'Hoje é descanso, sem cobrança. Separe documento, canetas e o trajeto, e durma cedo.'
+    : r.feitos === 0
     ? `Você ainda não estudou hoje.${r.revisoes ? ` ${r.revisoes} revisões te esperam.` : ''}${contagem(i.principal)}`
     : r.feitos < META
       ? `${r.feitos} de ${META} itens hoje. Faltam ${META - r.feitos} para fechar a meta.${r.revisoes ? ` E ${r.revisoes} revisões pendentes.` : ''}`
       : `Meta batida! Ainda há ${r.revisoes} revisões no caderno de erros.`
-  const titulo = r.feitos === 0 ? '🔥 Não quebre a sequência' : '📚 Bora fechar o dia'
-  const url = r.revisoes && r.feitos >= META ? '/#/quiz?modo=revisao&n=30' : '/'
+  const titulo = vespera ? '🌙 A prova é amanhã' : r.feitos === 0 ? '🔥 Não quebre a sequência' : '📚 Bora fechar o dia'
+  const url = vespera ? '/#/plano' : r.revisoes && r.feitos >= META ? '/#/quiz?modo=revisao&n=30' : '/'
 
   try {
     await webpush.sendNotification({ endpoint: i.endpoint, keys: { p256dh: i.p256dh, auth: i.auth } }, JSON.stringify({ titulo, corpo, url, tag: 'lembrete' }))

@@ -1,4 +1,4 @@
-import { concurso, concursoDoCodigo, ehCompleto } from './concurso'
+import { DIAS_LIVRES, concurso, concursoDoCodigo, ehCompleto, ehDiaLivre } from './concurso'
 import { diaLocal, inicioSemana, somarDias } from './datas'
 import type { Armadilha, IndiceConteudo, RegistroLeitura, RegistroRedacao, RegistroResposta, RegistroRevisao, RegistroSimulado } from './types'
 
@@ -87,6 +87,7 @@ export function diasComEstudo(respostas: RegistroResposta[]): Set<string> {
 }
 
 // Dias seguidos com pelo menos 1 item. Um dia sem estudo por semana (seg–dom) é "congelado" e não quebra a sequência.
+// A véspera e o dia da prova sem estudo são pulados: não contam, não quebram e não gastam o congelamento.
 export function calcularStreak(dias: Set<string>, hoje = diaLocal()): { dias: number; congelamentoUsadoNaSemana: boolean } {
   let dia = dias.has(hoje) ? hoje : somarDias(hoje, -1)
   let total = 0
@@ -94,9 +95,11 @@ export function calcularStreak(dias: Set<string>, hoje = diaLocal()): { dias: nu
   for (let i = 0; i < 400; i++) {
     if (dias.has(dia)) {
       total++
-    } else {
+    } else if (!DIAS_LIVRES.has(dia)) {
       const semana = inicioSemana(dia)
-      const anteriorTemEstudo = dias.has(somarDias(dia, -1))
+      let anterior = somarDias(dia, -1)
+      while (DIAS_LIVRES.has(anterior) && !dias.has(anterior)) anterior = somarDias(anterior, -1)
+      const anteriorTemEstudo = dias.has(anterior)
       if (semanasComCongelamento.has(semana) || !anteriorTemEstudo || total === 0) break
       semanasComCongelamento.add(semana)
     }
@@ -175,8 +178,8 @@ export const BONUS_MATERIA: Record<string, number> = { FIS: 1.2, QUI: 1.2 }
 export const PENALIDADE_META = { dia: 20, semana: 100, trilha: 50, mes: 150 }
 // As datas de início são de cada concurso (inicioMetas, em concurso.ts): nada antes delas é cobrado.
 export const INICIO_PENALIDADES = concurso.inicioMetas
-const REGRA_CEBRASPE = 'Questão: certa soma e errada tira o mesmo valor, conforme a confiança: certeza ±10, dúvida ±6, chute ±3; branco +1. Física e Química valem 20% a mais. Item repetido vale metade; no caderno de erros o acerto vale conforme a fase (1/3, 2/3 e cheio na 3ª), e só o avanço de fase aumenta o valor; acertar um item do caderno em qualquer lugar conta como revisita. No caderno de dúvidas, acertar com certeza dá só a diferença para a dúvida (+4), e errar tira o valor normal. Leitura confirmada 10, simulado completo 100 (menores 30), redação corrigida 150. Tudo multiplicado pela sequência do dia: ×0,4 no 1º dia até ×1,0 a partir do 7º. Perder a sequência custa 30 XP por dia dela (máx. 300). Meta não cumprida no prazo: −20 (dia), −100 (7 matérias na semana), −50 (trilha da semana), −150 (cada meta do mês). Coronel aos 50.000 XP.'
-const REGRA_AOCP = 'Questão certa soma conforme a confiança: certeza +10, dúvida +6, chute +3. Errada ou em branco vale 0, porque na AOCP o erro não anula acerto. Questão repetida vale metade; no caderno de erros o acerto vale conforme a fase (1/3, 2/3 e cheio na 3ª). Leitura confirmada 10, simulado completo 100 (menores 30), redação corrigida 150. Tudo multiplicado pela sequência do dia: ×0,4 no 1º dia até ×1,0 a partir do 7º. A sequência conta o estudo nos dois concursos; perdê-la custa 30 XP por dia dela (máx. 300). Meta não cumprida no prazo: −20 (dia), −100 (7 matérias na semana), −50 (trilha da semana), −150 (cada meta do mês); no CBMPE, vale a partir de 24/12/2026. Coronel aos 50.000 XP.'
+const REGRA_CEBRASPE = 'Questão: certa soma e errada tira o mesmo valor, conforme a confiança: certeza ±10, dúvida ±6, chute ±3; branco +1. Física e Química valem 20% a mais. Item repetido vale metade; no caderno de erros o acerto vale conforme a fase (1/3, 2/3 e cheio na 3ª), e só o avanço de fase aumenta o valor; acertar um item do caderno em qualquer lugar conta como revisita. No caderno de dúvidas, acertar com certeza dá só a diferença para a dúvida (+4), e errar tira o valor normal. Leitura confirmada 10, simulado completo 100 (menores 30), redação corrigida 150. Tudo multiplicado pela sequência do dia: ×0,4 no 1º dia até ×1,0 a partir do 7º. Perder a sequência custa 30 XP por dia dela (máx. 300). Meta não cumprida no prazo: −20 (dia), −100 (7 matérias na semana), −50 (trilha da semana), −150 (cada meta do mês). A véspera e o dia da prova não cobram a meta diária nem quebram a sequência. Coronel aos 50.000 XP.'
+const REGRA_AOCP = 'Questão certa soma conforme a confiança: certeza +10, dúvida +6, chute +3. Errada ou em branco vale 0, porque na AOCP o erro não anula acerto. Questão repetida vale metade; no caderno de erros o acerto vale conforme a fase (1/3, 2/3 e cheio na 3ª). Leitura confirmada 10, simulado completo 100 (menores 30), redação corrigida 150. Tudo multiplicado pela sequência do dia: ×0,4 no 1º dia até ×1,0 a partir do 7º. A sequência conta o estudo nos dois concursos; perdê-la custa 30 XP por dia dela (máx. 300). Meta não cumprida no prazo: −20 (dia), −100 (7 matérias na semana), −50 (trilha da semana), −150 (cada meta do mês); no CBMPE, vale a partir de 24/12/2026. A véspera e o dia da prova não cobram a meta diária nem quebram a sequência. Coronel aos 50.000 XP.'
 export const REGRA_XP = concurso.multipla ? REGRA_AOCP : REGRA_CEBRASPE
 
 export function multiplicadorSequencia(dias: number): number {
@@ -255,7 +258,9 @@ export function extratoXp({ respostas, leituras, simulados = [], redacoes = [], 
     total = Math.max(0, total + ganho)
   }
   // sequência já perdida sem volta: dois ou mais dias seguidos sem estudo antes de hoje
-  if (anterior && inicio && anterior >= inicio && anterior < somarDias(hoje, -2) && !estudo.has(hoje)) {
+  let parados = 0
+  if (anterior) for (let d = somarDias(anterior, 1); d < hoje && parados < 2; d = somarDias(d, 1)) if (!DIAS_LIVRES.has(d)) parados++
+  if (anterior && inicio && anterior >= inicio && parados >= 2 && !estudo.has(hoje)) {
     const p = penalidadeQuebra(seq[anterior])
     penalidades.push({ dia: hoje, diasPerdidos: seq[anterior], xp: p })
     porDia[hoje] = (porDia[hoje] ?? 0) - p
@@ -333,6 +338,10 @@ export function xpDaRespostaNova(r: RegistroResposta, historicoDoItem: RegistroR
 export function penalidadesDeMetas(respostas: RegistroResposta[], simulados: RegistroSimulado[], redacoes: RegistroRedacao[], metaDiaria: number, hoje = diaLocal(), todas = respostas) {
   const saida: ExtratoXp['penalidadesMetas'] = []
   if (!respostas.length) return saida
+  // a cobrança termina na prova: depois dela, não vence mais nada neste concurso
+  const fim = somarDias(concurso.dataProva, 1)
+  if (hoje > fim) hoje = fim
+  const estudaOsDois = todas.length > respostas.length
   const porDia: Record<string, number> = {}
   const materiasSemana: Record<string, Record<string, number>> = {}
   let primeiro = hoje
@@ -345,7 +354,7 @@ export function penalidadesDeMetas(respostas: RegistroResposta[], simulados: Reg
   for (const r of todas) { const d = diaLocal(new Date(r.criadaEm)); porDia[d] = (porDia[d] ?? 0) + 1 }
   // dia: meta de itens
   for (let d = primeiro < INICIO_PENALIDADES.dia ? INICIO_PENALIDADES.dia : primeiro; d < hoje; d = somarDias(d, 1)) {
-    if ((porDia[d] ?? 0) < metaDiaria) saida.push({ dia: d, tipo: 'dia', descricao: `meta de ${metaDiaria} itens em ${d.split('-').reverse().join('/')}`, xp: PENALIDADE_META.dia })
+    if (!ehDiaLivre(d, estudaOsDois) && (porDia[d] ?? 0) < metaDiaria) saida.push({ dia: d, tipo: 'dia', descricao: `meta de ${metaDiaria} itens em ${d.split('-').reverse().join('/')}`, xp: PENALIDADE_META.dia })
   }
   // semana: 7 matérias (penalidade no domingo)
   for (let w = inicioSemana(primeiro < INICIO_PENALIDADES.semana ? INICIO_PENALIDADES.semana : primeiro); w < inicioSemana(hoje); w = somarDias(w, 7)) {

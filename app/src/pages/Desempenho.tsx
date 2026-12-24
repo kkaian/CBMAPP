@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Card, Carregando, Pill, Secao, StatusPill, pct } from '../components/ui'
+import { Cabecalho, Card, Carregando, Pill, Secao, StatusPill, pct } from '../components/ui'
 import { concurso } from '../lib/concurso'
 import { useIndice } from '../lib/conteudo'
 import {
@@ -18,7 +18,7 @@ export default function Desempenho() {
   if (respostas.length === 0) {
     return (
       <>
-        <h2 className="text-[22px] font-bold mb-3">Desempenho</h2>
+        <Cabecalho titulo="Desempenho" />
         <Card className="text-suave text-sm">Ainda não há respostas. Responda alguns itens e o diagnóstico aparece aqui.</Card>
       </>
     )
@@ -40,7 +40,7 @@ export default function Desempenho() {
 
   return (
     <>
-      <h2 className="text-[22px] font-bold mb-3">Desempenho</h2>
+      <Cabecalho titulo="Desempenho" />
       <div className="grid grid-cols-2 gap-2">
         <Card className="!mb-0"><div className="text-suave text-sm">Acerto geral</div><div className="text-[28px] font-bold">{pct(acertoGeral)}</div><div className="text-suave text-xs">{julgadas.length} itens julgados</div></Card>
         {concurso.erroAnula ? <Card className="!mb-0"><div className="text-suave text-sm">Nota líquida</div><div className="text-[28px] font-bold">{liquida >= 0 ? '+' : ''}{liquida.toFixed(2).replace('.', ',')}</div><div className="text-suave text-xs">(certos − errados) ÷ feitos</div></Card>

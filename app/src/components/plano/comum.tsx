@@ -1,6 +1,7 @@
 import { concurso } from '../../lib/concurso'
+import type { ItemMissao } from '../Missoes'
 import type { Producao, TopicosLidos } from '../../lib/plano'
-import type { IndiceConteudo, RegistroPlano } from '../../lib/types'
+import type { IndiceConteudo, MetaPlano, RegistroPlano } from '../../lib/types'
 
 export type Visao = 'dia' | 'semana' | 'mes' | 'geral'
 
@@ -19,6 +20,9 @@ export interface DadosPlano {
   especiais: Record<string, Especial>
   meta: number
   itensDoTopico: (t: string) => number
+  missoes: ItemMissao[] // as de agora, iguais às da tela Início
+  sugestoes: Omit<MetaPlano, 'id'>[] // para o dia de hoje
+  metasDia: Record<string, MetaPlano[]>
   irPara: (v: Visao, dia: string) => void
 }
 

@@ -51,7 +51,7 @@ export default function Topico() {
         <Pill>{itens.length} itens no banco</Pill>
       </div>
       <div className="border-l-[3px] border-amarelo bg-[#2a2716] rounded-md px-2.5 py-2 text-[13px] mb-3">
-        {itens.length || diag.respondidas ? STATUS_INFO[diag.status].recomendacao : vazio ? 'Tópico do edital ainda sem conteúdo e sem questões.' : cod?.startsWith('PERED') ? 'Leia o resumo e a teoria e treine escrevendo: a redação não tem questões, tem texto.' : 'Leia o resumo e a teoria. As questões deste tópico ainda serão produzidas.'}
+        {itens.length || diag.respondidas ? STATUS_INFO[diag.status].recomendacao : vazio ? 'Tópico do edital ainda sem conteúdo e sem questões.' : 'Leia o resumo e a teoria. As questões deste tópico ainda serão produzidas.'}
         {diag.status === 'critico' && (
           <> <a className="text-azul" target="_blank" rel="noreferrer" href={`https://www.youtube.com/results?search_query=${encodeURIComponent(`${info.nome} aula concurso`)}`}>Buscar videoaula ›</a></>
         )}

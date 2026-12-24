@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PERED-03-0001",
+  "topico": "PERED-03",
+  "enunciado": "Um candidato ficou em dúvida sobre como escrever o contrário de \"regra\". A grafia **correta** é",
+  "alternativas": {
+   "A": "Exceção.",
+   "B": "Esceção.",
+   "C": "Exeção.",
+   "D": "Exceçam.",
+   "E": "Excessão."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Com \"xc\" e \"ç\".\n\n- **B:** Falta o **x**.\n- **C:** Falta o **c** depois do x.\n- **D:** A terminação é **-ção**.\n- **E:** Mistura com \"**excesso**\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0002",
+  "topico": "PERED-03",
+  "enunciado": "Assinale a alternativa em que o verbo **haver** foi usado corretamente.",
+  "alternativas": {
+   "A": "Haviam muitos riscos na encosta.",
+   "B": "Há muitos desafios na prevenção.",
+   "C": "Hão muitos desafios na prevenção.",
+   "D": "Houveram falhas no alerta.",
+   "E": "Devem haver mais simulados nas escolas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** No sentido de existir, fica no singular.\n\n- **A:** O certo é \"**Havia**\".\n- **C:** Haver, com esse sentido, **não** vai ao plural.\n- **D:** O certo é \"**Houve**\".\n- **E:** O auxiliar também fica no singular: \"**Deve** haver\".",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0003",
+  "topico": "PERED-03",
+  "enunciado": "O uso da crase está correto em:",
+  "alternativas": {
+   "A": "O plano vale à partir de janeiro.",
+   "B": "Eles ficaram cara à cara com o fogo.",
+   "C": "O socorro chegou à pé.",
+   "D": "O atraso se deve à falta de viaturas.",
+   "E": "A equipe começou à atuar cedo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Preposição \"a\" + artigo \"a\".\n\n- **A:** **Não** há crase em \"a partir de\".\n- **B:** **Não** há crase entre palavras repetidas.\n- **C:** **Não** há crase antes de palavra masculina.\n- **E:** **Não** há crase antes de verbo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0004",
+  "topico": "PERED-03",
+  "enunciado": "Na frase \"O risco de deslizamento é ___\", a palavra que indica algo **prestes a acontecer** é",
+  "alternativas": {
+   "A": "eminente.",
+   "B": "imanente.",
+   "C": "eloquente.",
+   "D": "emergente.",
+   "E": "iminente."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Muito próximo de ocorrer.\n\n- **A:** Significa **ilustre**, elevado.\n- **B:** Significa **próprio** do ser, inseparável.\n- **C:** Significa **expressivo**, convincente.\n- **D:** Significa que **surge** ou está em ascensão.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0005",
+  "topico": "PERED-03",
+  "enunciado": "Assinale a frase em que a vírgula foi usada de forma **incorreta**.",
+  "alternativas": {
+   "A": "A ocupação desordenada das encostas, agrava os riscos.",
+   "B": "O alerta foi dado, mas poucos saíram de casa.",
+   "C": "Os bombeiros, que atuam na defesa civil, orientam a população.",
+   "D": "Nos últimos anos, as chuvas ficaram mais fortes.",
+   "E": "É preciso, portanto, investir em prevenção."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Separa o sujeito do verbo.\n\n- **B:** Vírgula **correta** antes de \"mas\".\n- **C:** Vírgulas **corretas** na oração explicativa.\n- **D:** Vírgula **correta** após o adjunto deslocado.\n- **E:** Vírgulas **corretas** no conectivo intercalado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0006",
+  "topico": "PERED-03",
+  "enunciado": "A concordância está correta em:",
+  "alternativas": {
+   "A": "Fazem dez anos que a obra parou.",
+   "B": "Existe muitos municípios sem defesa civil estruturada.",
+   "C": "Falta políticas de prevenção nas cidades.",
+   "D": "Surgem, nesse contexto, novos riscos.",
+   "E": "A maioria das casas foram construída sem projeto."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O verbo concorda com \"novos riscos\", posposto.\n\n- **A:** O certo é \"**Faz** dez anos\".\n- **B:** O certo é \"**Existem**\".\n- **C:** O certo é \"**Faltam**\".\n- **E:** O particípio deve concordar: \"foi **construída**\" ou \"foram construídas\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0007",
+  "topico": "PERED-03",
+  "enunciado": "Quanto à regência, está de acordo com a norma culta a frase:",
+  "alternativas": {
+   "A": "O morador preferiu mais ficar do que sair.",
+   "B": "Os alunos assistiram o treinamento no pátio.",
+   "C": "A população obedeceu o alerta da defesa civil.",
+   "D": "A falta de verba implica em atrasos nas obras.",
+   "E": "A medida visa ao bem-estar da população."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Visar\", no sentido de objetivar, pede \"a\".\n\n- **A:** O certo é \"preferiu ficar **a** sair\".\n- **B:** No sentido de ver, \"assistir **ao**\".\n- **C:** \"Obedecer **ao** alerta\".\n- **D:** \"Implicar\", no sentido de acarretar, dispensa o \"**em**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0008",
+  "topico": "PERED-03",
+  "enunciado": "Há **paralelismo** adequado em:",
+  "alternativas": {
+   "A": "A lei não só protege as vítimas, como punição aos culpados.",
+   "B": "É necessário investir em prevenção e em educação.",
+   "C": "O plano prevê treinar as equipes e a compra de viaturas.",
+   "D": "É necessário investir em prevenção e que se eduque a população.",
+   "E": "O curso serve para orientar moradores e prevenção de riscos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os dois termos têm a mesma construção.\n\n- **A:** Falta um **verbo** na segunda parte.\n- **C:** Mistura **verbo** com nome.\n- **D:** Mistura **nome** com oração.\n- **E:** Mistura **verbo** com nome.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0009",
+  "topico": "PERED-03",
+  "enunciado": "Assinale a alternativa em que o pronome relativo está empregado corretamente.",
+  "alternativas": {
+   "A": "Vivemos uma época onde tudo é urgente.",
+   "B": "O morador que a casa caiu recebeu ajuda.",
+   "C": "O bairro que eu moro foi alagado.",
+   "D": "Essa é a lei que o texto se refere.",
+   "E": "Essa é a lei a que o texto se refere."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Quem se refere, refere-se **a** algo.\n\n- **A:** \"Onde\" só se usa para **lugar**.\n- **B:** O certo é \"**cuja** casa\".\n- **C:** O certo é \"**em que** moro\".\n- **D:** Falta a preposição \"**a**\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0010",
+  "topico": "PERED-03",
+  "enunciado": "Na frase \"O fiscal deve ___ os dados do laudo, pois há um erro\", a lacuna deve ser preenchida por",
+  "alternativas": {
+   "A": "retificar, que significa corrigir.",
+   "B": "ratificar, que significa confirmar.",
+   "C": "mitigar, que significa apagar.",
+   "D": "ratificar, que significa corrigir.",
+   "E": "retificar, que significa confirmar."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Há erro a consertar.\n\n- **B:** Não se confirma um dado **errado**.\n- **C:** Mitigar é **atenuar**.\n- **D:** Ratificar é **confirmar**.\n- **E:** Retificar é **corrigir**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0011",
+  "topico": "PERED-03",
+  "enunciado": "Entre os trios de palavras a seguir, frequentes em redações, está todo de acordo com a ortografia oficial:",
+  "alternativas": {
+   "A": "privilégio, empecilho, paralização.",
+   "B": "privilégio, empecilho, paralisação.",
+   "C": "privilégio, enxurrada, beneficiente.",
+   "D": "privilégio, impecilho, paralisação.",
+   "E": "previlégio, empecilho, paralisação."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Grafias oficiais.\n\n- **A:** O certo é \"parali**s**ação\".\n- **C:** O certo é \"benefic**e**nte\".\n- **D:** O certo é \"**e**mpecilho\".\n- **E:** O certo é \"pr**i**vilégio\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0012",
+  "topico": "PERED-03",
+  "enunciado": "A frase \"As vítimas da enchente, precisam de abrigo, e de alimento\" fica correta quando se",
+  "alternativas": {
+   "A": "acrescenta uma vírgula depois de \"precisam\".",
+   "B": "retira só a segunda vírgula.",
+   "C": "troca \"precisam\" por \"precisa\", mantendo as duas vírgulas.",
+   "D": "retiram as duas vírgulas.",
+   "E": "retira só a primeira vírgula."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Uma separa sujeito e verbo; a outra é desnecessária antes de \"e\".\n\n- **A:** Separaria o verbo do seu **complemento**.\n- **B:** A primeira **separa** sujeito e verbo.\n- **C:** O sujeito é **plural**, e as vírgulas continuariam erradas.\n- **E:** A segunda também **não** se justifica.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0013",
+  "topico": "PERED-03",
+  "enunciado": "Em qual alternativa a troca proposta mantém a frase correta e o sentido?",
+  "alternativas": {
+   "A": "\"Mitigar os danos\" por \"Acabar com os danos\".",
+   "B": "\"Existem falhas no sistema\" por \"Hão falhas no sistema\".",
+   "C": "\"Existem falhas no sistema\" por \"Há falhas no sistema\".",
+   "D": "\"Há dois anos\" por \"A dois anos\", para tempo passado.",
+   "E": "\"Infringir a lei\" por \"Infligir a lei\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \"Existir\" concorda, e \"haver\" fica no singular.\n\n- **A:** Mitigar é só **atenuar**.\n- **B:** \"Haver\" **não** flexiona nesse sentido.\n- **D:** Tempo passado pede \"**há**\".\n- **E:** Infligir é **aplicar** pena ou castigo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0014",
+  "topico": "PERED-03",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) \"É necessária a participação de todos\" está correta, pois há artigo antes de \"participação\".\n\n( ) \"É necessário participação de todos\" está errada, pois o adjetivo deve sempre concordar com o nome.\n\n( ) \"Cheguei à comunidade\" tem crase, pois \"chegar\" pede a preposição \"a\" e \"comunidade\" admite artigo.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "V – F – V.",
+   "D": "F – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Sem artigo ou outro determinante, a expressão fica **invariável**: \"é necessário participação\".",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0015",
+  "topico": "PERED-03",
+  "enunciado": "Leia: \"A falta de fiscalização e a ausência de treinamento, que ocorre em muitos prédios antigos, contribui para tragédias.\" Reescrito de acordo com a norma, o trecho fica:",
+  "alternativas": {
+   "A": "\"A falta de fiscalização e a ausência de treinamento que, ocorrem em muitos prédios antigos, contribuem para tragédias.\"",
+   "B": "\"A falta de fiscalização e a ausência de treinamento, que ocorre em muitos prédios antigos, contribuíram à tragédias.\"",
+   "C": "\"A falta de fiscalização e a ausência de treinamento, que ocorrem em muitos prédios antigos contribui para tragédias.\"",
+   "D": "\"A falta de fiscalização e a ausência de treinamento, que ocorrem em muitos prédios antigos, contribuem para tragédias.\"",
+   "E": "\"A falta de fiscalização, e a ausência de treinamento, que ocorrem em muitos prédios antigos contribuem para tragédias.\""
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O sujeito é composto, e os dois verbos vão ao plural.\n\n- **A:** A vírgula separa \"que\" do **verbo**.\n- **B:** Há crase indevida: \"à\" singular antes de **plural**.\n- **C:** Falta uma **vírgula**, e \"contribui\" deve ir ao plural.\n- **E:** Falta a vírgula que **fecha** a oração explicativa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0016",
+  "topico": "PERED-03",
+  "enunciado": "Assinale a alternativa em que **todas** as ocorrências de crase estão corretas.",
+  "alternativas": {
+   "A": "As 18 horas, a equipe voltou à base e deu apoio às famílias.",
+   "B": "Às 18 horas, a equipe voltou à base e passou à apoiar as famílias.",
+   "C": "Às 18 horas, a equipe voltou à base e deu apoio às famílias.",
+   "D": "Às 18 horas, a equipe voltou à base e deu apoio à famílias.",
+   "E": "À equipe voltou à base às 18 horas e deu apoio às famílias."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Hora determinada; \"voltar a\" + \"a base\"; \"dar apoio a\" + \"as famílias\".\n\n- **A:** A hora determinada pede \"**às**\".\n- **B:** **Não** há crase antes de verbo.\n- **D:** Antes de plural sem artigo, só \"**a**\"; com artigo, \"às\".\n- **E:** O sujeito \"a equipe\" **não** leva crase.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0017",
+  "topico": "PERED-03",
+  "enunciado": "A frase \"Os moradores que receberam o alerta saíram a tempo\" muda de sentido se \"que receberam o alerta\" vier entre vírgulas, pois",
+  "alternativas": {
+   "A": "passa a indicar que nenhum dos moradores recebeu o alerta.",
+   "B": "passa a indicar que todos os moradores receberam o alerta.",
+   "C": "passa a indicar que só alguns receberam o alerta.",
+   "D": "a frase fica incorreta, por separar o sujeito do verbo.",
+   "E": "o verbo \"saíram\" passa a concordar com \"alerta\"."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A oração deixa de restringir e passa a explicar.\n\n- **A:** A oração continua **afirmativa**.\n- **C:** Esse é o sentido **sem** vírgulas.\n- **D:** Duas vírgulas **podem** isolar a oração explicativa.\n- **E:** O **sujeito** continua \"os moradores\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0018",
+  "topico": "PERED-03",
+  "enunciado": "Um candidato repete, em várias redações, erros como \"à partir\", \"à realizar\" e \"à você\". Para corrigir o padrão, a regra que mais lhe ajuda é:",
+  "alternativas": {
+   "A": "há crase sempre que a palavra seguinte termina com a letra \"a\".",
+   "B": "há crase em toda expressão que indica tempo, lugar ou modo de agir.",
+   "C": "a crase indica que a vogal deve ser lida com mais força.",
+   "D": "a crase é opcional, e o candidato pode usá-la como preferir.",
+   "E": "só há crase quando a preposição \"a\" encontra o artigo \"a\" (ou \"as\")."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Verbos e \"você\" não aceitam artigo feminino.\n\n- **A:** A **terminação** não define a crase.\n- **B:** \"A pé\" e \"a partir de\" **não** têm.\n- **C:** Ela marca a **fusão** de dois \"a\".\n- **D:** Só é opcional em **poucos** casos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0019",
+  "topico": "PERED-03",
+  "enunciado": "Leia: \"O município infringiu multa à empresa que descriminou trabalhadores e ratificou o erro no contrato, corrigindo-o.\" O número de palavras usadas com **sentido inadequado** é",
+  "alternativas": {
+   "A": "três.",
+   "B": "uma.",
+   "C": "nenhuma.",
+   "D": "quatro.",
+   "E": "duas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \"Infligiu\", \"discriminou\" e \"retificou\" seriam as certas.\n\n- **B:** Há **outras** duas além dela.\n- **C:** As três são **parônimos** trocados.\n- **D:** \"Corrigindo-o\" está **adequado**.\n- **E:** Há **mais** uma.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-03-0020",
+  "topico": "PERED-03",
+  "enunciado": "Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Em \"Os bombeiros assistiram ao vídeo\", o verbo tem sentido de ver.\n\nII. Em \"Haverão novas turmas\", o verbo deveria estar no singular.\n\nIII. Em \"A maioria dos moradores saiu\", o verbo deveria estar, obrigatoriamente, no plural.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Com \"a maioria dos moradores\", valem o singular e o **plural**. O certo na II é \"Haverá novas turmas\".",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

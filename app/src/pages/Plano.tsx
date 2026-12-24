@@ -1,22 +1,22 @@
 import { useEffect, useMemo, useRef } from 'react'
-import { useNavigationType, useSearchParams } from 'react-router-dom'
+import { useNavigate, useNavigationType, useSearchParams } from 'react-router-dom'
 import Dia from '../components/plano/Dia'
 import { Geral, Mes, Semana } from '../components/plano/Visoes'
 import { SELO, ddmm, diaSemana, fundoProducao, nomeMes, type DadosPlano, type Especial, type Visao } from '../components/plano/comum'
 import { Carregando } from '../components/ui'
 import { concurso, concursoDoCodigo, outroConcurso } from '../lib/concurso'
-import { useAsync, useIndice } from '../lib/conteudo'
+import { useIndice } from '../lib/conteudo'
 import { diaLocal, diasEntre, inicioSemana, somarDias } from '../lib/datas'
-import { idPlano, intervalo, producaoPorDia, somarMes, topicosLidos } from '../lib/plano'
-import { estaNoCaderno, extratoXp } from '../lib/stats'
-import type { IndiceConteudo } from '../lib/types'
+import { montarMissoes } from '../lib/missoes'
+import { idPlano, intervalo, metasPorDia, producaoPorDia, somarMes, topicosLidos } from '../lib/plano'
+import { estaNoCaderno, extratoXp, revisoesPendentes } from '../lib/stats'
 import { useLeituras, useMetaDiaria, usePlanos, useRedacoes, useRespostas, useRevisoes, useSimuladosConcluidos, useTodasRespostas } from '../lib/useDados'
 
 const VISOES: { id: Visao; rotulo: string }[] = [{ id: 'dia', rotulo: 'Dia' }, { id: 'semana', rotulo: 'Semana' }, { id: 'mes', rotulo: 'Mês' }, { id: 'geral', rotulo: 'Geral' }]
 
 export default function Plano() {
   const { dados: ind, erro } = useIndice()
-  const outro = useAsync<IndiceConteudo>(() => fetch(outroConcurso.indice).then((r) => r.json()), [])
+  const nav = useNavigate()
   const respostas = useRespostas()
   const todas = useTodasRespostas()
   const leituras = useLeituras()
@@ -54,7 +54,7 @@ export default function Plano() {
   if (erro) return <Carregando texto={erro} />
   if (!ind || !base || !todas || !registros || !revisoes) return <Carregando />
 
-  const prova = ind.edital.dataProva
+  const prova = concurso.dataProva
   const primeiro = Object.keys(base.producao).sort()[0] ?? hoje
   const ultimo = prova > hoje ? prova : hoje
   const inicio = `${(primeiro < hoje ? primeiro : hoje).slice(0, 7)}-01`
@@ -75,10 +75,11 @@ export default function Plano() {
     especiais[data] = { tipo: 'prova', sigla }
   }
   // a prova do outro concurso só aparece para quem também estuda para ele
-  if (outro.dados && todas.length > (respostas?.length ?? 0)) marcar(outro.dados.edital.dataProva, outroConcurso.sigla)
+  if (todas.length > (respostas?.length ?? 0)) marcar(outroConcurso.dataProva, outroConcurso.sigla)
   marcar(prova, concurso.sigla)
 
-  const d: DadosPlano = { ind, hoje, prova: ultimo, primeiro: inicio, producao: base.producao, lidos: base.lidos, planos, notas, especiais, meta, itensDoTopico: base.itensDoTopico, irPara: ir }
+  const { itens: missoes, sugestoes } = montarMissoes({ ind, respostas: respostas!, todas, revisoes, leituras: leituras!, simulados: simulados!, redacoes: redacoes!, planos: registros, metaDiaria: meta, nav })
+  const d: DadosPlano = { missoes, sugestoes, metasDia: metasPorDia(registros), ind, hoje, prova: ultimo, primeiro: inicio, producao: base.producao, lidos: base.lidos, planos, notas, especiais, meta, itensDoTopico: base.itensDoTopico, irPara: ir }
 
   const semana = inicioSemana(dia)
   const mes = dia.slice(0, 7)
@@ -142,7 +143,7 @@ export default function Plano() {
               </button>
             ))}
           </div>
-          <Dia d={d} dia={dia} xp={xp[dia] ?? 0} outras={porDiaTodas[dia]?.outro ?? 0} todasNoDia={porDiaTodas[dia]?.todas ?? 0} revisoes={revisoes.filter((r) => estaNoCaderno(r) && r.proxima === dia).length} />
+          <Dia d={d} dia={dia} xp={xp[dia] ?? 0} outras={porDiaTodas[dia]?.outro ?? 0} todasNoDia={porDiaTodas[dia]?.todas ?? 0} revisoes={(dia === hoje ? revisoesPendentes(revisoes) : revisoes.filter((r) => estaNoCaderno(r) && r.proxima === dia)).length} />
         </>
       )}
       {visao === 'semana' && <Semana d={d} dia={dia} />}

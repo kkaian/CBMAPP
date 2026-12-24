@@ -1,3 +1,4 @@
+import { somarDias } from './datas'
 import type { RegistroRedacao, RegistroSimulado } from './types'
 
 // O app atende dois concursos. Cada um tem edital, banco, diagnóstico, XP e histórico próprios.
@@ -13,6 +14,7 @@ export interface Concurso {
   cargo: string
   banca: string
   indice: string
+  dataProva: string // igual à do edital (o build confere)
   multipla: boolean // múltipla escolha de A a E (senão, Certo ou Errado)
   erroAnula: boolean // item errado anula um certo
   itensProva: number
@@ -33,7 +35,7 @@ const MIN = 60_000
 
 export const CONCURSOS: Record<ConcursoId, Concurso> = {
   cbmal: {
-    id: 'cbmal', sigla: 'CBMAL', nome: 'Bombeiros de Alagoas', cargo: 'Praça Combatente', banca: 'Cebraspe', indice: '/data/index.json',
+    id: 'cbmal', sigla: 'CBMAL', nome: 'Bombeiros de Alagoas', cargo: 'Praça Combatente', banca: 'Cebraspe', indice: '/data/index.json', dataProva: '2027-01-24',
     multipla: false, erroAnula: true, itensProva: 120, limiteCompletoMs: 270 * MIN,
     mini: { dist: { PT: 3, ING: 1, INF: 2, MAT: 2, RLM: 2, LEG: 1, CDH: 1, FIS: 5, QUI: 5, BIO: 5, MEC: 3 }, limiteMs: 40 * MIN },
     porItemMs: 80_000,
@@ -47,7 +49,7 @@ export const CONCURSOS: Record<ConcursoId, Concurso> = {
     redacao: { materia: 'RED', max: 30, minimo: 15, linhasMin: 0, linhasMax: 30, porCriterio: false, metas: [15, 18, 20, 22, 25, 28] },
   },
   cbmpe: {
-    id: 'cbmpe', sigla: 'CBMPE', nome: 'Bombeiros de Pernambuco', cargo: 'Soldado', banca: 'AOCP', indice: '/data/index-cbmpe.json',
+    id: 'cbmpe', sigla: 'CBMPE', nome: 'Bombeiros de Pernambuco', cargo: 'Soldado', banca: 'AOCP', indice: '/data/index-cbmpe.json', dataProva: '2027-02-28',
     multipla: true, erroAnula: false, itensProva: 60, limiteCompletoMs: 240 * MIN, // a prova tem 5h com a redação: 1h fica para ela
     mini: { dist: { PEPT: 5, PEINF: 3, PEMAT: 5, PERLM: 2, PEFIS: 3, PEBIO: 2, PEDCO: 5, PEATU: 3, PEHIS: 2 }, limiteMs: 75 * MIN },
     porItemMs: 150_000,
@@ -111,5 +113,12 @@ export const doConcurso = <T extends { topico: string }>(lista: T[], id: Concurs
 export const registrosDoConcurso = <T extends Pick<RegistroSimulado | RegistroRedacao, 'concurso'>>(lista: T[], id: ConcursoId = concurso.id) => lista.filter((x) => (x.concurso ?? 'cbmal') === id)
 
 export const outroConcurso: Concurso = CONCURSOS[concurso.id === 'cbmal' ? 'cbmpe' : 'cbmal']
+
+// Véspera (descanso) e dia da prova: não cobram meta nem quebram a sequência. Estudar neles continua valendo XP.
+const livresDe = (c: Concurso) => [somarDias(c.dataProva, -1), c.dataProva]
+const LIVRES_DAQUI = new Set(livresDe(concurso))
+export const DIAS_LIVRES = new Set(Object.values(CONCURSOS).flatMap(livresDe))
+// a folga da outra prova só vale para quem também estuda para ela
+export const ehDiaLivre = (dia: string, estudaOsDois: boolean) => (estudaOsDois ? DIAS_LIVRES : LIVRES_DAQUI).has(dia)
 
 export const ehCompleto = (s: Pick<RegistroSimulado, 'itens' | 'concurso'>) => s.itens.length >= CONCURSOS[s.concurso ?? 'cbmal'].itensProva

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PERED-08-0001",
+  "topico": "PERED-08",
+  "enunciado": "A **Lei Lucas** (Lei nº 13.722/2018) trata",
+  "alternativas": {
+   "A": "do uso obrigatório do cinto de segurança e do capacete.",
+   "B": "da doação de órgãos entre familiares.",
+   "C": "do porte de arma por agentes públicos.",
+   "D": "da prevenção de incêndio em boates.",
+   "E": "da capacitação em primeiros socorros nas escolas."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Alcança professores e funcionários.\n\n- **A:** É tema do **Código de Trânsito**.\n- **B:** É tema de **outra** lei.\n- **C:** É tema de **outra** lei.\n- **D:** É a **Lei Kiss**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0002",
+  "topico": "PERED-08",
+  "enunciado": "O número de telefone do **Corpo de Bombeiros** é",
+  "alternativas": {
+   "A": "192",
+   "B": "193",
+   "C": "199",
+   "D": "190",
+   "E": "188"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Emergências de incêndio e salvamento.\n\n- **A:** É do **SAMU**.\n- **C:** É da **Defesa Civil**.\n- **D:** É da **Polícia Militar**.\n- **E:** É do **CVV**, de apoio emocional.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0003",
+  "topico": "PERED-08",
+  "enunciado": "A campanha **Maio Amarelo** tem como tema",
+  "alternativas": {
+   "A": "a segurança no trânsito.",
+   "B": "a prevenção do câncer de próstata.",
+   "C": "a doação de leite materno.",
+   "D": "a prevenção do câncer de mama.",
+   "E": "o combate à raiva em animais."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Busca reduzir mortes e acidentes.\n\n- **B:** É tema do **Novembro Azul**.\n- **C:** É tema do **Agosto Dourado**.\n- **D:** É tema do **Outubro Rosa**.\n- **E:** É tema de campanhas de **vacinação** animal.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0004",
+  "topico": "PERED-08",
+  "enunciado": "Para o tema \"Combate à dengue\", a medida que ataca diretamente o criadouro do mosquito é",
+  "alternativas": {
+   "A": "evitar contato com animais domésticos.",
+   "B": "eliminar a água parada.",
+   "C": "fechar as escolas durante o verão.",
+   "D": "beber mais água durante o dia.",
+   "E": "usar máscara em locais públicos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O *Aedes aegypti* põe ovos em recipientes com água.\n\n- **A:** Eles **não** transmitem dengue.\n- **C:** **Não** elimina o criadouro.\n- **D:** Ajuda na **hidratação**, e não no controle do mosquito.\n- **E:** A dengue **não** se transmite pelo ar.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0005",
+  "topico": "PERED-08",
+  "enunciado": "O caso da boate Kiss é repertório **adequado** para defender que",
+  "alternativas": {
+   "A": "normas de segurança só protegem quando são cumpridas e fiscalizadas.",
+   "B": "incêndios em locais fechados não podem ser evitados.",
+   "C": "a responsabilidade é sempre só de quem frequenta o local.",
+   "D": "casas noturnas deveriam ser proibidas em todas as cidades do país, sem exceção.",
+   "E": "as saídas de emergência atrapalham a segurança do público."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** As falhas transformaram o fogo em tragédia.\n\n- **B:** O caso mostra o que **poderia** ser evitado.\n- **C:** A responsabilidade maior é de **quem** mantém e fiscaliza.\n- **D:** Conclusão **exagerada**.\n- **E:** Elas **salvam** vidas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0006",
+  "topico": "PERED-08",
+  "enunciado": "Assinale a tese adequada ao tema \"A importância dos primeiros socorros para a população\".",
+  "alternativas": {
+   "A": "É preciso criar cursos em escolas, empresas e igrejas do país.",
+   "B": "Primeiros socorros são os cuidados iniciais dados a uma vítima.",
+   "C": "Os primeiros socorros devem ser feitos com luvas e material limpo.",
+   "D": "Poucas pessoas aprendem primeiros socorros por falta de cursos gratuitos no bairro em que moram.",
+   "E": "O preparo do cidadão reduz o tempo sem atendimento e evita condutas que agravam o quadro."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Duas razões da importância.\n\n- **A:** É uma **medida**.\n- **B:** É uma **definição**.\n- **C:** É uma **orientação** técnica.\n- **D:** É um **desafio**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0007",
+  "topico": "PERED-08",
+  "enunciado": "Em temas de **dependência química**, a abordagem mais adequada é tratar o assunto como",
+  "alternativas": {
+   "A": "assunto sem solução, sobre o qual não vale a pena escrever em uma prova.",
+   "B": "falta de caráter de quem usa drogas.",
+   "C": "questão de saúde pública, que pede prevenção, cuidado e apoio.",
+   "D": "piada, para deixar o texto mais leve.",
+   "E": "problema que só atinge famílias pobres."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Evita o tom moralista.\n\n- **A:** **Esvazia** o argumento.\n- **B:** É julgamento **preconceituoso**.\n- **D:** Registro **inadequado**.\n- **E:** Generalização **falsa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0008",
+  "topico": "PERED-08",
+  "enunciado": "\"Muitos acidentes de trânsito decorrem do excesso de velocidade. ___, a fiscalização eletrônica ajuda a salvar vidas.\" A lacuna é bem preenchida por",
+  "alternativas": {
+   "A": "Por outro lado.",
+   "B": "A não ser que.",
+   "C": "Embora.",
+   "D": "Por isso.",
+   "E": "Todavia."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Liga o problema à medida que o enfrenta.\n\n- **A:** Indicaria **contraste**.\n- **B:** Indicaria **condição**.\n- **C:** Pediria uma ideia **contrária**.\n- **E:** Indicaria **oposição**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0009",
+  "topico": "PERED-08",
+  "enunciado": "Um texto afirma: \"A saúde mental dos profissionais de emergência também precisa de cuidado.\" O argumento que **explica** a afirmação é:",
+  "alternativas": {
+   "A": "os profissionais de emergência usam farda e trabalham em equipe.",
+   "B": "os quartéis precisam de reforma e de novas viaturas.",
+   "C": "existem muitas profissões difíceis no mundo de hoje.",
+   "D": "o contato frequente com mortes e tragédias causa sofrimento que nem sempre é percebido.",
+   "E": "a saúde é um direito previsto na Constituição para todos os brasileiros e também para os servidores."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Mostra o porquê.\n\n- **A:** **Não** explica a necessidade.\n- **B:** Trata de **outro** problema.\n- **C:** É **vago**.\n- **E:** É repertório, mas **não** explica o caso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0010",
+  "topico": "PERED-08",
+  "enunciado": "A frase \"A vistoria do corpo de bombeiros é mera burocracia\" pode ser **contestada** com o argumento de que ela",
+  "alternativas": {
+   "A": "existe apenas para edifícios residenciais de grande altura.",
+   "B": "só interessa ao dono do estabelecimento comercial.",
+   "C": "identifica falhas antes que o fogo comece.",
+   "D": "serve para arrecadar dinheiro para o governo.",
+   "E": "demora alguns dias e exige documentos do responsável."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Prevenir custa menos vidas do que combater.\n\n- **A:** Alcança também **outros** locais.\n- **B:** Protege **todo** o público.\n- **D:** **Reforça** a crítica.\n- **E:** **Reforça** a crítica.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0011",
+  "topico": "PERED-08",
+  "enunciado": "Assinale a alternativa que traz um **obstáculo** ao cuidado com a saúde mental no Brasil.",
+  "alternativas": {
+   "A": "O preconceito, que leva muitas pessoas a esconder o sofrimento.",
+   "B": "A melhora de quem recebe acompanhamento adequado.",
+   "C": "A rede de atenção psicossocial, que oferece atendimento gratuito.",
+   "D": "As campanhas que falam do tema em escolas.",
+   "E": "O diálogo aberto dentro das famílias e das escolas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Barreira ao pedido de ajuda.\n\n- **B:** É um **resultado** positivo.\n- **C:** É um **recurso**.\n- **D:** São uma **medida** positiva.\n- **E:** É um **apoio**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0012",
+  "topico": "PERED-08",
+  "enunciado": "\"Na parada cardíaca, cada minuto conta.\" Para desenvolver essa ideia em um parágrafo, a melhor continuação é:",
+  "alternativas": {
+   "A": "\"No entanto, o tempo não interfere no atendimento.\"",
+   "B": "\"Por isso, as pessoas devem comprar relógios melhores.\"",
+   "C": "\"O coração é um órgão muscular que fica no centro do tórax.\"",
+   "D": "\"O minuto tem sessenta segundos, e a hora tem sessenta minutos, o que vale para qualquer lugar do mundo e para qualquer situação.\"",
+   "E": "\"Quando alguém treinado inicia a massagem até a chegada do socorro, a chance de sobrevivência aumenta.\""
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Explica o valor do tempo.\n\n- **A:** **Contradiz** a ideia.\n- **B:** Conclusão **sem** relação.\n- **C:** É **Biologia**, e não argumento.\n- **D:** Informação **sem** valor para o argumento.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0013",
+  "topico": "PERED-08",
+  "enunciado": "Para o tema \"Desafios da segurança no trânsito\", o par de argumentos **adequado** é",
+  "alternativas": {
+   "A": "mortes de jovens e gastos com hospitais.",
+   "B": "imprudência dos condutores e fiscalização insuficiente.",
+   "C": "uso de cinto e respeito aos sinais.",
+   "D": "beleza das estradas e turismo rodoviário pelo interior do país.",
+   "E": "história do automóvel e tipos de motor."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** São duas barreiras.\n\n- **A:** São **impactos**.\n- **C:** São **medidas** de prevenção.\n- **D:** **Fogem** do recorte.\n- **E:** **Fogem** do recorte.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0014",
+  "topico": "PERED-08",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O Setembro Amarelo é uma campanha de valorização da vida.\n\n( ) A dengue pode ser transmitida pelo aperto de mão.\n\n( ) A segurança pública é tratada no artigo 144 da Constituição Federal.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "V – F – V.",
+   "D": "F – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A dengue é transmitida pela picada do **mosquito** infectado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0015",
+  "topico": "PERED-08",
+  "enunciado": "Leia: \"A prevenção de incêndios é responsabilidade do Estado, que fiscaliza; dos donos, que cumprem as normas; e do público, que respeita a lotação.\" A ideia que **resume** o trecho é a de",
+  "alternativas": {
+   "A": "responsabilidade exclusiva do poder público.",
+   "B": "culpa do público pelos incêndios que ocorrem em locais fechados.",
+   "C": "conflito entre os donos e os fiscais.",
+   "D": "responsabilidade compartilhada.",
+   "E": "ausência de responsáveis pela segurança."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Cada parte tem um dever.\n\n- **A:** O trecho cita **três** responsáveis.\n- **B:** Ele **não** é o único citado.\n- **C:** **Não** há conflito no trecho.\n- **E:** O trecho **aponta** os responsáveis.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0016",
+  "topico": "PERED-08",
+  "enunciado": "O tema é \"Os impactos dos acidentes de trânsito na saúde pública\". O argumento que **melhor** se ajusta é:",
+  "alternativas": {
+   "A": "muitos motoristas dirigem cansados, o que aumenta o risco de colisão.",
+   "B": "as multas deveriam ser mais altas para quem bebe e dirige.",
+   "C": "o trânsito das cidades grandes irrita os motoristas no horário de pico e na véspera de feriados.",
+   "D": "os carros modernos têm mais itens de segurança que os antigos.",
+   "E": "as vítimas ocupam leitos e cirurgias, o que atrasa o atendimento de outros pacientes."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Liga o acidente ao sistema de saúde.\n\n- **A:** É **causa** do acidente.\n- **B:** É **medida**.\n- **C:** **Não** trata da saúde pública.\n- **D:** **Não** trata do impacto.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0017",
+  "topico": "PERED-08",
+  "enunciado": "Assinale o trecho com **melhor** coesão e correção.",
+  "alternativas": {
+   "A": "\"Faltam cursos de primeiros socorros; por isso, muitos não sabe agir diante de um engasgo.\"",
+   "B": "\"Faltam cursos de primeiros socorros, onde muitos não sabem agir diante de um engasgo.\"",
+   "C": "\"Faltam cursos de primeiros socorros; por isso, muitos não sabem agir diante de um engasgo.\"",
+   "D": "\"Falta cursos de primeiros socorros; por isso, muitos não sabem agir diante de um engasgo.\"",
+   "E": "\"Faltam cursos de primeiros socorros; porém, muitos não sabem agir diante de um engasgo.\""
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Conectivo e concordância adequados.\n\n- **A:** O certo é \"**sabem**\".\n- **B:** Uso errado de \"**onde**\".\n- **D:** O certo é \"**Faltam**\".\n- **E:** \"Porém\" cria **oposição** falsa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0018",
+  "topico": "PERED-08",
+  "enunciado": "Um candidato quer escrever que o Brasil tem muitas mortes no trânsito, sem saber o número. A frase **mais segura** é:",
+  "alternativas": {
+   "A": "\"O trânsito brasileiro ainda mata milhares de pessoas por ano.\"",
+   "B": "\"O trânsito brasileiro é o único do mundo que mata pessoas.\"",
+   "C": "\"Dizem por aí que morre gente demais no trânsito brasileiro.\"",
+   "D": "\"O trânsito brasileiro matou 412.306 pessoas só no mês passado.\"",
+   "E": "\"Ninguém sabe se o trânsito brasileiro mata, mas deve matar.\""
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Verdadeira e sem número arriscado.\n\n- **B:** Afirmação **falsa**.\n- **C:** **Informal** e sem fonte.\n- **D:** Número **inventado**.\n- **E:** **Enfraquece** o argumento.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0019",
+  "topico": "PERED-08",
+  "enunciado": "A tese é: \"A educação previne mais do que a punição\". Para ser **convincente**, o texto deve",
+  "alternativas": {
+   "A": "evitar qualquer comparação entre educação e punição.",
+   "B": "reconhecer o papel da punição e mostrar por que educar tem efeito mais duradouro.",
+   "C": "falar somente da punição, em todos os parágrafos do desenvolvimento.",
+   "D": "afirmar que toda punição é inútil e deveria acabar em todos os casos previstos em lei.",
+   "E": "citar dez exemplos de escolas, sem explicar nenhum deles."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Comparar exige tratar dos dois lados.\n\n- **A:** A tese **é** uma comparação.\n- **C:** **Não** defende a tese.\n- **D:** **Exagera**, e a tese não diz isso.\n- **E:** Exemplos sem **explicação** não provam.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-08-0020",
+  "topico": "PERED-08",
+  "enunciado": "Analise as assertivas sobre temas de segurança e saúde e assinale a alternativa que aponta a(s) correta(s).\n\nI. Expressões como \"cultura de prevenção\" pedem explicação para virar argumento.\n\nII. A Lei Kiss trata do atendimento a vítimas de violência doméstica.\n\nIII. Tom moralista e preconceituoso prejudica a argumentação.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A Lei Kiss trata de prevenção e combate a **incêndio** em locais de reunião de público.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

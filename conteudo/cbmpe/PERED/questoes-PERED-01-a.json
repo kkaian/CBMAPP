@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PERED-01-0001",
+  "topico": "PERED-01",
+  "enunciado": "A redação do concurso de Soldado do CBMPE deve ser escrita no tipo",
+  "alternativas": {
+   "A": "narrativo.",
+   "B": "dissertativo-argumentativo.",
+   "C": "epistolar, em forma de carta à corporação.",
+   "D": "descritivo.",
+   "E": "injuntivo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O texto apresenta uma tese e a defende.\n\n- **A:** Contaria uma **história**, com personagens.\n- **C:** O edital não pede **carta**.\n- **D:** **Retrataria** um lugar, pessoa ou objeto.\n- **E:** Daria **instruções**, como um manual.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0002",
+  "topico": "PERED-01",
+  "enunciado": "O número de linhas pedido na redação do CBMPE é de",
+  "alternativas": {
+   "A": "7 a 30, à escolha do candidato.",
+   "B": "20 a 30.",
+   "C": "10 a 15.",
+   "D": "25 a 30.",
+   "E": "15 a 20."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Mínimo de 15 e máximo de 20.\n\n- **A:** Há limites **próprios** no edital.\n- **B:** Aproxima-se do formato do **CBMAL**, que vai até 30.\n- **C:** O **mínimo** é 15.\n- **D:** Passa do **máximo**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0003",
+  "topico": "PERED-01",
+  "enunciado": "A nota máxima da redação e o mínimo para não ser eliminado são, respectivamente,",
+  "alternativas": {
+   "A": "40 e 12 pontos.",
+   "B": "100 e 30 pontos.",
+   "C": "60 e 18 pontos.",
+   "D": "30 e 15 pontos.",
+   "E": "40 e 20 pontos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Quatro critérios de 10 pontos; mínimo de 12.\n\n- **B:** 100 é o total do **concurso**.\n- **C:** 60 é o valor da prova **objetiva**.\n- **D:** São os valores do **CBMAL**.\n- **E:** O mínimo **não** é a metade.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0004",
+  "topico": "PERED-01",
+  "enunciado": "Na folha definitiva da redação, o candidato deve escrever com caneta de tinta",
+  "alternativas": {
+   "A": "azul ou preta.",
+   "B": "de qualquer cor, desde que legível.",
+   "C": "apagável, ou a lápis.",
+   "D": "verde, para se destacar das demais.",
+   "E": "vermelha."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Outra cor, ou lápis, leva à nota zero.\n\n- **B:** O edital **limita** as cores.\n- **C:** Escrever a lápis **zera** a redação.\n- **D:** Essa cor **zera** e pode ser vista como identificação.\n- **E:** Essa cor **zera** a redação.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0005",
+  "topico": "PERED-01",
+  "enunciado": "Um candidato que treinou para o CBMAL abre os parágrafos com \"No que se refere ao segundo comando…\". Na prova do CBMPE, isso é inadequado porque",
+  "alternativas": {
+   "A": "a AOCP exige que todo parágrafo comece por um conectivo de oposição.",
+   "B": "a AOCP dá um tema, sem perguntas a responder.",
+   "C": "o edital de Pernambuco proíbe citar o tema dentro do texto.",
+   "D": "os comandos do CBMPE devem ser respondidos em tópicos numerados.",
+   "E": "a expressão \"no que se refere a\" está errada em português."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O parágrafo deve abrir com o argumento do próprio candidato.\n\n- **A:** **Não** há essa exigência.\n- **C:** Citar o tema é **necessário**.\n- **D:** **Não** há comandos, nem texto em tópicos.\n- **E:** Ela é **correta**; não combina é com a proposta.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0006",
+  "topico": "PERED-01",
+  "enunciado": "Um texto tem boa gramática, mas só expõe informações sobre enchentes, sem defender ideia alguma. O critério mais prejudicado é o de",
+  "alternativas": {
+   "A": "título e epígrafe.",
+   "B": "modalidade gramatical.",
+   "C": "atendimento ao tema, informatividade e argumentação.",
+   "D": "número de fontes citadas no corpo do texto e textos de lei.",
+   "E": "caligrafia e apresentação."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Falta a tese e a defesa dela.\n\n- **A:** **Não** é um dos quatro critérios.\n- **B:** A gramática está **boa**.\n- **D:** **Não** é um dos quatro critérios.\n- **E:** **Não** é um dos quatro critérios.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0007",
+  "topico": "PERED-01",
+  "enunciado": "Assinale a alternativa em que a opinião aparece na forma mais adequada à redação.",
+  "alternativas": {
+   "A": "Eu acho que a falta de fiscalização é um problema muito sério.",
+   "B": "Na minha humilde opinião, fiscaliza-se pouco.",
+   "C": "Você já parou para pensar na falta de fiscalização?",
+   "D": "A falta de fiscalização agrava o risco de incêndio.",
+   "E": "A galera que fiscaliza não está nem aí."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Afirmação direta, em terceira pessoa.\n\n- **A:** \"Eu acho\" **enfraquece** a afirmação.\n- **B:** Marca de **primeira pessoa** dispensável.\n- **C:** Pergunta ao leitor **não** defende a ideia.\n- **E:** Registro **informal**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0008",
+  "topico": "PERED-01",
+  "enunciado": "Leva à nota **zero**, segundo o edital,",
+  "alternativas": {
+   "A": "concluir sem apresentar proposta de intervenção social.",
+   "B": "cometer três erros de acentuação no mesmo parágrafo.",
+   "C": "dividir o texto em cinco parágrafos em vez de quatro.",
+   "D": "usar um exemplo que também está nos textos de apoio.",
+   "E": "colocar no texto um sinal que identifique o candidato."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Nome, número, desenho ou código eliminam o anonimato.\n\n- **A:** A proposta **não** é exigida.\n- **B:** Tira pontos da **gramática**, sem zerar.\n- **C:** O edital **não** fixa o número de parágrafos.\n- **D:** Pode reduzir a nota do **primeiro critério**, sem zerar.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0009",
+  "topico": "PERED-01",
+  "enunciado": "Se um candidato escreve 23 linhas, a consequência é que",
+  "alternativas": {
+   "A": "ele ganha pontos extras pela informatividade.",
+   "B": "nada acontece, pois o limite é só uma sugestão da banca e não uma regra do edital.",
+   "C": "o trecho após a 20ª linha é desconsiderado, e há perda de pontos.",
+   "D": "a redação inteira recebe nota zero, sem ser lida.",
+   "E": "as três primeiras linhas são desconsideradas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A conclusão pode ficar fora da correção.\n\n- **A:** O tamanho **não** dá pontos.\n- **B:** O limite está no **edital**.\n- **D:** O excesso **não** é causa de nota zero.\n- **E:** O corte é do **fim** do texto.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0010",
+  "topico": "PERED-01",
+  "enunciado": "A correção da AOCP para o CBMPE distribui os pontos",
+  "alternativas": {
+   "A": "com metade da nota reservada para o título.",
+   "B": "igualmente entre quatro critérios, de até 10 pontos cada.",
+   "C": "só entre conteúdo e gramática, com 20 pontos cada.",
+   "D": "de forma livre, conforme a impressão geral do avaliador.",
+   "E": "pela fórmula que desconta os erros divididos pelas linhas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Tema e argumentação, coesão e coerência, estrutura e gramática.\n\n- **A:** O título **não** é critério.\n- **C:** São **quatro** critérios.\n- **D:** Há **tabela** de critérios.\n- **E:** Essa é a regra do **CBMAL**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0011",
+  "topico": "PERED-01",
+  "enunciado": "Um candidato copiou, palavra por palavra, duas frases do texto de apoio como argumento. O problema dessa atitude é que",
+  "alternativas": {
+   "A": "a cópia não mostra argumentação própria e baixa a nota do primeiro critério.",
+   "B": "a banca proíbe que o candidato leia os textos de apoio antes de escrever a redação.",
+   "C": "os textos de apoio tratam sempre de um assunto diferente do tema.",
+   "D": "frases copiadas contêm sempre erros de gramática.",
+   "E": "toda cópia de trecho é punida com a eliminação imediata do concurso."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O texto de apoio serve de ponto de partida.\n\n- **B:** A leitura é **esperada**.\n- **C:** Eles mostram o **recorte** do tema.\n- **D:** O problema é a **autoria**, e não a gramática.\n- **E:** A perda é de **pontos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0012",
+  "topico": "PERED-01",
+  "enunciado": "O critério de **coesão e coerência** avalia, entre outros pontos,",
+  "alternativas": {
+   "A": "se o texto tem introdução, desenvolvimento e conclusão.",
+   "B": "se a letra é cursiva e uniforme do começo ao fim da folha, sem nenhuma rasura.",
+   "C": "se há ao menos três leis citadas com número e data.",
+   "D": "se os conectivos têm o sentido certo e se as ideias não se contradizem.",
+   "E": "se a pontuação e a acentuação das palavras estão corretas."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Ligação entre as partes e lógica do conjunto.\n\n- **A:** Isso é da **estrutura**.\n- **B:** O tipo de letra **não** é critério.\n- **C:** Quantidade de leis **não** é critério.\n- **E:** Isso é da **modalidade gramatical**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0013",
+  "topico": "PERED-01",
+  "enunciado": "Tendo 5 horas para a prova objetiva e a redação, a divisão mais prudente é",
+  "alternativas": {
+   "A": "fazer a redação nos 10 minutos finais, já na folha definitiva e sem rascunho.",
+   "B": "escrever só o rascunho e deixar a folha definitiva em branco.",
+   "C": "alternar uma linha da redação com uma questão.",
+   "D": "gastar 3 horas na redação, por ela valer mais que a prova objetiva.",
+   "E": "reservar cerca de 1 hora para planejar, rascunhar, revisar e passar a limpo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Evita escrever a versão final com pressa.\n\n- **A:** **Não** sobra tempo para revisar.\n- **B:** Só a **folha definitiva** é corrigida.\n- **C:** **Quebra** a sequência das ideias.\n- **D:** Ela vale **40**, e a objetiva, 60.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0014",
+  "topico": "PERED-01",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma sobre a redação do CBMPE e assinale a alternativa com a sequência correta.\n\n( ) A proposta de intervenção é obrigatória na conclusão.\n\n( ) A fuga ao tema leva à nota zero.\n\n( ) A gramática é um dos quatro critérios e vale até 10 pontos.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – F – V.",
+   "C": "F – V – V.",
+   "D": "F – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A proposta de intervenção é exigência do **Enem**. No CBMPE, pode aparecer, mas não é obrigatória.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0015",
+  "topico": "PERED-01",
+  "enunciado": "O tema foi \"Obstáculos para a inserção da pessoa idosa no mercado de trabalho\". O candidato escreveu um bom texto sobre a **importância** de respeitar os idosos na família. A avaliação mais provável é de",
+  "alternativas": {
+   "A": "anulação da questão, pois o tema admite qualquer abordagem.",
+   "B": "perda apenas em estrutura, por faltar um parágrafo sobre a família.",
+   "C": "nota máxima, pois o texto fala de idosos e está bem escrito.",
+   "D": "tangenciamento ou fuga ao tema, pois faltou tratar de trabalho e de obstáculos.",
+   "E": "perda apenas em gramática, já que o assunto geral é o mesmo da proposta da banca."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O assunto geral aparece, mas o recorte pedido não.\n\n- **A:** O tema **limita** a abordagem.\n- **B:** A família **não** era o recorte.\n- **C:** Falar do **assunto** não basta: é preciso seguir o recorte.\n- **E:** O prejuízo é no critério do **tema**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0016",
+  "topico": "PERED-01",
+  "enunciado": "Dois candidatos tiraram, nos quatro critérios, as notas a seguir. Ana: 6, 5, 6 e 4. Bruno: 2, 3, 4 e 2. É correto afirmar que",
+  "alternativas": {
+   "A": "Ana fez 21 pontos, e Bruno, com 11, está eliminado.",
+   "B": "os dois estão aprovados, pois ninguém zerou um critério.",
+   "C": "os dois estão eliminados, por não terem chegado a 24 pontos.",
+   "D": "Ana está eliminada, por ter nota menor que 5 em gramática.",
+   "E": "Bruno está aprovado, pois o mínimo é de 10 pontos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O mínimo é 12.\n\n- **B:** O mínimo é sobre a **soma**.\n- **C:** O mínimo é **12**, e não 24.\n- **D:** **Não** há mínimo por critério.\n- **E:** O mínimo é **12**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0017",
+  "topico": "PERED-01",
+  "enunciado": "Um candidato pretende melhorar a nota do **terceiro** critério, estrutura. A mudança que atinge diretamente esse ponto é",
+  "alternativas": {
+   "A": "acrescentar um dado conhecido que comprove o argumento.",
+   "B": "trocar palavras repetidas por sinônimos e pronomes.",
+   "C": "separar as ideias em parágrafos, cada um com uma função clara.",
+   "D": "escrever com letra maior, para preencher todas as linhas.",
+   "E": "revisar crase, regência e concordância antes de entregar."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Introdução, desenvolvimento e conclusão visíveis.\n\n- **A:** Isso melhora a **informatividade**.\n- **B:** Isso melhora a **coesão**.\n- **D:** **Não** muda a estrutura do texto.\n- **E:** Isso melhora a **gramática**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0018",
+  "topico": "PERED-01",
+  "enunciado": "Assinale a alternativa que apresenta uma tese, e não apenas um fato ou um assunto.",
+  "alternativas": {
+   "A": "Como prevenir incêndios em locais de grande circulação de pessoas?",
+   "B": "A prevenção de incêndios depende mais de fiscalização do que de novas leis.",
+   "C": "O incêndio da boate Kiss ocorreu em Santa Maria, em janeiro de 2013.",
+   "D": "Incêndios são ocorrências atendidas pelos corpos de bombeiros militares em todo o país.",
+   "E": "Este texto falará sobre a prevenção de incêndios em edificações."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Ponto de vista que pode ser defendido ou contestado.\n\n- **A:** É uma **pergunta**, sem resposta.\n- **C:** É um **fato**.\n- **D:** É uma **informação** sem posição.\n- **E:** Só **anuncia** o assunto.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0019",
+  "topico": "PERED-01",
+  "enunciado": "Leia: \"O calor extremo prejudica a saúde. Por outro lado, ele também causa desidratação.\" O critério mais atingido por esse trecho é o de coesão e coerência, porque",
+  "alternativas": {
+   "A": "\"calor extremo\" deveria vir escrito entre aspas, por ser termo técnico.",
+   "B": "o verbo \"prejudica\" deveria concordar com \"saúde\".",
+   "C": "as duas frases tratam de assuntos sem nenhuma relação entre si.",
+   "D": "o trecho não apresenta autor nem lei que comprove a ideia.",
+   "E": "\"por outro lado\" indica contraste, e a segunda frase confirma a primeira."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Caberia \"por exemplo\" ou \"pois\".\n\n- **A:** **Não** há essa exigência.\n- **B:** O sujeito é \"**calor** extremo\".\n- **C:** Elas tratam do **mesmo** assunto.\n- **D:** Isso seria da **informatividade**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERED-01-0020",
+  "topico": "PERED-01",
+  "enunciado": "Analise as assertivas sobre a redação do CBMPE e assinale a alternativa que aponta a(s) correta(s).\n\nI. Nem toda redação é corrigida: é preciso atingir os mínimos da objetiva e ficar dentro do limite de classificação.\n\nII. O edital fixa que o texto deve ter exatamente quatro parágrafos.\n\nIII. Escrever menos de 15 linhas tira pontos.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os quatro parágrafos são uma **sugestão** de organização, e não uma regra do edital.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

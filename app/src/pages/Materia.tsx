@@ -21,7 +21,8 @@ export default function Materia() {
 
   return (
     <>
-      <Cabecalho titulo={m.nome} sub={concurso.multipla ? `Bloco ${m.prova} · ${m.itensProva} questões na prova` : `${m.prova} · ~${m.itensProva} itens na prova`} />
+      <Cabecalho titulo={m.nome} sub={m.codigo === concurso.redacao.materia ? `${concurso.redacao.max} pontos · treino de técnica` : concurso.multipla ? `Bloco ${m.prova} · ${m.itensProva} questões na prova` : `${m.prova} · ~${m.itensProva} itens na prova`} />
+      {m.codigo === concurso.redacao.materia && <Botao variante="secundario" to="/redacao" className="mb-2.5">✍️ Temas, modelos e correção</Botao>}
       {itensMateria > 0 && (
         <Card>
           <EscolherQuantidade max={itensMateria} valor={Math.min(qtd, itensMateria)} onChange={setQtd} />
