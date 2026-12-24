@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PERLM-01-0041",
+  "topico": "PERLM-01",
+  "enunciado": "Entre as frases a seguir, a única que pode ser julgada como verdadeira ou falsa, e por isso é uma proposição, é:",
+  "alternativas": {
+   "A": "A capital de Pernambuco é Recife.",
+   "B": "Que resgate bonito, rapaz!",
+   "C": "Desligue o motor antes de descer.",
+   "D": "Boa prova a todos os candidatos!",
+   "E": "Que horas o plantão termina hoje?"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Afirmação declarativa, com valor lógico.\n\n- **B:** **Exclamação** não tem valor lógico.\n- **C:** **Ordem** não tem valor lógico.\n- **D:** **Desejo** não tem valor lógico.\n- **E:** **Pergunta** não tem valor lógico.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0042",
+  "topico": "PERLM-01",
+  "enunciado": "Na linguagem simbólica, a proposição \"O extintor está cheio **e** a mangueira está seca\" é uma",
+  "alternativas": {
+   "A": "condicional.",
+   "B": "disjunção.",
+   "C": "bicondicional.",
+   "D": "disjunção exclusiva.",
+   "E": "conjunção."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Conectivo \"e\".\n\n- **A:** O conectivo seria **\"se…, então\"**.\n- **B:** O conectivo seria **\"ou\"**.\n- **C:** O conectivo seria **\"se, e somente se\"**.\n- **D:** O conectivo seria **\"ou…, ou\"**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0043",
+  "topico": "PERLM-01",
+  "enunciado": "Na condicional \"Se o freio falha, então o carro não para\", o **antecedente** é",
+  "alternativas": {
+   "A": "\"o carro para\".",
+   "B": "\"o freio não falha\".",
+   "C": "a frase inteira, com os dois verbos.",
+   "D": "\"o freio falha\".",
+   "E": "\"o carro não para\"."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** É o que vem depois do \"se\".\n\n- **A:** É a negação do **consequente**.\n- **B:** É a **negação** do antecedente.\n- **C:** A frase inteira é a **condicional**.\n- **E:** Esse é o **consequente**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0044",
+  "topico": "PERLM-01",
+  "enunciado": "Sejam P verdadeira e Q verdadeira. É **falsa** a proposição",
+  "alternativas": {
+   "A": "\\(P \\lor \\sim Q\\)",
+   "B": "\\(P \\to Q\\)",
+   "C": "\\(\\sim P \\to Q\\)",
+   "D": "\\(P \\land \\sim Q\\)",
+   "E": "\\(P \\leftrightarrow Q\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Verdadeira **e** falsa: falsa.\n\n- **A:** Basta **P** ser verdadeira.\n- **B:** V → V é **verdadeira**.\n- **C:** Antecedente falso: **verdadeira**.\n- **E:** Valores **iguais**: verdadeira.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0045",
+  "topico": "PERLM-01",
+  "enunciado": "A frase \"A equipe entra no prédio **somente se** a luz estiver cortada\" equivale a:",
+  "alternativas": {
+   "A": "A equipe entra no prédio ou a luz está cortada, mas não as duas.",
+   "B": "A equipe entra no prédio, e a luz está cortada em qualquer caso.",
+   "C": "Se a luz está cortada, então a equipe entra no prédio com certeza.",
+   "D": "Se a equipe não entra no prédio, então a luz não está cortada.",
+   "E": "Se a equipe entra no prédio, então a luz está cortada."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \"Somente se\" apresenta a condição **necessária**, que é o consequente.\n\n- **A:** Trocou a condicional por **\"ou\" exclusivo**.\n- **B:** A frase **não** afirma que a equipe entrou.\n- **C:** Inverte: a luz cortada **não** obriga a entrar.\n- **D:** É a **inversa**, que não equivale.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0046",
+  "topico": "PERLM-01",
+  "enunciado": "Se a proposição \"\\(P \\lor Q\\)\" é verdadeira e \"\\(P \\land Q\\)\" é falsa, então",
+  "alternativas": {
+   "A": "P e Q têm valores lógicos diferentes.",
+   "B": "P é verdadeira, e Q é falsa, necessariamente.",
+   "C": "não há valores possíveis para P e Q ao mesmo tempo.",
+   "D": "P e Q são ambas verdadeiras.",
+   "E": "P e Q são ambas falsas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Ao menos uma é verdadeira, e não são as duas.\n\n- **B:** Pode ser o **contrário**.\n- **C:** Há **dois** casos: V e F, ou F e V.\n- **D:** Aí a conjunção seria **verdadeira**.\n- **E:** Aí a disjunção seria **falsa**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0047",
+  "topico": "PERLM-01",
+  "enunciado": "Considere as proposições: P: \"7 é primo\"; Q: \"10 é múltiplo de 4\"; R: \"2 é par\". Tem valor lógico **verdadeiro** a proposição",
+  "alternativas": {
+   "A": "\\(\\sim P \\lor Q\\)",
+   "B": "\\(R \\to Q\\)",
+   "C": "\\((P \\land R) \\lor Q\\)",
+   "D": "\\((P \\lor R) \\land Q\\)",
+   "E": "\\(P \\leftrightarrow Q\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** (V e V) ou F: verdadeira.\n\n- **A:** As duas partes são **falsas**.\n- **B:** V → F é **falsa**.\n- **D:** Q é falsa e derruba o **\"e\"**.\n- **E:** Valores **diferentes**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0048",
+  "topico": "PERLM-01",
+  "enunciado": "A regra de um clube diz: \"Se o sócio está em dia, então pode usar a piscina\". Um sócio **não** está em dia. De acordo apenas com essa regra, ele",
+  "alternativas": {
+   "A": "pode usar a piscina, desde que pague depois.",
+   "B": "pode ou não usar a piscina, pois a regra nada diz sobre esse caso.",
+   "C": "não pode usar a piscina, pois não cumpre a condição da regra do clube.",
+   "D": "pode usar a piscina, pois a condicional é verdadeira nesse caso.",
+   "E": "torna falsa a regra do clube, por não estar em dia."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Com antecedente falso, a condicional não obriga nada.\n\n- **A:** **Nada** disso está na regra.\n- **C:** Seria **negar o antecedente**, conclusão que não vale.\n- **D:** A regra ser verdadeira **não** garante o consequente.\n- **E:** Só um sócio em dia **impedido** de usar a tornaria falsa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0049",
+  "topico": "PERLM-01",
+  "enunciado": "O valor lógico da proposição \"Se \\(2 + 2 = 5\\), então \\(3 > 4\\)\" é",
+  "alternativas": {
+   "A": "verdadeiro, pois o antecedente é falso.",
+   "B": "falso, pois o consequente é falso.",
+   "C": "verdadeiro, pois o consequente é verdadeiro.",
+   "D": "falso, pois as duas partes são falsas.",
+   "E": "indefinido, pois as contas não têm relação entre si."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** F → F é verdadeira.\n\n- **B:** Só seria falsa com antecedente **verdadeiro**.\n- **C:** \\(3 > 4\\) é **falso**.\n- **D:** F → F é **verdadeira**.\n- **E:** A lógica **não** exige relação de sentido entre as partes.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0050",
+  "topico": "PERLM-01",
+  "enunciado": "\"Usar capacete é condição **necessária** para entrar no canteiro de obras.\" Isso significa que",
+  "alternativas": {
+   "A": "quem usa capacete entra no canteiro de obras.",
+   "B": "basta usar capacete para poder entrar no canteiro de obras.",
+   "C": "quem não entra no canteiro de obras não usa capacete.",
+   "D": "quem usa capacete está no canteiro, e quem não usa está fora.",
+   "E": "quem entra no canteiro de obras usa capacete."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O necessário é o consequente: entrar → capacete.\n\n- **A:** Usar capacete **não** é suficiente.\n- **B:** \"Basta\" indica condição **suficiente**.\n- **C:** Pode-se usar capacete **fora** dali.\n- **D:** Seria **bicondicional**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0051",
+  "topico": "PERLM-01",
+  "enunciado": "Sabe-se que é **falsa** a proposição \"O portão abriu ou, se choveu, a rua alagou\". Então,",
+  "alternativas": {
+   "A": "o portão abriu, choveu e a rua alagou.",
+   "B": "o portão não abriu, choveu e a rua não alagou.",
+   "C": "o portão não abriu, não choveu e a rua não alagou.",
+   "D": "o portão abriu, não choveu e a rua não alagou.",
+   "E": "o portão não abriu, choveu e a rua também alagou."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** As duas partes do \"ou\" são falsas, e a condicional só é falsa com V → F.\n\n- **A:** O portão aberto tornaria o \"ou\" **verdadeiro**.\n- **C:** Sem chuva, a condicional seria **verdadeira**.\n- **D:** O portão aberto tornaria o \"ou\" **verdadeiro**.\n- **E:** Com a rua alagada, a condicional seria **verdadeira**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0052",
+  "topico": "PERLM-01",
+  "enunciado": "Assinale a alternativa em que a frase traduz corretamente \\(\\sim P \\to Q\\), com P: \"O rádio funciona\" e Q: \"A equipe usa sinais\".",
+  "alternativas": {
+   "A": "Se o rádio funciona, então a equipe não usa sinais.",
+   "B": "O rádio não funciona, e a equipe usa sinais.",
+   "C": "Não é verdade que, se o rádio funciona, a equipe usa sinais.",
+   "D": "Se o rádio não funciona, então a equipe usa sinais.",
+   "E": "Se a equipe usa sinais, então o rádio não funciona."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Nega-se só o antecedente.\n\n- **A:** Isso é \\(P \\to \\sim Q\\).\n- **B:** Isso é uma **conjunção**.\n- **C:** Isso é \\(\\sim(P \\to Q)\\).\n- **E:** **Inverteu** a condicional.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0053",
+  "topico": "PERLM-01",
+  "enunciado": "Se \"\\(P \\leftrightarrow Q\\)\" é verdadeira e \"\\(Q \\to R\\)\" é falsa, então",
+  "alternativas": {
+   "A": "P e Q são falsas.",
+   "B": "nada se pode concluir sobre P.",
+   "C": "P é verdadeira, e R é falsa.",
+   "D": "P é falsa, e R é falsa.",
+   "E": "P é verdadeira, e R é verdadeira."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Q verdadeira e R falsa; P tem o valor de Q.\n\n- **A:** Com Q falsa, a condicional seria **verdadeira**.\n- **B:** A bicondicional **fixa** o valor de P.\n- **D:** P tem o **mesmo** valor de Q, que é verdadeira.\n- **E:** Com R verdadeira, \\(Q \\to R\\) seria **verdadeira**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0054",
+  "topico": "PERLM-01",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A disjunção exclusiva é falsa quando as duas partes são verdadeiras.\n\n( ) Uma condicional com consequente verdadeiro é sempre verdadeira.\n\n( ) A frase \"Ele é muito alto\", sem dizer quem é \"ele\", é uma proposição.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "V – F – V.",
+   "D": "F – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \"Ou…, ou\" exige exatamente uma verdadeira. Com consequente verdadeiro, nunca ocorre V → F. Sem saber quem é \"ele\", a frase é uma sentença **aberta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0055",
+  "topico": "PERLM-01",
+  "enunciado": "Quantas linhas da tabela-verdade de \\((P \\lor Q) \\land \\sim R\\) têm valor **verdadeiro**?",
+  "alternativas": {
+   "A": "4",
+   "B": "1",
+   "C": "3",
+   "D": "5",
+   "E": "6"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** R falsa e \\(P \\lor Q\\) verdadeira: três combinações.\n\n- **A:** Contou todas as linhas com R **falsa**.\n- **B:** Usou **\"e\"** no lugar de \"ou\".\n- **D:** É o número de linhas **falsas**.\n- **E:** Contou as linhas de \\(P \\lor Q\\) com R **qualquer**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0056",
+  "topico": "PERLM-01",
+  "enunciado": "A regra do alojamento é: \"Se o recruta chega depois das 22h, então, se não tiver autorização, ele faz a faxina\". Sabe-se que Nei chegou às 23h e **não** fez a faxina. Se a regra foi cumprida, é correto concluir que Nei",
+  "alternativas": {
+   "A": "tinha autorização.",
+   "B": "chegou antes das 22h.",
+   "C": "pode ou não ter tido autorização.",
+   "D": "não tinha autorização.",
+   "E": "descumpriu a regra do alojamento."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Chegou depois das 22h; se não tivesse autorização, faria a faxina.\n\n- **B:** Contraria o que é **sabido**.\n- **C:** A regra **decide** o caso.\n- **D:** Nesse caso, ele **faria** a faxina.\n- **E:** O enunciado diz que ela foi **cumprida**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0057",
+  "topico": "PERLM-01",
+  "enunciado": "Sobre três proposições, sabe-se que \"\\(P \\to Q\\)\", \"\\(Q \\to R\\)\" e \"\\(P \\lor R\\)\" são verdadeiras. É **necessariamente** verdadeira",
+  "alternativas": {
+   "A": "P",
+   "B": "Q",
+   "C": "\\(\\sim P\\)",
+   "D": "R",
+   "E": "\\(P \\land Q\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Se P vale, chega-se a R; se P não vale, o \"ou\" exige R.\n\n- **A:** P pode ser **falsa**, com R verdadeira.\n- **B:** Q pode ser **falsa**, se P também for.\n- **C:** P **pode** ser verdadeira, com Q e R verdadeiras.\n- **E:** P e Q podem ser **falsas**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0058",
+  "topico": "PERLM-01",
+  "enunciado": "Assinale a alternativa que apresenta uma **contradição**.",
+  "alternativas": {
+   "A": "\\((P \\to Q) \\lor (P \\land \\sim Q)\\)",
+   "B": "\\((P \\lor Q) \\land \\sim P\\)",
+   "C": "\\((P \\land Q) \\lor (\\sim P \\land \\sim Q)\\)",
+   "D": "\\(P \\to \\sim P\\)",
+   "E": "\\((P \\to Q) \\land (P \\land \\sim Q)\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(P \\land \\sim Q\\) é a negação de \\(P \\to Q\\): nunca valem juntas.\n\n- **A:** É **tautologia**: uma ou outra sempre vale.\n- **B:** É verdadeira com P falsa e **Q verdadeira**.\n- **C:** É a **bicondicional**, que pode ser verdadeira.\n- **D:** É verdadeira quando **P é falsa**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0059",
+  "topico": "PERLM-01",
+  "enunciado": "Um aviso diz: \"Se a sirene tocar e a porta estiver trancada, use a janela\". A instrução foi **descumprida** somente se",
+  "alternativas": {
+   "A": "a sirene não tocou, e a pessoa usou a janela mesmo assim.",
+   "B": "a sirene tocou, a porta estava trancada, e a pessoa não usou a janela.",
+   "C": "a sirene tocou ou a porta estava trancada, e a janela não foi usada.",
+   "D": "a porta estava trancada, a sirene não tocou, e a pessoa ficou na sala.",
+   "E": "a sirene tocou, a porta estava aberta, e a pessoa saiu por ela."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Antecedente verdadeiro e consequente falso.\n\n- **A:** Com antecedente falso, **não** há descumprimento.\n- **C:** O aviso exige as **duas** condições.\n- **D:** Faltou a **sirene**.\n- **E:** A porta aberta torna o antecedente **falso**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-01-0060",
+  "topico": "PERLM-01",
+  "enunciado": "Sabe-se que a proposição \"Se Ivo é cabo, então Léo é soldado\" é **falsa**. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Ivo é cabo.\n\nII. \"Léo é soldado ou Ivo é cabo\" é verdadeira.\n\nIII. \"Se Léo é soldado, então Ivo é cabo\" é falsa.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Condicional falsa: Ivo é cabo, e Léo **não** é soldado. A III tem antecedente falso e, por isso, é **verdadeira**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

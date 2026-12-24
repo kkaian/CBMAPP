@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PERLM-06-0041",
+  "topico": "PERLM-06",
+  "enunciado": "Uma bibliotecária vai pôr 5 livros diferentes em fila. O número de ordens possíveis é",
+  "alternativas": {
+   "A": "5",
+   "B": "120",
+   "C": "60",
+   "D": "15",
+   "E": "25"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 5!.\n\n- **A:** Contou só os **livros**.\n- **C:** Ordenou só **três** deles.\n- **D:** **Somou** de 1 a 5.\n- **E:** Fez **5²**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0042",
+  "topico": "PERLM-06",
+  "enunciado": "De 7 candidatos, 3 serão escolhidos para formar uma comissão sem cargos. O número de comissões é",
+  "alternativas": {
+   "A": "210",
+   "B": "343",
+   "C": "21",
+   "D": "10",
+   "E": "35"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{7 \\cdot 6 \\cdot 5}{6}\\).\n\n- **A:** Contou a **ordem**.\n- **B:** Permitiu **repetir** pessoas.\n- **C:** **Multiplicou** 7 por 3.\n- **D:** **Somou** 7 e 3.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0043",
+  "topico": "PERLM-06",
+  "enunciado": "Um uniforme pode ter camisa de 3 cores e calça de 4 modelos. O número de uniformes diferentes é",
+  "alternativas": {
+   "A": "81",
+   "B": "24",
+   "C": "7",
+   "D": "12",
+   "E": "64"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 3 × 4.\n\n- **A:** Fez **3⁴**.\n- **B:** Contou cada par **duas** vezes.\n- **C:** **Somou** as opções.\n- **E:** Fez **4³**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0044",
+  "topico": "PERLM-06",
+  "enunciado": "O número de anagramas da palavra AVE é",
+  "alternativas": {
+   "A": "6",
+   "B": "9",
+   "C": "3",
+   "D": "5",
+   "E": "27"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 3!.\n\n- **B:** Fez **3²**.\n- **C:** Contou só as **letras**.\n- **D:** Esqueceu a **própria** palavra.\n- **E:** Permitiu **repetir** letras.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0045",
+  "topico": "PERLM-06",
+  "enunciado": "Um pelotão tem 5 cabos, 7 soldados e 2 sargentos. Uma guarnição terá 1 sargento, 1 cabo e 3 soldados. O número de guarnições é",
+  "alternativas": {
+   "A": "2.100",
+   "B": "2.002",
+   "C": "42",
+   "D": "70",
+   "E": "350"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 2 × 5 × 35.\n\n- **A:** Contou a **ordem** dos soldados.\n- **B:** Escolheu 5 entre os **14**, sem separar os postos.\n- **C:** **Somou** as escolhas.\n- **D:** Usou só **7** opções para os três soldados.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0046",
+  "topico": "PERLM-06",
+  "enunciado": "Uma senha tem 3 algarismos **distintos**, e o primeiro não pode ser zero. O número de senhas é",
+  "alternativas": {
+   "A": "900",
+   "B": "504",
+   "C": "648",
+   "D": "720",
+   "E": "1.000"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 9 × 9 × 8.\n\n- **A:** Permitiu **repetir** algarismos.\n- **B:** Tirou o zero de **todas** as posições.\n- **D:** Permitiu **zero** no início.\n- **E:** Ignorou as **duas** condições.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0047",
+  "topico": "PERLM-06",
+  "enunciado": "O número de anagramas da palavra ARARA é",
+  "alternativas": {
+   "A": "120",
+   "B": "20",
+   "C": "6",
+   "D": "10",
+   "E": "60"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\dfrac{5!}{3! \\cdot 2!}\\).\n\n- **A:** Ignorou as letras **repetidas**.\n- **B:** Descontou só os três **A**.\n- **C:** Contou **3!**, com letras diferentes.\n- **E:** Descontou só os dois **R**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0048",
+  "topico": "PERLM-06",
+  "enunciado": "Cinco amigos, entre eles Rui, ficam em fila para uma foto. O número de filas em que Rui **não** está no centro é",
+  "alternativas": {
+   "A": "24",
+   "B": "96",
+   "C": "48",
+   "D": "120",
+   "E": "72"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 120 − 24.\n\n- **A:** É o número de filas com Rui **no centro**.\n- **C:** É o número de filas com Rui em uma das **pontas**.\n- **D:** Ignorou a **condição**.\n- **E:** Tirou **dois** lugares de Rui.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0049",
+  "topico": "PERLM-06",
+  "enunciado": "Um grupo tem 6 homens e 4 mulheres. O número de duplas formadas por **um homem e uma mulher** é",
+  "alternativas": {
+   "A": "24",
+   "B": "21",
+   "C": "48",
+   "D": "10",
+   "E": "45"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 6 × 4.\n\n- **B:** Contou as duplas do **mesmo** sexo.\n- **C:** Contou cada dupla **duas** vezes.\n- **D:** **Somou** os grupos.\n- **E:** Contou **todas** as duplas.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0050",
+  "topico": "PERLM-06",
+  "enunciado": "Com as letras da palavra FAROL, o número de anagramas que **começam** por F e terminam por L é",
+  "alternativas": {
+   "A": "24",
+   "B": "120",
+   "C": "6",
+   "D": "3",
+   "E": "12"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Fixadas as pontas, 3! no meio.\n\n- **A:** Fixou só **uma** das pontas.\n- **B:** Não fixou **nenhuma** das pontas.\n- **D:** Contou só as **letras** do meio.\n- **E:** Permitiu **trocar** F e L de lugar.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0051",
+  "topico": "PERLM-06",
+  "enunciado": "Um cardápio de rancho tem 3 tipos de arroz, 4 de carne e 5 de salada. Um militar escolhe um de cada, mas **pode dispensar** a salada. O número de pratos possíveis é",
+  "alternativas": {
+   "A": "120",
+   "B": "72",
+   "C": "12",
+   "D": "13",
+   "E": "60"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 3 × 4 × 6: \"sem salada\" é a sexta opção.\n\n- **A:** Contou a salada **duas** vezes.\n- **C:** Contou só os pratos **sem** salada.\n- **D:** **Somou** as opções.\n- **E:** Obrigou a levar **salada**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0052",
+  "topico": "PERLM-06",
+  "enunciado": "Quatro equipes disputam um torneio em que cada uma enfrenta todas as outras **duas** vezes. O número de jogos é",
+  "alternativas": {
+   "A": "16",
+   "B": "24",
+   "C": "6",
+   "D": "12",
+   "E": "8"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 4 × 3.\n\n- **A:** Fez a equipe jogar contra **si mesma**.\n- **B:** Contou os jogos em **dobro**.\n- **C:** Contou só **um** turno.\n- **E:** **Multiplicou** 4 por 2.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0053",
+  "topico": "PERLM-06",
+  "enunciado": "De 10 questões, o candidato deve escolher 4, sendo a primeira **obrigatória**. O número de escolhas é",
+  "alternativas": {
+   "A": "126",
+   "B": "210",
+   "C": "504",
+   "D": "27",
+   "E": "84"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Restam 3 entre 9.\n\n- **A:** Escolheu **4** entre 9.\n- **B:** Ignorou a **obrigatória**.\n- **C:** Contou a **ordem**.\n- **D:** **Multiplicou** 9 por 3.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0054",
+  "topico": "PERLM-06",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Escolher um chefe e um auxiliar entre 5 pessoas dá mais possibilidades do que escolher uma dupla sem funções.\n\n( ) O número de anagramas de PATO é maior que o de PATA.\n\n( ) \\(C_{8,2} = C_{8,6}\\).",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "V – F – V.",
+   "D": "F – V – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 20 contra 10. PATO tem 24 anagramas; PATA, com o A repetido, 12. Escolher 2 é o mesmo que deixar 6 de fora.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0055",
+  "topico": "PERLM-06",
+  "enunciado": "De 6 homens e 5 mulheres, será formada uma equipe de 4 pessoas com **mais mulheres** do que homens. O número de equipes é",
+  "alternativas": {
+   "A": "65",
+   "B": "215",
+   "C": "330",
+   "D": "60",
+   "E": "115"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 3 mulheres e 1 homem: 60. Quatro mulheres: 5.\n\n- **B:** Incluiu as equipes com **duas** mulheres.\n- **C:** Ignorou a **condição**.\n- **D:** Esqueceu a equipe só de **mulheres**.\n- **E:** É o número de equipes com **mais homens**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0056",
+  "topico": "PERLM-06",
+  "enunciado": "Um corredor tem 8 lâmpadas em linha, e 3 serão acesas, sem que haja duas acesas **vizinhas**. O número de maneiras é",
+  "alternativas": {
+   "A": "56",
+   "B": "20",
+   "C": "120",
+   "D": "10",
+   "E": "50"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** As 5 apagadas criam 6 espaços; escolhem-se 3.\n\n- **A:** Ignorou a **condição**.\n- **C:** Contou a **ordem** das lâmpadas acesas.\n- **D:** Usou só **5** espaços.\n- **E:** Tirou só os casos com as **três** juntas.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0057",
+  "topico": "PERLM-06",
+  "enunciado": "Entre os números de quatro algarismos **distintos** formados com 1, 2, 3, 4 e 5, os maiores que 3.000 são",
+  "alternativas": {
+   "A": "375",
+   "B": "48",
+   "C": "120",
+   "D": "60",
+   "E": "72"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O primeiro pode ser 3, 4 ou 5: 3 × 24.\n\n- **A:** Permitiu **repetir** algarismos.\n- **B:** Esqueceu os que começam por **3**.\n- **C:** Contou **todos** os números.\n- **D:** **Dividiu** o total por 2.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0058",
+  "topico": "PERLM-06",
+  "enunciado": "Com as letras da palavra QUARTEL, a porcentagem dos anagramas que têm **vogal** na primeira posição e consoante na última é de, aproximadamente,",
+  "alternativas": {
+   "A": "24%",
+   "B": "57%",
+   "C": "29%",
+   "D": "14%",
+   "E": "43%"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tfrac37 \\cdot \\tfrac46 = \\tfrac27\\).\n\n- **A:** Usou **7** no segundo denominador: \\(\\tfrac{12}{49}\\).\n- **B:** É a dos que **terminam** por consoante.\n- **D:** É a dos que têm vogal nas **duas** pontas.\n- **E:** É a dos que **começam** por vogal.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0059",
+  "topico": "PERLM-06",
+  "enunciado": "Nove bombeiros serão divididos em **três** equipes de 3, sem nome nem função. O número de divisões é",
+  "alternativas": {
+   "A": "1.680",
+   "B": "560",
+   "C": "27",
+   "D": "280",
+   "E": "84"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{84 \\cdot 20 \\cdot 1}{3!}\\).\n\n- **A:** Tratou as equipes como **diferentes**.\n- **B:** Dividiu por **3**, e não por 3!.\n- **C:** **Multiplicou** 9 por 3.\n- **E:** Formou só **uma** equipe.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-06-0060",
+  "topico": "PERLM-06",
+  "enunciado": "Uma fila terá 3 homens e 3 mulheres. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. Sem restrição, há 720 filas.\n\nII. Alternando homens e mulheres, há 72 filas.\n\nIII. Com as três mulheres juntas, há 36 filas.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 6! = 720. Alternando: 2 × 3! × 3! = 72. Mulheres em bloco: 4! × 3! = **144**; 36 seria o bloco em uma posição fixa.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PERLM-07-0041",
+  "topico": "PERLM-07",
+  "enunciado": "Um dado comum é lançado. A probabilidade de sair um número **menor que 3** é",
+  "alternativas": {
+   "A": "\\(\\tfrac23\\)",
+   "B": "\\(\\tfrac16\\)",
+   "C": "\\(\\tfrac12\\)",
+   "D": "\\(\\tfrac25\\)",
+   "E": "\\(\\tfrac13\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 1 e 2: 2 em 6.\n\n- **A:** É a de sair **3 ou mais**.\n- **B:** Contou só **um** número.\n- **C:** Incluiu o **3**.\n- **D:** Contou só **5** faces.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0042",
+  "topico": "PERLM-07",
+  "enunciado": "Em uma rifa com 500 bilhetes, Luís comprou 20. A chance de ele ganhar é",
+  "alternativas": {
+   "A": "25%",
+   "B": "4%",
+   "C": "0,4%",
+   "D": "20%",
+   "E": "96%"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 20 ÷ 500.\n\n- **A:** **Inverteu** a divisão.\n- **C:** Errou uma casa **decimal**.\n- **D:** Leu a **quantidade** como porcentagem.\n- **E:** É a de **não** ganhar.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0043",
+  "topico": "PERLM-07",
+  "enunciado": "A probabilidade de um rádio falhar é de 7%. A de ele **não** falhar é",
+  "alternativas": {
+   "A": "7%",
+   "B": "107%",
+   "C": "0,93%",
+   "D": "93%",
+   "E": "50%"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 100% − 7%.\n\n- **A:** É a de **falhar**.\n- **B:** **Somou**; nenhuma probabilidade passa de 100%.\n- **C:** Errou a **vírgula**.\n- **E:** Ter dois resultados **não** os torna iguais em chance.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0044",
+  "topico": "PERLM-07",
+  "enunciado": "Uma letra da palavra ALAGOAS é sorteada. A probabilidade de ser **consoante** é",
+  "alternativas": {
+   "A": "\\(\\tfrac37\\)",
+   "B": "\\(\\tfrac47\\)",
+   "C": "\\(\\tfrac34\\)",
+   "D": "\\(\\tfrac13\\)",
+   "E": "\\(\\tfrac35\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** L, G e S: 3 em 7.\n\n- **B:** É a de ser **vogal**.\n- **C:** Comparou consoantes com **vogais**.\n- **D:** É a de uma consoante **determinada** entre as três.\n- **E:** Contou só as letras **diferentes** no total.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0045",
+  "topico": "PERLM-07",
+  "enunciado": "Em uma pesquisa com 60 motoristas, 36 são homens, dos quais 9 já foram multados. Entre as mulheres, 6 já foram multadas. Sorteado um motorista **multado**, a probabilidade de ser mulher é",
+  "alternativas": {
+   "A": "40%",
+   "B": "60%",
+   "C": "10%",
+   "D": "25%",
+   "E": "66,7%"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 6 em 15.\n\n- **B:** É a de ser **homem**.\n- **C:** Dividiu 6 pelo **total** de motoristas.\n- **D:** É a de uma mulher ter sido multada: 6 em **24**.\n- **E:** Dividiu 6 por **9**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0046",
+  "topico": "PERLM-07",
+  "enunciado": "Uma urna tem 5 bolas vermelhas, 3 azuis e 2 pretas. Retira-se uma, devolve-se, e retira-se outra. A probabilidade de sair vermelha e **depois** azul é",
+  "alternativas": {
+   "A": "80%",
+   "B": "30%",
+   "C": "50%",
+   "D": "15%",
+   "E": "16,7%"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\tfrac{5}{10} \\cdot \\tfrac{3}{10}\\).\n\n- **A:** **Somou** as probabilidades.\n- **B:** Contou as **duas** ordens.\n- **C:** Considerou só a **primeira** retirada.\n- **E:** Calculou **sem** reposição.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0047",
+  "topico": "PERLM-07",
+  "enunciado": "A chance de um aluno resolver um problema é \\(\\tfrac13\\), e a de outro, \\(\\tfrac14\\), de modo independente. A probabilidade de **nenhum** resolver é",
+  "alternativas": {
+   "A": "\\(\\tfrac{1}{12}\\)",
+   "B": "\\(\\tfrac12\\)",
+   "C": "\\(\\tfrac{11}{12}\\)",
+   "D": "\\(\\tfrac{7}{12}\\)",
+   "E": "\\(\\tfrac{5}{12}\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac23 \\cdot \\tfrac34\\).\n\n- **A:** É a de os **dois** resolverem.\n- **C:** É a de **não** resolverem os dois juntos.\n- **D:** **Somou** as chances.\n- **E:** É a de **exatamente um** resolver.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0048",
+  "topico": "PERLM-07",
+  "enunciado": "Dos 120 inscritos em um curso, 70 fizeram a prova teórica, 65 fizeram a prática, e 25 não fizeram nenhuma. Sorteado um inscrito, a probabilidade de ele ter feito **as duas** é",
+  "alternativas": {
+   "A": "\\(\\tfrac{11}{24}\\)",
+   "B": "\\(\\tfrac18\\)",
+   "C": "\\(\\tfrac{19}{24}\\)",
+   "D": "\\(\\tfrac{8}{19}\\)",
+   "E": "\\(\\tfrac13\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 70 + 65 − 95 = 40; 40 em 120.\n\n- **A:** É a de ter feito **só uma**.\n- **B:** Esqueceu os **25** que não fizeram nenhuma.\n- **C:** É a de ter feito **ao menos uma**.\n- **D:** Dividiu pelos 95 que fizeram **alguma**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0049",
+  "topico": "PERLM-07",
+  "enunciado": "Um código de 2 algarismos **distintos** é sorteado entre os formados com 1, 2, 3 e 4. A probabilidade de o número ser **maior que 30** é",
+  "alternativas": {
+   "A": "37,5%",
+   "B": "50%",
+   "C": "25%",
+   "D": "75%",
+   "E": "33,3%"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Começam por 3 ou 4: 6 dos 12.\n\n- **A:** Usou **16** números no total, com repetição.\n- **C:** Contou só os que começam por **4**.\n- **D:** Incluiu os que começam por **2**.\n- **E:** Contou só **4** números.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0050",
+  "topico": "PERLM-07",
+  "enunciado": "Uma urna tem 8 bolas brancas. Quantas bolas pretas devem ser acrescentadas para que a probabilidade de sair branca seja \\(\\tfrac25\\)?",
+  "alternativas": {
+   "A": "16",
+   "B": "20",
+   "C": "5",
+   "D": "12",
+   "E": "10"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 8 em 20.\n\n- **A:** A chance seria \\(\\tfrac13\\).\n- **B:** É o **total** de bolas.\n- **C:** Leu o **denominador** como resposta.\n- **E:** A chance seria \\(\\tfrac49\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0051",
+  "topico": "PERLM-07",
+  "enunciado": "De 5 cabos e 3 sargentos, dois militares são sorteados. A probabilidade de os dois serem **sargentos** é",
+  "alternativas": {
+   "A": "\\(\\tfrac{3}{28}\\)",
+   "B": "\\(\\tfrac{15}{28}\\)",
+   "C": "\\(\\tfrac{5}{14}\\)",
+   "D": "\\(\\tfrac38\\)",
+   "E": "\\(\\tfrac{9}{64}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac38 \\cdot \\tfrac27\\).\n\n- **B:** É a de sair **um de cada**.\n- **C:** É a de os dois serem **cabos**.\n- **D:** É a de **um** sargento.\n- **E:** Calculou **com** reposição.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0052",
+  "topico": "PERLM-07",
+  "enunciado": "Em uma cidade, a probabilidade de chover em um dia é 0,3. Se chove, a de haver engarrafamento é 0,8; se não chove, 0,2. A probabilidade de haver engarrafamento é",
+  "alternativas": {
+   "A": "0,24",
+   "B": "0,14",
+   "C": "1,0",
+   "D": "0,5",
+   "E": "0,38"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 0,24 + 0,14.\n\n- **A:** Contou só os dias **com** chuva.\n- **B:** Contou só os dias **sem** chuva.\n- **C:** **Somou** 0,8 e 0,2.\n- **D:** Fez a **média** simples de 0,8 e 0,2.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0053",
+  "topico": "PERLM-07",
+  "enunciado": "Dois eventos são **mutuamente exclusivos** quando",
+  "alternativas": {
+   "A": "um deles é certo, e o outro, impossível.",
+   "B": "a soma de suas probabilidades é sempre igual a 1.",
+   "C": "não podem ocorrer ao mesmo tempo.",
+   "D": "a ocorrência de um não altera a chance do outro.",
+   "E": "têm exatamente a mesma probabilidade."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A interseção é vazia.\n\n- **A:** É um caso **particular**, e não a definição.\n- **B:** Isso vale para eventos **complementares**.\n- **D:** Isso é **independência**.\n- **E:** Chances iguais **não** impedem que ocorram juntos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0054",
+  "topico": "PERLM-07",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) No lançamento de um dado, sair 2 e sair ímpar são eventos que não ocorrem juntos.\n\n( ) Se a chance de um evento é \\(\\tfrac14\\), em 4 tentativas ele ocorre com certeza.\n\n( ) A soma das probabilidades de todos os resultados possíveis é 1.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "V – F – V.",
+   "D": "F – V – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 2 é par. Em 4 tentativas, a chance de ocorrer ao menos uma vez é \\(1 - \\left(\\tfrac34\\right)^4 \\approx 68\\%\\), e **não** 100%.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0055",
+  "topico": "PERLM-07",
+  "enunciado": "Todos os 90 inscritos fizeram duas provas. Foram aprovados 50 na primeira e 40 na segunda, e 20 foram reprovados nas **duas**. Escolhido um inscrito aprovado em **ao menos uma**, a probabilidade de ele ter passado nas duas é",
+  "alternativas": {
+   "A": "\\(\\tfrac12\\)",
+   "B": "\\(\\tfrac29\\)",
+   "C": "\\(\\tfrac27\\)",
+   "D": "\\(\\tfrac25\\)",
+   "E": "\\(\\tfrac57\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Ao menos uma: 70. As duas: 50 + 40 − 70 = 20.\n\n- **A:** Dividiu pelos aprovados na **segunda**.\n- **B:** Dividiu pelo **total** de inscritos.\n- **D:** Dividiu pelos aprovados na **primeira**.\n- **E:** É a de ter passado em **só uma**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0056",
+  "topico": "PERLM-07",
+  "enunciado": "Em uma caixa com 12 pilhas, 3 estão gastas. Duas são retiradas ao acaso. A probabilidade de **exatamente uma** estar gasta é",
+  "alternativas": {
+   "A": "\\(\\tfrac{9}{22}\\)",
+   "B": "\\(\\tfrac{6}{11}\\)",
+   "C": "\\(\\tfrac{5}{11}\\)",
+   "D": "\\(\\tfrac38\\)",
+   "E": "\\(\\tfrac{9}{44}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\dfrac{3 \\cdot 9}{66}\\).\n\n- **B:** É a de **nenhuma** gasta.\n- **C:** É a de **ao menos uma** gasta.\n- **D:** Calculou **com** reposição.\n- **E:** Contou só **uma** das ordens.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0057",
+  "topico": "PERLM-07",
+  "enunciado": "Um jogador acerta 70% dos lances livres. Em 2 lances independentes, sabendo que ele acertou **ao menos um**, a probabilidade de ter acertado os dois é de, aproximadamente,",
+  "alternativas": {
+   "A": "70%",
+   "B": "49%",
+   "C": "91%",
+   "D": "54%",
+   "E": "42%"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 0,49 ÷ 0,91.\n\n- **A:** É a de acertar **um** lance.\n- **B:** É a de acertar os dois, **sem** a informação dada.\n- **C:** É a de acertar **ao menos um**.\n- **E:** É a de acertar **exatamente um**, sem a informação.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0058",
+  "topico": "PERLM-07",
+  "enunciado": "Cinco cartões têm as letras A, A, B, R e S. Eles são embaralhados e postos em fila. A probabilidade de os dois A ficarem **juntos** é",
+  "alternativas": {
+   "A": "60%",
+   "B": "80%",
+   "C": "50%",
+   "D": "20%",
+   "E": "40%"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 4 posições de vizinhos entre \\(C_{5,2} = 10\\).\n\n- **A:** É a de ficarem **separados**.\n- **B:** Contou cada posição **duas** vezes.\n- **C:** Supôs junto e separado **igualmente** prováveis.\n- **D:** Contou só **metade** das posições vizinhas.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0059",
+  "topico": "PERLM-07",
+  "enunciado": "Um teste de fumaça acusa 98% dos incêndios reais e dá alarme falso em 2% das situações normais. Em um local, só 2% das situações testadas são incêndio. Se o teste acusou, a probabilidade de haver **mesmo** incêndio é",
+  "alternativas": {
+   "A": "2%",
+   "B": "50%",
+   "C": "1,96%",
+   "D": "98%",
+   "E": "96%"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 0,02 × 0,98 = 0,0196; 0,98 × 0,02 = 0,0196.\n\n- **A:** É a chance de incêndio **antes** do teste.\n- **C:** É a de haver incêndio **e** acusar, sem dividir.\n- **D:** É a chance de acusar **se** há incêndio.\n- **E:** **Subtraiu** 2 de 98.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-07-0060",
+  "topico": "PERLM-07",
+  "enunciado": "De um grupo com 4 mulheres e 2 homens, sorteiam-se 2 pessoas. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A probabilidade de serem duas mulheres é 40%.\n\nII. A probabilidade de haver ao menos um homem é 60%.\n\nIII. A probabilidade de serem dois homens é maior que 10%.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** São 15 duplas: 6 só de mulheres (40%), 8 mistas e 1 só de homens (**6,7%**).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PERLM-03-0041",
+  "topico": "PERLM-03",
+  "enunciado": "\"Você não entende de segurança no trabalho, porque é muito novo.\" O argumento ataca",
+  "alternativas": {
+   "A": "a autoridade de um especialista.",
+   "B": "a pessoa, e não a ideia dela.",
+   "C": "uma versão exagerada do que foi dito.",
+   "D": "a multidão, citando muita gente.",
+   "E": "o passado de quem fez a crítica."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É a falácia *ad hominem*.\n\n- **A:** Nenhum **especialista** é citado.\n- **C:** Isso seria **espantalho**.\n- **D:** Não há referência à **maioria**.\n- **E:** Citou a **idade**, e não a conduta passada.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0042",
+  "topico": "PERLM-03",
+  "enunciado": "\"Todo mundo passa nesse sinal vermelho; então, não há problema.\" Essa falácia é o",
+  "alternativas": {
+   "A": "argumento circular.",
+   "B": "apelo à força.",
+   "C": "falso dilema.",
+   "D": "apelo à piedade.",
+   "E": "apelo à popularidade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Usa o que muitos fazem como prova.\n\n- **A:** A conclusão não repete a **premissa**.\n- **B:** Usaria uma **ameaça**.\n- **C:** Reduziria tudo a **duas** opções.\n- **D:** Usaria a **pena** do ouvinte.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0043",
+  "topico": "PERLM-03",
+  "enunciado": "\"Se você não votar na chapa azul, o clube vai acabar.\" A frase apresenta apenas duas saídas, quando há outras. A falácia é o",
+  "alternativas": {
+   "A": "falso dilema.",
+   "B": "apelo à autoridade.",
+   "C": "ataque à pessoa.",
+   "D": "erro de composição.",
+   "E": "espantalho."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Esconde as demais possibilidades.\n\n- **B:** Não cita **especialista**.\n- **C:** Não fala do **caráter** de ninguém.\n- **D:** Não passa da **parte** para o todo.\n- **E:** Não **distorce** a fala de alguém.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0044",
+  "topico": "PERLM-03",
+  "enunciado": "\"Dois hidrantes desta rua estão quebrados; portanto, todos os da cidade estão.\" O erro é",
+  "alternativas": {
+   "A": "atacar quem cuida dos hidrantes.",
+   "B": "citar uma autoridade no assunto.",
+   "C": "usar a conclusão como premissa.",
+   "D": "generalizar a partir de poucos casos.",
+   "E": "apelar à pena de quem escuta."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Generalização apressada.\n\n- **A:** Ninguém foi **atacado**.\n- **B:** Nenhuma **autoridade** foi citada.\n- **C:** A premissa é **outra**.\n- **E:** Não há apelo à **emoção**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0045",
+  "topico": "PERLM-03",
+  "enunciado": "Um vereador propõe câmeras nas ruas. O adversário responde: \"Ele quer vigiar as pessoas dentro de casa\". A resposta",
+  "alternativas": {
+   "A": "aponta uma consequência que está escrita na proposta.",
+   "B": "mostra que a proposta tem um custo alto demais.",
+   "C": "ataca a vida pessoal do vereador em vez da proposta.",
+   "D": "usa a opinião da maioria contra a proposta das câmeras.",
+   "E": "distorce a proposta para atacar uma versão mais fácil."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Falácia do espantalho.\n\n- **A:** A proposta fala das **ruas**.\n- **B:** **Custo** não foi citado.\n- **C:** Fala da **proposta**, embora distorcida.\n- **D:** A **maioria** não foi citada.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0046",
+  "topico": "PERLM-03",
+  "enunciado": "\"Desde que passei a usar esta pulseira, não me machuquei. Ela me protege.\" Para que o raciocínio fosse aceitável, seria preciso",
+  "alternativas": {
+   "A": "mostrar que o acidente seguinte ocorreu sem a pulseira.",
+   "B": "mostrar uma ligação de causa entre a pulseira e a proteção.",
+   "C": "mostrar que ninguém provou que a pulseira não funciona.",
+   "D": "mostrar que muitas pessoas também usam a mesma pulseira.",
+   "E": "mostrar que a pulseira foi indicada por um artista famoso."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Uma coisa vir depois da outra não prova causa.\n\n- **A:** Um caso só **não** prova causa.\n- **C:** Seria apelo à **ignorância**.\n- **D:** Seria apelo à **popularidade**.\n- **E:** Seria apelo a falsa **autoridade**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0047",
+  "topico": "PERLM-03",
+  "enunciado": "\"Cada peça deste caminhão é leve. Logo, o caminhão é leve.\" O erro consiste em",
+  "alternativas": {
+   "A": "atribuir às partes uma característica do todo.",
+   "B": "comparar duas coisas que não têm semelhança.",
+   "C": "tomar poucos casos como se fossem todos os casos.",
+   "D": "atribuir ao todo uma característica das partes.",
+   "E": "repetir na conclusão exatamente a mesma premissa."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Falácia da composição.\n\n- **A:** Seria a falácia da **divisão**.\n- **B:** Não há **comparação** entre coisas distintas.\n- **C:** A frase fala de **cada** peça.\n- **E:** Premissa e conclusão são **diferentes**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0048",
+  "topico": "PERLM-03",
+  "enunciado": "\"O remédio é bom porque faz bem, e faz bem porque é bom.\" Esse argumento é",
+  "alternativas": {
+   "A": "circular, pois cada afirmação se apoia na outra.",
+   "B": "uma falsa analogia, pois compara o remédio com outra coisa.",
+   "C": "um apelo à força, pois obriga a tomar o remédio.",
+   "D": "uma generalização, pois parte de um caso.",
+   "E": "dedutivo e bem fundamentado, pois as frases se confirmam."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Petição de princípio.\n\n- **B:** Não há **comparação**.\n- **C:** Não há **ameaça**.\n- **D:** **Nenhum** caso é citado.\n- **E:** Confirmar-se mutuamente **não** é prova.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0049",
+  "topico": "PERLM-03",
+  "enunciado": "Em uma reunião, alguém diz: \"Se permitirmos uma folga extra, logo ninguém virá trabalhar\". A falácia é a ladeira escorregadia, porque",
+  "alternativas": {
+   "A": "ataca o caráter de quem pediu a folga extra no trabalho.",
+   "B": "conclui que algo é verdadeiro só porque ninguém conseguiu desmentir.",
+   "C": "cita a opinião de alguém famoso para convencer os outros.",
+   "D": "prevê uma sequência de consequências sem prova de que ela ocorrerá.",
+   "E": "compara a empresa com uma ladeira de verdade."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Um passo pequeno é ligado a um desastre sem demonstração.\n\n- **A:** A frase fala das **consequências**.\n- **B:** Seria apelo à **ignorância**.\n- **C:** **Ninguém** famoso é citado.\n- **E:** O nome da falácia é uma **metáfora**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0050",
+  "topico": "PERLM-03",
+  "enunciado": "\"Se o alarme toca, há fumaça. Há fumaça. Logo, o alarme toca.\" O argumento é",
+  "alternativas": {
+   "A": "válido, pois as duas premissas falam de fumaça e de alarme.",
+   "B": "válido, pois afirma o antecedente da condicional.",
+   "C": "válido, pois corresponde à contrapositiva da primeira frase.",
+   "D": "inválido, pois nega o antecedente da condicional.",
+   "E": "inválido, pois a fumaça pode ocorrer sem que o alarme toque."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Afirmação do consequente.\n\n- **A:** O **tema** comum não garante validade.\n- **B:** Ele afirma o **consequente**.\n- **C:** A contrapositiva **nega** as duas partes.\n- **D:** Nada foi **negado**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0051",
+  "topico": "PERLM-03",
+  "enunciado": "\"Meu avô fumou a vida toda e viveu 95 anos. Logo, cigarro não faz mal.\" A melhor crítica a esse argumento é que",
+  "alternativas": {
+   "A": "um caso isolado não anula o que se observa em muitas pessoas.",
+   "B": "o avô não era médico e não podia opinar sobre o cigarro.",
+   "C": "todas as pessoas sabem que o cigarro faz mal à saúde.",
+   "D": "a idade do avô foi certamente informada de forma errada.",
+   "E": "quem fala do avô também deve ser fumante há anos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Generaliza a partir de uma exceção.\n\n- **B:** Seria atacar a **pessoa**.\n- **C:** Seria apelo à **popularidade**.\n- **D:** Põe em dúvida o dado **sem** motivo.\n- **E:** Seria atacar a **pessoa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0052",
+  "topico": "PERLM-03",
+  "enunciado": "\"Este país é rico; logo, todo habitante dele é rico.\" Trata-se da mesma falácia que aparece em:",
+  "alternativas": {
+   "A": "\"Ou você concorda comigo, ou é contra o progresso.\"",
+   "B": "\"Choveu depois da dança; logo, a dança trouxe a chuva.\"",
+   "C": "\"O time é campeão; logo, cada jogador é um campeão em tudo o que faz.\"",
+   "D": "\"Conheci um turista mal-educado; logo, todos os turistas são assim.\"",
+   "E": "\"Cada tijolo é pequeno; logo, o prédio é pequeno.\""
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Divisão: do todo para as partes.\n\n- **A:** É **falso dilema**.\n- **B:** É **falsa causa**.\n- **D:** É **generalização** apressada.\n- **E:** É **composição**, o caminho contrário.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0053",
+  "topico": "PERLM-03",
+  "enunciado": "Assinale a alternativa em que a menção a uma opinião constitui **apelo falacioso à autoridade**.",
+  "alternativas": {
+   "A": "\"O prédio deve ser evacuado, segundo o laudo do engenheiro que o vistoriou.\"",
+   "B": "\"Esse suplemento funciona, porque um cantor famoso recomenda.\"",
+   "C": "\"O contador explicou como preencher a declaração de imposto da empresa.\"",
+   "D": "\"A dose foi ajustada pela médica que acompanha o paciente há dois anos.\"",
+   "E": "\"Segundo o serviço de meteorologia, há previsão de chuva forte para amanhã.\""
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O cantor não é especialista no assunto.\n\n- **A:** O especialista fala da **sua** área.\n- **C:** É a **área** dele.\n- **D:** É a profissional **adequada**.\n- **E:** É a fonte **própria** do tema.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0054",
+  "topico": "PERLM-03",
+  "enunciado": "Relacione os argumentos às falácias e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Apelo à piedade.\n\n2. Apelo à ignorância.\n\n3. Falsa causa.\n\n( ) \"Ninguém provou que o prédio é seguro; logo, ele vai cair.\"\n\n( ) \"Me aprove, professor: minha família conta comigo.\"\n\n( ) \"Pintei a sala de azul e, no dia seguinte, fui promovido. O azul dá sorte.\"",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "1 – 3 – 2.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "3 – 1 – 2."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A falta de prova não prova o contrário; a pena não é razão para a nota; uma coisa vir depois da outra não indica **causa**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0055",
+  "topico": "PERLM-03",
+  "enunciado": "Um perito supôs que o vento era fraco, que as portas estavam fechadas e que o piso era de cimento. A partir dessas três hipóteses, deduziu corretamente que o fogo **não** passaria de uma sala. O fogo passou para outras. Logo,",
+  "alternativas": {
+   "A": "a hipótese sobre o vento era falsa, com certeza.",
+   "B": "as três hipóteses eram falsas ao mesmo tempo.",
+   "C": "ao menos uma das três hipóteses não era verdadeira.",
+   "D": "as três hipóteses eram verdadeiras, apesar do resultado do incêndio.",
+   "E": "a dedução do perito tinha um erro de raciocínio."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Dedução correta com conclusão falsa indica premissa falsa.\n\n- **A:** **Não** se sabe qual delas falhou.\n- **B:** Basta **uma** ser falsa.\n- **D:** Aí a conclusão **teria** de ocorrer.\n- **E:** O enunciado diz que ela foi **correta**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0056",
+  "topico": "PERLM-03",
+  "enunciado": "\"Nas cidades com mais bombeiros, há mais incêndios. Portanto, os bombeiros provocam incêndios.\" O raciocínio ignora que",
+  "alternativas": {
+   "A": "cidades maiores têm mais incêndios e também mais bombeiros.",
+   "B": "os dados sobre incêndios nunca são confiáveis no Brasil.",
+   "C": "cidades menores quase nunca têm corpo de bombeiros próprio.",
+   "D": "os bombeiros são treinados para apagar os incêndios.",
+   "E": "alguns incêndios são provocados por curto-circuito."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Um terceiro fator explica os dois números.\n\n- **B:** Ataca os **dados**, e não o raciocínio.\n- **C:** Isso não explica a **relação** entre os números.\n- **D:** Verdadeiro, mas não explica por que os números **crescem juntos**.\n- **E:** Fala da causa de **alguns** casos, e não da relação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0057",
+  "topico": "PERLM-03",
+  "enunciado": "\"Não posso aceitar sua opinião sobre alimentação saudável: vi você comendo fritura ontem.\" Mesmo que o fato seja verdadeiro, o argumento falha porque",
+  "alternativas": {
+   "A": "a opinião de quem é saudável vale sempre mais que a dos outros.",
+   "B": "a conduta de quem fala não torna falsa a informação.",
+   "C": "ninguém deve observar o que as outras pessoas comem.",
+   "D": "comer fritura uma vez não prejudica a saúde de ninguém.",
+   "E": "o fato citado não pode ser provado por quem o citou."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** *Tu quoque*: a incoerência não refuta o conteúdo.\n\n- **A:** Repete o **mesmo** erro.\n- **C:** É questão de **educação**, e não de lógica.\n- **D:** Discute a **fritura**, e não o erro lógico.\n- **E:** O enunciado **admite** que é verdadeiro.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0058",
+  "topico": "PERLM-03",
+  "enunciado": "Assinale a alternativa em que o argumento é **válido**, ainda que uma premissa seja falsa.",
+  "alternativas": {
+   "A": "Muitos peixes vivem no mar. A tilápia é um peixe. Logo, ela vive no mar.",
+   "B": "Todo peixe nada. O golfinho nada. Logo, o golfinho é um peixe.",
+   "C": "Todo peixe nada. O gato não é peixe. Logo, o gato não nada.",
+   "D": "Alguns peixes são coloridos. A sardinha é peixe. Logo, é colorida.",
+   "E": "Todo peixe voa. A sardinha é um peixe. Logo, a sardinha voa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A conclusão decorre das premissas; o problema é a verdade da primeira.\n\n- **A:** \"Muitos\" **não** garante o caso.\n- **B:** **Afirma o consequente**.\n- **C:** **Nega o antecedente**.\n- **D:** \"Alguns\" **não** garante o caso.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0059",
+  "topico": "PERLM-03",
+  "enunciado": "Um candidato afirma: \"Meu plano é bom, pois os especialistas sérios o aprovam. E sei que são sérios porque aprovam o meu plano\". O defeito principal é que",
+  "alternativas": {
+   "A": "os especialistas são poucos para formar uma maioria.",
+   "B": "o plano foi comparado com o de outro candidato.",
+   "C": "os especialistas foram citados sem que se dissesse o nome completo e a formação de cada um deles.",
+   "D": "a seriedade dos especialistas é provada pelo próprio plano que eles deveriam sustentar.",
+   "E": "o candidato atacou os especialistas que não aprovaram o plano."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Círculo: uma afirmação depende da outra.\n\n- **A:** O argumento não depende de **maioria**.\n- **B:** Não há **comparação**.\n- **C:** É falha de **informação**, mas não o erro lógico central.\n- **E:** Ele não **ataca** ninguém.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PERLM-03-0060",
+  "topico": "PERLM-03",
+  "enunciado": "Analise as assertivas sobre argumentos e assinale a alternativa que aponta a(s) correta(s).\n\nI. Um argumento falacioso pode ter conclusão verdadeira.\n\nII. Trazer à discussão um assunto sem relação com o tema, para desviar a atenção, é uma falácia.\n\nIII. Todo argumento que cita números é livre de falácias.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A falácia está no **raciocínio**, e a conclusão pode ser verdadeira por outros motivos. Desviar o assunto é a falácia do desvio. Números podem ser **mal usados**, como em confundir correlação com causa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]
