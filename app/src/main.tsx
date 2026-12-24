@@ -12,7 +12,6 @@ import Admin from './pages/Admin'
 import Aguardando from './pages/Aguardando'
 import Desempenho from './pages/Desempenho'
 import Duvidas from './pages/Duvidas'
-import EmBreve from './pages/EmBreve'
 import Erros from './pages/Erros'
 import Estudar from './pages/Estudar'
 import Inicio from './pages/Inicio'
@@ -20,6 +19,7 @@ import Login from './pages/Login'
 import Mais from './pages/Mais'
 import Materia from './pages/Materia'
 import Perfil from './pages/Perfil'
+import Plano from './pages/Plano'
 import Questoes from './pages/Questoes'
 import Ranking, { PerfilColega } from './pages/Ranking'
 import Quiz from './pages/Quiz'
@@ -48,7 +48,7 @@ const router = createHashRouter([
       { path: '/erros', element: <Erros /> },
       { path: '/duvidas', element: <Duvidas /> },
       { path: '/perfil', element: <Perfil /> },
-      { path: '/em-breve', element: <EmBreve /> },
+      { path: '/plano', element: <Plano /> },
       { path: '/redacao', element: <Redacao /> },
       { path: '/redacao/modelo/:id', element: <RedacaoModelo /> },
       { path: '/redacao/escrever', element: <RedacaoEscrever /> },

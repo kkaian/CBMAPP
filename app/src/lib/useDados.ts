@@ -28,6 +28,10 @@ export function useRedacoes() {
   return useLiveQuery(async () => registrosDoConcurso(await db.redacoes.toArray()), [])
 }
 
+export function usePlanos() {
+  return useLiveQuery(() => db.planos.toArray(), [])
+}
+
 export function useMetaDiaria() {
   return useLiveQuery(() => lerConfig<number>(concurso.chaveMeta, concurso.metaPadrao), []) ?? concurso.metaPadrao
 }

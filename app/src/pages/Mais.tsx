@@ -24,7 +24,7 @@ export default function Mais() {
     { icone: '🏆', titulo: 'Ranking', sub: 'XP da semana e geral, perfil dos colegas', para: '/ranking' },
     { icone: '📝', titulo: 'Simulados', sub: concurso.id === 'cbmal' ? 'completo, mini, pontos fracos e 01–05' : 'completo, mini e pontos fracos', para: '/simulados' },
     { icone: '✍️', titulo: 'Redação', sub: 'estudo, 30 temas, correção e histórico', para: '/redacao' },
-    { icone: '🗓️', titulo: 'Plano de estudos', sub: 'em breve', para: '/em-breve?o=Plano de estudos' },
+    { icone: '🗓️', titulo: 'Plano de estudos', sub: 'calendário até a prova, metas do dia e diário', para: '/plano' },
     ...(perfil?.admin ? [{ icone: '🛡️', titulo: 'Administração', sub: 'código de convite e aprovação de contas', para: '/admin' }] : []),
   ]
 

@@ -747,6 +747,7 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Plano de estudos no ar** (aba 🗓️ Plano, no lugar do "em breve"): calendário Dia, Semana, Mês e Geral até a prova, com véspera de descanso e lista de preparativos. A produção sai do histórico (`lib/plano.ts`), sem gravar de novo; metas e diário ficam na tabela nova `planos` (uma linha por dia; o diário é um só nos dois concursos), já criada no Supabase e em `schema.sql`. No calendário, tópico conta com leitura marcada + 10 questões **respondidas**; o XP da leitura segue pedindo 10 **acertos**. Semana e Geral mostram só tópicos e questões. **Testado:** com dados fictícios em 320, 360 e 390 px, nos dois concursos; gravação e isolamento da tabela no banco. **Não testado:** conta real, sincronização entre aparelhos. **Em aberto:** a véspera da prova ainda cobra a meta diária (−20 XP).
 - **23/12** — **Informática a 60 por tópico** (660 questões). **Todas as matérias objetivas do CBMPE chegaram à meta final: 8.100 questões, 60 em cada um dos 135 tópicos.** Falta: professor conferir gabaritos por amostra; revisar Atualidades perto da prova.
 - **23/12** — **Raciocínio Lógico a 60 por tópico** (420 questões), com tabelas-verdade e contas conferidas por script.
 - **23/12** — **Matemática a 60 por tópico** (1.200 questões), com todas as contas novas conferidas por script.

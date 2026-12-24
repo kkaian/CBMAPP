@@ -213,3 +213,29 @@ export interface RegistroRedacao {
   excluida?: boolean
   sincronizada: 0 | 1
 }
+
+// ---- plano de estudos (calendário) ----
+
+export type TipoMeta = 'topico' | 'questoes' | 'simulado' | 'redacao' | 'livre'
+
+export interface MetaPlano {
+  id: string
+  tipo: TipoMeta
+  topico?: string // topico: o que ler; questoes: de onde (sem tópico nem matéria = qualquer uma)
+  materia?: string
+  n?: number // questoes: quantas
+  completo?: boolean // simulado: só vale o completo
+  texto?: string // livre
+  feito?: boolean // livre: marcada à mão (as outras se cumprem sozinhas, pelo que foi estudado)
+}
+
+// Uma linha por dia e concurso com as metas ("cbmpe:2026-12-24") e uma por dia com o diário ("geral:2026-12-24").
+export interface RegistroPlano {
+  id: string
+  dia: string // AAAA-MM-DD
+  metas: MetaPlano[]
+  nota: string
+  preparo: string[] // véspera da prova: itens já conferidos
+  atualizadaEm: string
+  sincronizada: 0 | 1
+}

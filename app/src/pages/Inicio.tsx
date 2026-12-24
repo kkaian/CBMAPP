@@ -8,7 +8,8 @@ import { acharTopico, coberturaDoBanco, itensNoBanco, useIndice } from '../lib/c
 import { concurso } from '../lib/concurso'
 import { diaLocal, diasEntre, formatarDia, somarDias } from '../lib/datas'
 import { MIN_RESPOSTAS, calcularStreak, condecoracoes, extratoXp, diasComEstudo, metaTrilhaSemanal, metasMensais, montarMissao, patente } from '../lib/stats'
-import { useLeituras, useMetaDiaria, useRedacoes, useRespostas, useRevisoes, useSimuladosConcluidos, useTodasRespostas } from '../lib/useDados'
+import { SEM_PRODUCAO, idPlano, avaliarMeta, producaoPorDia, topicosLidos } from '../lib/plano'
+import { useLeituras, useMetaDiaria, usePlanos, useRedacoes, useRespostas, useRevisoes, useSimuladosConcluidos, useTodasRespostas } from '../lib/useDados'
 
 function saudacao() {
   const h = new Date().getHours()
@@ -27,6 +28,7 @@ export default function Inicio() {
   const redacoes = useRedacoes()
   const todas = useTodasRespostas()
   const pessoais = useMissoesPessoais()
+  const planos = usePlanos()
 
   if (erro) return <Carregando texto={erro} />
   if (!ind || !respostas || !revisoes || !leituras || !todas) return <Carregando />
@@ -115,6 +117,14 @@ export default function Inicio() {
     .map((x) => (concurso.cobraMetas ? x : { ...x, obrigatoria: false }))
   const ordemPeriodo = { dia: 0, semana: 1, mes: 2 }
   visiveis.sort((a, b) => ordemPeriodo[a.periodo] - ordemPeriodo[b.periodo] || Number(!!a.pessoal) - Number(!!b.pessoal) || Number(!a.obrigatoria) - Number(!b.obrigatoria))
+  const metasDoPlano = planos?.find((p) => p.id === idPlano(hoje, concurso.id))?.metas ?? []
+  let planoFeitas = 0
+  if (metasDoPlano.length) {
+    const itensDoTopico = (t: string) => ind.resumo[t]?.itens ?? 0
+    const lidos = topicosLidos(leituras, respostas, itensDoTopico)
+    const producao = producaoPorDia({ respostas: m.itensHoje ? respostas.filter((r) => diaLocal(new Date(r.criadaEm)) === hoje) : [], leituras: [], simulados: simulados ?? [], redacoes: redacoes ?? [], lidos })[hoje]
+    planoFeitas = metasDoPlano.filter((x) => avaliarMeta(x, hoje, producao ?? SEM_PRODUCAO, lidos, itensDoTopico).feita).length
+  }
   const nome = usuario && usuario !== 'modo local' ? `, ${usuario}` : ''
 
   return (
@@ -145,6 +155,15 @@ export default function Inicio() {
         ganhoHoje={ext.porDia[hoje] ?? 0}
         medalhas={cond.obtidas.map((c) => c.icone).join('')}
       />
+
+      <Card onClick={() => nav('/plano')} className="flex items-center gap-3">
+        <span className="text-2xl">🗓️</span>
+        <div className="flex-1">
+          <b>Plano de hoje</b>
+          <div className="text-suave text-[13px]">{metasDoPlano.length ? `${planoFeitas} de ${metasDoPlano.length} ${metasDoPlano.length === 1 ? 'meta feita' : 'metas feitas'}` : 'nada planejado: escolha os tópicos e as questões do dia'}</div>
+        </div>
+        <span className="text-suave">›</span>
+      </Card>
 
       <Secao>Missões</Secao>
       <Card>

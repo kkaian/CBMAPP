@@ -1,12 +1,12 @@
 import { db, gravarConfig, lerConfig } from './db'
 import { publicarResumo } from './ranking'
 import { supabase } from './supabase'
-import type { RegistroLeitura, RegistroResposta, RegistroRevisao, RegistroSimulado, RegistroRedacao } from './types'
+import type { RegistroLeitura, RegistroResposta, RegistroRevisao, RegistroSimulado, RegistroRedacao, RegistroPlano } from './types'
 
 // Sincronização local ⇄ Supabase.
 // - respostas e leituras: só acrescentam (id único), nunca mudam
 // - revisões: uma linha por item; vence a mais recente (atualizadaEm)
-// - simulados e redações: uma linha por registro; idem
+// - simulados, redações e planos: uma linha por registro; idem
 let timer: ReturnType<typeof setTimeout> | null = null
 let rodando: Promise<void> | null = null
 let aprovado = false // contas pendentes de aprovação não sincronizam (o banco recusaria)
@@ -105,6 +105,17 @@ async function enviar() {
       await db.redacoes.where('id').equals(r.id).and((x) => x.atualizadaEm === r.atualizadaEm).modify({ sincronizada: 1 })
     }
   }
+  const planos = await db.planos.where('sincronizada').equals(0).toArray()
+  for (const lote of lotes(planos, 200)) {
+    const { error } = await sb.from('planos').upsert(
+      lote.map(({ sincronizada: _, ...dados }) => ({ id: dados.id, dados, atualizada_em: dados.atualizadaEm })),
+      { onConflict: 'user_id,id' },
+    )
+    if (error) throw error
+    for (const p of lote) {
+      await db.planos.where('id').equals(p.id).and((x) => x.atualizadaEm === p.atualizadaEm).modify({ sincronizada: 1 })
+    }
+  }
 }
 
 // Traz o que foi feito em outro aparelho desde a última vez.
@@ -144,6 +155,13 @@ async function receber() {
     const local = await db.redacoes.get(remoto.id)
     if (local && local.atualizadaEm >= remoto.atualizadaEm) continue
     await db.redacoes.put({ ...remoto, sincronizada: 1 })
+  }
+  const planos = await paginar<Record<string, unknown>>((de, ate) => sb.from('planos').select('*').gt('recebida_em', desde).range(de, ate))
+  for (const linha of planos) {
+    const remoto = linha.dados as Omit<RegistroPlano, 'sincronizada'>
+    const local = await db.planos.get(remoto.id)
+    if (local && local.atualizadaEm >= remoto.atualizadaEm) continue
+    await db.planos.put({ ...remoto, sincronizada: 1 })
   }
   await gravarConfig('sync.recebidoAte', inicio)
 }

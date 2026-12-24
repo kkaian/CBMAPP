@@ -1,5 +1,5 @@
 import Dexie, { type Table } from 'dexie'
-import type { RegistroLeitura, RegistroResposta, RegistroRevisao, RegistroSimulado, RegistroRedacao } from './types'
+import type { RegistroLeitura, RegistroResposta, RegistroRevisao, RegistroSimulado, RegistroRedacao, RegistroPlano } from './types'
 
 // Banco local do aparelho. Tudo é gravado aqui primeiro (funciona offline)
 // e depois enviado ao Supabase pela sincronização.
@@ -9,6 +9,7 @@ class BancoLocal extends Dexie {
   leituras!: Table<RegistroLeitura, string>
   simulados!: Table<RegistroSimulado, string>
   redacoes!: Table<RegistroRedacao, string>
+  planos!: Table<RegistroPlano, string>
   config!: Table<{ chave: string; valor: unknown }, string>
 
   constructor() {
@@ -24,6 +25,9 @@ class BancoLocal extends Dexie {
     })
     this.version(3).stores({
       redacoes: '&id, criadaEm, sincronizada',
+    })
+    this.version(4).stores({
+      planos: '&id, dia, sincronizada',
     })
   }
 }

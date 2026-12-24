@@ -228,6 +228,25 @@ drop trigger if exists redacoes_tocar on public.redacoes;
 create trigger redacoes_tocar before insert or update on public.redacoes
   for each row execute function public.tocar_recebida_em();
 
+-- Plano de estudos: uma linha por dia com as metas ("cbmpe:2026-12-24") ou o diário ("geral:2026-12-24"),
+-- sincronizada como os simulados.
+create table if not exists public.planos (
+  user_id uuid not null default auth.uid() references auth.users (id) on delete cascade,
+  id text not null,
+  dados jsonb not null,
+  atualizada_em timestamptz not null,
+  recebida_em timestamptz not null default now(),
+  primary key (user_id, id)
+);
+create index if not exists planos_user_recebida on public.planos (user_id, recebida_em);
+alter table public.planos enable row level security;
+drop policy if exists "dono" on public.planos;
+create policy "dono" on public.planos for all to authenticated
+  using (user_id = auth.uid() and public.eh_aprovado()) with check (user_id = auth.uid() and public.eh_aprovado());
+drop trigger if exists planos_tocar on public.planos;
+create trigger planos_tocar before insert or update on public.planos
+  for each row execute function public.tocar_recebida_em();
+
 -- Correções por IA usadas (para o limite diário por pessoa, conferido no servidor).
 create table if not exists public.correcoes_ia (
   id bigint generated always as identity primary key,

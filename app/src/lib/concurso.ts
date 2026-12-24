@@ -110,4 +110,6 @@ export const doConcurso = <T extends { topico: string }>(lista: T[], id: Concurs
 // simulados e redações antigos não têm o campo: são do CBMAL
 export const registrosDoConcurso = <T extends Pick<RegistroSimulado | RegistroRedacao, 'concurso'>>(lista: T[], id: ConcursoId = concurso.id) => lista.filter((x) => (x.concurso ?? 'cbmal') === id)
 
+export const outroConcurso: Concurso = CONCURSOS[concurso.id === 'cbmal' ? 'cbmpe' : 'cbmal']
+
 export const ehCompleto = (s: Pick<RegistroSimulado, 'itens' | 'concurso'>) => s.itens.length >= CONCURSOS[s.concurso ?? 'cbmal'].itensProva
