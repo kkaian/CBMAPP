@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEINF-10-0041",
+  "topico": "PEINF-10",
+  "enunciado": "O encontro de uma linha com uma coluna, em uma planilha, chama-se",
+  "alternativas": {
+   "A": "gráfico.",
+   "B": "célula.",
+   "C": "filtro.",
+   "D": "guia.",
+   "E": "intervalo."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Onde se digitam dados e fórmulas.\n\n- **A:** É a **representação** visual dos dados.\n- **C:** **Mostra** só parte das linhas.\n- **D:** É cada **planilha** do arquivo.\n- **E:** É um **conjunto** de células.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0042",
+  "topico": "PEINF-10",
+  "enunciado": "Com A1 = 15 e A2 = 5, a fórmula =A1/A2 resulta em",
+  "alternativas": {
+   "A": "75",
+   "B": "0,33",
+   "C": "20",
+   "D": "3",
+   "E": "10"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 15 ÷ 5.\n\n- **A:** **Multiplicou**.\n- **B:** **Inverteu** a divisão.\n- **C:** **Somou**.\n- **E:** **Subtraiu**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0043",
+  "topico": "PEINF-10",
+  "enunciado": "As células B1, B2 e B3 contêm 12, 7 e 9. A fórmula =MÍNIMO(B1:B3) resulta em",
+  "alternativas": {
+   "A": "7",
+   "B": "28",
+   "C": "9",
+   "D": "3",
+   "E": "12"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Menor valor.\n\n- **B:** É a **soma**.\n- **C:** É a **mediana**.\n- **D:** É a **quantidade** de números.\n- **E:** É o **máximo**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0044",
+  "topico": "PEINF-10",
+  "enunciado": "A função do Excel, em português, que **soma** os valores de um intervalo é",
+  "alternativas": {
+   "A": "MÉDIA",
+   "B": "MÁXIMO",
+   "C": "HOJE",
+   "D": "CONT.NÚM",
+   "E": "SOMA"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Ex.: =SOMA(A1:A10).\n\n- **A:** Calcula a **média**.\n- **B:** Mostra o **maior** valor.\n- **C:** Mostra a **data** atual.\n- **D:** **Conta** números.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0045",
+  "topico": "PEINF-10",
+  "enunciado": "As células A1 a A4 contêm 6, 10, 14 e 2. A fórmula =MÉDIA(A1:A4)+MÁXIMO(A1:A4) resulta em",
+  "alternativas": {
+   "A": "22",
+   "B": "10",
+   "C": "14",
+   "D": "46",
+   "E": "8"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 8 + 14.\n\n- **B:** Usou o **mínimo** no lugar do máximo.\n- **C:** É só o **máximo**.\n- **D:** Somou a **soma** com o máximo.\n- **E:** É só a **média**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0046",
+  "topico": "PEINF-10",
+  "enunciado": "Com A1 = 3, B1 = 4 e C1 = 2, a fórmula =A1+B1*C1^2 resulta em",
+  "alternativas": {
+   "A": "28",
+   "B": "11",
+   "C": "67",
+   "D": "19",
+   "E": "196"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Potência, multiplicação e soma: 3 + 4 × 4.\n\n- **A:** Somou **antes** de multiplicar.\n- **B:** Ignorou a **potência**.\n- **C:** Multiplicou **antes** da potência: 3 + 8².\n- **E:** Fez tudo da **esquerda** para a direita: 14².",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0047",
+  "topico": "PEINF-10",
+  "enunciado": "A fórmula =SOMA(B2:B9) está na célula B10. Ao ser copiada para C10, ela se torna",
+  "alternativas": {
+   "A": "=SOMA(B3:B10)",
+   "B": "=SOMA(B2:C9)",
+   "C": "=SOMA(B2:B9)",
+   "D": "=SOMA(C3:C10)",
+   "E": "=SOMA(C2:C9)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Referência relativa: a coluna avança uma letra.\n\n- **A:** Mudou a **linha**, e não a coluna.\n- **B:** Só o **fim** mudou.\n- **C:** Só ficaria igual com **$**.\n- **D:** Mudou a coluna **e** a linha.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0048",
+  "topico": "PEINF-10",
+  "enunciado": "As células D1 a D5 contêm \"Fogo\", \"Resgate\", \"Fogo\", \"Fogo\" e \"Mergulho\". A fórmula =CONT.SE(D1:D5;\"Fogo\") resulta em",
+  "alternativas": {
+   "A": "1",
+   "B": "3",
+   "C": "5",
+   "D": "0",
+   "E": "2"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Conta as células iguais a \"Fogo\".\n\n- **A:** Contou o texto **sem** repetição.\n- **C:** Contou **todas** as células.\n- **D:** CONT.SE **aceita** texto como critério.\n- **E:** Contou as **diferentes** de \"Fogo\".",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0049",
+  "topico": "PEINF-10",
+  "enunciado": "Uma lista tem o nome dos municípios repetido em muitas linhas. Para obter a lista **sem repetições**, no Excel 2019, o recurso direto é",
+  "alternativas": {
+   "A": "Quebrar Texto Automaticamente.",
+   "B": "Classificar de A a Z.",
+   "C": "Remover Duplicatas, na guia Dados.",
+   "D": "Mesclar e Centralizar.",
+   "E": "Congelar Painéis, na guia Exibir."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mantém uma ocorrência de cada valor.\n\n- **A:** Mostra o texto em várias **linhas** da célula.\n- **B:** Ordena, mas **mantém** as repetições.\n- **D:** **Une** células.\n- **E:** Mantém linhas **visíveis** na rolagem.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0050",
+  "topico": "PEINF-10",
+  "enunciado": "Ao digitar 1 em A1 e 2 em A2, selecionar as duas e arrastar a **alça de preenchimento** até A10, o Excel",
+  "alternativas": {
+   "A": "completa a sequência de 3 a 10.",
+   "B": "apaga o que havia em A1 e A2.",
+   "C": "soma as duas primeiras células.",
+   "D": "repete 1 e 2 até o fim.",
+   "E": "escreve 2 em todas as células."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Reconhece o padrão das duas células.\n\n- **B:** Os valores são **mantidos**.\n- **C:** **Não** há fórmula.\n- **D:** Com dois números, ele **continua** a série.\n- **E:** Repetiria com **uma** célula só selecionada.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0051",
+  "topico": "PEINF-10",
+  "enunciado": "Para mostrar a **evolução** do número de atendimentos ao longo de doze meses, o gráfico mais adequado é o de",
+  "alternativas": {
+   "A": "pizza.",
+   "B": "linhas.",
+   "C": "rosca.",
+   "D": "radar.",
+   "E": "dispersão, com os nomes dos municípios."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Destaca a variação no tempo.\n\n- **A:** Mostra **partes** de um total.\n- **C:** Mostra **partes** de um total.\n- **D:** Compara várias **características**.\n- **E:** Relaciona dois conjuntos de **números**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0052",
+  "topico": "PEINF-10",
+  "enunciado": "Com A1 = 45, a fórmula =SE(A1>60;\"Alta\";SE(A1>=30;\"Média\";\"Baixa\")) mostra",
+  "alternativas": {
+   "A": "Baixa",
+   "B": "FALSO",
+   "C": "Alta",
+   "D": "Média",
+   "E": "#VALOR!"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 45 não passa de 60, mas é pelo menos 30.\n\n- **A:** Exige valor **menor que 30**.\n- **B:** Há um resultado para **cada** caso.\n- **C:** Exige valor **maior que 60**.\n- **E:** A fórmula **não** tem erro.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0053",
+  "topico": "PEINF-10",
+  "enunciado": "As células A1 a A5 contêm 7, 3, 9, 3 e 5. A fórmula =MENOR(A1:A5;2) resulta em",
+  "alternativas": {
+   "A": "9",
+   "B": "7",
+   "C": "5",
+   "D": "2",
+   "E": "3"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Em ordem: 3, 3, 5, 7 e 9. O segundo é 3.\n\n- **A:** É o **maior**.\n- **B:** É o segundo **maior**.\n- **C:** Ignorou a **repetição** do 3.\n- **D:** Repetiu o **segundo** argumento.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0054",
+  "topico": "PEINF-10",
+  "enunciado": "Relacione as funções do Excel em português às finalidades e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. HOJE.\n\n2. CONCATENAR.\n\n3. ABS.\n\n( ) Juntar textos de várias células.\n\n( ) Mostrar a data atual.\n\n( ) Retirar o sinal negativo de um número.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "1 – 3 – 2.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "3 – 1 – 2."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** =CONCATENAR(A1;B1) dá o mesmo que =A1&B1. ABS devolve o valor **absoluto**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0055",
+  "topico": "PEINF-10",
+  "enunciado": "As células A1:A4 contêm \"Sim\", \"Não\", \"Sim\" e \"Sim\", e B1:B4 contêm 10, 20, 30 e 50. A fórmula =SOMASE(A1:A4;\"Sim\";B1:B4)/CONT.SE(A1:A4;\"Sim\") resulta em",
+  "alternativas": {
+   "A": "22,5",
+   "B": "90",
+   "C": "3",
+   "D": "27,5",
+   "E": "30"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 90 ÷ 3: é a média dos \"Sim\".\n\n- **A:** Dividiu por **4**.\n- **B:** Esqueceu de **dividir**.\n- **C:** É só o **CONT.SE**.\n- **D:** É a média de **todos** os valores.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0056",
+  "topico": "PEINF-10",
+  "enunciado": "A célula D5 contém =$B5*D$2. Copiada para F8, ela se torna",
+  "alternativas": {
+   "A": "=$B8*F$2",
+   "B": "=$B8*F$5",
+   "C": "=$B5*D$2",
+   "D": "=$B8*D$2",
+   "E": "=$D8*F$2"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O $ prende a coluna B e a linha 2.\n\n- **B:** A linha **2** está presa.\n- **C:** Só ficaria igual com $ nas **quatro** partes.\n- **D:** A coluna D é **livre** e vai para F.\n- **E:** A coluna **B** está presa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0057",
+  "topico": "PEINF-10",
+  "enunciado": "Um PROCV com o último argumento **FALSO** mostrou #N/D. A explicação mais provável é que",
+  "alternativas": {
+   "A": "a coluna do resultado está estreita demais para o número que a fórmula encontrou.",
+   "B": "a tabela tem mais de cem linhas.",
+   "C": "o valor procurado não existe, exatamente igual, na primeira coluna da tabela.",
+   "D": "a fórmula dividiu um número por zero.",
+   "E": "o nome da função foi digitado errado."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** #N/D significa \"não disponível\".\n\n- **A:** Isso mostra **#####**.\n- **B:** **Não** há esse limite.\n- **D:** Isso mostra **#DIV/0!**.\n- **E:** Isso mostra **#NOME?**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0058",
+  "topico": "PEINF-10",
+  "enunciado": "Com A1 = 10, A2 = \"x\" (texto), A3 = 20 e A4 vazia, as fórmulas =CONT.NÚM(A1:A4), =CONT.VALORES(A1:A4) e =MÉDIA(A1:A4) resultam, respectivamente, em",
+  "alternativas": {
+   "A": "2, 3 e 10",
+   "B": "2, 3 e 7,5",
+   "C": "3, 3 e 10",
+   "D": "2, 3 e 15",
+   "E": "2, 4 e 15"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Números: 2. Preenchidas: 3. Média dos números: 30 ÷ 2.\n\n- **A:** Dividiu por **três**, contando o texto.\n- **B:** A média ignora texto e célula **vazia**.\n- **C:** Texto **não** é número.\n- **E:** A célula **vazia** não entra no CONT.VALORES.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0059",
+  "topico": "PEINF-10",
+  "enunciado": "Uma coluna de datas foi digitada como texto, e a ordenação sai errada, com \"01/12/2026\" antes de \"02/03/2025\". A causa é que",
+  "alternativas": {
+   "A": "a ordenação só funciona com até 31 linhas.",
+   "B": "os textos são ordenados caractere por caractere.",
+   "C": "o Excel não ordena datas, apenas números.",
+   "D": "a coluna está com a largura insuficiente.",
+   "E": "as datas de anos diferentes ficam sempre misturadas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Precisam ser convertidos em datas de verdade.\n\n- **A:** **Não** há esse limite.\n- **C:** **Ordena**; a data é guardada como número.\n- **D:** A largura **não** muda a ordem.\n- **E:** Com datas reais, a ordem sai **certa**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-10-0060",
+  "topico": "PEINF-10",
+  "enunciado": "Considere A1 = 5, A2 = 8 e A3 = −3. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. =SOMA(A1:A3) resulta em 10.\n\nII. =ABS(A3)*A1 resulta em 15.\n\nIII. =OU(A1>6;A2>6) resulta em FALSO.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 5 + 8 − 3 = 10. |−3| × 5 = 15. Como A2 > 6, a função OU resulta em **VERDADEIRO**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

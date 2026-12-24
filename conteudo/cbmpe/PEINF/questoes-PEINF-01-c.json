@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEINF-01-0041",
+  "topico": "PEINF-01",
+  "enunciado": "O comitê de uma escola quer que os visitantes acessem a internet pelo celular, sem usar cabos. A tecnologia adequada é",
+  "alternativas": {
+   "A": "o USB.",
+   "B": "o Bluetooth, com alcance por todo o prédio.",
+   "C": "a fibra óptica até cada celular.",
+   "D": "o HDMI.",
+   "E": "o Wi-Fi."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Rede local sem fio.\n\n- **A:** Liga aparelhos por **cabo**.\n- **B:** Tem alcance **curto** e outra finalidade.\n- **C:** O celular **não** recebe fibra.\n- **D:** Transmite **imagem e som**, por cabo.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0042",
+  "topico": "PEINF-01",
+  "enunciado": "O ato de trazer um arquivo de um site para o próprio computador é chamado de",
+  "alternativas": {
+   "A": "login.",
+   "B": "download.",
+   "C": "upload.",
+   "D": "spam.",
+   "E": "backup."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Dados da rede para o aparelho.\n\n- **A:** É a **entrada** em uma conta.\n- **C:** É o sentido **contrário**.\n- **D:** É mensagem **indesejada**.\n- **E:** É a cópia de **segurança**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0043",
+  "topico": "PEINF-01",
+  "enunciado": "O endereço numérico que identifica um equipamento em uma rede, como 192.168.0.15, é o endereço",
+  "alternativas": {
+   "A": "IP.",
+   "B": "postal.",
+   "C": "de e-mail.",
+   "D": "MAC.",
+   "E": "URL."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Identificação lógica na rede.\n\n- **B:** **Não** é usado em redes.\n- **C:** Tem o formato **nome@domínio**.\n- **D:** É o endereço **físico** da placa, em hexadecimal.\n- **E:** É o endereço de um **recurso** na web.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0044",
+  "topico": "PEINF-01",
+  "enunciado": "Uma rede que interliga cidades e países, como a própria internet, é classificada, quanto ao alcance, como",
+  "alternativas": {
+   "A": "SSD.",
+   "B": "WLAN.",
+   "C": "PAN.",
+   "D": "WAN.",
+   "E": "LAN."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Rede de longa distância.\n\n- **A:** É um tipo de **armazenamento**.\n- **B:** É a rede local **sem fio**.\n- **C:** Liga aparelhos **próximos da pessoa**.\n- **E:** Cobre um **local**, como um prédio.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0045",
+  "topico": "PEINF-01",
+  "enunciado": "Um posto de bombeiros passa a ter 20 computadores ligados por cabo em uma mesma sala. O equipamento usado para interligá-los na rede local é",
+  "alternativas": {
+   "A": "o nobreak.",
+   "B": "o scanner de rede da sala.",
+   "C": "o switch.",
+   "D": "o monitor principal.",
+   "E": "o modem, sozinho, com vinte linhas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Recebe os cabos e encaminha os dados entre os computadores.\n\n- **A:** Fornece **energia** quando ela falta.\n- **B:** **Digitaliza** documentos.\n- **D:** Só **mostra** imagens.\n- **E:** Faz a ligação com o **provedor**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0046",
+  "topico": "PEINF-01",
+  "enunciado": "O CBMPE quer que os visitantes de um quartel usem a internet, mas sem alcançar os arquivos internos. A medida mais adequada é",
+  "alternativas": {
+   "A": "criar uma rede Wi-Fi de convidados, separada da rede interna.",
+   "B": "dar aos visitantes a mesma senha da rede interna, com aviso para não mexer.",
+   "C": "mudar o nome da rede interna a cada visita recebida.",
+   "D": "deixar a rede interna sem senha, para facilitar o uso.",
+   "E": "desligar a rede interna durante o horário de visita."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Isola o tráfego dos visitantes.\n\n- **B:** **Aviso** não impede o acesso.\n- **C:** O nome **não** controla o acesso.\n- **D:** **Aumenta** o risco.\n- **E:** **Interrompe** o trabalho da unidade.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0047",
+  "topico": "PEINF-01",
+  "enunciado": "A respeito dos endereços IPv4 e IPv6, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Os dois têm o mesmo número de endereços disponíveis.",
+   "B": "O IPv6 usa só números decimais separados por pontos.",
+   "C": "O IPv4 tem 128 bits, e o IPv6, 32 bits.",
+   "D": "O IPv6 deixou de ser usado quando surgiu o IPv4.",
+   "E": "O IPv4 tem 32 bits, e o IPv6, 128 bits."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Por isso o IPv6 oferece muito mais endereços.\n\n- **A:** O IPv6 tem **muito mais**.\n- **B:** Usa **hexadecimais** separados por dois-pontos.\n- **C:** **Trocou** os tamanhos.\n- **D:** O IPv6 é **posterior**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0048",
+  "topico": "PEINF-01",
+  "enunciado": "Ao digitar um endereço, o navegador mostra \"Erro 404 – página não encontrada\". Isso indica que",
+  "alternativas": {
+   "A": "o servidor do site está desligado há vários dias para manutenção.",
+   "B": "o servidor respondeu, mas a página pedida não existe nesse endereço.",
+   "C": "a senha do Wi-Fi está errada.",
+   "D": "o computador está sem nenhuma conexão com a internet.",
+   "E": "o navegador foi infectado por um vírus."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Houve conexão; o recurso é que não foi achado.\n\n- **A:** Desligado, ele não enviaria o código **404**.\n- **C:** Aí o aparelho nem **entraria** na rede.\n- **D:** Sem conexão, o servidor **não** responderia.\n- **E:** O código 404 **não** indica infecção.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0049",
+  "topico": "PEINF-01",
+  "enunciado": "O protocolo mais usado para transferir arquivos entre um computador e um servidor, como na publicação de um site, é o",
+  "alternativas": {
+   "A": "DNS.",
+   "B": "POP3.",
+   "C": "FTP.",
+   "D": "SMTP.",
+   "E": "DHCP."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** *File Transfer Protocol*.\n\n- **A:** **Traduz** nomes em endereços IP.\n- **B:** **Recebe** e-mails.\n- **D:** **Envia** e-mails.\n- **E:** **Distribui** endereços IP.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0050",
+  "topico": "PEINF-01",
+  "enunciado": "Uma unidade usa Wi-Fi, e o sinal chega fraco ao alojamento, no fim do corredor. Entre as medidas a seguir, a mais indicada é",
+  "alternativas": {
+   "A": "colocar o roteador dentro de um armário de metal.",
+   "B": "trocar os navegadores dos celulares do alojamento.",
+   "C": "contratar o dobro da velocidade com o provedor de internet.",
+   "D": "retirar a senha da rede.",
+   "E": "instalar um ponto de acesso ou repetidor perto do alojamento."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Leva o sinal à área sem cobertura.\n\n- **A:** O metal **bloqueia** o sinal.\n- **B:** O navegador **não** influi no sinal.\n- **C:** A velocidade contratada **não** muda o alcance.\n- **D:** **Não** melhora o sinal e reduz a segurança.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0051",
+  "topico": "PEINF-01",
+  "enunciado": "Em relação à intranet, é correto afirmar que ela",
+  "alternativas": {
+   "A": "só funciona se o prédio estiver ligado à internet.",
+   "B": "é aberta a qualquer pessoa que saiba o endereço da página inicial do órgão.",
+   "C": "não permite a publicação de documentos.",
+   "D": "usa as mesmas tecnologias da internet, como navegador e protocolo TCP/IP.",
+   "E": "exige um tipo de computador diferente dos usados na internet."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O que muda é o público, restrito.\n\n- **A:** Pode funcionar **sem** internet.\n- **B:** O acesso é **restrito**.\n- **C:** Publicar documentos é um uso **comum**.\n- **E:** Usa os **mesmos** computadores.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0052",
+  "topico": "PEINF-01",
+  "enunciado": "Um órgão mudou de um plano de 100 Mbps para um de 500 Mbps, mas as videochamadas continuam com atraso na voz. A medida que descreve esse atraso é",
+  "alternativas": {
+   "A": "a latência.",
+   "B": "a capacidade do disco.",
+   "C": "a resolução.",
+   "D": "a largura de banda.",
+   "E": "a frequência do monitor."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Tempo que o dado leva para ir e voltar.\n\n- **B:** É o espaço de **armazenamento**.\n- **C:** É o número de **pontos** da imagem.\n- **D:** É a **quantidade** de dados por segundo, que já aumentou.\n- **E:** É a taxa de **atualização** da tela.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0053",
+  "topico": "PEINF-01",
+  "enunciado": "Assinale a alternativa em que o serviço da internet está **incorretamente** descrito.",
+  "alternativas": {
+   "A": "E-mail: permite enviar mensagens e anexos.",
+   "B": "Streaming: exige baixar o vídeo inteiro antes de começar a ver.",
+   "C": "Fórum: reúne perguntas e respostas de várias pessoas sobre um tema.",
+   "D": "Videoconferência: permite reunião com som e imagem a distância.",
+   "E": "Site de busca: localiza páginas a partir de palavras digitadas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O conteúdo é exibido **enquanto** chega.\n\n- **A:** Descrição **correta**.\n- **C:** Descrição **correta**.\n- **D:** Descrição **correta**.\n- **E:** Descrição **correta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0054",
+  "topico": "PEINF-01",
+  "enunciado": "Relacione os termos às descrições e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Internet.\n\n2. Intranet.\n\n3. Extranet.\n\n( ) Rede privada, usada só pelos integrantes da organização.\n\n( ) Parte da rede privada aberta, com controle, a parceiros externos.\n\n( ) Rede pública mundial.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "1 – 3 – 2.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "3 – 2 – 1."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A diferença entre as três está em **quem** pode acessar: a organização, a organização e seus parceiros, ou todos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0055",
+  "topico": "PEINF-01",
+  "enunciado": "Em uma grande ocorrência, dezenas de celulares, câmeras e tablets usam a mesma rede sem fio do posto de comando, e as chamadas de voz começam a falhar. Uma medida que ataca diretamente o problema é",
+  "alternativas": {
+   "A": "retirar a criptografia da rede, para ela carregar menos dados.",
+   "B": "trocar os endereços IP de todos os aparelhos ao mesmo tempo.",
+   "C": "pedir que todos aumentem o brilho da tela dos aparelhos.",
+   "D": "instalar antivírus em todas as câmeras do posto.",
+   "E": "dar prioridade, no roteador, ao tráfego de voz sobre os demais."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Qualidade de serviço (QoS): a voz passa antes.\n\n- **A:** Ganho mínimo, com grande perda de **segurança**.\n- **B:** O congestionamento **continuaria**.\n- **C:** **Não** interfere no tráfego.\n- **D:** **Não** resolve a disputa pela banda.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0056",
+  "topico": "PEINF-01",
+  "enunciado": "Um computador recebeu, por engano, o mesmo endereço IP de outro aparelho da rede local. O efeito mais provável é",
+  "alternativas": {
+   "A": "aumento da velocidade, pois os dois passam a dividir as tarefas.",
+   "B": "bloqueio definitivo das placas de rede pelo provedor.",
+   "C": "nenhum, pois o endereço IP serve apenas para acessar sites.",
+   "D": "conflito de endereços, com falhas de conexão nos dois aparelhos.",
+   "E": "troca automática dos arquivos entre os dois aparelhos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Na mesma rede, o endereço deve ser único.\n\n- **A:** Eles **não** cooperam por ter o mesmo IP.\n- **B:** O provedor **não** interfere na rede local.\n- **C:** Ele identifica o aparelho **em toda** a rede.\n- **E:** Endereço igual **não** copia arquivos.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0057",
+  "topico": "PEINF-01",
+  "enunciado": "Um sistema da corporação está em um servidor interno. De casa, um oficial digita o endereço e a página não abre; ao ligar a VPN, ela abre. A explicação correta é:",
+  "alternativas": {
+   "A": "com a VPN, o computador passa a acessar a rede interna, por um canal cifrado.",
+   "B": "a VPN remove a necessidade de usuário e senha no sistema.",
+   "C": "a VPN copia o servidor inteiro para o computador do oficial.",
+   "D": "a VPN aumenta a velocidade contratada, e assim a página consegue carregar.",
+   "E": "a VPN torna o sistema público enquanto está ligada."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O servidor só atende quem está na rede da organização.\n\n- **B:** A autenticação **continua** necessária.\n- **C:** Só há **comunicação**, sem cópia do servidor.\n- **D:** Ela **não** aumenta a velocidade.\n- **E:** O acesso continua **restrito**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0058",
+  "topico": "PEINF-01",
+  "enunciado": "Um técnico verificou que a máscara e o IP de um computador estão certos, que ele acessa a impressora de rede, mas não a internet. A configuração que deve ser conferida em seguida é a do",
+  "alternativas": {
+   "A": "cabo do monitor.",
+   "B": "gateway padrão.",
+   "C": "protetor de tela.",
+   "D": "nome do usuário.",
+   "E": "driver da impressora."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É a saída da rede local para outras redes.\n\n- **A:** **Não** tem relação com a rede.\n- **C:** **Não** tem relação com a rede.\n- **D:** Mudar o nome **não** altera o caminho dos dados.\n- **E:** A impressora **funciona**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0059",
+  "topico": "PEINF-01",
+  "enunciado": "Um site do governo informa que passou a usar HTTPS em vez de HTTP. Para quem preenche um formulário nele, a mudança",
+  "alternativas": {
+   "A": "garante que o computador do usuário não tem vírus.",
+   "B": "torna o preenchimento possível mesmo sem conexão com a internet.",
+   "C": "dificulta que terceiros leiam ou alterem os dados durante o envio.",
+   "D": "dispensa o site de proteger os dados depois de recebidos.",
+   "E": "impede que o formulário seja preenchido com dados falsos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O HTTPS cifra a comunicação.\n\n- **A:** O protocolo **não** examina o computador.\n- **B:** A conexão **continua** necessária.\n- **D:** O HTTPS protege só o **trajeto**.\n- **E:** O protocolo **não** verifica o conteúdo.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-01-0060",
+  "topico": "PEINF-01",
+  "enunciado": "Analise as assertivas sobre conexão à internet e assinale a alternativa que aponta a(s) correta(s).\n\nI. Na fibra óptica, os dados são transmitidos por sinais de luz.\n\nII. A internet via satélite costuma ter latência maior que a da fibra.\n\nIII. O 4G e o 5G são tecnologias de rede cabeada.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O sinal do satélite percorre distância muito maior. 4G e 5G são redes **móveis**, sem fio.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

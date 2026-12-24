@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEINF-08-0041",
+  "topico": "PEINF-08",
+  "enunciado": "No Windows 11, o botão que dá acesso aos aplicativos instalados e às opções de desligar é o botão",
+  "alternativas": {
+   "A": "Atualizar.",
+   "B": "Iniciar.",
+   "C": "Voltar.",
+   "D": "Fechar.",
+   "E": "Maximizar."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Fica na barra de tarefas.\n\n- **A:** **Recarrega** o conteúdo.\n- **C:** **Retorna** à pasta anterior.\n- **D:** **Encerra** uma janela.\n- **E:** **Amplia** uma janela.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0042",
+  "topico": "PEINF-08",
+  "enunciado": "O local da tela onde ficam os ícones, com um papel de parede ao fundo, é a",
+  "alternativas": {
+   "A": "área de transferência.",
+   "B": "barra de tarefas.",
+   "C": "Lixeira.",
+   "D": "barra de rolagem.",
+   "E": "área de trabalho."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** *Desktop*.\n\n- **A:** Guarda o que foi **copiado**.\n- **B:** É a **faixa** com os programas abertos.\n- **C:** Guarda itens **excluídos**.\n- **D:** **Move** o conteúdo da janela.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0043",
+  "topico": "PEINF-08",
+  "enunciado": "No Windows, o atalho Alt+F4 serve para",
+  "alternativas": {
+   "A": "fechar a janela ativa.",
+   "B": "renomear um arquivo.",
+   "C": "copiar um texto.",
+   "D": "bloquear o computador.",
+   "E": "abrir o menu Iniciar."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Encerra o programa em primeiro plano.\n\n- **B:** É **F2**.\n- **C:** É **Ctrl+C**.\n- **D:** É **Win+L**.\n- **E:** É a tecla **Windows**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0044",
+  "topico": "PEINF-08",
+  "enunciado": "Para mostrar a área de trabalho, minimizando todas as janelas abertas, usa-se",
+  "alternativas": {
+   "A": "Win+E.",
+   "B": "Win+P.",
+   "C": "Win+I.",
+   "D": "Win+D.",
+   "E": "Win+V."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** *Desktop*.\n\n- **A:** Abre o **Explorador**.\n- **B:** Abre as opções de **projeção**.\n- **C:** Abre as **Configurações**.\n- **E:** Abre o **histórico** da área de transferência.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0045",
+  "topico": "PEINF-08",
+  "enunciado": "No Prompt de Comando, o comando usado para **renomear** o arquivo \"a.txt\" para \"b.txt\" é",
+  "alternativas": {
+   "A": "type a.txt b.txt",
+   "B": "ren a.txt b.txt",
+   "C": "copy a.txt b.txt",
+   "D": "cd a.txt b.txt",
+   "E": "del a.txt b.txt"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Nome atual e nome novo.\n\n- **A:** **Mostra** o conteúdo.\n- **C:** **Copia**, e o original continua.\n- **D:** **Muda** de pasta.\n- **E:** **Apaga** os dois.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0046",
+  "topico": "PEINF-08",
+  "enunciado": "Para **remover** uma pasta vazia chamada \"Velhos\" pelo Prompt, digita-se",
+  "alternativas": {
+   "A": "rd Velhos",
+   "B": "cls Velhos",
+   "C": "md Velhos",
+   "D": "cd Velhos",
+   "E": "dir Velhos"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** *Remove directory*.\n\n- **B:** **Limpa** a tela.\n- **C:** **Cria** a pasta.\n- **D:** **Entra** na pasta.\n- **E:** **Lista** o conteúdo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0047",
+  "topico": "PEINF-08",
+  "enunciado": "Um servidor quer saber quais programas estão usando mais memória no Windows 11. Ele deve abrir",
+  "alternativas": {
+   "A": "o Bloco de Notas, no menu Exibir, com a fonte ampliada.",
+   "B": "o Explorador, na pasta Downloads.",
+   "C": "o Gerenciador de Tarefas, na guia Processos.",
+   "D": "a Lixeira, nas propriedades.",
+   "E": "o Painel de Controle, em Mouse."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mostra CPU, memória, disco e rede por programa.\n\n- **A:** É um editor de **texto** simples.\n- **B:** Mostra **arquivos** baixados.\n- **D:** Mostra o **espaço** para excluídos.\n- **E:** Ajusta o **mouse**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0048",
+  "topico": "PEINF-08",
+  "enunciado": "O Windows 11 permite usar o computador em **modo escuro**. Essa opção fica em",
+  "alternativas": {
+   "A": "Painel de Controle, Contas de Usuário.",
+   "B": "Gerenciador de Dispositivos, Monitores.",
+   "C": "Prompt de Comando, com o comando cls.",
+   "D": "Configurações, Sistema, Energia.",
+   "E": "Configurações, Personalização, Cores."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Muda a aparência das janelas.\n\n- **A:** Trata das **contas**.\n- **B:** Trata dos **drivers**.\n- **C:** **Limpa** a tela.\n- **D:** Trata do **consumo** e da suspensão.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0049",
+  "topico": "PEINF-08",
+  "enunciado": "Um usuário quer que o computador **suspenda** depois de 15 minutos sem uso. Ele deve ajustar",
+  "alternativas": {
+   "A": "as permissões da pasta Documentos.",
+   "B": "as configurações de energia.",
+   "C": "o histórico da área de transferência.",
+   "D": "a resolução da tela nas configurações de vídeo.",
+   "E": "o fuso horário do relógio."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Definem o tempo para desligar a tela e suspender.\n\n- **A:** Controlam o **acesso**.\n- **C:** Guarda itens **copiados**.\n- **D:** Muda a **nitidez** e o tamanho.\n- **E:** Muda a **hora**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0050",
+  "topico": "PEINF-08",
+  "enunciado": "Sobre as contas de usuário no Windows 11, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Todas as contas veem os documentos umas das outras por padrão.",
+   "B": "A conta de administrador não pode ter senha.",
+   "C": "Uma conta padrão tem menos poderes que a de administrador.",
+   "D": "A conta padrão pode instalar qualquer programa sem autorização.",
+   "E": "Só pode haver uma conta por computador."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Reduz o risco no uso diário.\n\n- **A:** Cada uma tem as **próprias** pastas.\n- **B:** **Deve** ter.\n- **D:** Mudanças no sistema pedem um **administrador**.\n- **E:** Pode haver **várias**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0051",
+  "topico": "PEINF-08",
+  "enunciado": "O recurso que permite ter espaços separados, um para o trabalho e outro para o estudo, cada um com suas janelas, é",
+  "alternativas": {
+   "A": "a partição de disco.",
+   "B": "a memória virtual.",
+   "C": "a janela privativa.",
+   "D": "a restauração do sistema.",
+   "E": "a área de trabalho virtual."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Aberta pela Visão de Tarefas, Win+Tab.\n\n- **A:** Divide o **armazenamento**.\n- **B:** Usa o **disco** como apoio à RAM.\n- **C:** É do **navegador**.\n- **D:** **Volta** configurações anteriores.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0052",
+  "topico": "PEINF-08",
+  "enunciado": "O comando `ping` é usado, no Prompt, para",
+  "alternativas": {
+   "A": "testar se outro equipamento da rede responde.",
+   "B": "criar uma pasta com nome escolhido.",
+   "C": "mostrar o conteúdo de um arquivo de texto.",
+   "D": "mudar a cor da letra do computador inteiro.",
+   "E": "verificar erros nos arquivos do sistema."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Envia pacotes e mede o tempo.\n\n- **B:** É o **md**.\n- **C:** É o **type**.\n- **D:** **Não** tem essa função.\n- **E:** É o **sfc**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0053",
+  "topico": "PEINF-08",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o Windows Update.",
+  "alternativas": {
+   "A": "Fica nas Configurações do Windows 11.",
+   "B": "Pode trazer atualizações de drivers.",
+   "C": "Pode exigir a reinicialização do computador.",
+   "D": "Ele instala apenas papéis de parede e sons novos.",
+   "E": "Permite pausar as atualizações por um tempo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Instala, sobretudo, **correções** de segurança e melhorias.\n\n- **A:** Afirmação **correta**.\n- **B:** Afirmação **correta**.\n- **C:** Afirmação **correta**.\n- **E:** Afirmação **correta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0054",
+  "topico": "PEINF-08",
+  "enunciado": "Relacione os atalhos às funções no Windows 11 e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Win+Tab.\n\n2. Win+R.\n\n3. Win+P.\n\n( ) Abrir a caixa Executar.\n\n( ) Escolher como usar um segundo monitor ou projetor.\n\n( ) Abrir a Visão de Tarefas.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "1 – 3 – 2.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "3 – 2 – 1."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Win+R executa um programa pelo nome; Win+P mostra **Duplicar** e **Estender**, entre outras opções.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0055",
+  "topico": "PEINF-08",
+  "enunciado": "No Prompt, a pasta atual é \"C:\\Dados\". O usuário digita `cd \\` e, depois, `md Teste`. A pasta criada fica em",
+  "alternativas": {
+   "A": "C:\\Dados\\Teste",
+   "B": "C:\\Dados",
+   "C": "C:\\Users\\Teste",
+   "D": "C:\\Teste",
+   "E": "D:\\Teste"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O comando `cd \\` vai para a raiz da unidade.\n\n- **A:** Seria assim **sem** o primeiro comando.\n- **B:** Essa é a pasta que **já existia**.\n- **C:** O comando **não** leva à pasta do usuário.\n- **E:** A **unidade** não mudou.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0056",
+  "topico": "PEINF-08",
+  "enunciado": "Um técnico digita `ipconfig` e vê o endereço 169.254.10.7, que o Windows atribui sozinho. A conclusão mais provável é que o computador",
+  "alternativas": {
+   "A": "está com a data e a hora erradas.",
+   "B": "não recebeu endereço do servidor DHCP.",
+   "C": "tem um endereço público, visto em toda a internet.",
+   "D": "está conectado à internet com velocidade máxima.",
+   "E": "foi invadido, pois a faixa é usada por criminosos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A faixa 169.254 indica configuração automática por falta de resposta.\n\n- **A:** **Não** há relação com o relógio.\n- **C:** Ele só vale na rede **local**.\n- **D:** Esse endereço costuma indicar **falha**.\n- **E:** É um recurso do próprio **Windows**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0057",
+  "topico": "PEINF-08",
+  "enunciado": "Um computador passou a travar depois da instalação de um driver novo de vídeo. A primeira medida, entre as listadas, é",
+  "alternativas": {
+   "A": "reverter o driver no Gerenciador de Dispositivos.",
+   "B": "comprar uma placa de vídeo nova.",
+   "C": "mudar o papel de parede e reiniciar o computador várias vezes.",
+   "D": "formatar o disco e reinstalar todos os programas.",
+   "E": "apagar os arquivos pessoais para liberar espaço."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Volta à versão anterior, que funcionava.\n\n- **B:** O defeito surgiu com o **driver**.\n- **C:** **Não** atinge a causa.\n- **D:** Medida **extrema**, a deixar por último.\n- **E:** **Não** atinge a causa.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0058",
+  "topico": "PEINF-08",
+  "enunciado": "O comando `del *.tmp` foi digitado por engano na pasta errada. Sobre os arquivos .tmp dessa pasta, é correto afirmar que",
+  "alternativas": {
+   "A": "foram renomeados com a extensão .del.",
+   "B": "só serão apagados quando o computador for reiniciado.",
+   "C": "foram apagados sem ir para a Lixeira.",
+   "D": "continuam lá, pois `del` só apaga pastas.",
+   "E": "foram movidos para a Lixeira e podem ser restaurados com um clique."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O Prompt exclui direto.\n\n- **A:** O comando **apaga**.\n- **B:** O efeito é **imediato**.\n- **D:** Para pastas, usa-se **rd**.\n- **E:** O `del` **não** usa a Lixeira.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0059",
+  "topico": "PEINF-08",
+  "enunciado": "Um programa antigo, feito para uma versão anterior do Windows, não abre no Windows 11. Antes de procurar outro programa, o usuário pode",
+  "alternativas": {
+   "A": "aumentar a velocidade do ponteiro do mouse no Painel.",
+   "B": "trocar o fundo da área de trabalho por uma cor sólida.",
+   "C": "mudar a extensão do programa de .exe para .docx.",
+   "D": "desligar o firewall e o antivírus de forma definitiva no computador.",
+   "E": "testar o modo de compatibilidade, nas propriedades do programa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Simula o ambiente de versões anteriores.\n\n- **A:** **Não** afeta o programa.\n- **B:** **Não** afeta o programa.\n- **C:** O arquivo deixaria de ser **executável**.\n- **D:** Reduz a **segurança** e não resolve.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-08-0060",
+  "topico": "PEINF-08",
+  "enunciado": "Analise as assertivas sobre o Windows 11 e assinale a alternativa que aponta a(s) correta(s).\n\nI. O Painel de Controle continua existindo, ao lado do aplicativo Configurações.\n\nII. O comando `help`, no Prompt, mostra uma lista de comandos disponíveis.\n\nIII. Suspender o computador fecha todos os programas abertos.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Na suspensão, os programas ficam na RAM e voltam **como estavam**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

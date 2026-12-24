@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEINF-03-0041",
+  "topico": "PEINF-03",
+  "enunciado": "Guardar fotos no Google Drive, em vez de deixá-las só no celular, é um exemplo de",
+  "alternativas": {
+   "A": "formatação de disco.",
+   "B": "armazenamento em nuvem.",
+   "C": "impressão em rede.",
+   "D": "rede local.",
+   "E": "memória cache."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os arquivos ficam em servidores acessados pela internet.\n\n- **A:** **Apaga** e prepara um disco.\n- **C:** **Não** guarda arquivos.\n- **D:** Liga aparelhos **próximos**.\n- **E:** É memória **rápida** junto ao processador.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0042",
+  "topico": "PEINF-03",
+  "enunciado": "A empresa que mantém os servidores e vende serviços de nuvem é chamada de",
+  "alternativas": {
+   "A": "antivírus.",
+   "B": "administrador da rede local.",
+   "C": "navegador.",
+   "D": "usuário final.",
+   "E": "provedor."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Oferece a estrutura aos clientes.\n\n- **A:** É um **programa** de proteção.\n- **B:** Cuida da rede da **organização**.\n- **C:** É o **programa** de acesso.\n- **D:** É quem **usa** o serviço.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0043",
+  "topico": "PEINF-03",
+  "enunciado": "Uma vantagem da nuvem para quem usa vários aparelhos é",
+  "alternativas": {
+   "A": "abrir os mesmos arquivos no celular e no computador.",
+   "B": "ter espaço ilimitado e gratuito em todos os serviços.",
+   "C": "não precisar de senha em nenhum deles.",
+   "D": "trabalhar sem qualquer aparelho.",
+   "E": "nunca precisar da internet para enviar arquivos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Basta entrar na mesma conta.\n\n- **B:** Os planos gratuitos têm **limite**.\n- **C:** A senha **continua** necessária.\n- **D:** É preciso ao menos **um**.\n- **E:** O envio **exige** conexão.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0044",
+  "topico": "PEINF-03",
+  "enunciado": "O serviço de armazenamento em nuvem da **Microsoft**, integrado ao Windows 11, é o",
+  "alternativas": {
+   "A": "OneDrive.",
+   "B": "Google Drive.",
+   "C": "Dropbox.",
+   "D": "iCloud.",
+   "E": "Writer."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Aparece no Explorador de Arquivos.\n\n- **B:** É do **Google**.\n- **C:** É de **outra** empresa.\n- **D:** É da **Apple**.\n- **E:** É um **editor de textos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0045",
+  "topico": "PEINF-03",
+  "enunciado": "No modelo **PaaS**, o cliente se ocupa principalmente",
+  "alternativas": {
+   "A": "da refrigeração do centro de dados.",
+   "B": "do aplicativo que desenvolve e de seus dados.",
+   "C": "da instalação do sistema operacional em cada máquina.",
+   "D": "da compra e da troca dos servidores físicos.",
+   "E": "apenas de usar um programa pronto, sem criar nada."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O provedor cuida de servidores, sistema e ferramentas.\n\n- **A:** Cabe ao **provedor**.\n- **C:** Isso ocorre no **IaaS**.\n- **D:** Cabe ao **provedor**.\n- **E:** Isso é **SaaS**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0046",
+  "topico": "PEINF-03",
+  "enunciado": "O CBMPE usa um e-mail corporativo acessado pelo navegador, mantido por uma empresa contratada, que cuida de tudo. Esse serviço é do modelo",
+  "alternativas": {
+   "A": "RAID.",
+   "B": "PaaS.",
+   "C": "SaaS.",
+   "D": "LAN.",
+   "E": "IaaS."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O programa pronto é entregue como serviço.\n\n- **A:** É um conjunto de **discos**.\n- **B:** Entrega **plataforma** para desenvolver programas.\n- **D:** É um tipo de **rede**.\n- **E:** Entrega **infraestrutura**, como máquinas virtuais.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0047",
+  "topico": "PEINF-03",
+  "enunciado": "Assinale a alternativa que descreve corretamente a nuvem **pública**.",
+  "alternativas": {
+   "A": "Só órgãos do governo podem contratar, por se tratar de serviço público.",
+   "B": "A estrutura é usada por uma única organização.",
+   "C": "Os servidores ficam obrigatoriamente dentro do prédio do cliente.",
+   "D": "O provedor atende vários clientes, que dividem a mesma estrutura, com dados separados.",
+   "E": "Todos os arquivos dos clientes ficam visíveis, na internet, a qualquer pessoa que conheça o endereço."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Compartilha-se a infraestrutura, e não os dados.\n\n- **A:** **Qualquer** cliente pode contratar.\n- **B:** Isso é a nuvem **privada**.\n- **C:** Ficam nos centros do **provedor**.\n- **E:** \"Pública\" **não** significa dados abertos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0048",
+  "topico": "PEINF-03",
+  "enunciado": "Ao compartilhar por link um relatório interno, a opção mais segura é",
+  "alternativas": {
+   "A": "enviar o link e também a senha da própria conta.",
+   "B": "permitir que qualquer pessoa com o link edite o arquivo.",
+   "C": "publicar o link em rede social, com aviso de sigilo.",
+   "D": "deixar o link aberto e mudar o nome do relatório para algo discreto.",
+   "E": "permitir o acesso só a pessoas indicadas, com prazo de validade."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Limita quem abre e por quanto tempo.\n\n- **A:** Senha **não** se compartilha.\n- **B:** Permissão **ampla demais**.\n- **C:** **Expõe** o documento.\n- **D:** O nome **não** impede o acesso.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0049",
+  "topico": "PEINF-03",
+  "enunciado": "O termo **autosserviço sob demanda**, na computação em nuvem, significa que o cliente",
+  "alternativas": {
+   "A": "monta os próprios servidores com as peças enviadas.",
+   "B": "recebe uma visita técnica a cada novo recurso.",
+   "C": "precisa ir ao centro de dados para ligar as máquinas.",
+   "D": "só pode usar o serviço em horário marcado pelo provedor.",
+   "E": "contrata e ajusta recursos sozinho, quando precisa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Sem depender de atendimento do provedor a cada pedido.\n\n- **A:** Os servidores são do **provedor**.\n- **B:** É justamente o que se **dispensa**.\n- **C:** Tudo é feito **a distância**.\n- **D:** O uso é **livre**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0050",
+  "topico": "PEINF-03",
+  "enunciado": "Um arquivo está marcado, no OneDrive, como \"Sempre manter neste dispositivo\". Isso significa que ele",
+  "alternativas": {
+   "A": "pode ser aberto mesmo sem internet.",
+   "B": "não será mais sincronizado com a nuvem.",
+   "C": "foi apagado dos outros aparelhos da mesma conta.",
+   "D": "existe apenas na nuvem.",
+   "E": "ficou protegido contra qualquer alteração."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Há uma cópia no disco.\n\n- **B:** A sincronização **continua**.\n- **C:** Os outros **mantêm** o acesso.\n- **D:** Seria um arquivo **somente on-line**.\n- **E:** Ele **pode** ser editado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0051",
+  "topico": "PEINF-03",
+  "enunciado": "Um software de folha de pagamento em nuvem recebe atualizações, e nenhum computador do setor precisou de instalação. O motivo é que",
+  "alternativas": {
+   "A": "os computadores do setor foram trocados durante a noite por outros mais novos e rápidos.",
+   "B": "o programa roda nos servidores do provedor e é acessado pela internet.",
+   "C": "o programa não tem falhas e nunca precisa de correção.",
+   "D": "o setor usa apenas computadores do mesmo modelo.",
+   "E": "a atualização veio gravada no navegador de fábrica."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A atualização é feita em um só lugar.\n\n- **A:** **Não** houve troca.\n- **C:** **Todo** programa pode ter falhas.\n- **D:** O **modelo** não importa.\n- **E:** O navegador é **outro** programa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0052",
+  "topico": "PEINF-03",
+  "enunciado": "Antes de contratar um serviço em nuvem, um órgão pergunta por quanto tempo, por mês, o sistema pode ficar fora do ar. Essa informação costuma estar",
+  "alternativas": {
+   "A": "na licença do sistema operacional do computador do usuário.",
+   "B": "na lista de usuários cadastrados.",
+   "C": "no acordo de nível de serviço (SLA).",
+   "D": "no manual do navegador.",
+   "E": "no histórico de versões dos arquivos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Define disponibilidade e prazos de atendimento.\n\n- **A:** Trata de **outro** programa.\n- **B:** Mostra **quem** acessa.\n- **D:** **Não** trata do provedor.\n- **E:** Mostra **mudanças** nos arquivos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0053",
+  "topico": "PEINF-03",
+  "enunciado": "Uma escola usa um editor de textos em nuvem. Dois alunos alteram o mesmo parágrafo ao mesmo tempo. O comportamento esperado é que",
+  "alternativas": {
+   "A": "cada aluno fique com uma versão separada e definitiva.",
+   "B": "só o aluno mais antigo consiga digitar.",
+   "C": "o documento seja bloqueado até o professor escolher um dos dois.",
+   "D": "as mudanças dos dois apareçam na tela, em tempo real.",
+   "E": "o arquivo seja apagado por segurança."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Edição colaborativa.\n\n- **A:** Há **uma** versão compartilhada.\n- **B:** **Todos** com permissão editam.\n- **C:** **Não** há esse bloqueio.\n- **E:** **Nada** é apagado.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0054",
+  "topico": "PEINF-03",
+  "enunciado": "Relacione os tipos de nuvem às descrições e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Pública.\n\n2. Privada.\n\n3. Híbrida.\n\n( ) Usada por uma única organização.\n\n( ) Combina ambientes próprios e contratados, que trabalham juntos.\n\n( ) Oferecida por um provedor a clientes em geral.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "1 – 3 – 2.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "3 – 2 – 1."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O critério é **quem usa** a estrutura e como os ambientes se combinam.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0055",
+  "topico": "PEINF-03",
+  "enunciado": "Um sistema de inscrições em nuvem ficou lento no último dia. A equipe acrescentou **mais servidores iguais** e dividiu os acessos entre eles. Essa solução é a escalabilidade",
+  "alternativas": {
+   "A": "horizontal, pois aumenta o número de máquinas.",
+   "B": "diagonal, pois troca o provedor durante o uso.",
+   "C": "vertical, pois os servidores ficam empilhados no mesmo armário.",
+   "D": "horizontal, pois reduz o número de usuários.",
+   "E": "vertical, pois aumenta a capacidade de uma só máquina."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mais máquinas trabalhando juntas.\n\n- **B:** **Não** houve troca de provedor.\n- **C:** A posição física **não** define o termo.\n- **D:** O número de usuários **não** foi reduzido.\n- **E:** Seria pôr mais **memória ou CPU** no mesmo servidor.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0056",
+  "topico": "PEINF-03",
+  "enunciado": "Um setor vai sair de um provedor de nuvem e contratar outro. O cuidado mais importante, antes de encerrar a conta antiga, é",
+  "alternativas": {
+   "A": "imprimir a tela inicial do sistema antigo, como prova de que os dados existiam.",
+   "B": "apagar os dados antigos logo, para que o novo provedor não os encontre.",
+   "C": "trocar o papel de parede dos computadores do setor.",
+   "D": "comunicar a mudança só depois de cancelar os dois contratos.",
+   "E": "exportar os dados em formato aberto e conferir se foram lidos no novo serviço."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Garante a portabilidade e evita perda.\n\n- **A:** Imagem da tela **não** preserva os dados.\n- **B:** Pode causar **perda** definitiva.\n- **C:** **Não** tem relação com os dados.\n- **D:** Deixaria o setor **sem** serviço.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0057",
+  "topico": "PEINF-03",
+  "enunciado": "Dados de atendimentos foram expostos porque um funcionário deixou uma pasta da nuvem aberta ao público. O provedor não teve falha. Pelo modelo de **responsabilidade compartilhada**,",
+  "alternativas": {
+   "A": "o provedor deveria ter lido cada arquivo para saber se era sigiloso.",
+   "B": "ninguém responde, pois a nuvem é um ambiente público.",
+   "C": "a configuração das permissões cabia ao cliente.",
+   "D": "o risco só existiria se o órgão usasse servidores próprios.",
+   "E": "a culpa é sempre do provedor, que guarda todos os arquivos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O provedor protege a estrutura; o cliente, o uso que faz dela.\n\n- **A:** O provedor **não** examina o conteúdo do cliente.\n- **B:** Há **deveres** definidos para os dois.\n- **D:** A falha de permissão pode ocorrer em **qualquer** ambiente.\n- **E:** O cliente **também** tem deveres.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0058",
+  "topico": "PEINF-03",
+  "enunciado": "Um órgão precisa processar um grande volume de imagens de satélite durante **dez dias por ano**. Em comparação com a compra de servidores, a nuvem é vantajosa porque",
+  "alternativas": {
+   "A": "garante custo zero, qualquer que seja o volume.",
+   "B": "permite usar muitas máquinas por dez dias e pagar só por eles.",
+   "C": "torna as imagens mais nítidas do que as originais.",
+   "D": "impede que o processamento apresente erros de programação.",
+   "E": "dispensa o envio das imagens pela internet, já que elas vêm do satélite."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Evita equipamento parado o resto do ano.\n\n- **A:** Há **cobrança** pelo uso.\n- **C:** A nuvem **não** melhora a captura.\n- **D:** Erros do programa **continuam** possíveis.\n- **E:** As imagens **precisam** chegar ao provedor.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0059",
+  "topico": "PEINF-03",
+  "enunciado": "Um plano de nuvem oferece 200 GB por R$ 15 ao mês, e outro, 2 TB por R$ 60 ao mês. Considerando 1 TB = 1.000 GB, o custo mensal por **100 GB** contratados é, respectivamente,",
+  "alternativas": {
+   "A": "R$ 3,00 e R$ 7,50.",
+   "B": "R$ 15,00 e R$ 60,00.",
+   "C": "R$ 0,75 e R$ 0,30.",
+   "D": "R$ 7,50 e R$ 3,00.",
+   "E": "R$ 7,50 e R$ 30,00."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 15 ÷ 2 e 60 ÷ 20.\n\n- **A:** **Trocou** a ordem.\n- **B:** São os preços dos planos **inteiros**.\n- **C:** São os custos por **10** GB.\n- **E:** Usou 2 TB como **200** GB.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-03-0060",
+  "topico": "PEINF-03",
+  "enunciado": "Analise as assertivas sobre computação em nuvem e assinale a alternativa que aponta a(s) correta(s).\n\nI. A autenticação em dois fatores também deve ser usada em contas de nuvem.\n\nII. A nuvem privada pode ser administrada por uma empresa contratada.\n\nIII. Todo serviço de nuvem deixa de funcionar quando um computador do usuário é desligado.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O que define a nuvem privada é o uso **exclusivo**, e não quem administra. O serviço roda nos servidores, e não no computador do usuário.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

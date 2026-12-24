@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEINF-09-0041",
+  "topico": "PEINF-09",
+  "enunciado": "O programa de edição de textos do pacote LibreOffice é o",
+  "alternativas": {
+   "A": "Calc.",
+   "B": "Base.",
+   "C": "Impress.",
+   "D": "Writer.",
+   "E": "Draw."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Equivale ao Word.\n\n- **A:** É de **planilhas**.\n- **B:** É de **banco de dados**.\n- **C:** É de **apresentações**.\n- **E:** É de **desenhos**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0042",
+  "topico": "PEINF-09",
+  "enunciado": "No Word e no Writer, o recurso usado para deixar um trecho **inclinado** é o",
+  "alternativas": {
+   "A": "realce.",
+   "B": "sublinhado.",
+   "C": "negrito.",
+   "D": "tachado.",
+   "E": "itálico."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Letra inclinada.\n\n- **A:** **Cor** atrás do texto.\n- **B:** **Linha** embaixo do texto.\n- **C:** Letra mais **grossa**.\n- **D:** Linha **no meio** do texto.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0043",
+  "topico": "PEINF-09",
+  "enunciado": "Ao digitar uma lista de itens **sem ordem** entre eles, o recurso mais adequado é",
+  "alternativas": {
+   "A": "marcadores.",
+   "B": "numeração.",
+   "C": "cabeçalho.",
+   "D": "nota de rodapé.",
+   "E": "quebra de página."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Símbolos no início de cada item.\n\n- **B:** Indica **ordem**.\n- **C:** **Repete-se** no alto das páginas.\n- **D:** Traz **explicação** no pé da página.\n- **E:** **Começa** outra página.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0044",
+  "topico": "PEINF-09",
+  "enunciado": "O atalho para **desfazer** a última ação, no Word e no Writer, é",
+  "alternativas": {
+   "A": "Ctrl+C.",
+   "B": "Ctrl+Z.",
+   "C": "Ctrl+X.",
+   "D": "Ctrl+P.",
+   "E": "Ctrl+V."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Vale nos dois programas.\n\n- **A:** **Copia**.\n- **C:** **Recorta**.\n- **D:** **Imprime**.\n- **E:** **Cola**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0045",
+  "topico": "PEINF-09",
+  "enunciado": "No Word 2019 em português, os atalhos para alinhar o texto ao **centro** e para **justificar** são, respectivamente,",
+  "alternativas": {
+   "A": "Ctrl+E e Ctrl+J.",
+   "B": "Ctrl+J e Ctrl+E.",
+   "C": "Ctrl+T e Ctrl+B.",
+   "D": "Ctrl+N e Ctrl+S.",
+   "E": "Ctrl+C e Ctrl+J."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Os dois atuam no parágrafo.\n\n- **B:** **Trocou** a ordem.\n- **C:** São **selecionar tudo** e salvar.\n- **D:** São negrito e **sublinhado**.\n- **E:** Ctrl+C **copia**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0046",
+  "topico": "PEINF-09",
+  "enunciado": "No Writer 7 em português, o atalho Ctrl+S serve para",
+  "alternativas": {
+   "A": "sublinhar o trecho selecionado.",
+   "B": "substituir uma palavra por outra.",
+   "C": "inserir um símbolo especial.",
+   "D": "selecionar todo o texto do documento.",
+   "E": "salvar o documento."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** No Word em português, salvar é Ctrl+B.\n\n- **A:** É assim no **Word** em português.\n- **B:** No Writer, é **Ctrl+H**.\n- **C:** **Não** é esse o atalho.\n- **D:** No Writer, é **Ctrl+A**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0047",
+  "topico": "PEINF-09",
+  "enunciado": "Um documento tem palavras em inglês marcadas como erro. Para que o corretor as verifique corretamente, o usuário deve",
+  "alternativas": {
+   "A": "apagar as palavras e digitar de novo, mais devagar.",
+   "B": "mudar a cor da fonte desses trechos.",
+   "C": "definir o idioma de revisão desses trechos como inglês.",
+   "D": "colocar os trechos em itálico, como pede a norma.",
+   "E": "salvar o documento em .txt, sem formatação."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O corretor usa o dicionário do idioma marcado.\n\n- **A:** O erro **voltaria** a ser marcado.\n- **B:** A cor **não** altera a revisão.\n- **D:** O itálico **não** muda o idioma de revisão.\n- **E:** **Perde** a formatação e não resolve.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0048",
+  "topico": "PEINF-09",
+  "enunciado": "No Word, o recurso **Quebra de Página**, em relação a pressionar Enter várias vezes, tem a vantagem de",
+  "alternativas": {
+   "A": "reduzir o tamanho do arquivo pela metade ao ser salvo.",
+   "B": "numerar as páginas de forma automática.",
+   "C": "impedir que o documento seja impresso.",
+   "D": "manter o novo início mesmo que o texto anterior mude.",
+   "E": "mudar a orientação da página seguinte."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Com Enter, o texto desloca-se ao editar.\n\n- **A:** O efeito no **tamanho** é mínimo.\n- **B:** A numeração é **outro** recurso.\n- **C:** **Não** bloqueia a impressão.\n- **E:** Isso exige quebra de **seção**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0049",
+  "topico": "PEINF-09",
+  "enunciado": "Um texto deve ter as páginas numeradas no canto inferior direito. No Word 2019, o caminho é",
+  "alternativas": {
+   "A": "Inserir, Número de Página.",
+   "B": "Revisão, Contagem de Palavras.",
+   "C": "Exibir, Zoom.",
+   "D": "Referências, Inserir Legenda.",
+   "E": "Página Inicial, Numeração."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Permite escolher posição e formato.\n\n- **B:** **Conta** palavras e páginas.\n- **C:** Muda o **tamanho** na tela.\n- **D:** Numera **figuras** e tabelas.\n- **E:** Numera os itens de uma **lista**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0050",
+  "topico": "PEINF-09",
+  "enunciado": "Para saber quantas palavras há em um texto, no Word 2019, o usuário deve consultar",
+  "alternativas": {
+   "A": "a régua horizontal, na parte de cima da janela do documento.",
+   "B": "a caixa Fonte, em Página Inicial.",
+   "C": "a barra de status ou Revisão, Contagem de Palavras.",
+   "D": "o cabeçalho da primeira página.",
+   "E": "as Propriedades da impressora."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Mostra palavras, caracteres e linhas.\n\n- **A:** Mostra margens e **recuos**.\n- **B:** Muda o **tipo** de letra.\n- **D:** Traz texto **digitado** pelo autor.\n- **E:** Ajustam a **impressão**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0051",
+  "topico": "PEINF-09",
+  "enunciado": "Ao selecionar um trecho e pressionar as teclas de **recortar** e depois as de **colar** em outro ponto, o trecho",
+  "alternativas": {
+   "A": "vai para a Lixeira do Windows.",
+   "B": "sai do lugar original e passa para o novo.",
+   "C": "é apagado de forma definitiva.",
+   "D": "fica nos dois lugares.",
+   "E": "fica no lugar original, mas em cor cinza."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Move o texto.\n\n- **A:** A Lixeira guarda **arquivos**, e não trechos.\n- **C:** Ele fica na área de **transferência** até ser colado.\n- **D:** Isso ocorre com **copiar**.\n- **E:** **Não** há esse efeito.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0052",
+  "topico": "PEINF-09",
+  "enunciado": "A diferença entre **cabeçalho** e **primeira linha do texto** é que o cabeçalho",
+  "alternativas": {
+   "A": "aparece somente na tela, e não sai na impressão.",
+   "B": "fica sempre na parte de baixo da folha.",
+   "C": "só pode conter números de página.",
+   "D": "é digitado uma vez e aparece em todas as páginas da seção.",
+   "E": "precisa ser copiado, página por página, pelo usuário."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Fica na margem superior.\n\n- **A:** **Sai** na impressão.\n- **B:** Isso é o **rodapé**.\n- **C:** Aceita texto, imagem e **campos**.\n- **E:** Repete-se **sozinho**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0053",
+  "topico": "PEINF-09",
+  "enunciado": "Assinale a alternativa **INCORRETA** a respeito das tabelas no Word 2019.",
+  "alternativas": {
+   "A": "É possível classificar as linhas em ordem alfabética.",
+   "B": "Um texto separado por tabulações pode virar tabela.",
+   "C": "É possível inserir e excluir linhas e colunas.",
+   "D": "A linha de cabeçalho pode repetir-se em cada página.",
+   "E": "Uma tabela não pode ter bordas invisíveis."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** **Pode**: basta escolher \"Sem Borda\".\n\n- **A:** Afirmação **correta**.\n- **B:** Afirmação **correta**.\n- **C:** Afirmação **correta**.\n- **D:** Afirmação **correta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0054",
+  "topico": "PEINF-09",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O Word 2019 pode salvar um documento em PDF.\n\n( ) Um clique triplo dentro de um parágrafo, no Word, seleciona o parágrafo.\n\n( ) O Writer 7 não consegue abrir arquivos .docx.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "V – F – V.",
+   "D": "F – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Um duplo clique seleciona a **palavra**, e o triplo, o parágrafo. O Writer **abre** e salva .docx.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0055",
+  "topico": "PEINF-09",
+  "enunciado": "Um relatório tem 30 títulos em negrito, tamanho 14, formatados um a um. O comando quer que todos passem ao tamanho 16. Para que mudanças assim sejam feitas **de uma só vez** no futuro, o melhor é",
+  "alternativas": {
+   "A": "colocar cada título em uma página própria.",
+   "B": "converter os títulos em imagens do mesmo tamanho.",
+   "C": "usar o Pincel de Formatação em cada um deles, toda vez.",
+   "D": "salvar o arquivo com outro nome antes de cada mudança.",
+   "E": "aplicar um estilo aos títulos e modificar o estilo."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Muda-se o estilo, e todos os títulos acompanham.\n\n- **A:** **Não** muda a formatação em conjunto.\n- **B:** **Impede** a edição e o sumário.\n- **C:** Ainda exige **30** repetições.\n- **D:** **Não** agiliza a formatação.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0056",
+  "topico": "PEINF-09",
+  "enunciado": "No Word, ao final de uma página aparece só a **primeira linha** de um parágrafo, e o resto passa à página seguinte. O recurso que evita isso é",
+  "alternativas": {
+   "A": "a orientação paisagem.",
+   "B": "o controle de linhas órfãs e viúvas.",
+   "C": "a hifenização automática.",
+   "D": "o recuo especial de primeira linha.",
+   "E": "o espaçamento simples entre as linhas."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Mantém ao menos duas linhas juntas.\n\n- **A:** Muda o **formato** da folha.\n- **C:** **Divide** palavras no fim da linha.\n- **D:** Afasta a **primeira linha** da margem.\n- **E:** Muda a **distância**, sem garantir o resultado.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0057",
+  "topico": "PEINF-09",
+  "enunciado": "Um convite em mala direta deve ter a saudação \"Prezada\" ou \"Prezado\", conforme o sexo informado na planilha. No Word 2019, isso é feito com",
+  "alternativas": {
+   "A": "uma regra Se… Então… Senão na mala direta.",
+   "B": "uma nota de rodapé com as duas formas.",
+   "C": "duas malas diretas enviadas a todas as pessoas.",
+   "D": "o recurso Localizar e Substituir em cada convite pronto.",
+   "E": "o corretor ortográfico, que ajusta o gênero sozinho."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Escolhe o texto conforme o valor do campo.\n\n- **B:** **Não** personaliza o texto.\n- **C:** Cada pessoa receberia **as duas**.\n- **D:** Seria feito **um a um**.\n- **E:** Ele **não** lê a planilha.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0058",
+  "topico": "PEINF-09",
+  "enunciado": "Um documento longo tem o texto \"Figura 7\" citado em vários pontos. Uma figura nova foi incluída no começo, e a antiga virou \"Figura 8\". As citações só mudam com a atualização dos campos se tiverem sido feitas com",
+  "alternativas": {
+   "A": "texto digitado em negrito, para ficar visível.",
+   "B": "marcadores no início de cada parágrafo citado.",
+   "C": "marca-d'água com o número da figura.",
+   "D": "referência cruzada às legendas.",
+   "E": "comentários ao lado de cada figura."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A citação fica ligada à numeração da legenda.\n\n- **A:** Texto digitado **não** se atualiza.\n- **B:** **Não** ligam a citação à figura.\n- **C:** É um fundo **fixo**.\n- **E:** São **anotações**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0059",
+  "topico": "PEINF-09",
+  "enunciado": "Um usuário copiou uma tabela do Excel e a colou no Word com a opção de **vincular**. No mês seguinte, ele alterou os números na planilha. No documento, a tabela",
+  "alternativas": {
+   "A": "muda a planilha de volta para os valores antigos.",
+   "B": "nunca muda, pois toda colagem é uma cópia fixa.",
+   "C": "pode ser atualizada com os novos valores.",
+   "D": "some, pois a planilha foi alterada.",
+   "E": "vira imagem e perde as linhas e as colunas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O vínculo aponta para o arquivo de origem.\n\n- **A:** O caminho é **da planilha** para o texto.\n- **B:** A cópia fixa é a colagem **sem** vínculo.\n- **D:** O vínculo **continua** válido.\n- **E:** Isso é colar **como imagem**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-09-0060",
+  "topico": "PEINF-09",
+  "enunciado": "Analise as assertivas sobre o Word 2019 em português e assinale a alternativa que aponta a(s) correta(s).\n\nI. Ctrl+L abre a localização de palavras.\n\nII. Ctrl+U abre a substituição de palavras.\n\nIII. Ctrl+S salva o documento.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** No Word em português, Ctrl+S aplica **sublinhado**, e Ctrl+B salva.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEINF-06-0041",
+  "topico": "PEINF-06",
+  "enunciado": "A extensão que identifica um documento no formato de leitura fixa, muito usado para editais, é",
+  "alternativas": {
+   "A": ".mp3",
+   "B": ".pdf",
+   "C": ".xlsx",
+   "D": ".jpg",
+   "E": ".exe"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** *Portable Document Format*.\n\n- **A:** É de **áudio**.\n- **C:** É de **planilha**.\n- **D:** É de **imagem**.\n- **E:** É de **programa**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0042",
+  "topico": "PEINF-06",
+  "enunciado": "No Windows, para criar uma **nova pasta** no Explorador de Arquivos pelo teclado, usa-se",
+  "alternativas": {
+   "A": "Ctrl+Z.",
+   "B": "F5.",
+   "C": "Ctrl+A.",
+   "D": "Alt+F4.",
+   "E": "Ctrl+Shift+N."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cria a pasta no local aberto.\n\n- **A:** **Desfaz** a última ação.\n- **B:** **Atualiza** a janela.\n- **C:** **Seleciona** tudo.\n- **D:** **Fecha** a janela.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0043",
+  "topico": "PEINF-06",
+  "enunciado": "Para desfazer a exclusão de um arquivo logo depois de enviá-lo à Lixeira, o atalho é",
+  "alternativas": {
+   "A": "Ctrl+S.",
+   "B": "Ctrl+X.",
+   "C": "Ctrl+Z.",
+   "D": "Ctrl+P.",
+   "E": "Shift+Delete."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Desfaz a última ação.\n\n- **A:** **Salva**, em muitos programas.\n- **B:** **Recorta**.\n- **D:** **Imprime**.\n- **E:** **Exclui** sem passar pela Lixeira.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0044",
+  "topico": "PEINF-06",
+  "enunciado": "O conjunto de instruções que permite ao computador realizar tarefas é chamado de",
+  "alternativas": {
+   "A": "software.",
+   "B": "pixel.",
+   "C": "periférico.",
+   "D": "hardware.",
+   "E": "gabinete."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Os programas.\n\n- **B:** É o ponto da **imagem**.\n- **C:** É um **equipamento** ligado ao computador.\n- **D:** É a parte **física**.\n- **E:** É a **caixa** do computador.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0045",
+  "topico": "PEINF-06",
+  "enunciado": "No Explorador, o usuário clica no primeiro arquivo de uma lista, mantém **Shift** pressionado e clica no último. O resultado é a seleção",
+  "alternativas": {
+   "A": "de todos os arquivos da pasta, mesmo os que estão fora do trecho.",
+   "B": "de todos os arquivos entre o primeiro e o último, incluindo os dois.",
+   "C": "apenas do primeiro e do último.",
+   "D": "de nenhum arquivo, pois Shift cancela a seleção.",
+   "E": "apenas do último, com o primeiro desmarcado."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Seleção em sequência.\n\n- **A:** Isso é **Ctrl+A**.\n- **C:** Isso se faz com **Ctrl**.\n- **D:** Shift **amplia** a seleção.\n- **E:** Isso ocorre **sem** a tecla.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0046",
+  "topico": "PEINF-06",
+  "enunciado": "Assinale a alternativa em que a extensão corresponde ao tipo de arquivo.",
+  "alternativas": {
+   "A": ".zip – vídeo de alta definição.",
+   "B": ".odt – planilha do LibreOffice.",
+   "C": ".png – apresentação de slides.",
+   "D": ".txt – texto com negrito, cores e imagens em cada parágrafo.",
+   "E": ".csv – dados em texto, separados por vírgula ou ponto e vírgula."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Abre em planilhas e editores de texto.\n\n- **A:** É arquivo **compactado**.\n- **B:** É **texto** do Writer.\n- **C:** É **imagem**.\n- **D:** O .txt **não** guarda formatação.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0047",
+  "topico": "PEINF-06",
+  "enunciado": "Um arquivo chamado \"relatorio.pdf.exe\" chegou por e-mail. Ele deve ser tratado com desconfiança porque",
+  "alternativas": {
+   "A": "é um programa que tenta parecer um documento.",
+   "B": "todo arquivo com dois pontos no nome está corrompido.",
+   "C": "o nome do arquivo tem mais de dez letras.",
+   "D": "a extensão .pdf vem antes, e por isso o arquivo não abre em nenhum programa.",
+   "E": "arquivos .pdf não podem ser enviados por e-mail."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Vale a última extensão, .exe.\n\n- **B:** Pontos no nome são **permitidos**.\n- **C:** O tamanho do nome **não** importa.\n- **D:** O Windows o **executa** como programa.\n- **E:** **Podem**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0048",
+  "topico": "PEINF-06",
+  "enunciado": "Para que as extensões dos arquivos apareçam no Explorador do Windows 11, o usuário deve",
+  "alternativas": {
+   "A": "mudar o papel de parede.",
+   "B": "instalar um leitor de PDF.",
+   "C": "marcar \"Extensões de nomes de arquivos\" no menu Exibir.",
+   "D": "renomear cada arquivo, digitando a extensão ao fim de cada nome.",
+   "E": "esvaziar a Lixeira do computador."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Exibir → Mostrar.\n\n- **A:** **Não** muda a exibição.\n- **B:** **Não** muda a exibição.\n- **D:** Poderia **duplicar** a extensão.\n- **E:** **Não** muda a exibição.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0049",
+  "topico": "PEINF-06",
+  "enunciado": "Um usuário arrasta um arquivo de uma pasta para outra, no **mesmo** disco, e quer que ele seja copiado, e não movido. Para isso, ao arrastar, deve manter pressionada a tecla",
+  "alternativas": {
+   "A": "Shift.",
+   "B": "Esc.",
+   "C": "Tab.",
+   "D": "Ctrl.",
+   "E": "Caps Lock."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Força a cópia.\n\n- **A:** Força o **movimento**.\n- **B:** **Cancela** a ação.\n- **C:** **Não** altera o arraste.\n- **E:** Ativa as **maiúsculas**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0050",
+  "topico": "PEINF-06",
+  "enunciado": "São exemplos de programas **aplicativos**, EXCETO",
+  "alternativas": {
+   "A": "o Firefox.",
+   "B": "o Windows 11.",
+   "C": "o Excel.",
+   "D": "o Writer.",
+   "E": "o Impress."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É sistema **operacional**.\n\n- **A:** É aplicativo de **navegação**.\n- **C:** É aplicativo de **planilhas**.\n- **D:** É aplicativo de **textos**.\n- **E:** É aplicativo de **apresentações**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0051",
+  "topico": "PEINF-06",
+  "enunciado": "Um setor recebe um arquivo em formato **.7z**, e o Windows não mostra o conteúdo ao clicar. Esse arquivo é",
+  "alternativas": {
+   "A": "um pacote compactado, que pode exigir programa próprio para ser aberto.",
+   "B": "um atalho quebrado para outra pasta.",
+   "C": "uma foto em baixa qualidade, que exige um editor de imagens profissional.",
+   "D": "um vírus, em qualquer situação.",
+   "E": "uma planilha protegida por senha."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O 7-Zip, por exemplo.\n\n- **B:** Atalhos têm extensão **.lnk**.\n- **C:** **Não** é imagem.\n- **D:** A extensão **não** indica vírus por si só.\n- **E:** **Não** é formato de planilha.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0052",
+  "topico": "PEINF-06",
+  "enunciado": "Uma pessoa edita um documento e quer manter o original intacto, gravando as mudanças em **outro** arquivo. Ela deve usar",
+  "alternativas": {
+   "A": "Desfazer todas as ações e depois Salvar.",
+   "B": "Fechar, sem salvar.",
+   "C": "Imprimir em papel A4.",
+   "D": "Salvar, no mesmo arquivo.",
+   "E": "Salvar como, com um novo nome."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Cria outro arquivo.\n\n- **A:** **Elimina** as mudanças.\n- **B:** **Perde** as mudanças.\n- **C:** **Não** grava outro arquivo editável.\n- **D:** **Substitui** o original.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0053",
+  "topico": "PEINF-06",
+  "enunciado": "O caminho \"D:\\Fotos\\2026\\Junho\\img01.jpg\" mostra que a pasta \"Junho\"",
+  "alternativas": {
+   "A": "contém a pasta \"2026\".",
+   "B": "é um arquivo de imagem.",
+   "C": "está dentro da pasta \"2026\".",
+   "D": "está na unidade C:.",
+   "E": "está no mesmo nível da pasta \"Fotos\"."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cada barra desce um nível.\n\n- **A:** É o **contrário**.\n- **B:** O arquivo é **img01.jpg**.\n- **D:** A unidade é **D:**.\n- **E:** Está dois níveis **abaixo**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0054",
+  "topico": "PEINF-06",
+  "enunciado": "Relacione os atalhos às funções no Explorador de Arquivos e assinale a alternativa com a sequência correta, de cima para baixo.\n\n1. Ctrl+X.\n\n2. Ctrl+A.\n\n3. Alt+Enter.\n\n( ) Selecionar todos os itens.\n\n( ) Abrir as propriedades do item.\n\n( ) Recortar o item.",
+  "alternativas": {
+   "A": "1 – 2 – 3.",
+   "B": "1 – 3 – 2.",
+   "C": "2 – 1 – 3.",
+   "D": "2 – 3 – 1.",
+   "E": "3 – 2 – 1."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Alt+Enter mostra tamanho, datas e atributos do item. Ctrl+X seguido de Ctrl+V **move** o item.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0055",
+  "topico": "PEINF-06",
+  "enunciado": "Um usuário copiou o arquivo \"plano.docx\" para uma pasta que já tem um arquivo com o mesmo nome. O Windows 11 pergunta o que fazer. Para **não perder nenhum** dos dois, ele deve",
+  "alternativas": {
+   "A": "comparar as informações e manter os dois, com um deles renomeado.",
+   "B": "ignorar o arquivo, sem olhar qual é o mais novo.",
+   "C": "substituir o arquivo no destino.",
+   "D": "mudar a extensão do arquivo de origem para .xlsx, para que os nomes fiquem diferentes.",
+   "E": "excluir a pasta de destino e repetir a cópia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O Windows acrescenta um número ao nome da cópia.\n\n- **B:** A cópia **não** é feita.\n- **C:** **Perde** o arquivo que estava lá.\n- **D:** O arquivo pode **não** abrir mais.\n- **E:** **Perde** o que estava na pasta.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0056",
+  "topico": "PEINF-06",
+  "enunciado": "No Windows, a pesquisa por `rel*.docx` em uma pasta com \"rel.docx\", \"relato.docx\", \"relatorio.pdf\" e \"meurel.docx\" retorna",
+  "alternativas": {
+   "A": "\"rel.docx\", \"relato.docx\" e \"meurel.docx\".",
+   "B": "\"rel.docx\" e \"relato.docx\".",
+   "C": "\"rel.docx\", \"relato.docx\" e \"relatorio.pdf\".",
+   "D": "apenas \"relato.docx\".",
+   "E": "todos os quatro arquivos da pasta."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O asterisco vale por nenhum ou vários caracteres, e o nome deve começar por \"rel\".\n\n- **A:** \"meurel\" **não** começa por \"rel\".\n- **C:** A extensão deve ser **.docx**.\n- **D:** O asterisco também aceita **nenhum** caractere.\n- **E:** Dois **não** atendem ao padrão.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0057",
+  "topico": "PEINF-06",
+  "enunciado": "Um programa de código aberto difere de um programa apenas gratuito porque o primeiro",
+  "alternativas": {
+   "A": "só funciona no Linux, enquanto o gratuito só funciona no Windows.",
+   "B": "é sempre pago, apesar do nome.",
+   "C": "permite estudar e modificar o código, conforme a licença.",
+   "D": "nunca recebe atualizações.",
+   "E": "não pode ser usado por empresas nem por órgãos públicos."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O gratuito pode ter código fechado.\n\n- **A:** Há dos dois tipos em **vários** sistemas.\n- **B:** Em geral é **gratuito**.\n- **D:** Costuma receber **muitas**.\n- **E:** **Pode**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0058",
+  "topico": "PEINF-06",
+  "enunciado": "Uma pasta tem 3 arquivos de 700 MB e 40 arquivos de 15 MB. Considerando 1 GB = 1.000 MB, o espaço que ela ocupa é de",
+  "alternativas": {
+   "A": "0,6 GB.",
+   "B": "27 GB.",
+   "C": "0,715 GB.",
+   "D": "2,7 GB.",
+   "E": "2,1 GB."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 2.100 + 600 = 2.700 MB.\n\n- **A:** Contou só os arquivos **pequenos**.\n- **B:** Errou uma casa **decimal**.\n- **C:** Somou só **um** arquivo de cada tipo.\n- **E:** Contou só os arquivos **grandes**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0059",
+  "topico": "PEINF-06",
+  "enunciado": "Um setor guarda contratos em uma pasta de rede. Todos precisam ler, mas só dois servidores podem alterar. A solução correta é",
+  "alternativas": {
+   "A": "esconder a pasta e contar o caminho só aos dois.",
+   "B": "compactar a pasta com senha e dar a senha a todos do setor.",
+   "C": "marcar os arquivos como somente leitura e avisar os demais por e-mail.",
+   "D": "criar uma cópia da pasta para cada servidor do setor.",
+   "E": "definir permissões: leitura para o grupo e gravação para os dois."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O controle fica no servidor, para cada usuário.\n\n- **A:** Os outros **precisam** ler.\n- **B:** Todos poderiam **alterar** o conteúdo.\n- **C:** Qualquer um pode **desmarcar** o atributo.\n- **D:** Gera **versões** diferentes.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-06-0060",
+  "topico": "PEINF-06",
+  "enunciado": "Analise as assertivas sobre arquivos no Windows e assinale a alternativa que aponta a(s) correta(s).\n\nI. Dois arquivos com o mesmo nome podem existir, se estiverem em pastas diferentes.\n\nII. Arquivos apagados de um pen drive vão para a Lixeira do Windows, como os do disco interno.\n\nIII. Excluir um atalho não exclui o programa a que ele leva.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Itens apagados de unidades removíveis, em geral, são excluídos **direto**, sem passar pela Lixeira.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

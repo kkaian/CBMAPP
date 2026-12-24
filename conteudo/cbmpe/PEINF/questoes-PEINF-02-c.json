@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEINF-02-0041",
+  "topico": "PEINF-02",
+  "enunciado": "O programa Mozilla Firefox é",
+  "alternativas": {
+   "A": "um editor de textos.",
+   "B": "um navegador.",
+   "C": "um antivírus.",
+   "D": "um site de busca.",
+   "E": "um sistema operacional."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Serve para acessar páginas da web.\n\n- **A:** O **Writer** é um editor de textos.\n- **C:** **Não** protege contra vírus por si só.\n- **D:** O **Bing** e o Google são sites de busca.\n- **E:** O **Windows** é um sistema operacional.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0042",
+  "topico": "PEINF-02",
+  "enunciado": "Para voltar à página vista imediatamente antes, na mesma guia, o usuário deve clicar em",
+  "alternativas": {
+   "A": "Nova guia, o sinal de mais.",
+   "B": "Favoritos, a estrela.",
+   "C": "Fechar, o X da guia.",
+   "D": "Atualizar, a seta em círculo.",
+   "E": "Voltar, a seta para a esquerda."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Retorna um passo no histórico da guia.\n\n- **A:** **Abre** outra guia.\n- **B:** **Guarda** o endereço.\n- **C:** **Encerra** a guia.\n- **D:** **Recarrega** a página atual.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0043",
+  "topico": "PEINF-02",
+  "enunciado": "Assinale a alternativa que apresenta um endereço de e-mail com formato **válido**.",
+  "alternativas": {
+   "A": "joao.silva@exemplo.com.br",
+   "B": "www.joao.silva.com.br",
+   "C": "joao silva@exemplo.com.br",
+   "D": "@joaosilva.exemplo",
+   "E": "joao.silva.exemplo.com"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Nome, arroba e domínio.\n\n- **B:** É endereço de **site**.\n- **C:** **Não** pode haver espaço.\n- **D:** Falta o **nome** antes do @.\n- **E:** Falta o **@**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0044",
+  "topico": "PEINF-02",
+  "enunciado": "No navegador, o atalho Ctrl+T serve para",
+  "alternativas": {
+   "A": "fechar o navegador.",
+   "B": "buscar uma palavra na página.",
+   "C": "traduzir a página inteira.",
+   "D": "imprimir a página.",
+   "E": "abrir uma nova guia."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** *Tab* é guia, em inglês.\n\n- **A:** Fechar a guia é **Ctrl+W**.\n- **B:** É **Ctrl+F**.\n- **C:** **Não** há esse atalho padrão.\n- **D:** É **Ctrl+P**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0045",
+  "topico": "PEINF-02",
+  "enunciado": "Um servidor abriu um edital de 80 páginas no navegador e quer achar a palavra \"altura\" **dentro** dele. O recurso mais direto é",
+  "alternativas": {
+   "A": "Ctrl+F, que localiza a palavra na página aberta.",
+   "B": "Ctrl+N, que abre a mesma página em outra janela.",
+   "C": "Ctrl+D, que salva o endereço nos favoritos.",
+   "D": "Ctrl+H, que mostra as páginas visitadas.",
+   "E": "Ctrl+T, que abre outra guia para pesquisar."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Busca no conteúdo exibido.\n\n- **B:** Abre uma **janela** nova.\n- **C:** **Guarda** o endereço.\n- **D:** Mostra o **histórico**.\n- **E:** Abre uma guia **nova**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0046",
+  "topico": "PEINF-02",
+  "enunciado": "Na busca **bombeiro OR brigadista**, o operador OR faz com que o buscador traga páginas",
+  "alternativas": {
+   "A": "do site \"bombeiro\" sobre brigadistas.",
+   "B": "somente com os dois termos juntos, nessa ordem.",
+   "C": "com qualquer um dos dois termos.",
+   "D": "com sinônimos dos dois termos, mas sem trazer nenhum deles.",
+   "E": "com o primeiro termo, mas sem o segundo."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** OR significa \"ou\".\n\n- **A:** Isso usa **site:**.\n- **B:** Isso exige **aspas**.\n- **D:** O operador **não** exclui os termos.\n- **E:** Isso usa o sinal de **menos**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0047",
+  "topico": "PEINF-02",
+  "enunciado": "Um setor recebe muitos boletins por e-mail e quer que eles vão, sozinhos, para uma pasta. O recurso indicado é",
+  "alternativas": {
+   "A": "limpar o cache do navegador.",
+   "B": "pedir a cada remetente que mude de endereço.",
+   "C": "usar o campo Cco nas respostas.",
+   "D": "criar uma regra ou filtro de mensagens.",
+   "E": "marcar todos os boletins como spam."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O serviço move as mensagens que atendem ao critério.\n\n- **A:** **Não** mexe nas mensagens.\n- **B:** **Não** organiza a caixa.\n- **C:** Serve para **ocultar** destinatários.\n- **E:** O filtro trataria os boletins como **indesejados**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0048",
+  "topico": "PEINF-02",
+  "enunciado": "Uma pessoa recebe um e-mail e clica em **Responder**, e não em \"Responder a todos\". A resposta vai",
+  "alternativas": {
+   "A": "para todos os contatos salvos.",
+   "B": "somente para quem enviou a mensagem.",
+   "C": "para o remetente e todos os que estavam em Cc.",
+   "D": "só para quem estava em Cco.",
+   "E": "para a pasta Rascunhos do remetente."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Os outros destinatários não recebem.\n\n- **A:** **Nenhum** botão de resposta faz isso.\n- **C:** Seria **Responder a todos**.\n- **D:** Quem está em Cco **não** é conhecido pelos demais.\n- **E:** A mensagem é **entregue**, e não salva como rascunho.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0049",
+  "topico": "PEINF-02",
+  "enunciado": "Uma página antiga do navegador mostra dados velhos, mesmo depois da atualização do site. A ação que costuma resolver é",
+  "alternativas": {
+   "A": "adicionar a página aos favoritos novamente.",
+   "B": "recarregar ignorando o cache, com Ctrl+F5.",
+   "C": "desligar o monitor por um minuto.",
+   "D": "abrir outra guia com um site diferente.",
+   "E": "aumentar o zoom da página, com Ctrl e o sinal de mais."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Busca os arquivos de novo no servidor.\n\n- **A:** Só guarda o **endereço**.\n- **C:** O **cache** continua igual.\n- **D:** **Não** afeta a página antiga.\n- **E:** Muda só o **tamanho** na tela.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0050",
+  "topico": "PEINF-02",
+  "enunciado": "Sobre o envio de anexos por e-mail, assinale a alternativa correta.",
+  "alternativas": {
+   "A": "Ao anexar um arquivo, ele é apagado do computador de origem.",
+   "B": "Anexo recebido de pessoa conhecida nunca traz vírus.",
+   "C": "Só é possível anexar um arquivo por mensagem.",
+   "D": "Os serviços costumam limitar o tamanho total dos anexos.",
+   "E": "Imagens não podem ser anexadas, apenas coladas no texto."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Acima do limite, usa-se um link da nuvem.\n\n- **A:** É enviada uma **cópia**.\n- **B:** A conta dela **pode** ter sido invadida.\n- **C:** Podem ser **vários**.\n- **E:** **Podem** ser anexadas.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0051",
+  "topico": "PEINF-02",
+  "enunciado": "Um candidato quer páginas que tenham exatamente a expressão corpo de bombeiros militar, com as palavras **nessa ordem**. Ele deve digitar",
+  "alternativas": {
+   "A": "filetype:corpo de bombeiros militar",
+   "B": "site:corpo de bombeiros militar",
+   "C": "corpo OR bombeiros OR militar",
+   "D": "corpo -bombeiros -militar",
+   "E": "\"corpo de bombeiros militar\""
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** As aspas exigem a expressão exata.\n\n- **A:** Esse operador pede um **tipo** de arquivo.\n- **B:** Esse operador pede um **site**.\n- **C:** Traz páginas com **qualquer** um deles.\n- **D:** O sinal de menos **exclui** os termos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0052",
+  "topico": "PEINF-02",
+  "enunciado": "Em um navegador, a **página inicial** configurada pelo usuário é aquela que",
+  "alternativas": {
+   "A": "é aberta quando o programa inicia ou quando se clica no botão Início.",
+   "B": "aparece em primeiro lugar no resultado de uma busca.",
+   "C": "não pode ser trocada depois da instalação do navegador.",
+   "D": "guarda as senhas e os cookies de todos os sites.",
+   "E": "tem o endereço mais curto entre as páginas já visitadas pelo usuário."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Pode ser escolhida nas configurações.\n\n- **B:** Isso depende do **buscador**.\n- **C:** **Pode** ser trocada a qualquer momento.\n- **D:** Esses dados ficam em **outros** locais.\n- **E:** O **tamanho** do endereço não importa.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0053",
+  "topico": "PEINF-02",
+  "enunciado": "Assinale a alternativa **INCORRETA** sobre o histórico de navegação.",
+  "alternativas": {
+   "A": "Pode ser aberto com Ctrl+H.",
+   "B": "Não recebe as páginas abertas em janela privativa.",
+   "C": "Apagar o histórico apaga também as páginas dos servidores dos sites.",
+   "D": "Pode ser apagado todo ou por período.",
+   "E": "Ele registra endereços visitados e a data da visita pelo usuário no navegador."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Só remove o registro **local**.\n\n- **A:** Afirmação **correta**.\n- **B:** Afirmação **correta**.\n- **D:** Afirmação **correta**.\n- **E:** Afirmação **correta**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0054",
+  "topico": "PEINF-02",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) No campo Cc, todos os destinatários veem quem recebeu a cópia.\n\n( ) O webmail exige a instalação de um programa de e-mail no computador.\n\n( ) É possível acessar a mesma conta de e-mail em mais de um aparelho.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "V – F – V.",
+   "D": "F – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cc é cópia visível. O webmail funciona no próprio **navegador**. A conta fica no servidor e pode ser aberta em vários aparelhos.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0055",
+  "topico": "PEINF-02",
+  "enunciado": "Um usuário configurou o e-mail em um programa com **POP3**, sem a opção de deixar cópia no servidor. No celular, as mensagens antigas sumiram. Isso ocorreu porque",
+  "alternativas": {
+   "A": "o celular não aceita mensagens que tenham sido lidas no computador.",
+   "B": "o provedor bloqueia contas usadas em dois aparelhos ao mesmo tempo.",
+   "C": "as mensagens antigas são sempre apagadas a cada 30 dias.",
+   "D": "o POP3 só envia mensagens, e o envio apaga as recebidas.",
+   "E": "o programa baixou as mensagens e as retirou do servidor."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Comportamento típico do POP3 sem cópia.\n\n- **A:** O celular **aceita** qualquer mensagem do servidor.\n- **B:** O uso em vários aparelhos é **permitido**.\n- **C:** **Não** há essa regra no protocolo.\n- **D:** Quem envia é o **SMTP**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0056",
+  "topico": "PEINF-02",
+  "enunciado": "Uma pessoa precisa enviar uma convocação a 60 voluntários que não se conhecem. Para proteger os endereços de todos, o procedimento correto é",
+  "alternativas": {
+   "A": "responder a uma mensagem antiga do grupo, com todos.",
+   "B": "pôr os 60 endereços em Cco.",
+   "C": "anexar a lista de endereços em uma planilha.",
+   "D": "pôr os 60 endereços em Cc, com um aviso de sigilo.",
+   "E": "pôr metade em Para e metade em Cc."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Cada um recebe sem ver os demais.\n\n- **A:** Expõe os **endereços**.\n- **C:** **Divulga** todos os endereços.\n- **D:** No Cc, todos **veem** todos.\n- **E:** Os dois campos são **visíveis**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0057",
+  "topico": "PEINF-02",
+  "enunciado": "Um site pede permissão para \"enviar notificações\", e o usuário aceita. Depois, avisos de propaganda aparecem mesmo com o site fechado. Para resolver, ele deve",
+  "alternativas": {
+   "A": "trocar o site de busca padrão por outro mais conhecido.",
+   "B": "abrir o site em tela cheia e fechá-lo em seguida.",
+   "C": "retirar a permissão do site nas configurações do navegador.",
+   "D": "excluir o histórico de downloads do navegador que usa.",
+   "E": "mudar a página inicial do navegador para outro endereço."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A permissão continua valendo até ser removida.\n\n- **A:** **Não** altera as permissões.\n- **B:** A **permissão** continuaria ativa.\n- **D:** A **permissão** continuaria ativa.\n- **E:** **Não** altera as permissões.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0058",
+  "topico": "PEINF-02",
+  "enunciado": "Na URL \"https://cursos.exemplo.gov.br/turmas/2026\", o domínio que identifica a organização é \"exemplo.gov.br\". O trecho \"cursos\" é",
+  "alternativas": {
+   "A": "o protocolo.",
+   "B": "o nome do usuário conectado.",
+   "C": "a extensão do arquivo.",
+   "D": "um subdomínio.",
+   "E": "o caminho do arquivo."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Parte à esquerda do domínio, criada pela própria organização.\n\n- **A:** O protocolo é **https**.\n- **B:** A URL **não** mostra o usuário.\n- **C:** **Não** há extensão nessa URL.\n- **E:** O caminho é **/turmas/2026**.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0059",
+  "topico": "PEINF-02",
+  "enunciado": "Um quartel vai transmitir uma aula a 300 pessoas, que poderão mandar perguntas por escrito, mas sem abrir câmera ou microfone. O recurso mais adequado é",
+  "alternativas": {
+   "A": "uma transmissão ao vivo com chat.",
+   "B": "um documento de texto aberto a edição por todos.",
+   "C": "uma chamada de vídeo em que os 300 aparecem ao mesmo tempo.",
+   "D": "uma pasta na nuvem com os slides, sem data marcada.",
+   "E": "uma troca de e-mails entre os participantes."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Um fala para muitos, e o público participa por texto.\n\n- **B:** **Não** transmite a aula.\n- **C:** **Todos** com câmera, o que não se quer.\n- **D:** **Não** permite acompanhar a aula ao vivo.\n- **E:** **Não** é ao vivo nem mostra a aula.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEINF-02-0060",
+  "topico": "PEINF-02",
+  "enunciado": "Analise as assertivas sobre navegadores e assinale a alternativa que aponta a(s) correta(s).\n\nI. Um site pode funcionar de modo diferente em navegadores diferentes.\n\nII. Salvar senhas no navegador de um computador compartilhado é uma prática segura.\n\nIII. As extensões podem ter acesso a dados das páginas visitadas.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Em computador compartilhado, outra pessoa pode usar a senha **salva**. Por ler dados das páginas, a extensão deve vir de fonte confiável.",
+  "dificuldade": 3,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

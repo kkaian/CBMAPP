@@ -747,6 +747,7 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Informática a 60 por tópico** (660 questões). **Todas as matérias objetivas do CBMPE chegaram à meta final: 8.100 questões, 60 em cada um dos 135 tópicos.** Falta: professor conferir gabaritos por amostra; revisar Atualidades perto da prova.
 - **23/12** — **Raciocínio Lógico a 60 por tópico** (420 questões), com tabelas-verdade e contas conferidas por script.
 - **23/12** — **Matemática a 60 por tópico** (1.200 questões), com todas as contas novas conferidas por script.
 - **23/12** — **Português a 60 por tópico** (1.080 questões), com 12 textos-base inéditos (T35 a T46): agora são 46.
