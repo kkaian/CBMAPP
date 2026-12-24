@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEMAT-01-0041",
+  "topico": "PEMAT-01",
+  "enunciado": "O valor de \\(\\tfrac23 \\cdot \\tfrac{9}{4}\\) é",
+  "alternativas": {
+   "A": "\\(\\tfrac32\\)",
+   "B": "\\(\\tfrac{27}{8}\\)",
+   "C": "\\(\\tfrac{8}{27}\\)",
+   "D": "\\(\\tfrac{11}{7}\\)",
+   "E": "\\(\\tfrac{35}{12}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac{18}{12} = \\tfrac32\\).\n\n- **B:** **Inverteu** a primeira fração.\n- **C:** **Dividiu**, e não multiplicou.\n- **D:** **Somou** numeradores e denominadores.\n- **E:** É a **soma** das frações.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0042",
+  "topico": "PEMAT-01",
+  "enunciado": "Dados \\(A = \\{0, 2, 4, 6\\}\\) e \\(B = \\{4, 5, 6, 7\\}\\), a interseção \\(A \\cap B\\) é",
+  "alternativas": {
+   "A": "\\(\\{0, 2, 4, 5, 6, 7\\}\\)",
+   "B": "\\(\\{0, 2\\}\\)",
+   "C": "\\(\\{5, 7\\}\\)",
+   "D": "\\(\\{4\\}\\)",
+   "E": "\\(\\{4, 6\\}\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Elementos que estão nos dois conjuntos.\n\n- **A:** É a **união**.\n- **B:** É a diferença \\(A - B\\).\n- **C:** É a diferença \\(B - A\\).\n- **D:** Faltou o **6**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0043",
+  "topico": "PEMAT-01",
+  "enunciado": "Às 6h, a temperatura em uma serra era de −3 °C. Até as 10h, ela subiu 8 °C, e às 22h já havia caído 11 °C em relação às 10h. A temperatura às 22h era de",
+  "alternativas": {
+   "A": "6 °C.",
+   "B": "0 °C.",
+   "C": "−22 °C.",
+   "D": "−6 °C.",
+   "E": "−14 °C."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** −3 + 8 = 5; 5 − 11 = −6.\n\n- **A:** Trocou o **sinal** do resultado.\n- **B:** Começou de **+3** °C.\n- **C:** **Subtraiu** os 8 °C, em vez de somar.\n- **E:** **Desprezou** a subida de 8 °C.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0044",
+  "topico": "PEMAT-01",
+  "enunciado": "Entre quais números inteiros **consecutivos** está \\(\\sqrt{70}\\)?",
+  "alternativas": {
+   "A": "34 e 36",
+   "B": "8 e 9",
+   "C": "9 e 10",
+   "D": "6 e 7",
+   "E": "7 e 8"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 64 < 70 < 81.\n\n- **A:** Dividiu por **2**, e não extraiu a raiz.\n- **C:** 9² = 81 já **passa** de 70.\n- **D:** 7² = 49, **menor** que 70.\n- **E:** 7² = 49 e 8² = 64: 70 é **maior** que 64.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0045",
+  "topico": "PEMAT-01",
+  "enunciado": "Uma caixa-d'água estava com \\(\\tfrac56\\) da capacidade. Gastou-se \\(\\tfrac25\\) **da água que havia**. A fração da capacidade que ainda tem água é",
+  "alternativas": {
+   "A": "\\(\\tfrac{13}{30}\\)",
+   "B": "\\(\\tfrac13\\)",
+   "C": "\\(\\tfrac25\\)",
+   "D": "\\(\\tfrac12\\)",
+   "E": "\\(\\tfrac35\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Restam \\(\\tfrac35\\) de \\(\\tfrac56\\), isto é, \\(\\tfrac{15}{30}\\).\n\n- **A:** Tirou \\(\\tfrac25\\) da **capacidade**, e não da água que havia.\n- **B:** É a fração **gasta**.\n- **C:** É a fração gasta **da água**, e não a que sobra.\n- **E:** É o que resta **da água**, e não da capacidade.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0046",
+  "topico": "PEMAT-01",
+  "enunciado": "O valor de \\(\\dfrac{2^{10} \\cdot 4^3}{8^5}\\) é",
+  "alternativas": {
+   "A": "2",
+   "B": "4",
+   "C": "1",
+   "D": "\\(\\tfrac12\\)",
+   "E": "\\(2^{8}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(2^{10} \\cdot 2^6 \\div 2^{15} = 2^1\\).\n\n- **B:** Contou \\(8^5\\) como \\(2^{14}\\).\n- **C:** Errou um **expoente**: 10 + 6 = 16, e não 15.\n- **D:** **Inverteu** a fração.\n- **E:** Somou os expoentes **sem** igualar as bases.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0047",
+  "topico": "PEMAT-01",
+  "enunciado": "A fração geratriz da dízima \\(0{,}1666\\dots\\) é",
+  "alternativas": {
+   "A": "\\(\\tfrac{16}{90}\\)",
+   "B": "\\(\\tfrac{4}{25}\\)",
+   "C": "\\(\\tfrac{16}{99}\\)",
+   "D": "\\(\\tfrac{1}{66}\\)",
+   "E": "\\(\\tfrac16\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{16 - 1}{90} = \\tfrac{15}{90}\\).\n\n- **A:** Faltou **subtrair** a parte que não se repete.\n- **B:** É 0,16 **exato**.\n- **C:** Seria 0,**16**1616…\n- **D:** É cerca de 0,015.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0048",
+  "topico": "PEMAT-01",
+  "enunciado": "Em uma pesquisa com 150 famílias, 96 têm cachorro, 58 têm gato e 27 não têm nenhum dos dois. O número de famílias que têm **só** cachorro é",
+  "alternativas": {
+   "A": "38",
+   "B": "31",
+   "C": "65",
+   "D": "92",
+   "E": "69"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Têm ao menos um: 123. Têm os dois: 96 + 58 − 123 = 31. Só cachorro: 96 − 31.\n\n- **A:** É 96 − 58, conta que **não** separa os dois grupos.\n- **B:** É o número das que têm **os dois**.\n- **D:** Usou interseção de **4**, sem descontar quem não tem nenhum.\n- **E:** Subtraiu os **27** do total de cachorros.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0049",
+  "topico": "PEMAT-01",
+  "enunciado": "A quantidade de números **inteiros** negativos que satisfazem \\(5 - 2x < 17\\) é",
+  "alternativas": {
+   "A": "11",
+   "B": "5",
+   "C": "4",
+   "D": "infinita",
+   "E": "6"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(x > -6\\): −5, −4, −3, −2 e −1.\n\n- **A:** Usou \\(5 - 2x < 27\\).\n- **C:** **Esqueceu** um dos extremos.\n- **D:** O sinal **inverte** ao dividir por −2: \\(x > -6\\).\n- **E:** Incluiu o **−6**, que dá igualdade.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0050",
+  "topico": "PEMAT-01",
+  "enunciado": "Um terreno foi dividido entre três irmãos. O mais velho ficou com \\(\\tfrac38\\), o do meio, com \\(\\tfrac13\\), e o mais novo, com os 420 m² restantes. O terreno tem",
+  "alternativas": {
+   "A": "1.440 m².",
+   "B": "1.008 m².",
+   "C": "2.940 m².",
+   "D": "593 m², aproximadamente.",
+   "E": "1.120 m²."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Resta \\(1 - \\tfrac{17}{24} = \\tfrac{7}{24}\\); 420 ÷ 7 × 24.\n\n- **B:** Tomou \\(\\tfrac13\\) do **resto**, e não do terreno.\n- **C:** Multiplicou 420 por **7**.\n- **D:** Usou \\(\\tfrac{17}{24}\\) como a parte do **mais novo**.\n- **E:** Usou \\(\\tfrac38\\), a parte do mais velho, como a do **mais novo**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0051",
+  "topico": "PEMAT-01",
+  "enunciado": "O valor de \\(\\dfrac{1}{1 + \\dfrac{1}{1 + \\frac12}}\\) é",
+  "alternativas": {
+   "A": "\\(\\tfrac23\\)",
+   "B": "\\(\\tfrac52\\)",
+   "C": "\\(\\tfrac53\\)",
+   "D": "\\(\\tfrac25\\)",
+   "E": "\\(\\tfrac35\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** De dentro para fora: \\(\\tfrac32\\), \\(\\tfrac23\\), \\(\\tfrac53\\) e \\(\\tfrac35\\).\n\n- **A:** Parou no **meio** da conta.\n- **B:** Errou a soma \\(1 + \\tfrac12\\).\n- **C:** Faltou a **última** inversão.\n- **D:** **Não** somou 1 em um dos passos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0052",
+  "topico": "PEMAT-01",
+  "enunciado": "Sendo \\(x\\) um número real negativo, é sempre **positivo** o valor de",
+  "alternativas": {
+   "A": "\\(x^3\\)",
+   "B": "\\(x + 5\\)",
+   "C": "\\(-x^3\\)",
+   "D": "\\(-x^2\\)",
+   "E": "\\(x - 1\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O cubo de um negativo é negativo, e o sinal de menos o torna positivo.\n\n- **A:** Expoente **ímpar** mantém o sinal negativo.\n- **B:** Só é positivo se \\(x\\) for **maior** que −5.\n- **D:** O quadrado é positivo, e o sinal de menos o torna **negativo**.\n- **E:** Fica ainda **mais** negativo.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0053",
+  "topico": "PEMAT-01",
+  "enunciado": "Em uma reta real, o ponto P está a \\(\\tfrac25\\) do caminho entre os números 3 e 13, partindo do 3. O número que corresponde a P é",
+  "alternativas": {
+   "A": "9",
+   "B": "4",
+   "C": "5,2",
+   "D": "7",
+   "E": "8"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 3 + \\(\\tfrac25\\) · 10.\n\n- **A:** Partiu do **13**.\n- **B:** É só a **distância** percorrida desde o 3.\n- **C:** Calculou \\(\\tfrac25\\) de **13**.\n- **E:** É o ponto **médio**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0054",
+  "topico": "PEMAT-01",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O produto de dois números irracionais pode ser um número inteiro.\n\n( ) Todo número com infinitas casas decimais é irracional.\n\n( ) A soma de dois números inteiros é sempre um número inteiro.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – F – V.",
+   "C": "F – V – V.",
+   "D": "V – F – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\sqrt2 \\cdot \\sqrt8 = 4\\), inteiro. Dízima periódica tem infinitas casas e é **racional**. A soma de inteiros é inteira.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0055",
+  "topico": "PEMAT-01",
+  "enunciado": "Entre 120 candidatos, 70 estudam Português, 65 estudam Matemática e 50 estudam Física. Estudam exatamente **duas** dessas matérias 36 candidatos, e 15 não estudam nenhuma. O número dos que estudam **as três** é",
+  "alternativas": {
+   "A": "44",
+   "B": "40",
+   "C": "22",
+   "D": "15",
+   "E": "36"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A soma 185 conta uma vez a mais quem estuda duas e duas vezes a mais quem estuda três: \\(185 - 105 = 36 + 2t\\).\n\n- **A:** Quem estuda três é contado **duas** vezes a mais; faltou dividir por 2.\n- **B:** Faltou descontar os **36** que estudam duas.\n- **D:** É o número dos que não estudam **nenhuma**.\n- **E:** **Repetiu** o número dos que estudam exatamente duas.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0056",
+  "topico": "PEMAT-01",
+  "enunciado": "Um caminhoneiro percorreu \\(\\tfrac14\\) de uma viagem no primeiro dia, \\(\\tfrac25\\) **do que faltava** no segundo e, no terceiro, 180 km, chegando à **metade** do que ainda restava. A viagem tem",
+  "alternativas": {
+   "A": "720 km.",
+   "B": "400 km.",
+   "C": "1.200 km.",
+   "D": "1.029 km.",
+   "E": "800 km."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Restam \\(\\tfrac34 \\cdot \\tfrac35 = \\tfrac{9}{20}\\). A metade disso, \\(\\tfrac{9}{40}\\), são 180 km.\n\n- **A:** Usou \\(\\tfrac14\\) como a parte dos **180 km**.\n- **B:** Tomou 180 km como **tudo** o que restava.\n- **C:** Usou \\(\\tfrac{3}{20}\\) como a parte dos 180 km.\n- **D:** Tomou \\(\\tfrac25\\) da viagem **inteira**, e não do que faltava.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0057",
+  "topico": "PEMAT-01",
+  "enunciado": "Sabe-se que \\(-3 < x < 2\\), com \\(x\\) real. Os valores possíveis de \\(x^2\\) formam o intervalo",
+  "alternativas": {
+   "A": "\\(]-9, 4[\\)",
+   "B": "\\([0, 9[\\)",
+   "C": "\\(]4, 9[\\)",
+   "D": "\\([0, 4[\\)",
+   "E": "\\(]0, 9[\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O zero está no intervalo, e o maior quadrado se aproxima de \\((-3)^2\\).\n\n- **A:** Um quadrado **não** é negativo.\n- **C:** Elevou só os **extremos** e esqueceu que \\(x\\) passa por zero.\n- **D:** Olhou só o extremo **positivo**.\n- **E:** \\(x = 0\\) é possível, e \\(0^2 = 0\\) **entra**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0058",
+  "topico": "PEMAT-01",
+  "enunciado": "Racionalizando \\(\\dfrac{6}{3 - \\sqrt3}\\), obtém-se",
+  "alternativas": {
+   "A": "\\(6 + 2\\sqrt3\\)",
+   "B": "\\(3 - \\sqrt3\\)",
+   "C": "\\(\\tfrac{3 + \\sqrt3}{2}\\)",
+   "D": "\\(3 + \\sqrt3\\)",
+   "E": "\\(2 - 2\\sqrt3\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Multiplica-se por \\(3 + \\sqrt3\\): \\(\\dfrac{6(3 + \\sqrt3)}{9 - 3}\\).\n\n- **A:** Dividiu por **3**, e não por 6.\n- **B:** Usou o próprio denominador, e **não** o conjugado.\n- **C:** Fez 9 + 3 no denominador, e não 9 − 3.\n- **E:** **Não** se separa a fração pelas parcelas do denominador.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0059",
+  "topico": "PEMAT-01",
+  "enunciado": "O menor número inteiro \\(n\\) para o qual \\(\\sqrt{n + 5} > 2\\sqrt7\\) é",
+  "alternativas": {
+   "A": "24",
+   "B": "28",
+   "C": "9",
+   "D": "10",
+   "E": "23"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(n + 5 > 28\\), logo \\(n > 23\\).\n\n- **B:** Esqueceu de passar o **5**.\n- **C:** Trocou \\(2\\sqrt7\\) por \\(\\sqrt{14}\\) e usou **igualdade**.\n- **D:** Fez \\(2\\sqrt7 = \\sqrt{14}\\): o 2 entra como **4**.\n- **E:** Dá **igualdade**: \\(\\sqrt{28} = 2\\sqrt7\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-01-0060",
+  "topico": "PEMAT-01",
+  "enunciado": "Considere \\(A = \\{x \\in \\mathbb{Z} \\mid -4 \\le x < 5\\}\\) e \\(B = \\{x \\in \\mathbb{Z} \\mid \\lvert x \\rvert > 2\\}\\). Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. \\(A\\) tem 9 elementos.\n\nII. \\(A \\cap B\\) tem 4 elementos.\n\nIII. \\(A - B\\) tem 4 elementos.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(A\\) vai de −4 a 4: 9 elementos. \\(A \\cap B = \\{-4, -3, 3, 4\\}\\). \\(A - B = \\{-2, -1, 0, 1, 2\\}\\): **cinco** elementos, e não quatro.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

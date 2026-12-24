@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEMAT-05-0041",
+  "topico": "PEMAT-05",
+  "enunciado": "Os juros simples de R$ 600, a 3% ao mês, por 5 meses são de",
+  "alternativas": {
+   "A": "R$ 90.",
+   "B": "R$ 900.",
+   "C": "R$ 95,56.",
+   "D": "R$ 690.",
+   "E": "R$ 18."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 600 × 0,03 × 5.\n\n- **B:** Errou uma casa **decimal**.\n- **C:** É o juro **composto**, aproximado.\n- **D:** É o **montante**.\n- **E:** É o juro de **um** mês.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0042",
+  "topico": "PEMAT-05",
+  "enunciado": "Um capital de R$ 700 gerou montante de R$ 854. Os juros foram de",
+  "alternativas": {
+   "A": "R$ 22.",
+   "B": "R$ 154.",
+   "C": "R$ 854.",
+   "D": "R$ 1.554.",
+   "E": "R$ 77."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 854 − 700.\n\n- **A:** Leu a **taxa**, de 22%, como reais.\n- **C:** É o **montante**.\n- **D:** **Somou** capital e montante.\n- **E:** É a **metade** dos juros.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0043",
+  "topico": "PEMAT-05",
+  "enunciado": "Na fórmula dos juros simples, com taxa de 1,2% ao mês, o tempo de 1 ano e 3 meses deve ser escrito como",
+  "alternativas": {
+   "A": "1,3 mês.",
+   "B": "450 dias.",
+   "C": "15 meses.",
+   "D": "13 meses.",
+   "E": "1,25 mês."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Taxa e tempo na mesma unidade: 12 + 3.\n\n- **A:** Leu 1 ano e 3 meses como **1,3**.\n- **B:** A taxa é **mensal**, e não diária.\n- **D:** Somou **1**, e não 12.\n- **E:** É o tempo em **anos**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0044",
+  "topico": "PEMAT-05",
+  "enunciado": "Um empréstimo de R$ 1.000, a juros compostos de 5% ao mês, fica, ao fim do **primeiro** mês, em",
+  "alternativas": {
+   "A": "R$ 1.005,00.",
+   "B": "R$ 1.050,00.",
+   "C": "R$ 1.102,50.",
+   "D": "R$ 50,00.",
+   "E": "R$ 1.500,00."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 1.000 × 1,05.\n\n- **A:** Usou **0,5%**.\n- **C:** É o valor após **dois** meses.\n- **D:** São só os **juros**.\n- **E:** Usou **50%**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0045",
+  "topico": "PEMAT-05",
+  "enunciado": "Uma quantia aplicada a juros simples de 4% ao mês rendeu R$ 480 em 8 meses. A quantia era de",
+  "alternativas": {
+   "A": "R$ 1.500.",
+   "B": "R$ 1.980.",
+   "C": "R$ 12.000.",
+   "D": "R$ 3.840.",
+   "E": "R$ 153,60."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 480 ÷ 0,32.\n\n- **B:** É o **montante**.\n- **C:** Esqueceu o **tempo**.\n- **D:** **Multiplicou** 480 por 8.\n- **E:** Calculou 32% **de** 480.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0046",
+  "topico": "PEMAT-05",
+  "enunciado": "Uma taxa simples de 27% ao ano corresponde, em 4 meses, a",
+  "alternativas": {
+   "A": "2,25%.",
+   "B": "27%.",
+   "C": "9%.",
+   "D": "6,75%.",
+   "E": "108%."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 27 ÷ 12 × 4.\n\n- **A:** É a taxa de **um** mês.\n- **B:** É a taxa do ano **inteiro**.\n- **D:** Dividiu por **4**.\n- **E:** **Multiplicou** por 4.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0047",
+  "topico": "PEMAT-05",
+  "enunciado": "R$ 4.000 foram aplicados a juros compostos de 5% ao ano. Os juros obtidos em 2 anos são",
+  "alternativas": {
+   "A": "R$ 200.",
+   "B": "R$ 210.",
+   "C": "R$ 400.",
+   "D": "R$ 4.410.",
+   "E": "R$ 410."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 4.000 × 1,1025 = 4.410.\n\n- **A:** É o juro só do **primeiro** ano.\n- **B:** É o juro só do **segundo** ano.\n- **C:** É o juro **simples**.\n- **D:** É o **montante**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0048",
+  "topico": "PEMAT-05",
+  "enunciado": "Uma geladeira custa R$ 1.800 à vista. A prazo, são 10 parcelas de R$ 216, sem entrada. O acréscimo, em relação ao preço à vista, é de",
+  "alternativas": {
+   "A": "2%.",
+   "B": "36%.",
+   "C": "12%.",
+   "D": "20%.",
+   "E": "16,7%."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 2.160 − 1.800 = 360; 360 ÷ 1.800.\n\n- **A:** Dividiu os 20% pelas **10** parcelas.\n- **B:** Leu R$ 360 como **taxa**.\n- **C:** Leu o fator 1,**2** como 12%.\n- **E:** Dividiu pelo preço **a prazo**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0049",
+  "topico": "PEMAT-05",
+  "enunciado": "A juros simples, um capital aumentou 45% em 15 meses. A taxa mensal foi de",
+  "alternativas": {
+   "A": "6,75%.",
+   "B": "30%.",
+   "C": "0,33%.",
+   "D": "2,5%.",
+   "E": "3%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 45 ÷ 15.\n\n- **A:** **Multiplicou** 45% por 15.\n- **B:** **Subtraiu** 15 de 45.\n- **C:** **Inverteu** a divisão.\n- **D:** É a taxa **composta** aproximada.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0050",
+  "topico": "PEMAT-05",
+  "enunciado": "Uma conta de luz de R$ 240 foi paga com 10 dias de atraso, com multa de 2% e juros simples de 0,1% ao dia sobre o valor da conta. O total pago foi",
+  "alternativas": {
+   "A": "R$ 245,04.",
+   "B": "R$ 244,80.",
+   "C": "R$ 247,20.",
+   "D": "R$ 242,40.",
+   "E": "R$ 268,80."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Multa de R$ 4,80 e juros de R$ 2,40.\n\n- **A:** Contou só **um** dia de juros.\n- **B:** Esqueceu os **juros**.\n- **D:** Esqueceu a **multa**.\n- **E:** Usou juros de **1%** ao dia.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0051",
+  "topico": "PEMAT-05",
+  "enunciado": "R$ 2.500 aplicados a juros compostos de 20% ao ano chegam a R$ 4.320 em",
+  "alternativas": {
+   "A": "5 anos.",
+   "B": "4 anos.",
+   "C": "3,6 anos.",
+   "D": "3 anos.",
+   "E": "2 anos."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 4.320 ÷ 2.500 = 1,728 = 1,2³.\n\n- **A:** Em 5 anos, passa de R$ **6.200**.\n- **B:** Em 4 anos, o montante é R$ **5.184**.\n- **C:** É o tempo em juros **simples**.\n- **E:** Em 2 anos, o montante é R$ **3.600**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0052",
+  "topico": "PEMAT-05",
+  "enunciado": "Ao resgatar uma aplicação, um investidor paga 15% de imposto **sobre os juros**. Ele aplicou R$ 8.000 e o montante foi de R$ 9.200. Depois do imposto, ele recebe",
+  "alternativas": {
+   "A": "R$ 9.020.",
+   "B": "R$ 8.000.",
+   "C": "R$ 7.820.",
+   "D": "R$ 1.020.",
+   "E": "R$ 9.050."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Juros de 1.200; imposto de 180.\n\n- **B:** Perderia **todos** os juros.\n- **C:** Cobrou 15% sobre o **montante**.\n- **D:** São só os **juros** líquidos.\n- **E:** Descontou R$ **150**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0053",
+  "topico": "PEMAT-05",
+  "enunciado": "Em relação a uma dívida que cresce com taxa de 3% ao mês, é correto afirmar que, a partir do segundo mês, ela",
+  "alternativas": {
+   "A": "cresce mais rápido em juros simples que em juros compostos.",
+   "B": "cresce mais rápido em juros compostos que em juros simples.",
+   "C": "cresce do mesmo jeito nos dois regimes, pois a taxa é igual.",
+   "D": "para de crescer nos juros simples, que valem por um mês só.",
+   "E": "cresce em progressão aritmética nos juros compostos."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Nos compostos, os juros também rendem juros.\n\n- **A:** Só empatam no **primeiro** mês; depois, os compostos passam à frente.\n- **C:** A **base** de cálculo é diferente.\n- **D:** Os juros simples se somam **todos** os meses.\n- **E:** Nos compostos, o crescimento é **geométrico**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0054",
+  "topico": "PEMAT-05",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Nos juros simples, os juros de cada mês são iguais.\n\n( ) Nos juros compostos, a taxa de 1% ao mês equivale exatamente a 12% ao ano.\n\n( ) Montante é a soma do capital com os juros.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "F – V – V.",
+   "C": "V – V – F.",
+   "D": "V – F – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Nos simples, a base é sempre o capital inicial. Nos compostos, 1% ao mês dá cerca de **12,68%** ao ano. Montante = capital + juros.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0055",
+  "topico": "PEMAT-05",
+  "enunciado": "Um capital foi dividido em duas partes. A primeira, de R$ 3.000, rende 2% ao mês, e a segunda rende 1,5% ao mês, ambas a juros simples. Em 10 meses, os juros somaram R$ 1.200. O capital total era de",
+  "alternativas": {
+   "A": "R$ 7.000.",
+   "B": "R$ 8.000.",
+   "C": "R$ 6.000.",
+   "D": "R$ 4.000.",
+   "E": "R$ 11.000."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** A primeira rende R$ 600. A segunda: 600 ÷ 0,15 = R$ 4.000.\n\n- **B:** Usou os R$ 1.200 inteiros na **segunda** parte.\n- **C:** Usou 2% também na **segunda** parte.\n- **D:** É só a **segunda** parte.\n- **E:** Somou a primeira parte aos **R$ 8.000**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0056",
+  "topico": "PEMAT-05",
+  "enunciado": "Uma televisão custa R$ 1.100 à vista ou duas parcelas iguais, uma **no ato** e outra em 30 dias. Com juros de 20% ao mês, cada parcela é de",
+  "alternativas": {
+   "A": "R$ 605.",
+   "B": "R$ 660.",
+   "C": "R$ 550.",
+   "D": "R$ 720.",
+   "E": "R$ 600."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(P + \\tfrac{P}{1{,}2} = 1.100\\), logo \\(2{,}2P = 1.320\\).\n\n- **A:** Cobrou 20% da metade e dividiu por **2**.\n- **B:** Cobrou 20% sobre **as duas** partes.\n- **C:** É a divisão **sem** juros.\n- **D:** Pôs mais 20% sobre a parcela, que **já** inclui os juros.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0057",
+  "topico": "PEMAT-05",
+  "enunciado": "Um capital, a juros compostos, passou de R$ 2.000 para R$ 2.880 em 2 anos. Mantida a taxa, no fim do **terceiro** ano o montante será de",
+  "alternativas": {
+   "A": "R$ 3.320.",
+   "B": "R$ 3.456.",
+   "C": "R$ 4.147.",
+   "D": "R$ 3.514.",
+   "E": "R$ 3.760."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 2.880 ÷ 2.000 = 1,44 = 1,2²; 2.880 × 1,2.\n\n- **A:** Somou R$ **440**, como em juros simples.\n- **C:** Multiplicou por **1,44** de novo.\n- **D:** Usou taxa de **22%**, a média simples.\n- **E:** Somou os R$ **880** outra vez.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0058",
+  "topico": "PEMAT-05",
+  "enunciado": "Uma pessoa deve R$ 1.000 no cartão, a juros compostos de 10% ao mês. Ela paga R$ 300 ao fim de cada mês, sem novas compras. Depois do **segundo** pagamento, a dívida é de",
+  "alternativas": {
+   "A": "R$ 610.",
+   "B": "R$ 600.",
+   "C": "R$ 580.",
+   "D": "R$ 400.",
+   "E": "R$ 800."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 1.100 − 300 = 800; 880 − 300.\n\n- **A:** Calculou 21% e tirou R$ 600 de **uma vez**.\n- **B:** Usou juros **simples** de R$ 100 por mês.\n- **D:** Ignorou os **juros**.\n- **E:** É a dívida após o **primeiro** pagamento.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0059",
+  "topico": "PEMAT-05",
+  "enunciado": "Um investimento rendeu 32% em um período em que a inflação foi de 20%. O ganho **real** foi de",
+  "alternativas": {
+   "A": "1,6%.",
+   "B": "52%.",
+   "C": "58,4%.",
+   "D": "10%.",
+   "E": "12%."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 1,32 ÷ 1,2 = 1,1.\n\n- **A:** **Dividiu** as taxas 32 e 20.\n- **B:** **Somou** as taxas.\n- **C:** **Multiplicou** os fatores.\n- **E:** **Subtraiu** as taxas.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-05-0060",
+  "topico": "PEMAT-05",
+  "enunciado": "Um capital de R$ 1.000 é aplicado por 2 meses, à taxa de 10% ao mês. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A juros simples, o montante é R$ 1.200.\n\nII. A juros compostos, o montante é R$ 1.210.\n\nIII. A diferença entre os dois regimes é igual a 10% dos juros do primeiro mês.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** A diferença, de R$ 10, são os juros sobre os R$ 100 do primeiro mês: 10% de 100.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEMAT-07-0041",
+  "topico": "PEMAT-07",
+  "enunciado": "Um restaurante oferece 5 pratos e 3 sobremesas. O número de refeições com um prato e uma sobremesa é",
+  "alternativas": {
+   "A": "125",
+   "B": "15",
+   "C": "10",
+   "D": "60",
+   "E": "8"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 5 × 3.\n\n- **A:** Fez \\(5^3\\).\n- **C:** Usou combinação de **5, 2 a 2**.\n- **D:** Usou arranjo de **5, 3 a 3**.\n- **E:** **Somou** as opções.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0042",
+  "topico": "PEMAT-07",
+  "enunciado": "O valor de \\(4! + 3!\\) é",
+  "alternativas": {
+   "A": "5.040",
+   "B": "144",
+   "C": "7",
+   "D": "30",
+   "E": "19"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 24 + 6.\n\n- **A:** Fez **7!**.\n- **B:** **Multiplicou** os fatoriais.\n- **C:** Ignorou os **fatoriais**.\n- **E:** Fez 4 · 4 + 3: fatorial **não** é isso.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0043",
+  "topico": "PEMAT-07",
+  "enunciado": "O número de anagramas da palavra NORTE é",
+  "alternativas": {
+   "A": "120",
+   "B": "24",
+   "C": "5",
+   "D": "60",
+   "E": "25"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 5 letras diferentes: 5!.\n\n- **B:** Fez **4!**.\n- **C:** Contou só as **letras**.\n- **D:** Dividiu por **2**, como se houvesse letra repetida.\n- **E:** Fez **5²**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0044",
+  "topico": "PEMAT-07",
+  "enunciado": "De 6 frutas diferentes, uma pessoa escolhe 2 para um suco. O número de escolhas possíveis é",
+  "alternativas": {
+   "A": "30",
+   "B": "3",
+   "C": "12",
+   "D": "36",
+   "E": "15"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{6 \\cdot 5}{2}\\).\n\n- **A:** Contou a **ordem**, que não importa.\n- **B:** **Dividiu** 6 por 2.\n- **C:** **Multiplicou** 6 por 2.\n- **D:** Permitiu **repetir** e contou a ordem.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0045",
+  "topico": "PEMAT-07",
+  "enunciado": "Uma sala tem 6 lâmpadas, cada uma com seu interruptor. O número de maneiras de deixar a sala com **pelo menos uma** lâmpada acesa é",
+  "alternativas": {
+   "A": "720",
+   "B": "63",
+   "C": "6",
+   "D": "64",
+   "E": "36"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(2^6 - 1\\).\n\n- **A:** Usou **6!**.\n- **C:** Contou só os casos com **uma** acesa.\n- **D:** Incluiu a sala **toda** apagada.\n- **E:** Fez **6²**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0046",
+  "topico": "PEMAT-07",
+  "enunciado": "Quantos números de 3 algarismos, com repetição permitida, podem ser formados com 2, 4, 5, 7 e 9?",
+  "alternativas": {
+   "A": "243",
+   "B": "10",
+   "C": "60",
+   "D": "125",
+   "E": "15"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 5 × 5 × 5.\n\n- **A:** Fez **3⁵**.\n- **B:** Usou **combinação**.\n- **C:** Usou algarismos **distintos**.\n- **E:** Multiplicou 5 por **3**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0047",
+  "topico": "PEMAT-07",
+  "enunciado": "De um grupo de 8 homens e 5 mulheres, será formada uma equipe com 3 homens e 1 mulher. O número de equipes é",
+  "alternativas": {
+   "A": "1.680",
+   "B": "715",
+   "C": "280",
+   "D": "56",
+   "E": "61"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(56 \\cdot 5\\).\n\n- **A:** Contou a **ordem** dos homens.\n- **B:** Escolheu 4 entre os **13**, sem separar.\n- **D:** Esqueceu de escolher a **mulher**.\n- **E:** **Somou** as escolhas.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0048",
+  "topico": "PEMAT-07",
+  "enunciado": "Sete corredores disputam uma prova. O número de resultados possíveis para os **três** primeiros lugares é",
+  "alternativas": {
+   "A": "210",
+   "B": "343",
+   "C": "5.040",
+   "D": "21",
+   "E": "35"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 7 × 6 × 5.\n\n- **B:** Permitiu que um corredor ocupasse **dois** lugares.\n- **C:** Ordenou os **sete** corredores.\n- **D:** **Multiplicou** 7 por 3.\n- **E:** Ignorou a **ordem** de chegada.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0049",
+  "topico": "PEMAT-07",
+  "enunciado": "O número de anagramas da palavra BANANA é",
+  "alternativas": {
+   "A": "144",
+   "B": "120",
+   "C": "360",
+   "D": "60",
+   "E": "720"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\dfrac{6!}{3! \\cdot 2!}\\).\n\n- **A:** Dividiu 720 por **5**, a soma das repetições.\n- **B:** Descontou só os três **A**.\n- **C:** Descontou só os dois **N**.\n- **E:** Ignorou as letras **repetidas**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0050",
+  "topico": "PEMAT-07",
+  "enunciado": "Um código tem 2 letras **diferentes**, escolhidas entre as 26, seguidas de 1 algarismo. O número de códigos é",
+  "alternativas": {
+   "A": "6.500",
+   "B": "6.760",
+   "C": "61",
+   "D": "5.850",
+   "E": "3.250"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 26 × 25 × 10.\n\n- **B:** Permitiu **repetir** a letra.\n- **C:** **Somou** as opções.\n- **D:** Usou só **9** algarismos.\n- **E:** Ignorou a **ordem** das letras.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0051",
+  "topico": "PEMAT-07",
+  "enunciado": "Em um campeonato, cada time joga **uma** vez contra cada um dos outros. Foram 45 jogos. O número de times é",
+  "alternativas": {
+   "A": "9",
+   "B": "10",
+   "C": "90",
+   "D": "23",
+   "E": "45"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac{n(n - 1)}{2} = 45\\).\n\n- **A:** Daria **36** jogos.\n- **C:** Não é o número de times, e sim o **dobro** dos jogos.\n- **D:** **Dividiu** 45 por 2 e arredondou.\n- **E:** Confundiu times com **jogos**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0052",
+  "topico": "PEMAT-07",
+  "enunciado": "Seis pessoas vão se sentar em uma fila de seis cadeiras. Ana quer ficar em uma das **pontas**. O número de maneiras é",
+  "alternativas": {
+   "A": "480",
+   "B": "48",
+   "C": "120",
+   "D": "720",
+   "E": "240"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 2 pontas × 5!.\n\n- **A:** É o número de filas com Ana **fora** das pontas.\n- **B:** Usou **4!** para os demais.\n- **C:** Contou só **uma** ponta.\n- **D:** Ignorou a **condição**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0053",
+  "topico": "PEMAT-07",
+  "enunciado": "De 9 livros diferentes, uma pessoa levará 3 em uma viagem, mas um deles, o manual do curso, **não** pode ir. O número de escolhas é",
+  "alternativas": {
+   "A": "28",
+   "B": "24",
+   "C": "56",
+   "D": "336",
+   "E": "84"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Escolhe 3 entre 8.\n\n- **A:** É o número de escolhas em que o manual **vai**.\n- **B:** **Multiplicou** 8 por 3.\n- **D:** Contou a **ordem**.\n- **E:** Ignorou a **restrição**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0054",
+  "topico": "PEMAT-07",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Escolher 3 entre 10 pessoas para uma comissão dá o mesmo número de escolher as 7 que ficam de fora.\n\n( ) \\(0! = 0\\).\n\n( ) Escolher presidente e vice entre 5 pessoas pode ser feito de 20 maneiras.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "V – F – V.",
+   "D": "F – F – V.",
+   "E": "F – V – F."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(C_{10,3} = C_{10,7} = 120\\). Por definição, \\(0! = \\mathbf{1}\\). Presidente e vice: 5 × 4 = 20.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0055",
+  "topico": "PEMAT-07",
+  "enunciado": "Quantos números **ímpares** de três algarismos distintos podem ser formados com 0, 1, 2, 3, 4 e 5?",
+  "alternativas": {
+   "A": "90",
+   "B": "100",
+   "C": "48",
+   "D": "60",
+   "E": "36"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Unidade: 3 opções; centena: 4 (sem zero e sem o da unidade); dezena: 4.\n\n- **A:** Permitiu **repetir** algarismos: 5 × 6 × 3.\n- **B:** Contou também os **pares**.\n- **D:** Permitiu **zero** na centena.\n- **E:** Tirou o zero também da **dezena**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0056",
+  "topico": "PEMAT-07",
+  "enunciado": "De 7 homens e 5 mulheres, será formada uma comissão de 3 pessoas com **pelo menos duas** mulheres. O número de comissões é",
+  "alternativas": {
+   "A": "100",
+   "B": "70",
+   "C": "185",
+   "D": "80",
+   "E": "220"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Duas mulheres e um homem: 70. Três mulheres: 10.\n\n- **A:** Fixou duas mulheres e escolheu a terceira entre **todos** os 10 que restam: conta a mesma comissão mais de uma vez.\n- **B:** Esqueceu as comissões com **três** mulheres.\n- **C:** É o número de comissões com pelo menos **uma** mulher.\n- **E:** Ignorou a **condição**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0057",
+  "topico": "PEMAT-07",
+  "enunciado": "Oito pessoas, entre elas Lia e Rui, vão formar uma roda. O número de rodas em que os dois ficam **juntos** é",
+  "alternativas": {
+   "A": "5.040",
+   "B": "720",
+   "C": "240",
+   "D": "10.080",
+   "E": "1.440"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Os dois como bloco: 7 na roda, 6!, vezes 2.\n\n- **A:** É o total de rodas, **sem** a condição.\n- **B:** Esqueceu que o par pode **trocar** de lado.\n- **C:** Usou só **5!** no lugar de 6!.\n- **D:** Contou como **fila**: 7! × 2.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0058",
+  "topico": "PEMAT-07",
+  "enunciado": "Todos os anagramas da palavra LUTA foram postos em ordem alfabética. A posição da palavra TULA é a",
+  "alternativas": {
+   "A": "13ª",
+   "B": "18ª",
+   "C": "12ª",
+   "D": "17ª",
+   "E": "19ª"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Antes vêm os 6 que começam por A e os 6 que começam por L. Com T: TALU, TAUL, TLAU, TLUA, TUAL e TULA.\n\n- **A:** É a **primeira** que começa por T.\n- **C:** É a **última** que começa por L.\n- **D:** Essa é a posição de **TUAL**.\n- **E:** É a primeira que começa por **U**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0059",
+  "topico": "PEMAT-07",
+  "enunciado": "Dez viaturas iguais serão distribuídas entre 3 quartéis, e cada um receberá **pelo menos uma**. O número de distribuições é",
+  "alternativas": {
+   "A": "36",
+   "B": "30",
+   "C": "66",
+   "D": "120",
+   "E": "84"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Escolhem-se 2 divisões entre os 9 espaços: \\(C_{9,2}\\).\n\n- **B:** **Multiplicou** 10 por 3.\n- **C:** Permitiu quartel **sem** viatura.\n- **D:** Escolheu 3 entre 10, como se as viaturas fossem **diferentes**.\n- **E:** Usou \\(C_{9,3}\\), com uma divisão **a mais**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-07-0060",
+  "topico": "PEMAT-07",
+  "enunciado": "Uma equipe de 4 pessoas será escolhida entre 6 soldados e 3 cabos. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O total de equipes possíveis é 126.\n\nII. Há 15 equipes sem nenhum cabo.\n\nIII. Há 60 equipes com exatamente um cabo.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(C_{9,4} = 126\\); \\(C_{6,4} = 15\\); \\(3 \\cdot C_{6,3} = 60\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

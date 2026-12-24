@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEMAT-14-0041",
+  "topico": "PEMAT-14",
+  "enunciado": "Uma roleta tem 8 setores iguais, numerados de 1 a 8. A probabilidade de parar em um número maior que 6 é",
+  "alternativas": {
+   "A": "25%",
+   "B": "37,5%",
+   "C": "75%",
+   "D": "20%",
+   "E": "12,5%"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 7 e 8: 2 ÷ 8.\n\n- **B:** Incluiu o **6**.\n- **C:** É a de parar em número de **1 a 6**.\n- **D:** Leu 2 casos como **20**.\n- **E:** Contou só **um** setor.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0042",
+  "topico": "PEMAT-14",
+  "enunciado": "Em uma turma com 18 homens e 12 mulheres, sorteia-se uma pessoa. A probabilidade de ser mulher é",
+  "alternativas": {
+   "A": "\\(\\tfrac23\\)",
+   "B": "\\(\\tfrac25\\)",
+   "C": "\\(\\tfrac{1}{12}\\)",
+   "D": "\\(\\tfrac12\\)",
+   "E": "\\(\\tfrac35\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 12 ÷ 30.\n\n- **A:** Comparou mulheres com **homens**.\n- **C:** É a de ser uma mulher **determinada** entre as mulheres.\n- **D:** Os grupos **não** têm o mesmo tamanho.\n- **E:** É a de ser **homem**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0043",
+  "topico": "PEMAT-14",
+  "enunciado": "Um evento **impossível** tem probabilidade",
+  "alternativas": {
+   "A": "maior que 1.",
+   "B": "negativa.",
+   "C": "igual a 1.",
+   "D": "igual a 0.",
+   "E": "igual a 0,5."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Nenhum caso favorável.\n\n- **A:** Probabilidade **não** passa de 1.\n- **B:** Probabilidade **nunca** é negativa.\n- **C:** É a do evento **certo**.\n- **E:** É a de um evento com metade dos casos **favoráveis**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0044",
+  "topico": "PEMAT-14",
+  "enunciado": "A probabilidade de um equipamento passar no teste é \\(\\tfrac{7}{9}\\). A de **não** passar é",
+  "alternativas": {
+   "A": "\\(\\tfrac97\\)",
+   "B": "\\(\\tfrac19\\)",
+   "C": "\\(\\tfrac29\\)",
+   "D": "\\(\\tfrac79\\)",
+   "E": "\\(\\tfrac27\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(1 - \\tfrac79\\).\n\n- **A:** **Inverteu**; nenhuma probabilidade passa de 1.\n- **B:** **Não** completa 1 com \\(\\tfrac79\\).\n- **D:** É a de **passar**.\n- **E:** Usou **7** como total.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0045",
+  "topico": "PEMAT-14",
+  "enunciado": "Uma moeda e um dado são lançados juntos. A probabilidade de sair coroa **e** número maior que 4 é",
+  "alternativas": {
+   "A": "\\(\\tfrac{1}{12}\\)",
+   "B": "\\(\\tfrac14\\)",
+   "C": "\\(\\tfrac56\\)",
+   "D": "\\(\\tfrac13\\)",
+   "E": "\\(\\tfrac16\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac12 \\cdot \\tfrac13\\).\n\n- **A:** Contou só **um** número do dado.\n- **B:** Incluiu o **4**.\n- **C:** **Somou** as probabilidades.\n- **D:** Esqueceu a **moeda**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0046",
+  "topico": "PEMAT-14",
+  "enunciado": "Uma gaveta tem 6 canetas azuis, 3 pretas e 1 vermelha. Duas são retiradas, sem reposição. A probabilidade de as duas serem azuis é",
+  "alternativas": {
+   "A": "\\(\\tfrac13\\)",
+   "B": "\\(\\tfrac59\\)",
+   "C": "\\(\\tfrac{3}{10}\\)",
+   "D": "\\(\\tfrac{9}{25}\\)",
+   "E": "\\(\\tfrac35\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac{6}{10} \\cdot \\tfrac59\\).\n\n- **B:** É só a da **segunda**.\n- **C:** Fez \\(\\tfrac{6}{10} \\cdot \\tfrac{5}{10}\\): o total também **diminui**.\n- **D:** Calculou **com** reposição.\n- **E:** É a de **uma** azul.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0047",
+  "topico": "PEMAT-14",
+  "enunciado": "Entre 50 candidatos, 30 falam inglês, 20 falam espanhol, e 8 falam os dois. Sorteado um candidato, a probabilidade de ele falar **ao menos uma** dessas línguas é",
+  "alternativas": {
+   "A": "60%",
+   "B": "68%",
+   "C": "16%",
+   "D": "84%",
+   "E": "100%"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** (30 + 20 − 8) ÷ 50.\n\n- **A:** Contou só os que falam **inglês**.\n- **B:** Descontou os 8 **duas** vezes: só uma língua.\n- **C:** É a de falar **as duas**.\n- **E:** **Não** descontou os que falam as duas.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0048",
+  "topico": "PEMAT-14",
+  "enunciado": "Um casal planeja ter 3 filhos. Supondo chances iguais para cada sexo, a probabilidade de os três serem do **mesmo** sexo é",
+  "alternativas": {
+   "A": "50%",
+   "B": "25%",
+   "C": "75%",
+   "D": "33,3%",
+   "E": "12,5%"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 2 casos em 8.\n\n- **A:** Usou a chance de **um** filho.\n- **C:** É a de haver filhos dos **dois** sexos.\n- **D:** Contou 1 em **3**.\n- **E:** Contou só **um** dos sexos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0049",
+  "topico": "PEMAT-14",
+  "enunciado": "Um número de três algarismos distintos é formado, ao acaso, com 1, 2, 3, 4 e 5. A probabilidade de ele ser **par** é",
+  "alternativas": {
+   "A": "60%",
+   "B": "24%",
+   "C": "50%",
+   "D": "40%",
+   "E": "20%"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O último algarismo pode ser 2 ou 4: 2 em 5.\n\n- **A:** É a de ser **ímpar**.\n- **B:** Contou **24** números, que são 24 em 60.\n- **C:** Há **mais** algarismos ímpares que pares.\n- **E:** Contou só **um** algarismo par.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0050",
+  "topico": "PEMAT-14",
+  "enunciado": "A chance de um candidato passar na prova escrita é 40%. Passando nela, a chance de passar no teste físico é de 70%. A probabilidade de passar nas **duas** etapas é",
+  "alternativas": {
+   "A": "55%",
+   "B": "30%",
+   "C": "12%",
+   "D": "110%",
+   "E": "28%"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 0,4 × 0,7.\n\n- **A:** Fez a **média** das taxas.\n- **B:** **Subtraiu** as taxas.\n- **C:** É a de passar na escrita e **não** passar no físico.\n- **D:** **Somou**; nenhuma probabilidade passa de 100%.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0051",
+  "topico": "PEMAT-14",
+  "enunciado": "Uma caixa tem bolas numeradas de 1 a 25. A probabilidade de sair um número **primo** é",
+  "alternativas": {
+   "A": "36%",
+   "B": "9%",
+   "C": "52%",
+   "D": "32%",
+   "E": "40%"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 2, 3, 5, 7, 11, 13, 17, 19 e 23: 9 em 25.\n\n- **B:** Leu a **quantidade** como porcentagem.\n- **C:** Contou os **ímpares**.\n- **D:** Esqueceu o **2**, que é primo.\n- **E:** Incluiu o **1**, que não é primo.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0052",
+  "topico": "PEMAT-14",
+  "enunciado": "Um lote de 500 mangueiras tem 2% de peças com defeito. Escolhida uma ao acaso, a chance de ela ser **boa** é de 0,98. O número de mangueiras boas no lote é",
+  "alternativas": {
+   "A": "480",
+   "B": "490",
+   "C": "400",
+   "D": "10",
+   "E": "498"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 500 × 0,98.\n\n- **A:** Descontou **4%**.\n- **C:** Descontou **20%**.\n- **D:** É o número das que têm **defeito**.\n- **E:** Descontou **2** peças, e não 2%.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0053",
+  "topico": "PEMAT-14",
+  "enunciado": "Lançam-se dois dados. A probabilidade de a **soma** ser menor que 5 é",
+  "alternativas": {
+   "A": "\\(\\tfrac{5}{18}\\)",
+   "B": "\\(\\tfrac{1}{12}\\)",
+   "C": "\\(\\tfrac16\\)",
+   "D": "\\(\\tfrac{3}{11}\\)",
+   "E": "\\(\\tfrac19\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Somas 2, 3 e 4: 1 + 2 + 3 = 6 casos em 36.\n\n- **A:** Incluiu a soma **5**.\n- **B:** Esqueceu a soma **4**.\n- **D:** Tratou as 11 somas como **igualmente** prováveis.\n- **E:** Contou os pares **sem** ordem: 4 em 36.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0054",
+  "topico": "PEMAT-14",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Depois de cinco caras seguidas com uma moeda honesta, a chance de coroa no próximo lançamento é maior que 50%.\n\n( ) Se P(A) = 0,3, então a probabilidade de A não ocorrer é 0,7.\n\n( ) Em eventos que não podem ocorrer juntos, P(A ou B) = P(A) + P(B).",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "F – V – V.",
+   "D": "F – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A moeda **não** tem memória: a chance continua 50%. As demais são as regras do complementar e da soma.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0055",
+  "topico": "PEMAT-14",
+  "enunciado": "Um arqueiro acerta o alvo com probabilidade \\(\\tfrac34\\) em cada tiro. Em 3 tiros independentes, a probabilidade de acertar **exatamente dois** é",
+  "alternativas": {
+   "A": "\\(\\tfrac{27}{64}\\)",
+   "B": "\\(\\tfrac{54}{64}\\)",
+   "C": "\\(\\tfrac{9}{64}\\)",
+   "D": "\\(\\tfrac{9}{16}\\)",
+   "E": "\\(\\tfrac{2}{3}\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(3 \\cdot \\tfrac{9}{16} \\cdot \\tfrac14\\).\n\n- **B:** É a de acertar **pelo menos** dois.\n- **C:** Esqueceu as **3** ordens possíveis.\n- **D:** É a de acertar **dois em dois** tiros.\n- **E:** Usou 2 tiros em **3**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0056",
+  "topico": "PEMAT-14",
+  "enunciado": "Uma urna tem 3 bolas azuis e 5 verdes. Outra tem 4 azuis e 2 verdes. Escolhe-se uma urna ao acaso e retira-se uma bola. A probabilidade de ela ser azul é",
+  "alternativas": {
+   "A": "\\(\\tfrac{25}{24}\\)",
+   "B": "\\(\\tfrac{23}{48}\\)",
+   "C": "\\(\\tfrac{25}{48}\\)",
+   "D": "\\(\\tfrac14\\)",
+   "E": "\\(\\tfrac12\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tfrac12 \\cdot \\tfrac38 + \\tfrac12 \\cdot \\tfrac23\\).\n\n- **A:** Esqueceu a escolha da **urna**; passou de 1.\n- **B:** É a de ser **verde**.\n- **D:** **Multiplicou** as chances das duas urnas.\n- **E:** **Juntou** as bolas das duas urnas: 7 em 14.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0057",
+  "topico": "PEMAT-14",
+  "enunciado": "De 10 extintores, 2 estão vencidos. Três são sorteados para uma inspeção. A probabilidade de **nenhum** vencido ser sorteado é",
+  "alternativas": {
+   "A": "\\(\\tfrac45\\)",
+   "B": "\\(\\tfrac{64}{125}\\)",
+   "C": "\\(\\tfrac{7}{10}\\)",
+   "D": "\\(\\tfrac{8}{15}\\)",
+   "E": "\\(\\tfrac{7}{15}\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\dfrac{C_{8,3}}{C_{10,3}} = \\dfrac{56}{120}\\).\n\n- **A:** É a chance de **um** sorteio.\n- **B:** Calculou **com** reposição.\n- **C:** Usou a parte **não** sorteada, 7 de 10.\n- **D:** É a de sair **pelo menos um** vencido.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0058",
+  "topico": "PEMAT-14",
+  "enunciado": "Em uma empresa, 80% dos funcionários usam crachá corretamente. O alarme toca para 5% dos que usam corretamente e para 60% dos que não usam. O alarme tocou. A probabilidade de o funcionário **não** usar o crachá corretamente é",
+  "alternativas": {
+   "A": "60%",
+   "B": "25%",
+   "C": "12%",
+   "D": "75%",
+   "E": "20%"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 0,2 × 0,6 = 0,12; 0,8 × 0,05 = 0,04; 0,12 ÷ 0,16.\n\n- **A:** É a chance de tocar **se** não usa.\n- **B:** É a de **usar** corretamente.\n- **C:** É a chance de não usar **e** tocar, sem dividir pelo total.\n- **E:** É a parte dos que não usam, **antes** do alarme.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0059",
+  "topico": "PEMAT-14",
+  "enunciado": "Quatro pessoas, entre elas Ana e Beto, sentam-se ao acaso em quatro cadeiras em fila. A probabilidade de Ana e Beto **não** ficarem lado a lado é",
+  "alternativas": {
+   "A": "25%",
+   "B": "50%",
+   "C": "66,7%",
+   "D": "75%",
+   "E": "33,3%"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Juntos: 2 × 3! = 12 em 24.\n\n- **A:** É a de os dois ficarem juntos em **uma** ordem fixa.\n- **C:** Contou 16 casos, e são **12** em 24.\n- **D:** Contou só **uma** ordem para os dois juntos.\n- **E:** Contou 8 casos, e são **12** em 24.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-14-0060",
+  "topico": "PEMAT-14",
+  "enunciado": "Uma urna tem 5 bolas numeradas de 1 a 5. Duas são retiradas **ao mesmo tempo**. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. A probabilidade de a soma ser par é 40%.\n\nII. A probabilidade de sair a bola 5 é 40%.\n\nIII. A probabilidade de o produto ser ímpar é 30%.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas I e II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** São 10 pares. Soma par: (1,3), (1,5), (3,5) e (2,4). Com o 5: 4 pares. Produto ímpar: os 3 pares de ímpares.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

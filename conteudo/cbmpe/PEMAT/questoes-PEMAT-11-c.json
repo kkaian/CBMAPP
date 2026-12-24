@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEMAT-11-0041",
+  "topico": "PEMAT-11",
+  "enunciado": "Em um triângulo, dois ângulos medem 35° e 80°. O terceiro mede",
+  "alternativas": {
+   "A": "115°",
+   "B": "65°",
+   "C": "55°",
+   "D": "45°",
+   "E": "245°"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 180° − 115°.\n\n- **A:** É a **soma** dos outros dois.\n- **C:** Errou a **subtração**.\n- **D:** É a **diferença** dos outros dois.\n- **E:** A soma dos três é **180°**, e não 360°.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0042",
+  "topico": "PEMAT-11",
+  "enunciado": "O lado oposto ao ângulo reto de um triângulo retângulo chama-se",
+  "alternativas": {
+   "A": "cateto.",
+   "B": "bissetriz.",
+   "C": "hipotenusa.",
+   "D": "altura.",
+   "E": "mediana."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** É o maior lado.\n\n- **A:** Os catetos **formam** o ângulo reto.\n- **B:** **Divide** um ângulo em dois iguais.\n- **D:** É o segmento **perpendicular** a um lado, a partir do vértice oposto.\n- **E:** Liga um vértice ao **ponto médio** do lado oposto.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0043",
+  "topico": "PEMAT-11",
+  "enunciado": "Um triângulo retângulo tem hipotenusa de 20 cm e um cateto de 16 cm. O outro cateto mede",
+  "alternativas": {
+   "A": "12 cm.",
+   "B": "25,6 cm.",
+   "C": "36 cm.",
+   "D": "18 cm.",
+   "E": "4 cm."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\sqrt{400 - 256}\\).\n\n- **B:** **Somou** os quadrados.\n- **C:** **Somou** os lados.\n- **D:** É a **média** dos lados dados.\n- **E:** **Subtraiu** os lados.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0044",
+  "topico": "PEMAT-11",
+  "enunciado": "Dois triângulos são semelhantes. Os lados do primeiro medem 4, 5 e 7, e o menor lado do segundo mede 12. O **maior** lado do segundo mede",
+  "alternativas": {
+   "A": "28",
+   "B": "21",
+   "C": "19",
+   "D": "84",
+   "E": "15"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Razão 3: 7 × 3.\n\n- **A:** Usou razão **4**.\n- **C:** **Somou** 12 e 7.\n- **D:** **Multiplicou** 12 por 7.\n- **E:** É o lado do **meio**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0045",
+  "topico": "PEMAT-11",
+  "enunciado": "Em um triângulo isósceles, os lados iguais medem 17 cm, e a base, 16 cm. A altura relativa à base é",
+  "alternativas": {
+   "A": "16 cm.",
+   "B": "5,7 cm.",
+   "C": "15 cm.",
+   "D": "9 cm.",
+   "E": "18,8 cm."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\sqrt{17^2 - 8^2}\\).\n\n- **A:** **Repetiu** a base.\n- **B:** Usou a base **inteira**, e não a metade.\n- **D:** **Subtraiu** 8 de 17.\n- **E:** **Somou** os quadrados.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0046",
+  "topico": "PEMAT-11",
+  "enunciado": "Um poste de 9 m quebrou em um ponto, e a ponta tocou o chão a 3 m da base, sem se soltar. A parte que ficou **em pé** mede",
+  "alternativas": {
+   "A": "6 m.",
+   "B": "3 m.",
+   "C": "4,5 m.",
+   "D": "5 m.",
+   "E": "4 m."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(x^2 + 3^2 = (9 - x)^2\\).\n\n- **A:** **Subtraiu** 3 de 9.\n- **B:** **Repetiu** a distância no chão.\n- **C:** Supôs a quebra no **meio**.\n- **D:** É a parte **inclinada**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0047",
+  "topico": "PEMAT-11",
+  "enunciado": "Três fios paralelos cortam dois postes inclinados. No primeiro, os pedaços medem 1,2 m e 2 m. No segundo, o pedaço que corresponde ao de 1,2 m mede 1,8 m. O outro pedaço do segundo mede",
+  "alternativas": {
+   "A": "1,33 m.",
+   "B": "2,6 m.",
+   "C": "1,08 m.",
+   "D": "3 m.",
+   "E": "3,6 m."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Tales: 1,8 × 2 ÷ 1,2.\n\n- **A:** **Inverteu** a proporção.\n- **B:** **Somou** a diferença de 0,6 m.\n- **C:** Fez 1,2 × 1,8 ÷ **2**.\n- **E:** **Dobrou** 1,8.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0048",
+  "topico": "PEMAT-11",
+  "enunciado": "Uma ladeira reta liga dois pontos que estão a 24 m de distância horizontal e a 7 m de diferença de altura. O comprimento da ladeira é",
+  "alternativas": {
+   "A": "25 m.",
+   "B": "17 m.",
+   "C": "84 m.",
+   "D": "31 m.",
+   "E": "23 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\sqrt{576 + 49}\\).\n\n- **B:** **Subtraiu** as medidas.\n- **C:** Fez 24 × 7 ÷ 2, que é a **área** do triângulo.\n- **D:** **Somou** as medidas.\n- **E:** **Subtraiu** os quadrados.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0049",
+  "topico": "PEMAT-11",
+  "enunciado": "Um triângulo tem lados de 5 cm e 11 cm. Sabendo que o terceiro lado é um número **inteiro** de centímetros, o número de valores possíveis para ele é",
+  "alternativas": {
+   "A": "16",
+   "B": "11",
+   "C": "10",
+   "D": "9",
+   "E": "6"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Maior que 6 e menor que 16: de 7 a 15.\n\n- **A:** É a **soma** dos lados.\n- **B:** Incluiu os **extremos** 6 e 16.\n- **C:** Incluiu **um** dos extremos.\n- **E:** É a **diferença** dos lados.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0050",
+  "topico": "PEMAT-11",
+  "enunciado": "Em um triângulo retângulo, as projeções dos catetos sobre a hipotenusa medem 9 cm e 16 cm. O **menor** cateto mede",
+  "alternativas": {
+   "A": "15 cm.",
+   "B": "12 cm.",
+   "C": "20 cm.",
+   "D": "9 cm.",
+   "E": "25 cm."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(b^2 = a \\cdot m = 25 \\cdot 9\\).\n\n- **B:** É a **altura** relativa à hipotenusa.\n- **C:** É o **maior** cateto.\n- **D:** É a **projeção**, e não o cateto.\n- **E:** É a **hipotenusa**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0051",
+  "topico": "PEMAT-11",
+  "enunciado": "Uma pessoa quer medir a largura de um rio. Na sua margem, marca dois triângulos semelhantes, com lados correspondentes de 4 m e 10 m. O lado que corresponde à largura do rio, no triângulo menor, mede 14 m. A largura do rio é",
+  "alternativas": {
+   "A": "28 m.",
+   "B": "35 m.",
+   "C": "5,6 m.",
+   "D": "20 m.",
+   "E": "140 m."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Razão 2,5: 14 × 2,5.\n\n- **A:** Usou razão **2**.\n- **C:** **Inverteu** a razão.\n- **D:** **Somou** a diferença de 6 m.\n- **E:** **Multiplicou** 14 por 10.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0052",
+  "topico": "PEMAT-11",
+  "enunciado": "Os ângulos de um triângulo medem \\(x\\), \\(x + 20°\\) e \\(2x\\). O triângulo é",
+  "alternativas": {
+   "A": "obtusângulo, com ângulos de 30°, 50° e 100°.",
+   "B": "isósceles, com ângulos de 45°, 65° e 90°.",
+   "C": "acutângulo, com ângulos de 40°, 60° e 80°.",
+   "D": "retângulo, com ângulos de 40°, 50° e 90°.",
+   "E": "equilátero, com três ângulos de 60°."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(4x + 20° = 180°\\).\n\n- **A:** Com \\(x = 30°\\), o dobro é **60°**.\n- **B:** A soma daria **200°**.\n- **D:** **Não** respeita as expressões dadas.\n- **E:** Os três ângulos são **diferentes**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0053",
+  "topico": "PEMAT-11",
+  "enunciado": "O perímetro de um triângulo equilátero é 36 m. Sua área é",
+  "alternativas": {
+   "A": "\\(72\\sqrt3\\) m².",
+   "B": "72 m².",
+   "C": "\\(6\\sqrt3\\) m².",
+   "D": "\\(324\\sqrt3\\) m².",
+   "E": "\\(36\\sqrt3\\) m²."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Lado 12 m: \\(\\tfrac{144\\sqrt3}{4}\\).\n\n- **A:** Esqueceu de dividir por **2** na área.\n- **B:** Usou altura igual ao **lado**.\n- **C:** É o número da **altura**.\n- **D:** Usou lado de **36** m.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0054",
+  "topico": "PEMAT-11",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Todo triângulo equilátero também é isósceles.\n\n( ) Um triângulo pode ter dois ângulos obtusos.\n\n( ) Dois triângulos equiláteros são sempre semelhantes.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – F – F.",
+   "C": "F – F – V.",
+   "D": "V – F – V.",
+   "E": "F – V – V."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Três lados iguais incluem dois iguais. Dois obtusos passariam de **180°**. Todos os equiláteros têm ângulos de 60°.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0055",
+  "topico": "PEMAT-11",
+  "enunciado": "Em um triângulo retângulo de catetos 6 e 8, o raio da circunferência **inscrita** mede",
+  "alternativas": {
+   "A": "2",
+   "B": "4",
+   "C": "4,8",
+   "D": "2,4",
+   "E": "5"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(r = \\tfrac{6 + 8 - 10}{2}\\).\n\n- **B:** Faltou dividir por **2**.\n- **C:** É a **altura** relativa à hipotenusa.\n- **D:** Dividiu a área pela **hipotenusa**.\n- **E:** É o raio da circunferência **circunscrita**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0056",
+  "topico": "PEMAT-11",
+  "enunciado": "Um triângulo ABC tem AB = 12 cm. Uma reta paralela a BC corta AB em D e AC em E, e a área do triângulo ADE é **um quarto** da área de ABC. O segmento AD mede",
+  "alternativas": {
+   "A": "3 cm.",
+   "B": "6 cm.",
+   "C": "8 cm.",
+   "D": "9 cm.",
+   "E": "4 cm."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Razão das áreas \\(\\tfrac14\\), razão dos lados \\(\\tfrac12\\).\n\n- **A:** Usou a razão das **áreas** nos lados.\n- **C:** É a posição do **baricentro** na mediana, e não vale aqui.\n- **D:** Tirou **um quarto** de AB.\n- **E:** Dividiu por **3**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0057",
+  "topico": "PEMAT-11",
+  "enunciado": "Dois lados de um triângulo medem 7 cm e 8 cm e formam ângulo de 120°. O terceiro lado mede",
+  "alternativas": {
+   "A": "7,5 cm.",
+   "B": "15 cm.",
+   "C": "13 cm.",
+   "D": "10,6 cm.",
+   "E": "169 cm."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(49 + 64 + 56 = 169\\).\n\n- **A:** Usou \\(\\cos 120° = +\\tfrac12\\): \\(\\sqrt{57}\\).\n- **B:** **Somou** os lados.\n- **D:** Usou **Pitágoras**, como se o ângulo fosse reto.\n- **E:** Faltou a **raiz**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0058",
+  "topico": "PEMAT-11",
+  "enunciado": "As medianas de um triângulo encontram-se no ponto G. Se a mediana AM mede 18 cm, o segmento AG mede",
+  "alternativas": {
+   "A": "3 cm.",
+   "B": "6 cm.",
+   "C": "9 cm.",
+   "D": "13,5 cm.",
+   "E": "12 cm."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O baricentro divide a mediana em 2 para 1, a partir do vértice.\n\n- **A:** Dividiu por **6**.\n- **B:** É o segmento **GM**.\n- **C:** Supôs G no **meio** da mediana.\n- **D:** Usou **três quartos**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0059",
+  "topico": "PEMAT-11",
+  "enunciado": "Um bombeiro vê, por cima de um muro de 3 m, o topo de um prédio. Seus olhos estão a 1,8 m do chão, o muro está a 2 m dele, e o prédio, a 20 m dele. Olhos, topo do muro e topo do prédio estão alinhados. A altura do prédio é",
+  "alternativas": {
+   "A": "31,8 m.",
+   "B": "12,6 m.",
+   "C": "30 m.",
+   "D": "13,8 m.",
+   "E": "12 m."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Acima dos olhos: 1,2 ÷ 2 × 20 = 12 m; 12 + 1,8.\n\n- **A:** Usou o muro inteiro e **somou** a altura dos olhos.\n- **B:** Usou distância de **18** m, do muro ao prédio.\n- **C:** Usou o muro **inteiro**, sem descontar os olhos.\n- **E:** Esqueceu a altura dos **olhos**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-11-0060",
+  "topico": "PEMAT-11",
+  "enunciado": "Um triângulo tem lados de 9 cm, 40 cm e 41 cm. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O triângulo é retângulo.\n\nII. A área do triângulo é 180 cm².\n\nIII. O raio da circunferência circunscrita é 20,5 cm.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 81 + 1.600 = 1.681 = 41². Área: 9 × 40 ÷ 2. No triângulo retângulo, a hipotenusa é o diâmetro da circunscrita.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

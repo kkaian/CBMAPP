@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEMAT-02-0041",
+  "topico": "PEMAT-02",
+  "enunciado": "Assinale a alternativa que apresenta um número **primo**.",
+  "alternativas": {
+   "A": "91",
+   "B": "53",
+   "C": "57",
+   "D": "51",
+   "E": "87"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Só é divisível por 1 e por ele mesmo.\n\n- **A:** 91 = 7 × **13**.\n- **C:** 57 = 3 × **19**.\n- **D:** 51 = 3 × **17**.\n- **E:** 87 = 3 × **29**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0042",
+  "topico": "PEMAT-02",
+  "enunciado": "O MMC de 12 e 18 é",
+  "alternativas": {
+   "A": "36",
+   "B": "216",
+   "C": "30",
+   "D": "72",
+   "E": "6"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(2^2 \\cdot 3^2\\).\n\n- **B:** É o **produto** dos dois números.\n- **C:** É a **soma**.\n- **D:** É múltiplo comum, mas não o **menor**.\n- **E:** É o **MDC**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0043",
+  "topico": "PEMAT-02",
+  "enunciado": "O número de divisores positivos de 28 é",
+  "alternativas": {
+   "A": "4",
+   "B": "3",
+   "C": "5",
+   "D": "6",
+   "E": "2"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 1, 2, 4, 7, 14 e 28.\n\n- **A:** Contou só os divisores **pares**: 2, 4, 14 e 28.\n- **B:** Contou os **fatores** primos de \\(2 \\cdot 2 \\cdot 7\\).\n- **C:** Esqueceu o **1** ou o próprio 28.\n- **E:** Contou os **primos** distintos.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0044",
+  "topico": "PEMAT-02",
+  "enunciado": "Fatorando \\(6x^2 - 15x\\), obtém-se",
+  "alternativas": {
+   "A": "\\(x(6x + 15)\\)",
+   "B": "\\(3x(2x - 15)\\)",
+   "C": "\\(6x(x - 15)\\)",
+   "D": "\\(3(2x - 5x)\\)",
+   "E": "\\(3x(2x - 5)\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O fator comum é \\(3x\\).\n\n- **A:** O **sinal** é de menos.\n- **B:** Faltou dividir o **15** por 3.\n- **C:** Daria \\(6x^2 - 90x\\).\n- **D:** O \\(x\\) saiu do lugar **errado**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0045",
+  "topico": "PEMAT-02",
+  "enunciado": "Uma tropa tem entre 100 e 200 soldados. Em colunas de 8, de 10 ou de 12, sobra sempre **um** soldado. O número de soldados é",
+  "alternativas": {
+   "A": "161",
+   "B": "120",
+   "C": "121",
+   "D": "119",
+   "E": "181"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** MMC(8, 10, 12) = 120, mais 1.\n\n- **A:** 160 **não** é múltiplo de 12.\n- **B:** Não sobraria **ninguém**.\n- **D:** **Subtraiu** 1, em vez de somar.\n- **E:** 180 **não** é múltiplo de 8.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0046",
+  "topico": "PEMAT-02",
+  "enunciado": "O resto da divisão de \\(7 \\cdot 23 + 5\\) por 7 é",
+  "alternativas": {
+   "A": "5",
+   "B": "3",
+   "C": "0",
+   "D": "23",
+   "E": "2"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(7 \\cdot 23\\) é múltiplo de 7, e sobra o 5.\n\n- **B:** É o resto de **7 · 23 + 3**.\n- **C:** O **5** não é múltiplo de 7.\n- **D:** É o **quociente**, e o resto deve ser menor que 7.\n- **E:** É o que **falta** para o próximo múltiplo de 7.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0047",
+  "topico": "PEMAT-02",
+  "enunciado": "Uma sala de 6,30 m por 4,50 m terá o piso coberto com placas quadradas, inteiras e do maior tamanho possível. O lado de cada placa será de",
+  "alternativas": {
+   "A": "30 cm.",
+   "B": "63 cm.",
+   "C": "180 cm.",
+   "D": "90 cm.",
+   "E": "45 cm."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** MDC de 630 e 450 = 90.\n\n- **A:** É divisor comum, mas não o **maior**.\n- **B:** **Não** divide 450.\n- **C:** É a **diferença** dos lados.\n- **E:** É divisor comum, mas não o **maior**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0048",
+  "topico": "PEMAT-02",
+  "enunciado": "O MDC de \\(2^4 \\cdot 3 \\cdot 5^2\\) e \\(2^2 \\cdot 3^3 \\cdot 7\\) é",
+  "alternativas": {
+   "A": "75.600",
+   "B": "12",
+   "C": "432",
+   "D": "84",
+   "E": "6"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Fatores comuns com o menor expoente: \\(2^2 \\cdot 3\\).\n\n- **A:** É o **MMC**.\n- **C:** Usou os **maiores** expoentes dos fatores comuns.\n- **D:** Incluiu o **7**, que não é comum.\n- **E:** Usou expoente **1** no fator 2.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0049",
+  "topico": "PEMAT-02",
+  "enunciado": "Um letreiro acende a luz azul a cada 8 segundos, a verde a cada 12 e a vermelha a cada 15. As três acenderam juntas às 20h. Até as 20h10min, **contando** esses dois instantes, elas acenderam juntas",
+  "alternativas": {
+   "A": "4 vezes.",
+   "B": "10 vezes.",
+   "C": "5 vezes.",
+   "D": "2 vezes.",
+   "E": "6 vezes."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** MMC = 120 s, ou 2 min: 20h, 20h02, 20h04, 20h06, 20h08 e 20h10.\n\n- **A:** **Não** contou o início nem o fim.\n- **B:** Usou MMC de **60** segundos.\n- **C:** Esqueceu de contar o **início**.\n- **D:** Contou só o **início** e o fim.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0050",
+  "topico": "PEMAT-02",
+  "enunciado": "O número 3.4A2 é divisível por 9. O algarismo A é",
+  "alternativas": {
+   "A": "7, pois assim a soma dos algarismos chega a 16.",
+   "B": "0 ou 9, os dois únicos valores que servem.",
+   "C": "9, apenas, pois zero não conta na soma.",
+   "D": "0, 3, 6 ou 9, pois todos dão múltiplos de 3.",
+   "E": "2, pois 3 mais 4 mais 2 dá nove unidades."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 3 + 4 + 2 = 9, e A deve somar 0 ou 9.\n\n- **A:** 16 **não** é múltiplo de 9.\n- **C:** Com A = 0, a soma é 9, que **também** serve.\n- **D:** Esse é o critério do **3**, e não o do 9.\n- **E:** Com A = 2, a soma é **11**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0051",
+  "topico": "PEMAT-02",
+  "enunciado": "Um agricultor tem 90 mudas de caju, 126 de manga e 162 de umbu. Ele quer fazer lotes iguais, com o mesmo número de cada espécie por lote, no **maior** número possível de lotes. Cada lote terá",
+  "alternativas": {
+   "A": "21 mudas.",
+   "B": "12 mudas.",
+   "C": "63 mudas.",
+   "D": "42 mudas.",
+   "E": "18 mudas."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** MDC = 18 lotes, com 5 + 7 + 9 mudas.\n\n- **B:** Contou só manga e caju: 7 + 5. Faltou o **umbu**.\n- **C:** Fez só **6** lotes.\n- **D:** Fez 9 lotes, que **não** é o maior número.\n- **E:** É o número de **lotes**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0052",
+  "topico": "PEMAT-02",
+  "enunciado": "Se \\(a + b = 9\\) e \\(a - b = 4\\), o valor de \\(a^2 - b^2\\) é",
+  "alternativas": {
+   "A": "65",
+   "B": "97",
+   "C": "5",
+   "D": "36",
+   "E": "13"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\((a + b)(a - b) = 9 \\cdot 4\\).\n\n- **A:** É \\(9^2 - 4^2\\).\n- **B:** É \\(9^2 + 4^2\\).\n- **C:** **Subtraiu** os valores.\n- **E:** **Somou** os valores.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0053",
+  "topico": "PEMAT-02",
+  "enunciado": "A quantidade de múltiplos de 7 entre 100 e 200 é",
+  "alternativas": {
+   "A": "28",
+   "B": "12",
+   "C": "14",
+   "D": "13",
+   "E": "15"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** De 105 = 7 × 15 a 196 = 7 × 28: 28 − 15 + 1.\n\n- **A:** Contou desde o **7**.\n- **B:** **Não** contou os extremos 105 e 196.\n- **D:** Faltou **somar 1** na contagem.\n- **E:** Contou o **98**, que é menor que 100.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0054",
+  "topico": "PEMAT-02",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Todo número divisível por 2 e por 6 é divisível por 12.\n\n( ) Se dois números são primos entre si, o MMC deles é o produto.\n\n( ) Existe um único número primo que é par.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – F – V.",
+   "C": "F – V – V.",
+   "D": "F – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 18 é divisível por 2 e por 6, mas **não** por 12. Se o MDC é 1, o MMC é o produto. O único primo par é o 2.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0055",
+  "topico": "PEMAT-02",
+  "enunciado": "Dividindo-se um número natural \\(n\\) por 15, o resto é 11. O resto da divisão de \\(n\\) por 5 é",
+  "alternativas": {
+   "A": "11",
+   "B": "4",
+   "C": "3",
+   "D": "0",
+   "E": "1"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(n = 15q + 11 = 5(3q + 2) + 1\\).\n\n- **A:** O resto deve ser **menor** que 5.\n- **B:** É o que **falta** para o próximo múltiplo de 5.\n- **C:** Dividiu **15** por 5.\n- **D:** 11 **não** é múltiplo de 5.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0056",
+  "topico": "PEMAT-02",
+  "enunciado": "O produto de dois números naturais é 864, e o MDC deles é 12. O MMC deles é",
+  "alternativas": {
+   "A": "852",
+   "B": "144",
+   "C": "72",
+   "D": "432",
+   "E": "36"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 864 ÷ 12.\n\n- **A:** **Subtraiu** o MDC.\n- **B:** É o **quadrado** do MDC.\n- **D:** Dividiu por **2**.\n- **E:** É metade de 72, o que daria produto **432**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0057",
+  "topico": "PEMAT-02",
+  "enunciado": "O menor número natural que tem exatamente **5** divisores positivos é",
+  "alternativas": {
+   "A": "16",
+   "B": "12",
+   "C": "10",
+   "D": "32",
+   "E": "25"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Só quarta potência de primo tem 5 divisores: \\(2^4\\).\n\n- **B:** Tem **6** divisores.\n- **C:** Tem **4** divisores: 1, 2, 5 e 10.\n- **D:** \\(2^5\\) tem **6** divisores.\n- **E:** Tem **3** divisores: 1, 5 e 25.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0058",
+  "topico": "PEMAT-02",
+  "enunciado": "O resto da divisão de \\(2^{40}\\) por 7 é",
+  "alternativas": {
+   "A": "4",
+   "B": "1",
+   "C": "5",
+   "D": "2",
+   "E": "0"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(2^3 = 8\\) deixa resto 1. Como \\(40 = 3 \\cdot 13 + 1\\), o resto é o de \\(2^1\\).\n\n- **A:** Seria assim com expoente **41**.\n- **B:** Seria assim com expoente **múltiplo** de 3.\n- **C:** As potências de 2 só deixam restos **1, 2 e 4** na divisão por 7.\n- **E:** Nenhuma potência de 2 é **múltipla** de 7.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0059",
+  "topico": "PEMAT-02",
+  "enunciado": "Um número de fichas, entre 200 e 300, deixa resto 3 quando dividido por 4, por 6 e por 9. O número de fichas é",
+  "alternativas": {
+   "A": "216 ou 252, pois são múltiplos de 36.",
+   "B": "um dos três valores possíveis: 219, 255 ou 291.",
+   "C": "255, apenas, por ser o único valor nesse intervalo.",
+   "D": "219, apenas, pois 216 é o MMC de 4, 6 e 9.",
+   "E": "impossível de existir, pois 36 não divide 200 nem 300."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** MMC(4, 6, 9) = 36: 36 × 6 + 3, 36 × 7 + 3 e 36 × 8 + 3.\n\n- **A:** Faltou **somar** o resto 3.\n- **C:** **219** e 291 também servem.\n- **D:** O MMC é **36**, e não 216.\n- **E:** Isso **não** impede múltiplos de 36 entre eles.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-02-0060",
+  "topico": "PEMAT-02",
+  "enunciado": "Sobre o número \\(N = 2^3 \\cdot 3 \\cdot 5^2\\), analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. \\(N\\) tem 24 divisores positivos.\n\nII. \\(N\\) é divisível por 60.\n\nIII. O menor natural que, multiplicado por \\(N\\), dá um quadrado perfeito é 6.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Divisores: 4 · 2 · 3 = 24. N = 600 = 60 · 10. Faltam um fator 2 e um fator 3 para os expoentes ficarem pares: 600 · 6 = 3.600 = 60².",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

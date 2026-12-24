@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEMAT-18-0041",
+  "topico": "PEMAT-18",
+  "enunciado": "A solução da equação \\(\\dfrac{x}{5} - 3 = 4\\) é",
+  "alternativas": {
+   "A": "7",
+   "B": "35",
+   "C": "5",
+   "D": "23",
+   "E": "1,4"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac{x}{5} = 7\\).\n\n- **A:** Faltou **multiplicar** por 5.\n- **C:** Fez 4 − 3 = 1 e **multiplicou** por 5.\n- **D:** Fez 4 · 5 + **3**.\n- **E:** **Dividiu** 7 por 5.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0042",
+  "topico": "PEMAT-18",
+  "enunciado": "A soma de um número com a sua metade é 27. Esse número é",
+  "alternativas": {
+   "A": "9",
+   "B": "13,5",
+   "C": "54",
+   "D": "36",
+   "E": "18"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{3x}{2} = 27\\).\n\n- **A:** É a **metade** do número.\n- **B:** **Dividiu** 27 por 2.\n- **C:** **Multiplicou** 27 por 2.\n- **D:** **Dobrou** a resposta.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0043",
+  "topico": "PEMAT-18",
+  "enunciado": "O conjunto solução de \\(2x + 7 \\ge 1\\), nos números reais, é",
+  "alternativas": {
+   "A": "\\(x \\le -3\\)",
+   "B": "\\(x \\ge 4\\)",
+   "C": "\\(x \\ge -3\\)",
+   "D": "\\(x \\ge -4\\)",
+   "E": "\\(x \\ge 3\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(2x \\ge -6\\).\n\n- **A:** Dividir por número **positivo** não inverte o sinal.\n- **B:** Passou o 7 **sem** trocar o sinal.\n- **D:** **Somou** 1 em vez de subtrair 7.\n- **E:** Errou o **sinal**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0044",
+  "topico": "PEMAT-18",
+  "enunciado": "As soluções da equação \\(x^2 - 49 = 0\\) são",
+  "alternativas": {
+   "A": "−7 e 7.",
+   "B": "−24,5 e 24,5.",
+   "C": "inexistentes.",
+   "D": "apenas 7.",
+   "E": "0 e 49."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(x^2 = 49\\).\n\n- **B:** **Dividiu** por 2.\n- **C:** Seria assim com \\(x^2 + 49 = 0\\).\n- **D:** Esqueceu a raiz **negativa**.\n- **E:** São soluções de \\(x^2 = 49x\\).",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0045",
+  "topico": "PEMAT-18",
+  "enunciado": "Um grupo comprou 12 lanches, entre sanduíches de R$ 15 e pastéis de R$ 9, e gastou R$ 144. O número de sanduíches foi",
+  "alternativas": {
+   "A": "9",
+   "B": "6",
+   "C": "4",
+   "D": "3",
+   "E": "8"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(15s + 9(12 - s) = 144\\).\n\n- **A:** Daria gasto de **R$ 162**.\n- **C:** Daria gasto de **R$ 132**.\n- **D:** Daria gasto de **R$ 126**.\n- **E:** Daria gasto de **R$ 156**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0046",
+  "topico": "PEMAT-18",
+  "enunciado": "As dimensões de um painel retangular diferem em 3 m, e a área é 40 m². O perímetro do painel é",
+  "alternativas": {
+   "A": "13 m.",
+   "B": "28 m.",
+   "C": "26 m.",
+   "D": "22 m.",
+   "E": "40 m."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(x(x + 3) = 40\\): 5 m e 8 m.\n\n- **A:** Somou só **dois** lados.\n- **B:** Usou lados 4 e **10**, que diferem em 6 m.\n- **D:** Usou lados **4 e 7**, de área 28 m².\n- **E:** Repetiu a **área**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0047",
+  "topico": "PEMAT-18",
+  "enunciado": "A equação \\(x^2 + 6x + k = 0\\) tem duas raízes reais **iguais** quando \\(k\\) vale",
+  "alternativas": {
+   "A": "12",
+   "B": "−9",
+   "C": "6",
+   "D": "36",
+   "E": "9"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\Delta = 36 - 4k = 0\\).\n\n- **A:** **Dobrou** o 6.\n- **B:** Errou o **sinal**.\n- **C:** Repetiu o **coeficiente**.\n- **D:** Esqueceu o fator **4**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0048",
+  "topico": "PEMAT-18",
+  "enunciado": "Hoje, a soma das idades de duas irmãs é 32 anos. Daqui a 4 anos, a mais velha terá o **triplo** da idade da mais nova. Hoje, a mais nova tem",
+  "alternativas": {
+   "A": "6 anos.",
+   "B": "5 anos.",
+   "C": "10 anos.",
+   "D": "8 anos.",
+   "E": "26 anos."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Daqui a 4 anos, a soma será 40: 10 e 30.\n\n- **B:** Somou só **4** anos no total: 36 ÷ 4 = 9, menos 4.\n- **C:** É a idade **daqui a 4 anos**.\n- **D:** Usou o triplo já **hoje**.\n- **E:** É a idade da **mais velha**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0049",
+  "topico": "PEMAT-18",
+  "enunciado": "O sistema \\(\\begin{cases} 3x + 2y = 16 \\\\ x - y = 2 \\end{cases}\\) tem como solução",
+  "alternativas": {
+   "A": "(4, −2)",
+   "B": "(5, 3)",
+   "C": "(2, 5)",
+   "D": "(2, 4)",
+   "E": "(4, 2)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 12 + 4 = 16 e 4 − 2 = 2.\n\n- **A:** Errou o **sinal** de \\(y\\).\n- **B:** Só satisfaz a **segunda** equação.\n- **C:** Só satisfaz a **primeira** equação.\n- **D:** **Trocou** \\(x\\) por \\(y\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0050",
+  "topico": "PEMAT-18",
+  "enunciado": "A inequação \\(x^2 - 3x - 10 < 0\\), nos números reais, tem como solução",
+  "alternativas": {
+   "A": "\\(-5 < x < 2\\)",
+   "B": "\\(-2 < x < 5\\)",
+   "C": "\\(-2 \\le x \\le 5\\)",
+   "D": "\\(x < 5\\)",
+   "E": "\\(x < -2\\) ou \\(x > 5\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Entre as raízes, a parábola fica abaixo do eixo.\n\n- **A:** Trocou os **sinais** das raízes.\n- **C:** Nas raízes, a expressão vale **zero**.\n- **D:** Esqueceu o limite de **baixo**.\n- **E:** Aí a expressão é **positiva**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0051",
+  "topico": "PEMAT-18",
+  "enunciado": "Se \\(\\dfrac{2}{x} + \\dfrac{3}{x} = 10\\), o valor de \\(x\\) é",
+  "alternativas": {
+   "A": "0,5",
+   "B": "0,6",
+   "C": "5",
+   "D": "2",
+   "E": "50"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac5x = 10\\).\n\n- **B:** Usou **6** (2 × 3) no numerador.\n- **C:** Parou na **soma** dos numeradores.\n- **D:** **Inverteu** a divisão.\n- **E:** **Multiplicou** 5 por 10.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0052",
+  "topico": "PEMAT-18",
+  "enunciado": "Uma pessoa gastou metade do que tinha no mercado e, depois, \\(\\tfrac14\\) do que restou na farmácia. Sobraram R$ 90. Ela tinha, no início,",
+  "alternativas": {
+   "A": "R$ 720.",
+   "B": "R$ 180.",
+   "C": "R$ 240.",
+   "D": "R$ 120.",
+   "E": "R$ 360."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tfrac12 \\cdot \\tfrac34 x = 90\\).\n\n- **A:** Tomou R$ 90 como o gasto na **farmácia**.\n- **B:** Esqueceu a **farmácia**.\n- **D:** É o que restou depois do **mercado**.\n- **E:** Tomou \\(\\tfrac14\\) do **total** como o que sobrou.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0053",
+  "topico": "PEMAT-18",
+  "enunciado": "O número de soluções **inteiras** da inequação \\(\\lvert x + 1 \\rvert \\le 4\\) é",
+  "alternativas": {
+   "A": "4",
+   "B": "7",
+   "C": "5",
+   "D": "9",
+   "E": "8"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** De −5 a 3.\n\n- **A:** Contou de **0** a 3.\n- **B:** Excluiu os **dois** extremos.\n- **C:** Contou de −1 a 3, só **um** lado do módulo.\n- **E:** Esqueceu **um** dos extremos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0054",
+  "topico": "PEMAT-18",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A equação \\(x^2 + 4 = 0\\) não tem solução real.\n\n( ) A equação \\(3x + 1 = 3x + 5\\) tem infinitas soluções.\n\n( ) Multiplicar os dois lados de uma desigualdade por −1 inverte o seu sentido.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "F – F – V.",
+   "D": "V – F – V.",
+   "E": "F – V – F."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Um quadrado não vale −4. Na segunda, chega-se a 1 = 5: **nenhuma** solução. Ex.: 2 < 3, mas −2 > −3.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0055",
+  "topico": "PEMAT-18",
+  "enunciado": "As raízes de \\(x^2 - 7x + c = 0\\) são tais que uma supera a outra em 3. O valor de \\(c\\) é",
+  "alternativas": {
+   "A": "21",
+   "B": "10",
+   "C": "12",
+   "D": "40",
+   "E": "6"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Soma 7 e diferença 3: 5 e 2.\n\n- **A:** **Multiplicou** 7 por 3.\n- **C:** Raízes 3 e 4, que diferem em **1**.\n- **D:** Usou \\(\\Delta = 9\\) com o **sinal** errado: 49 − 9.\n- **E:** Raízes 1 e 6, que diferem em **5**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0056",
+  "topico": "PEMAT-18",
+  "enunciado": "Uma torneira enche um tanque em \\(x\\) horas, e outra, em \\(x + 5\\) horas. Juntas, levam 6 horas. O valor de \\(x\\) é",
+  "alternativas": {
+   "A": "10",
+   "B": "3",
+   "C": "12",
+   "D": "6",
+   "E": "15"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\tfrac1x + \\tfrac{1}{x + 5} = \\tfrac16\\): \\(x^2 - 7x - 30 = 0\\).\n\n- **B:** Trocou o **sinal** da raiz −3.\n- **C:** Supôs torneiras **iguais**.\n- **D:** É o tempo das **duas** juntas.\n- **E:** É o tempo da **segunda**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0057",
+  "topico": "PEMAT-18",
+  "enunciado": "Um teatro tem 300 lugares, em filas com o mesmo número de cadeiras. Se houvesse 5 filas a menos e 3 cadeiras a mais em cada fila, o total de lugares seria o mesmo. O número de filas é",
+  "alternativas": {
+   "A": "30",
+   "B": "12",
+   "C": "25",
+   "D": "20",
+   "E": "15"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(n \\cdot c = 300\\) e \\((n - 5)(c + 3) = 300\\): 25 filas de 12; 20 de 15.\n\n- **A:** Com 30 filas de 10, seriam 25 × 13 = **325**.\n- **B:** É o número de **cadeiras** por fila.\n- **D:** É o número de filas **depois** da mudança.\n- **E:** É o número de cadeiras por fila **depois**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0058",
+  "topico": "PEMAT-18",
+  "enunciado": "O sistema \\(\\begin{cases} 2x + my = 6 \\\\ x + 3y = 5 \\end{cases}\\) **não** tem solução quando \\(m\\) vale",
+  "alternativas": {
+   "A": "1,5",
+   "B": "3",
+   "C": "−6",
+   "D": "2",
+   "E": "6"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Coeficientes proporcionais (razão 2) e termos independentes, não: \\(6 \\ne 10\\).\n\n- **A:** **Dividiu** 3 por 2.\n- **B:** Com \\(m = 3\\), há **uma** solução.\n- **C:** O determinante seria **12**, e não zero.\n- **D:** Repetiu o **coeficiente** de \\(x\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0059",
+  "topico": "PEMAT-18",
+  "enunciado": "A equação \\(\\sqrt{3x + 1} = x - 3\\), nos números reais, tem como solução",
+  "alternativas": {
+   "A": "1 e 8.",
+   "B": "apenas 5.",
+   "C": "nenhum número.",
+   "D": "apenas 8.",
+   "E": "apenas 1."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(x^2 - 9x + 8 = 0\\); 1 não serve, pois \\(\\sqrt4 \\ne -2\\).\n\n- **A:** Faltou **testar**: 1 é raiz estranha.\n- **B:** \\(\\sqrt{16} = 4\\), e 5 − 3 = **2**.\n- **C:** O **8** satisfaz: 5 = 5.\n- **E:** Com \\(x = 1\\), o lado direito é **negativo**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-18-0060",
+  "topico": "PEMAT-18",
+  "enunciado": "Sobre a inequação \\(\\dfrac{x - 1}{x + 3} \\ge 0\\), com \\(x\\) real, analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. \\(x = 1\\) é solução.\n\nII. \\(x = -3\\) é solução.\n\nIII. Todo \\(x\\) menor que −3 é solução.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Em 1, a fração vale zero. Em −3, o denominador se anula e a fração **não existe**. Para \\(x < -3\\), os dois termos são negativos, e o quociente é positivo.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEMAT-04-0041",
+  "topico": "PEMAT-04",
+  "enunciado": "Dos 80 hidrantes de um bairro, 12 estão com defeito. Isso corresponde a",
+  "alternativas": {
+   "A": "9,6%.",
+   "B": "6,67%.",
+   "C": "85%.",
+   "D": "12%.",
+   "E": "15%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 12 ÷ 80.\n\n- **A:** Calculou 12% **de** 80.\n- **B:** **Inverteu** a divisão e errou a vírgula.\n- **C:** É a parte **sem** defeito.\n- **D:** Leu a **quantidade** como porcentagem.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0042",
+  "topico": "PEMAT-04",
+  "enunciado": "Um celular de R$ 1.400 está com 20% de desconto. O desconto, em reais, é de",
+  "alternativas": {
+   "A": "R$ 20.",
+   "B": "R$ 140.",
+   "C": "R$ 70.",
+   "D": "R$ 280.",
+   "E": "R$ 1.120."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 0,2 × 1.400.\n\n- **A:** Leu 20% como **20 reais**.\n- **B:** É só **10%**.\n- **C:** Dividiu por **20**.\n- **E:** É o preço **final**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0043",
+  "topico": "PEMAT-04",
+  "enunciado": "Escrito em forma de porcentagem, o número 0,045 é",
+  "alternativas": {
+   "A": "45%.",
+   "B": "0,045%.",
+   "C": "4,5%.",
+   "D": "450%.",
+   "E": "0,45%."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 0,045 × 100.\n\n- **A:** Seria **0,45**.\n- **B:** Faltou **multiplicar** por 100.\n- **D:** Seria **4,5**.\n- **E:** Seria **0,0045**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0044",
+  "topico": "PEMAT-04",
+  "enunciado": "Calculando 150% de 60, obtém-se",
+  "alternativas": {
+   "A": "210",
+   "B": "150",
+   "C": "30",
+   "D": "40",
+   "E": "90"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 1,5 × 60.\n\n- **A:** **Somou** 150 e 60.\n- **B:** É 250% de 60.\n- **C:** É só **50%** de 60.\n- **D:** **Dividiu** por 1,5.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0045",
+  "topico": "PEMAT-04",
+  "enunciado": "Um salário de R$ 2.500 teve reajuste de 6%, e o desconto da previdência é de 10% sobre o novo valor. O salário **líquido** é",
+  "alternativas": {
+   "A": "R$ 2.385.",
+   "B": "R$ 2.915.",
+   "C": "R$ 2.400.",
+   "D": "R$ 2.650.",
+   "E": "R$ 2.250."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 2.500 × 1,06 × 0,9.\n\n- **B:** **Somou** os 10%, em vez de descontar.\n- **C:** Fez 6% − 10% = −4% sobre o valor **inicial**.\n- **D:** Esqueceu o **desconto**.\n- **E:** Esqueceu o **reajuste**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0046",
+  "topico": "PEMAT-04",
+  "enunciado": "Um medicamento custava R$ 48 e passou a custar R$ 60. O aumento percentual foi de",
+  "alternativas": {
+   "A": "80%.",
+   "B": "20%.",
+   "C": "125%.",
+   "D": "25%.",
+   "E": "12%."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 12 ÷ 48.\n\n- **A:** É o preço antigo em relação ao **novo**.\n- **B:** Dividiu pelo preço **novo**.\n- **C:** É o preço novo em relação ao antigo, e **não** o aumento.\n- **E:** É o aumento em **reais**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0047",
+  "topico": "PEMAT-04",
+  "enunciado": "Em uma cidade, 64% dos eleitores votaram. Entre os que votaram, 25% escolheram o candidato X. Os votos de X representam, do **total** de eleitores,",
+  "alternativas": {
+   "A": "48%.",
+   "B": "89%.",
+   "C": "16%.",
+   "D": "39%.",
+   "E": "25%."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 0,64 × 0,25.\n\n- **A:** São os que votaram em **outros**.\n- **B:** **Somou** as taxas.\n- **D:** **Subtraiu** as taxas.\n- **E:** É a parte entre os que **votaram**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0048",
+  "topico": "PEMAT-04",
+  "enunciado": "Após um reajuste de 5%, a mensalidade de um curso passou a R$ 336. O valor **anterior** era",
+  "alternativas": {
+   "A": "R$ 331,00.",
+   "B": "R$ 320,00.",
+   "C": "R$ 352,80.",
+   "D": "R$ 341,00.",
+   "E": "R$ 319,20."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 336 ÷ 1,05.\n\n- **A:** Descontou **5 reais**.\n- **C:** **Aumentou** 5% de novo.\n- **D:** **Somou** 5 reais.\n- **E:** Tirou 5% do valor **novo**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0049",
+  "topico": "PEMAT-04",
+  "enunciado": "Um tanque com capacidade de 500 litros está com 60% do volume. Para chegar a 85% da capacidade, é preciso acrescentar",
+  "alternativas": {
+   "A": "125 litros.",
+   "B": "75 litros.",
+   "C": "25 litros.",
+   "D": "200 litros.",
+   "E": "425 litros."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 25% de 500.\n\n- **B:** Calculou 25% do que **já havia**.\n- **C:** Leu 25% como **litros**.\n- **D:** Encheria o tanque **todo**.\n- **E:** É o volume **final**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0050",
+  "topico": "PEMAT-04",
+  "enunciado": "O preço de uma passagem aumentou 10% em janeiro e 10% em julho. No ano, o aumento acumulado foi de",
+  "alternativas": {
+   "A": "10%.",
+   "B": "20%.",
+   "C": "1%.",
+   "D": "100%.",
+   "E": "21%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 1,1 × 1,1 = 1,21.\n\n- **A:** Contou só **um** aumento.\n- **B:** **Somou** as taxas.\n- **C:** Contou só o aumento **sobre** o aumento.\n- **D:** **Multiplicou** 10 por 10.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0051",
+  "topico": "PEMAT-04",
+  "enunciado": "Em uma turma de 50 alunos, 30% faltaram. Entre os presentes, 20% chegaram atrasados. O número de presentes que chegaram **no horário** é",
+  "alternativas": {
+   "A": "7",
+   "B": "35",
+   "C": "28",
+   "D": "40",
+   "E": "25"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 35 presentes, 7 atrasados.\n\n- **A:** É o número de **atrasados**.\n- **B:** É o total de **presentes**.\n- **D:** Aplicou os 20% aos **50** alunos e esqueceu as faltas.\n- **E:** Tirou 50% do **total**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0052",
+  "topico": "PEMAT-04",
+  "enunciado": "Um vendedor recebe R$ 1.600 fixos mais comissão de 3% sobre o que vende. Para receber R$ 2.500 no mês, ele precisa vender",
+  "alternativas": {
+   "A": "R$ 83.333.",
+   "B": "R$ 27.000.",
+   "C": "R$ 3.000.",
+   "D": "R$ 30.000.",
+   "E": "R$ 53.333."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 900 ÷ 0,03.\n\n- **A:** Aplicou 3% ao salário **todo**.\n- **B:** Multiplicou 900 por **30**.\n- **C:** Errou uma casa **decimal**.\n- **E:** Aplicou 3% à parte **fixa**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0053",
+  "topico": "PEMAT-04",
+  "enunciado": "O lucro de uma loja caiu 30% em um ano e subiu 30% no ano seguinte. Em relação ao início, o lucro",
+  "alternativas": {
+   "A": "subiu 9%.",
+   "B": "caiu 9%.",
+   "C": "caiu 30%.",
+   "D": "caiu 21%.",
+   "E": "ficou igual."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 0,7 × 1,3 = 0,91.\n\n- **A:** O fator 0,91 é **menor** que 1.\n- **C:** Ignorou a **alta** do segundo ano.\n- **D:** Fez 0,7 × 0,3 e leu como **queda**.\n- **E:** Os 30% incidem sobre valores **diferentes**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0054",
+  "topico": "PEMAT-04",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Aumentar um valor em 100% é o mesmo que dobrá-lo.\n\n( ) 20% de 50 é igual a 50% de 20.\n\n( ) Reduzir um valor em 50% duas vezes seguidas leva a zero.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "V – F – V.",
+   "D": "F – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** +100% é multiplicar por 2. 20% de 50 = 50% de 20 = 10. Duas reduções de 50% deixam **25%** do valor.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0055",
+  "topico": "PEMAT-04",
+  "enunciado": "Um lote de 200 kg de uvas tem 80% de água. Depois de secar, a água passa a ser 20% da massa. A massa das uvas secas é de",
+  "alternativas": {
+   "A": "80 kg.",
+   "B": "120 kg.",
+   "C": "50 kg.",
+   "D": "160 kg.",
+   "E": "40 kg."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** A parte sólida, 40 kg, passa a ser 80% da massa: 40 ÷ 0,8.\n\n- **A:** **Subtraiu** 60% da massa.\n- **B:** Tirou 40 kg de água, sem olhar a **nova** porcentagem.\n- **D:** É a massa de **água** das uvas frescas.\n- **E:** É só a parte **sólida**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0056",
+  "topico": "PEMAT-04",
+  "enunciado": "Um comerciante marca seus produtos com 60% acima do custo e, na promoção, dá desconto de 25% sobre o preço marcado. O lucro na promoção, sobre o custo, é de",
+  "alternativas": {
+   "A": "45%.",
+   "B": "15%.",
+   "C": "35%.",
+   "D": "20%.",
+   "E": "25%."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 1,6 × 0,75 = 1,2.\n\n- **A:** Descontou só **um quarto** do lucro.\n- **B:** Aplicou 25% **a** 60%.\n- **C:** **Subtraiu** as taxas.\n- **E:** Repetiu a taxa do **desconto**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0057",
+  "topico": "PEMAT-04",
+  "enunciado": "Para que, depois de um desconto de 20%, um produto ainda seja vendido com lucro de 20% sobre o custo, o preço de tabela deve ser igual ao custo aumentado em",
+  "alternativas": {
+   "A": "40%.",
+   "B": "20%.",
+   "C": "60%.",
+   "D": "44%.",
+   "E": "50%."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(0{,}8 \\cdot P = 1{,}2 \\cdot C\\), logo \\(P = 1{,}5C\\).\n\n- **A:** **Somou** as taxas: 1,4 × 0,8 = 1,12.\n- **B:** O desconto **anularia** o lucro.\n- **C:** Daria lucro de **28%**.\n- **D:** Aplicou dois **aumentos** de 20%.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0058",
+  "topico": "PEMAT-04",
+  "enunciado": "Em um concurso, 45% dos candidatos são mulheres. Foram aprovados 10% dos homens e 20% das mulheres. Entre os **aprovados**, a porcentagem de mulheres é de, aproximadamente,",
+  "alternativas": {
+   "A": "45%.",
+   "B": "62%.",
+   "C": "9%.",
+   "D": "38%.",
+   "E": "67%."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Mulheres: 9%; homens: 5,5%. 9 ÷ 14,5 ≈ 0,62.\n\n- **A:** É a parte entre os **candidatos**.\n- **C:** É a parte do **total** de candidatos.\n- **D:** É a porcentagem de **homens** entre os aprovados.\n- **E:** Comparou só as taxas **20 e 10**, sem o tamanho dos grupos.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0059",
+  "topico": "PEMAT-04",
+  "enunciado": "O raio de um tanque cilíndrico aumentou 10%, e a altura diminuiu 20%. A capacidade do tanque",
+  "alternativas": {
+   "A": "diminuiu 3,2%.",
+   "B": "diminuiu 12%.",
+   "C": "aumentou 1%.",
+   "D": "diminuiu 10%.",
+   "E": "não mudou."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 1,1² × 0,8 = 0,968.\n\n- **B:** Usou o raio **sem** elevar ao quadrado.\n- **C:** Fez 21% − 20%, **somando** taxas.\n- **D:** **Somou** as taxas.\n- **E:** O fator é 0,968, e **não** 1.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-04-0060",
+  "topico": "PEMAT-04",
+  "enunciado": "Um produto de R$ 200 sofreu dois aumentos seguidos, de 20% e de 25%. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O preço final é R$ 300.\n\nII. O aumento total foi de 45%.\n\nIII. Se a ordem dos aumentos fosse trocada, o preço final seria maior.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas III.",
+   "D": "Apenas I e II.",
+   "E": "Apenas I e III."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 200 × 1,2 × 1,25 = 300, aumento de **50%**, e não de 45%. A ordem dos fatores **não** muda o produto.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

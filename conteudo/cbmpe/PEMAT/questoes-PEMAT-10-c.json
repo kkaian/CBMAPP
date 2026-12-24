@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEMAT-10-0041",
+  "topico": "PEMAT-10",
+  "enunciado": "Quantos centímetros há em 2,7 metros?",
+  "alternativas": {
+   "A": "207",
+   "B": "270",
+   "C": "27",
+   "D": "0,027",
+   "E": "2.700"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 2,7 × 100.\n\n- **A:** Leu 2,7 como 2 m e **7** cm.\n- **C:** Multiplicou por **10**.\n- **D:** **Dividiu** por 100.\n- **E:** Multiplicou por **1.000**: são milímetros.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0042",
+  "topico": "PEMAT-10",
+  "enunciado": "Um filme de 135 minutos dura",
+  "alternativas": {
+   "A": "1h15min.",
+   "B": "1h35min.",
+   "C": "2h25min.",
+   "D": "2h15min.",
+   "E": "2h35min."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 120 + 15.\n\n- **A:** Seriam **75** minutos.\n- **B:** Leu 1 h como **100** minutos.\n- **C:** Seriam **145** minutos.\n- **E:** Seriam **155** minutos.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0043",
+  "topico": "PEMAT-10",
+  "enunciado": "A área de 1 hectare equivale a",
+  "alternativas": {
+   "A": "1.000.000 m².",
+   "B": "100 m².",
+   "C": "100.000 m².",
+   "D": "1.000 m².",
+   "E": "10.000 m²."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Quadrado de 100 m de lado.\n\n- **A:** É 1 **km²**.\n- **B:** É 1 **are**.\n- **C:** São **10** hectares.\n- **D:** É um **décimo** do hectare.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0044",
+  "topico": "PEMAT-10",
+  "enunciado": "Um saco de ração tem 12,5 kg. Em gramas, isso corresponde a",
+  "alternativas": {
+   "A": "12.500 g.",
+   "B": "0,0125 g.",
+   "C": "125 g.",
+   "D": "1.250 g.",
+   "E": "125.000 g."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 12,5 × 1.000.\n\n- **B:** **Dividiu** por 1.000.\n- **C:** Multiplicou por **10**.\n- **D:** Multiplicou por **100**.\n- **E:** Multiplicou por **10.000**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0045",
+  "topico": "PEMAT-10",
+  "enunciado": "Um automóvel a 108 km/h tem velocidade, em metros por segundo, de",
+  "alternativas": {
+   "A": "108",
+   "B": "10,8",
+   "C": "1,8",
+   "D": "388,8",
+   "E": "30"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 108 ÷ 3,6.\n\n- **A:** **Não** converteu.\n- **B:** Dividiu por **10**.\n- **C:** Dividiu por **60**.\n- **D:** **Multiplicou** por 3,6.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0046",
+  "topico": "PEMAT-10",
+  "enunciado": "A distância real entre duas cidades é de 84 km. Em um mapa de escala 1:1.200.000, ela mede",
+  "alternativas": {
+   "A": "12 cm.",
+   "B": "7 cm.",
+   "C": "14,3 cm.",
+   "D": "70 cm.",
+   "E": "0,7 cm."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 8.400.000 cm ÷ 1.200.000.\n\n- **A:** Repetiu o número da **escala**.\n- **C:** **Inverteu** a divisão e ajustou a vírgula.\n- **D:** Errou uma casa **decimal**.\n- **E:** Errou uma casa **decimal**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0047",
+  "topico": "PEMAT-10",
+  "enunciado": "Um caminhão descarregou 7,2 m³ de areia em sacos de 60 litros. O número de sacos cheios é",
+  "alternativas": {
+   "A": "12",
+   "B": "432",
+   "C": "72",
+   "D": "120",
+   "E": "1.200"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 7.200 ÷ 60.\n\n- **A:** Usou 1 m³ como **100** litros.\n- **B:** **Multiplicou** 7,2 por 60.\n- **C:** Usou sacos de **100** litros.\n- **E:** Usou 1 m³ como **10.000** litros.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0048",
+  "topico": "PEMAT-10",
+  "enunciado": "Um plantão começou às 22h45min e durou 9h30min. Ele terminou às",
+  "alternativas": {
+   "A": "8h15min do dia seguinte.",
+   "B": "8h75min do dia seguinte.",
+   "C": "9h15min do dia seguinte.",
+   "D": "7h15min do dia seguinte.",
+   "E": "13h15min do mesmo dia."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 22h45 + 9h30 = 32h15; 32h15 − 24h.\n\n- **B:** 75 minutos são **1h15min**.\n- **C:** Contou uma hora **a mais**.\n- **D:** Esqueceu de levar **60** minutos para a hora.\n- **E:** **Subtraiu** a duração.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0049",
+  "topico": "PEMAT-10",
+  "enunciado": "Uma folha tem 0,1 mm de espessura. Uma pilha com 3 resmas de 500 folhas tem altura de",
+  "alternativas": {
+   "A": "150 cm.",
+   "B": "5 cm.",
+   "C": "1,5 cm.",
+   "D": "1,5 m.",
+   "E": "15 cm."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 1.500 × 0,1 = 150 mm.\n\n- **A:** Leu **milímetros** como centímetros.\n- **B:** Contou só **uma** resma.\n- **C:** Errou uma casa **decimal**.\n- **D:** Errou uma casa **decimal**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0050",
+  "topico": "PEMAT-10",
+  "enunciado": "Um hidrante fornece 1.200 litros por minuto. Em metros cúbicos por **hora**, a vazão é de",
+  "alternativas": {
+   "A": "1,2",
+   "B": "7,2",
+   "C": "20",
+   "D": "72",
+   "E": "720"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 1,2 m³ × 60.\n\n- **A:** É a vazão por **minuto**.\n- **B:** Errou uma casa **decimal**.\n- **C:** É a vazão em litros por **segundo**.\n- **E:** Errou uma casa **decimal**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0051",
+  "topico": "PEMAT-10",
+  "enunciado": "Uma planta na escala 1:75 mostra uma parede de 8 cm. O comprimento real é",
+  "alternativas": {
+   "A": "60 cm.",
+   "B": "6 m.",
+   "C": "60 m.",
+   "D": "7,5 m.",
+   "E": "9,4 m."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 600 cm.\n\n- **A:** Errou uma casa **decimal**.\n- **C:** Errou uma casa **decimal**.\n- **D:** Repetiu o número da **escala**.\n- **E:** **Dividiu** 75 por 8.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0052",
+  "topico": "PEMAT-10",
+  "enunciado": "Uma torneira pingando perde 45 litros por dia. Em 30 dias, a perda, em metros cúbicos, é de",
+  "alternativas": {
+   "A": "1,35",
+   "B": "0,135",
+   "C": "13,5",
+   "D": "1.350",
+   "E": "0,045"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 1.350 ÷ 1.000.\n\n- **B:** Dividiu por **10.000**.\n- **C:** Dividiu por **100**.\n- **D:** São os **litros**.\n- **E:** É a perda de **um** dia.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0053",
+  "topico": "PEMAT-10",
+  "enunciado": "Um corredor faz 1 km em 4min30s. Mantido o ritmo, ele completa 6 km em",
+  "alternativas": {
+   "A": "25min80s.",
+   "B": "26 minutos.",
+   "C": "27 minutos.",
+   "D": "30 minutos.",
+   "E": "24min30s."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 4,5 × 6.\n\n- **A:** Leu 4min30s como **4,30** e multiplicou.\n- **B:** Contou 30 s como **um terço** de minuto.\n- **D:** Arredondou para **5** min por km.\n- **E:** Multiplicou só os **minutos**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0054",
+  "topico": "PEMAT-10",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) 1 m² equivale a 100 cm².\n\n( ) 0,25 h equivale a 15 min.\n\n( ) A escala 1:100 mostra mais detalhes que a escala 1:1.000.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – F – V.",
+   "C": "F – V – V.",
+   "D": "F – V – F.",
+   "E": "F – F – V."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 1 m² = **10.000** cm². 0,25 × 60 = 15. Quanto menor o denominador, maior o desenho e mais detalhes.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0055",
+  "topico": "PEMAT-10",
+  "enunciado": "Um mapa foi ampliado de modo que todas as medidas dobraram. A escala original era 1:50.000. A nova escala é",
+  "alternativas": {
+   "A": "1:50.000",
+   "B": "1:200.000",
+   "C": "1:25.000",
+   "D": "1:100.000",
+   "E": "1:12.500"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 2 cm passam a representar os 50.000 cm.\n\n- **A:** A ampliação **muda** a escala do papel.\n- **B:** Usou o fator 4, das **áreas**, e no sentido contrário.\n- **D:** Seria uma **redução** à metade.\n- **E:** Usou a razão das **áreas**, que é 4.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0056",
+  "topico": "PEMAT-10",
+  "enunciado": "Uma sala de 6 m × 4 m terá o piso coberto com placas de 40 cm × 40 cm. Comprando 10% a mais por segurança, o número de placas é",
+  "alternativas": {
+   "A": "150",
+   "B": "135",
+   "C": "66",
+   "D": "165",
+   "E": "160"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 24 ÷ 0,16 = 150; 150 × 1,1.\n\n- **A:** Esqueceu os **10%** a mais.\n- **B:** **Tirou** 10%.\n- **C:** Usou placas de **0,40 m²**.\n- **E:** Somou **10 placas**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0057",
+  "topico": "PEMAT-10",
+  "enunciado": "Um trem de 180 m, a 72 km/h, atravessa um túnel de 420 m. O tempo entre a entrada da frente e a saída da traseira é de",
+  "alternativas": {
+   "A": "8,3 s.",
+   "B": "30 s.",
+   "C": "21 s.",
+   "D": "9 s.",
+   "E": "12 s."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** (420 + 180) ÷ 20.\n\n- **A:** Usou 72 como **metros por segundo**.\n- **C:** Esqueceu o comprimento do **trem**.\n- **D:** É o tempo para percorrer só o **próprio** comprimento.\n- **E:** **Subtraiu** os comprimentos.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0058",
+  "topico": "PEMAT-10",
+  "enunciado": "Em uma planta de escala 1:200, um terreno retangular mede 12 cm × 15 cm. Ao preço de R$ 150 o metro quadrado, o terreno custa",
+  "alternativas": {
+   "A": "R$ 108.000.",
+   "B": "R$ 54.000.",
+   "C": "R$ 1.080.000.",
+   "D": "R$ 27.000.",
+   "E": "R$ 16.200."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 24 m × 30 m = 720 m².\n\n- **B:** Aplicou a escala só **uma** vez: 360 m².\n- **C:** Errou uma casa **decimal**.\n- **D:** Usou os **180** cm² do desenho como metros.\n- **E:** Usou o **perímetro**, de 108 m.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0059",
+  "topico": "PEMAT-10",
+  "enunciado": "Dois relógios foram acertados às 8h. Um adianta 2 minutos por hora, e o outro atrasa 1 minuto por hora. Quando a diferença entre eles for de 30 minutos, a hora **certa** será",
+  "alternativas": {
+   "A": "17h50min.",
+   "B": "18h20min.",
+   "C": "23h.",
+   "D": "14h.",
+   "E": "18h."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Afastam-se 3 min por hora: 10 h depois das 8h.\n\n- **A:** É o que marca o relógio que **atrasa**.\n- **B:** É o que marca o relógio que **adianta**.\n- **C:** Usou só o que **adianta**: 15 h.\n- **D:** Usou diferença de **5** minutos por hora.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-10-0060",
+  "topico": "PEMAT-10",
+  "enunciado": "Uma chuva de 25 mm caiu sobre um terreno de 2 hectares. Lembre-se de que 1 mm de chuva corresponde a 1 litro por metro quadrado. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O terreno tem 20.000 m².\n\nII. O volume de chuva foi de 500 m³.\n\nIII. Esse volume encheria 100 caixas-d'água de 500 litros.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 25 × 20.000 = 500.000 litros, ou 500 m³. Isso encheria **1.000** caixas de 500 litros.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

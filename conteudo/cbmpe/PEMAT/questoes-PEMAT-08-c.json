@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEMAT-08-0041",
+  "topico": "PEMAT-08",
+  "enunciado": "O complemento de um ângulo de 38° é",
+  "alternativas": {
+   "A": "322°",
+   "B": "62°",
+   "C": "38°",
+   "D": "142°",
+   "E": "52°"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 90° − 38°.\n\n- **A:** É o que falta para **360°**.\n- **B:** Errou a **subtração**.\n- **C:** Só o ângulo de **45°** é igual ao próprio complemento.\n- **D:** É o **suplemento**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0042",
+  "topico": "PEMAT-08",
+  "enunciado": "Um retângulo tem 9 m de comprimento e 6 m de largura. Seu perímetro é",
+  "alternativas": {
+   "A": "24 m.",
+   "B": "54 m.",
+   "C": "30 m.",
+   "D": "15 m.",
+   "E": "36 m."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 2 × (9 + 6).\n\n- **A:** Somou dois lados de 9 e **um** de 6.\n- **B:** É o número da **área**.\n- **D:** Somou só **dois** lados.\n- **E:** É o perímetro do **quadrado** de lado 9.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0043",
+  "topico": "PEMAT-08",
+  "enunciado": "Dois ângulos internos de um quadrilátero são retos, e o terceiro mede 110°. O quarto mede",
+  "alternativas": {
+   "A": "110°",
+   "B": "70°",
+   "C": "160°",
+   "D": "90°",
+   "E": "80°"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 360° − 90° − 90° − 110°.\n\n- **A:** Só seria igual se somassem **220°**.\n- **C:** Contou só **um** ângulo reto.\n- **D:** Daria soma de **380°**.\n- **E:** A soma é **360°**, e não 370°.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0044",
+  "topico": "PEMAT-08",
+  "enunciado": "A área de um círculo de diâmetro 12 m é",
+  "alternativas": {
+   "A": "\\(36\\pi\\) m².",
+   "B": "\\(24\\pi\\) m².",
+   "C": "\\(144\\pi\\) m².",
+   "D": "\\(18\\pi\\) m².",
+   "E": "\\(12\\pi\\) m²."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Raio 6 m: \\(\\pi \\cdot 6^2\\).\n\n- **B:** Fez \\(2\\pi \\cdot 12\\), comprimento com o **diâmetro**.\n- **C:** Usou o **diâmetro** como raio.\n- **D:** É a área do **semicírculo**.\n- **E:** É o número do **comprimento**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0045",
+  "topico": "PEMAT-08",
+  "enunciado": "Uma sala retangular de 8 m × 5 m tem, no centro, um tapete quadrado de 3 m de lado. A parte do piso **sem** tapete mede",
+  "alternativas": {
+   "A": "14 m².",
+   "B": "28 m².",
+   "C": "31 m².",
+   "D": "49 m².",
+   "E": "34 m²."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 40 − 9.\n\n- **A:** Subtraiu dos **perímetros**: 26 − 12.\n- **B:** Descontou o **perímetro** do tapete.\n- **D:** **Somou** as áreas.\n- **E:** Descontou 6, o **dobro** do lado.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0046",
+  "topico": "PEMAT-08",
+  "enunciado": "Cada ângulo interno de um polígono regular de 12 lados mede",
+  "alternativas": {
+   "A": "1.800°",
+   "B": "150°",
+   "C": "144°",
+   "D": "180°",
+   "E": "30°"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Externo: 360° ÷ 12 = 30°.\n\n- **A:** É a **soma** dos internos.\n- **C:** É o do polígono de **10** lados.\n- **D:** Só seria raso, o que **não** forma polígono.\n- **E:** É o ângulo **externo**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0047",
+  "topico": "PEMAT-08",
+  "enunciado": "Uma pizza circular de 40 cm de diâmetro foi cortada em 8 fatias iguais. Usando \\(\\pi = 3{,}14\\), a área de cada fatia é",
+  "alternativas": {
+   "A": "157 cm².",
+   "B": "15,7 cm².",
+   "C": "628 cm².",
+   "D": "314 cm².",
+   "E": "1.256 cm²."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(3{,}14 \\cdot 20^2 \\div 8\\).\n\n- **B:** É o **arco** da borda de cada fatia.\n- **C:** Usou raio de **40** cm.\n- **D:** Dividiu por **4**.\n- **E:** É a pizza **inteira**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0048",
+  "topico": "PEMAT-08",
+  "enunciado": "Um losango tem área de 96 cm², e uma das diagonais mede 12 cm. A outra mede",
+  "alternativas": {
+   "A": "8 cm.",
+   "B": "84 cm.",
+   "C": "4 cm.",
+   "D": "32 cm.",
+   "E": "16 cm."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\tfrac{12 \\cdot d}{2} = 96\\).\n\n- **A:** Esqueceu de dividir o produto por **2**.\n- **B:** **Subtraiu** a diagonal da área.\n- **C:** Dividiu por **24**.\n- **D:** Multiplicou por 2 **duas** vezes.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0049",
+  "topico": "PEMAT-08",
+  "enunciado": "Um ângulo central de 80° e um ângulo inscrito enxergam o **mesmo** arco. O ângulo inscrito mede",
+  "alternativas": {
+   "A": "100°",
+   "B": "160°",
+   "C": "80°",
+   "D": "40°",
+   "E": "10°"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O inscrito é a metade do central.\n\n- **A:** É o **suplemento** de 80°.\n- **B:** É o **contrário**: o central é o dobro.\n- **C:** O inscrito **não** é igual ao central.\n- **E:** É o **complemento** de 80°.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0050",
+  "topico": "PEMAT-08",
+  "enunciado": "Aumentando em 20% todos os lados de um terreno retangular, a área aumenta",
+  "alternativas": {
+   "A": "40%.",
+   "B": "44%.",
+   "C": "20%.",
+   "D": "144%.",
+   "E": "4%."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 1,2² = 1,44.\n\n- **A:** **Somou** as taxas.\n- **C:** É o aumento do **perímetro**.\n- **D:** É a área nova em relação à antiga, e **não** o aumento.\n- **E:** Fez 0,2 × 0,2 e esqueceu o **resto**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0051",
+  "topico": "PEMAT-08",
+  "enunciado": "Um trapézio **isósceles** tem bases de 20 m e 8 m, e os lados inclinados medem 10 m. Sua altura é de",
+  "alternativas": {
+   "A": "10 m.",
+   "B": "6 m.",
+   "C": "8 m.",
+   "D": "14 m.",
+   "E": "12 m."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Cada sobra da base mede 6 m; \\(\\sqrt{10^2 - 6^2}\\).\n\n- **A:** É o lado **inclinado**.\n- **B:** É a **sobra** da base em cada lado.\n- **D:** É a base **média**.\n- **E:** É a **diferença** entre as bases.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0052",
+  "topico": "PEMAT-08",
+  "enunciado": "Uma pista de corrida é formada por dois trechos retos de 85 m e dois semicírculos de raio 35 m. Usando \\(\\pi = \\tfrac{22}{7}\\), uma volta tem",
+  "alternativas": {
+   "A": "390 m.",
+   "B": "220 m.",
+   "C": "610 m.",
+   "D": "280 m.",
+   "E": "305 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 170 + 2 · \\(\\tfrac{22}{7}\\) · 35.\n\n- **B:** Contou só as **curvas**.\n- **C:** Usou o **diâmetro** como raio.\n- **D:** Contou só **um** semicírculo.\n- **E:** Contou só **uma** reta.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0053",
+  "topico": "PEMAT-08",
+  "enunciado": "Sobre as diagonais dos quadriláteros, é correto afirmar que",
+  "alternativas": {
+   "A": "no retângulo, elas são sempre perpendiculares, por causa dos ângulos retos.",
+   "B": "no paralelogramo, elas têm sempre a mesma medida, como os lados opostos.",
+   "C": "no trapézio, elas se cortam sempre no ponto médio, por haver lados paralelos.",
+   "D": "no quadrado, elas dividem a figura em quatro triângulos equiláteros iguais.",
+   "E": "no losango, elas são perpendiculares, ainda que tenham medidas diferentes."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** É propriedade de todo losango.\n\n- **A:** Só no retângulo que é **quadrado**.\n- **B:** Isso é do **retângulo**.\n- **C:** Isso é dos **paralelogramos**.\n- **D:** São triângulos **retângulos** isósceles.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0054",
+  "topico": "PEMAT-08",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) A soma dos ângulos externos de um polígono convexo é sempre 360°.\n\n( ) Todo losango é um quadrado.\n\n( ) Dobrar o raio de um círculo dobra o comprimento da circunferência.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "F – F – V.",
+   "D": "V – F – V.",
+   "E": "F – V – F."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Os externos somam 360° com qualquer número de lados. O losango pode **não** ter ângulos retos. \\(C = 2\\pi r\\) é proporcional ao raio.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0055",
+  "topico": "PEMAT-08",
+  "enunciado": "Um triângulo **equilátero** está inscrito em uma circunferência de raio 6 cm. O lado do triângulo mede",
+  "alternativas": {
+   "A": "12 cm.",
+   "B": "\\(6\\sqrt3\\) cm.",
+   "C": "\\(6\\sqrt2\\) cm.",
+   "D": "6 cm.",
+   "E": "9 cm."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O raio é \\(\\tfrac23\\) da altura: altura 9 cm, e \\(\\tfrac{l\\sqrt3}{2} = 9\\).\n\n- **A:** É o **diâmetro**.\n- **C:** Esse é o lado do **quadrado** inscrito.\n- **D:** Esse é o lado do **hexágono** inscrito.\n- **E:** É a **altura** do triângulo.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0056",
+  "topico": "PEMAT-08",
+  "enunciado": "Um cavalo está amarrado, com corda de 6 m, na quina **externa** de um galpão retangular de 10 m × 8 m, em terreno plano. Usando \\(\\pi = 3\\), a área de pasto que ele alcança é de",
+  "alternativas": {
+   "A": "108 m².",
+   "B": "54 m².",
+   "C": "81 m².",
+   "D": "27 m².",
+   "E": "28 m²."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O galpão tira 90°, e restam 270°: \\(\\tfrac34 \\cdot 3 \\cdot 36\\).\n\n- **A:** Esqueceu que o galpão **impede** um quarto do círculo.\n- **B:** Usou só **metade** do círculo.\n- **D:** É a parte **tirada** pelo galpão.\n- **E:** Subtraiu da área do círculo a área do **galpão**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0057",
+  "topico": "PEMAT-08",
+  "enunciado": "Um quadrado foi dividido em dois retângulos **iguais**. O perímetro de cada retângulo é 30 cm. A área do quadrado é",
+  "alternativas": {
+   "A": "900 cm².",
+   "B": "56,25 cm².",
+   "C": "50 cm².",
+   "D": "225 cm².",
+   "E": "100 cm²."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Lados \\(l\\) e \\(\\tfrac{l}{2}\\): \\(3l = 30\\).\n\n- **A:** Usou 30 cm como **lado**.\n- **B:** Usou 30 cm como perímetro do **quadrado**.\n- **C:** É a área de cada **retângulo**.\n- **D:** Usou 60 cm como perímetro do **quadrado**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0058",
+  "topico": "PEMAT-08",
+  "enunciado": "Duas circunferências de raios 9 cm e 4 cm são tangentes **exteriormente** e apoiam-se em uma mesma reta. A distância entre os dois pontos em que elas tocam a reta é",
+  "alternativas": {
+   "A": "12 cm.",
+   "B": "13 cm.",
+   "C": "5 cm.",
+   "D": "6,5 cm.",
+   "E": "18 cm."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Hipotenusa 9 + 4 = 13, cateto 9 − 4 = 5.\n\n- **B:** É a distância entre os **centros**.\n- **C:** É a **diferença** dos raios.\n- **D:** É a **metade** da distância entre os centros.\n- **E:** É o **diâmetro** da maior.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0059",
+  "topico": "PEMAT-08",
+  "enunciado": "Um terreno retangular tem 300 m² de área, e o comprimento supera a largura em 5 m. O comprimento da **diagonal** do terreno é",
+  "alternativas": {
+   "A": "35 m.",
+   "B": "20 m.",
+   "C": "17,5 m.",
+   "D": "25 m.",
+   "E": "70 m."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(x(x + 5) = 300\\): 15 m e 20 m.\n\n- **A:** É a **soma** dos lados.\n- **B:** É o **comprimento**.\n- **C:** É a **média** dos lados.\n- **E:** É o **perímetro**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-08-0060",
+  "topico": "PEMAT-08",
+  "enunciado": "Em um quadrado de lado 10 cm, traçam-se o círculo inscrito e o círculo circunscrito. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O raio do círculo inscrito é 5 cm.\n\nII. O raio do círculo circunscrito é 10 cm.\n\nIII. A área do círculo circunscrito é o dobro da área do inscrito.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O circunscrito tem raio igual à metade da **diagonal**: \\(5\\sqrt2\\) cm. Áreas: \\(25\\pi\\) e \\(50\\pi\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

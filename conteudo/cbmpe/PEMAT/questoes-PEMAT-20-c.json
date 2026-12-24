@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEMAT-20-0041",
+  "topico": "PEMAT-20",
+  "enunciado": "A distância entre os pontos (2, 3) e (2, 11) é",
+  "alternativas": {
+   "A": "8",
+   "B": "4",
+   "C": "7",
+   "D": "64",
+   "E": "14"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Mesma abscissa: 11 − 3.\n\n- **B:** **Dividiu** por 2.\n- **C:** Errou a **subtração**.\n- **D:** Faltou a **raiz**.\n- **E:** **Somou** as ordenadas.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0042",
+  "topico": "PEMAT-20",
+  "enunciado": "O ponto da reta \\(y = 2x - 5\\) que tem abscissa 4 é",
+  "alternativas": {
+   "A": "(4,5; 4).",
+   "B": "(4, −3).",
+   "C": "(3, 4).",
+   "D": "(4, 8).",
+   "E": "(4, 3)."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 2 · 4 − 5.\n\n- **A:** Usou 4 como **ordenada**.\n- **B:** Errou o **sinal**.\n- **C:** **Trocou** as coordenadas.\n- **D:** Esqueceu o **−5**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0043",
+  "topico": "PEMAT-20",
+  "enunciado": "A reta \\(y = 7\\) é",
+  "alternativas": {
+   "A": "a reta que passa pela origem.",
+   "B": "inclinada 45° em relação aos eixos.",
+   "C": "crescente, com coeficiente angular 7.",
+   "D": "paralela ao eixo \\(x\\).",
+   "E": "paralela ao eixo \\(y\\)."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Todos os pontos têm ordenada 7.\n\n- **A:** Em \\(x = 0\\), \\(y\\) vale **7**.\n- **B:** Seria, por exemplo, \\(y = x\\).\n- **C:** O coeficiente angular é **zero**.\n- **E:** Seria \\(x = 7\\).",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0044",
+  "topico": "PEMAT-20",
+  "enunciado": "A circunferência \\((x - 4)^2 + (y + 1)^2 = 9\\) tem raio",
+  "alternativas": {
+   "A": "9",
+   "B": "4",
+   "C": "3",
+   "D": "81",
+   "E": "4,5"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(r^2 = 9\\).\n\n- **A:** Faltou a **raiz**.\n- **B:** É a abscissa do **centro**.\n- **D:** **Elevou** ao quadrado.\n- **E:** **Dividiu** por 2.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0045",
+  "topico": "PEMAT-20",
+  "enunciado": "O coeficiente angular da reta \\(3x + 6y - 12 = 0\\) é",
+  "alternativas": {
+   "A": "3",
+   "B": "\\(\\tfrac12\\)",
+   "C": "−2",
+   "D": "\\(-\\tfrac12\\)",
+   "E": "2"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(y = -\\tfrac12 x + 2\\).\n\n- **A:** Usou o coeficiente de **x**, sem isolar \\(y\\).\n- **B:** Errou o **sinal**.\n- **C:** **Inverteu** a divisão.\n- **E:** É o coeficiente **linear**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0046",
+  "topico": "PEMAT-20",
+  "enunciado": "Uma viatura sai do ponto (2, 1) e vai, em linha reta, ao ponto (14, 6), em um mapa com unidades em quilômetros. A distância é de",
+  "alternativas": {
+   "A": "13 km.",
+   "B": "17,5 km.",
+   "C": "169 km.",
+   "D": "17 km.",
+   "E": "7 km."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\sqrt{12^2 + 5^2}\\).\n\n- **B:** **Somou** as coordenadas: \\(\\sqrt{16^2 + 7^2}\\).\n- **C:** Faltou a **raiz**.\n- **D:** **Somou** os deslocamentos.\n- **E:** **Subtraiu** os deslocamentos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0047",
+  "topico": "PEMAT-20",
+  "enunciado": "A reta que passa por (0, −2) e é paralela a \\(y = 5x + 1\\) tem equação",
+  "alternativas": {
+   "A": "\\(y = -5x - 2\\)",
+   "B": "\\(y = 5x - 2\\)",
+   "C": "\\(y = -2x + 5\\)",
+   "D": "\\(y = -\\tfrac15 x - 2\\)",
+   "E": "\\(y = 5x + 1\\)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Mesmo coeficiente angular.\n\n- **A:** Errou o **sinal** do coeficiente angular.\n- **C:** **Trocou** os coeficientes.\n- **D:** Essa é **perpendicular**.\n- **E:** **Não** passa por (0, −2).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0048",
+  "topico": "PEMAT-20",
+  "enunciado": "Os pontos A(1, 4) e B(7, 4) são extremos da base de um triângulo, e o terceiro vértice é C(5, 10). A área do triângulo é",
+  "alternativas": {
+   "A": "30",
+   "B": "21",
+   "C": "12",
+   "D": "36",
+   "E": "18"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Base 6 e altura 6.\n\n- **A:** Usou altura **10**.\n- **B:** Usou base **7**.\n- **C:** **Somou** base e altura.\n- **D:** Esqueceu de dividir por **2**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0049",
+  "topico": "PEMAT-20",
+  "enunciado": "A circunferência de centro (1, 2) e raio 5 passa pelo ponto",
+  "alternativas": {
+   "A": "(1, 2).",
+   "B": "(3, 4).",
+   "C": "(6, 7).",
+   "D": "(4, 6).",
+   "E": "(5, 4)."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** 3² + 4² = 25.\n\n- **A:** É o **centro**.\n- **B:** 2² + 2² = **8**.\n- **C:** Somou 5 às **duas** coordenadas: a distância é \\(5\\sqrt2\\).\n- **E:** 4² + 2² = **20**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0050",
+  "topico": "PEMAT-20",
+  "enunciado": "A reta que forma 45° com o eixo \\(x\\), no sentido crescente, e passa por (3, 1) tem equação",
+  "alternativas": {
+   "A": "\\(y = x - 2\\)",
+   "B": "\\(y = -x + 4\\)",
+   "C": "\\(y = 45x - 134\\)",
+   "D": "\\(y = 3x - 8\\)",
+   "E": "\\(y = x + 2\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(\\operatorname{tg} 45° = 1\\); \\(1 = 3 + b\\).\n\n- **B:** Essa reta é **decrescente**.\n- **C:** O coeficiente é a **tangente** do ângulo, e não o ângulo.\n- **D:** Usou a **abscissa** como coeficiente.\n- **E:** Errou o **sinal** de \\(b\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0051",
+  "topico": "PEMAT-20",
+  "enunciado": "O ponto P está sobre o eixo \\(y\\) e é **equidistante** de A(4, 1) e B(2, 5). A ordenada de P é",
+  "alternativas": {
+   "A": "3",
+   "B": "0",
+   "C": "1,5",
+   "D": "6",
+   "E": "−1,5"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(16 + (y - 1)^2 = 4 + (y - 5)^2\\).\n\n- **A:** É a ordenada do **ponto médio** de AB.\n- **B:** Tomou P como a **origem**.\n- **D:** **Somou** as ordenadas.\n- **E:** Errou o **sinal**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0052",
+  "topico": "PEMAT-20",
+  "enunciado": "As retas \\(y = 3x + 2\\) e \\(y = kx - 7\\) são paralelas. A reta \\(y = kx - 7\\) corta o eixo \\(x\\) em",
+  "alternativas": {
+   "A": "\\(\\left(\\tfrac37, 0\\right)\\)",
+   "B": "\\(\\left(\\tfrac73, 0\\right)\\)",
+   "C": "(3, 0)",
+   "D": "\\(\\left(-\\tfrac73, 0\\right)\\)",
+   "E": "(0, −7)"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(k = 3\\): \\(3x = 7\\).\n\n- **A:** **Inverteu** a divisão.\n- **C:** Usou o **coeficiente** angular.\n- **D:** Errou o **sinal**.\n- **E:** É o corte com o eixo **y**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0053",
+  "topico": "PEMAT-20",
+  "enunciado": "Um segmento tem uma extremidade em A(2, −3) e ponto médio em M(5, 1). A outra extremidade é",
+  "alternativas": {
+   "A": "(3,5; −1).",
+   "B": "(3, 4).",
+   "C": "(7, −2).",
+   "D": "(8, −1).",
+   "E": "(8, 5)."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(2 \\cdot 5 - 2\\) e \\(2 \\cdot 1 + 3\\).\n\n- **A:** É o ponto médio de **AM**.\n- **B:** É a **diferença** entre M e A.\n- **C:** **Somou** as coordenadas.\n- **D:** Errou o **sinal** do −3.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0054",
+  "topico": "PEMAT-20",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) O ponto (0, 5) está sobre o eixo \\(y\\).\n\n( ) Uma reta com coeficiente angular negativo é decrescente.\n\n( ) As retas \\(y = 2x\\) e \\(y = -2x\\) são perpendiculares.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "V – F – V.",
+   "D": "F – V – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Abscissa zero: eixo \\(y\\). Para serem perpendiculares, o produto dos coeficientes seria −1, e aqui é **−4**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0055",
+  "topico": "PEMAT-20",
+  "enunciado": "A reta \\(4x - 3y + 5 = 0\\) e o ponto (2, 6) estão a uma distância de",
+  "alternativas": {
+   "A": "6,2",
+   "B": "1",
+   "C": "−1",
+   "D": "5",
+   "E": "0"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\dfrac{\\lvert 8 - 18 + 5 \\rvert}{5}\\).\n\n- **A:** Errou o sinal do **−18**: \\(\\tfrac{31}{5}\\).\n- **C:** Distância **não** é negativa.\n- **D:** Esqueceu de dividir por **5**.\n- **E:** O ponto **não** está na reta.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0056",
+  "topico": "PEMAT-20",
+  "enunciado": "A área da região limitada pela reta \\(2x + 5y = 20\\) e pelos eixos coordenados é",
+  "alternativas": {
+   "A": "5",
+   "B": "40",
+   "C": "10",
+   "D": "20",
+   "E": "14"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Cortes em (10, 0) e (0, 4).\n\n- **A:** Multiplicou os **coeficientes** e dividiu por 2.\n- **B:** Esqueceu de dividir por **2**.\n- **C:** Dividiu por **4**.\n- **E:** **Somou** os cortes.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0057",
+  "topico": "PEMAT-20",
+  "enunciado": "Os pontos A(1, 1) e B(7, 9) são extremos de um **diâmetro**. A equação da circunferência é",
+  "alternativas": {
+   "A": "\\((x - 4)^2 + (y - 5)^2 = 25\\)",
+   "B": "\\((x - 4)^2 + (y - 5)^2 = 5\\)",
+   "C": "\\((x - 3)^2 + (y - 4)^2 = 25\\)",
+   "D": "\\((x + 4)^2 + (y + 5)^2 = 25\\)",
+   "E": "\\((x - 4)^2 + (y - 5)^2 = 100\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Centro no ponto médio e raio 10 ÷ 2.\n\n- **B:** Faltou elevar o **raio** ao quadrado.\n- **C:** Usou metade da **diferença** como centro.\n- **D:** Errou os **sinais** do centro.\n- **E:** Usou o **diâmetro** como raio.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0058",
+  "topico": "PEMAT-20",
+  "enunciado": "A reta \\(y = x + k\\) é tangente à circunferência \\(x^2 + y^2 = 18\\) para",
+  "alternativas": {
+   "A": "\\(k = 3\\) ou \\(k = -3\\).",
+   "B": "\\(k = 6\\), apenas.",
+   "C": "\\(k = 6\\) ou \\(k = -6\\).",
+   "D": "\\(k = 18\\) ou \\(k = -18\\).",
+   "E": "\\(k = 0\\), apenas."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Distância do centro: \\(\\tfrac{\\lvert k \\rvert}{\\sqrt2} = \\sqrt{18}\\).\n\n- **A:** A distância seria menor que o raio: a reta é **secante**.\n- **B:** Há outra tangente, do **outro** lado.\n- **D:** Usou o raio ao quadrado como **k**.\n- **E:** Passaria pelo **centro**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0059",
+  "topico": "PEMAT-20",
+  "enunciado": "Um quadrado tem dois vértices **opostos** em (1, 2) e (7, 10). A área do quadrado é",
+  "alternativas": {
+   "A": "28",
+   "B": "100",
+   "C": "48",
+   "D": "25",
+   "E": "50"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Diagonal 10: \\(\\tfrac{10^2}{2}\\).\n\n- **A:** É o **perímetro** do retângulo de lados 6 e 8.\n- **B:** Tomou a diagonal como **lado**.\n- **C:** Multiplicou as **diferenças**, 6 × 8.\n- **D:** Usou **metade** da diagonal como lado.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-20-0060",
+  "topico": "PEMAT-20",
+  "enunciado": "Considere os pontos A(0, 0), B(4, 3) e C(8, 0). Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O triângulo ABC é isósceles.\n\nII. O perímetro do triângulo é 18.\n\nIII. O triângulo ABC é retângulo em B.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas III.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** AB = BC = 5 e AC = 8: perímetro 18. Como 25 + 25 = 50, e 8² = 64, **não** é retângulo.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

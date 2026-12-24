@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEMAT-12-0041",
+  "topico": "PEMAT-12",
+  "enunciado": "Em um triângulo retângulo, o cosseno de um ângulo agudo é a razão entre",
+  "alternativas": {
+   "A": "a hipotenusa e o cateto oposto.",
+   "B": "o cateto oposto e o adjacente.",
+   "C": "os dois catetos somados e a hipotenusa.",
+   "D": "o cateto oposto e a hipotenusa.",
+   "E": "o cateto adjacente e a hipotenusa."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Definição de cosseno.\n\n- **A:** É o **inverso** do seno.\n- **B:** Essa é a **tangente**.\n- **C:** É a **soma** de seno e cosseno.\n- **D:** Esse é o **seno**.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0042",
+  "topico": "PEMAT-12",
+  "enunciado": "Um triângulo retângulo tem catetos de 7 e 24 e hipotenusa de 25. O cosseno do ângulo **menor** é",
+  "alternativas": {
+   "A": "0,29",
+   "B": "0,96",
+   "C": "1,04",
+   "D": "0,28",
+   "E": "3,43"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O menor ângulo é oposto ao 7: 24 ÷ 25.\n\n- **A:** É a **tangente**, aproximada.\n- **C:** **Inverteu** a razão; cosseno não passa de 1.\n- **D:** É o **seno** do menor ângulo.\n- **E:** É a tangente do ângulo **maior**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0043",
+  "topico": "PEMAT-12",
+  "enunciado": "O valor de \\(2 \\cdot \\operatorname{sen} 45°\\) é",
+  "alternativas": {
+   "A": "\\(\\sqrt2\\)",
+   "B": "\\(\\sqrt3\\)",
+   "C": "1",
+   "D": "\\(\\tfrac{\\sqrt2}{2}\\)",
+   "E": "2"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(2 \\cdot \\tfrac{\\sqrt2}{2}\\).\n\n- **B:** Seria com **60°**.\n- **C:** Seria com 30°: \\(2 \\cdot \\tfrac12\\).\n- **D:** Esqueceu o fator **2**.\n- **E:** Seria com **90°**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0044",
+  "topico": "PEMAT-12",
+  "enunciado": "Um ângulo agudo tem seno 0,6 e cosseno 0,8. Sua tangente é",
+  "alternativas": {
+   "A": "0,75",
+   "B": "0,48",
+   "C": "1,33",
+   "D": "0,2",
+   "E": "1,4"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 0,6 ÷ 0,8.\n\n- **B:** **Multiplicou** seno e cosseno.\n- **C:** **Inverteu** a divisão.\n- **D:** **Subtraiu** os valores.\n- **E:** **Somou** seno e cosseno.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0045",
+  "topico": "PEMAT-12",
+  "enunciado": "Uma pipa está presa a uma linha esticada de 50 m, que forma 60° com o solo. Usando \\(\\sqrt3 = 1{,}7\\), a altura da pipa é de",
+  "alternativas": {
+   "A": "50 m.",
+   "B": "85 m.",
+   "C": "28,3 m.",
+   "D": "42,5 m.",
+   "E": "25 m."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(50 \\cdot \\tfrac{\\sqrt3}{2}\\).\n\n- **A:** É o comprimento da **linha**.\n- **B:** Usou a **tangente**.\n- **C:** Usou a tangente de **30°**.\n- **E:** Usou o **cosseno** de 60°.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0046",
+  "topico": "PEMAT-12",
+  "enunciado": "Uma rampa forma com o piso um ângulo cujo seno é 0,08. Para vencer um desnível de 1,2 m, o comprimento da rampa deve ser de",
+  "alternativas": {
+   "A": "0,096 m.",
+   "B": "15 m.",
+   "C": "150 m.",
+   "D": "1,5 m.",
+   "E": "1,28 m."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 1,2 ÷ 0,08.\n\n- **A:** **Multiplicou**, em vez de dividir.\n- **C:** Errou uma casa **decimal**, para mais.\n- **D:** Errou uma casa **decimal**.\n- **E:** **Somou** os valores.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0047",
+  "topico": "PEMAT-12",
+  "enunciado": "Um farol fica sobre um rochedo. De um barco a 80 m dali, na horizontal, vê-se o topo do farol sob um ângulo cuja tangente é 0,45. Em relação ao mar, o topo está a uma altura de",
+  "alternativas": {
+   "A": "80 m.",
+   "B": "177,8 m.",
+   "C": "36 m.",
+   "D": "3,6 m.",
+   "E": "45 m."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 80 × 0,45.\n\n- **A:** Seria com ângulo de **45°**.\n- **B:** **Dividiu** 80 por 0,45.\n- **D:** Errou uma casa **decimal**.\n- **E:** Leu a tangente como **metros**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0048",
+  "topico": "PEMAT-12",
+  "enunciado": "Se \\(x\\) é agudo e \\(\\operatorname{tg} x = \\tfrac{5}{12}\\), então \\(\\operatorname{sen} x\\) vale",
+  "alternativas": {
+   "A": "\\(\\tfrac{12}{5}\\)",
+   "B": "\\(\\tfrac{13}{5}\\)",
+   "C": "\\(\\tfrac{12}{13}\\)",
+   "D": "\\(\\tfrac{5}{17}\\)",
+   "E": "\\(\\tfrac{5}{13}\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Hipotenusa: \\(\\sqrt{25 + 144} = 13\\).\n\n- **A:** **Inverteu** a tangente.\n- **B:** **Inverteu** o seno; ele não passa de 1.\n- **C:** É o **cosseno**.\n- **D:** **Somou** os catetos.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0049",
+  "topico": "PEMAT-12",
+  "enunciado": "Um paralelogramo tem lados de 10 cm e 6 cm, com ângulo de 30° entre eles. Sua área é",
+  "alternativas": {
+   "A": "30 cm².",
+   "B": "15 cm².",
+   "C": "32 cm².",
+   "D": "60 cm².",
+   "E": "\\(30\\sqrt3\\) cm²."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(10 \\cdot 6 \\cdot \\operatorname{sen} 30°\\).\n\n- **B:** É a área do **triângulo**, metade do paralelogramo.\n- **C:** É o número do **perímetro**.\n- **D:** Tratou como **retângulo**.\n- **E:** Usou o **cosseno**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0050",
+  "topico": "PEMAT-12",
+  "enunciado": "Do alto de uma torre de 45 m, vê-se um carro sob ângulo de depressão de 60°. A distância do carro à base da torre é",
+  "alternativas": {
+   "A": "\\(30\\sqrt3\\) m.",
+   "B": "\\(15\\sqrt3\\) m.",
+   "C": "\\(45\\sqrt3\\) m.",
+   "D": "90 m.",
+   "E": "45 m."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\dfrac{45}{\\sqrt3}\\).\n\n- **A:** É a distância do carro ao **topo**.\n- **C:** **Multiplicou** pela tangente.\n- **D:** Usou o **cosseno** de 60° e achou uma distância inclinada.\n- **E:** Seria com **45°**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0051",
+  "topico": "PEMAT-12",
+  "enunciado": "A expressão \\(\\cos x \\cdot \\operatorname{tg} x\\), para \\(x\\) agudo, é igual a",
+  "alternativas": {
+   "A": "\\(\\dfrac{1}{\\operatorname{sen} x}\\)",
+   "B": "1",
+   "C": "\\(\\operatorname{sen} x\\)",
+   "D": "\\(\\cos x\\)",
+   "E": "\\(\\operatorname{tg}^2 x\\)"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\cos x \\cdot \\tfrac{\\operatorname{sen} x}{\\cos x}\\).\n\n- **A:** **Inverteu** o resultado.\n- **B:** Isso é a soma dos **quadrados** de seno e cosseno.\n- **D:** O cosseno se **cancela**.\n- **E:** Seria \\(\\operatorname{tg} x \\cdot \\operatorname{tg} x\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0052",
+  "topico": "PEMAT-12",
+  "enunciado": "O triângulo ABC é isósceles, com AB = AC = 10 cm e ângulo de 120° em A. A base BC mede",
+  "alternativas": {
+   "A": "20 cm.",
+   "B": "\\(5\\sqrt3\\) cm.",
+   "C": "\\(10\\sqrt2\\) cm.",
+   "D": "\\(10\\sqrt3\\) cm.",
+   "E": "10 cm."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A altura forma dois ângulos de 60°: \\(2 \\cdot 10 \\cdot \\operatorname{sen} 60°\\).\n\n- **A:** Seria com os lados **alinhados**.\n- **B:** É a **metade** da base.\n- **C:** Seria com ângulo de **90°**.\n- **E:** Seria com ângulo de **60°**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0053",
+  "topico": "PEMAT-12",
+  "enunciado": "Uma escada rolante tem 12 m de comprimento e leva as pessoas a um andar 6 m acima. O ângulo entre a escada e o piso é",
+  "alternativas": {
+   "A": "45°",
+   "B": "50°",
+   "C": "60°",
+   "D": "15°",
+   "E": "30°"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Seno: 6 ÷ 12 = \\(\\tfrac12\\).\n\n- **A:** O seno seria cerca de **0,71**.\n- **B:** Leu **0,5** como 50 graus.\n- **C:** Esse ângulo tem **cosseno** \\(\\tfrac12\\).\n- **D:** O seno seria cerca de **0,26**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0054",
+  "topico": "PEMAT-12",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) \\(\\operatorname{sen} 60° = 2 \\cdot \\operatorname{sen} 30°\\).\n\n( ) \\(\\operatorname{tg} 45° = 1\\).\n\n( ) \\(\\cos 30° > \\cos 60°\\).",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "V – F – V.",
+   "D": "F – V – V.",
+   "E": "F – V – F."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\operatorname{sen} 60° \\approx 0{,}87\\), e \\(2 \\cdot \\operatorname{sen} 30° = 1\\): **dobrar** o ângulo não dobra o seno. O cosseno diminui quando o ângulo agudo cresce.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0055",
+  "topico": "PEMAT-12",
+  "enunciado": "De um ponto A, o topo de uma torre é visto sob 45°. Afastando-se 20 m, em linha reta, o ângulo passa a ser de 30°. Usando \\(\\sqrt3 = 1{,}7\\), a altura da torre é de, aproximadamente,",
+  "alternativas": {
+   "A": "29 m.",
+   "B": "20 m.",
+   "C": "34 m.",
+   "D": "7 m.",
+   "E": "12 m."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(h\\sqrt3 = h + 20\\), logo \\(h = \\tfrac{20}{0{,}7}\\).\n\n- **B:** Tomou a altura como o **deslocamento**.\n- **C:** Fez 20 · \\(\\sqrt3\\).\n- **D:** Dividiu 20 por **2,7**, somando em vez de subtrair 1.\n- **E:** Fez 20 ÷ \\(\\sqrt3\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0056",
+  "topico": "PEMAT-12",
+  "enunciado": "Se \\(x\\) é agudo e \\(\\operatorname{sen} x = \\tfrac{\\sqrt5}{3}\\), o valor de \\(\\operatorname{tg} x\\) é",
+  "alternativas": {
+   "A": "\\(\\tfrac23\\)",
+   "B": "\\(\\tfrac{2\\sqrt5}{9}\\)",
+   "C": "\\(\\tfrac{2}{\\sqrt5}\\)",
+   "D": "\\(\\tfrac{3\\sqrt5}{4}\\)",
+   "E": "\\(\\tfrac{\\sqrt5}{2}\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\cos x = \\sqrt{1 - \\tfrac59} = \\tfrac23\\).\n\n- **A:** É o **cosseno**.\n- **B:** **Multiplicou** seno e cosseno.\n- **C:** **Inverteu** a tangente.\n- **D:** Usou cosseno \\(\\tfrac49\\), **sem** a raiz.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0057",
+  "topico": "PEMAT-12",
+  "enunciado": "Um triângulo tem lados de 5 cm e 8 cm e área de 10 cm². O ângulo **agudo** entre esses lados mede",
+  "alternativas": {
+   "A": "45°",
+   "B": "30°",
+   "C": "90°",
+   "D": "60°",
+   "E": "15°"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(\\tfrac12 \\cdot 5 \\cdot 8 \\cdot \\operatorname{sen}\\alpha = 10\\), logo o seno é \\(\\tfrac12\\).\n\n- **A:** A área seria \\(10\\sqrt2\\) cm².\n- **C:** A área seria **20** cm².\n- **D:** O seno de 60° é maior: a área seria \\(10\\sqrt3\\) cm².\n- **E:** Dividiu o ângulo por **2** sem motivo: a área seria cerca de 5,2 cm².",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0058",
+  "topico": "PEMAT-12",
+  "enunciado": "Em um triângulo ABC, o lado BC mede 10 cm, e o ângulo oposto a ele, 30°. O raio da circunferência circunscrita ao triângulo é",
+  "alternativas": {
+   "A": "20 cm.",
+   "B": "\\(\\tfrac{10\\sqrt3}{3}\\) cm.",
+   "C": "10 cm.",
+   "D": "5 cm.",
+   "E": "40 cm."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Lei dos senos: \\(2R = \\tfrac{10}{0{,}5} = 20\\).\n\n- **A:** É o **diâmetro**.\n- **B:** Usou o seno de **60°**.\n- **D:** Multiplicou por \\(\\tfrac12\\), em vez de **dividir**.\n- **E:** Dobrou o diâmetro, em vez de **dividir** por 2.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0059",
+  "topico": "PEMAT-12",
+  "enunciado": "Um barco sai de um ponto da margem e atravessa um rio de 60 m de largura, em linha reta que forma 60° com a margem. A distância percorrida é de",
+  "alternativas": {
+   "A": "60 m.",
+   "B": "\\(30\\sqrt3\\) m.",
+   "C": "120 m.",
+   "D": "\\(40\\sqrt3\\) m.",
+   "E": "\\(20\\sqrt3\\) m."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(\\operatorname{sen} 60° = \\tfrac{60}{d}\\).\n\n- **A:** É a **largura** do rio.\n- **B:** **Multiplicou** 60 pelo seno.\n- **C:** Usou o **cosseno** de 60°.\n- **E:** É o deslocamento **ao longo** da margem.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-12-0060",
+  "topico": "PEMAT-12",
+  "enunciado": "Um triângulo retângulo tem um ângulo agudo \\(\\alpha\\) com \\(\\cos\\alpha = 0{,}28\\). Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. \\(\\operatorname{sen}\\alpha = 0{,}96\\).\n\nII. \\(\\alpha\\) é maior que 60°.\n\nIII. \\(\\operatorname{tg}\\alpha\\) é menor que 1.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas I e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(0{,}28^2 + 0{,}96^2 = 1\\). Como \\(0{,}28 < 0{,}5 = \\cos 60°\\), o ângulo é maior que 60°. A tangente é 0,96 ÷ 0,28 ≈ **3,4**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

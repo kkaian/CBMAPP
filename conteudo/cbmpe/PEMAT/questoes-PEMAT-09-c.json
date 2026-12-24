@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEMAT-09-0041",
+  "topico": "PEMAT-09",
+  "enunciado": "Uma caixa de 40 cm × 30 cm × 20 cm tem volume de",
+  "alternativas": {
+   "A": "24.000 cm³.",
+   "B": "5.200 cm³.",
+   "C": "90 cm³.",
+   "D": "2.400 cm³.",
+   "E": "1.200 cm³."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** 40 × 30 × 20.\n\n- **B:** É o número da **área** total.\n- **C:** **Somou** as medidas.\n- **D:** Errou uma casa **decimal**.\n- **E:** Multiplicou só **duas** medidas.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0042",
+  "topico": "PEMAT-09",
+  "enunciado": "O sólido que tem duas bases circulares iguais e paralelas é",
+  "alternativas": {
+   "A": "a pirâmide.",
+   "B": "o prisma.",
+   "C": "o cone.",
+   "D": "o cilindro.",
+   "E": "a esfera."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Bases circulares e superfície lateral curva.\n\n- **A:** Tem **uma** base, que é um polígono.\n- **B:** Suas bases são **polígonos**.\n- **C:** Tem **uma** base circular e um vértice.\n- **E:** **Não** tem base.",
+  "dificuldade": 1,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0043",
+  "topico": "PEMAT-09",
+  "enunciado": "O número de faces de um prisma de base **pentagonal** é",
+  "alternativas": {
+   "A": "5",
+   "B": "10",
+   "C": "7",
+   "D": "6",
+   "E": "15"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 5 laterais e 2 bases.\n\n- **A:** Contou só as **laterais**.\n- **B:** É o número de **vértices**.\n- **D:** Contou só **uma** base: é a pirâmide pentagonal.\n- **E:** É o número de **arestas**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0044",
+  "topico": "PEMAT-09",
+  "enunciado": "Um cubo tem volume de 343 cm³. Sua aresta mede",
+  "alternativas": {
+   "A": "18,5 cm.",
+   "B": "7 cm.",
+   "C": "57,2 cm.",
+   "D": "49 cm.",
+   "E": "114,3 cm."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** 7³ = 343.\n\n- **A:** Extraiu raiz **quadrada**.\n- **C:** Dividiu por **6**.\n- **D:** É a área de uma **face**.\n- **E:** Dividiu por **3**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0045",
+  "topico": "PEMAT-09",
+  "enunciado": "Um tanque cilíndrico tem 4 m de **diâmetro** e 3 m de altura. Usando \\(\\pi = 3{,}14\\), sua capacidade é de",
+  "alternativas": {
+   "A": "3.768 litros.",
+   "B": "18.840 litros.",
+   "C": "150.720 litros.",
+   "D": "37.680 litros.",
+   "E": "12.560 litros."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(3{,}14 \\cdot 2^2 \\cdot 3 = 37{,}68\\) m³.\n\n- **A:** Usou 1 m³ como **100** litros.\n- **B:** **Não** elevou o raio ao quadrado.\n- **C:** Usou o **diâmetro** como raio.\n- **E:** Multiplicou por **1** m de altura.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0046",
+  "topico": "PEMAT-09",
+  "enunciado": "A área **lateral** de um cilindro de raio 5 cm e altura 8 cm é",
+  "alternativas": {
+   "A": "\\(40\\pi\\) cm².",
+   "B": "\\(80\\pi\\) cm².",
+   "C": "\\(200\\pi\\) cm².",
+   "D": "\\(50\\pi\\) cm².",
+   "E": "\\(130\\pi\\) cm²."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(2\\pi \\cdot 5 \\cdot 8\\).\n\n- **A:** Faltou o fator **2**.\n- **C:** É o número do **volume**.\n- **D:** É a área das duas **bases**.\n- **E:** É a área **total**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0047",
+  "topico": "PEMAT-09",
+  "enunciado": "Uma pirâmide de base quadrada tem aresta da base de 9 m e altura de 10 m. Seu volume é",
+  "alternativas": {
+   "A": "30 m³.",
+   "B": "810 m³.",
+   "C": "270 m³.",
+   "D": "405 m³.",
+   "E": "120 m³."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(\\tfrac13 \\cdot 81 \\cdot 10\\).\n\n- **A:** Usou 9 como **área** da base.\n- **B:** Esqueceu de dividir por **3**.\n- **D:** Dividiu por **2**.\n- **E:** Usou o **perímetro** da base.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0048",
+  "topico": "PEMAT-09",
+  "enunciado": "Um caminhão tem caçamba de 5 m × 2,4 m × 1,5 m. Para levar 162 m³ de entulho, com a caçamba cheia, o número de viagens é",
+  "alternativas": {
+   "A": "9",
+   "B": "18",
+   "C": "10",
+   "D": "14",
+   "E": "8"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Caçamba: 18 m³.\n\n- **B:** É o **volume** da caçamba.\n- **C:** Sobra viagem: 162 ÷ 18 é **exato**.\n- **D:** Dividiu por **12**, a área da base, e arredondou.\n- **E:** Levaria só **144** m³.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0049",
+  "topico": "PEMAT-09",
+  "enunciado": "Uma bola esférica de raio 3 cm é colocada em uma caixa cúbica na qual cabe exatamente. O volume da **caixa** é",
+  "alternativas": {
+   "A": "36 cm³.",
+   "B": "54 cm³.",
+   "C": "\\(36\\pi\\) cm³.",
+   "D": "216 cm³.",
+   "E": "27 cm³."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** A aresta é igual ao diâmetro: 6³.\n\n- **A:** É a área de uma **face**.\n- **B:** Fez 6 × **9**.\n- **C:** É o volume da **bola**.\n- **E:** Usou o **raio** como aresta.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0050",
+  "topico": "PEMAT-09",
+  "enunciado": "Um cone tem altura de 12 cm e raio da base de 9 cm. Sua geratriz mede",
+  "alternativas": {
+   "A": "7,9 cm.",
+   "B": "21 cm.",
+   "C": "225 cm.",
+   "D": "10,5 cm.",
+   "E": "15 cm."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\sqrt{12^2 + 9^2}\\).\n\n- **A:** **Subtraiu** os quadrados.\n- **B:** **Somou** as medidas.\n- **C:** Faltou a **raiz**.\n- **D:** É a **média** das medidas.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0051",
+  "topico": "PEMAT-09",
+  "enunciado": "Uma piscina de 10 m × 6 m recebeu 90.000 litros de água. O nível subiu",
+  "alternativas": {
+   "A": "2,8 m.",
+   "B": "15 m.",
+   "C": "1,5 m.",
+   "D": "0,67 m.",
+   "E": "0,15 m."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 90 m³ ÷ 60 m².\n\n- **A:** Dividiu pelo **perímetro**, de 32 m.\n- **B:** Errou uma casa **decimal**.\n- **D:** **Inverteu** a divisão.\n- **E:** Errou uma casa **decimal**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0052",
+  "topico": "PEMAT-09",
+  "enunciado": "A soma das medidas de todas as arestas de um cubo é 96 cm. A área total desse cubo é",
+  "alternativas": {
+   "A": "384 cm².",
+   "B": "64 cm².",
+   "C": "1.536 cm².",
+   "D": "256 cm².",
+   "E": "512 cm²."
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Aresta: 96 ÷ 12 = 8 cm; 6 × 64.\n\n- **B:** É a área de **uma** face.\n- **C:** Usou aresta de **16** cm, 96 ÷ 6.\n- **D:** Contou só as **quatro** faces laterais.\n- **E:** É o número do **volume**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0053",
+  "topico": "PEMAT-09",
+  "enunciado": "Um extintor cilíndrico e outro com o dobro do raio e a mesma altura têm capacidades na razão",
+  "alternativas": {
+   "A": "1 para 8.",
+   "B": "1 para 4.",
+   "C": "1 para 2.",
+   "D": "1 para 6.",
+   "E": "1 para 1."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** O raio entra ao quadrado.\n\n- **A:** Elevou ao **cubo**, como se a altura também dobrasse.\n- **C:** Usou o raio **sem** o quadrado.\n- **D:** **Multiplicou** 2 por 3.\n- **E:** A altura igual **não** garante capacidade igual.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0054",
+  "topico": "PEMAT-09",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Um litro equivale a 1 dm³.\n\n( ) Uma pirâmide de base quadrada tem 5 vértices.\n\n( ) Um cubo e uma esfera de mesmo volume têm sempre a mesma área.",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – F – F.",
+   "C": "F – V – V.",
+   "D": "F – V – F.",
+   "E": "V – V – F."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** 1 L = 1 dm³ = 1.000 cm³. São 4 vértices da base e 1 no topo. Para o mesmo volume, a esfera tem área **menor**.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0055",
+  "topico": "PEMAT-09",
+  "enunciado": "Um reservatório em forma de cone, com o vértice para baixo, tem 6 m de altura e 3 m de raio. A água está a 4 m de altura. Usando \\(\\pi = 3\\), o volume de água é",
+  "alternativas": {
+   "A": "48 m³.",
+   "B": "54 m³.",
+   "C": "36 m³.",
+   "D": "16 m³.",
+   "E": "24 m³."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Por semelhança, o raio da superfície é 2 m: \\(\\tfrac13 \\cdot 3 \\cdot 4 \\cdot 4\\).\n\n- **A:** Esqueceu de dividir por **3**.\n- **B:** É o volume do cone **cheio**.\n- **C:** Tomou \\(\\tfrac23\\) do volume **total**.\n- **E:** Tomou \\(\\tfrac49\\) do volume **total**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0056",
+  "topico": "PEMAT-09",
+  "enunciado": "Dentro de uma lata cilíndrica cabem, exatamente e empilhadas, 3 bolas de raio \\(r\\). A fração do volume da lata ocupada pelas bolas é",
+  "alternativas": {
+   "A": "\\(\\tfrac34\\)",
+   "B": "\\(\\tfrac12\\)",
+   "C": "\\(\\tfrac13\\)",
+   "D": "\\(\\tfrac29\\)",
+   "E": "\\(\\tfrac23\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(3 \\cdot \\tfrac43\\pi r^3 \\div (\\pi r^2 \\cdot 6r)\\).\n\n- **A:** **Inverteu** o \\(\\tfrac43\\).\n- **B:** Usou altura de **8r**.\n- **C:** É a parte **vazia**.\n- **D:** É a parte de **uma** bola.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0057",
+  "topico": "PEMAT-09",
+  "enunciado": "Um cubo de madeira de aresta 3 cm foi pintado por fora e, depois, cortado em 27 cubinhos de 1 cm. O número de cubinhos com **exatamente duas** faces pintadas é",
+  "alternativas": {
+   "A": "12",
+   "B": "1",
+   "C": "24",
+   "D": "6",
+   "E": "8"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Um no meio de cada uma das 12 arestas.\n\n- **B:** É o do **centro**, sem pintura.\n- **C:** Contou dois por **aresta**.\n- **D:** São os do centro das faces, com **uma** face pintada.\n- **E:** São os dos **cantos**, com três faces pintadas.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0058",
+  "topico": "PEMAT-09",
+  "enunciado": "Um prisma reto tem como base um triângulo **equilátero** de lado 4 cm e altura de 10 cm. O volume do prisma é",
+  "alternativas": {
+   "A": "160 cm³.",
+   "B": "\\(\\tfrac{40\\sqrt3}{3}\\) cm³.",
+   "C": "\\(40\\sqrt3\\) cm³.",
+   "D": "\\(80\\sqrt3\\) cm³.",
+   "E": "80 cm³."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** Base: \\(\\tfrac{4^2\\sqrt3}{4} = 4\\sqrt3\\) cm².\n\n- **A:** Usou base **quadrada**.\n- **B:** Dividiu por 3, como em **pirâmide**.\n- **D:** Dividiu a base por 2, e **não** por 4.\n- **E:** Usou triângulo de base 4 cm e **altura** 4 cm.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0059",
+  "topico": "PEMAT-09",
+  "enunciado": "Um tanque de base retangular, de 50 cm × 40 cm, tem água até certa altura. Uma pedra totalmente mergulhada fez o nível subir 3 cm. Retirada a pedra, uma esfera de **metade** do volume da pedra, também mergulhada, faria o nível subir",
+  "alternativas": {
+   "A": "3 cm.",
+   "B": "1,5 cm.",
+   "C": "0,375 cm.",
+   "D": "6 cm.",
+   "E": "0,75 cm."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** A subida é proporcional ao volume: 3 ÷ 2.\n\n- **A:** A subida **depende** do volume mergulhado.\n- **C:** Usou o **cubo** de \\(\\tfrac12\\), como se fosse o raio.\n- **D:** Usou proporção **inversa**.\n- **E:** Dividiu por **4**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-09-0060",
+  "topico": "PEMAT-09",
+  "enunciado": "Uma caixa tem a forma de um paralelepípedo de 3 m × 4 m × 12 m. Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O volume é 144 m³.\n\nII. A área total é 192 m².\n\nIII. Uma haste reta de 13 m cabe dentro da caixa.",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e III.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Volume: 144. Área: 2 × (12 + 36 + 48) = 192. Diagonal: \\(\\sqrt{9 + 16 + 144} = 13\\) m.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "id": "PEMAT-16-0041",
+  "topico": "PEMAT-16",
+  "enunciado": "Efetuando \\((5x^2 + 2x - 1) - (3x^2 - 4x + 6)\\), obtém-se",
+  "alternativas": {
+   "A": "\\(2x^2 - 2x - 7\\)",
+   "B": "\\(2x^2 + 6x + 5\\)",
+   "C": "\\(8x^2 - 2x + 5\\)",
+   "D": "\\(2x^2 - 2x + 5\\)",
+   "E": "\\(2x^2 + 6x - 7\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O sinal de menos troca **todos** os sinais do segundo.\n\n- **A:** Errou o termo em **x**.\n- **B:** Errou o termo **independente**.\n- **C:** **Somou** os polinômios.\n- **D:** Trocou só o **primeiro** sinal.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0042",
+  "topico": "PEMAT-16",
+  "enunciado": "O termo independente do polinômio \\(P(x) = 4x^3 - x^2 + 8x - 5\\) é",
+  "alternativas": {
+   "A": "4",
+   "B": "−5",
+   "C": "3",
+   "D": "5",
+   "E": "8"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** É o termo sem \\(x\\), igual a \\(P(0)\\).\n\n- **A:** É o coeficiente **principal**.\n- **C:** É o **grau**.\n- **D:** Esqueceu o **sinal**.\n- **E:** É o coeficiente de **x**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0043",
+  "topico": "PEMAT-16",
+  "enunciado": "Desenvolvendo \\((2x - 3)^2\\), obtém-se",
+  "alternativas": {
+   "A": "\\(4x^2 - 12x + 9\\)",
+   "B": "\\(4x^2 - 9\\)",
+   "C": "\\(4x^2 - 6x + 9\\)",
+   "D": "\\(4x^2 + 9\\)",
+   "E": "\\(2x^2 - 12x + 9\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** Quadrado do 1º, menos duas vezes o produto, mais o quadrado do 2º.\n\n- **B:** É o produto \\((2x - 3)(2x + 3)\\).\n- **C:** Esqueceu de **dobrar** o produto.\n- **D:** Esqueceu o termo do **meio**.\n- **E:** Não elevou o **2** ao quadrado.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0044",
+  "topico": "PEMAT-16",
+  "enunciado": "O valor de \\(f(x) = \\dfrac{x^2 + 2}{x - 1}\\) para \\(x = 4\\) é",
+  "alternativas": {
+   "A": "4,5",
+   "B": "18",
+   "C": "6",
+   "D": "3,6",
+   "E": "3,33"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** 18 ÷ 3.\n\n- **A:** Esqueceu o **−1** do denominador.\n- **B:** Esqueceu de **dividir**.\n- **D:** **Somou** 1 no denominador.\n- **E:** Fez \\(4^2\\) como **8**.",
+  "dificuldade": 1,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0045",
+  "topico": "PEMAT-16",
+  "enunciado": "O quociente da divisão de \\(6x^3 - 9x^2 + 3x\\) por \\(3x\\) é",
+  "alternativas": {
+   "A": "\\(2x^3 - 3x^2 + x\\)",
+   "B": "\\(2x^2 - 3x\\)",
+   "C": "\\(2x^2 - 3x + 3\\)",
+   "D": "\\(2x^2 - 3x + 1\\)",
+   "E": "\\(3x^2 - 6x\\)"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** Divide-se cada termo por \\(3x\\).\n\n- **A:** Não dividiu por **x**.\n- **B:** O último termo dá **1**, e não zero.\n- **C:** Não dividiu o último **coeficiente**.\n- **E:** **Subtraiu** 3 dos coeficientes.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0046",
+  "topico": "PEMAT-16",
+  "enunciado": "O resto da divisão de \\(P(x) = x^3 + 2x^2 - 5\\) por \\(x + 3\\) é",
+  "alternativas": {
+   "A": "−14",
+   "B": "4",
+   "C": "40",
+   "D": "−50",
+   "E": "−5"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(P(-3) = -27 + 18 - 5\\).\n\n- **B:** Fez −27 + 36 − 5: errou o **quadrado**.\n- **C:** Calculou \\(P(3)\\).\n- **D:** Usou \\(-2x^2\\) no lugar de **+2x²**.\n- **E:** É \\(P(0)\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0047",
+  "topico": "PEMAT-16",
+  "enunciado": "As raízes do polinômio \\(P(x) = x^3 - 9x\\) são",
+  "alternativas": {
+   "A": "−3 e 3.",
+   "B": "−3, 0 e 3.",
+   "C": "0 e 3.",
+   "D": "0 e 9.",
+   "E": "−9, 0 e 9."
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(x(x^2 - 9)\\).\n\n- **A:** Perdeu a raiz **zero** ao dividir por \\(x\\).\n- **C:** Esqueceu a raiz **negativa**.\n- **D:** Tratou \\(x^2 = 9\\) como \\(x = 9\\).\n- **E:** Faltou a **raiz quadrada**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0048",
+  "topico": "PEMAT-16",
+  "enunciado": "Se \\(P(x) = x^2 + bx + 10\\) tem 2 como raiz, a outra raiz é",
+  "alternativas": {
+   "A": "−7",
+   "B": "20",
+   "C": "−5",
+   "D": "8",
+   "E": "5"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** O produto das raízes é 10.\n\n- **A:** É o valor de **b**.\n- **B:** **Multiplicou** 10 por 2.\n- **C:** O produto seria **−10**.\n- **D:** **Subtraiu** 2 de 10.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0049",
+  "topico": "PEMAT-16",
+  "enunciado": "A assíntota **vertical** do gráfico de \\(f(x) = \\dfrac{3x}{2x - 8}\\) é a reta",
+  "alternativas": {
+   "A": "\\(x = 4\\)",
+   "B": "\\(x = 0\\)",
+   "C": "\\(x = -4\\)",
+   "D": "\\(x = 8\\)",
+   "E": "\\(y = \\tfrac32\\)"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** O denominador se anula em \\(x = 4\\).\n\n- **B:** Aí se anula o **numerador**.\n- **C:** Errou o **sinal**.\n- **D:** Esqueceu de dividir por **2**.\n- **E:** É a assíntota **horizontal**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0050",
+  "topico": "PEMAT-16",
+  "enunciado": "Simplificando \\(\\dfrac{x^2 - 6x + 9}{x^2 - 9}\\), para \\(x \\ne \\pm 3\\), obtém-se",
+  "alternativas": {
+   "A": "\\(-1\\)",
+   "B": "\\(\\dfrac{x + 3}{x - 3}\\)",
+   "C": "\\(x - 3\\)",
+   "D": "\\(-6x\\)",
+   "E": "\\(\\dfrac{x - 3}{x + 3}\\)"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** \\(\\dfrac{(x - 3)^2}{(x - 3)(x + 3)}\\).\n\n- **A:** Trocou \\(-6x + 9\\) por um **único** termo.\n- **B:** **Inverteu** a fração.\n- **C:** O fator \\(x + 3\\) **não** se cancela.\n- **D:** **Cancelou** termos que estão somados.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0051",
+  "topico": "PEMAT-16",
+  "enunciado": "Um tanque com 10 litros de água recebe \\(x\\) litros de sabão líquido. A fração de sabão na mistura é \\(f(x) = \\dfrac{x}{x + 10}\\). Para que ela seja \\(\\tfrac15\\), \\(x\\) deve ser",
+  "alternativas": {
+   "A": "0,2",
+   "B": "5",
+   "C": "2,5",
+   "D": "2",
+   "E": "50"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(5x = x + 10\\).\n\n- **A:** Leu a **fração** como litros.\n- **B:** Daria fração de \\(\\tfrac13\\).\n- **D:** Tomou \\(\\tfrac15\\) dos **10** litros.\n- **E:** **Multiplicou** 10 por 5.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0052",
+  "topico": "PEMAT-16",
+  "enunciado": "O coeficiente de \\(x^2\\) no produto \\((x^2 + 3x - 2)(x + 4)\\) é",
+  "alternativas": {
+   "A": "4",
+   "B": "3",
+   "C": "12",
+   "D": "7",
+   "E": "10"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\(4x^2 + 3x^2\\).\n\n- **A:** Esqueceu \\(3x \\cdot x\\).\n- **B:** Esqueceu \\(x^2 \\cdot 4\\).\n- **C:** **Multiplicou** 3 por 4.\n- **E:** É o coeficiente de **x**.",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0053",
+  "topico": "PEMAT-16",
+  "enunciado": "Para que os polinômios \\((a - 1)x^2 + 5x + 2\\) e \\(3x^2 + (b + 1)x + 2\\) sejam iguais, \\(a + b\\) deve ser",
+  "alternativas": {
+   "A": "16",
+   "B": "8",
+   "C": "4",
+   "D": "10",
+   "E": "6"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** \\(a = 4\\) e \\(b = 4\\).\n\n- **A:** **Multiplicou** \\(a\\) por \\(b\\).\n- **C:** É o valor de **cada** um.\n- **D:** Usou \\(b = 6\\).\n- **E:** Usou \\(a = 2\\).",
+  "dificuldade": 2,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0054",
+  "topico": "PEMAT-16",
+  "enunciado": "Informe se é verdadeiro (V) ou falso (F) o que se afirma e assinale a alternativa com a sequência correta.\n\n( ) Um polinômio de grau 3 tem, no máximo, três raízes reais.\n\n( ) A soma de dois polinômios de grau 2 tem sempre grau 2.\n\n( ) A função \\(f(x) = \\tfrac{1}{x}\\) não está definida em \\(x = 0\\).",
+  "alternativas": {
+   "A": "V – V – V.",
+   "B": "V – V – F.",
+   "C": "F – V – V.",
+   "D": "V – F – V.",
+   "E": "F – F – V."
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** O número de raízes não passa do grau. \\(x^2 + (-x^2 + 1) = 1\\) tem grau **0**. Não se divide por zero.",
+  "dificuldade": 2,
+  "tipo": "conceito",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0055",
+  "topico": "PEMAT-16",
+  "enunciado": "O polinômio \\(P(x) = 2x^3 + ax^2 + bx - 6\\) é divisível por \\(x - 1\\) e por \\(x + 2\\). O valor de \\(a\\) é",
+  "alternativas": {
+   "A": "−1",
+   "B": "4",
+   "C": "5",
+   "D": "3",
+   "E": "−5"
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** \\(a + b = 4\\) e \\(4a - 2b = 22\\).\n\n- **A:** É o valor de **b**.\n- **B:** É a **soma** \\(a + b\\).\n- **D:** Usou \\(4a - 2b = 10\\): **subtraiu** 6 de 16, em vez de somar.\n- **E:** Errou o **sinal**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0056",
+  "topico": "PEMAT-16",
+  "enunciado": "Dividindo-se \\(P(x)\\) por \\(x^2 + 1\\), o quociente é \\(x - 2\\), e o resto, \\(3x + 5\\). O valor de \\(P(2)\\) é",
+  "alternativas": {
+   "A": "16",
+   "B": "55",
+   "C": "5",
+   "D": "11",
+   "E": "0"
+  },
+  "gabarito": "D",
+  "comentario": "**Gabarito: D.** \\((4 + 1) \\cdot 0 + 11\\).\n\n- **A:** **Somou** o divisor ao resto.\n- **B:** **Multiplicou** o divisor pelo resto.\n- **C:** Usou só o termo independente do **resto**.\n- **E:** Esqueceu o **resto**.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0057",
+  "topico": "PEMAT-16",
+  "enunciado": "Se \\(x - \\tfrac1x = 3\\), com \\(x \\ne 0\\), então \\(x^2 + \\tfrac{1}{x^2}\\) é igual a",
+  "alternativas": {
+   "A": "9",
+   "B": "11",
+   "C": "7",
+   "D": "5",
+   "E": "6"
+  },
+  "gabarito": "B",
+  "comentario": "**Gabarito: B.** Elevando ao quadrado: \\(x^2 - 2 + \\tfrac{1}{x^2} = 9\\).\n\n- **A:** Esqueceu o termo do **meio**.\n- **C:** Usou o sinal do caso com **soma**.\n- **D:** Fez 9 − **4**.\n- **E:** **Dobrou** o 3.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0058",
+  "topico": "PEMAT-16",
+  "enunciado": "A soma das raízes de \\(x^3 - 4x^2 - 7x + 10 = 0\\) é 4. Sabendo que uma delas é 1, a **maior** raiz é",
+  "alternativas": {
+   "A": "4",
+   "B": "3",
+   "C": "10",
+   "D": "2",
+   "E": "5"
+  },
+  "gabarito": "E",
+  "comentario": "**Gabarito: E.** Divisão por \\(x - 1\\): \\(x^2 - 3x - 10 = (x - 5)(x + 2)\\).\n\n- **A:** É a soma das **três**.\n- **B:** É a **soma** das outras duas.\n- **C:** É o termo **independente**.\n- **D:** Trocou o **sinal** da raiz −2.",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0059",
+  "topico": "PEMAT-16",
+  "enunciado": "A equação \\(\\dfrac{3}{x - 1} + \\dfrac{1}{x + 1} = 1\\), com \\(x \\ne \\pm 1\\), tem soluções cuja **soma** é",
+  "alternativas": {
+   "A": "4",
+   "B": "−4",
+   "C": "−3",
+   "D": "0",
+   "E": "2"
+  },
+  "gabarito": "A",
+  "comentario": "**Gabarito: A.** \\(3(x + 1) + (x - 1) = x^2 - 1\\), logo \\(x^2 - 4x - 3 = 0\\).\n\n- **B:** Errou o **sinal** da soma.\n- **C:** É o **produto** das soluções.\n- **D:** Esqueceu o termo em **x**.\n- **E:** Usou \\(3(x + 1) - (x - 1)\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ },
+ {
+  "id": "PEMAT-16-0060",
+  "topico": "PEMAT-16",
+  "enunciado": "Considere a função \\(f(x) = \\dfrac{x^2 - 4}{x + 1}\\). Analise as assertivas e assinale a alternativa que aponta a(s) correta(s).\n\nI. O domínio são todos os reais, menos −1.\n\nII. As raízes são −2 e 2.\n\nIII. O gráfico corta o eixo \\(y\\) em (0, 4).",
+  "alternativas": {
+   "A": "Apenas I.",
+   "B": "Apenas II.",
+   "C": "Apenas I e II.",
+   "D": "Apenas II e III.",
+   "E": "I, II e III."
+  },
+  "gabarito": "C",
+  "comentario": "**Gabarito: C.** O denominador se anula em −1, e o numerador, em ±2. \\(f(0) = \\tfrac{-4}{1} = \\mathbf{-4}\\).",
+  "dificuldade": 3,
+  "tipo": "calculo",
+  "armadilha": "outro",
+  "origem": "inedita",
+  "status": "ok"
+ }
+]

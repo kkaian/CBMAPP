@@ -747,6 +747,7 @@ Para cada matéria (método em `docs/PROJETO.md` §5.3.1, igual ao de MAT):
 
 
 ## Histórico resumido
+- **23/12** — **Matemática a 60 por tópico** (1.200 questões), com todas as contas novas conferidas por script.
 - **23/12** — **Português a 60 por tópico** (1.080 questões), com 12 textos-base inéditos (T35 a T46): agora são 46.
 - **23/12** — **Física a 60 por tópico** (1.260 questões), com todas as contas conferidas por script.
 - **23/12** — **Biologia a 60 por tópico** (1.440 questões).
